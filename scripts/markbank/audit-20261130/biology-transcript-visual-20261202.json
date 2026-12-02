@@ -1,0 +1,463 @@
+{
+  "scope": "Optional Biology Q5(a\u2013g) reviewed transcripts only; not blanket100case acceptance.",
+  "run": 46849285408,
+  "qaCommit": "b7cc5268bc36bd0bac8a7748a88fb55f3ebdc53d",
+  "artifact": 15589865569,
+  "artifactSha256": "4cfbf85d4816203dc2bf9e09951d00c335ea749c7e887d8cd1034f2057f64d64",
+  "browserCases": 100,
+  "errors": 0,
+  "writes": 0,
+  "inspectedContactSheets": 28,
+  "captures": [
+    {
+      "file": "bio-2020-ol-q5-a-390-light-bounded-text-0.png",
+      "sha256": "6a6d1417537594cd2f803d7971cdf1a61b5dfdefc78148b57092fa2731cb3b38"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-light-bounded-text-1.png",
+      "sha256": "43711aae72181a12bc2cc29eec97395ac3fa68801b38d08e9e31eb7e8b929429"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-light-bounded-text-2.png",
+      "sha256": "413e5a5722c50fb87e9a5bfef1eb91f01f4969aeda7cb45f94e301717c35636f"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-light-bounded-text-3.png",
+      "sha256": "be341759b9cd6dec9b237bd456dcf0767b45837ef3001cd0afc530f847540a64"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-light-bounded-text-0.png",
+      "sha256": "1185f14cf3d14733807fe528d2eb3c41b681a809003dc06197e27588cc0e9e03"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-light-bounded-text-1.png",
+      "sha256": "7314b6e917cc5bafa5df5f1ad1eb764dcbd3c22bf22f5f6767ee0553462d806c"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-light-bounded-text-2.png",
+      "sha256": "e9349234d49b50dcf174c01731a8c95465c10d3099de5b6da4b69865b6e9e6a8"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-light-bounded-text-3.png",
+      "sha256": "7ff3a436b4bc97a8cc22427237afbac151d2d750fa62aa98ec3593cffa5a9bc0"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-light-bounded-text-0.png",
+      "sha256": "79d60714d09433434b1c7aa03e0d13fb4883ec7e3f2d8cec68c6521ec33e037c"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-light-bounded-text-1.png",
+      "sha256": "7c1cc02e5ae8e0b3dcc9776b3731099335401440528dff5004994ce7f7aec7d9"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-light-bounded-text-2.png",
+      "sha256": "67aad335d01c04d8fe91992e668831f5ed3ef6225417f3af3bc17c3ca9432a67"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-light-bounded-text-3.png",
+      "sha256": "4d2b2351a957c58c8af41fa9b510bd92c92912058d2e24e89a7969a79a87f515"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-light-bounded-text-0.png",
+      "sha256": "816fde00a6acf8a9bcee49f3d754129f11398307a86a53545cd994bceee5765a"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-light-bounded-text-1.png",
+      "sha256": "64664dd0f37e6c852b52a695d6e8c5ff7a5d1f705611b2f49fa9d1176882d23f"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-light-bounded-text-2.png",
+      "sha256": "00853cf02daaf8ffe79ff1d847570733440f2897463194672082d40d3e4f46d7"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-light-bounded-text-3.png",
+      "sha256": "03cec88e5ff6d213da168f5d46c95da31334da87249d37e1c0f091f251bca548"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-light-bounded-text-0.png",
+      "sha256": "b4ea0bddfa3b60f8e3b3ffc198baca7aecf6a3a92c672bb64af3cfbd6b53aefd"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-light-bounded-text-1.png",
+      "sha256": "ce40460463d69dc5f5199222b0d76a8b278538279f9b444eb9d6458415ce8aa1"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-light-bounded-text-2.png",
+      "sha256": "8f03d5400742b69f5d1a52255ef07235a928bf9f7a86eb29f1d9970c61b0a53c"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-light-bounded-text-3.png",
+      "sha256": "0fbd8a4470f25d14fc868538f0278b0970a2c0fcad4d9916874b78355ba6d7e6"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-light-bounded-text-0.png",
+      "sha256": "b9a721a4dae942e94ac35af445828a20739cbd0f3fc2ee40c799a4a3072b6fd7"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-light-bounded-text-1.png",
+      "sha256": "493963bc8442327b724aef40da36b6ddae9cc1c955d3fa9b294f857f3bc738e0"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-light-bounded-text-2.png",
+      "sha256": "2abbc5d29492f6f20c561bc8747c0702d7eb60dc742476a0d50a44a49eb7b9a8"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-light-bounded-text-3.png",
+      "sha256": "1e9f81bf1b0d56e8c74d9aa42fac1561fd7a799f20af388eaf780775e78a5a74"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-light-bounded-text-0.png",
+      "sha256": "24b893db425b7aff57897b5de26cf1d8a0494b54b991aa2e8a466bf91d2b0d6c"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-light-bounded-text-1.png",
+      "sha256": "38612f83ec9b112c961fb93a948d1bcbbffa209809fcef4aaff770e4f78d1505"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-light-bounded-text-2.png",
+      "sha256": "8670a4bd80b471fa8db6fb5a2a6041464f0e251703e36f8df99a20c3b4f0c0df"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-light-bounded-text-3.png",
+      "sha256": "17d65a18897ede85a2694fe78a1b99b2bcc36be51b364d74ed31c20f33c41b00"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-dark-bounded-text-0.png",
+      "sha256": "ef890fe0c6fc3d1efef5467bafab5bd35c563ab3f353c3dd295ce15776d7601a"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-dark-bounded-text-1.png",
+      "sha256": "b84667148905995a01242f2f1933a8e9093cc062087c808d119ef90a4a05c565"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-dark-bounded-text-2.png",
+      "sha256": "8d2ccb7464496cd554ab526dd504473bb5f1a3e210837f7072104cad94b7f0b5"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-390-dark-bounded-text-3.png",
+      "sha256": "d2cabcae831f405f7522e77dc167821fe42752e158d7727171979e5624b38f84"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-dark-bounded-text-0.png",
+      "sha256": "3f62ee2600e9245f47677a4c267577aa32fef0933079a50fe33d699833daf4e4"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-dark-bounded-text-1.png",
+      "sha256": "6ce2ab0240dbfd222fe523c920fc88fecbc2eecaffeaba428667dc4623013c61"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-dark-bounded-text-2.png",
+      "sha256": "1a3eeafbfa5821d4f0629f4238c86f0bf683dc7c59ed2ea9013af04dcae7cd3c"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-390-dark-bounded-text-3.png",
+      "sha256": "114f6223fea17670bf36430d9fe28fef159b34b4eb016cab76a664cfc6be2c95"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-dark-bounded-text-0.png",
+      "sha256": "b47e209bfe673a89eb2995b62db188b82223b16776ebe18ad6e4935bde95f331"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-dark-bounded-text-1.png",
+      "sha256": "56f8741a8ecedc8c9cb5cd23f6bcad8cd6c5975e13bd8cc99c32cbe6830d9175"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-dark-bounded-text-2.png",
+      "sha256": "ebec53c303b63cb24b24ec128d8bc5f3244df6169da6ac6a1c695f09b3b3dc2b"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-390-dark-bounded-text-3.png",
+      "sha256": "64fc8860a374df011cc610f7050dbb3fc394baee5bddda32de681c9898c89215"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-dark-bounded-text-0.png",
+      "sha256": "4ced79a2dd533880a492c70fda17d985ee641fe057165b24488e09ea90bca877"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-dark-bounded-text-1.png",
+      "sha256": "b144380d0c79af2c1083c4fe27c608479197cfec6e51c17553b6c0e8f763e7de"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-dark-bounded-text-2.png",
+      "sha256": "6cf9996138758e2719f81aa4e7f1b0ffc3bae4f50c6c09323819cfb10eafe083"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-390-dark-bounded-text-3.png",
+      "sha256": "6aa8f0732940adcd6e23b07cb99d425941cab4df48039c026699e5260fc83217"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-dark-bounded-text-0.png",
+      "sha256": "9c86bb17692bf769a8fef269e69ac69b0f1261f43b08158ec09567169ef03917"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-dark-bounded-text-1.png",
+      "sha256": "788aa27146da51bb38aa5524cfdc4564ae71c08535d3244e22787c16e15d2011"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-dark-bounded-text-2.png",
+      "sha256": "ea25fe6e96907827569ce840381099b429819fb3fc7c6995e8e60cb92dd3eac2"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-390-dark-bounded-text-3.png",
+      "sha256": "91e9d357caa18df9aa6239697a4434c015b1f66bd22ba918a03c85b2cf68fa59"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-dark-bounded-text-0.png",
+      "sha256": "cf743f3d40a9baa64dfd68af5b09c23cd443631e0294af5c614f918b809e6ecc"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-dark-bounded-text-1.png",
+      "sha256": "a1c6452ee1bab746670e1452333ae53a38798b924de2edfc14f650660a787cef"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-dark-bounded-text-2.png",
+      "sha256": "2a6beeae16196c35f9dca46f984fe2ea8cccf947d85acd591e1a6baa4d8f5609"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-390-dark-bounded-text-3.png",
+      "sha256": "19fa6be160bf115ce1e2b4016b71f0c3806d86263833e8993fe27f1055225702"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-dark-bounded-text-0.png",
+      "sha256": "d4ea8a3e8fef0b0bace9f6ebcc0fc56a015170f053036ee92ad196a9d6af0195"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-dark-bounded-text-1.png",
+      "sha256": "3e58807518cda189eb131c7bd328c017c0d47a9578eb2bc258055acfa117cf24"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-dark-bounded-text-2.png",
+      "sha256": "f21f49491abad5aa0df529910980645d518aacd5b1d04f10dda9b5008cd074c6"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-390-dark-bounded-text-3.png",
+      "sha256": "b67b915d9347ddffdeadc7398276b5cbca1e304308653b8c6647aeb89a3a6f26"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-light-bounded-text-0.png",
+      "sha256": "7289ce21155e088b821502f337f9244ad4a00bb05e52671811eb2cb996890ddb"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-light-bounded-text-1.png",
+      "sha256": "1e2a548a3c859f8affe5bae16be6d126face11d03340fe11587b1a2ef31270b2"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-light-bounded-text-2.png",
+      "sha256": "6489b814c67ab383e81044620611a8ae21ab63363f9cfa57c66cb11c27bd70ad"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-light-bounded-text-3.png",
+      "sha256": "796b473eedecfbb0ace81bde9c25713db6cdf6f277afd0423e9c7be3f2ba8596"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-light-bounded-text-0.png",
+      "sha256": "7811d68f50a0bad4d6f568fb781ad2827153110fd1a8927a601b818f355a6ba6"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-light-bounded-text-1.png",
+      "sha256": "425a226a831cde68573198431c6eac907ea23b99213e30041b04b4309fffa87b"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-light-bounded-text-2.png",
+      "sha256": "d21f976c985886dc7ff2e1a1eba0d70189073854b3c62b3c941e9803a2968e49"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-light-bounded-text-3.png",
+      "sha256": "75a6d1d603cc602c336da9e195af71307c5a0a15922d4001df5ad5def61eae18"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-light-bounded-text-0.png",
+      "sha256": "be17314ce67d16c4adaee8ebaf4e0a6048b54d1f9f442341919900dccdb4049a"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-light-bounded-text-1.png",
+      "sha256": "39dc6265f710bcfa6fdb3e63cf1505e5fdb615d2f16f65ed1748a65c027bd2be"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-light-bounded-text-2.png",
+      "sha256": "955f8fa7212d4d633122b164be1032a4f0374cca880848fbdd18467bafe23b98"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-light-bounded-text-3.png",
+      "sha256": "4bd88695270a783cfa0776a12464c75bf50a75b23791343890baaf0410a67a2c"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-light-bounded-text-0.png",
+      "sha256": "5de7a289522d706e110f90a6d11bb3cfa120e88766f9be875c28f590526b7b75"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-light-bounded-text-1.png",
+      "sha256": "565d357515bfa86ce3d1c7c75aae9a56dc68dd9a3895be39a635a2d21cbd4de2"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-light-bounded-text-2.png",
+      "sha256": "e3054118a9a23d9cd990400005a960ebc0c5a2eb05eb578fd9afa44694f5387b"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-light-bounded-text-3.png",
+      "sha256": "590ccd6d67fc9d3f87792d1379342ec954e030ab2e54a21b99cd63aa6c875904"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-light-bounded-text-0.png",
+      "sha256": "6079cad0eca50966ffae8b09f303b7bc39036ee070b0119d6aadf159b54706c8"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-light-bounded-text-1.png",
+      "sha256": "11072c8620c4a61af572b515de42d415780f9c90ed3a219562387373e0174bbe"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-light-bounded-text-2.png",
+      "sha256": "d949462de50bf773dbd2f54b2f06542e3fc5db1bb7772f3324231bf9ffca8b2d"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-light-bounded-text-3.png",
+      "sha256": "846707162e05a5917e9f1d644520f40e98fdb08321878c73ddcafb878f3e6e76"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-light-bounded-text-0.png",
+      "sha256": "e1296c6300dcbbec4705f524d7ea5ada9e45cb1e8b9582deb56e4d1f810b826a"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-light-bounded-text-1.png",
+      "sha256": "1447cbc5317b3cda9765bd3e84f084c6e9e303c85041070fca8b8ff1ef25a490"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-light-bounded-text-2.png",
+      "sha256": "3145369b4320abc954516b3cacc8a0d24a6f91b50a50b422561937abcc642cf8"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-light-bounded-text-3.png",
+      "sha256": "29006b89c33b8d9f704c316f859f5bdf7c05b10aaac6fa15f8add30dde99df6f"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-light-bounded-text-0.png",
+      "sha256": "53f5607e049fff674b375755cb0ea78bd4d998946359ff4c3f08062f27002188"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-light-bounded-text-1.png",
+      "sha256": "2efa35fe1e929a5505d0a3e9dc6fe3a0b6624420add5dd4b5688ccd26e65e3cd"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-light-bounded-text-2.png",
+      "sha256": "f37e5c2b38ab65143a36078fa05ef7eddbda994a8e0324893065af618123360c"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-light-bounded-text-3.png",
+      "sha256": "62615669715cd491ca7a5599c13e2fdb3791332cf8355875c112c6b50dd4dfa5"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-dark-bounded-text-0.png",
+      "sha256": "4ca8801a802fac854af0fbcf5b5fb2ab6d208ebfc55a5ff21dc1a2469eae47c7"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-dark-bounded-text-1.png",
+      "sha256": "6e0cf0a35de0892efc5173eed4b0e5bd9b4e9c6e92ed8546ed5966dd33870ba8"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-dark-bounded-text-2.png",
+      "sha256": "99ed30f57f9d30fabf48817a3867d58b94b4b35d837ddfd1b483f45a45df3efe"
+    },
+    {
+      "file": "bio-2020-ol-q5-a-1280-dark-bounded-text-3.png",
+      "sha256": "1842f94994367cf2b57f0832ff4db8e2d69ba207cfad67689070da8b2c60b68a"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-dark-bounded-text-0.png",
+      "sha256": "d2d437d659fc26e0393b95cf20cbf9efdddb9ea8f7aeb552e4ec1bfb227980be"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-dark-bounded-text-1.png",
+      "sha256": "77beb858a90bbadc0c81e52fe25c5646f1b402cb113055fed5053d36fe968867"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-dark-bounded-text-2.png",
+      "sha256": "9657b65f6fa03993e9a5723dfcd86a313a2a56c6794bcc7838050f5d884f285e"
+    },
+    {
+      "file": "bio-2020-ol-q5-b-1280-dark-bounded-text-3.png",
+      "sha256": "8b240da3fea1123969d50ddc404bf3f05fd08ce31b88630d7435c207f38e2cb5"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-dark-bounded-text-0.png",
+      "sha256": "7a9e8858d65eedd376ddd19bac146e37a2a76b3b8de1086969ebd2b12696cec2"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-dark-bounded-text-1.png",
+      "sha256": "77349ce83541262928085200a4a9ba66a1f175862f34682afb6276a8f4142cfd"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-dark-bounded-text-2.png",
+      "sha256": "0a478de6520ecea4749fad074dabc1a4e3f7b8c2d080e7efea3ce2826f26f3a6"
+    },
+    {
+      "file": "bio-2020-ol-q5-c-1280-dark-bounded-text-3.png",
+      "sha256": "16db9cb4d9cb5293e4de8e46ee5f56660f5d95044aac6612d68b99cdd3a4854b"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-dark-bounded-text-0.png",
+      "sha256": "731f7e0cec96bc9e1e2dc697ca0470f831876170819a79b632302b38bad5e4bd"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-dark-bounded-text-1.png",
+      "sha256": "fdd649b160b62ec1053a046e16e8bec9f377b83bb17f368b07f9bc608c85414e"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-dark-bounded-text-2.png",
+      "sha256": "f3ebfa70449ce57f4c4419396ef93d3e90d807d0d9d42fd88d245b253a13ec04"
+    },
+    {
+      "file": "bio-2020-ol-q5-d-1280-dark-bounded-text-3.png",
+      "sha256": "1a23c3dc2285c8dd9ad5a2b57e7149b6cf68053cfe97440571ca0d63c3910255"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-dark-bounded-text-0.png",
+      "sha256": "8a6c4ee4b53580555a50ccf0aaae2d9797f50ca72a3ef37fe684ad36c49d5800"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-dark-bounded-text-1.png",
+      "sha256": "348bb92681fdda3403d01b6dc9fd267568c83af5f67c919aeae7e6e34119e94e"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-dark-bounded-text-2.png",
+      "sha256": "18a77ea11261658eaf5b168b387d69166df1de24d56474618e2ca82e778c638d"
+    },
+    {
+      "file": "bio-2020-ol-q5-e-1280-dark-bounded-text-3.png",
+      "sha256": "e82038eb4569f51cf5bb435d5484040056f073f6f02451b4b70b8bb990b99301"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-dark-bounded-text-0.png",
+      "sha256": "8beb889bc736d09d6018589946bac4c3cddae22408ee325333806d7c8813edee"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-dark-bounded-text-1.png",
+      "sha256": "d1f5416c3904e75d414df323194aaabc2a067a675a3ff08803c8f86022201d6a"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-dark-bounded-text-2.png",
+      "sha256": "e1174e33f0e607029a35866338e7945d7242a1adb24ce28a2b04641e0a16754f"
+    },
+    {
+      "file": "bio-2020-ol-q5-f-1280-dark-bounded-text-3.png",
+      "sha256": "683c0d274d32c98f2b587123e90b634cef2a3860a2ec22c103a138364ce19a4e"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-dark-bounded-text-0.png",
+      "sha256": "7bf89cad236f80acdba557b56f69a4d3633aadedff82f42f2aadfbf85c7e38af"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-dark-bounded-text-1.png",
+      "sha256": "69c9ac0c0af271726a88645afd141c0cc7d2bf44506245936d9bb455c8452c9c"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-dark-bounded-text-2.png",
+      "sha256": "9328b0daa9ddd8cd928e24a9b14d0eda50c281e0cda8013ab444a8dfd53c4740"
+    },
+    {
+      "file": "bio-2020-ol-q5-g-1280-dark-bounded-text-3.png",
+      "sha256": "7c3586cee15b46e473d615fd894a706ae65a4f03e5a8767d90e130a0f3ee2bcc"
+    }
+  ],
+  "review": "All28 sheets actually inspected:7parts\u00d7phone/laptop\u00d7light/dark. Phones1:1pixels; laptops50percent overview plus both full1280\u00d7800 Q5d text/end views read at1:1. Complete eight cell names no longer interleave; own(a\u2013g)label only; original completed example/owndiagram retained; text and controls reachable. Other answer/reader captures remain separate acceptance.",
+  "remaining": "Full nine-card source/answer/reader visual acceptance and production release remain; generic reference-copy follow-up needs its own review."
+}

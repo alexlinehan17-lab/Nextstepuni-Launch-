@@ -1,0 +1,222 @@
+{
+  "scope": "Only this audit worktree;27 byte-identical tracked figure directories now use shared read-only source aliases. Edited Computer Science crop and all nonmatching directories retained. No shared source deleted.",
+  "removedPhysicalBytes": 243958760,
+  "directories": [
+    {
+      "path": "public/exam-figures/agricultural-economics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/agricultural-economics",
+      "files": 1,
+      "bytes": 11971,
+      "fileNameAndSha256Digest": "446e151ab0d142b864efd8d891672edc23a8fb90c13df593a83c4ca9993d1ee5",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/applied-mathematics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/applied-mathematics",
+      "files": 1,
+      "bytes": 25550,
+      "fileNameAndSha256Digest": "b378cf529c8687cc04141f01bba775482e52794fd7f007af513bbcf766a716cf",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/art",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/art",
+      "files": 17,
+      "bytes": 26670753,
+      "fileNameAndSha256Digest": "6fdee8dc87fa7730c268d4fd50de237e1087c9b962322afa6d57d33c76c37855",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/business",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/business",
+      "files": 141,
+      "bytes": 6966161,
+      "fileNameAndSha256Digest": "dab7d2d296b03c2a3fbd69fd2885c0dc455c5932df0bf314417f592b8a73c4e3",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/design-and-communication-graphics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/design-and-communication-graphics",
+      "files": 185,
+      "bytes": 38187900,
+      "fileNameAndSha256Digest": "0f77a82ce3ee5659f7f0b1ac8bedb45029b3d2a09869ba62b3ee8f78e064d012",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/home-economics-s-and-s",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/home-economics-s-and-s",
+      "files": 15,
+      "bytes": 1662199,
+      "fileNameAndSha256Digest": "7a79ea109ba6df1131e49e71030059b8a2c45f5688ee784f54264bc173a1cfaa",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-applied-technology",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-applied-technology",
+      "files": 68,
+      "bytes": 14726475,
+      "fileNameAndSha256Digest": "9a43c07da90f94bcd55d80e1ca9f90266487aa6341e93b98f485a993d5ff50c8",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-business-studies",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-business-studies",
+      "files": 8,
+      "bytes": 1565822,
+      "fileNameAndSha256Digest": "56ee9602b1ecf8fa1cb672aa6359a7684499bb76d7d5316b29280de5c81be442",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-engineering",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-engineering",
+      "files": 28,
+      "bytes": 3416937,
+      "fileNameAndSha256Digest": "a612ab0fd00aee3dddf5b00bcfafed8d8547abe35774062932dd74f1fa701ac4",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-geography",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-geography",
+      "files": 55,
+      "bytes": 33643593,
+      "fileNameAndSha256Digest": "cdee567c1bc95a55b92b87fc5f4ce1eaf163982351799dd8dc567df3f39c07d5",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-history",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-history",
+      "files": 4,
+      "bytes": 6146214,
+      "fileNameAndSha256Digest": "481c2891fe3aadbacdef25a87ce313b65a2a018719928ed85b1c9b7d90db0982",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-home-economics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-home-economics",
+      "files": 10,
+      "bytes": 1690197,
+      "fileNameAndSha256Digest": "10b80fc2b16aba12b7afcb25bd99e66e39a62b193ad050775b8243fe3084c917",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-irish",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-irish",
+      "files": 7,
+      "bytes": 2847861,
+      "fileNameAndSha256Digest": "91f81c01d7a9a99e812e0d1c5b37835357a70418478a891b0077b1e826976212",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-mathematics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-mathematics",
+      "files": 49,
+      "bytes": 2492919,
+      "fileNameAndSha256Digest": "57de528a314b35be15449d9193398109d76f7e5aaa3f0afba6142b4a617556fc",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-maths",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-maths",
+      "files": 5,
+      "bytes": 109023,
+      "fileNameAndSha256Digest": "af629ffe774297efb1e69eadf1719fa18db3aa1a8e93fc48a7c7b7c928f2b158",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-science",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-science",
+      "files": 69,
+      "bytes": 7825853,
+      "fileNameAndSha256Digest": "21cdb06154da857b3456610235d5a6d57c6be02a60527bdc24b7e8529111f2c7",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/jc-wood-technology",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/jc-wood-technology",
+      "files": 60,
+      "bytes": 13122586,
+      "fileNameAndSha256Digest": "ca0564c9baf624fd71eaf32a053599f3eafdb8d2d0e4fd2fcb19c6b4fdd822c6",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-agriculture-horticulture",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-agriculture-horticulture",
+      "files": 13,
+      "bytes": 1899762,
+      "fileNameAndSha256Digest": "73c8a3206fa756809e9a1f0c20ed82f1c484adf0d0e0e2806b9297dc9c98873f",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-engineering",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-engineering",
+      "files": 132,
+      "bytes": 19675054,
+      "fileNameAndSha256Digest": "cfea5a2a9b58f637c7d1b0617b8878005890d3cc808cbd4c385e43a3855e457f",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-graphics-and-construction-studies",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-graphics-and-construction-studies",
+      "files": 62,
+      "bytes": 11405786,
+      "fileNameAndSha256Digest": "5a8a9a27c1be4684915b2adb831c8d49f703750c6747a06ab28dc9c11d507675",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-information-and-communication-tech",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-information-and-communication-tech",
+      "files": 10,
+      "bytes": 652970,
+      "fileNameAndSha256Digest": "37d72d097819defa9d1462ce6b77cd7fb8054b034622c5d22e695c740c533ca3",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-mathematical-applications",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-mathematical-applications",
+      "files": 29,
+      "bytes": 2353273,
+      "fileNameAndSha256Digest": "5462cd3ff6fd31f657d52554520870eb0a362df48c3f42c561f3a78e34692cb8",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/lca-technology",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/lca-technology",
+      "files": 133,
+      "bytes": 24087600,
+      "fileNameAndSha256Digest": "be111323c6fe3cb942fddb43403ac262d4811015bdeaa628227d9f68bdb55db7",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/mathematics",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/mathematics",
+      "files": 184,
+      "bytes": 7450842,
+      "fileNameAndSha256Digest": "28b5c18627778cbd0f4c331d0aabaf707f22c4f35c3d46f376bb8b9f5c4908e9",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/physical-education",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/physical-education",
+      "files": 4,
+      "bytes": 730204,
+      "fileNameAndSha256Digest": "b9f6afdb6b9e730a5b209964210be66026282fa79f78544701ce3591c57e7add",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/physics-and-chemistry",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/physics-and-chemistry",
+      "files": 185,
+      "bytes": 7033707,
+      "fileNameAndSha256Digest": "28633e67aad47b7625564b0faf14d7b6d4d967613934ffa87b92e74fa74af03f",
+      "allBytesEqual": true
+    },
+    {
+      "path": "public/exam-figures/politics-and-society",
+      "sharedPath": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/public/exam-figures/politics-and-society",
+      "files": 33,
+      "bytes": 7557548,
+      "fileNameAndSha256Digest": "8fa57f1f81f6b65f958f5e9909b70a354ce7023002eeaa2416e30468bd9271ae",
+      "allBytesEqual": true
+    }
+  ]
+}

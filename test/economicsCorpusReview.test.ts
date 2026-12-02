@@ -52,6 +52,7 @@ import higher2026Review from '../scripts/markbank/authoring/reviews/economics-20
 import ordinary2026Review from '../scripts/markbank/authoring/reviews/economics-2026-ol-ev.json';
 import boundaryCorrections from '../scripts/markbank/authoring/economics-boundary-corrections.json';
 import exclusions from '../scripts/markbank/authoring/exclusions/economics.json';
+import auditRepairs from '../scripts/markbank/audit-20261130/economics-original-issues.json';
 
 /* The SEC papers and marking schemes are local-only: paper-trail-corpus is
  * gitignored, so CI has none of them. econ_review.py validates every reviewed
@@ -2220,8 +2221,9 @@ else: raise AssertionError('accepted omitted Irish choose-two directive')
       expect(c.figure?.solution, c.id).toBe(true);
       expect(c.questionFigure?.includesPrompt, c.id).toBe(false);
     }
+    // Q9's three source-verified semantic blanks are part of the task.
     const text = ORDINARY.filter(c => c.year === 2018)
-      .map(c => JSON.stringify([c.stem, c.questionText, c.rows.map(r => [r.verbatim, r.group?.options])])).join('\n');
+      .map(c => JSON.stringify([c.stem, c.id === 'econ-2018-ol-sa-q9' ? c.questionText.replace(/_{10}/g, '') : c.questionText, c.rows.map(r => [r.verbatim, r.group?.options])])).join('\n');
     for (const junk of ['Possible responses', 'P a g e', '⟨', '____', 'graded', 'Leaving Certificate', 'SENTENCE TRUE']) {
       expect(text, junk).not.toContain(junk);
     }
@@ -3085,7 +3087,8 @@ throw new Error('Accepted incomplete generated deck');
         const c = cards.find(card => card.id === t.cardId)!;
         expect(c.totalMarks, c.id).toBe(t.marks);
         expect(c.topicId, c.id).toBe(t.topicId);
-        expect(c.sourceMaterial?.pages, c.id).toEqual(q.paperPages);
+        const inspected = auditRepairs.cards.find(item => item.cardId === c.id);
+        expect(c.sourceMaterial?.pages, c.id).toEqual(inspected?.bindingAfter.pages ?? q.paperPages);
         expect(c.paperFileid, c.id).toBe('LC034GLP000EV');
         expect(nodes, c.id).toContain(t.topicId);
       }

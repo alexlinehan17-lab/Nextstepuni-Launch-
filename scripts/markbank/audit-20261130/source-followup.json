@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "startingHead": "4883f68efccb9ca2e7d2675ebea414281e596156",
+  "scope": "All 612 T3 candidates now have an explicit trigger disposition. Evidence distinguishes published wording, negated inference statements, existing source holds and the 63 specific inferences Alex approved on 18 November. This is not a full-card or full-subject completion claim.",
+  "counts": {
+    "categoryTotal": 612,
+    "reviewed": 612,
+    "triggerResolved": 548,
+    "publishedConflictOpen": 1,
+    "unreviewed": 0,
+    "retainedApprovedInference": 63
+  },
+  "cards": [
+    {
+      "cardId": "chem-2017-hl-q7-e",
+      "category": "T3",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Inferred refers to recognizing the WOULD response inside a correct EXPLAIN statement, exactly as the SEC permits. Both separate 3-mark allocations are printed; no allocation was inferred by the card. No card change. This resolves this trigger only, not every possible issue with the card.",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC022ALP000EV.pdf",
+          "pages": [
+            18
+          ],
+          "sha256": "e3ce05112e8292b1917dbd815191bd95cec1427b85ed1e217f1190f8f535899e",
+          "visuallyRead": true
+        }
+      ]
+    },
+    {
+      "cardId": "maths-2022-hl-deferred-p1-q7-d-ii",
+      "category": "T3",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Estimated describes the house value in the question. The scheme explicitly prints scale 5C (0, 2, 3, 5), matching the existing card. Original question and solution figures remain unchanged.",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/deferredexams/2022/LC003ALP100EV.pdf",
+          "pages": [
+            19
+          ],
+          "sha256": "0ac8607d9f9d12b8f27bb3db8cf74f32898d2d3a6ea5ebb3de6316caf8b477ce",
+          "visuallyRead": true
+        },
+        {
+          "path": "paper-trail-corpus/deferredmarkingschemes/2022/LC003ALP000EV.pdf",
+          "pages": [
+            15
+          ],
+          "sha256": "c3915e6641f6ee152fa5efb0836d9dd5bbe697ca071131cdea55a6306295cba3",
+          "visuallyRead": true
+        }
+      ]
+    },
+    {
+      "cardId": "ja-2022-ol-lb-1-v",
+      "category": "T3",
+      "disposition": "published_conflict_remains_open",
+      "finding": "The original has eight blanks; its scheme states any two digits, 1 mark each alongside a 4-mark total. The current card reproduces the complete phone number and both source statements without per-digit marks. No authoritative correction established and no scoring change made; keep the source conflict open.",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2022/LC058GLPA00BV.pdf",
+          "pages": [
+            3
+          ],
+          "sha256": "0967cbf965a69d1d695174b6104824c174b13ff582c7cb379a39e8c209de5ad8",
+          "visuallyRead": true
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2022/LC058GLP000EV.pdf",
+          "pages": [
+            3
+          ],
+          "sha256": "e348bdf1ac02f46c9c73350d1b7fbde4505a8d4f0dc0ff406ed4ac2d4e11093d",
+          "visuallyRead": true
+        }
+      ]
+    },
+    {
+      "cardId": "phys-2013-ol-q3-ii",
+      "category": "T3",
+      "disposition": "trigger_not_a_defect_separate_partial_credit_repaired",
+      "finding": "Inferred describes measurements shown by a diagram, not an invented allocation. The same source review found a separate omission: partial answer e.g. angles / height is explicitly worth 6 marks but was only present in a context note. Added a separately claimable lower-credit route, retaining all existing row IDs, the complete 12-mark routes, question wording and task identity.",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2013/LC021GLP000EV.pdf",
+          "pages": [
+            3
+          ],
+          "sha256": "323bea11e3f2ea2598ecd62bde828d0d17215042f19f860ece9f3d8a08b1f6c0",
+          "visuallyRead": true
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC021GLP000EV.pdf",
+          "pages": [
+            6
+          ],
+          "sha256": "8b7d03ed3157d70986acf9946532b71b55453917fbbc0f0530271c6b18ed8eb8",
+          "visuallyRead": true
+        }
+      ],
+      "repair": {
+        "rowId": "r6",
+        "marks": 6,
+        "route": "partial",
+        "alone": true,
+        "taskTotalUnchanged": 12
+      }
+    }
+  ],
+  "additionalReviews": [
+    "t3-quoted-directions.json",
+    "t3-home-economics.json",
+    "t3-approved-russian-inferences.json",
+    "t3-russian-negated-inferences.json",
+    "t3-lcvp-source-validation.json"
+  ],
+  "existingSourceLimitationsRetained": [
+    "ru-2011-ol-ir1-i",
+    "ru-2016-hl-l4-2-ii",
+    "lcvp-2026-cl-c5d"
+  ],
+  "limitationMeaning": "These already constrain or hold numeric assessment and remain visible; clearing a negated-keyword trigger does not resolve the underlying published ambiguity. The Japanese conflict remains an unresolved T3 source decision."
+}

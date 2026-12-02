@@ -11986,7 +11986,7 @@
     "paperFileid": "LC010GLP000EV",
     "section": "B",
     "questionRef": "2010 OL Section B Q1(a) · gap 5",
-    "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.)\n\nnouveau, occupée, me, peux, tous, pas, viens, en, visite, de\n\nComme tu le sais je suis ________ terminale et les profs nous donnent beaucoup ________ travail à faire [5] les soirs.",
+    "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.)\n\nnouveau, occupée, me, peux, tous, pas, viens, en, visite, de\n\nComme tu le sais je suis ________ terminale et les profs nous donnent beaucoup ________ travail à faire ________ [5] les soirs.",
     "topicId": "french-6-6",
     "conceptId": "cloze-letter-gap-fill",
     "totalMarks": 3,
@@ -11998,7 +11998,18 @@
         10
       ],
       "attribution": "SEC French 2010 Ordinary Level examination paper — © State Examinations Commission.",
-      "presentationNote": "Read the complete letter and its word bank. Gaps are counted in the order they appear in the original letter."
+      "presentationNote": "Read the complete letter and its word bank. Gaps are counted in the order they appear in the original letter.",
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.06048184162482604,
+            0.18883610451306412,
+            0.9391485963410487,
+            0.7375296912114014
+          ]
+        }
+      ]
     },
     "specVersion": "lc-french-syllabus",
     "schemeCitation": "SEC French 2010 Ordinary Level marking scheme, p.9 — © State Examinations Commission.",
@@ -12047,7 +12058,8 @@
       ],
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-10-07"
-    }
+    },
+    "practiceFocus": "Gap [5] only — the blank after “à faire”. The other blanks are separate tasks. Gap numbers count from the start of the original letter."
   },
   {
     "id": "fr-2010-ol-cloze-b1a-gap-6",

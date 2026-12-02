@@ -13383,15 +13383,15 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Home Economics 2010 Ordinary Level — © State Examinations Commission.",
     id: "he-2010-ol-sa-q7", topicId: "home-economics-0-9", conceptId: "sa-q7",
     section: "A", questionRef: "2010 OL Section A Q7",
-    questionText: "Name three types of flour used in home baking and give one different culinary use of each. Type of flour Culinary use 1. 1. 2. 2. 3. 3.",
+    questionText: "Name three types of flour used in home baking and give one different culinary use of each.",
     tariffModel: {"kind":"fixed","notation":"3 matching pairs × (name 1 + use 1)"}, totalMarks: 6,
     rows: [
-    { id: "flour-1", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
-    { id: "use-1", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
-    { id: "flour-2", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
-    { id: "use-2", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
-    { id: "flour-3", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
-    { id: "use-3", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc.", permittedMarks: [0,1] },
+    { id: "flour-1", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type of flour for each pair.", permittedMarks: [0,1] },
+    { id: "use-1", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "Give one different culinary use of this same flour.", permittedMarks: [0,1] },
+    { id: "flour-2", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type of flour for each pair.", permittedMarks: [0,1] },
+    { id: "use-2", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "Give one different culinary use of this same flour.", permittedMarks: [0,1] },
+    { id: "flour-3", kind: "criterion", verbatim: "Type of flour", marks: 1, contextNote: "Choose a different type of flour for each pair.", permittedMarks: [0,1] },
+    { id: "use-3", kind: "criterion", verbatim: "Culinary use", marks: 1, contextNote: "Give one different culinary use of this same flour.", permittedMarks: [0,1] },
     ],
     taskGroups: [{"sourceCardId":"he-2010-ol-sa-q7-pair-1","label":"Flour / use pair 1","marks":2,"rowIds":["flour-1","use-1"]},{"sourceCardId":"he-2010-ol-sa-q7-pair-2","label":"Flour / use pair 2","marks":2,"rowIds":["flour-2","use-2"]},{"sourceCardId":"he-2010-ol-sa-q7-pair-3","label":"Flour / use pair 3","marks":2,"rowIds":["flour-3","use-3"]}],
     sourceMaterial: {
@@ -13404,6 +13404,32 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Home Economics 2010 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original examination page to review this task in context."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "Original answer table",
+                "title": "2010 OL Section A Q7 — original marking scheme",
+                "sourceFileid": "LC098GLP000EV",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.08736266,
+                                  0.72684086,
+                                  0.92570819,
+                                  0.90023753
+                            ]
+                      }
+                ],
+                "displayInline": true,
+                "attribution": "SEC Home Economics 2010 marking scheme — © State Examinations Commission.",
+                "presentationNote": "Read the complete original guidance once, then use the matching scoring controls below."
+          }
+    ],
     questionFigure: {
           "candId": "home-economics-2010-ol-sa-q7",
           "src": "/exam-figures/home-economics/home-economics-2010-ol-sa-q7.png",
@@ -19379,7 +19405,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the two classes of vitamins and state one example of each class.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
     rows: [
-    { id: "class-1", kind: "point", verbatim: "Water-soluble — B, C.", marks: null, contextNote: "The scheme prints 6 marks for the complete question, with no per-answer allocation or partial-credit ladder. Check the complete response; no separate answer marks have been inferred. One example of this required vitamin class." },
+    { id: "class-1", kind: "point", verbatim: "Water-soluble — B, C.", marks: null, contextNote: "6 marks for the complete question. Give both classes and one example of each." },
     { id: "class-2", kind: "point", verbatim: "Fat-soluble — A, D, E, K.", marks: null, contextNote: "One example of this required vitamin class." },
     ],
     sourceMaterial: {
@@ -32775,10 +32801,10 @@ export const CARDS: SecCard[] = [
     questionText: "Name and describe two professional services available to people when designing and building a home.",
     tariffModel: {"kind":"fixed","notation":"2 coherent choices each name3 + 1 details2"}, totalMarks: 10,
     rows: [
-    { id: "name-1", kind: "criterion", verbatim: "Name", marks: 3, contextNote: "Select Professional service 1 of 2 DIFFERENT options, keeping the SAME option throughout its criteria. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative. Complete original paired pool: Architect: provide information and advice on site-purchase, location and orientation of house; design house plans suitable for family needs; submit plans as part of planning application; advice on suitable building contractor; carry out on-site visits; supervise and advice on the construction of the house; etc. Surveyor: complete a building survey of a property; highlight any potential problems that could affect future design and building of the house; advice on how to rectify defects/problems and provide solutions; etc. Engineer: provide advice on house design and construction; check house plans to ensure they are compliant with current legislation; oversee building of the house; advice on problems that may arise during construction; etc. Solicitor: advice on legal aspect of building, buying and selling a house; advice on planning regulations; check title deeds and land registry to confirm ownership; check rights of way; etc. Builder: provide a detailed contract with prices for each stage of building, including dates of completion; prepare site for laying foundations; construction of house and finishing exterior according to architect’s drawings; etc. Electrician; Plummer; Plasterer; Interior Designer; etc.", permittedMarks: [0,3] },
-    { id: "details-1", kind: "criterion", verbatim: "Description", marks: 2, contextNote: "For the SAME selected Professional service 1, use the matching original guidance above. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative.", permittedMarks: [0,1,2] },
-    { id: "name-2", kind: "criterion", verbatim: "Name", marks: 3, contextNote: "Select Professional service 2 of 2 DIFFERENT options, keeping the SAME option throughout its criteria. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative. Complete original paired pool: Architect: provide information and advice on site-purchase, location and orientation of house; design house plans suitable for family needs; submit plans as part of planning application; advice on suitable building contractor; carry out on-site visits; supervise and advice on the construction of the house; etc. Surveyor: complete a building survey of a property; highlight any potential problems that could affect future design and building of the house; advice on how to rectify defects/problems and provide solutions; etc. Engineer: provide advice on house design and construction; check house plans to ensure they are compliant with current legislation; oversee building of the house; advice on problems that may arise during construction; etc. Solicitor: advice on legal aspect of building, buying and selling a house; advice on planning regulations; check title deeds and land registry to confirm ownership; check rights of way; etc. Builder: provide a detailed contract with prices for each stage of building, including dates of completion; prepare site for laying foundations; construction of house and finishing exterior according to architect’s drawings; etc. Electrician; Plummer; Plasterer; Interior Designer; etc.", permittedMarks: [0,3] },
-    { id: "details-2", kind: "criterion", verbatim: "Description", marks: 2, contextNote: "For the SAME selected Professional service 2, use the matching original guidance above. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative.", permittedMarks: [0,1,2] },
+    { id: "name-1", kind: "criterion", verbatim: "Name", marks: 3, contextNote: "Name one of your two different professional services.", permittedMarks: [0,3] },
+    { id: "details-1", kind: "criterion", verbatim: "Description", marks: 2, contextNote: "Describe this same professional service.", permittedMarks: [0,1,2] },
+    { id: "name-2", kind: "criterion", verbatim: "Name", marks: 3, contextNote: "Name one of your two different professional services.", permittedMarks: [0,3] },
+    { id: "details-2", kind: "criterion", verbatim: "Description", marks: 2, contextNote: "Describe this same professional service.", permittedMarks: [0,1,2] },
     ],
     taskGroups: [{"sourceCardId":"he-2020-ol-sc-q1aiii-choice-1","label":"Professional service 1","marks":5,"rowIds":["name-1","details-1"]},{"sourceCardId":"he-2020-ol-sc-q1aiii-choice-2","label":"Professional service 2","marks":5,"rowIds":["name-2","details-2"]}],
     sourceMaterial: {
@@ -32791,6 +32817,42 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Home Economics 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original examination page to review this task in context."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "Original answer guidance",
+                "title": "2020 OL Section C E1 Q1(a)(iii) — original marking scheme",
+                "sourceFileid": "LC098GLP000EV",
+                "pages": [
+                      14,
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.08566821,
+                                  0.68296277,
+                                  0.92219309,
+                                  0.88725771
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.08566821,
+                                  0.03919612,
+                                  0.90875494,
+                                  0.21260928
+                            ]
+                      }
+                ],
+                "displayInline": true,
+                "attribution": "SEC Home Economics 2020 marking scheme — © State Examinations Commission.",
+                "presentationNote": "Read the complete original guidance once, then use the matching scoring controls below."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

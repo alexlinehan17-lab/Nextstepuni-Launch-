@@ -62,7 +62,12 @@ describe('reviewed 2010–2026 French writing tasks', () => {
     const communication = card.rubric.criteria.filter(c => c.id.startsWith('communication-'));
     expect(communication.map(c => c.label)).toEqual(['first', 'second', 'third'].map(ordinal => `Communication · ${ordinal} point you chose`));
     for (const criterion of communication) {
-      expect(criterion.guidance.slice(0, 5)).toEqual(points.map((point, index) => `${point} — ${answers[index]}`));
+      if (card.id === 'fr-2025-ol-writing-b2a') {
+        expect(criterion.guidance).toEqual([]);
+        expect(card.rubric.answerGuide!.slice(1, 6)).toEqual(answers.map((answer, index) => `Com${index + 1} ${answer}`));
+      } else {
+        expect(criterion.guidance.slice(0, 5)).toEqual(points.map((point, index) => `${point} — ${answers[index]}`));
+      }
     }
     expect(card.rubric.criteria.at(-1)?.id).toBe('language');
     expect(card.rubric.practiceNotes![0]).toBe('Choose any three of the five printed points. Each Communication mark is for one point you chose; one point cannot earn two of them.');
@@ -142,7 +147,7 @@ describe('reviewed 2010–2026 French writing tasks', () => {
       // Printed without a closing stop.
       const tariff = task === 'b3b' ? '4 marks (2 + 2)' : '5 marks (3 + 2)';
       for (const criterion of card.rubric.criteria.filter(c => c.id.startsWith('communication-'))) {
-        expect(criterion.guidance.find(line => line.includes('required for'))).toBe(`Two ${word} required for ${tariff}`);
+        expect((card.rubric.answerGuide ?? criterion.guidance).find(line => line.includes('required for'))).toBe(`Two ${word} required for ${tariff}`);
         seen.set(word, (seen.get(word) ?? 0) + 1);
       }
     }

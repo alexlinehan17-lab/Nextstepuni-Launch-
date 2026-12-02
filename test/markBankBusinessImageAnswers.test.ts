@@ -56,7 +56,7 @@ describe('reviewed Business image answers', () => {
       if (card.kind !== 'rubric' || card.rubric.system !== 'business') throw new Error(card.id);
       expect(card.rubric.schemePages, card.id).toEqual(original.rubric.schemePages);
       expect(card.rubric.schemeRegions, card.id).toBeUndefined();
-      expect(card.sourceMaterial?.regions, card.id).toBeUndefined();
+      expect(card.sourceMaterial?.regions, card.id).toEqual('sourceRegions' in original ? original.sourceRegions : undefined);
     }
   });
 });

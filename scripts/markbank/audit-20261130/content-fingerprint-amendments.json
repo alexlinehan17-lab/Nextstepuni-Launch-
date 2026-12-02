@@ -1,0 +1,205 @@
+{
+  "reason": "Fingerprints of source-reviewed content repairs. No coverage, identity, preservation, count or exclusion baseline changed.",
+  "verification": "All changed subjects retain their original ID/reference hashes and counts. Source evidence is pinned in this audit directory; authored data changes are constrained to the reviewed cards and fields.",
+  "remeasurement": "Accounting full reconciliation passed 20820 checks, 70 editions, 1442 tasks. Full Agricultural Science paper census could not be reproduced from the mounted partial local corpus (1039 of the baseline 2927 asks); its denominator, coverage and orphan baseline were deliberately not overwritten. No new whole-corpus completeness claim is made.",
+  "subjects": [
+    {
+      "subject": "accounting",
+      "cardsUnchanged": 1442,
+      "refsHashUnchanged": "0c04e43bb9cfd03e",
+      "before": "d70537129a79e4be",
+      "after": "3e765bc15bd99125",
+      "followup": "Five wrong-task answers rebuilt, six 2011 boundaries reviewed and three previously restored footer tokens removed. Six source-priced tasks released from the frozen 130-card fallback; eight reviewed unsplit allocations intentionally retain manual assessment. IDs, task totals and source bindings unchanged. Ten further 2016 Ordinary Q5 tasks have complete source answers and whole-task manual scoring; they are outside the frozen discovery scope. No task totals, identities or source bindings changed. Seven 2012 boundaries completed, including six explicitly priced investment-advice paragraphs. Six unsplit blocks retain manual assessment. No other generated cards changed in this follow-up. Nine 2013 source answers completed; seven investment-advice block prices and the final three-mark OR are preserved. One extra heading-only levy task gains complete source/manual assessment. Exactly nine generated cards changed; counts, IDs, totals and bindings remain. Six 2014 answers restored. Notes now follow the four printed 4/2/2/7 allocations; wrong-task and conflated saved claims are retired. Full loan advice and liquidity/solvency retain published block prices. Exactly six generated cards changed with card identities, totals and bindings intact. Eleven 2015 answers restored, including six further definition/interpretation tasks. Published whole-task awards remain unsplit; source typo notes are retained, and one page footer is removed. Exactly eleven generated cards changed; identities, counts, totals and bindings remain. Six 2016 Higher whole-task explanations completed. Record-keeping advice excludes next-task workings; all definitions and alternatives are retained. The error-type task visibly discloses a conflicting printed example. Authored generation changes exactly that disclosure field; row generation changes exactly the six reviewed answers. Seven 2017 answers restored. Loan advice retains all eight published prices and saved row identities. Six unsplit source answers retain manual task assessment. Exactly seven generated cards changed; counts, totals, IDs and bindings remain. Eleven 2018 answers restored. Complete debenture-holder advice and five published notes retain printed block prices. Four numbered-heading placeholders are retired; existing directors-fee and dividend-cover disclosures remain. Exactly eleven row records changed; identities, counts, totals and bindings remain. Six 2019 answers restored. Dividend cover replaces a wrong-task liquidity paragraph and keeps whole-task manual scoring. Shareholder advice retains seven published block prices and separately shows the unpriced Investment Policy source note. Exactly six row records and one authored guidance field changed; identities, counts, totals and bindings remain. The 2016 errors explanation also expands one PDF fi ligature to ordinary letters, correcting the global glyph check without changing wording or allocation. Nine 2020 answers completed at their exact source boundaries. Seven shareholder blocks retain the printed be/not-be choice and prices; unpriced investment guidance stays visible separately. Exactly nine row records and one authored guidance field changed; identities, counts, totals and bindings remain. Four 2021 whole-task answers completed, including the missing profit-and-loss extract and the second-page cash-flow purposes. Exactly four row records changed; the existing totals, manual assessment, identities and source bindings remain. Nine 2022 main-sitting answers completed using the existing font-family glyph map and visual source review. Eight loan-advice blocks retain printed 7/5/7/6/6/5/2/2 prices; three incomplete or misbound figure claims are retired. Eight whole-task explanations remain manual. Exactly nine row records changed; card identities, totals and bindings remain. Six 2022 deferred answers completed. Five notes retain 4/3/2/5/2 prices and retire four numbered-heading claims; shareholder advice retains 2/7/7/7/7/5/5, unpriced investment guidance and visible source-date disclosures. Exactly six row records and one authored guidance field changed; identities, counts, totals and bindings remain. Nine 2023 main and deferred whole-task explanations completed, preserving the original manual scoring, source-discrepancy disclosure and rotated cash-budget binding. Exactly nine row records changed; identities, counts, totals and bindings remain. Eight 2024 answers completed. The loan assessment retains eight printed block prices; the cash-flow statement restores fourteen exact allocations with its five separately priced headings. Six explanations keep whole-task manual assessment. Exactly eight row records and two allocation-note fields changed; source-name discrepancies are disclosed, while identities, totals and bindings remain. Five 2025 explanations completed with source-font ligatures expanded to ordinary letters. The enlarged paper crop confirms the existing opening-credit-balance question wording. Exactly five row records changed; questions, manual scoring, identities, totals and bindings remain. Ten 2026 answers completed, finishing source review of all 125 original boundary candidates. Seven debenture blocks retain their published prices; the job price restores four missing one-mark components and retires three neighbouring-task claims. Eight explanations keep whole-task manual assessment, with source-example conflicts disclosed. Exactly ten row records and two allocation-note fields changed; questions, identities, totals and bindings remain."
+    },
+    {
+      "subject": "agricultural-science",
+      "cardsUnchanged": 2549,
+      "refsHashUnchanged": "fa2d8993a6e34b69",
+      "before": "e66c6c9f2f9275d1",
+      "after": "181e51a7fef18f6b",
+      "sourceEvidence": "agricultural-science-original-issues.json",
+      "followup": "Exactly six generated cards change: complete report tables and exact question crops; one original health-plan pool with published 0/2/4/6 steps; reciprocal 5+1 breed scoring. All 2,549 IDs, concepts, references, question wording, totals and order retained. Retired wrongly priced/repeated row keys do not acquire a new meaning."
+    },
+    {
+      "subject": "ancient-greek",
+      "cardsUnchanged": 404,
+      "refsHashUnchanged": "d07829765aae8bf1",
+      "before": "20c4392f54a33e25",
+      "after": "9e00542315ed6d54"
+    },
+    {
+      "subject": "biology",
+      "cardsUnchanged": 6597,
+      "refsHashUnchanged": "9c52a9738a3c0ca4",
+      "before": "4d960d74f6563f0f",
+      "after": "31d6edc863583571",
+      "transcriptFollowup": {
+        "before": "78119b868f0014ae",
+        "after": "31d6edc863583571",
+        "evidence": "biology-transcript-preservation.json",
+        "reason": "Only seven reviewed crop transcripts; all6597IDs/order/originalprint/scoring retained,6590fullobjects unchanged"
+      }
+    },
+    {
+      "subject": "business",
+      "cardsUnchanged": 2163,
+      "refsHashUnchanged": "fe3ddea26ba3fb3e",
+      "before": "4baf895f016eba4a",
+      "after": "629925a09bb90e1b",
+      "sourceEvidence": "business-confirmed.json",
+      "change": "Three expected-answer objects corrected against task boundaries, including the missing fifth 2013 True/False answer. Published responses and allocations remain unchanged. The separate renderer rule preserves cumulative totals on 209 existing cards. Three further original source views now open at reviewed question regions; the table and graph render inline with explicit task scope. Original question fields, scoring and published response allocations remain unchanged.",
+      "additionalSourceEvidence": "business-original-source-presentation.json"
+    },
+    {
+      "subject": "chemistry",
+      "cardsUnchanged": 3655,
+      "refsHashUnchanged": "d5b9f16a1e1b4af7",
+      "before": "4568d7443ae4904f",
+      "after": "9d48e1e6de47f3d2",
+      "followup": {
+        "before": "95feecba8da23790",
+        "after": "7cabc9980143d556",
+        "reason": "One original-source alternative-route correction;3655IDs/order/totalmarks/refs unchanged;3654fullobjects unchanged.",
+        "evidence": "chemistry-preservation.json"
+      },
+      "soapFollowup": {
+        "before": "7cabc9980143d556",
+        "after": "50e7cf4ddab9926f",
+        "evidence": "chemistry-soap-preservation.json",
+        "reason": "Only reviewed soap practice; all3655 IDs/order/totals retained,3654fullobjects unchanged"
+      },
+      "readabilityFollowup": {
+        "before": "50e7cf4ddab9926f",
+        "after": "155a50124b1beba6",
+        "evidence": "chemistry-readable-preservation.json",
+        "reason": "Only two source readability repairs; all3655 IDs/order/totals retained,3653fullobjects unchanged; all assessment fields on both repairs unchanged"
+      },
+      "primaryScoringFollowup": {
+        "before": "155a50124b1beba6",
+        "after": "9d48e1e6de47f3d2",
+        "evidence": "chemistry-primary-scoring-preservation.json",
+        "reason": "One original ANY TWO (3+2) award restored, all3655 IDs/order/totals and3654 other full objects unchanged."
+      }
+    },
+    {
+      "subject": "computer-science",
+      "cardsUnchanged": 582,
+      "refsHashUnchanged": "6dcc84c8a1d24027",
+      "before": "023d1dc407016e6e",
+      "after": "300866392fbe9b64",
+      "sourceEvidence": "computer-science-original-issues.json",
+      "change": "Two source-reviewed cards preserve exact program output as preformatted text, separate published band paragraphs, expose original program/preceding-part pages and narrow one solution crop. The source builder still reconciles 620/620 asks into 582 cards. All card/criterion identities and permitted marks remain unchanged."
+    },
+    {
+      "subject": "construction-studies",
+      "cardsUnchanged": 1310,
+      "refsHashUnchanged": "90d2a0c7ad8fc3fb",
+      "before": "c95a458ba7823962",
+      "after": "ad66a9ffcbc3343e",
+      "followup": "Exactly three source-reviewed cards change only prompt visibility and the original question reader route. Generated 2020 task paragraph breaks are restored with identical wording. All other authored and runtime cards, IDs, tariffs, rows and coverage stay unchanged."
+    },
+    {
+      "subject": "dcg",
+      "cardsUnchanged": 1284,
+      "refsHashUnchanged": "0ffa06bee95d8270",
+      "before": "5c9495ca47f289d4",
+      "after": "630d5f2eb39c5ca3"
+    },
+    {
+      "subject": "dcg",
+      "cardsUnchanged": 1284,
+      "refsHashUnchanged": "0ffa06bee95d8270",
+      "before": "630d5f2eb39c5ca3",
+      "after": "549fb4e341473556",
+      "sourceEvidence": "dcg-original-solutions.json",
+      "change": "All 1284 cards retain their typed assessed task beside the existing complete shared figure. Exactly two cards gain original completed solution drawings behind reveal. All prior authored fields are preserved; the original author also replays the earlier 15-mark 2018 correction."
+    },
+    {
+      "subject": "economics",
+      "cardsUnchanged": 2297,
+      "refsHashUnchanged": "503f614d5e735dc3",
+      "before": "ac3c362030d1724a",
+      "after": "8b08438015cfea8b",
+      "sourceEvidence": "economics-original-issues.json",
+      "change": "Three source readers open exact task regions. Restore three semantic blanks, all five word-bank choices and two scenario bullets/three numbered actions. Expose only published 0/2/4 steps for two existing four-mark explanation rows; preserve their IDs and legacy full-row claims. Exactly three generated records change; all card IDs, references and totals remain."
+    },
+    {
+      "subject": "engineering",
+      "cardsUnchanged": 2269,
+      "refsHashUnchanged": "f8c5b0fdc8cb31f7",
+      "before": "23ab34d47c1060f6",
+      "after": "9c380767b104cf9c",
+      "followup": "Exactly six reviewed cards change: complete question/data bindings, source-priced alternative-route grouping and separated photovoltaic headings. Runtime IDs, references, counts and published task totals remain."
+    },
+    {
+      "subject": "french",
+      "cardsUnchanged": 2286,
+      "refsHashUnchanged": "a0bb78da2a557c0e",
+      "before": "b97f0df69723b1e5",
+      "after": "0646e705641395c8",
+      "sourceEvidence": "french-original-issues.json",
+      "change": "Exactly eight records: four complete ten-gap letters with source 0/2/3 scoring, one shared message guide, one identified single gap and two exact writing-task source regions. All identities and totals retained."
+    },
+    {
+      "subject": "geography",
+      "cardsUnchanged": 4641,
+      "refsHashUnchanged": "03183f2139f4cba8",
+      "before": "eac69e24a1fa1b8c",
+      "after": "e129f6af4abdea71",
+      "sourceEvidence": "geography-original-issues.json",
+      "change": "Exactly four authored cards: complete task-specific tables/map/graph and scheme crops, explicit missing-answer verification, one-response synonym guidance and parser-only normalization of the published 6//7 SRP direction. All card/criterion IDs, task totals, source text and saved SRP keys retained."
+    },
+    {
+      "subject": "history",
+      "cardsUnchanged": 4943,
+      "refsHashUnchanged": "1a23027de607a73b",
+      "before": "8802fc867bca0910",
+      "after": "e0ba39675f198b90",
+      "sourceEvidence": "history-original-issues.json",
+      "change": "Exactly four original-source cards change: isolate Picture Y, price any three novelties at two marks each, present two whole-response models as reference guidance and restore their original quality scales. All question identities, complete stems, task totals and reference fingerprints remain."
+    },
+    {
+      "subject": "home-economics",
+      "cardsUnchanged": 1953,
+      "refsHashUnchanged": "06b764f923a27680",
+      "before": "5568efefaf99e3e7",
+      "after": "31192cc2c1a85f17",
+      "followup": "Exactly four reviewed cards change: source answer tables once behind reveal and plain student instructions. Every row identity, price, partial-mark choice, group, task total and original question binding is preserved."
+    },
+    {
+      "subject": "lithuanian",
+      "cardsUnchanged": 775,
+      "refsHashUnchanged": "6a4935cdbbd3952d",
+      "before": "227259acb8a171b5",
+      "after": "0638a61d97648a68",
+      "mainIntegration": {
+        "main": "7f74dd3c55442628c408e616e483d1bfb4e62b11",
+        "mainContentHash": "d49b7296eaa63f68",
+        "reason": "Retain the prior audit assessment repair on lt-2024-hl-a-1-c and the merged own-source context repair on lt-2025-hl-b-3-c. Integration preservation receipt and tests are required."
+      }
+    },
+    {
+      "subject": "physics",
+      "cardsUnchanged": 4059,
+      "refsHashUnchanged": "c8412e48ab29b939",
+      "before": "70f52ffc394db870",
+      "after": "1372bdf8976f9af1",
+      "sourceEvidence": "source-followup.json",
+      "change": "One original six-mark partial-credit alternative restored; existing rows, card fields and all other Physics cards byte-equivalent in authored data.",
+      "originalIssuesFollowup": {
+        "before": "31092350de0ad454",
+        "after": "1372bdf8976f9af1",
+        "evidence": "physics-preservation.json",
+        "reason": "Five source-bound repairs; all 4059 identities/order/totals/tariffs/questions and 4054 other complete objects preserved."
+      }
+    },
+    {
+      "subject": "arabic",
+      "cardsUnchanged": 372,
+      "before": "cb1d0df8299dd238",
+      "after": "bfa00bcdee06175e",
+      "evidence": "arabic-preservation.json",
+      "reason": "Two source-reviewed original examples: restore question and answer vowel marks; own-task question/scheme readers. All372 IDs/order/totals/tariffs and370 other full objects unchanged; existing original underline asset unchanged."
+    }
+  ]
+}

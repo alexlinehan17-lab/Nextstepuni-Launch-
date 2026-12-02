@@ -39,7 +39,6 @@ import { LogOut, Maximize2, Minimize2, X } from 'lucide-react';
 import KobraScope, { Button, Dialog, DialogContent, DialogTitle, DialogDescription } from '../approved-ui-runtime';
 import './mark-bank-session-paper.css';
 import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
-import { emphasisSegments } from './questionEmphasis';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, MotionDiv, MotionSpan, useReducedMotion } from '../Motion';
 import {
@@ -539,6 +538,7 @@ export function suggestGrade(
   picks: Record<string, number[]> = {},
 ): MarkBankGrade {
   if (!isPointCard(card)) return 'shaky';
+  if (card.answerPresentation === 'reference') return 'shaky';
   const total = claimableTotal(card);
   const got = marksClaimed(card, claims, picks);
   if (!showsRowMarks(card)) {
@@ -1037,12 +1037,11 @@ const MarkRowView: React.FC<{
                   border: `1px solid ${on ? CLAIM : MUTED_BORDER}`,
                   background: on ? CLAIM : 'transparent',
                   cursor: disabled ? 'not-allowed' : 'pointer',
-                  opacity: disabled ? 0.45 : 1,
                   font: `500 12.5px/1.4 ${SANS}`, color: on ? ON_CLAIM : INK_2,
                 }}
               >
                 <span style={{
-                  width: 14, height: 14, borderRadius: 4, flex: 'none',
+                  width: 14, height: 14, borderRadius: 4, flex: 'none', opacity: disabled ? 0.55 : 1,
                   background: on ? ON_CLAIM : 'transparent', color: CLAIM,
                   border: on ? 'none' : `1.5px solid ${MUTED_BORDER}`,
                   display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
@@ -1138,7 +1137,6 @@ const MarkRowView: React.FC<{
           border: `1.5px solid ${claimed ? CLAIM : MUTED_BORDER}`,
           background: claimed ? CLAIM : 'var(--mb-paper)',
           cursor: blocked ? 'not-allowed' : 'pointer',
-          opacity: blocked ? 0.5 : 1,
           font: `500 13.5px/1.42 ${SANS}`, color: claimed ? ON_CLAIM : INK_2,
           transition: reduced ? 'none' : 'background 160ms, border-color 160ms',
         }}
@@ -1150,7 +1148,7 @@ const MarkRowView: React.FC<{
             // A circle is a RADIO — one of many. Every marking point here is
             // claimed independently, so the control is a checkbox: rounded
             // square, not round.
-            width: 18, height: 18, borderRadius: 5,
+            width: 18, height: 18, borderRadius: 5, opacity: blocked ? 0.55 : 1,
             background: claimed ? ON_CLAIM : 'transparent', color: CLAIM,
             border: claimed ? 'none' : `1.5px solid ${MUTED_BORDER}`,
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flex: 'none',
@@ -2129,78 +2127,9 @@ const LabelKeyPanel: React.FC<{ keys: LabelKey[] }> = ({ keys }) => {
 };
 
 
-/**
- * Which emphasis the command clause carries.
- *
- * 'rule' is a weighted underline in the brand orange, sitting clear of the
- * descenders. 'marker' is a highlighter sweep that fills only the lower part of
- * the line.
- *
- * The rule is the default, and the deciding factor was the wrap. A fill has an
- * area, and the moment a clause runs onto a second line those two areas stack
- * into a block — the slab this whole file is written to avoid — so the marker
- * only ever looks right on clauses that happen to fit one line, and no clause
- * splitter can promise that at every viewport width. A rule has no area: two
- * lines of it read as two underlines, which is what an underline is supposed to
- * look like. It degrades instead of breaking.
- *
- * Orange, not yellow. The accent means "this is the instruction, this is what
- * you are being asked to do", which is exactly the job here — and it can never
- * be misread as "correct", because it is printed on the question, before the
- * student has seen a marking scheme or claimed a single mark.
- */
-export type Emphasis = 'marker' | 'rule';
-export const EMPHASIS: Emphasis = 'rule';
-
-/** Warm yellow. Behind black serif it keeps contrast where orange muddies it. */
-const MARKER = 'rgba(247, 201, 72, 0.55)';
-
-const MARKER_STYLE: React.CSSProperties = {
-  // An inset shadow rather than a gradient: 0.4em of ink laid along the bottom
-  // of the line box, so the sweep sits under the x-height instead of boxing the
-  // whole line. A gradient would do the same job, but this file is guarded
-  // against gradients — a rule worth keeping, since the one place a gradient is
-  // defensible is not worth the exception that lets the next one in.
-  boxShadow: `inset 0 -0.4em 0 ${MARKER}`,
-  // The 0.1em bleed past each end is what stops it reading as a rectangle, and
-  // `clone` gives a wrapped clause a sweep per line rather than one long band.
-  padding: '0 0.1em',
-  boxDecorationBreak: 'clone',
-  WebkitBoxDecorationBreak: 'clone',
-};
-
-const RULE_STYLE: React.CSSProperties = {
-  // text-decoration, not a background gradient. A gradient on an inline box is
-  // painted ONCE across all of its line fragments, so the earlier gradient rule
-  // underlined a wrapped clause's first line and left the second bare. The
-  // decoration is drawn per line by the text engine, at a position the font
-  // itself declares — which is also why it stays right at any size.
-  textDecorationLine: 'underline',
-  textDecorationColor: ACCENT,
-  // Heavy enough to read as drawn rather than as a hyperlink, light enough that
-  // it never competes with the 20px serif above it.
-  textDecorationThickness: '2.5px',
-  // Below the descenders, and NOT skipping ink around them: a rule with notches
-  // cut out of it for every g and y reads as an artefact. 0.28em is measured,
-  // not guessed — at 0.18em the rule grazed the tails of Source Serif's g, p and
-  // y, and by 0.32em it had come loose from the words it belongs to.
-  textUnderlineOffset: '0.28em',
-  textDecorationSkipInk: 'none',
-};
-
-/**
- * The command clause, emphasised. Everything around it — the method and the
- * scope — stays plain, which is what keeps the mark sleek on a question that
- * runs to two or three lines.
- */
-const Clause: React.FC<{ text: string }> = ({ text }) => (
-  <>
-    {/* One mark, or one per alternative of an either/or choice (questionEmphasis). */}
-    {emphasisSegments(text).map((segment, i) => (segment.marked
-      ? <span key={i} style={EMPHASIS === 'rule' ? RULE_STYLE : MARKER_STYLE}>{segment.text}</span>
-      : <React.Fragment key={i}>{segment.text}</React.Fragment>))}
-  </>
-);
+/** Preserve the examination's wording without adding an underline that could
+ * be mistaken for a source instruction (for example “the underlined term”). */
+const Clause: React.FC<{ text: string }> = ({ text }) => <>{text}</>;
 
 const PartLabel: React.FC<{ children: React.ReactNode; nested?: boolean }> = ({ children, nested = false }) => (
   <span style={{
@@ -2751,6 +2680,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id, assessmentCard.questionRef) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
+  const referenceAnswer = wholeResponseAssessment && isPointCard(assessmentCard)
+    && assessmentCard.answerPresentation === 'reference';
   const assessmentRows = assessmentCard && isPointCard(assessmentCard)
     ? assessmentCard.rows.filter(row => !isNoticeRow(row, assessmentCard.rows)) : [];
   const hasMarkChoices = assessmentRows.some(row => Boolean(row.permittedMarks));
@@ -2995,7 +2926,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card || mediaBlocked) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: referenceAnswer ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -3059,7 +2990,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     else setPosition(position + 1);
   }, [
     card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
-    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, mediaBlocked,
+    rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
   useEffect(() => {
@@ -3093,15 +3024,17 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const levelLabel = `${MARK_BANK_LEVEL_LABELS[assessmentCard.level].toUpperCase()} LEVEL`;
   const figure = 'figure' in assessmentCard ? assessmentCard.figure : undefined;
   const questionFigure = 'questionFigure' in assessmentCard ? assessmentCard.questionFigure : undefined;
-  const printedQuestionReplacesText = Boolean(questionFigure && questionFigure.includesPrompt !== false);
   const sourceMaterial = assessmentCard.sourceMaterial;
+  const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
+    || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
+  const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
+  const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false) && sourceMaterial?.kind === 'source-question'
+    && !isSchemeSource(sourceMaterial) && (assessmentCard.subjectId === 'maths' || sourceMaterial.displayInline) ? sourceMaterial : undefined;
+  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
   const sourceMaterials = [
     ...(sourceMaterial ? [sourceMaterial] : []),
     ...(assessmentCard.additionalSourceMaterials ?? []),
   ];
-  const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
-    || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
-  const questionSources = sourceMaterials.filter(source => !isSchemeSource(source));
   const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
     return sourceFileid ? (
@@ -3112,14 +3045,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         questionRef={assessmentCard.questionRef}
         year={assessmentCard.year}
         paperFileid={sourceFileid}
+        embedded={source.displayInline}
       />
     ) : null;
   };
-  const sourceReaders = questionSources.map(renderSourceReader);
+  const sourceReaders = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source)).map(renderSourceReader);
   const answerSourceReaders = sourceMaterials.filter(isSchemeSource).map(renderSourceReader);
-  // The printed listening task is safe to open before answering. A language
-  // transcript is a different source kind and must not be exposed here.
-  const listeningQuestionReaders = sourceReaders.filter((_, index) => questionSources[index].kind === 'source-question');
+  // Open the card's original listening question, never a pre-answer transcript.
+  const listeningQuestionReaders = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source) && source.kind === 'source-question').map(renderSourceReader);
   const audioMaterial = assessmentCard.audioMaterial;
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
@@ -3392,6 +3325,16 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </p>
             )}
 
+            {(assessmentCard.practiceFocus || (printedSource && assessmentCard.subjectId === 'maths')) && <p style={{ margin: '12px 0', color: INK, fontWeight: 600 }}>
+              Practise: {assessmentCard.practiceFocus || `${assessmentCard.questionRef} only. The printed page may include other parts for context.`}
+            </p>}
+
+            {printedSource && printedPaperFileid && <SourceMaterialReader
+              key={assessmentCard.id} source={printedSource} subjectId={assessmentCard.subjectId}
+              questionRef={assessmentCard.questionRef} year={assessmentCard.year}
+              paperFileid={printedPaperFileid} embedded
+            />}
+
             {questionFigure && (
               /* The SEC's own print of the question — setup, notation and
                  diagram exactly as the paper sets them. It replaces the text
@@ -3401,7 +3344,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 {/* Opens full screen to zoom: a wide crop sets 7.5-10 px text on a phone. */}
                 <FigureZoom
                   src={figureUrl(questionFigure.src)} alt={questionFigure.alt}
-                  imgStyle={{ maxWidth: '100%', maxHeight: 720, objectFit: 'contain', display: 'block' }}
+                  imgStyle={{ maxWidth: '100%', height: 'auto', objectFit: 'contain', display: 'block' }}
                   kicker={printedQuestionReplacesText ? 'Printed question' : 'Figure'}
                   caption={questionFigure.attribution}
                   captionStyle={{ marginTop: 6, font: `400 10.5px/1.4 ${SANS}`, color: LABEL }}
@@ -3436,11 +3379,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
             </> : <QuestionText text={assessmentCard.questionText} />)}
 
-            {assessmentCard.practiceFocus && <p style={{ marginTop: 12, color: INK, fontWeight: 700 }}>
-              Practise: {assessmentCard.practiceFocus}
-            </p>}
+            {!printedQuestionReplacesText && assessmentCard.printedOutput && (
+              <pre className="t-readout" aria-label="Printed program output" style={{
+                margin: 'var(--space-4) 0 0', maxWidth: '100%', overflowX: 'auto',
+                color: INK, whiteSpace: 'pre',
+              }}>{assessmentCard.printedOutput}</pre>
+            )}
 
-            {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
+            {figure && !figure.solution && (
               /* The crop sits directly on the sheet — no third box competing
                  with the card's own border. A full-bleed hairline rule marks
                  where our typesetting ends and the SEC's print begins.
@@ -3603,6 +3549,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
                   {answerSourceReaders}
 
+                  {figure?.solution && !mathematicsCard && <figure style={{ margin: '16px 0' }}>
+                    <FigureZoom src={figureUrl(figure.src)} alt={figure.alt}
+                      imgWrapStyle={{ textAlign: 'center' }}
+                      imgStyle={{ maxWidth: '100%', height: 'auto', display: 'inline-block' }}
+                      kicker="Marking scheme" caption={figure.attribution}
+                      captionStyle={{ marginTop: 8, font: `400 10.5px/1.4 ${SANS}`, color: LABEL }} />
+                  </figure>}
+
                   {isNoSchemeCard(assessmentCard) ? (
                     /* No scheme was published for this paper (PLAN R4): the
                        card says so and offers nothing to claim. Its one row
@@ -3642,7 +3596,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         </p>
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
                           {wholeResponseAssessment
-                            ? 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
+                            ? referenceAnswer
+                              ? 'Use the published guidance to review your complete response.'
+                              : 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
                             : hasMarkChoices
                               ? `${marksOnly
                                 ? 'Compare your answer with the published guidance, then choose the marks for each part.'
@@ -3654,7 +3610,16 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         </p>
                       </div>
 
-                      {routeDisplayOrder(assessmentCard.rows).map(i => {
+                      {referenceAnswer ? (
+                        <section aria-label="Published answer guidance">
+                          {assessmentCard.rows.map(row => (
+                            <p key={row.id} dir="auto" style={{ margin: '0 0 14px', font: `400 13.5px/1.5 ${SANS}`, color: INK_2, whiteSpace: 'pre-line', overflowWrap: 'anywhere' }}>
+                              {row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
+                              {row.verbatim}{row.accepts?.length ? ` or ${row.accepts.join(' or ')}` : ''}
+                            </p>
+                          ))}
+                        </section>
+                      ) : routeDisplayOrder(assessmentCard.rows).map(i => {
                         const row = assessmentCard.rows[i];
                         const id = rowId(row, i);
                         const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);
@@ -3736,7 +3701,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
                       {/* Said only of a split that falls: "4 + 4" pays every answer
                           the same, and "higher than the rest" would be false of it. */}
-                      {!confidenceReview && !unpricedSection
+                      {!confidenceReview && !unpricedSection && !referenceAnswer
                         && assessmentCard.tariffModel.kind === 'orderedSplit' && descendingSplit(assessmentCard.tariffModel.notation) && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
                           The examiner marks the first correct answers higher than the rest
@@ -3763,7 +3728,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         </section>
                       ) : assessmentCard.tariffModel.kind === 'questionTotal' && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
-                          {confidenceReview ? <>
+                          {referenceAnswer ? <>
+                            This question carries {assessmentCard.totalMarks} marks on the paper. Compare your complete answer with the published guidance,
+                            then choose how securely you answered.
+                          </> : confidenceReview ? <>
                             Review your complete answer against the source guidance and required parts above,
                             then choose how securely you answered.
                           </> : <>
@@ -3949,6 +3917,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   <p id="mark-bank-grade-guidance" style={{ margin: '0 0 9px', font: `400 12px/1.45 ${SANS}`, color: INK_2 }}>
                     {isNoSchemeCard(assessmentCard) || unpricedSection
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
+                      : referenceAnswer
+                      ? <>Compare your complete response with the published guidance, then choose how securely you answered. Marks are not calculated for this task.</>
                       : mathematicsCard
                       ? !schemeInteracted
                         ? <>No credit selected yet. Use the SEC {mathematicsCard.mathematicsScale.methods ? 'step marks' : 'scale'} above for a mark-based suggestion, or choose your own grade now.</>
@@ -3978,7 +3948,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       360px hit area and makes the rail read as a toolbar. */}
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 168px))', gap: 8 }}>
                     {(['missed', 'shaky', 'got'] as MarkBankGrade[]).map(g => {
-                      const isSuggested = schemeInteracted && !placementPending && !unpricedSection && g === suggested;
+                      const isSuggested = schemeInteracted && !placementPending && !unpricedSection && !referenceAnswer && g === suggested;
                       return (
                         <button
                           key={g}

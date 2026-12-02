@@ -3,7 +3,7 @@
   "level": "higher",
   "fileid": "LC032ALP000IV.pdf",
   "englishReview": "2016-higher.json",
-  "englishReviewSha256": "9e57934d06bd7908c28ddb07098a4acf3ef880830c4fcfd5a41a64fc3429ddf4",
+  "englishReviewSha256": "d6b69982f5ddd35b8dfc00f07e9355c7090ab22f8804dc88e9fa3df5b355af60",
   "reviewedAt": "2026-10-07",
   "reviewedBy": "Codex visual PDF audit",
   "paperSha256": "a0e9c35194e5046c9f7911ed6ea2e1702e3144e1c8d3f1fd784b1c831b8bd2b2",
@@ -1211,5 +1211,6 @@
     }
   ],
   "uniqueAdditionalTasks": [],
-  "decision": "The visually reviewed Irish paper and marking scheme contain the same selectable tasks as the reviewed English edition. Differences and source issues are recorded per question. No additional logical task was found."
+  "decision": "The visually reviewed Irish paper and marking scheme contain the same selectable tasks as the reviewed English edition. Differences and source issues are recorded per question. No additional logical task was found.",
+  "englishReviewAmendment20261130": "Only the English 6(e) allocation-evidence note changed to disclose a contradictory printed example. All task boundaries, prompts, marks, source bindings and translated-source hashes remain unchanged; existing correspondence remains applicable."
 }

@@ -9155,8 +9155,8 @@
   "subjectId": "economics",
   "section": "B",
   "questionRef": "2011 OL Section B Q2(b)(i)–(iii)",
-  "questionText": "In relation to each of the above statements, answer the three following questions: (i) state whether the demand curve or supply curve will shift; (ii) state whether the curve you mention will shift to the right or the left; (iii) explain why the curve has shifted in the direction you have stated.",
-  "stem": "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following: • an unexpected heavy rainfall occurs during the Oxegen Music Festival; • breakdown of the main supply truck delivering umbrellas to the festival site.",
+  "questionText": "In relation to each of the above statements, answer the three following questions:\n\n(i) state whether the demand curve or supply curve will shift;\n\n(ii) state whether the curve you mention will shift to the right or the left;\n\n(iii) explain why the curve has shifted in the direction you have stated.",
+  "stem": "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following:\n\n• an unexpected heavy rainfall occurs during the Oxegen Music Festival;\n\n• breakdown of the main supply truck delivering umbrellas to the festival site.",
   "figureKey": "",
   "labelKey": [],
   "tariffModel": {
@@ -9186,11 +9186,16 @@
    },
    {
     "id": "r-rain-why",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right",
     "marks": 4,
     "openList": true,
-    "contextNote": "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way."
+    "contextNote": "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
    },
    {
     "id": "r-truck-curve",
@@ -9210,11 +9215,16 @@
    },
    {
     "id": "r-truck-why",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.",
     "marks": 4,
     "openList": true,
-    "contextNote": "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way."
+    "contextNote": "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
    }
   ],
   "notes": ""
@@ -52506,7 +52516,7 @@
   "subjectId": "economics",
   "section": "A",
   "questionRef": "2018 OL Section A Q9",
-  "questionText": "Use three of the five terms below to complete the explanation for economic goods. Utility Price Quantity Scarce resources Opportunity Cost Economic goods require the use of to produce them and so their use has an . Such goods command a in the marketplace.",
+  "questionText": "Use three of the five terms below to complete the explanation for economic goods.\n\nUtility · Price · Quantity · Scarce resources · Opportunity Cost\n\nEconomic goods require the use of __________ to produce them and so their use has an __________. Such goods command a __________ in the marketplace.",
   "stem": "",
   "figureKey": "",
   "labelKey": [],

@@ -24,10 +24,12 @@ import { createPortal } from 'react-dom';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import type { CardSourceMaterial } from '../../types/markBank';
 import CropView from '../PaperTrail/CropView';
+import { extractQuestionText } from '../PaperTrail/questionText';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
 import { archiveSubjectId } from '../PaperTrail/atlasModel';
+import { Button } from '../ui/Button';
 
 interface SourceMaterialReaderProps {
   source: CardSourceMaterial;
@@ -39,6 +41,8 @@ interface SourceMaterialReaderProps {
   documentKind?: 'paper' | 'scheme';
   /** The trigger sits between paragraphs rather than at a card's foot. */
   inline?: boolean;
+  /** Show every required printed page on the card, with the reader for enlargement. */
+  embedded?: boolean;
   /** The label already names the document ("OFFICIAL MARKING SCHEME"), so the
    *  reader's heading does not repeat the material name after it. */
   labelNamesMaterial?: boolean;
@@ -103,12 +107,28 @@ const CloseIcon = () => (
  *  wrap in full and stay visible on phones (index.css .mb-source-notes-full). */
 const SOURCE_NOTES_FULL = new Set(['maths', 'physics', 'home-economics', 'japanese', 'russian', 'lcvp']);
 
+/** Restore only emphasis explicitly checked against this original source. */
+function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNode {
+  const spans = phrases.map(phrase => ({ phrase, start: text.indexOf(phrase) }))
+    .filter(({ phrase, start }) => phrase.length > 0 && start >= 0 && text.indexOf(phrase, start + 1) < 0)
+    .sort((a, b) => a.start - b.start);
+  const parts: React.ReactNode[] = [];
+  let end = 0;
+  for (const { phrase, start } of spans) {
+    if (start < end) continue;
+    parts.push(text.slice(end, start), <u key={start}>{phrase}</u>);
+    end = start + phrase.length;
+  }
+  parts.push(text.slice(end));
+  return parts;
+}
+
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
-  source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, labelNamesMaterial = false,
+  source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
   const isIllustration = source.kind === 'source-illustration';
   const isMathematicsPage = subjectId === 'maths' && (source.kind === 'source-question' || source.kind === 'source-scheme');
-  const isImage = IMAGE_FILE.test(paperFileid);
+  const isImage = IMAGE_FILE.test(source.sourceFileid ?? paperFileid);
   const isScheme = documentKind === 'scheme' || source.documentKind === 'scheme' || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
   const isAccounting = subjectId === 'accounting';
   const maxZoom = isAccounting ? 3 : 2;
@@ -131,6 +151,8 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   const [open, setOpen] = useState(false);
   const [pdf, setPdf] = useState<PDFDocumentProxy | null>(null);
   const [failed, setFailed] = useState(false);
+  const [loadAttempt, setLoadAttempt] = useState(0);
+  const [pageTexts, setPageTexts] = useState<string[]>([]);
   const [pageIndex, setPageIndex] = useState(0);
   const [zoom, setZoom] = useState(1);
   const [measuring, setMeasuring] = useState(false);
@@ -170,6 +192,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   }, []);
 
   const show = useCallback(() => {
+    if (failed) setLoadAttempt(value => value + 1);
     setFailed(false);
     requestedPage.current = null;
     setPageIndex(0);
@@ -177,10 +200,11 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setMeasuring(false);
     setMeasurement(null);
     setOpen(true);
-  }, []);
+  }, [failed]);
 
+  const needsPdf = open || embedded;
   useEffect(() => {
-    if (!open || isImage || isSupplementary || isLinked) return;
+    if (!needsPdf || isImage || isSupplementary || isLinked) return;
     let cancelled = false;
     setFailed(false);
     setPdf(null);
@@ -188,7 +212,18 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
       .then(document => { if (!cancelled) setPdf(document); })
       .catch(() => { if (!cancelled) setFailed(true); });
     return () => { cancelled = true; };
-  }, [open, url, isImage, isSupplementary, isLinked]);
+  }, [needsPdf, url, isImage, isSupplementary, isLinked, loadAttempt]);
+
+  useEffect(() => {
+    setPageTexts([]);
+    if (!pdf || !embedded) return;
+    let cancelled = false;
+    Promise.all(regions.map(async (region, index) =>
+      source.transcripts?.[source.pages[index]]
+        ?? (await extractQuestionText(pdf, region, { fullyContained: true })).text,
+    )).then(texts => { if (!cancelled) setPageTexts(texts); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [pdf, embedded, regions, source.pages, source.transcripts]);
 
   useEffect(() => {
     if (!open) return;
@@ -535,13 +570,36 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
 
   return (
     <>
+      {embedded && !isSupplementary && !isLinked && (
+        <section className="mb-printed-source" aria-label={`${source.title} — original print`}>
+          {source.pages.map((page, index) => (
+            <div key={page} className="mb-printed-source-page">
+              {source.pages.length > 1 && <p>PDF page {page} · {index + 1} of {source.pages.length}</p>}
+              {failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
+                : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
+                : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
+                    ariaLabel={pageAriaLabel} responsive maxWidth={1200}
+                    failText="This page could not be rendered. Use Enlarge printed pages to retry." />
+                : <p role="status">Loading printed page…</p>}
+              {pageTexts[index] && <details className="mb-printed-source-transcript" open={source.transcriptInitiallyOpen}>
+                <summary>Read this printed content as text</summary>
+                <p style={{ whiteSpace: 'pre-wrap' }}>{reviewedTranscript(pageTexts[index], source.transcriptUnderlines?.[page])}</p>
+              </details>}
+            </div>
+          ))}
+          <p className="mb-printed-source-attribution">{source.attribution}</p>
+        </section>
+      )}
       {source.recordingUnpublished && (
         <p data-testid="mb-recording-unpublished"
           style={{ margin: '12px 0 0', font: "400 14px/1.5 'DM Sans', system-ui, sans-serif", color: 'var(--mb-muted)' }}>
           {RECORDING_UNPUBLISHED}
         </p>
       )}
-      <button type="button" ref={triggerRef}
+      {embedded ? <Button ref={triggerRef} className="mb-printed-source-enlarge"
+        aria-expanded={open} onClick={show}>
+        <PageStackIcon /> Enlarge printed pages
+      </Button> : <button type="button" ref={triggerRef}
         className={`mb-source-material-trigger${inline ? ' mb-source-material-trigger-inline' : ''}`}
         onClick={show}>
         <span className="mb-source-material-icon"><PageStackIcon /></span>
@@ -556,7 +614,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
         <span className="mb-source-material-open" aria-hidden="true">
           <ArrowIcon direction="right" />
         </span>
-      </button>
+      </button>}
       {modal}
     </>
   );

@@ -53,5 +53,17 @@
     "year": 2023,
     "level": "higher",
     "attribution": "SEC Leaving Certificate Computer Science 2023 Higher Level — © State Examinations Commission"
+  },
+  "computer-science-2023-OL-scheme-q16a-ii-audit": {
+    "src": "/exam-figures/computer-science/markbank/computer-science-2023-OL-scheme-q16a-ii-audit.png",
+    "md5": "64b9545d73545d0adb505f2478aab410",
+    "alt": "Lines 1 to 5 of the possible solution: print(\"********************\") above and below print(\"Times Table program\"). Both asterisk lines are labelled (ii); the title line is labelled (i).",
+    "solution": true,
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2023 OL Q16(a)(ii)",
+    "year": 2023,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Computer Science 2023 Ordinary Level — © State Examinations Commission"
   }
 }

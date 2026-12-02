@@ -121,7 +121,7 @@ describe('Russian 2019 Higher approved individual questions and source marks',()
     signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText(/Two marks per complete requested detail are inferred/)).toBeVisible());
-    fireEvent.click(screen.getByRole('button',{name:'Answer 1'}));
+    expect(screen.queryByRole('button', { name: 'Answer 1' })).toBeNull();
     fireEvent.click(screen.getByRole('button',{name:/Train station.*2m/}));
     fireEvent.click(screen.getByRole('button',{name:'Got it'}));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({cardId:card.id,grade:'got',marksClaimed:2,marksAvailable:2}));

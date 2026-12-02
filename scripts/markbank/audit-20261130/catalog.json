@@ -1,0 +1,1681 @@
+[
+  {
+    "id": "S1",
+    "title": "Source links, recordings and video",
+    "selectors": [
+      "s1"
+    ],
+    "default_status": "resource_check",
+    "fix": [
+      "Verify each attached file and recording through its actual resolved route. Retain current routing fixes; do not repeat a historical folder change blindly.",
+      "Keep required resources available on the card. If a recording cannot play, prevent that attempt being recorded as wrong."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 49909,
+    "statuses": {
+      "resource_check": 49906,
+      "review_example": 3
+    },
+    "subjects": {
+      "accounting": 1442,
+      "agricultural-science": 2549,
+      "ancient-greek": 143,
+      "applied-maths": 1581,
+      "arabic": 40,
+      "art": 709,
+      "biology": 6,
+      "bulgarian": 147,
+      "business": 2163,
+      "chemistry": 10,
+      "classical-studies": 249,
+      "construction-studies": 1310,
+      "croatian": 125,
+      "czech": 121,
+      "danish": 110,
+      "dcg": 151,
+      "dutch": 185,
+      "economics": 2297,
+      "english": 983,
+      "estonian": 143,
+      "finnish": 142,
+      "french": 2286,
+      "geography": 2874,
+      "german": 1776,
+      "history": 2563,
+      "home-economics": 1541,
+      "hungarian": 185,
+      "irish": 4134,
+      "italian": 1828,
+      "japanese": 1903,
+      "latin": 105,
+      "latvian": 133,
+      "lcvp": 563,
+      "lithuanian": 740,
+      "maltese": 65,
+      "mandarin-chinese": 201,
+      "maths": 5188,
+      "modern-greek": 110,
+      "music": 1708,
+      "physical-education": 886,
+      "physics": 51,
+      "polish": 805,
+      "politics-and-society": 623,
+      "portuguese": 723,
+      "romanian": 154,
+      "russian": 1485,
+      "slovakian": 174,
+      "slovenian": 50,
+      "spanish": 2268,
+      "swedish": 159,
+      "ukrainian": 22
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S1.json.gz"
+  },
+  {
+    "id": "S2",
+    "title": "Source pages open at the right question",
+    "selectors": [
+      "s2"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Resolve every required source by year, sitting, level, paper, section, question/subpart and sourceFileid. Preserve shared context, previous parts, complete documents, tables, choice figures, music pages and vocabulary.",
+      "Open at the start of required context, not necessarily the isolated task sentence. Use a working in-card source reader and keep optional original-paper access.",
+      "Crop only after verifying all dependencies fit. Multiple regions or full source pages are valid when the question spans pages or requires a shared passage.",
+      "Preserve complete content in every repeated preview and both device layouts."
+    ],
+    "acceptance_checks": [
+      "Source-to-render coverage with exact page/region provenance.",
+      "Actual question plus required sources usable at phone/laptop sizes; no inert source labels.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "Cutting every item to its own task sentence can remove the stem, diagram, prior part, choice set or continuation.",
+      "First40-character matching can hit repeated wording or another text/section; it cannot authorize unattended crops.",
+      "no-anchor is a locator limitation, not a student-facing defect. Missing sourceMaterial is not selected at all.",
+      "Inspect every source item, not only mats[0]; record its index, resolved file, all pages, regions and role.",
+      "Anchor lookup must use the material's actual source file. Separate sourceFileid documents and sectioned papers cannot safely use the card's question number alone.",
+      "Existing regions are not a completeness pass. Check every required page has a region or deliberate full-page fallback; Music2014 Q4 had p6 regions that did not include necessary p7 notation.",
+      "Separate unboxed candidates from confirmed problems. Whole passage/score pages and page1 containing a real task are valid cases.",
+      "This refreshed selector now inspects EVERY qualifying source material and its actual sourceFileid. The legacy first-item limitation has been repaired; region correctness still requires the source."
+    ],
+    "cards": 46828,
+    "statuses": {
+      "candidate": 46828
+    },
+    "subjects": {
+      "accounting": 1442,
+      "agricultural-science": 2549,
+      "ancient-greek": 143,
+      "applied-maths": 103,
+      "arabic": 40,
+      "art": 709,
+      "biology": 6,
+      "bulgarian": 147,
+      "business": 2163,
+      "chemistry": 10,
+      "classical-studies": 249,
+      "construction-studies": 1310,
+      "croatian": 125,
+      "czech": 121,
+      "danish": 110,
+      "dcg": 151,
+      "dutch": 185,
+      "economics": 2297,
+      "english": 982,
+      "estonian": 143,
+      "finnish": 142,
+      "french": 2286,
+      "geography": 2874,
+      "german": 1776,
+      "history": 2563,
+      "home-economics": 1541,
+      "hungarian": 185,
+      "irish": 4134,
+      "italian": 1828,
+      "japanese": 1876,
+      "latin": 101,
+      "latvian": 133,
+      "lcvp": 563,
+      "lithuanian": 740,
+      "maltese": 65,
+      "mandarin-chinese": 201,
+      "maths": 5188,
+      "modern-greek": 110,
+      "music": 137,
+      "physical-education": 886,
+      "physics": 51,
+      "polish": 805,
+      "politics-and-society": 623,
+      "portuguese": 723,
+      "romanian": 154,
+      "russian": 1485,
+      "slovakian": 174,
+      "slovenian": 50,
+      "spanish": 2268,
+      "swedish": 159,
+      "ukrainian": 22
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S2.json.gz"
+  },
+  {
+    "id": "S3",
+    "title": "Printed questions are readable",
+    "selectors": [
+      "s3"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Maths stays exact visual-first on both devices. Include complete shared stem, figures, labels, givens and assessed ask. Do not reveal unverified typed fallbacks.",
+      "Preserve the complete Maths2012 circle before. The broken after dropped original centre/radius information and the diagram; that does not establish a fault in the actual before.",
+      "Provide readable source display and meaningful enlargement. Exact source-derived splits must preserve order, symbols, diagram labels and continuity.",
+      "Construction/DCG phone words plus drawings are conditional on exact complete wording. Include earlier tasks needed by 'requirements you specified' or similar. Preserve complete print-first laptop layouts.",
+      "Keep whole-task/component identities aligned with the official mark scheme; do not use a component mark for an entire assembly."
+    ],
+    "acceptance_checks": [
+      "All original content retained; official source identity verified.",
+      "Default/enlarged phone and laptop views readable, complete and correctly ordered.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "An Enlarge button or estimated11px size does not prove a usable complete question.",
+      "Do not reconstruct math from prose fallbacks, split across a diagram/equation or omit context to reduce height.",
+      "Do not change laptop structure merely to clear a mobile readability flag.",
+      "Selection is a presentation-mode inventory, not proof every selected card is wrong.",
+      "Make shared printed_replaces match S3's includesPrompt condition.",
+      "Rename has_lifted_words: it only means questionText length exceeds15, not that words were verified.",
+      "Measure actual render width and supported formats. Unknown/non-PNG dimensions are unknown, not passes; preserve checked/assumed scale flags.",
+      "Add crop-content completeness checks. A questionFigure can exist while necessary context or options are omitted.",
+      "Parent's separate Maths-no-printed-prompt selector reports734 on cd09d2ef; this is parent-supplied, not independently enumerated by this review."
+    ],
+    "cards": 8450,
+    "statuses": {
+      "candidate": 8442,
+      "review_example": 8
+    },
+    "subjects": {
+      "agricultural-science": 4,
+      "applied-maths": 1,
+      "arabic": 1,
+      "art": 1,
+      "biology": 141,
+      "chemistry": 2,
+      "computer-science": 1,
+      "construction-studies": 1310,
+      "dcg": 1284,
+      "economics": 74,
+      "home-economics": 86,
+      "japanese": 97,
+      "maths": 4365,
+      "music": 847,
+      "physics": 236
+    },
+    "retained_nonfix_hits": 664,
+    "download": "handoff/cards/S3.json.gz"
+  },
+  {
+    "id": "S4",
+    "title": "Required context stays with the question",
+    "selectors": [
+      "s4"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Build an explicit source dependency set: givens, prior part, full passage, figures and labels, tables and units, code, all options, vocabulary, audio/video and continuation pages.",
+      "Restore exact official dependencies before answering. Use a working in-card reader rather than an external-paper requirement or a decorative label.",
+      "Validate source identity and completeness, not just resource presence; unrelated images, audio and solution crops do not satisfy the question.",
+      "Retain program state across subparts. CS2023(ii) needs the earlier heading change; CS2020(ii) needs full code, both differences and the prior output-table requirement.",
+      "Preserve exact underlining and notation when the ask depends on them; do not substitute prose for a graph, score, code block or diagram."
+    ],
+    "acceptance_checks": [
+      "Per-card dependency checklist with source pages/regions.",
+      "Every repeated presentation and device preserves all required sources.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "English-only pointers miss most language tasks and implicit givens such as 'Find the value of h'.",
+      "A real card may already be complete while the redesign regresses it; distinguish these statuses.",
+      "Prescribed studied novels/texts differ from supplied exam extracts; do not diagnose missing novels as missing printed source passages.",
+      "Do not invent givens, answer earlier parts for the student, or reveal solution crops as context.",
+      "Fix includesPrompt=false skip and review printed crops too.",
+      "Exclude solution-only figures from question context; parent reports implementing this.",
+      "Do not let audio/video satisfy any arbitrary printed dependency. Match resource type and identity.",
+      "Forward pointer plus40characters is only a heuristic, not proof the missing object is in the text.",
+      "Include implicit and multilingual dependencies: your graph, prior results, requirements you specified, code updates, undefined named people/variables and non-English text references.",
+      "Audit rendered source removal/inert readers and regions, not only data fields."
+    ],
+    "cards": 2933,
+    "statuses": {
+      "candidate": 2876,
+      "confirmed_source_defect": 6,
+      "proposal_regression": 35,
+      "review_example": 16
+    },
+    "subjects": {
+      "accounting": 9,
+      "agricultural-science": 121,
+      "ancient-greek": 74,
+      "applied-maths": 4,
+      "arabic": 1,
+      "art": 2,
+      "biology": 27,
+      "bulgarian": 1,
+      "business": 75,
+      "chemistry": 21,
+      "classical-studies": 8,
+      "computer-science": 2,
+      "construction-studies": 1,
+      "croatian": 1,
+      "danish": 3,
+      "dcg": 2,
+      "dutch": 3,
+      "economics": 126,
+      "engineering": 1,
+      "english": 62,
+      "estonian": 1,
+      "french": 2,
+      "geography": 1915,
+      "german": 75,
+      "history": 17,
+      "home-economics": 16,
+      "italian": 1,
+      "japanese": 1,
+      "latin": 6,
+      "lcvp": 3,
+      "maltese": 1,
+      "mandarin-chinese": 7,
+      "maths": 195,
+      "music": 20,
+      "physical-education": 75,
+      "physics": 10,
+      "polish": 1,
+      "politics-and-society": 14,
+      "portuguese": 2,
+      "religious-education": 2,
+      "russian": 20,
+      "slovakian": 1,
+      "spanish": 1,
+      "swedish": 1,
+      "technology": 2
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S4.json.gz"
+  },
+  {
+    "id": "S5",
+    "title": "Parts, choices and instructions keep their shape",
+    "selectors": [
+      "s5"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Preserve every original word, part label, qualifier, command and choice. Reflow only source-confirmed formatting.",
+      "Show correct part hierarchy, full options, instructions and vocabulary. No 'other prompts follow' placeholders.",
+      "Keep printed instructions such as 'Tick one box only' or 'Circle' even when the UI uses tapping. Separate any added UI hint from exam wording.",
+      "Use exact source images where math, code, poetry, tables or bilingual layout makes reflow risky."
+    ],
+    "acceptance_checks": [
+      "Exact word/part/option counts agree with source.",
+      "Both device renders preserve hierarchy and all supporting material.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "Nested labels, inline enumerations and cross-references can be legitimate.",
+      "No-breaks misses instructions ending in full stops or colons and cannot infer semantic boundaries.",
+      "Whitespace changes may combine table rows or independent instructions.",
+      "Removing printed directions or shortening choice sets changes the task.",
+      "Fix includesPrompt=false exclusion.",
+      "Treat furniture presence separately from an actionable fault; original wording must not be hidden automatically.",
+      "Confirm line joins against poetry, code, tables, equations and nested parts rather than blindly applying BROKEN.",
+      "Add source completeness checks: short tidy text with missing options can match none of these regexes."
+    ],
+    "cards": 3394,
+    "statuses": {
+      "candidate": 3366,
+      "review_example": 28
+    },
+    "subjects": {
+      "accounting": 3,
+      "agricultural-science": 103,
+      "ancient-greek": 2,
+      "biology": 38,
+      "business": 74,
+      "chemistry": 305,
+      "classical-studies": 6,
+      "computer-science": 36,
+      "croatian": 1,
+      "czech": 1,
+      "danish": 5,
+      "dutch": 3,
+      "economics": 21,
+      "engineering": 30,
+      "english": 6,
+      "estonian": 1,
+      "french": 180,
+      "geography": 119,
+      "german": 129,
+      "home-economics": 2,
+      "irish": 767,
+      "italian": 487,
+      "japanese": 29,
+      "latin": 6,
+      "latvian": 8,
+      "lcvp": 9,
+      "lithuanian": 1,
+      "maltese": 1,
+      "mandarin-chinese": 14,
+      "maths": 147,
+      "modern-greek": 1,
+      "music": 47,
+      "physical-education": 2,
+      "physics": 19,
+      "polish": 12,
+      "politics-and-society": 205,
+      "portuguese": 1,
+      "romanian": 1,
+      "russian": 172,
+      "slovenian": 1,
+      "spanish": 63,
+      "technology": 336
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S5.json.gz"
+  },
+  {
+    "id": "S6",
+    "title": "Complete gap-fill questions",
+    "selectors": [
+      "s6"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Restore all original blanks, surrounding text, word-box choices, reuse instructions, punctuation and endings. Prefer exact print where PDF extraction lost blanks.",
+      "Retain original numbering. Any new target-gap UI labels must be separate annotations, not altered exam wording.",
+      "For an isolated gap, show all passage/word-bank context needed and clearly identify the target. Do not shorten a whole task into a demonstration.",
+      "Preserve exact options, including multiword choices. Question presentation does not authorize invented per-gap marks."
+    ],
+    "acceptance_checks": [
+      "Original gap count, sequence, word bank and instructions all retained.",
+      "Target-answer mapping checked against official scheme without tariff changes.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "Do not reconstruct erased blank positions by guessing.",
+      "Underscores can be writing space; numbered task labels can be unrelated to blanks.",
+      "A complete original crop with unnumbered gaps is not automatically faulty.",
+      "Whitespace or slash splitting can corrupt multiword options.",
+      "NUMBERED.search suppresses a card if ANY numbered marker exists. Check each gap's numbering and duplicate/missing labels.",
+      "INLINE.finditer is a heuristic; validate actual positions/count against the source and include line-edge blanks.",
+      "Add source review for non-English cloze asks and image/line blanks; English ASKS/WORDBOX rules are incomplete.",
+      "Figure/regions presence is not proof the intended gaps were carried."
+    ],
+    "cards": 186,
+    "statuses": {
+      "candidate": 180,
+      "review_example": 6
+    },
+    "subjects": {
+      "agricultural-science": 22,
+      "biology": 7,
+      "business": 26,
+      "chemistry": 10,
+      "computer-science": 1,
+      "economics": 2,
+      "french": 5,
+      "geography": 5,
+      "german": 47,
+      "home-economics": 9,
+      "japanese": 8,
+      "mandarin-chinese": 2,
+      "maths": 5,
+      "music": 1,
+      "physical-education": 4,
+      "physics": 7,
+      "polish": 1,
+      "politics-and-society": 2,
+      "portuguese": 8,
+      "russian": 14
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S6.json.gz"
+  },
+  {
+    "id": "S7",
+    "title": "Tables, grids and lists",
+    "selectors": [
+      "s7"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Preserve all headings, units, row labels, blank cells, given values, merged cells, signs and decimals. Use exact crops for dense financial or marking tables.",
+      "Keep genuine numbered guidance as a list and mathematical/scansion bars as notation.",
+      "Question inputs appear before answering; scheme tables and worked outputs after reveal.",
+      "Use the shared ruled-table component after verifying structure, with usable scroll/enlargement where needed."
+    ],
+    "acceptance_checks": [
+      "Cell-by-cell content/structure matches the original.",
+      "All inputs readable; no solutions leak before reveal.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "Pipe parsing cannot restore wholly absent figures, such as the Accounting2015/2016 proposal data.",
+      "Rule misses many DCG coordinates, Physics datasets and two-column grids.",
+      "Scansion/option/magnitude bars are not tables.",
+      "Formatting marking tables must preserve pooled and conditional rules; do not assign cell marks.",
+      "Inventory every table-like field, not just first per question/scheme; cards may contain multiple tables.",
+      "Do not infer a header solely because later rows are numeric; source-confirm multi-level, headerless and mixed tables.",
+      "Add candidates for aligned whitespace, label:value forms, single-pipe/two-column grids, blank grids and image tables.",
+      "listy is provisional; surrounding 'options' or 'pool' text is not a structural proof."
+    ],
+    "cards": 327,
+    "statuses": {
+      "candidate": 314,
+      "review_example": 13
+    },
+    "subjects": {
+      "agricultural-science": 9,
+      "ancient-greek": 2,
+      "art": 1,
+      "business": 17,
+      "dcg": 1,
+      "french": 1,
+      "german": 1,
+      "home-economics": 7,
+      "irish": 1,
+      "lcvp": 278,
+      "maths": 3,
+      "physics": 2,
+      "religious-education": 1,
+      "spanish": 2,
+      "technology": 1
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S7.json.gz"
+  },
+  {
+    "id": "S8",
+    "title": "Alternatives and independent marking points",
+    "selectors": [
+      "s8",
+      "s8_loose"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Pin the served-card snapshot. Review each hit with the complete official question, marking row, tariff and subject legend before approving any split.",
+      "Classify each separator as accepted equivalent, independent marking point, alternative complete method, mathematical notation, or prose. Keep synonyms and symbol/name equivalents inside one answer group.",
+      "Represent independent points under the source’s exact answer-count and pooled/fixed tariff. Alternative forms of the same point can be displayed separately only as a non-additive choice within that point.",
+      "For ordered/pooled awards, score the number of distinct valid points using the published pool; never attach an invariant price to a named alternative.",
+      "Keep exact scheme words, brackets, qualifications and complete alternative methods. Prefer complete source crops when a reliable structured representation would lose meaning.",
+      "Apply approved content changes in the owning subject lane with stable card/concept identifiers and an explicit row-ID migration. Retain a reasoned no-change allowlist."
+    ],
+    "acceptance_checks": [
+      "Read the subject-specific / and // convention, plus ANY/AND/OR and answer-count instructions.",
+      "Verify independent points, mutual exclusivity, response cap, whole-task scope and any partial award.",
+      "Check all accepted answers and parenthetical limitations survive. A repeated synonym must not increase the score.",
+      "Chemistry 2012: either accepted independent point alone earns3; both earn5; synonyms within one point count once.",
+      "Agricultural Science 2025: either first correct breed earns5 and the second1.",
+      "Engineering 2017: only the chosen alternative route counts, using3+2 within it.",
+      "No substring split changes wording, joins a qualification to the wrong alternative, or creates additional possible marks."
+    ],
+    "limitations": [
+      "Only rows[].verbatim; misses rubric fields, options arrays, unspaced synonyms and nonmatching scripts.",
+      "Formula exclusion = can hide legitimate alternatives.",
+      "No examination of tariffModel correctness or actual renderer scoring."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P07-s8.md",
+        "original_guidance": "one row per alternative; split at \" / \" or \"//\" into parts; each row shows the mark it can earn",
+        "superseding_instruction": "Do not use separator identity as a scoring model. Split only source-confirmed independent marking points; present equivalent answers as non-additive alternatives and pooled awards at group level.",
+        "reason": "Chemistry 2012 separates two creditworthy point groups from the many equivalents inside each group; one accepted point earns3 and two earn5."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P07-s8.md",
+        "original_guidance": "Expect about 4,400 real splits; detector count equals the no list only",
+        "superseding_instruction": "Treat 6,383 old cards as candidates, not 4,400 established defects. Close each case by semantic source review, not by eliminating slashes.",
+        "reason": "Sample precision and a zero-match metric cannot establish source meaning."
+      }
+    ],
+    "cards": 6751,
+    "statuses": {
+      "review_example": 12,
+      "candidate": 6731,
+      "proposal_regression": 7,
+      "confirmed_source_defect": 1
+    },
+    "subjects": {
+      "accounting": 1,
+      "agricultural-science": 1252,
+      "ancient-greek": 17,
+      "biology": 915,
+      "bulgarian": 1,
+      "business": 1,
+      "chemistry": 1621,
+      "classical-studies": 30,
+      "computer-science": 16,
+      "construction-studies": 28,
+      "czech": 1,
+      "dcg": 1,
+      "dutch": 2,
+      "economics": 273,
+      "engineering": 118,
+      "finnish": 4,
+      "geography": 2,
+      "german": 90,
+      "history": 285,
+      "home-economics": 50,
+      "hungarian": 6,
+      "italian": 136,
+      "japanese": 152,
+      "latin": 18,
+      "latvian": 4,
+      "lcvp": 17,
+      "lithuanian": 26,
+      "maltese": 6,
+      "mandarin-chinese": 17,
+      "maths": 43,
+      "modern-greek": 3,
+      "music": 89,
+      "physics": 1211,
+      "polish": 41,
+      "portuguese": 47,
+      "romanian": 4,
+      "russian": 8,
+      "spanish": 112,
+      "swedish": 8,
+      "technology": 95
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S8.json.gz"
+  },
+  {
+    "id": "S9",
+    "title": "Repeated guidance and answer pools",
+    "selectors": [
+      "s9"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Group only identical guidance with the same verified marking scope; retain an explicit group identity and references from each relevant response.",
+      "Show a shared accepted-answer pool once, with the source number of distinct responses and any matching/pairing requirement immediately beside it.",
+      "Keep separate response slots and separate criteria when the official source assesses them independently; shared display does not merge their awards.",
+      "For repeated rubric guidance, keep complete lower/upper bands and all conditional limitations. Associate every score with its own response or criterion.",
+      "Keep a source reference/crop available in-card, including continuation pages. Check readability and association on both phone and laptop."
+    ],
+    "acceptance_checks": [
+      "Verify whether the pool is interchangeable across responses or tied to named categories, descriptions, drawings or text references.",
+      "Verify repeated language/partial-credit rules really have identical applicability.",
+      "Review guidance fields not covered by the detector before implementing the broader package claim.",
+      "Home Economics 2018 keeps all floor-covering descriptions paired with their correct properties; three chosen coverings score4+1+1 each.",
+      "Agricultural Science 2021 accepts pool appears once but still supports the source’s required distinct responses.",
+      "Japanese 2015 retains all seven options, anyfive selection and the content-dependent expression cap."
+    ],
+    "limitations": [
+      "Does not detect rubric.criteria[].guidance[] despite package scope.",
+      "Exact string/array equality misses reordered or whitespace-different pools and short repeated notes.",
+      "A field being potentially visible does not prove the current renderer duplicates it."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P08-s9.md",
+        "original_guidance": "group rows whose accepts arrays are identical ... Accepted answers for any of these",
+        "superseding_instruction": "Deduplicate display only after verifying the pool is valid for every response in that group; preserve description/property pairings and response count.",
+        "reason": "Identical strings do not prove interchangeable answers or shared credit."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P08-s9.md",
+        "original_guidance": "same guidance list repeats across criteria, print it once with one small score row per criterion",
+        "superseding_instruction": "Keep the source’s full criterion/response relationship and all band conditions. Do not reduce a multi-dimensional rubric to unconstrained per-response marks.",
+        "reason": "Japanese 2015 requires five answers, each content5 and expression5, with expression capped when content is low."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P08-s9.md",
+        "original_guidance": "s9 with an --after flag applying printOnce gives0",
+        "superseding_instruction": "Use zero duplicate output as a layout check only; separately assert all source options, relationships and conditions remain visible.",
+        "reason": "Deleting legitimate repeated material can also make the detector reach0."
+      }
+    ],
+    "cards": 2062,
+    "statuses": {
+      "candidate": 2050,
+      "review_example": 9,
+      "proposal_regression": 3
+    },
+    "subjects": {
+      "agricultural-science": 54,
+      "art": 1,
+      "classical-studies": 1,
+      "computer-science": 3,
+      "construction-studies": 9,
+      "french": 1,
+      "german": 1,
+      "home-economics": 47,
+      "japanese": 4,
+      "lcvp": 4,
+      "mandarin-chinese": 1,
+      "maths": 1906,
+      "modern-greek": 9,
+      "physical-education": 1,
+      "physics": 14,
+      "religious-education": 1,
+      "russian": 3,
+      "spanish": 2
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S9.json.gz"
+  },
+  {
+    "id": "S10",
+    "title": "Useful instructions without authoring notes",
+    "selectors": [
+      "s10"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Determine provenance of each matched passage: app maintenance prose versus official scheme wording versus student-relevant source discrepancy.",
+      "Hide only maintenance prose. When relabeling Complete original/source guidance, retain the entire following official list, not just its heading.",
+      "Keep source discrepancies, absence of published answers, language rules, deductions, caps and historical award instructions visible in plain surrounding UI without rewriting their official wording.",
+      "Before hiding a note about inferred marks, inspect the actual tariff and scoring controls. Disable unsupported per-detail scoring until an explicit allocation is verified; a cleaner note cannot fix a false tariff.",
+      "Show shared notes once only within the verified scope. Drawing notes may say a drawing is shown only when the complete correct drawing actually appears.",
+      "Test both the source data and revealed UI; do not rely on a text regex to decide official meaning."
+    ],
+    "acceptance_checks": [
+      "Check complete condition antecedents, such as “If an answer is supplied in the wrong language”.",
+      "Verify any claimed per-detail marks against the published row and general allocation notes.",
+      "For source discrepancies, compare both paper and scheme and preserve the actual discrepancy rather than silently repairing the answer.",
+      "Russian 2021 conditional language rule remains conditional and retains the listening exception.",
+      "Japanese 2011 preserves the printed d.で discrepancy while allowing the actual paper option to be understood.",
+      "A note that no official per-detail allocation exists cannot coexist with an allegedly official per-detail score.",
+      "No answer or no standalone allocation uses confidence-only, with an honest whole-question total where established."
+    ],
+    "limitations": [
+      "First-match classification can conceal a second relevant shape in the same passage.",
+      "DONOT_BUILDER statistics are not appended to the emitted hits.",
+      "Hidden metadata such as tariffModel and row.group prices can contain the substantive scoring error while the detector sees only wording."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/detectors/README.md",
+        "original_guidance": "The scheme gives no marks for each detail; this card counts2 marks for each. (5 on the18)",
+        "superseding_instruction": "Do not retain an inferred2/5-mark award. Preserve the verified whole-task total and source guidance, and use confidence-only or a source-supported whole-task assessment until a genuine allocation is confirmed.",
+        "reason": "The Nov30 instruction prohibits representing an inferred split as an official student score."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P02-builders-notes.md",
+        "original_guidance": "text cannot carry -> The scheme’s answer is the drawing shown with it.",
+        "superseding_instruction": "Use that line only after verifying a complete correct source drawing is actually visible; otherwise resolve the missing source.",
+        "reason": "A relabel cannot make an absent figure exist."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P02-builders-notes.md",
+        "original_guidance": "hide inferred / invented / preserved builder forms",
+        "superseding_instruction": "Hide maintenance wording only after preserving any student-relevant scope limit and removing unsupported scoring that the note disclosed. Never hide source instructions merely because they share a word.",
+        "reason": "Russian 2021 shows how dropping a condition changes the meaning of an official no-marks rule."
+      }
+    ],
+    "cards": 11415,
+    "statuses": {
+      "candidate": 11406,
+      "confirmed_source_defect": 4,
+      "review_example": 3,
+      "proposal_regression": 2
+    },
+    "subjects": {
+      "accounting": 39,
+      "agricultural-science": 3,
+      "biology": 3,
+      "bulgarian": 219,
+      "business": 12,
+      "chemistry": 185,
+      "construction-studies": 10,
+      "croatian": 151,
+      "czech": 155,
+      "danish": 126,
+      "dutch": 219,
+      "economics": 1,
+      "engineering": 62,
+      "english": 1,
+      "estonian": 172,
+      "finnish": 168,
+      "french": 20,
+      "geography": 212,
+      "german": 873,
+      "history": 6,
+      "home-economics": 1127,
+      "hungarian": 219,
+      "irish": 347,
+      "italian": 3,
+      "japanese": 32,
+      "latvian": 167,
+      "lcvp": 418,
+      "lithuanian": 700,
+      "maltese": 77,
+      "maths": 2962,
+      "modern-greek": 129,
+      "music": 1,
+      "physical-education": 1,
+      "physics": 168,
+      "polish": 730,
+      "portuguese": 675,
+      "romanian": 187,
+      "russian": 142,
+      "slovakian": 206,
+      "slovenian": 60,
+      "spanish": 1,
+      "swedish": 191,
+      "technology": 209,
+      "ukrainian": 26
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S10.json.gz"
+  },
+  {
+    "id": "S11",
+    "title": "Correct marks, scope and terminology",
+    "selectors": [
+      "s11"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Preserve source shorthand verbatim. Any explanation is separate app wording and must match the source’s meaning.",
+      "Validate whole-question/subpart scope and tariff metadata before generating headings or controls from it.",
+      "Classify allocations as fixed independent awards, ordered pools, bestN, alternative routes, holistic bands, explicit partials or unallocated whole totals; choose only the corresponding source-supported interaction.",
+      "Show pooled awards at group level, calculate by distinct correct responses, and enforce caps/alternative exclusivity. Do not attach the first pool amount permanently to the first displayed name.",
+      "Retain all partial bands and their exact conditions. Do not invent intermediate marks simply because a slider can display them.",
+      "Where no standalone allocation is printed, keep the source comparison and confidence response; do not convert missing data to official0 or infer equal splits."
+    ],
+    "acceptance_checks": [
+      "Check the original question grouping, printed per-part labels and total; shared presentation marks cannot be assigned to one part merely for implementation convenience.",
+      "Read general partial-credit rules and deductions as well as the local row.",
+      "Test every alternative method, partial outcome, cap and selection order against the source.",
+      "Chemistry one correct independent point3/two5; AgScience either first breed5/second1; Economics any first correct gap9/next4/next4.",
+      "DCG 2018 part(a)=15 with sharedwhole Q4 presentation2 separately identified; DCG 2017 whole assembly=42.",
+      "Biology 2021(f) and2020(d) do not claim guaranteed standalone3/7;2017full (b)=27 only with(i)+(ii).",
+      "Physics 2017 exposes7or4; AncientGreek scansion6+metre4; Mandarin number1+measureword1.",
+      "Business chart25 and calculations-only12 are alternative routes, never37.",
+      "Lithuanian discussion earns5 only with the source requirements; names/fragments alone cannot claim full5."
+    ],
+    "limitations": [
+      "Misses bare3+2,5+1,6(3)+2,ordinary-word wrong tariffs and errors in hidden tariff metadata.",
+      "Does not check numeric sums, scope, partial credit, source legends or scoring execution.",
+      "No syntax can establish that a row means an independent creditworthy point."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P04-s11.md",
+        "original_guidance": "graded4:3:2:1:0 -> full, good, fair, weak, none",
+        "superseding_instruction": "Use only descriptors actually printed for that source. If none are defined, show the original scale without invented qualitative labels.",
+        "reason": "Generic names can misstate the examiner’s threshold."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P04-s11.md",
+        "original_guidance": "Where a group has tariffModel ... write the heading from it",
+        "superseding_instruction": "Validate tariffModel and scope against the scheme first. Metadata is not evidence of official allocation.",
+        "reason": "Biology 2017 stores24 on a subpart while its whole(b) pool is27; DCG 2018 stores17 on a15-mark part."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/detectors/s11_marks_words.py",
+        "original_guidance": "Finish line:0 strings in every shape",
+        "superseding_instruction": "Keep official shorthand intact. Closure is correct source-supported meaning, not eliminating the literal shorthand.",
+        "reason": "The package correctly exempts source shorthand; the detector docstring conflicts with it."
+      }
+    ],
+    "cards": 5720,
+    "statuses": {
+      "candidate": 5677,
+      "proposal_regression": 21,
+      "confirmed_source_defect": 5,
+      "review_example": 17
+    },
+    "subjects": {
+      "accounting": 2,
+      "agricultural-science": 236,
+      "ancient-greek": 1,
+      "art": 1,
+      "biology": 4,
+      "business": 113,
+      "chemistry": 898,
+      "classical-studies": 1,
+      "construction-studies": 16,
+      "danish": 1,
+      "dcg": 294,
+      "dutch": 2,
+      "economics": 157,
+      "engineering": 74,
+      "french": 5,
+      "geography": 1809,
+      "german": 37,
+      "history": 8,
+      "home-economics": 792,
+      "irish": 236,
+      "italian": 3,
+      "japanese": 10,
+      "latin": 1,
+      "latvian": 1,
+      "lcvp": 166,
+      "lithuanian": 14,
+      "mandarin-chinese": 1,
+      "maths": 4,
+      "music": 1,
+      "physical-education": 1,
+      "physics": 376,
+      "polish": 9,
+      "politics-and-society": 2,
+      "portuguese": 132,
+      "religious-education": 175,
+      "romanian": 1,
+      "russian": 56,
+      "slovakian": 9,
+      "slovenian": 1,
+      "spanish": 69,
+      "technology": 1
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S11.json.gz"
+  },
+  {
+    "id": "S12",
+    "title": "Scheme drawings appear with the answer",
+    "selectors": [
+      "s12"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Verify current DOM placement and reveal state before changing layout. Keep question diagrams and all dependencies visible before answering; solution images belong in the revealed answer.",
+      "Resolve the exact official source by subject/year/level/sitting/question and scope. Include all needed continuation pages, alternatives, diagram labels, legends and allocation notes.",
+      "Crop at the smallest complete meaningful solution boundary, not merely the smallest rectangle containing the requested label. If the award depends on the whole drawing, preserve that whole context.",
+      "Attach source assets without rewriting equations/labels; retain zoom and readable phone/laptop resolution. Do not assume110DPI is adequate.",
+      "Classify missing drawing candidates individually: required official drawing, text-only answer, source supplies no drawing, nested existing asset, or unresolved. Do not fabricate a model.",
+      "Recheck source scope whenever a drawing combines multiple components or shared marks."
+    ],
+    "acceptance_checks": [
+      "Compare full diagram and allocation together, including hidden detail, axes, section labels and alternative routes.",
+      "Ensure apparent scheme crops do not replace the original question diagram.",
+      "Verify the displayed mark total applies to the exact figure/task, not one component or the whole parent question.",
+      "Construction 2017 supplies complete slump and cube test alternatives with diagrams and note8+sketch8.",
+      "DCG 2017 completeassembly is42; a3-mark bracket alone is never shown as the whole answer.",
+      "Maths 2012 question retains its circle information and diagram; solution scale remains0/4/7/10.",
+      "No source labels, axes, alternatives or continuation disappear at phone width."
+    ],
+    "limitations": [
+      "Maths deliberately excluded from placement detector although source-image integrity still matters.",
+      "Missing-drawing shape does not inspect every nested asset or prove a drawing is required.",
+      "Filename-only evidence is near, not sufficient source identification."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P14-s12.md",
+        "original_guidance": "cut to this part",
+        "superseding_instruction": "Cut to the complete source dependency scope for this part; include whole assembly/context and all alternative solutions when required.",
+        "reason": "A tight crop can remove the information or marking relationships the student needs."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P14-s12.md",
+        "original_guidance": "in-question-column3,440; no-drawn-solution1,488",
+        "superseding_instruction": "Label these placement/applicability candidates. The original package already found0 pre-reveal leaks; each missing-drawing case needs inspection.",
+        "reason": "Data flags do not establish a live defect or missing necessary figure."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P14-s12.md",
+        "original_guidance": "DCG solutions ... DPI110",
+        "superseding_instruction": "Choose resolution by visual verification at real display size with zoom.",
+        "reason": "Tiny annotations must remain legible and intact."
+      }
+    ],
+    "cards": 4938,
+    "statuses": {
+      "proposal_regression": 5,
+      "candidate": 4927,
+      "review_example": 5,
+      "confirmed_source_defect": 1
+    },
+    "subjects": {
+      "agricultural-science": 14,
+      "ancient-greek": 1,
+      "applied-maths": 1,
+      "art": 1,
+      "biology": 38,
+      "business": 1,
+      "chemistry": 529,
+      "computer-science": 144,
+      "construction-studies": 1310,
+      "dcg": 1284,
+      "economics": 271,
+      "engineering": 367,
+      "geography": 1,
+      "german": 1,
+      "home-economics": 16,
+      "mandarin-chinese": 1,
+      "maths": 3,
+      "music": 137,
+      "physics": 424,
+      "technology": 394
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S12.json.gz"
+  },
+  {
+    "id": "S13",
+    "title": "Published guidance and unscored practice",
+    "selectors": [
+      "s13"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Verify the entire source’s relevant section and general rules before classifying no model, no marking criteria, generic criteria only, or task-specific guidance available.",
+      "When no source-supported marking guide exists, show the honest absence notice and confidence controls for every task size; retain only the published whole-question total.",
+      "When official bands exist, preserve their complete wording, source task guidance, lower bands, limitations and conditional/reduced scales. Do not substitute a different question or year’s rubric.",
+      "For English, bound extraction by exact text title, question label, sitting, own criterion line and continuation. Compare the rendered crop against the PDF, not just text substring identity.",
+      "Use indicative ideas as guidance, not compulsory scoring bullets. Self-reported confidence must remain distinct from earned marks.",
+      "Do not mark untouched input as0 by default. A zero mark may be selected only within a supported assessment, and a grade table must not invent an unprinted zero band."
+    ],
+    "acceptance_checks": [
+      "Inspect source pages including introductions, adjacent continuations, and complete quality tables.",
+      "Check whether a notice-only claim is actually true for all relevant rows and rubric fields.",
+      "Verify generic English criteria correspond to the exact requested single text and subquestion.",
+      "Finnish 2011, Croatian 2016 and Music 2023 deferred Q2 do not borrow another essay/composition rubric; confidence-only where no published guide exists.",
+      "English retains full exact P/C/L/M criteria and task guidance, including unusual printed2015 overlapping bands.",
+      "Irish/French/German/Italian/Japanese/Russian complete lower bands and conditional caps remain available.",
+      "A title-only source is never represented as a model answer or selectable correct response."
+    ],
+    "limitations": [
+      "Notice matching can fire despite other valid answer rows because only is unused.",
+      "The10-mark threshold is an implementation heuristic, not source evidence.",
+      "Frequency>=200 generic-line detection does not prove missing task-specific guidance.",
+      "A bands-only rubric may be the complete official answer guide."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P13-s13-s14-english.md",
+        "original_guidance": "only row is notice ... and10+ marks ... no number grid",
+        "superseding_instruction": "Apply the no-published-scoring-guide principle at any total; decide from the complete source and actual displayed content, not a10-mark threshold or notice substring.",
+        "reason": "Small questions can also lack official standalone scoring."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P13-s13-s14-english.md",
+        "original_guidance": "English trial24of30right; hand-check selected extraction shapes",
+        "superseding_instruction": "Treat automatic extraction as a candidate only. Every added official guidance block needs exact-section and full-continuation verification, with visual source comparison.",
+        "reason": "Six trial failures and repeated single-text wording make substring matching insufficient."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P13-s13-s14-english.md",
+        "original_guidance": "english-generic at0; bands-only selection",
+        "superseding_instruction": "Do not replace valid generic or bands-only guidance merely to clear a detector. Add task-specific content only when the correct official scheme actually publishes it.",
+        "reason": "Some official schemes supply only general bands or titles."
+      }
+    ],
+    "cards": 3893,
+    "statuses": {
+      "proposal_regression": 13,
+      "candidate": 3868,
+      "review_example": 12
+    },
+    "subjects": {
+      "art": 2,
+      "biology": 1,
+      "bulgarian": 31,
+      "business": 3,
+      "computer-science": 2,
+      "croatian": 27,
+      "czech": 7,
+      "danish": 7,
+      "dutch": 44,
+      "english": 3016,
+      "estonian": 4,
+      "finnish": 9,
+      "french": 1,
+      "geography": 22,
+      "german": 3,
+      "history": 1,
+      "hungarian": 6,
+      "irish": 147,
+      "italian": 1,
+      "japanese": 15,
+      "latvian": 12,
+      "lcvp": 12,
+      "lithuanian": 2,
+      "maltese": 25,
+      "modern-greek": 3,
+      "music": 174,
+      "physical-education": 1,
+      "physics": 1,
+      "politics-and-society": 2,
+      "portuguese": 4,
+      "religious-education": 137,
+      "romanian": 5,
+      "russian": 60,
+      "slovakian": 26,
+      "slovenian": 8,
+      "spanish": 37,
+      "swedish": 27,
+      "technology": 4,
+      "ukrainian": 4
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S13.json.gz"
+  },
+  {
+    "id": "S14",
+    "title": "Samples and extended answers",
+    "selectors": [
+      "s14"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Determine whether the source is an illustrative/model response, a complete analytical point, a pool of alternatives, a procedure, or separately priced criteria.",
+      "For illustrative prose, render the complete unchanged text as reading, with the printed whole-part total and relevant assessment guidance once. Use no additive sentence/idea checkboxes.",
+      "For a complete credited analytical point, preserve it coherently with its actual whole-point award; for explicit separately priced criteria, retain those structures.",
+      "Restore all paragraphs, examples, word meanings and page continuations. A label saying more follows is not a working content panel.",
+      "Do not apply a generic percentage rubric from PartsII/III to a5-mark PartI answer. Keep each source criterion scoped to the part it actually governs.",
+      "Show the source’s indication that other answers are acceptable; examples do not define an exhaustive correctness list."
+    ],
+    "acceptance_checks": [
+      "Read source headings and allocation, not just length or sample-like vocabulary.",
+      "Check whether examples are alternatives rather than cumulative required points.",
+      "Verify lower bands, opinion/text-reference requirements and cross-page continuation.",
+      "Croatian 2019 shows all seven illustrative responses at a whole-question total of 5, with no seven separate 5-mark items.",
+      "Portuguese 2015 includes page continuation and closing quotation; Polish 2019 and Romanian 2012 include all continuation paragraphs.",
+      "Classics analytical examples analytical prose retains whole-point structure instead of scoring each sentence.",
+      "Lithuanian 2026 earns5 for a discussed point with opinion/reference, not a copied fragment."
+    ],
+    "limitations": [
+      "Misses short sample paragraphs under300characters and field variants not matched by ROWF.",
+      "Markers are not exhaustive across languages.",
+      "Cannot tell a whole-answer total from a per-point tariff."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P13-s13-s14-english.md",
+        "original_guidance": "a row over450 characters ... renders as reading under Sample answer from the scheme",
+        "superseding_instruction": "Classify by official semantics. Length can select review candidates but cannot decide that a marked row is a sample or remove its scoring structure.",
+        "reason": "Long procedures, pooled rows and fully priced analytical points are not automatically samples."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P13-s13-s14-english.md",
+        "original_guidance": "part’s marks once",
+        "superseding_instruction": "Keep the part total once, but do not imply a complete sample automatically earns that total or assign it to each example. Preserve the actual holistic/partial rubric.",
+        "reason": "A source illustration is guidance, not an automatically correct selectable answer."
+      }
+    ],
+    "cards": 939,
+    "statuses": {
+      "candidate": 920,
+      "proposal_regression": 14,
+      "review_example": 5
+    },
+    "subjects": {
+      "accounting": 9,
+      "agricultural-science": 79,
+      "biology": 4,
+      "bulgarian": 52,
+      "chemistry": 20,
+      "classical-studies": 16,
+      "computer-science": 12,
+      "croatian": 54,
+      "czech": 30,
+      "danish": 33,
+      "dutch": 5,
+      "economics": 61,
+      "engineering": 149,
+      "estonian": 39,
+      "finnish": 19,
+      "history": 15,
+      "home-economics": 6,
+      "hungarian": 40,
+      "irish": 14,
+      "latin": 5,
+      "latvian": 31,
+      "lithuanian": 33,
+      "maltese": 2,
+      "modern-greek": 53,
+      "polish": 4,
+      "portuguese": 28,
+      "romanian": 43,
+      "russian": 2,
+      "slovakian": 37,
+      "slovenian": 10,
+      "swedish": 24,
+      "technology": 2,
+      "ukrainian": 8
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S14.json.gz"
+  },
+  {
+    "id": "S15",
+    "title": "Complete, correctly associated answer content",
+    "selectors": [
+      "s15"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Inspect each flagged passage in its complete official source region, including preceding labels, continuation pages, answer alternatives and allocation notes.",
+      "Remove confirmed builder truncation caps at source and regenerate the complete exact passage. Keep correct legacy headings as headings rather than claimable points.",
+      "Use paragraph/sentence boundaries for readable formatting only. Create independently scored rows only when the official allocation explicitly supports them.",
+      "Repair glyphs from the actual PDF/paper appearance, including diacritics, accents, vector notation, negative signs and conditions; never guess from grammar.",
+      "Audit omissions that end at clean punctuation and fake continuation links using source-to-output completeness checks, not just the existing regex.",
+      "Re-run on the pinned current branch, reconcile already-landed one-offs, and record every changed field with source page and before/after text."
+    ],
+    "acceptance_checks": [
+      "Check exact question identity and full continuation; nearby material can belong to a different part.",
+      "Verify restored text does not acquire invented per-sentence marks or lose whole-task allocation.",
+      "Confirm labels such as Note/Sketch and table headers are functional source content.",
+      "Accounting 2011 and2019 rows contain the full published explanation while preserving whole 8 and no invented splits.",
+      "Every previously fake more/examples/criteria panel opens or displays the complete actual source content.",
+      "Accepted alternative Music answer4, Maths r² qualification and Russian conditional lead-in survive verbatim.",
+      "Question/answer scope and total remain correct after all text is restored."
+    ],
+    "limitations": [
+      "Clean full-stop cuts, omitted whole paragraphs/rows and placeholder continuation controls are generally missed.",
+      "Global previous-string comparison can compare unrelated nested fields; multiple commas can suppress real candidates.",
+      "Field coverage differs from S14 and omits some rubric criteria.",
+      "A400-character complete sentence may still be a truncation, and a short label can be legitimate."
+    ],
+    "superseded_guidance": [
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P15-s15-and-one-offs.md",
+        "original_guidance": "split each long block at the scheme’s own(i),(ii) and sentence breaks",
+        "superseding_instruction": "Allow typographic paragraph separation, but preserve the original scoring unit unless explicit source tariffs justify separate scored rows.",
+        "reason": "Accounting 2011/2019 have whole 8-mark blocks; sentence breaks do not create independent awards."
+      },
+      {
+        "file": "/Users/alexlinehan/NextStepUni-MarkBank-Audit-Decisions-20261129/handoff/packages/P15-s15-and-one-offs.md",
+        "original_guidance": "no row ending on a comma or a word that cannot end a sentence unless allow-listed",
+        "superseding_instruction": "Treat this as detection only. Do not append punctuation or delete valid labels to pass the test; restore from the source or record a genuine no-change reason.",
+        "reason": "Source notation, headings and poetry can legitimately fail grammatical heuristics."
+      }
+    ],
+    "cards": 1112,
+    "statuses": {
+      "candidate": 1062,
+      "confirmed_source_defect": 2,
+      "proposal_regression": 38,
+      "review_example": 10
+    },
+    "subjects": {
+      "accounting": 296,
+      "agricultural-science": 4,
+      "ancient-greek": 3,
+      "arabic": 1,
+      "art": 1,
+      "biology": 17,
+      "bulgarian": 1,
+      "business": 2,
+      "chemistry": 28,
+      "classical-studies": 31,
+      "computer-science": 28,
+      "construction-studies": 274,
+      "croatian": 1,
+      "czech": 3,
+      "dutch": 7,
+      "economics": 13,
+      "engineering": 16,
+      "english": 4,
+      "estonian": 3,
+      "finnish": 7,
+      "french": 14,
+      "german": 5,
+      "history": 50,
+      "home-economics": 31,
+      "hungarian": 1,
+      "irish": 4,
+      "italian": 8,
+      "japanese": 2,
+      "latin": 2,
+      "latvian": 5,
+      "lcvp": 12,
+      "maltese": 1,
+      "mandarin-chinese": 2,
+      "maths": 68,
+      "modern-greek": 5,
+      "music": 52,
+      "physics": 24,
+      "polish": 2,
+      "politics-and-society": 1,
+      "portuguese": 1,
+      "romanian": 1,
+      "russian": 14,
+      "slovakian": 10,
+      "spanish": 4,
+      "swedish": 18,
+      "technology": 35
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/S15.json.gz"
+  },
+  {
+    "id": "S16",
+    "title": "Long sources and reading layout",
+    "selectors": [
+      "s16"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Show the complete task and required source inside the card. Split passage and ask only at a verified semantic boundary.",
+      "Use a working labelled in-card reader with required content open/visible by default and enlargement. A source label alone is not content.",
+      "Preserve all History documents and source headings. Never replace original text with ellipses or summaries.",
+      "Keep full writing choices, instructions, examples printed as part of the task and vocabulary even when lengthy."
+    ],
+    "acceptance_checks": [
+      "Entire passage/document/choice set verified against source and available before answer.",
+      "Opening the card reveals context needed to understand the task.",
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [
+      "900characters is prioritization, not a correctness boundary; shorter case studies and absent passages are missed.",
+      "Do not truncate, summarize, show only the first excerpt, or use 'other points follow'.",
+      "sourceMaterial presence alone cannot prove a functional complete reader.",
+      "history-extract and long-ask are not automatically faults or candidates for hiding.",
+      "Length is a layout candidate, not a source-completeness check. Short questions that refer to absent passages need a separate dependency inventory.",
+      "The last line may be a qualifier, word limit, attribution or last subpart, not the entire ask.",
+      "All-History and9-line categorization are heuristics, not mandatory rendering decisions.",
+      "Fix includesPrompt=false exclusion and inspect render/reader behavior; deleting context can make the raw flag vanish while worsening the question."
+    ],
+    "cards": 528,
+    "statuses": {
+      "candidate": 528
+    },
+    "subjects": {
+      "agricultural-science": 11,
+      "biology": 95,
+      "business": 10,
+      "chemistry": 86,
+      "computer-science": 32,
+      "german": 4,
+      "home-economics": 2,
+      "italian": 2,
+      "lcvp": 76,
+      "maths": 9,
+      "modern-greek": 6,
+      "music": 2,
+      "physical-education": 8,
+      "physics": 177,
+      "politics-and-society": 2,
+      "russian": 3,
+      "spanish": 3
+    },
+    "retained_nonfix_hits": 687,
+    "download": "handoff/cards/S16.json.gz"
+  },
+  {
+    "id": "MATHS",
+    "title": "Maths uses original question print",
+    "selectors": [
+      "maths_print"
+    ],
+    "default_status": "display_change_scope",
+    "fix": [
+      "Use a crop of the original paper for the complete Maths task, including shared stem, givens and required diagrams.",
+      "Retain an accessible exact transcript, but do not display a retold Maths question in place of the print.",
+      "Split long print into readable consecutive regions without changing order or omitting context; provide in-card enlargement."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 734,
+    "statuses": {
+      "display_change_scope": 734
+    },
+    "subjects": {
+      "maths": 734
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/MATHS.json.gz"
+  },
+  {
+    "id": "O1",
+    "title": "Vector and unsupported glyphs",
+    "selectors": [
+      "vectors"
+    ],
+    "default_status": "candidate",
+    "fix": [
+      "Compare the actual vector, arrow, exponent and symbol with the paper. Preserve it through a supporting font, exact source image or faithful mathematical markup.",
+      "Do not guess a replacement glyph or change an equation to make the font work."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 1593,
+    "statuses": {
+      "candidate": 1593
+    },
+    "subjects": {
+      "applied-maths": 1581,
+      "arabic": 1,
+      "french": 5,
+      "maths": 2,
+      "russian": 4
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/O1.json.gz"
+  },
+  {
+    "id": "O2",
+    "title": "Accounting apostrophe copy",
+    "selectors": [
+      "accounting_copy"
+    ],
+    "default_status": "renderer_scope",
+    "fix": [
+      "Fix the shared AccountingAssessment copy so its apostrophe is rendered rather than shown as an escape code.",
+      "Verify the target branch first: the design branch may already contain this correction. Card data stays unchanged."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 1442,
+    "statuses": {
+      "renderer_scope": 1441,
+      "review_example": 1
+    },
+    "subjects": {
+      "accounting": 1442
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/O2.json.gz"
+  },
+  {
+    "id": "O3",
+    "title": "Readable revealed answers",
+    "selectors": [
+      "answer_contrast"
+    ],
+    "default_status": "renderer_scope",
+    "fix": [
+      "Keep revealed answers in readable ink even when their scoring control is not yet enabled. Remove a redundant Answer N reading gate.",
+      "Preserve legitimate answer-count and scoring dependencies; making text readable must not permit invalid credit."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 1526,
+    "statuses": {
+      "renderer_scope": 1524,
+      "review_example": 2
+    },
+    "subjects": {
+      "japanese": 190,
+      "russian": 1336
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/O3.json.gz"
+  },
+  {
+    "id": "O4",
+    "title": "Remove app-added question underlining",
+    "selectors": [
+      "question_emphasis"
+    ],
+    "default_status": "renderer_scope",
+    "fix": [
+      "Remove decorative command underlining in shared question rendering.",
+      "Preserve underlining printed in the examination source when it identifies the word being asked about. All typed-question IDs are listed as renderer scope, not separate proven faults."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 71873,
+    "statuses": {
+      "renderer_scope": 71871,
+      "review_example": 2
+    },
+    "subjects": {
+      "accounting": 1442,
+      "agricultural-science": 2546,
+      "ancient-greek": 404,
+      "applied-maths": 1581,
+      "arabic": 250,
+      "art": 1870,
+      "biology": 6449,
+      "bulgarian": 219,
+      "business": 2163,
+      "chemistry": 3409,
+      "classical-studies": 516,
+      "computer-science": 582,
+      "croatian": 151,
+      "czech": 155,
+      "danish": 126,
+      "dutch": 219,
+      "economics": 2223,
+      "engineering": 2269,
+      "english": 3105,
+      "estonian": 172,
+      "finnish": 168,
+      "french": 2286,
+      "geography": 4640,
+      "german": 1776,
+      "history": 4943,
+      "home-economics": 1849,
+      "hungarian": 219,
+      "irish": 4237,
+      "italian": 2181,
+      "japanese": 1615,
+      "latin": 231,
+      "latvian": 167,
+      "lcvp": 563,
+      "lithuanian": 775,
+      "maltese": 77,
+      "mandarin-chinese": 201,
+      "maths": 734,
+      "modern-greek": 142,
+      "music": 789,
+      "physical-education": 886,
+      "physics": 3822,
+      "polish": 805,
+      "politics-and-society": 623,
+      "portuguese": 744,
+      "religious-education": 786,
+      "romanian": 187,
+      "russian": 1485,
+      "slovakian": 206,
+      "slovenian": 60,
+      "spanish": 2268,
+      "swedish": 191,
+      "technology": 2340,
+      "ukrainian": 26
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/O4.json.gz"
+  },
+  {
+    "id": "T1",
+    "title": "Pooled and whole-question scoring scope",
+    "selectors": [
+      "tariff_scope"
+    ],
+    "default_status": "source_check",
+    "fix": [
+      "Read the complete tariff and identify the unit it assesses. A total for several responses must not become a fixed award for one isolated part.",
+      "Implement ordered pools, caps and best-N rules exactly. If the source has no standalone allocation, use unscored practice or a correctly grouped assessed unit.",
+      "Do not repurpose an existing subpart ID as a different whole-question task. Preserve progress IDs and have the shared renderer represent the group explicitly."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 12645,
+    "statuses": {
+      "source_check": 12645
+    },
+    "subjects": {
+      "agricultural-science": 264,
+      "ancient-greek": 316,
+      "biology": 2533,
+      "bulgarian": 12,
+      "chemistry": 491,
+      "classical-studies": 389,
+      "croatian": 32,
+      "czech": 101,
+      "danish": 20,
+      "dutch": 36,
+      "economics": 1015,
+      "engineering": 761,
+      "estonian": 18,
+      "finnish": 41,
+      "history": 233,
+      "home-economics": 193,
+      "hungarian": 11,
+      "italian": 14,
+      "japanese": 2,
+      "latin": 140,
+      "latvian": 91,
+      "lcvp": 11,
+      "lithuanian": 24,
+      "maltese": 12,
+      "mandarin-chinese": 201,
+      "maths": 4436,
+      "modern-greek": 123,
+      "physics": 7,
+      "polish": 57,
+      "portuguese": 42,
+      "romanian": 69,
+      "russian": 12,
+      "slovakian": 10,
+      "slovenian": 35,
+      "swedish": 42,
+      "technology": 846,
+      "ukrainian": 5
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/T1.json.gz"
+  },
+  {
+    "id": "T2",
+    "title": "Position plus matching reason",
+    "selectors": [
+      "conditional_credit"
+    ],
+    "default_status": "source_check",
+    "fix": [
+      "Check whether the source requires a position AND its matching reason. Model that dependency rather than accepting any two menu choices."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 1,
+    "statuses": {
+      "confirmed_source_defect": 1
+    },
+    "subjects": {
+      "agricultural-science": 1
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/T2.json.gz"
+  },
+  {
+    "id": "T3",
+    "title": "Inferred or provisional allocations",
+    "selectors": [
+      "inferred_marks"
+    ],
+    "default_status": "source_check",
+    "fix": [
+      "Find the published support for the stated allocation. A note saying inferred, assumed or estimated is a review trigger, not evidence that the score is valid.",
+      "Preserve valid qualifications. If no independent marks are published, do not invent or silently retain per-detail awards; show the official total and use confidence-only practice where appropriate."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 612,
+    "statuses": {
+      "source_check": 612
+    },
+    "subjects": {
+      "chemistry": 1,
+      "geography": 93,
+      "home-economics": 192,
+      "japanese": 1,
+      "lcvp": 93,
+      "maths": 1,
+      "physics": 1,
+      "russian": 230
+    },
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/T3.json.gz"
+  },
+  {
+    "id": "T4",
+    "title": "Invalid numeric mark options",
+    "selectors": [
+      "numeric_integrity"
+    ],
+    "default_status": "source_check",
+    "fix": [
+      "Verify row and parent semantics and repair numeric options that are genuinely outside the allowed range.",
+      "Check no option or combination exceeds the published task cap. An empty list is a completed structural check, not a guarantee that all semantics are correct."
+    ],
+    "acceptance_checks": [
+      "Confirm the exact year, sitting, level, paper, section and subpart.",
+      "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+      "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+      "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+    ],
+    "limitations": [],
+    "cards": 0,
+    "statuses": {},
+    "subjects": {},
+    "retained_nonfix_hits": 0,
+    "download": "handoff/cards/T4.json.gz"
+  }
+]

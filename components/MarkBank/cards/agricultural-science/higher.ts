@@ -409,8 +409,9 @@ export const CARDS: SecCard[] = [
     questionText: "As part of the Bord Bia quality assurance scheme John gets a 20c bonus per kg for each animal in addition to the factory base price. Calculate the total amount John obtained for tag number 215038714153.",
     tariffModel: {"kind":"fixed","notation":"2 + 2"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)", marks: 2 },
-    { id: "r-2", kind: "point", verbatim: "367 x 415 = €1523.05", marks: 2, contextNote: "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required." },
+    { id: "r-1", kind: "point", verbatim: "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)", marks: 2, route: "working" },
+    { id: "r-2", kind: "point", verbatim: "367 x 415 = €1523.05", marks: 2, contextNote: "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required.", route: "working" },
+    { id: "final-answer", kind: "point", verbatim: "€1523.05", marks: 4, contextNote: "(If candidate just gives €1523.05 then award full marks (4m))", route: "final-answer" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3918,7 +3919,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
     id: "agsci-2021-hl-q14ci", topicId: "agsci-4-3-3", conceptId: "liver-fluke-score-interpretation",
     section: "B", questionRef: "2021 HL Q14(c)(i)",
-    stem: "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
     questionText: "Determine the liver score for the farmer’s 22 month old steer and state one conclusion you can make about the liver health of the steer based on the liver score.",
     tariffModel: {"kind":"orderedSplit","notation":"3"}, totalMarks: 3,
     rows: [
@@ -3933,6 +3933,27 @@ export const CARDS: SecCard[] = [
                 28,
                 29
           ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.08400256,
+                            0.06175772,
+                            0.92066803,
+                            0.77434679
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0.13440409,
+                            0.06175772,
+                            0.92066803,
+                            0.10095012
+                      ]
+                }
+          ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
@@ -3944,13 +3965,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
     id: "agsci-2021-hl-q14civ", topicId: "agsci-4-3-3", conceptId: "fluke-and-pneumonia-herd-health-plan",
     section: "B", questionRef: "2021 HL Q14(c)(iv)",
-    stem: "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
     questionText: "Using evidence from this report construct an animal health plan for the farm in relation to future dosing, vaccinations and prevention of these diseases. Provide three recommendations for the farmer.",
     tariffModel: {"kind":"fixed","notation":"3(2)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Farmer should get fluke tested for resistance", marks: 2, accepts: ["faecal egg sample to determine need (some animals have liver score of 3 which shows live fluke present)","dosing in autumn (pre‐housing or during housing)","leader follower grazing system ‐young animals go first on clean pasture as they are less susceptible to parasites","appropriate diet to prevent liver abscess","spraying navel to prevent live abscess","Lime land to increase soil pH","drain land","ducks or geese (biological control)","fence animals away from water source (to control mud snail which is secondary host of liver fluke)","The majority of cattle have scored 1 indicating healthy lungs so pneumonia is not a major problem so vaccination is not required (or continue vaccination programme).","Good ventilation to prevent respiratory illness","good hygiene to prevent infection","isolating sick animals","quarantine bought in stock"], contextNote: "3(2): any three recommendations at 2 marks each. The scheme heads part of the pool 'Reference to life cycle of liver fluke for the following' — the liming, draining, ducks-or-geese and fencing-off-water entries only earn the mark when tied to the fluke life cycle." },
-    { id: "r-2", kind: "point", verbatim: "dose for all stages of fluke to ensure all stages of fluke are killed", marks: 2, accepts: ["faecal egg sample to determine need (some animals have liver score of 3 which shows live fluke present)","dosing in autumn (pre‐housing or during housing)","leader follower grazing system ‐young animals go first on clean pasture as they are less susceptible to parasites","appropriate diet to prevent liver abscess","spraying navel to prevent live abscess","Lime land to increase soil pH","drain land","ducks or geese (biological control)","fence animals away from water source (to control mud snail which is secondary host of liver fluke)","The majority of cattle have scored 1 indicating healthy lungs so pneumonia is not a major problem so vaccination is not required (or continue vaccination programme).","Good ventilation to prevent respiratory illness","good hygiene to prevent infection","isolating sick animals","quarantine bought in stock"], contextNote: "The scheme's supporting reasoning for this one: '(live fluke ‐ score 3 ‐ animals may have been dosed but it may only have been effective for adult fluke and immature fluke survived)'." },
-    { id: "r-3", kind: "point", verbatim: "farmers should dose according to weight", marks: 2, accepts: ["faecal egg sample to determine need (some animals have liver score of 3 which shows live fluke present)","dosing in autumn (pre‐housing or during housing)","leader follower grazing system ‐young animals go first on clean pasture as they are less susceptible to parasites","appropriate diet to prevent liver abscess","spraying navel to prevent live abscess","Lime land to increase soil pH","drain land","ducks or geese (biological control)","fence animals away from water source (to control mud snail which is secondary host of liver fluke)","The majority of cattle have scored 1 indicating healthy lungs so pneumonia is not a major problem so vaccination is not required (or continue vaccination programme).","Good ventilation to prevent respiratory illness","good hygiene to prevent infection","isolating sick animals","quarantine bought in stock"], contextNote: "The scheme's supporting reasoning for this one: '(scores 2+ showing liver damage ‐ if the animals don’t receive the correct amount of dose for their weight (under dosing)'." },
+    { id: "recommendations-count", kind: "criterion", verbatim: "Provide health plan with three recommendations", marks: 6, contextNote: "Award 2 marks for each distinct recommendation supported by the report, up to three recommendations (6 marks). Use the complete guidance above. Liming, draining, ducks or geese, and fencing off water require reference to the liver fluke life cycle. Count each recommendation once.", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3960,9 +3978,56 @@ export const CARDS: SecCard[] = [
                 28,
                 30
           ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.08400256,
+                            0.06175772,
+                            0.92066803,
+                            0.77434679
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0.13440409,
+                            0.06175772,
+                            0.91562788,
+                            0.12232779
+                      ]
+                }
+          ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Health-plan recommendations and conditions",
+                "pages": [
+                      27
+                ],
+                "regions": [
+                      {
+                            "p": 27,
+                            "r": [
+                                  0.18816573,
+                                  0.23634204,
+                                  0.89882737,
+                                  0.63539192
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC024ALP000EV",
+                "attribution": "SEC Agricultural Science 2021 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "Complete published recommendation pool, supporting explanations and life-cycle condition for this part."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -9599,6 +9664,7 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
@@ -17704,7 +17770,8 @@ export const CARDS: SecCard[] = [
     questionText: "State with reason if farmers should graze grass in spring to 4cm prior to closing grass for silage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface", marks: 6, contextNote: "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.", group: {"claimMax":2,"perOption":3,"options":["No","Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis","slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth","increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"]} },
+    { id: "r-1", kind: "point", verbatim: "No", marks: 3 },
+    { id: "reason", kind: "anyN", verbatim: "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface", marks: 3, contextNote: "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.", group: {"claimMax":1,"perOption":3,"options":["Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis","slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth","increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"]} },
     ],
     answerVariants: [
           {
@@ -17712,21 +17779,26 @@ export const CARDS: SecCard[] = [
                 "label": "No",
                 "rows": [
                       {
+                            "id": "r-1",
+                            "kind": "point",
+                            "verbatim": "No",
+                            "marks": 3
+                      },
+                      {
+                            "id": "reason",
                             "kind": "anyN",
-                            "verbatim": "No / Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
-                            "marks": 6,
+                            "verbatim": "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+                            "marks": 3,
                             "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
                             "group": {
-                                  "claimMax": 2,
+                                  "claimMax": 1,
                                   "perOption": 3,
                                   "options": [
-                                        "No",
                                         "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
                                         "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
                                         "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
                                   ]
-                            },
-                            "id": "r-1"
+                            }
                       }
                 ]
           },
@@ -17735,35 +17807,53 @@ export const CARDS: SecCard[] = [
                 "label": "Yes",
                 "rows": [
                       {
+                            "id": "r-1",
+                            "kind": "point",
+                            "verbatim": "Yes",
+                            "marks": 3
+                      },
+                      {
+                            "id": "reason",
                             "kind": "anyN",
-                            "verbatim": "Yes / To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
-                            "marks": 6,
+                            "verbatim": "To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
+                            "marks": 3,
                             "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
                             "group": {
-                                  "claimMax": 2,
+                                  "claimMax": 1,
                                   "perOption": 3,
                                   "options": [
-                                        "Yes",
                                         "To remove dead (winter damaged) vegetation",
                                         "increase light penetration",
                                         "increased tillering",
                                         "promotes rapid leafy (uniform) growth"
                                   ]
-                            },
-                            "id": "r-1"
+                            }
                       }
                 ]
           }
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Agricultural Science 2026 Higher — Q16(a)(v)",
+          "kind": "source-question",
+          "displayInline": true,
+          "label": "2026 HL Q16(a)(v)",
+          "title": "Question and required context",
           "pages": [
                 32
           ],
-          "attribution": "SEC Agricultural Science 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.1344040924996134,
+                            0.2980997624703088,
+                            0.8988273685911647,
+                            0.33847980997624705
+                      ]
+                }
+          ],
+          "sourceFileid": "LC024ALP000EV.pdf",
+          "attribution": "© State Examinations Commission",
+          "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
     },
   } as SecCard,
   {
@@ -22319,7 +22409,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
     id: "agsci-2021-hl-q14cii", topicId: "agsci-4-3-3", conceptId: "lung-score-interpretation",
     section: "B", questionRef: "2021 HL Q14(c)(ii)",
-    stem: "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
     questionText: "Determine the lung score for the 20 month old heifer and state one conclusion you can make about the lung health of the heifer based on the lung score.",
     tariffModel: {"kind":"orderedSplit","notation":"3"}, totalMarks: 3,
     rows: [
@@ -22327,15 +22416,36 @@ export const CARDS: SecCard[] = [
     { id: "r-2", kind: "point", verbatim: "Conclusion: heifer has extensive lung damage as a result of pneumonia (viral / bacterial infection) ‐ lung lesions result in reduced performance of the animal", marks: null, contextNote: "The scheme prints this as one continuous sentence: 'Conclusion: heifer has extensive lung damage as a result of pneumonia (viral / bacterial infection) ‐ lung lesions result in reduced performance of the animal'. The long dash marks where the typeset 3-mark cell falls inside that sentence in the extraction. No words have been added or removed." },
     ],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-illustration",
           "label": "OFFICIAL QUESTION PAGE",
-          "title": "Agricultural Science 2021 Higher — Q14(c)(ii)",
+          "title": "Official question page",
           "pages": [
                 28,
                 29
           ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.08400256,
+                            0.06175772,
+                            0.92066803,
+                            0.77434679
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0.13440409,
+                            0.20665083,
+                            0.92066803,
+                            0.24584323
+                      ]
+                }
+          ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -22346,22 +22456,42 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
     id: "agsci-2021-hl-q14ciii", topicId: "agsci-4-3-3", conceptId: "herd-level-health-interpretation",
     section: "B", questionRef: "2021 HL Q14(c)(iii)",
-    stem: "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
     questionText: "Comment briefly on the overall health of the seven animals based on the report.",
     tariffModel: {"kind":"fixed","notation":"4"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "There is a lot of liver damage across the age of cattle on the farm and the lung health is better for the majority of cattle", marks: 4, contextNote: "One comment, 4 marks, and it must cover BOTH organs: widespread liver damage regardless of age, set against generally better lungs. The evidence is in the report — six of the seven animals score 2 or worse on liver, while five of seven score 1 on lung. The long dash marks where the typeset 4-mark cell falls inside the scheme's single continuous sentence; no words have been added or removed." },
     ],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-illustration",
           "label": "OFFICIAL QUESTION PAGE",
-          "title": "Agricultural Science 2021 Higher — Q14(c)(iii)",
+          "title": "Official question page",
           "pages": [
                 28,
                 29
           ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.08400256,
+                            0.06175772,
+                            0.92066803,
+                            0.77434679
+                      ]
+                },
+                {
+                      "p": 29,
+                      "r": [
+                            0.13440409,
+                            0.34679335,
+                            0.92066803,
+                            0.36579572
+                      ]
+                }
+          ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -23831,13 +23961,24 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-text",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Agricultural Science 2020 Higher — Q5(a)(i)",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
           "pages": [
                 5
           ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.08736266,
+                            0.32304038,
+                            0.92402814,
+                            0.38004751
+                      ]
+                }
+          ],
           "attribution": "SEC Agricultural Science 2020 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the original page for the published wording, photographs, tables and examination context."
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
     },
   } as SecCard,
   {

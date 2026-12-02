@@ -73668,7 +73668,7 @@
   "year": 2010,
   "section": "A",
   "questionRef": "2010 OL Section A Q7",
-  "questionText": "Name three types of flour used in home baking and give one different culinary use of each. Type of flour Culinary use 1. 1. 2. 2. 3. 3.",
+  "questionText": "Name three types of flour used in home baking and give one different culinary use of each.",
   "stem": "",
   "figureKey": "",
   "labelKey": [],
@@ -73687,7 +73687,7 @@
      0,
      1
     ],
-    "contextNote": "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Choose a different type of flour for each pair."
    },
    {
     "id": "use-1",
@@ -73698,7 +73698,7 @@
      0,
      1
     ],
-    "contextNote": "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Give one different culinary use of this same flour."
    },
    {
     "id": "flour-2",
@@ -73709,7 +73709,7 @@
      0,
      1
     ],
-    "contextNote": "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Choose a different type of flour for each pair."
    },
    {
     "id": "use-2",
@@ -73720,7 +73720,7 @@
      0,
      1
     ],
-    "contextNote": "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Give one different culinary use of this same flour."
    },
    {
     "id": "flour-3",
@@ -73731,7 +73731,7 @@
      0,
      1
     ],
-    "contextNote": "Choose a different type in each pair. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Choose a different type of flour for each pair."
    },
    {
     "id": "use-3",
@@ -73742,7 +73742,7 @@
      0,
      1
     ],
-    "contextNote": "One different culinary use matching this same flour. Complete printed table: Type of flour Culinary use 1. wholemeal /wheat meal / brown 1. brown bread / scones 2. white / plain / cream 2. pastry, bread, scones, sauces, etc. 3. self raising flour, strong flour, gluten 3. cakes, yeast baking, coeliac products, free flour, high ratio flour, spelt, biscuits, etc. bleached/unbleached, corn flour etc."
+    "contextNote": "Give one different culinary use of this same flour."
    }
   ],
   "sourceMaterial": {
@@ -73784,6 +73784,32 @@
      "flour-3",
      "use-3"
     ]
+   }
+  ],
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "label": "Original answer table",
+    "title": "2010 OL Section A Q7 — original marking scheme",
+    "sourceFileid": "LC098GLP000EV",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.08736266,
+       0.72684086,
+       0.92570819,
+       0.90023753
+      ]
+     }
+    ],
+    "displayInline": true,
+    "attribution": "SEC Home Economics 2010 marking scheme — © State Examinations Commission.",
+    "presentationNote": "Read the complete original guidance once, then use the matching scoring controls below."
    }
   ]
  },
@@ -108178,7 +108204,7 @@
     "kind": "point",
     "verbatim": "Water-soluble — B, C.",
     "marks": null,
-    "contextNote": "The scheme prints 6 marks for the complete question, with no per-answer allocation or partial-credit ladder. Check the complete response; no separate answer marks have been inferred. One example of this required vitamin class."
+    "contextNote": "6 marks for the complete question. Give both classes and one example of each."
    },
    {
     "id": "class-2",
@@ -145237,7 +145263,7 @@
      0,
      4
     ],
-    "contextNote": "Choose THREE different floor coverings. Give the description of selected covering 1; the source gives no separate name tariff and no internal description split. Complete original paired models: Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc."
+    "contextNote": "Describe one of your three different floor coverings."
    },
    {
     "id": "properties-1",
@@ -145249,7 +145275,7 @@
      1,
      2
     ],
-    "contextNote": "Two properties of the SAME selected covering 1. Keep properties paired with its description. Cork, linoleum and concrete are accepted names only; no models are invented. Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc.",
+    "contextNote": "Give two properties of this same floor covering.",
     "parts": [
      {
       "id": "point-1",
@@ -145280,7 +145306,7 @@
      0,
      4
     ],
-    "contextNote": "Choose THREE different floor coverings. Give the description of selected covering 2; the source gives no separate name tariff and no internal description split. Complete original paired models: Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc."
+    "contextNote": "Describe one of your three different floor coverings."
    },
    {
     "id": "properties-2",
@@ -145292,7 +145318,7 @@
      1,
      2
     ],
-    "contextNote": "Two properties of the SAME selected covering 2. Keep properties paired with its description. Cork, linoleum and concrete are accepted names only; no models are invented. Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc.",
+    "contextNote": "Give two properties of this same floor covering.",
     "parts": [
      {
       "id": "point-1",
@@ -145323,7 +145349,7 @@
      0,
      4
     ],
-    "contextNote": "Choose THREE different floor coverings. Give the description of selected covering 3; the source gives no separate name tariff and no internal description split. Complete original paired models: Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc."
+    "contextNote": "Describe one of your three different floor coverings."
    },
    {
     "id": "properties-3",
@@ -145335,7 +145361,7 @@
      1,
      2
     ],
-    "contextNote": "Two properties of the SAME selected covering 3. Keep properties paired with its description. Cork, linoleum and concrete are accepted names only; no models are invented. Description: Ceramic tiles - made of water, clay and minerals; can be glazed or unglazed; variety of sizes and shapes; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; stain resistant; fire resistant; cold; crack/chip easily; etc. | Description: Flagstone/cut stone – various shapes; natural colours; may have uneven textures; etc. Properties: Hard wearing; cold underfoot; chips easily; etc. | Description: Slate - fine-grained, foliated metamorphic rock; etc. Properties: Hard wearing; warm underfoot; uneven texture; dark colours; slightly absorbent; easy to clean; etc. | Description: Marble/travertine e.g. limestone refined into the individual tiles and slabs; flecks of colour; etc. Properties: Cold underfoot; chips easily; available in a variety of colours; etc. | Description: Stone carpeting – gravel based mixture poured on subfloor and sealed when set; etc. Properties: Hard-wearing; easy to clean; low maintenance; range of colours, designs and sizes; hard underfoot; etc. | Description: Mosaics – a mixture of glass, metal, resin and stone in various textures and colours; etc. Properties: Decorative; hard wearing; etc. | Description: Wood: strip – strips of hardwood e.g. oak, beech, maple or soft wood e.g. pine, spruce, tongue and grooved to form a smooth finish; strips vary in thickness; may be solid wood or laminated with a plastic veneer; etc. Block Parquet – blocks of hard wood laid in a herringbone pattern; etc. Mosaic – blocks of hard wood laid in a basket weave pattern; etc. Properties: Attractive; durable; low maintenance; most are ready sealed; noisy; cold; marked and scratched easily; etc. | Description: Vinyl: resin, plasticiser, pigment and filler put together under heat and pressure on to an alkali-resistant backing; may have a foam backing for extra thickness; patterns may be marbled, flecked, embossed, veined or striped; sheets or tiles; etc. Properties: Warm and soft underfoot; durability varies with thickness; scorches and melts when subjected to heat; easy to clean and maintain, stain resistant; huge variety in colour, design and texture; quiet; etc. | Description: Carpet: woven – fabric pile is woven on to hessian backing; cut pile Axminster weave allows for unlimited range of colours and designs; continuous strand Wilton weave limits number of colours; thicker carpet; etc. Tufted – tufts of pile inserted into a woven backing, held In place with adhesive and backed with foam; carpet tiles - graded as light, medium, heavy and general; 100% wool; 80% wool and 20% nylon; etc. Properties: Wide variety of colours, patterns and textures; good insulator and noise absorber; non slip; easy to maintain; hard wearing; etc. Accept: cork; linoleum; concrete; etc.",
+    "contextNote": "Give two properties of this same floor covering.",
     "parts": [
      {
       "id": "point-1",
@@ -145395,6 +145421,42 @@
      "description-3",
      "properties-3"
     ]
+   }
+  ],
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "label": "Original answer table",
+    "title": "2018 HL Section C E1 Q1(b)(ii) — original marking scheme",
+    "sourceFileid": "LC098ALP000EV",
+    "pages": [
+     18,
+     19
+    ],
+    "regions": [
+     {
+      "p": 18,
+      "r": [
+       0.15789827,
+       0.57962753,
+       0.91715379,
+       0.87775562
+      ]
+     },
+     {
+      "p": 19,
+      "r": [
+       0.15789827,
+       0.06651463,
+       0.87683934,
+       0.75779173
+      ]
+     }
+    ],
+    "displayInline": true,
+    "attribution": "SEC Home Economics 2018 marking scheme — © State Examinations Commission.",
+    "presentationNote": "Read the complete original guidance once, then use the matching scoring controls below."
    }
   ]
  },
@@ -170335,7 +170397,7 @@
      0,
      3
     ],
-    "contextNote": "Select Professional service 1 of 2 DIFFERENT options, keeping the SAME option throughout its criteria. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative. Complete original paired pool: Architect: provide information and advice on site-purchase, location and orientation of house; design house plans suitable for family needs; submit plans as part of planning application; advice on suitable building contractor; carry out on-site visits; supervise and advice on the construction of the house; etc. Surveyor: complete a building survey of a property; highlight any potential problems that could affect future design and building of the house; advice on how to rectify defects/problems and provide solutions; etc. Engineer: provide advice on house design and construction; check house plans to ensure they are compliant with current legislation; oversee building of the house; advice on problems that may arise during construction; etc. Solicitor: advice on legal aspect of building, buying and selling a house; advice on planning regulations; check title deeds and land registry to confirm ownership; check rights of way; etc. Builder: provide a detailed contract with prices for each stage of building, including dates of completion; prepare site for laying foundations; construction of house and finishing exterior according to architect’s drawings; etc. Electrician; Plummer; Plasterer; Interior Designer; etc."
+    "contextNote": "Name one of your two different professional services."
    },
    {
     "id": "details-1",
@@ -170347,7 +170409,7 @@
      1,
      2
     ],
-    "contextNote": "For the SAME selected Professional service 1, use the matching original guidance above. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative."
+    "contextNote": "Describe this same professional service."
    },
    {
     "id": "name-2",
@@ -170358,7 +170420,7 @@
      0,
      3
     ],
-    "contextNote": "Select Professional service 2 of 2 DIFFERENT options, keeping the SAME option throughout its criteria. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative. Complete original paired pool: Architect: provide information and advice on site-purchase, location and orientation of house; design house plans suitable for family needs; submit plans as part of planning application; advice on suitable building contractor; carry out on-site visits; supervise and advice on the construction of the house; etc. Surveyor: complete a building survey of a property; highlight any potential problems that could affect future design and building of the house; advice on how to rectify defects/problems and provide solutions; etc. Engineer: provide advice on house design and construction; check house plans to ensure they are compliant with current legislation; oversee building of the house; advice on problems that may arise during construction; etc. Solicitor: advice on legal aspect of building, buying and selling a house; advice on planning regulations; check title deeds and land registry to confirm ownership; check rights of way; etc. Builder: provide a detailed contract with prices for each stage of building, including dates of completion; prepare site for laying foundations; construction of house and finishing exterior according to architect’s drawings; etc. Electrician; Plummer; Plasterer; Interior Designer; etc."
+    "contextNote": "Name one of your two different professional services."
    },
    {
     "id": "details-2",
@@ -170370,7 +170432,7 @@
      1,
      2
     ],
-    "contextNote": "For the SAME selected Professional service 2, use the matching original guidance above. Architect, Surveyor, Engineer, Solicitor and Builder have full printed models. Electrician, Plummer, Plasterer and Interior Designer are printed by name only; no description model is invented for these or another valid alternative."
+    "contextNote": "Describe this same professional service."
    }
   ],
   "sourceMaterial": {
@@ -170401,6 +170463,42 @@
      "name-2",
      "details-2"
     ]
+   }
+  ],
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "label": "Original answer guidance",
+    "title": "2020 OL Section C E1 Q1(a)(iii) — original marking scheme",
+    "sourceFileid": "LC098GLP000EV",
+    "pages": [
+     14,
+     15
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.08566821,
+       0.68296277,
+       0.92219309,
+       0.88725771
+      ]
+     },
+     {
+      "p": 15,
+      "r": [
+       0.08566821,
+       0.03919612,
+       0.90875494,
+       0.21260928
+      ]
+     }
+    ],
+    "displayInline": true,
+    "attribution": "SEC Home Economics 2020 marking scheme — © State Examinations Commission.",
+    "presentationNote": "Read the complete original guidance once, then use the matching scoring controls below."
    }
   ]
  },

@@ -58,6 +58,7 @@ rows3m=[]
 for i,route in [(1,'angles'),(2,'depths')]:
  rows3m += [pt(S('angle of incidence / i','// real depth',piece=i,psep='//'),6,route=route),pt(S('angle of refraction / r','// apparent depth',piece=i,psep='//'),6,route=route)]
 rows3m.append(R('critical angle',12,route='critical-angle',units=[6,6],note='Critical angle alone is a complete accepted 12-mark method. General reference to angles or height earns 6. Measurements may be inferred from the diagram.'))
+rows3m.append(R('partial answer e.g. angles / height',6,route='partial',alone=True,note='The scheme awards 6 marks for this partial answer instead of the full method. Measurements may be inferred from the diagram.'))
 B('3ii','Q3(ii)',3,'What measurements did the student take?',None,6,rows3m,'phys-2-3',12,stem=[STEM3])
 B('3iii','Q3(iii)',3,'How were these measurements used to calculate the refractive index of the','substance?',6,[FR(6,(92,459,333,493),'(n=) sini/(sinr) //(n=) (real depth)/(apparent depth) // (n=) 1/(sinc)',10,note='Choose the formula matching your experiment. One equation error: 7; partial substitution: 4.')],'phys-2-3',10,stem=[STEM3],fig='q3-index-solution')
 B('3iv','Q3(iv)',3,'Why did the student repeat the experiment?',None,6,[R('for increased accuracy / to get average / to draw a graph',6,note='Partial answer: 3 marks.')],'phys-2-3',6,stem=[STEM3])

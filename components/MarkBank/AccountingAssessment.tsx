@@ -3,7 +3,6 @@ import React from 'react';
 import { UNPRINTED_ANSWER, type AccountingRubric, type SecRubricCard } from '../../types/markBank';
 import SourceMaterialReader from './SourceMaterialReader';
 import { ClaimRow } from './ClaimRows';
-import { COLORS } from '../../design/tokens';
 
 export const accountingScoreId = 'accounting:allocation' as const;
 export type AccountingScoreId = typeof accountingScoreId | `accounting:row:${string}`;
@@ -18,6 +17,9 @@ export function accountingMark(maximum: number, value = 0): number {
 /** The task's marks: the claimed rows' marks, never above the task. A task without rows, or a session saved
  * before its rows existed (no row claimed, a stepper figure kept), keeps the stepper's figure. */
 export function accountingMarks(card: SecRubricCard & { rubric: AccountingRubric }, scores: Partial<Record<string, number>>): number {
+  // Incomplete or misassociated extracts cannot award credit, including claims
+  // restored from a session saved before the source-only repair.
+  if (card.rubric.sourceOnlyAssessment) return accountingMark(card.totalMarks, scores[accountingScoreId]);
   const rows = card.rubric.rows ?? [];
   const claimed = rows.filter(row => (scores[accountingRowScoreId(row.id)] ?? 0) > 0);
   if (!claimed.length) return accountingMark(card.totalMarks, scores[accountingScoreId]);
@@ -48,13 +50,13 @@ const AccountingAssessment: React.FC<{
       </section>
     );
   }
-  if (rows?.length && onClaim) {
+  if (rows?.length && onClaim && !card.rubric.sourceOnlyAssessment) {
     const claimed = accountingMarks(card, scores);
     return (
       <section aria-label="Accounting assessment">
         <p style={{ fontWeight: 700, margin: '0 0 4px' }}>Claim each figure the scheme prices.</p>
         <p style={{ color: 'var(--mb-muted)', margin: '0 0 12px', fontSize: 13 }}>
-          The scheme\u2019s own lines with their marks, as printed; {claimed} of {card.totalMarks} marks claimed.
+          The scheme’s own lines with their marks, as printed; {claimed} of {card.totalMarks} marks claimed.
         </p>
         <div role="list" aria-label="Scheme rows">
           {rows.map(row => {
@@ -83,8 +85,13 @@ const AccountingAssessment: React.FC<{
       <p style={{ color: 'var(--mb-muted)', margin: '0 0 16px', fontSize: 13 }}>
         {card.rubric.allocationNote}
       </p>
+      {card.rubric.sourceOnlyAssessment && (
+        <p style={{ margin: '0 0 12px', fontSize: 13 }}>
+          Assess {card.questionRef} only. The printed pages may also show other parts.
+        </p>
+      )}
       <SourceMaterialReader source={card.rubric.solution} subjectId={card.subjectId}
-        year={card.year} paperFileid={card.paperFileid!} />
+        year={card.year} paperFileid={card.paperFileid!} embedded={card.rubric.sourceOnlyAssessment} />
       <p style={{ color: 'var(--mb-muted)', margin: '16px 0', fontSize: 13 }}>
         Use the printed marks and any calculation or transfer penalties. Record the marks
         earned for this task, including partial credit for workings.
@@ -98,7 +105,7 @@ const AccountingAssessment: React.FC<{
           onClick={() => onScore(accountingMark(card.totalMarks, selected - 0.5))}>−</button>
         <input id={`accounting-score-${card.id}`} type="number" inputMode="decimal"
           min={0} max={card.totalMarks} step={0.5} value={selected}
-          style={{ ...control, width: 100, background: COLORS.accent, color: '#171717', textAlign: 'center' }}
+          style={{ ...control, width: 100, textAlign: 'center' }}
           onChange={event => onScore(accountingMark(card.totalMarks, Number(event.currentTarget.value)))} />
         <button type="button" aria-label="Add half a mark" disabled={selected === card.totalMarks}
           style={{ ...control, cursor: selected === card.totalMarks ? 'default' : 'pointer' }}

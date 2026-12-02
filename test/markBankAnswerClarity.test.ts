@@ -59,6 +59,7 @@ import { CARDS as TECHNOLOGY_ORDINARY } from '../components/MarkBank/cards/techn
 import technologyExclusions from '../scripts/markbank/authoring/exclusions/technology.json';
 import { CARDS as BUSINESS_ORDINARY } from '../components/MarkBank/cards/business/ordinary';
 import { businessExpectedLayout } from '../components/MarkBank/businessRubric';
+import businessCumulativePolicy from '../scripts/markbank/audit-20261130/business-cumulative-policy.json';
 import { isPointCard, isRubricCard, rowPartsReconcile, type ArtRubric, type BusinessRubric, type GeographyAllocation, type IrishAllocation, type SecRubricCard } from '../types/markBank';
 import { geographyAchievable, geographyAllocationMax } from '../components/MarkBank/cards/geography/allocation';
 
@@ -530,6 +531,8 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['They dressed badly', 'wore shaggy jackets', 'kept their hands in their pockets', 'did not speak clearly.'],
       ['To watch over everyone', 'To warn in a friendly was those who are misbehaving', 'To report to ministers if necessary'],
       ['Training', 'Maintenance allowance', 'Bonus pay'],
+      // 2010 Early Modern Q2: the original scheme prices any three novelties at 2M each.
+      ['Venetian prisms', 'European books', 'Paintings and engravings', 'Sundials', 'Clocks', 'Maps'],
     ]);
     // A row that is the scheme pricing an answer it does not print says so.
     // ("ONE valid export (e.g. wool, butter, etc.)" prints its examples, so it is an answer.)
@@ -664,6 +667,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       'hist-2013-hl-lm-s1-q2b',
       'hist-2013-ol-em-s1-q2a',
       'hist-2013-ol-em-s1-q2b',
+      'hist-2013-ol-lm-s3t6a-q4', // The scheme's positive and negative readings remain separate paragraphs.
       'hist-2014-ol-em-s1-q2b',
       'hist-2015-hl-em-s1-q2b',
       'hist-2015-ol-em-s1-q2b',
@@ -712,10 +716,11 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     expect(residue).toEqual(accountingResidue.tasks.map(task => task.id).sort());
     for (const task of accountingResidue.tasks) expect(task.reason.length, task.id).toBeGreaterThan(0);
     // A part the scheme prices only through its section total is one flagged block row; pinned so it cannot grow unnoticed.
-    // June's, then each carded deferred sitting's (2022 Higher: three theory parts priced by their section total).
+    // June's, then each carded deferred sitting's remaining parser-inferred parts. The audit confirms
+    // the printed whole-task awards for deferred 2022 Q4(b) and Q6(d), so those no longer carry an inferred flag.
     expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && card.id.includes('-deferred-')).map(card => card.id).sort())
-      .toEqual(['acc-2022-hl-deferred-q3(c)', 'acc-2022-hl-deferred-q4(b)', 'acc-2022-hl-deferred-q6(d)']);
-    expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && !card.id.includes('-deferred-')).map(card => card.id).sort()).toEqual(["acc-2010-hl-q9(c)", "acc-2010-ol-q5(a)(i)", "acc-2010-ol-q5(b)(iv)", "acc-2011-hl-q2(c)", "acc-2011-hl-q4(b)", "acc-2011-hl-q5(c)", "acc-2011-ol-q4(c)", "acc-2011-ol-q5(d)", "acc-2011-ol-q8(a)(i)", "acc-2011-ol-q8(b)", "acc-2012-hl-q4(d)", "acc-2012-hl-q4(e)", "acc-2012-hl-q5(b)", "acc-2012-ol-q4(d)", "acc-2012-ol-q5(c)", "acc-2012-ol-q5(d)", "acc-2013-hl-q7(c)", "acc-2013-ol-q5(c)", "acc-2013-ol-q5(d)", "acc-2014-hl-q6(e)", "acc-2014-hl-q7(e)", "acc-2014-ol-q6(e)", "acc-2014-ol-q9(c)", "acc-2015-hl-q4(d)", "acc-2015-hl-q4(e)", "acc-2015-ol-q5(a)", "acc-2015-ol-q5(d)", "acc-2015-ol-q9(f)", "acc-2016-hl-q3(c)", "acc-2016-hl-q5(c)", "acc-2016-hl-q6(e)", "acc-2016-hl-q7(b)", "acc-2016-ol-q5(d)", "acc-2017-hl-q2(b)", "acc-2017-hl-q3(b)", "acc-2017-hl-q5(c)", "acc-2017-hl-q6(e)", "acc-2017-hl-q9(e)", "acc-2017-ol-q5(d)", "acc-2017-ol-q7(e)", "acc-2017-ol-q9(f)", "acc-2018-hl-q2(d)", "acc-2018-hl-q3(b)", "acc-2018-hl-q4(c)", "acc-2018-hl-q5(c)", "acc-2018-hl-q6(b)", "acc-2018-hl-q7(e)", "acc-2018-hl-q8(b)(iv)", "acc-2018-hl-q9(c)", "acc-2018-ol-q5(c)", "acc-2018-ol-q5(d)", "acc-2018-ol-q8(g)", "acc-2018-ol-q9(c)", "acc-2019-hl-q3(b)", "acc-2019-hl-q5(c)", "acc-2019-hl-q6(d)", "acc-2019-hl-q8(e)", "acc-2019-hl-q9(e)", "acc-2019-ol-q9(f)", "acc-2020-hl-q2(b)", "acc-2020-hl-q4(e)", "acc-2020-hl-q6(e)", "acc-2021-hl-q5(c)", "acc-2021-hl-q7(b)", "acc-2022-hl-q3(c)", "acc-2022-ol-q5(a)(ii)", "acc-2023-hl-q5(c)", "acc-2023-hl-q7(e)", "acc-2023-ol-q5(a)(ii)", "acc-2023-ol-q5(b)(iii)", "acc-2024-hl-q4(d)", "acc-2024-hl-q5(c)", "acc-2024-hl-q7(e)", "acc-2024-hl-q9(e)", "acc-2024-ol-q5(a)(i)", "acc-2024-ol-q5(a)(iv)", "acc-2024-ol-q5(c)", "acc-2024-ol-q6(b)", "acc-2024-ol-q8(g)", "acc-2026-hl-q4(c)", "acc-2026-hl-q8(b)(ii)"]);
+      .toEqual(['acc-2022-hl-deferred-q3(c)']);
+    expect(structured.filter(card => card.rubric.rows!.some(row => row.inferred) && !card.id.includes('-deferred-')).map(card => card.id).sort()).toEqual(["acc-2010-hl-q9(c)", "acc-2010-ol-q5(a)(i)", "acc-2010-ol-q5(b)(iv)", "acc-2011-hl-q2(c)", "acc-2011-ol-q4(c)", "acc-2011-ol-q5(d)", "acc-2011-ol-q8(a)(i)", "acc-2011-ol-q8(b)", "acc-2012-hl-q4(d)", "acc-2012-ol-q4(d)", "acc-2012-ol-q5(c)", "acc-2012-ol-q5(d)", "acc-2013-ol-q5(c)", "acc-2013-ol-q5(d)", "acc-2014-hl-q7(e)", "acc-2014-ol-q6(e)", "acc-2014-ol-q9(c)", "acc-2015-hl-q4(d)", "acc-2015-ol-q9(f)", "acc-2017-ol-q5(d)", "acc-2017-ol-q9(f)", "acc-2018-ol-q5(c)", "acc-2018-ol-q5(d)", "acc-2018-ol-q8(g)", "acc-2018-ol-q9(c)", "acc-2019-hl-q9(e)", "acc-2019-ol-q9(f)", "acc-2022-ol-q5(a)(ii)", "acc-2023-ol-q5(a)(ii)", "acc-2023-ol-q5(b)(iii)", "acc-2024-hl-q7(e)", "acc-2024-ol-q5(a)(i)", "acc-2024-ol-q5(a)(iv)", "acc-2024-ol-q5(c)", "acc-2024-ol-q8(g)"]);
   });
 
   it('Applied Maths: every published step shows the lines it prices as a crop of the scheme page, or the card is in the residue with its reason', () => {
@@ -932,13 +937,14 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,766 from the text layer (stage A), 15 from a hand-checked slice, 198 from the page's geometry (stage B: tables, ticks, rings, True/False columns).
+    // 1,765 from the text layer, 16 hand-checked slices (including the repaired
+    // 2013 True/False table), 198 from page geometry.
     // The six cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts.
     // A deferred sitting's rows are cut from its scheme page at the printed headings (deferred_lib.py), so read as
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
     expect(lifted).toHaveLength(1979 + 55 + 68 + 49);
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(198);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(15 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(16 + 55 + 68 + 49);
     for (const card of lifted) {
       const { text: corpus, cells } = schemeText(card.year, card.level, card.paperFileid?.endsWith('-deferred'));
       const expected = card.rubric.expected!;
@@ -961,10 +967,14 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         }
       }
     }
-    // A row sits under the response it names, or in one pool the responses draw from.
+    // Explicit cumulative totals cannot be filled by one sample answer. The
+    // chart source has a separate reviewed reference rule.
+    expect(lifted.filter(card => businessExpectedLayout(card.rubric)?.kind === 'reference').map(card => card.id).sort())
+      .toEqual([...businessCumulativePolicy.scope, 'bus-2023-hl-s3-q8c'].sort());
+    // Other rows sit under the response they name, or in one pool.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15, 1721 + 157]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15, 1721 + 157 - 210]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;

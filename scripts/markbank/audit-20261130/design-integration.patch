@@ -1,0 +1,196 @@
+diff --git a/components/MarkBank/AccountingAssessment.tsx b/components/MarkBank/AccountingAssessment.tsx
+index 78c31b01..9b4463ff 100644
+--- a/components/MarkBank/AccountingAssessment.tsx
++++ b/components/MarkBank/AccountingAssessment.tsx
+@@ -19,0 +20,3 @@ export function accountingMarks(card: SecRubricCard & { rubric: AccountingRubric
++  // Incomplete or misassociated extracts cannot award credit, including claims
++  // restored from a session saved before the source-only repair.
++  if (card.rubric.sourceOnlyAssessment) return accountingMark(card.totalMarks, scores[accountingScoreId]);
+@@ -50 +53 @@ const AccountingAssessment: React.FC<{
+-  if (rows?.length && onClaim) {
++  if (rows?.length && onClaim && !card.rubric.sourceOnlyAssessment) {
+@@ -79,0 +83,5 @@ const AccountingAssessment: React.FC<{
++      {card.rubric.sourceOnlyAssessment && (
++        <p className="mb-scheme-sub">
++          Assess {card.questionRef} only. The printed pages may also show other parts.
++        </p>
++      )}
+@@ -81 +89 @@ const AccountingAssessment: React.FC<{
+-        year={card.year} paperFileid={card.paperFileid!} />
++        year={card.year} paperFileid={card.paperFileid!} embedded={card.rubric.sourceOnlyAssessment} />
+diff --git a/components/MarkBank/BusinessRubricPanel.tsx b/components/MarkBank/BusinessRubricPanel.tsx
+index 4d6fac8e..6ff8f474 100644
+--- a/components/MarkBank/BusinessRubricPanel.tsx
++++ b/components/MarkBank/BusinessRubricPanel.tsx
+@@ -61,0 +62,14 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
++      {layout?.kind === 'reference' && (
++        <section aria-label={`Scheme responses, page ${rubric.expected!.page}`} style={{ marginBlock: 'var(--space-4)' }}>
++          <p style={HEAD}>What the scheme printed · page {rubric.expected!.page}</p>
++          <ul style={{ display: 'grid', gap: 'var(--space-3)', paddingInlineStart: 'var(--space-6)' }}>
++            {layout.items.map(item => (
++              <li key={item.id}>
++                {item.text}
++                {item.detail?.map((detail, index) => <p key={index}>{detail}</p>)}
++              </li>
++            ))}
++          </ul>
++          <p style={MUTED}>Compare your answer with the scheme, then use the published mark allocations below.</p>
++        </section>
++      )}
+diff --git a/components/MarkBank/SessionScreen.tsx b/components/MarkBank/SessionScreen.tsx
+index 79156201..dc1b64da 100644
+--- a/components/MarkBank/SessionScreen.tsx
++++ b/components/MarkBank/SessionScreen.tsx
+@@ -50 +49,0 @@ import { quietFocus } from '../../hooks/useModal';
+-import { emphasisSegments } from './questionEmphasis';
+@@ -1934,72 +1933,3 @@ const LabelKeyPanel: React.FC<{ keys: LabelKey[] }> = ({ keys }) => {
+-/**
+- * Which emphasis the command clause carries.
+- *
+- * 'rule' is a weighted underline in the brand orange, sitting clear of the
+- * descenders. 'marker' is a highlighter sweep that fills only the lower part of
+- * the line.
+- *
+- * The rule is the default, and the deciding factor was the wrap. A fill has an
+- * area, and the moment a clause runs onto a second line those two areas stack
+- * into a block — the slab this whole file is written to avoid — so the marker
+- * only ever looks right on clauses that happen to fit one line, and no clause
+- * splitter can promise that at every viewport width. A rule has no area: two
+- * lines of it read as two underlines, which is what an underline is supposed to
+- * look like. It degrades instead of breaking.
+- *
+- * Orange, not yellow. The accent means "this is the instruction, this is what
+- * you are being asked to do", which is exactly the job here — and it can never
+- * be misread as "correct", because it is printed on the question, before the
+- * student has seen a marking scheme or claimed a single mark.
+- */
+-export type Emphasis = 'marker' | 'rule';
+-export const EMPHASIS: Emphasis = 'rule';
+-
+-/** Warm yellow. Behind black serif it keeps contrast where orange muddies it. */
+-const MARKER = 'rgba(247, 201, 72, 0.55)';
+-
+-const MARKER_STYLE: React.CSSProperties = {
+-  // An inset shadow rather than a gradient: 0.4em of ink laid along the bottom
+-  // of the line box, so the sweep sits under the x-height instead of boxing the
+-  // whole line. A gradient would do the same job, but this file is guarded
+-  // against gradients — a rule worth keeping, since the one place a gradient is
+-  // defensible is not worth the exception that lets the next one in.
+-  boxShadow: `inset 0 -0.4em 0 ${MARKER}`,
+-  // The 0.1em bleed past each end is what stops it reading as a rectangle, and
+-  // `clone` gives a wrapped clause a sweep per line rather than one long band.
+-  padding: '0 0.1em',
+-  boxDecorationBreak: 'clone',
+-  WebkitBoxDecorationBreak: 'clone',
+-};
+-
+-const RULE_STYLE: React.CSSProperties = {
+-  // text-decoration, not a background gradient. A gradient on an inline box is
+-  // painted ONCE across all of its line fragments, so the earlier gradient rule
+-  // underlined a wrapped clause's first line and left the second bare. The
+-  // decoration is drawn per line by the text engine, at a position the font
+-  // itself declares — which is also why it stays right at any size.
+-  textDecorationLine: 'underline',
+-  textDecorationColor: ACCENT,
+-  // Heavy enough to read as drawn rather than as a hyperlink, light enough that
+-  // it never competes with the 20px serif above it.
+-  textDecorationThickness: '2.5px',
+-  // Below the descenders, and NOT skipping ink around them: a rule with notches
+-  // cut out of it for every g and y reads as an artefact. 0.28em is measured,
+-  // not guessed — at 0.18em the rule grazed the tails of Source Serif's g, p and
+-  // y, and by 0.32em it had come loose from the words it belongs to.
+-  textUnderlineOffset: '0.28em',
+-  textDecorationSkipInk: 'none',
+-};
+-
+-/**
+- * The command clause, emphasised. Everything around it — the method and the
+- * scope — stays plain, which is what keeps the mark sleek on a question that
+- * runs to two or three lines.
+- */
+-const Clause: React.FC<{ text: string }> = ({ text }) => (
+-  <>
+-    {/* One mark, or one per alternative of an either/or choice (questionEmphasis). */}
+-    {emphasisSegments(text).map((segment, i) => (segment.marked
+-      ? <span key={i} style={EMPHASIS === 'rule' ? RULE_STYLE : MARKER_STYLE}>{segment.text}</span>
+-      : <React.Fragment key={i}>{segment.text}</React.Fragment>))}
+-  </>
+-);
++/** Preserve the examination's wording without adding an underline that could
++ * be mistaken for a source instruction (for example “the underlined term”). */
++const Clause: React.FC<{ text: string }> = ({ text }) => <>{text}</>;
+@@ -2923 +2852,0 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
+-  const printedQuestionReplacesText = Boolean(questionFigure && questionFigure.includesPrompt !== false);
+@@ -2924,0 +2854,4 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
++  const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
++  const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false) && sourceMaterial?.kind === 'source-question'
++    && (assessmentCard.subjectId === 'maths' || sourceMaterial.displayInline) ? sourceMaterial : undefined;
++  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
+@@ -2929 +2862 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
+-  const sourceReaders = sourceMaterials.map((source, index) => {
++  const sourceReaders = sourceMaterials.filter(source => source !== printedSource).map((source, index) => {
+@@ -2938,0 +2872 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
++        embedded={source.displayInline}
+@@ -3250,0 +3185,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
++            {(assessmentCard.practiceFocus || (printedSource && assessmentCard.subjectId === 'maths')) && <p style={{ margin: '12px 0', color: INK, fontWeight: 600 }}>
++              Practise: {assessmentCard.practiceFocus || `${assessmentCard.questionRef} only. The printed page may include other parts for context.`}
++            </p>}
++
++            {printedSource && printedPaperFileid && <SourceMaterialReader
++              key={assessmentCard.id} source={printedSource} subjectId={assessmentCard.subjectId}
++              questionRef={assessmentCard.questionRef} year={assessmentCard.year}
++              paperFileid={printedPaperFileid} embedded
++            />}
++
+@@ -3260 +3204 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
+-                  imgStyle={{ maxWidth: '100%', maxHeight: 720, objectFit: 'contain', display: 'block' }}
++                  imgStyle={{ maxWidth: '100%', height: 'auto', objectFit: 'contain', display: 'block' }}
+@@ -3295,5 +3239 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
+-            {assessmentCard.practiceFocus && <p style={{ marginTop: 12, color: INK, fontWeight: 700 }}>
+-              Practise: {assessmentCard.practiceFocus}
+-            </p>}
+-
+-            {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
++            {figure && !figure.solution && (
+@@ -3460,0 +3401,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
++                  {figure?.solution && !mathematicsCard && <figure style={{ margin: '16px 0' }}>
++                    <FigureZoom src={figureUrl(figure.src)} alt={figure.alt}
++                      imgWrapStyle={{ textAlign: 'center' }}
++                      imgStyle={{ maxWidth: '100%', height: 'auto', display: 'inline-block' }}
++                      kicker="Marking scheme" caption={figure.attribution}
++                      captionStyle={{ marginTop: 8, font: `400 10.5px/1.4 ${SANS}`, color: LABEL }} />
++                  </figure>}
++
+diff --git a/components/MarkBank/claim-rows.css b/components/MarkBank/claim-rows.css
+index 05885403..51ecdf07 100644
+--- a/components/MarkBank/claim-rows.css
++++ b/components/MarkBank/claim-rows.css
+@@ -17 +17,3 @@ button.mb-claim-row > .ui-mark { margin-left: 0; }
+-button.mb-claim-row:disabled { cursor: default; opacity: .5; }
++/* Keep the scheme readable when a competing route locks this control. */
++button.mb-claim-row:disabled { cursor: default; opacity: 1; }
++button.mb-claim-row:disabled > .ui-mark { opacity: .5; }
+diff --git a/components/MarkBank/mathematics.css b/components/MarkBank/mathematics.css
+index 34b78de7..ee0b4709 100644
+--- a/components/MarkBank/mathematics.css
++++ b/components/MarkBank/mathematics.css
+@@ -170,0 +171,19 @@
++
++/* Original question print sits directly on the card; enlargement stays in-app. */
++.mb-printed-source { margin: var(--space-5) 0 0; min-width: 0; color: var(--ink-primary); }
++.mb-printed-source-page + .mb-printed-source-page { margin-top: var(--space-5); }
++.mb-printed-source-page > p,
++.mb-printed-source-attribution,
++.mb-printed-source-transcript { font: 400 13px/18px var(--font-ui); }
++.mb-printed-source-attribution { color: var(--ink-muted); margin: var(--space-3) 0; }
++.mb-printed-source-transcript { margin-top: var(--space-2); }
++.mb-printed-source-transcript summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
++
++.mb-printed-source-enlarge > span {
++  display: inline-flex;
++  align-items: center;
++  gap: var(--space-2);
++}
++
++/* Source edges are content: rounded masks can trim symbols at a crop boundary. */
++.mb-printed-source canvas { border-radius: 0; box-shadow: none; }

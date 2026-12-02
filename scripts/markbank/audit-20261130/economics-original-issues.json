@@ -1,0 +1,476 @@
+{
+  "scope": "Four original Economics issues and their three examples; the two explicit 2+2 explanation awards were also verified in the same source. Wider Economics/category candidates remain open.",
+  "cards": [
+    {
+      "cardId": "econ-2018-ol-sa-q9",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2018/LC034GLP000EV.pdf",
+          "sha256": "78775ef04338061a4895be1f738af595f7604916f5d6362f12c413a08368a754",
+          "pdfPages": [
+            4
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC034GLP000EV.pdf",
+          "sha256": "e14c4bafba98e2e196730f97cc3fd088bef8fd23598c2dbdb89d161cc6155483",
+          "pdfPages": [
+            10
+          ]
+        }
+      ],
+      "questionRegion": {
+        "page": 4,
+        "rect": [
+          52,
+          570,
+          548,
+          720
+        ]
+      },
+      "before": {
+        "id": "econ-2018-ol-sa-q9",
+        "topicId": "economics-0-1",
+        "conceptId": "economic-goods",
+        "level": "ordinary",
+        "year": 2018,
+        "subjectId": "economics",
+        "section": "A",
+        "questionRef": "2018 OL Section A Q9",
+        "questionText": "Use three of the five terms below to complete the explanation for economic goods. Utility Price Quantity Scarce resources Opportunity Cost Economic goods require the use of to produce them and so their use has an . Such goods command a in the marketplace.",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "1 x 9 & 2 x 4",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 17,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "Each term placed",
+            "marks": 17,
+            "openList": true,
+            "contextNote": "The three terms in order: the first correct 9 marks, the other two 4 each. The scheme’s completed sentence: Economic goods require the use of scarce resources to produce them and so their use has an opportunity cost. Such goods command a price in the marketplace.",
+            "group": {
+              "claimMax": 3,
+              "perOption": 9,
+              "options": [
+                "scarce resources",
+                "opportunity cost",
+                "price"
+              ],
+              "perOptionSteps": [
+                9,
+                4,
+                4
+              ]
+            }
+          }
+        ],
+        "notes": ""
+      },
+      "after": {
+        "id": "econ-2018-ol-sa-q9",
+        "topicId": "economics-0-1",
+        "conceptId": "economic-goods",
+        "level": "ordinary",
+        "year": 2018,
+        "subjectId": "economics",
+        "section": "A",
+        "questionRef": "2018 OL Section A Q9",
+        "questionText": "Use three of the five terms below to complete the explanation for economic goods.\n\nUtility · Price · Quantity · Scarce resources · Opportunity Cost\n\nEconomic goods require the use of __________ to produce them and so their use has an __________. Such goods command a __________ in the marketplace.",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "1 x 9 & 2 x 4",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 17,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "Each term placed",
+            "marks": 17,
+            "openList": true,
+            "contextNote": "The three terms in order: the first correct 9 marks, the other two 4 each. The scheme’s completed sentence: Economic goods require the use of scarce resources to produce them and so their use has an opportunity cost. Such goods command a price in the marketplace.",
+            "group": {
+              "claimMax": 3,
+              "perOption": 9,
+              "options": [
+                "scarce resources",
+                "opportunity cost",
+                "price"
+              ],
+              "perOptionSteps": [
+                9,
+                4,
+                4
+              ]
+            }
+          }
+        ],
+        "notes": ""
+      },
+      "bindingBefore": {
+        "pages": [
+          4
+        ]
+      },
+      "bindingAfter": {
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.08736266,
+              0.67695962,
+              0.92066803,
+              0.85510689
+            ]
+          }
+        ]
+      },
+      "finding": "The generic removal of ruled answer lines deleted three semantic blanks. Preserve all five word-bank choices and restore each blank; open exactly Q9, excluding Q8. Published first-correct 9 then 4/4 stays unchanged."
+    },
+    {
+      "cardId": "econ-2026-ol-q14-c-i",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2026/LC034GLP000EV.pdf",
+          "sha256": "a3cb1175a6ae2c487dcf68ec9911ec305bef40b8f829b3381ee9dbae2448d8f2",
+          "pdfPages": [
+            22
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2026/LC034GLP000EV.pdf",
+          "sha256": "6b65f64c2af645626b98fb8ba4ca843b71aae71821af3bcdd364bc2479bdec7d",
+          "pdfPages": [
+            32
+          ]
+        }
+      ],
+      "questionRegion": {
+        "page": 22,
+        "rect": [
+          52,
+          52,
+          548,
+          248
+        ]
+      },
+      "before": {
+        "id": "econ-2026-ol-q14-c-i",
+        "topicId": "economics-1-4",
+        "conceptId": "why-electricity-demand-is-inelastic",
+        "level": "ordinary",
+        "year": 2026,
+        "subjectId": "economics",
+        "section": "B",
+        "questionRef": "2026 OL Q14(c)(i)",
+        "questionText": "Discuss why the demand for electricity is price inelastic.",
+        "stem": "The price elasticity of demand (PED) for electricity is shown below. PED for electricity = - 0.5",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "5",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r-why",
+            "kind": "point",
+            "verbatim": "The demand is inelastic as it less than 1 in absolute terms. The percentage change in quantity demanded is less than the percentage change in price. It is an essential commodity which people need and even if price increases demand will change only slightly.",
+            "marks": 5,
+            "openList": true,
+            "contextNote": "Explain the inelastic reading (|PED| below 1) and why, 5 marks."
+          }
+        ],
+        "notes": ""
+      },
+      "after": {
+        "id": "econ-2026-ol-q14-c-i",
+        "topicId": "economics-1-4",
+        "conceptId": "why-electricity-demand-is-inelastic",
+        "level": "ordinary",
+        "year": 2026,
+        "subjectId": "economics",
+        "section": "B",
+        "questionRef": "2026 OL Q14(c)(i)",
+        "questionText": "Discuss why the demand for electricity is price inelastic.",
+        "stem": "The price elasticity of demand (PED) for electricity is shown below. PED for electricity = - 0.5",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "5",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r-why",
+            "kind": "point",
+            "verbatim": "The demand is inelastic as it less than 1 in absolute terms. The percentage change in quantity demanded is less than the percentage change in price. It is an essential commodity which people need and even if price increases demand will change only slightly.",
+            "marks": 5,
+            "openList": true,
+            "contextNote": "Explain the inelastic reading (|PED| below 1) and why, 5 marks."
+          }
+        ],
+        "notes": ""
+      },
+      "bindingBefore": {
+        "pages": [
+          20,
+          21,
+          22
+        ]
+      },
+      "bindingAfter": {
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "p": 22,
+            "r": [
+              0.08736266,
+              0.06175772,
+              0.92066803,
+              0.29453682
+            ]
+          }
+        ]
+      },
+      "finding": "The task already carries its complete PED -0.5 context. Open only Q14(c)(i) and its stimulus on PDF page22, excluding (a), (b), (ii) and (iii); preserve the five-mark answer."
+    },
+    {
+      "cardId": "econ-2011-ol-sb-q2-b",
+      "reviewedAt": "2026-12-01",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2011/LC034GLP000EV.pdf",
+          "sha256": "29e146253937a6f1dc9e074e0ee4d7614f5c071e485a6e0785b601f189749cee",
+          "pdfPages": [
+            5
+          ]
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC034GLP000EV.pdf",
+          "sha256": "d5bb3499ce208b5e31000ee582d5837e56d98014b51c4d7540af8861e9f15d36",
+          "pdfPages": [
+            12
+          ]
+        }
+      ],
+      "questionRegion": {
+        "page": 5,
+        "rect": [
+          52,
+          380,
+          565,
+          543
+        ]
+      },
+      "before": {
+        "id": "econ-2011-ol-sb-q2-b",
+        "topicId": "economics-1-0",
+        "conceptId": "shifts-in-the-umbrella-market",
+        "level": "ordinary",
+        "year": 2011,
+        "subjectId": "economics",
+        "section": "B",
+        "questionRef": "2011 OL Section B Q2(b)(i)–(iii)",
+        "questionText": "In relation to each of the above statements, answer the three following questions: (i) state whether the demand curve or supply curve will shift; (ii) state whether the curve you mention will shift to the right or the left; (iii) explain why the curve has shifted in the direction you have stated.",
+        "stem": "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following: • an unexpected heavy rainfall occurs during the Oxegen Music Festival; • breakdown of the main supply truck delivering umbrellas to the festival site.",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(3 + 3 + 4) x 2",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-rain-curve",
+            "kind": "point",
+            "verbatim": "Unexpected heavy rainfall — Demand Curve",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (i) the demand curve, 3 marks."
+          },
+          {
+            "id": "r-rain-direction",
+            "kind": "point",
+            "verbatim": "Unexpected heavy rainfall — Right",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (ii) to the right, 3 marks."
+          },
+          {
+            "id": "r-rain-why",
+            "kind": "point",
+            "verbatim": "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right",
+            "marks": 4,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way."
+          },
+          {
+            "id": "r-truck-curve",
+            "kind": "point",
+            "verbatim": "Breakdown of the main supply truck — Supply Curve",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "The supply truck: (i) the supply curve, 3 marks."
+          },
+          {
+            "id": "r-truck-direction",
+            "kind": "point",
+            "verbatim": "Breakdown of the main supply truck — Left",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "The supply truck: (ii) to the left, 3 marks."
+          },
+          {
+            "id": "r-truck-why",
+            "kind": "point",
+            "verbatim": "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.",
+            "marks": 4,
+            "openList": true,
+            "contextNote": "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way."
+          }
+        ],
+        "notes": ""
+      },
+      "after": {
+        "id": "econ-2011-ol-sb-q2-b",
+        "topicId": "economics-1-0",
+        "conceptId": "shifts-in-the-umbrella-market",
+        "level": "ordinary",
+        "year": 2011,
+        "subjectId": "economics",
+        "section": "B",
+        "questionRef": "2011 OL Section B Q2(b)(i)–(iii)",
+        "questionText": "In relation to each of the above statements, answer the three following questions:\n\n(i) state whether the demand curve or supply curve will shift;\n\n(ii) state whether the curve you mention will shift to the right or the left;\n\n(iii) explain why the curve has shifted in the direction you have stated.",
+        "stem": "The demand curve for umbrellas OR the supply curve for umbrellas may shift to the right or to the left due to the following:\n\n• an unexpected heavy rainfall occurs during the Oxegen Music Festival;\n\n• breakdown of the main supply truck delivering umbrellas to the festival site.",
+        "figureKey": "",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(3 + 3 + 4) x 2",
+          "answer": null,
+          "ofParts": null,
+          "perPart": null
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-rain-curve",
+            "kind": "point",
+            "verbatim": "Unexpected heavy rainfall — Demand Curve",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (i) the demand curve, 3 marks."
+          },
+          {
+            "id": "r-rain-direction",
+            "kind": "point",
+            "verbatim": "Unexpected heavy rainfall — Right",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (ii) to the right, 3 marks."
+          },
+          {
+            "id": "r-rain-why",
+            "kind": "criterion",
+            "verbatim": "More people will want / need umbrellas — so the demand will increase or — the D/C will shift to the right",
+            "marks": 4,
+            "openList": true,
+            "contextNote": "Heavy rainfall: (iii) why, 4 marks: the scheme prints 2 beside each of its two points, the second put either way.",
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "r-truck-curve",
+            "kind": "point",
+            "verbatim": "Breakdown of the main supply truck — Supply Curve",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "The supply truck: (i) the supply curve, 3 marks."
+          },
+          {
+            "id": "r-truck-direction",
+            "kind": "point",
+            "verbatim": "Breakdown of the main supply truck — Left",
+            "marks": 3,
+            "openList": true,
+            "contextNote": "The supply truck: (ii) to the left, 3 marks."
+          },
+          {
+            "id": "r-truck-why",
+            "kind": "criterion",
+            "verbatim": "Less umbrellas will be supplied due to the breakdown — so the supply will fall or — the S/C will shift to the left.",
+            "marks": 4,
+            "openList": true,
+            "contextNote": "The supply truck: (iii) why, 4 marks: 2 beside each of its two points, the second put either way.",
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ],
+        "notes": ""
+      },
+      "bindingBefore": {
+        "pages": [
+          5
+        ]
+      },
+      "bindingAfter": {
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.45130641,
+              0.9492289,
+              0.64489311
+            ]
+          }
+        ]
+      },
+      "finding": "Keep both printed umbrella-market scenarios as separate bullets and each required action as its own numbered part. Preserve all words and six row identities. The scheme explicitly prices both explanation components at two marks, so expose only 0/2/4 on the existing four-mark rows; legacy full-row claims remain valid."
+    }
+  ]
+}

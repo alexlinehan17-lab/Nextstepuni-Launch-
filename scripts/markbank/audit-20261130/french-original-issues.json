@@ -1,0 +1,2990 @@
+{
+  "reviewedAt": "2026-11-30",
+  "authority": "Original SEC question papers and marking schemes, visually inspected; Claude agreed Mark Bank frame retained.",
+  "cards": [
+    {
+      "cardId": "fr-2021-ol-b-1-a",
+      "collection": "legacy",
+      "before": {
+        "id": "fr-2021-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2021 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) petit, mois, faire, ai, vas, tes, visité, la, classe, appartement Thurles, le 26 juin Chère Caroline, J’espère que tu ________________ bien. Les examens sont terminés et je suis crevé ! Maintenant j’attends les résultats au ________________ d’août. Comme tu sais, je voudrais aller à ________________ fac à Cork pour étudier les sciences, si j’________________ les points nécessaires. J’ai déjà ________________ l’université avec ma ________________ et j’ai hâte d’y aller ! Mon ami Mark a trouvé un ________________ tout près de la fac, et il m’a proposé de le partager avec lui. Pour l’été, je vais devoir trouver un ________________ boulot. Je dois _______________ des économies pour l’université. Et toi ? Quels sont ________________ projets pour l’année prochaine ? Écris-moi bientôt, Paul.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "The word the scheme places in each gap, in gap order",
+            "marks": null,
+            "contextNote": "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.",
+            "group": {
+              "claimMax": 10,
+              "perOption": 3,
+              "options": [
+                "vas",
+                "mois",
+                "la",
+                "ai",
+                "visité",
+                "classe",
+                "appartement",
+                "petit",
+                "faire",
+                "tes"
+              ]
+            }
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30."
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2021/LC010GLP000BV.pdf",
+          "sha256": "32e99cc50a223e19ea01bb6a6662a0e4fa4a5c56ad579df41c52ba6511fa8aaf"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2021/LC010GLP000EV.pdf",
+          "sha256": "abaa99c727041369a7f94b06d4258f0f167403ab6131c2daa271cc3a1473c762"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 12,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            141,
+            548,
+            735
+          ],
+          "region": [
+            0.08400255781225839,
+            0.167458432304038,
+            0.920668033622352,
+            0.8729216152019003
+          ],
+          "sourceText": " \nQuestion 1 \n \n \n(a) \nComplétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés.   \n \n(N.B.  Cette liste n’est pas dans le bon ordre.) \n \n \npetit,     mois,     faire,     ai,     vas,     tes,     visité,     la,     classe,     appartement \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nThurles, le 26 juin \n \n \nChère Caroline,  \n \nJ’espère que tu ________________ bien.  Les examens sont terminés et je suis crevé ! \nMaintenant j’attends les résultats au ________________ d’août.  \n        Comme tu sais, je voudrais aller à ________________ fac à Cork pour étudier les \nsciences, si j’________________ les points nécessaires.  J’ai déjà ________________ \nl’université avec ma ________________ et j’ai hâte d’y aller !  Mon ami Mark a trouvé \nun ________________ tout près de la fac, et il m’a proposé de le partager avec lui.   \nPour l’été, je vais devoir trouver un ________________ boulot.  Je dois \n_______________ des économies pour l’université. \nEt toi ? Quels sont ________________ projets pour l’année prochaine ?  \n \nÉcris-moi bientôt,  \n \n \nPaul.  \n \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          12
+        ],
+        "scheme": [
+          12
+        ]
+      },
+      "resolution": "Keep the complete original ten-gap letter and word bank, with all ten answers in order. Ten separately priced gaps support 0/2/3: 3 for the correct word, 2 after the published one-mark transcription deduction. Retire the r-1 all-or-nothing option claims; preserve the whole-letter card and all individual gap cards.",
+      "after": {
+        "id": "fr-2021-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2021,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2021 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) petit, mois, faire, ai, vas, tes, visité, la, classe, appartement Thurles, le 26 juin Chère Caroline, J’espère que tu ________________ bien. Les examens sont terminés et je suis crevé ! Maintenant j’attends les résultats au ________________ d’août. Comme tu sais, je voudrais aller à ________________ fac à Cork pour étudier les sciences, si j’________________ les points nécessaires. J’ai déjà ________________ l’université avec ma ________________ et j’ai hâte d’y aller ! Mon ami Mark a trouvé un ________________ tout près de la fac, et il m’a proposé de le partager avec lui. Pour l’été, je vais devoir trouver un ________________ boulot. Je dois _______________ des économies pour l’université. Et toi ? Quels sont ________________ projets pour l’année prochaine ? Écris-moi bientôt, Paul.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "criterion",
+            "verbatim": "vas",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ],
+            "contextNote": "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          },
+          {
+            "id": "gap-2",
+            "kind": "criterion",
+            "verbatim": "mois",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-3",
+            "kind": "criterion",
+            "verbatim": "la",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-4",
+            "kind": "criterion",
+            "verbatim": "ai",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-5",
+            "kind": "criterion",
+            "verbatim": "visité",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-6",
+            "kind": "criterion",
+            "verbatim": "classe",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-7",
+            "kind": "criterion",
+            "verbatim": "appartement",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-8",
+            "kind": "criterion",
+            "verbatim": "petit",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-9",
+            "kind": "criterion",
+            "verbatim": "faire",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-10",
+            "kind": "criterion",
+            "verbatim": "tes",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.08400255781225839,
+                0.167458432304038,
+                0.920668033622352,
+                0.8729216152019003
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30.",
+        "taskGroups": [
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-1",
+            "label": "Gap 1",
+            "marks": 3,
+            "rowIds": [
+              "gap-1"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-2",
+            "label": "Gap 2",
+            "marks": 3,
+            "rowIds": [
+              "gap-2"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-3",
+            "label": "Gap 3",
+            "marks": 3,
+            "rowIds": [
+              "gap-3"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-4",
+            "label": "Gap 4",
+            "marks": 3,
+            "rowIds": [
+              "gap-4"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-5",
+            "label": "Gap 5",
+            "marks": 3,
+            "rowIds": [
+              "gap-5"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-6",
+            "label": "Gap 6",
+            "marks": 3,
+            "rowIds": [
+              "gap-6"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-7",
+            "label": "Gap 7",
+            "marks": 3,
+            "rowIds": [
+              "gap-7"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-8",
+            "label": "Gap 8",
+            "marks": 3,
+            "rowIds": [
+              "gap-8"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-9",
+            "label": "Gap 9",
+            "marks": 3,
+            "rowIds": [
+              "gap-9"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2021-ol-cloze-b1a-gap-10",
+            "label": "Gap 10",
+            "marks": 3,
+            "rowIds": [
+              "gap-10"
+            ]
+          }
+        ],
+        "practiceFocus": "Complete all ten gaps in the letter. Gaps are counted in reading order."
+      }
+    },
+    {
+      "cardId": "fr-2023-ol-b-1-a",
+      "collection": "legacy",
+      "before": {
+        "id": "fr-2023-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2023 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) nous, sympas, travaille, famille, trouvé, la, mes, pas, j’, chez Clonmel, le 28 mai Cher Arnaud, Merci pour ______________ carte postale. Tu as passé de bonnes vacances avec tes copains. Tu as de la chance ! Moi, j’ai ______________ un petit boulot dans le supermarché local. Je ______________ à la caisse et à la boulangerie. Ce n’est ______________trop fatigant. Les clients sont ______________et le salaire est assez bon – dix euros par heure. J’économise pour aller à un festival de musique avec ______________ amis. C’est pour trois jours, et nous allons faire du camping – espérons qu’il fera beau – mais qu’importe le temps, nous ______________ amuserons. Après, ______________ ai l’intention de passer quelques jours ______________ mes cousins à Galway. J’espère que toute la ______________ va bien. Dis bonjour de ma part à ta mère. Écris‐moi bientôt avec tes nouvelles. Seán.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "The word the scheme places in each gap, in gap order",
+            "marks": null,
+            "contextNote": "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.",
+            "group": {
+              "claimMax": 10,
+              "perOption": 3,
+              "options": [
+                "la",
+                "trouvé",
+                "travaille",
+                "pas",
+                "sympas",
+                "mes",
+                "nous",
+                "j’",
+                "chez",
+                "famille"
+              ]
+            }
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30."
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2023/LC010GLP000BV.pdf",
+          "sha256": "2d088317280f63688ea6b408f7af9131dc16b12c99dc9c8097c0938576c3571f"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2023/LC010GLP000EV.pdf",
+          "sha256": "87e25b1c07f8b7040ccb0fffb2d21f0f41f54f646f680aeb4a331c5480b9d863"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 12,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            141,
+            548,
+            735
+          ],
+          "region": [
+            0.08400255781225839,
+            0.167458432304038,
+            0.920668033622352,
+            0.8729216152019003
+          ],
+          "sourceText": " \nCeist 1/Question 1 \n \n \n(a) \nComplétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés.   \n \n(N.B.  Cette liste n’est pas dans le bon ordre.) \n \nnous,       sympas,       travaille,       famille,       trouvé,       la,       mes,       pas,       j’,       chez \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n Clonmel, le 28 mai \n \nCher Arnaud, \nMerci pour  ______________ carte postale. Tu as passé de bonnes vacances avec tes \ncopains. Tu as de la chance ! \nMoi, j’ai ______________ un petit boulot dans le supermarché local. Je \n______________ à la caisse et à la boulangerie. Ce n’est  ______________trop fatigant. \nLes clients sont ______________et le salaire est assez bon – dix euros par heure.  \n J’économise pour aller à un festival de musique avec  ______________ amis. C’est pour \ntrois jours, et nous allons faire du camping – espérons qu’il fera beau – mais qu’importe \nle temps, nous ______________ amuserons. Après, ______________ ai l’intention de \npasser quelques jours  ______________ mes cousins à Galway.  \nJ’espère que toute la  ______________ va bien. Dis bonjour de ma part à ta mère.  \nÉcris‐moi bientôt avec tes nouvelles. \n \nSeán. \n \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          12
+        ],
+        "scheme": [
+          11
+        ]
+      },
+      "resolution": "Keep the complete original ten-gap letter and word bank, with all ten answers in order. Ten separately priced gaps support 0/2/3: 3 for the correct word, 2 after the published one-mark transcription deduction. Retire the r-1 all-or-nothing option claims; preserve the whole-letter card and all individual gap cards.",
+      "sourceDiscrepancy": "The completed scheme letter changes date and/or place/addressee from the question paper. The original question paper is retained for the task; its ten answer words agree with the scheme (apart from the separately recorded 2025 gap-6 list typo).",
+      "after": {
+        "id": "fr-2023-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2023 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) nous, sympas, travaille, famille, trouvé, la, mes, pas, j’, chez Clonmel, le 28 mai Cher Arnaud, Merci pour ______________ carte postale. Tu as passé de bonnes vacances avec tes copains. Tu as de la chance ! Moi, j’ai ______________ un petit boulot dans le supermarché local. Je ______________ à la caisse et à la boulangerie. Ce n’est ______________trop fatigant. Les clients sont ______________et le salaire est assez bon – dix euros par heure. J’économise pour aller à un festival de musique avec ______________ amis. C’est pour trois jours, et nous allons faire du camping – espérons qu’il fera beau – mais qu’importe le temps, nous ______________ amuserons. Après, ______________ ai l’intention de passer quelques jours ______________ mes cousins à Galway. J’espère que toute la ______________ va bien. Dis bonjour de ma part à ta mère. Écris‐moi bientôt avec tes nouvelles. Seán.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "criterion",
+            "verbatim": "la",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ],
+            "contextNote": "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          },
+          {
+            "id": "gap-2",
+            "kind": "criterion",
+            "verbatim": "trouvé",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-3",
+            "kind": "criterion",
+            "verbatim": "travaille",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-4",
+            "kind": "criterion",
+            "verbatim": "pas",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-5",
+            "kind": "criterion",
+            "verbatim": "sympas",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-6",
+            "kind": "criterion",
+            "verbatim": "mes",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-7",
+            "kind": "criterion",
+            "verbatim": "nous",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-8",
+            "kind": "criterion",
+            "verbatim": "j’",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-9",
+            "kind": "criterion",
+            "verbatim": "chez",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-10",
+            "kind": "criterion",
+            "verbatim": "famille",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.08400255781225839,
+                0.167458432304038,
+                0.920668033622352,
+                0.8729216152019003
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30.",
+        "taskGroups": [
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-1",
+            "label": "Gap 1",
+            "marks": 3,
+            "rowIds": [
+              "gap-1"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-2",
+            "label": "Gap 2",
+            "marks": 3,
+            "rowIds": [
+              "gap-2"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-3",
+            "label": "Gap 3",
+            "marks": 3,
+            "rowIds": [
+              "gap-3"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-4",
+            "label": "Gap 4",
+            "marks": 3,
+            "rowIds": [
+              "gap-4"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-5",
+            "label": "Gap 5",
+            "marks": 3,
+            "rowIds": [
+              "gap-5"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-6",
+            "label": "Gap 6",
+            "marks": 3,
+            "rowIds": [
+              "gap-6"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-7",
+            "label": "Gap 7",
+            "marks": 3,
+            "rowIds": [
+              "gap-7"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-8",
+            "label": "Gap 8",
+            "marks": 3,
+            "rowIds": [
+              "gap-8"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-9",
+            "label": "Gap 9",
+            "marks": 3,
+            "rowIds": [
+              "gap-9"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2023-ol-cloze-b1a-gap-10",
+            "label": "Gap 10",
+            "marks": 3,
+            "rowIds": [
+              "gap-10"
+            ]
+          }
+        ],
+        "practiceFocus": "Complete all ten gaps in the letter. Gaps are counted in reading order."
+      }
+    },
+    {
+      "cardId": "fr-2024-ol-b-1-a",
+      "collection": "legacy",
+      "before": {
+        "id": "fr-2024-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2024 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) prochaine, me, desserts, en, soleil, allons, passe, acheté, ma, une La Rochelle, le 10 août. Cher Declan, Me voici ____________ France. Je ____________ des vacances ici avec ma famille. Le camping est super bien équipé. Il y a une piscine donc je ____________ baigne tous les jours. Le ciel est bleu et le _____________ brille. Je m’amuse tellement. J’adore la nourriture. Il y a _____________ grande variété de fromages ici, du camembert, du brie et du roquefort. J’aime aussi les _____________ et les glaces. Hier, maman m’a emmenée faire du shopping et elle a _____________ beaucoup de cadeaux pour l’anniversaire de ____________ grand‐mère. La semaine ______________, nous ferons plus de tourisme dans la région. Nous _______________ visiter des villages pittoresques. Ça va être formidable. À bientôt, Isabelle.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "The word the scheme places in each gap, in gap order",
+            "marks": null,
+            "contextNote": "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.",
+            "group": {
+              "claimMax": 10,
+              "perOption": 3,
+              "options": [
+                "en",
+                "passe",
+                "me",
+                "soleil",
+                "une",
+                "desserts",
+                "acheté",
+                "ma",
+                "prochaine",
+                "allons"
+              ]
+            }
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30."
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2024/LC010GLP000BV.pdf",
+          "sha256": "7f587ddf13dce38cb665504faff42a80e23712db6d9cb40cd7e2050e00914979"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2024/LC010GLP000EV.pdf",
+          "sha256": "d390b86fe38978c9a0b72e5bcd9dd0563a29ddd06d6d8842d6f4d5989a827df1"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 12,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            158,
+            548,
+            650
+          ],
+          "region": [
+            0.08400255781225839,
+            0.1876484560570071,
+            0.920668033622352,
+            0.7719714964370546
+          ],
+          "sourceText": "Question 1 \n(a)\nComplétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés.\n(N.B. Cette liste n’est pas dans le bon ordre.)\nprochaine,     me,      desserts,       en,      soleil,       allons,       passe,       acheté,       ma,     une \nLa Rochelle, le 10 août. \nCher Declan, \nMe voici ____________ France. Je ____________ des vacances ici avec ma famille. Le \ncamping est super bien équipé. Il y a une piscine donc je ____________ baigne tous \nles jours. Le ciel est bleu et le _____________ brille. Je m’amuse tellement. \nJ’adore la nourriture. Il y a _____________ grande variété de fromages ici, du \ncamembert, du brie et du roquefort. J’aime aussi les _____________ et les glaces.  \nHier, maman m’a emmenée faire du shopping et elle a _____________ beaucoup de \ncadeaux pour l’anniversaire de ____________ grand‐mère.  \nLa semaine ______________, nous ferons plus de tourisme dans la région. Nous \n_______________ visiter des villages pittoresques. Ça va être formidable. \nÀ bientôt,  \nIsabelle. \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          12
+        ],
+        "scheme": [
+          13
+        ]
+      },
+      "resolution": "Keep the complete original ten-gap letter and word bank, with all ten answers in order. Ten separately priced gaps support 0/2/3: 3 for the correct word, 2 after the published one-mark transcription deduction. Retire the r-1 all-or-nothing option claims; preserve the whole-letter card and all individual gap cards.",
+      "sourceDiscrepancy": "The completed scheme letter changes date and/or place/addressee from the question paper. The original question paper is retained for the task; its ten answer words agree with the scheme (apart from the separately recorded 2025 gap-6 list typo).",
+      "after": {
+        "id": "fr-2024-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2024 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) prochaine, me, desserts, en, soleil, allons, passe, acheté, ma, une La Rochelle, le 10 août. Cher Declan, Me voici ____________ France. Je ____________ des vacances ici avec ma famille. Le camping est super bien équipé. Il y a une piscine donc je ____________ baigne tous les jours. Le ciel est bleu et le _____________ brille. Je m’amuse tellement. J’adore la nourriture. Il y a _____________ grande variété de fromages ici, du camembert, du brie et du roquefort. J’aime aussi les _____________ et les glaces. Hier, maman m’a emmenée faire du shopping et elle a _____________ beaucoup de cadeaux pour l’anniversaire de ____________ grand‐mère. La semaine ______________, nous ferons plus de tourisme dans la région. Nous _______________ visiter des villages pittoresques. Ça va être formidable. À bientôt, Isabelle.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "criterion",
+            "verbatim": "en",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ],
+            "contextNote": "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          },
+          {
+            "id": "gap-2",
+            "kind": "criterion",
+            "verbatim": "passe",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-3",
+            "kind": "criterion",
+            "verbatim": "me",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-4",
+            "kind": "criterion",
+            "verbatim": "soleil",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-5",
+            "kind": "criterion",
+            "verbatim": "une",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-6",
+            "kind": "criterion",
+            "verbatim": "desserts",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-7",
+            "kind": "criterion",
+            "verbatim": "acheté",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-8",
+            "kind": "criterion",
+            "verbatim": "ma",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-9",
+            "kind": "criterion",
+            "verbatim": "prochaine",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-10",
+            "kind": "criterion",
+            "verbatim": "allons",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.08400255781225839,
+                0.1876484560570071,
+                0.920668033622352,
+                0.7719714964370546
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30.",
+        "taskGroups": [
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-1",
+            "label": "Gap 1",
+            "marks": 3,
+            "rowIds": [
+              "gap-1"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-2",
+            "label": "Gap 2",
+            "marks": 3,
+            "rowIds": [
+              "gap-2"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-3",
+            "label": "Gap 3",
+            "marks": 3,
+            "rowIds": [
+              "gap-3"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-4",
+            "label": "Gap 4",
+            "marks": 3,
+            "rowIds": [
+              "gap-4"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-5",
+            "label": "Gap 5",
+            "marks": 3,
+            "rowIds": [
+              "gap-5"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-6",
+            "label": "Gap 6",
+            "marks": 3,
+            "rowIds": [
+              "gap-6"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-7",
+            "label": "Gap 7",
+            "marks": 3,
+            "rowIds": [
+              "gap-7"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-8",
+            "label": "Gap 8",
+            "marks": 3,
+            "rowIds": [
+              "gap-8"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-9",
+            "label": "Gap 9",
+            "marks": 3,
+            "rowIds": [
+              "gap-9"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2024-ol-cloze-b1a-gap-10",
+            "label": "Gap 10",
+            "marks": 3,
+            "rowIds": [
+              "gap-10"
+            ]
+          }
+        ],
+        "practiceFocus": "Complete all ten gaps in the letter. Gaps are counted in reading order."
+      }
+    },
+    {
+      "cardId": "fr-2025-ol-b-1-a",
+      "collection": "legacy",
+      "before": {
+        "id": "fr-2025-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2025 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) irons, musique, amuse, à, fait, visite, magnifiques, restaurant, nationale, moi Rouen, le 14 juillet Cher Marc, Me voici __________ Rouen. Je rends __________ à ma sœur qui habite ici. Aujourd’hui, c’est le 14 juillet, la fête __________ en France. Chaque année, Il y a de la ___________ dans les rues et tout le monde s’___________ bien. Les feux d’artifice sont ___________. Lundi dernier, ma sœur et ____________ nous avons ___________ une visite guidée. C’était formidable ! Demain nous ____________ au ______________ et nous allons manger des moules locales. Amitiés, Hannah",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "anyN",
+            "verbatim": "The word the scheme places in each gap, in gap order",
+            "marks": null,
+            "contextNote": "The letter is printed on the examination page below, and the words are listed here in the order its gaps come. The scheme deducts one mark for careless transcription, accents included, and accepts capital letters.",
+            "group": {
+              "claimMax": 10,
+              "perOption": 3,
+              "options": [
+                "à",
+                "visite",
+                "nationale",
+                "musique",
+                "amuse",
+                "magnifiques",
+                "moi",
+                "fait",
+                "irons",
+                "restaurant"
+              ]
+            }
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap."
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30."
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2025/LC010GLP000BV.pdf",
+          "sha256": "382bfb8b67848bcb1c772d245ed99bd9a3a241ffef8b5971c4b3d468b59ea764"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2025/LC010GLP000EV.pdf",
+          "sha256": "c09f4c7db1e33b0314f0cf5461b76fde5f7c99df4f04dd3d99776f947d791980"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 12,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            158,
+            548,
+            700
+          ],
+          "region": [
+            0.08400255781225839,
+            0.1876484560570071,
+            0.920668033622352,
+            0.831353919239905
+          ],
+          "sourceText": "Question 1 \n(a)\nComplétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés.\n(N.B.  Cette liste n’est pas dans le bon ordre.)\nirons,     musique,     amuse,     à,     fait,     visite,     magnifiques,    restaurant,    nationale,     moi \nRouen, le 14 juillet \nCher Marc, \nMe voici __________ Rouen. Je rends __________ à ma sœur qui habite ici.  \nAujourd’hui, c’est le 14 juillet, la fête __________ en France. Chaque année, Il y a de la \n___________ dans les rues et tout le monde s’___________ bien. Les feux d’artifice sont \n___________.  \nLundi dernier, ma sœur et ____________ nous avons ___________ une visite guidée. \nC’était formidable !  \nDemain nous ____________ au ______________ et nous allons manger des moules locales. \n         Amitiés, \n Hannah \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          12
+        ],
+        "scheme": [
+          12
+        ]
+      },
+      "resolution": "Keep the complete original ten-gap letter and word bank, with all ten answers in order. Ten separately priced gaps support 0/2/3: 3 for the correct word, 2 after the published one-mark transcription deduction. Retire the r-1 all-or-nothing option claims; preserve the whole-letter card and all individual gap cards.",
+      "sourceDiscrepancy": "The completed scheme letter changes date and/or place/addressee from the question paper. The original question paper is retained for the task; its ten answer words agree with the scheme (apart from the separately recorded 2025 gap-6 list typo).",
+      "after": {
+        "id": "fr-2025-ol-b-1-a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "questionRef": "2025 OL Section B Q1(a)",
+        "questionText": "Complétez la lettre ci‐dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.) irons, musique, amuse, à, fait, visite, magnifiques, restaurant, nationale, moi Rouen, le 14 juillet Cher Marc, Me voici __________ Rouen. Je rends __________ à ma sœur qui habite ici. Aujourd’hui, c’est le 14 juillet, la fête __________ en France. Chaque année, Il y a de la ___________ dans les rues et tout le monde s’___________ bien. Les feux d’artifice sont ___________. Lundi dernier, ma sœur et ____________ nous avons ___________ une visite guidée. C’était formidable ! Demain nous ____________ au ______________ et nous allons manger des moules locales. Amitiés, Hannah",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "rows": [
+          {
+            "id": "gap-1",
+            "kind": "criterion",
+            "verbatim": "à",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ],
+            "contextNote": "10 gaps for 3 marks each. Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          },
+          {
+            "id": "gap-2",
+            "kind": "criterion",
+            "verbatim": "visite",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-3",
+            "kind": "criterion",
+            "verbatim": "nationale",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-4",
+            "kind": "criterion",
+            "verbatim": "musique",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-5",
+            "kind": "criterion",
+            "verbatim": "amuse",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-6",
+            "kind": "criterion",
+            "verbatim": "magnifiques",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ],
+            "contextNote": "The numbered answer list prints “maqnifiques”; the completed letter and the question paper word bank both print “magnifiques”."
+          },
+          {
+            "id": "gap-7",
+            "kind": "criterion",
+            "verbatim": "moi",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-8",
+            "kind": "criterion",
+            "verbatim": "fait",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-9",
+            "kind": "criterion",
+            "verbatim": "irons",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "gap-10",
+            "kind": "criterion",
+            "verbatim": "restaurant",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "SECTION B QUESTION 1(a)",
+          "title": "The printed letter — answer in French",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the letter exactly as the examination printed it and place each word in its gap.",
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.08400255781225839,
+                0.1876484560570071,
+                0.920668033622352,
+                0.831353919239905
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "notes": "The scheme prints \"10 gaps for 3 marks each\" against a printed total of 30.",
+        "taskGroups": [
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-1",
+            "label": "Gap 1",
+            "marks": 3,
+            "rowIds": [
+              "gap-1"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-2",
+            "label": "Gap 2",
+            "marks": 3,
+            "rowIds": [
+              "gap-2"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-3",
+            "label": "Gap 3",
+            "marks": 3,
+            "rowIds": [
+              "gap-3"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-4",
+            "label": "Gap 4",
+            "marks": 3,
+            "rowIds": [
+              "gap-4"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-5",
+            "label": "Gap 5",
+            "marks": 3,
+            "rowIds": [
+              "gap-5"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-6",
+            "label": "Gap 6",
+            "marks": 3,
+            "rowIds": [
+              "gap-6"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-7",
+            "label": "Gap 7",
+            "marks": 3,
+            "rowIds": [
+              "gap-7"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-8",
+            "label": "Gap 8",
+            "marks": 3,
+            "rowIds": [
+              "gap-8"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-9",
+            "label": "Gap 9",
+            "marks": 3,
+            "rowIds": [
+              "gap-9"
+            ]
+          },
+          {
+            "sourceCardId": "fr-2025-ol-cloze-b1a-gap-10",
+            "label": "Gap 10",
+            "marks": 3,
+            "rowIds": [
+              "gap-10"
+            ]
+          }
+        ],
+        "practiceFocus": "Complete all ten gaps in the letter. Gaps are counted in reading order."
+      }
+    },
+    {
+      "cardId": "fr-2022-hl-writing-b5",
+      "collection": "writing",
+      "before": {
+        "id": "fr-2022-hl-writing-b5",
+        "subjectId": "french",
+        "level": "higher",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2022,
+        "paperFileid": "LC010ALP000BV",
+        "section": "B",
+        "questionRef": "2022 HL Section B Q5",
+        "questionText": "« Le sport n’est pas seulement bon pour la santé : il vous aide aussi à être plus efficace dans votre vie de tous les jours. » runtastic.com Qu’en pensez‐vous ?\n(75 mots environ)",
+        "totalMarks": 30,
+        "topicId": "french-7-5",
+        "conceptId": "french-writing-french-7-5",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "Writing illustration",
+          "title": "Original writing prompt and illustration",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2022 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Open the illustration before answering the prompt."
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2022 Higher Level marking scheme, p.14 (PDF page 15) — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010ALP000EV.pdf",
+          "p": 15,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+            {
+              "id": "communication",
+              "label": "Communication",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Stimulus material well exploited",
+                    "High level of textual coherence",
+                    "Clarity in argumentation",
+                    "Communicative intention fulfilled",
+                    "Little or no irrelevant material",
+                    "Few mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "More or less competent treatment of stimulus material",
+                    "Reasonable level of textual coherence",
+                    "Comprehensible for French monoglot",
+                    "Communicative intention more or less respected",
+                    "Some irrelevant material",
+                    "Not too many mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Mere transcription or very poor treatment of stimulus material",
+                    "Lack of textual coherence",
+                    "French monoglot would have difficulty understanding",
+                    "Communicative intention stultified",
+                    "A lot of irrelevant material",
+                    "Mistakes in register"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Idiomatic French",
+                    "Rich vocabulary",
+                    "Complex sentences well handled",
+                    "Few mistakes in verbs, agreement or spelling"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Vocabulary adequate",
+                    "Verbs generally correct",
+                    "Rule of agreement generally respected",
+                    "Not too many mistakes in spelling"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Problems with vocabulary",
+                    "Most verbs incorrect",
+                    "Basic rule of agreement not respected",
+                    "Many mistakes in spelling"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Write your answer in French.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2022/LC010ALP000BV.pdf",
+          "sha256": "ade4bb9b719cebaf63b36942a3d41fcaff240430e1052ac2a9812cb6d44e8a3c"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2022/LC010ALP000EV.pdf",
+          "sha256": "0d3d6902d2df698d829aab8e960317584b883f1d3e4e51dc0564bb272c0b8139"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 12,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            85,
+            548,
+            374
+          ],
+          "region": [
+            0.08400255781225839,
+            0.10095011876484561,
+            0.920668033622352,
+            0.44418052256532065
+          ],
+          "sourceText": "Question 5 \n \n \n \n \n \n \n \n \n \n \n      \n \n \n \n \n \n \n \n \n \n \n \n              \n            (75 mots environ) \n \n« Le sport n’est pas seulement bon pour la santé : il vous aide aussi à être plus \nefficace dans votre vie de tous les jours. » \n \n \n \n \n \n \n \n \nruntastic.com \nQu’en pensez‐vous ?        \n \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          12
+        ],
+        "scheme": [
+          15
+        ]
+      },
+      "resolution": "Show only this complete printed writing task, including its illustration or bullet points and 75-word instruction. Exclude neighbouring questions. Preserve every communication/language band and mark.",
+      "after": {
+        "id": "fr-2022-hl-writing-b5",
+        "subjectId": "french",
+        "level": "higher",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2022,
+        "paperFileid": "LC010ALP000BV",
+        "section": "B",
+        "questionRef": "2022 HL Section B Q5",
+        "questionText": "« Le sport n’est pas seulement bon pour la santé : il vous aide aussi à être plus efficace dans votre vie de tous les jours. » runtastic.com Qu’en pensez‐vous ?\n(75 mots environ)",
+        "totalMarks": 30,
+        "topicId": "french-7-5",
+        "conceptId": "french-writing-french-7-5",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Section B · Question 5",
+          "title": "Original writing prompt and illustration",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC French 2022 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Read this complete printed task, then write your answer in French.",
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.08400255781225839,
+                0.10095011876484561,
+                0.920668033622352,
+                0.44418052256532065
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2022 Higher Level marking scheme, p.14 (PDF page 15) — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010ALP000EV.pdf",
+          "p": 15,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+            {
+              "id": "communication",
+              "label": "Communication",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Stimulus material well exploited",
+                    "High level of textual coherence",
+                    "Clarity in argumentation",
+                    "Communicative intention fulfilled",
+                    "Little or no irrelevant material",
+                    "Few mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "More or less competent treatment of stimulus material",
+                    "Reasonable level of textual coherence",
+                    "Comprehensible for French monoglot",
+                    "Communicative intention more or less respected",
+                    "Some irrelevant material",
+                    "Not too many mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Mere transcription or very poor treatment of stimulus material",
+                    "Lack of textual coherence",
+                    "French monoglot would have difficulty understanding",
+                    "Communicative intention stultified",
+                    "A lot of irrelevant material",
+                    "Mistakes in register"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "Idiomatic French",
+                    "Rich vocabulary",
+                    "Complex sentences well handled",
+                    "Few mistakes in verbs, agreement or spelling"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "Vocabulary adequate",
+                    "Verbs generally correct",
+                    "Rule of agreement generally respected",
+                    "Not too many mistakes in spelling"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "Problems with vocabulary",
+                    "Most verbs incorrect",
+                    "Basic rule of agreement not respected",
+                    "Many mistakes in spelling"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Write your answer in French.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ]
+        }
+      }
+    },
+    {
+      "cardId": "fr-2024-hl-writing-b3",
+      "collection": "writing",
+      "before": {
+        "id": "fr-2024-hl-writing-b3",
+        "subjectId": "french",
+        "level": "higher",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2024,
+        "paperFileid": "LC010ALP000BV",
+        "section": "B",
+        "questionRef": "2024 HL Section B Q3",
+        "questionText": "Votre ami(e) Pierre/Pierrette, qui habite à La Rochelle, a décidé de faire un voyage à vélo en Irlande. Il/Elle vous a envoyé un courrier électronique avec les questions suivantes.  Est-ce qu’il est plus facile de voyager en Irlande avec un vélo en ferry ou par avion ?  En général, comment est le temps en été en Irlande ?  Est-ce que c’est dangereux de faire du vélo en Irlande ?  J’aimerais passer quelques jours avec toi et ta famille à la fin du voyage. Est-ce que ce serait possible ? Écrivez un courrier électronique à Pierre/Pierrette dans lequel vous répondez à ses questions.\n(75 mots environ)",
+        "totalMarks": 40,
+        "topicId": "french-6-3",
+        "conceptId": "french-writing-french-6-3",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Section B · B3",
+          "title": "Printed writing task",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC French 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Open the original task, including its illustrations and layout, then return to your answer."
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2024 Higher Level marking scheme, p.15 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010ALP000EV.pdf",
+          "p": 15,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+            {
+              "id": "communication",
+              "label": "Communication",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [
+                "Q. 3 – no particular layout required"
+              ],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Stimulus material well exploited",
+                    "High level of textual coherence",
+                    "Clarity in argumentation",
+                    "Communicative intention fulfilled",
+                    "Little or no irrelevant material",
+                    "Few mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "guidance": [
+                    "More or less competent treatment of stimulus material",
+                    "Reasonable level of textual coherence",
+                    "Comprehensible for French monoglot",
+                    "Communicative intention more or less respected",
+                    "Some irrelevant material",
+                    "Not too many mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "guidance": [
+                    "Mere transcription or very poor treatment of stimulus material",
+                    "Lack of textual coherence",
+                    "French monoglot would have difficulty understanding",
+                    "Communicative intention stultified",
+                    "A lot of irrelevant material",
+                    "Mistakes in register"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Idiomatic French",
+                    "Rich vocabulary",
+                    "Complex sentences well handled",
+                    "Few mistakes in verbs, agreement or spelling"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "guidance": [
+                    "Vocabulary adequate",
+                    "Verbs generally correct",
+                    "Rule of agreement generally respected",
+                    "Not too many mistakes in spelling"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "guidance": [
+                    "Problems with vocabulary",
+                    "Most verbs incorrect",
+                    "Basic rule of agreement not respected",
+                    "Many mistakes in spelling"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Write your answer in French.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2024/LC010ALP000BV.pdf",
+          "sha256": "763a3491be6a1b46a50f894f888541aa402a94276b670bd945e5a5c1a507e268"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2024/LC010ALP000EV.pdf",
+          "sha256": "219ee8187ba5c764833ab6d6a2734014fc0c6f4f9a5813421d43fbc74e54a6cc"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 11,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            50,
+            261,
+            548,
+            461
+          ],
+          "region": [
+            0.08400255781225839,
+            0.30997624703087884,
+            0.920668033622352,
+            0.5475059382422803
+          ],
+          "sourceText": "Question 3 \n \n   Votre ami(e) Pierre/Pierrette, qui habite à La Rochelle, a décidé de faire un voyage à vélo \n             en Irlande. Il/Elle vous a envoyé un courrier électronique avec les questions suivantes. \n \n \n \n  Est-ce qu’il est plus facile de voyager en Irlande avec un vélo en ferry ou par avion ? \n \n \n  En général, comment est le temps en été en Irlande ? \n \n \n  Est-ce que c’est dangereux de faire du vélo en Irlande ?  \n \n \n  J’aimerais passer quelques jours avec toi et ta famille à la fin du voyage. Est-ce que \n                          ce serait possible ? \n \n \n   Écrivez un courrier électronique à Pierre/Pierrette dans lequel vous répondez à ses  \n \n   questions.     \n \n \n \n \n \n \n            \n \n  \n \n \n \n \n \n \n \n \n            (75 mots environ) \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          11
+        ],
+        "scheme": [
+          15
+        ]
+      },
+      "resolution": "Show only this complete printed writing task, including its illustration or bullet points and 75-word instruction. Exclude neighbouring questions. Preserve every communication/language band and mark.",
+      "after": {
+        "id": "fr-2024-hl-writing-b3",
+        "subjectId": "french",
+        "level": "higher",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2024,
+        "paperFileid": "LC010ALP000BV",
+        "section": "B",
+        "questionRef": "2024 HL Section B Q3",
+        "questionText": "Votre ami(e) Pierre/Pierrette, qui habite à La Rochelle, a décidé de faire un voyage à vélo en Irlande. Il/Elle vous a envoyé un courrier électronique avec les questions suivantes.\n• Est-ce qu’il est plus facile de voyager en Irlande avec un vélo en ferry ou par avion ?\n• En général, comment est le temps en été en Irlande ?\n• Est-ce que c’est dangereux de faire du vélo en Irlande ?\n• J’aimerais passer quelques jours avec toi et ta famille à la fin du voyage. Est-ce que ce serait possible ? Écrivez un courrier électronique à Pierre/Pierrette dans lequel vous répondez à ses questions.\n(75 mots environ)",
+        "totalMarks": 40,
+        "topicId": "french-6-3",
+        "conceptId": "french-writing-french-6-3",
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Section B · Question 3",
+          "title": "Printed writing task",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC French 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "Read this complete printed task, then write your answer in French.",
+          "regions": [
+            {
+              "p": 11,
+              "r": [
+                0.08400255781225839,
+                0.30997624703087884,
+                0.920668033622352,
+                0.5475059382422803
+              ]
+            }
+          ],
+          "displayInline": true
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2024 Higher Level marking scheme, p.15 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010ALP000EV.pdf",
+          "p": 15,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+            {
+              "id": "communication",
+              "label": "Communication",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [
+                "Q. 3 – no particular layout required"
+              ],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Stimulus material well exploited",
+                    "High level of textual coherence",
+                    "Clarity in argumentation",
+                    "Communicative intention fulfilled",
+                    "Little or no irrelevant material",
+                    "Few mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "guidance": [
+                    "More or less competent treatment of stimulus material",
+                    "Reasonable level of textual coherence",
+                    "Comprehensible for French monoglot",
+                    "Communicative intention more or less respected",
+                    "Some irrelevant material",
+                    "Not too many mistakes in register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "guidance": [
+                    "Mere transcription or very poor treatment of stimulus material",
+                    "Lack of textual coherence",
+                    "French monoglot would have difficulty understanding",
+                    "Communicative intention stultified",
+                    "A lot of irrelevant material",
+                    "Mistakes in register"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 20,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "guidance": [
+                    "Idiomatic French",
+                    "Rich vocabulary",
+                    "Complex sentences well handled",
+                    "Few mistakes in verbs, agreement or spelling"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "guidance": [
+                    "Vocabulary adequate",
+                    "Verbs generally correct",
+                    "Rule of agreement generally respected",
+                    "Not too many mistakes in spelling"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                  ],
+                  "guidance": [
+                    "Problems with vocabulary",
+                    "Most verbs incorrect",
+                    "Basic rule of agreement not respected",
+                    "Many mistakes in spelling"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Write your answer in French.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ]
+        }
+      }
+    },
+    {
+      "cardId": "fr-2025-ol-writing-b2a",
+      "collection": "writing",
+      "before": {
+        "id": "fr-2025-ol-writing-b2a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2025,
+        "paperFileid": "LC010GLP000BV",
+        "section": "B",
+        "questionRef": "2025 OL Section B Q2(a)",
+        "questionText": "Leave the following message in French for your friend Sarah / Sam with whom you are staying in Lyon. In the message, include three of the following points:\n\n‐ You went for a walk this morning.\n‐ You bought bread in the bakery.\n‐ You are making sandwiches for lunch.\n‐ You will go to town on the bus.\n‐ You will meet her / him at the library.",
+        "totalMarks": 30,
+        "topicId": "french-6-2",
+        "conceptId": "french-writing-french-6-2",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Section B · B2A",
+          "title": "Printed writing task",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC French 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "Open the original task, including its illustrations and layout, then return to your answer."
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2025 Ordinary Level marking scheme, p.14 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010GLP000EV.pdf",
+          "p": 14,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [
+            "Rédigez vos réponses en français.",
+            "In the message, include three of the following points:",
+            "Ignore layout."
+          ],
+          "criteria": [
+            {
+              "id": "communication-first",
+              "label": "Communication · first point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [
+                "You went for a walk this morning. — You went for a walk / this morning.",
+                "You bought bread in the bakery. — You bought bread / in the bakery.",
+                "You are making sandwiches for lunch. — You are making sandwiches / for lunch.",
+                "You will go to town on the bus. — You will go to town / on the bus.",
+                "You will meet her / him at the library. — You will meet her / at the library.",
+                "Two parts required for 5 marks (3 + 2)",
+                "1st Category - message not clear.",
+                "2nd Category - message clear."
+              ]
+            },
+            {
+              "id": "communication-second",
+              "label": "Communication · second point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [
+                "You went for a walk this morning. — You went for a walk / this morning.",
+                "You bought bread in the bakery. — You bought bread / in the bakery.",
+                "You are making sandwiches for lunch. — You are making sandwiches / for lunch.",
+                "You will go to town on the bus. — You will go to town / on the bus.",
+                "You will meet her / him at the library. — You will meet her / at the library.",
+                "Two parts required for 5 marks (3 + 2)",
+                "1st Category - message not clear.",
+                "2nd Category - message clear."
+              ]
+            },
+            {
+              "id": "communication-third",
+              "label": "Communication · third point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": [
+                "You went for a walk this morning. — You went for a walk / this morning.",
+                "You bought bread in the bakery. — You bought bread / in the bakery.",
+                "You are making sandwiches for lunch. — You are making sandwiches / for lunch.",
+                "You will go to town on the bus. — You will go to town / on the bus.",
+                "You will meet her / him at the library. — You will meet her / at the library.",
+                "Two parts required for 5 marks (3 + 2)",
+                "1st Category - message not clear.",
+                "2nd Category - message clear."
+              ]
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "very good range of vocabulary",
+                    "verb endings, agreements, tenses nearly always correct",
+                    "nearly all words spelt correctly",
+                    "good sense of register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "reasonable to good range of vocabulary",
+                    "verb endings, tenses, agreements correct more often than incorrect",
+                    "at least half the words spelt correctly",
+                    "some sense of register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "very poor to poor use of vocabulary",
+                    "most verb endings, tenses, agreements incorrect",
+                    "most words misspelt",
+                    "no sense of register"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Choose any three of the five printed points. Each Communication mark is for one point you chose; one point cannot earn two of them.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2025/LC010GLP000BV.pdf",
+          "sha256": "382bfb8b67848bcb1c772d245ed99bd9a3a241ffef8b5971c4b3d468b59ea764"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2025/LC010GLP000EV.pdf",
+          "sha256": "c09f4c7db1e33b0314f0cf5461b76fde5f7c99df4f04dd3d99776f947d791980"
+        }
+      ],
+      "crops": [],
+      "verifiedPages": {
+        "paper": [
+          14
+        ],
+        "scheme": [
+          14
+        ]
+      },
+      "resolution": "Show the five published communication descriptions and the 3+2/category guidance once. Preserve all three separately claimed five-mark chosen points and the complete 15-mark language scale.",
+      "after": {
+        "id": "fr-2025-ol-writing-b2a",
+        "subjectId": "french",
+        "level": "ordinary",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2025,
+        "paperFileid": "LC010GLP000BV",
+        "section": "B",
+        "questionRef": "2025 OL Section B Q2(a)",
+        "questionText": "Leave the following message in French for your friend Sarah / Sam with whom you are staying in Lyon. In the message, include three of the following points:\n\n‐ You went for a walk this morning.\n‐ You bought bread in the bakery.\n‐ You are making sandwiches for lunch.\n‐ You will go to town on the bus.\n‐ You will meet her / him at the library.",
+        "totalMarks": 30,
+        "topicId": "french-6-2",
+        "conceptId": "french-writing-french-6-2",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Section B · B2A",
+          "title": "Printed writing task",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC French 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "Open the original task, including its illustrations and layout, then return to your answer."
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2025 Ordinary Level marking scheme, p.14 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010GLP000EV.pdf",
+          "p": 14,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "qa": {
+          "gates": [
+            "paper-prompt",
+            "published-french-grid",
+            "finite-route-expansion",
+            "visual-paper-scheme-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [
+            "Rédigez vos réponses en français.",
+            "In the message, include three of the following points:",
+            "Ignore layout."
+          ],
+          "criteria": [
+            {
+              "id": "communication-first",
+              "label": "Communication · first point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            },
+            {
+              "id": "communication-second",
+              "label": "Communication · second point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            },
+            {
+              "id": "communication-third",
+              "label": "Communication · third point you chose",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            },
+            {
+              "id": "language",
+              "label": "Language",
+              "maxMarks": 15,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "guidance": [],
+              "bands": [
+                {
+                  "label": "Top",
+                  "marks": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "guidance": [
+                    "very good range of vocabulary",
+                    "verb endings, agreements, tenses nearly always correct",
+                    "nearly all words spelt correctly",
+                    "good sense of register"
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "marks": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "guidance": [
+                    "reasonable to good range of vocabulary",
+                    "verb endings, tenses, agreements correct more often than incorrect",
+                    "at least half the words spelt correctly",
+                    "some sense of register"
+                  ]
+                },
+                {
+                  "label": "Bottom",
+                  "marks": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "guidance": [
+                    "very poor to poor use of vocabulary",
+                    "most verb endings, tenses, agreements incorrect",
+                    "most words misspelt",
+                    "no sense of register"
+                  ]
+                }
+              ]
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "Choose any three of the five printed points. Each Communication mark is for one point you chose; one point cannot earn two of them.",
+            "Use the published descriptors to place the response you wrote. You are marked on this task alone, and where it asks you to choose points or questions, on the ones you chose."
+          ],
+          "answerGuide": [
+            "3 tasks @ 5 marks each. Ignore layout.",
+            "Com1 You went for a walk / this morning.",
+            "Com2 You bought bread / in the bakery.",
+            "Com3 You are making sandwiches / for lunch.",
+            "Com4 You will go to town / on the bus.",
+            "Com5 You will meet her / at the library.",
+            "Two parts required for 5 marks (3 + 2)",
+            "1st Category - message not clear.",
+            "2nd Category - message clear."
+          ]
+        }
+      }
+    },
+    {
+      "cardId": "fr-2010-ol-cloze-b1a-gap-5",
+      "collection": "cloze",
+      "before": {
+        "id": "fr-2010-ol-cloze-b1a-gap-5",
+        "subjectId": "french",
+        "level": "ordinary",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2010,
+        "paperFileid": "LC010GLP000EV",
+        "section": "B",
+        "questionRef": "2010 OL Section B Q1(a) · gap 5",
+        "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.)\n\nnouveau, occupée, me, peux, tous, pas, viens, en, visite, de\n\nComme tu le sais je suis ________ terminale et les profs nous donnent beaucoup ________ travail à faire [5] les soirs.",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "totalMarks": 3,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Original letter",
+          "title": "Section B · Q1(a) — gap 5",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC French 2010 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the complete letter and its word bank. Gaps are counted in the order they appear in the original letter."
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2010 Ordinary Level marking scheme, p.9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "answerGuide": [
+            "5. tous",
+            "10 gaps for 3 marks each",
+            "Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          ],
+          "criteria": [
+            {
+              "id": "response",
+              "label": "Response",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                2,
+                3
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "This card practises gap [5] only; any other numbered gap in the excerpt is a separate card.",
+            "Score 3 for the correct word, 2 when careless transcription is the only fault (the scheme deducts 1 mark), otherwise 0."
+          ]
+        },
+        "qa": {
+          "gates": [
+            "visual-paper-scheme-review",
+            "published-gap-tariff",
+            "selection-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        }
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2010/LC010GLP000EV.pdf",
+          "sha256": "117e19a388d3a116dd40db562ca061fb0e94a0e822f94bfc8de276153506c6ba"
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2010/LC010GLP000EV.pdf",
+          "sha256": "f6b38541886a6ea1fa0fde5898f249ee72da213f11bd16d4995dfb5e566db9ed"
+        }
+      ],
+      "crops": [
+        {
+          "kind": "paper",
+          "pdfPage": 10,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rect": [
+            36,
+            159,
+            559,
+            621
+          ],
+          "region": [
+            0.06048184162482604,
+            0.18883610451306412,
+            0.9391485963410487,
+            0.7375296912114014
+          ],
+          "sourceText": "(a) \nComplétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés.   \n \n(N.B.  Cette liste n’est pas dans le bon ordre.) \n \n \nnouveau,    occupée,    me,    peux,    tous,    pas,    viens,    en,    visite,    de \n \n \nLe Havre, le 29 avril \n \n    Cher Philippe, \n \n \n \nJe m’excuse de ne ________ avoir écrit plus tôt mais je suis très ________ en ce moment  \n \nà cause des examens. \n \n \n \nComme tu le sais je suis ________ terminale et les profs nous donnent beaucoup  \n \n________ travail à faire  ________ les soirs.  Ils disent que c’est une année importante parce \n \nqu’on passera le bac en juin.  À vrai dire, j’en ai marre de l’école. \n \n \n \nJ’attends le weekend avec impatience pour ________ reposer un peu.  La lecture \n \nm’intéresse toujours, je ________ d’acheter un ________ roman.  La vie serait très difficile sans \n \nla lecture. \n \n \n \nTu veux me rendre ________ cet été ?  J’aimerais bien ça.  J’ai déjà beaucoup de projets.  \n \nÉcris-moi et dis-moi si tu ________ venir. \n \n \n \n \nAmitiés, \n \n \n \n \n \nCarole  \n \n"
+        }
+      ],
+      "verifiedPages": {
+        "paper": [
+          10
+        ],
+        "scheme": [
+          9
+        ]
+      },
+      "resolution": "Identify the one assessed gap before reveal and keep its complete original letter and word bank in the reader. Preserve the published answer and 0/2/3 marking.",
+      "after": {
+        "id": "fr-2010-ol-cloze-b1a-gap-5",
+        "subjectId": "french",
+        "level": "ordinary",
+        "source": "sec",
+        "kind": "rubric",
+        "year": 2010,
+        "paperFileid": "LC010GLP000EV",
+        "section": "B",
+        "questionRef": "2010 OL Section B Q1(a) · gap 5",
+        "questionText": "Complétez la lettre ci-dessous en écrivant les mots suivants dans les espaces appropriés. (N.B. Cette liste n’est pas dans le bon ordre.)\n\nnouveau, occupée, me, peux, tous, pas, viens, en, visite, de\n\nComme tu le sais je suis ________ terminale et les profs nous donnent beaucoup ________ travail à faire ________ [5] les soirs.",
+        "topicId": "french-6-6",
+        "conceptId": "cloze-letter-gap-fill",
+        "totalMarks": 3,
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Original letter",
+          "title": "Section B · Q1(a) — gap 5",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC French 2010 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the complete letter and its word bank. Gaps are counted in the order they appear in the original letter.",
+          "regions": [
+            {
+              "p": 10,
+              "r": [
+                0.06048184162482604,
+                0.18883610451306412,
+                0.9391485963410487,
+                0.7375296912114014
+              ]
+            }
+          ]
+        },
+        "specVersion": "lc-french-syllabus",
+        "schemeCitation": "SEC French 2010 Ordinary Level marking scheme, p.9 — © State Examinations Commission.",
+        "schemeRegion": {
+          "schemeFileid": "LC010GLP000EV.pdf",
+          "p": 9,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "rubric": {
+          "system": "french",
+          "taskRequirements": [],
+          "answerGuide": [
+            "5. tous",
+            "10 gaps for 3 marks each",
+            "Careless transcription, including accents, deduct 1 mark. Accept capital letters."
+          ],
+          "criteria": [
+            {
+              "id": "response",
+              "label": "Response",
+              "maxMarks": 3,
+              "permittedMarks": [
+                0,
+                2,
+                3
+              ],
+              "guidance": []
+            }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+            "This card practises gap [5] only; any other numbered gap in the excerpt is a separate card.",
+            "Score 3 for the correct word, 2 when careless transcription is the only fault (the scheme deducts 1 mark), otherwise 0."
+          ]
+        },
+        "qa": {
+          "gates": [
+            "visual-paper-scheme-review",
+            "published-gap-tariff",
+            "selection-review"
+          ],
+          "humanReviewedBy": "agent-verified",
+          "humanReviewedAt": "2026-10-07"
+        },
+        "practiceFocus": "Gap [5] only — the blank after “à faire”. The other blanks are separate tasks. Gap numbers count from the start of the original letter."
+      }
+    }
+  ]
+}

@@ -18786,7 +18786,7 @@
   "subjectId": "computer-science",
   "section": "C",
   "questionRef": "2023 OL Q16(a)(ii)",
-  "questionText": "Update the program so that a row of asterisks appears above and below the line which outputs “Times Table program”. When the program is run the output may now look as follows: ******************** Times Table program ******************** Multiplications of 7 0 7 14 21 28 35 42 49 56 63",
+  "questionText": "Update the program so that a row of asterisks appears above and below the line which outputs “Times Table program”.\nWhen the program is run the output may now look as follows:",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -18803,13 +18803,25 @@
      8,
      10
     ],
-    "contextNote": "(ii) 10 marks (B-10 scale) 10 marks Correct response Correct insertion of row of asterisks in both locations 8 marks Almost correct response Correct implementation using solution above or similar but with minor syntax or semantic error 5 marks Response with some merit Any other reasonable attempt."
+    "contextNote": "(ii) 10 marks (B-10 scale)\n10 marks Correct response\nCorrect insertion of row of asterisks in both locations\n\n8 marks Almost correct response\nCorrect implementation using solution above or similar but with minor syntax or semantic error\n\n5 marks Response with some merit\nAny other reasonable attempt."
    }
   ],
   "stem": "The program below produces a times table for a specific number. A times table is a multiplication table in a list that shows the multiples of a specific number. The code below works by using a for loop to multiply the number seven by zero, then by one, then by two until the loop repeats ten times in total.",
-  "figureKey": "computer-science-2023-OL-scheme-q16a",
+  "figureKey": "computer-science-2023-OL-scheme-q16a-ii-audit",
   "questionFigureKey": "computer-science-2023-OL-paper-q16a-code",
-  "questionFigureIncludesPrompt": false
+  "questionFigureIncludesPrompt": false,
+  "printedOutput": "********************\nTimes Table program\n********************\nMultiplications of 7\n0\n7\n14\n21\n28\n35\n42\n49\n56\n63",
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "Program and preceding part",
+   "title": "2023 OL Q16(a)(ii) — original question",
+   "pages": [
+    4,
+    5
+   ],
+   "attribution": "SEC Leaving Certificate Computer Science 2023 — © State Examinations Commission",
+   "presentationNote": "The original program, preceding task and printed output. Practise 2023 OL Q16(a)(ii) only."
+  }
  },
  {
   "id": "cs-2023-ol-q16-a-iii",
@@ -21799,7 +21811,7 @@
   "subjectId": "computer-science",
   "section": "C",
   "questionRef": "2020 HL Q16(b)(ii)",
-  "questionText": "Insert a line of code to change the password contained at index 4 of the list test_passwords from 123456789 to Moonlight. When the program is run the output may look as follows: Score Password ----- -------- 1 sun 6 Sun 11 Sunshine 0 12345 11 Moonlight",
+  "questionText": "Insert a line of code to change the password contained at index 4 of the list test_passwords from 123456789 to Moonlight.\nWhen the program is run the output may look as follows:",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -21817,13 +21829,25 @@
      4,
      5
     ],
-    "contextNote": "(ii) 5 marks (B-5 scale) 5 marks Correct response Correct implementation using included solution or similar. 4 marks Almost correct response Correct design of solution evident but syntax/semantic error in implementation. Changes the wrong password (e.g. index 5) or similar. 3 marks Response about half-right Good attempt at changing the password. 2 marks Response with some merit Hard-coded change of the password in the list."
+    "contextNote": "(ii) 5 marks (B-5 scale)\n5 marks Correct response\nCorrect implementation using included solution or similar.\n\n4 marks Almost correct response\nCorrect design of solution evident but syntax/semantic error in implementation. Changes the wrong password (e.g. index 5) or similar.\n\n3 marks Response about half-right\nGood attempt at changing the password.\n\n2 marks Response with some merit\nHard-coded change of the password in the list."
    }
   ],
   "stem": "This program is very similar to that provided for part (a) with two main differences: - The code to calculate the password score is contained in a function definition called calculate_score. This function accepts a parameter called password and returns the calculated score. - Instead of prompting the user to enter a single password this program, uses a list of hard‐coded passwords called test_passwords. When the program is run it loops through each password in the list test_passwords. As it does so, it calculates and displays the score of each password.",
   "figureKey": "computer-science-2020-HL-scheme-q16b-ii",
   "questionFigureKey": "computer-science-2020-HL-paper-q16b-code",
-  "questionFigureIncludesPrompt": false
+  "questionFigureIncludesPrompt": false,
+  "printedOutput": "Score    Password\n-----    --------\n1        sun\n6        Sun\n11       Sunshine\n0        12345\n11       Moonlight",
+  "sourceMaterial": {
+   "kind": "source-question",
+   "label": "Program and preceding part",
+   "title": "2020 HL Q16(b)(ii) — original question",
+   "pages": [
+    8,
+    9
+   ],
+   "attribution": "SEC Leaving Certificate Computer Science 2020 — © State Examinations Commission",
+   "presentationNote": "The original program, preceding task and printed output. Practise 2020 HL Q16(b)(ii) only."
+  }
  },
  {
   "id": "cs-2020-hl-q16-b-iii",

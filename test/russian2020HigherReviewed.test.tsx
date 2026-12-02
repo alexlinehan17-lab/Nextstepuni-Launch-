@@ -109,8 +109,8 @@ describe('Russian 2020 Higher approved individual questions and source marks',()
     signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     await waitFor(()=>expect(screen.getByText(/The scheme gives one mark for a suitcase/)).toBeVisible());
-    fireEvent.click(screen.getByRole('button',{name:'Answer 1'}));fireEvent.click(screen.getByRole('button',{name:/One suitcase.*1m/}));
-    fireEvent.click(screen.getByRole('button',{name:'Answer 2'}));fireEvent.click(screen.getByRole('button',{name:/a bag\/purse.*1m/}));
+    expect(screen.queryByRole('button', { name: 'Answer 1' })).toBeNull();fireEvent.click(screen.getByRole('button',{name:/One suitcase.*1m/}));
+    expect(screen.queryByRole('button', { name: 'Answer 2' })).toBeNull();fireEvent.click(screen.getByRole('button',{name:/a bag\/purse.*1m/}));
     fireEvent.click(screen.getByRole('button',{name:'Got it'}));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({cardId:card.id,grade:'got',marksClaimed:2,marksAvailable:2}));
   });

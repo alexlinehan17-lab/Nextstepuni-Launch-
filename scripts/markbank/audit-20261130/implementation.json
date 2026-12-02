@@ -1,0 +1,896 @@
+{
+  "baseline": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "confirmedSourceCases": [
+    "acc-2010-hl-q6(e)",
+    "acc-2011-hl-q2(c)",
+    "acc-2019-hl-q2(c)",
+    "agr-2024-hl-b-q3-ii-g",
+    "agsci-2021-hl-q8b",
+    "agsci-2026-hl-q16av",
+    "bio-2017-hl-q12-b-ii",
+    "bio-2020-ol-q5-d",
+    "bio-2021-hl-q3-f",
+    "bio-2025-hl-q13-c-iii",
+    "chem-2023-hl-q2-b-iii",
+    "dcg-2018-ol-a4a",
+    "lt-2024-hl-a-1-c",
+    "maths-2026-hl-p2-q1-a"
+  ],
+  "status": "persistent_goal_active_agricultural_science_source_verified_full_audit_open",
+  "scopeSource": "https://mark-bank-revised-decisions.nextstepuniinfo.chatgpt.site/handoff.html",
+  "categories": [
+    {
+      "id": "S1",
+      "cardsInAuditScope": 49909,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S2",
+      "cardsInAuditScope": 46828,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S3",
+      "cardsInAuditScope": 8450,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S4",
+      "cardsInAuditScope": 2933,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S5",
+      "cardsInAuditScope": 3394,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S6",
+      "cardsInAuditScope": 186,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S7",
+      "cardsInAuditScope": 327,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S8",
+      "cardsInAuditScope": 6751,
+      "disposition": "confirmed_cases_fixed; candidates_require_source_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S9",
+      "cardsInAuditScope": 2062,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S10",
+      "cardsInAuditScope": 11415,
+      "disposition": "confirmed_cases_fixed; candidates_require_source_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S11",
+      "cardsInAuditScope": 5720,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S12",
+      "cardsInAuditScope": 4938,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S13",
+      "cardsInAuditScope": 3893,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S14",
+      "cardsInAuditScope": 939,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S15",
+      "cardsInAuditScope": 1112,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "S16",
+      "cardsInAuditScope": 528,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "MATHS",
+      "cardsInAuditScope": 734,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O1",
+      "cardsInAuditScope": 1593,
+      "disposition": "review_pending",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O2",
+      "cardsInAuditScope": 1442,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O3",
+      "cardsInAuditScope": 1526,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "O4",
+      "cardsInAuditScope": 71873,
+      "disposition": "shared_renderer_applied; source-specific_candidates_remain_open",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T1",
+      "cardsInAuditScope": 12645,
+      "disposition": "source_repairs_applied_candidates_still_require_review",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T2",
+      "cardsInAuditScope": 1,
+      "disposition": "confirmed_card_fixed; scoring_regression_and_phone_UI_verified",
+      "candidateScopeIsNotErrorCount": true
+    },
+    {
+      "id": "T3",
+      "cardsInAuditScope": 612,
+      "disposition": "all_612_triggers_reviewed; 548_keyword_triggers_resolved; 63_existing_user_approved_inferences_retained; one_Japanese_published_conflict_open",
+      "candidateScopeIsNotErrorCount": true,
+      "sourceReviewedCards": 612,
+      "triggersResolved": 548,
+      "publishedConflictOpen": 1,
+      "unreviewedCards": 0,
+      "separateSourceRepair": "Physics 2013 OL Q3(ii): published six-mark partial alternative restored.",
+      "evidenceMethods": "Four initial visual reviews; 219 complete original-PDF direction matches; 192 whole-question tariff/source-review reconciliations; 63 exact approved-proposal matches; 41 further visual Russian source reviews; 93 LCVP current/source-generated tariff matches with all twelve original-source validation scripts passed.",
+      "retainedApprovedInference": 63,
+      "existingSourceLimitationsRetained": [
+        "ru-2011-ol-ir1-i",
+        "ru-2016-hl-l4-2-ii",
+        "lcvp-2026-cl-c5d"
+      ]
+    },
+    {
+      "id": "T4",
+      "cardsInAuditScope": 0,
+      "disposition": "structural_check_empty; not_a_semantic_marking_signoff",
+      "candidateScopeIsNotErrorCount": true
+    }
+  ],
+  "sourceEvidence": "source-evidence.json",
+  "completeCategoryMembership": "category-card-ids.json.gz",
+  "directClaims": "direct-claim-card-ids.json",
+  "accountingDiscovery": {
+    "cards": 125,
+    "sourceVerifiedAndFixed": 125,
+    "pendingBoundaryReview": 0,
+    "file": "accounting-restored.json",
+    "sourceOnlyFallbackCards": 124,
+    "additionalWrongTaskCards": 8,
+    "fallbackFile": "accounting-source-only.json",
+    "additionalSourceEvidence": "accounting-additional-mismatches.json",
+    "boundaryReviewMeaning": "The frozen 125 incomplete-extract candidates now contain 125 reviewed boundaries and none pending. Five of eight additional wrong-task cards have reconstructed priced rows; three retain manual assessment. Eighteen completed multi-block answers now use their explicit printed prices. 124 reviewed whole-task allocations retain manual marking, including seventeen additional completed answers outside the original discovery. The 2019 dividend-cover task within the original 125 now has its own complete calculation; its unsplit ten-mark allocation remains manual.",
+    "sourceReconstructedWrongTaskCards": 5,
+    "remainingWrongTaskCards": 3,
+    "reconstructionFile": "accounting-confirmed.json",
+    "sourceReviewedRetainedManualCards": 124,
+    "retainedSourceEvidence": "accounting-retained-source.json",
+    "sourceCompletedPricedBlockCards": 18,
+    "additionalCompletedWholeTaskCards": 17,
+    "additionalCompletedWholeTaskEvidence": "accounting-additional-source-reviews.json"
+  },
+  "pullRequest": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/461",
+  "validation": {
+    "regressionFiles": 110,
+    "testsPassed": 1676,
+    "existingTestsSkipped": 6,
+    "testTypecheck": "passed",
+    "changedTypeScriptLint": "passed_no_warnings",
+    "generatorReproduction": "passed_zero_differences",
+    "requiredPreservationChecks": "passed_baseline_unchanged",
+    "remoteCI": "Geography54eaf2: browser review46753813382 passes; CodeQL46753813324 and Verify46753813420 in progress at22:15. Agricultural Science head requires fresh checks.",
+    "accountingFallback": {
+      "files": 9,
+      "passed": 345,
+      "sourcePageReconciliation": "All ten cross-page mismatches in the Accounting deck disabled; eight new cases visually verified."
+    },
+    "followup": {
+      "accountingTests": {
+        "files": 9,
+        "passed": 345
+      },
+      "ciRepairTests": {
+        "files": 7,
+        "passed": 507
+      },
+      "testTypecheck": "passed",
+      "lint": "passed_no_warnings",
+      "finalAccountingBrowserCheck": "pending: macOS ScreenCaptureKit capture failure -3811; temporary QA window closed and owned Vite server stopped",
+      "fullLocalBuild": "not_run: less than 400MB free; use remote CI"
+    },
+    "resume": {
+      "recoveredHead": "4883f68efccb9ca2e7d2675ebea414281e596156",
+      "sourceFollowup": "Four candidates independently read in original PDFs; hashes pinned.",
+      "physicsSourceReplay": "100 source-derived cards; repaired rows reproduced; three invalid partial-credit route variants refused.",
+      "visualCheck": "Chrome recovered after stopping its orphaned temporary headless capture process. Accounting 2019 Q5(a)(iii) source and manual score inspected on laptop in the older audit frame. Approved laptop/phone boards identified and laptop board shown to Alex; final visual acceptance in design/screens remains pending, including phone/dark.",
+      "browserWorkflowAtRecoveredHead": "passed: run 46450042446",
+      "checks": "passed: 607 tests across six files after targeted 14-test rerun; test typecheck; two changed-test ESLint check; source replay and three invalid-route checks; git diff --check",
+      "approvedDesignReference": "README.md#approved-design-reference; design PR #432 supplies the frame; audit-branch screenshots are not design acceptance."
+    },
+    "accountingReconstruction": {
+      "cards": 3,
+      "activeFallbackCards": 127,
+      "testFiles": 8,
+      "testsPassed": 510,
+      "testTypecheck": "passed after narrowing optional figure field in new test",
+      "changedTestLint": "passed_no_warnings",
+      "sourceRegeneration": "passed; exactly the three reviewed generated cards changed",
+      "sourceReconciliation": "20820 checks; 70 editions; 1442 tasks; zero open issues or orphan tasks",
+      "visualReview": "All three cards reviewed at 390x844 in light and dark in the retained approved-design integration. Joint allocation plus half mark = 1.5/4; restored club profit entries = 3/34; complete trading account = 13/13. Club account also inspected on dark laptop. Full-app acceptance remains open."
+    },
+    "accountingReconstructionFollowup": {
+      "additionalCards": 2,
+      "totalReconstructedWrongTaskCards": 5,
+      "activeSourceAssessments": 125,
+      "sourceReviewedRetainedManualCards": 3,
+      "pendingTruncatedExtractReviews": 122,
+      "testFiles": 8,
+      "testsPassed": 517,
+      "testTypecheck": "passed",
+      "changedTestLint": "passed_no_warnings",
+      "sourceRegeneration": "passed; exactly the two newly reviewed generated cards changed",
+      "retainedManualSourceHashes": "three papers and three schemes verified",
+      "visualReview": "Deferred cash-budget question inspected at 390x844 in both themes; final answer interaction review for it and 2022 HL Q7(b) remains pending. Chrome switched to other active work during attempted reveal; isolated browser host is unavailable. No answer-screen success is claimed for this batch. Owned Vite stopped to release heavy slot; the temporary QA window was left open rather than closing a different active window."
+    },
+    "accounting2011BoundaryReview": {
+      "reviewedCards": 6,
+      "footerCorrections": 3,
+      "regressionFiles": 8,
+      "testsPassed": 525,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceRegeneration": "passed; exactly six newly reviewed cards and three confirmed footer corrections changed",
+      "remainingBoundaryReviews": 116,
+      "activeSourceAssessments": 124,
+      "reviewedManualAssessments": 8,
+      "visualReview": "Original papers and marking schemes visually reviewed. New answer-screen checks in the agreed design remain open."
+    },
+    "businessCumulative": {
+      "scope": 209,
+      "individualContentRepairs": 3,
+      "regressionTests": 893,
+      "regressionNote": "892 passed in the eight-file run; the stale slice inventory was updated for the newly reviewed table and its fourteen-test file passed on rerun.",
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "approvedFrameInteractionTests": 9,
+      "sourceEvidence": "business-cumulative-policy.json",
+      "visualReview": "Earlier two source repairs reviewed in phone light/dark; the new fifth-answer card and cumulative mapping spot checks need final visual follow-up."
+    },
+    "accounting2016Interpretation": {
+      "cards": 10,
+      "sourceEvidence": "accounting-additional-source-reviews.json",
+      "sourceRegeneration": "passed; exactly the ten reviewed generated cards changed",
+      "tests": 554,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 134,
+      "reviewedManualAssessments": 18,
+      "pendingOriginalBoundaryReviews": 116,
+      "testTypecheck": "passed",
+      "visualReview": "Source scheme page 9 and original question page 6 visually reviewed; agreed-frame answer-screen follow-up remains open.",
+      "changedTypeScriptLint": "passed_no_warnings"
+    },
+    "accounting2012BoundaryReview": {
+      "cards": 7,
+      "originalBoundaryReviewsCompleted": 16,
+      "remainingBoundaryReviews": 109,
+      "sourceRegeneration": "passed; exactly the seven reviewed generated cards changed",
+      "tests": 563,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 133,
+      "reviewedManualAssessments": 24,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. Six full loan-advice paragraphs retain their printed 6/6/6/6/6/5 prices. New agreed-frame answer-screen checks remain open."
+    },
+    "t3CompleteTriggerReview": {
+      "candidateIds": 612,
+      "keywordTriggersResolved": 548,
+      "explicitExistingApprovedInferencesRetained": 63,
+      "unresolvedJapanesePublishedConflict": 1,
+      "otherExistingNumericLimitsRetained": 3,
+      "lcvpSourceValidatorsPassed": 12,
+      "replay": "verify-t3-evidence.py passed for every frozen T3 ID, current snapshot, source hash and approved proposal hash",
+      "unchangedRuntimeSubjects": [
+        "geography",
+        "home-economics",
+        "russian",
+        "lcvp"
+      ],
+      "runtimeContentChanges": 0,
+      "validatorRepair": "Correct the stale 2024 LCVP concept expectation to the existing canonical brief-overview-role-activity identity."
+    },
+    "accounting2013BoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 24,
+      "remainingBoundaryReviews": 101,
+      "sourceRegeneration": "passed; exactly the nine reviewed generated cards changed",
+      "tests": 574,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 133,
+      "reviewedManualAssessments": 32,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. The seven advice blocks retain 3/8/8/6/6/6/3 marks, with Sector OR Investment policy sharing the final award. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2014BoundaryReview": {
+      "cards": 6,
+      "originalBoundaryReviewsCompleted": 30,
+      "remainingBoundaryReviews": 95,
+      "sourceRegeneration": "passed; exactly the six reviewed generated cards changed",
+      "tests": 583,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 130,
+      "reviewedManualAssessments": 35,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. Four notes retain 4/2/2/7 prices, loan advice 6/6/6/6/5/5/4/2 and the two ratio definitions 5/5. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2015BoundaryReview": {
+      "cards": 11,
+      "originalBoundaryReviewsCompleted": 35,
+      "remainingBoundaryReviews": 90,
+      "sourceRegeneration": "passed; exactly the eleven reviewed generated cards changed",
+      "tests": 597,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 136,
+      "reviewedManualAssessments": 46,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. Four calculations remain one printed 40-mark task; definitions retain whole ten-mark awards. Existing source-discrepancy notes remain. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2016HigherBoundaryReview": {
+      "cards": 6,
+      "originalBoundaryReviewsCompleted": 41,
+      "remainingBoundaryReviews": 84,
+      "sourceRegeneration": "passed; exactly six row records and one authored disclosure field changed",
+      "tests": 605,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 136,
+      "reviewedManualAssessments": 52,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; stale correspondence fingerprint first detected; refreshed after confirming only the source-discrepancy note changed, with all original translated-source hashes, tasks and bindings unchanged",
+      "visualReview": "Original papers and marking schemes visually reviewed at the recorded pages. All six tasks retain whole-source manual assessment. New agreed-frame answer-screen checks remain open."
+    },
+    "mathematicsOriginalIssues": {
+      "issues": 4,
+      "uniqueCards": 5,
+      "runtimeContentChanges": 0,
+      "evidence": "mathematics-original-issues.json",
+      "componentTests": 34,
+      "testFiles": 4,
+      "targetedFollowup": 18,
+      "testTypecheck": "passed",
+      "changedFileLint": "passed_no_warnings",
+      "visualReview": "Original source pages and existing image assets independently read. Actual phone/laptop themes, enlargement and full-app acceptance remain open."
+    },
+    "appliedMathematicsOriginalIssues": {
+      "issues": 3,
+      "uniqueCards": 3,
+      "runtimeContentChanges": 0,
+      "evidence": "applied-maths-original-issues.json",
+      "componentTests": 11,
+      "testFiles": 3,
+      "testTypecheck": "passed",
+      "changedFileLint": "passed_no_warnings",
+      "visualReview": "Exact bound original question and solution regions independently rendered and visually read. Actual phone/laptop themes, reader zoom and vector glyph rendering remain open."
+    },
+    "accounting2017BoundaryReview": {
+      "cards": 7,
+      "originalBoundaryReviewsCompleted": 48,
+      "remainingBoundaryReviews": 77,
+      "sourceRegeneration": "passed; exactly seven reviewed row records changed",
+      "tests": 480,
+      "testFiles": 7,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 135,
+      "reviewedManualAssessments": 58,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Eight loan-advice blocks retain 7/6/6/6/5/5/3/2 marks and existing identities. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2018BoundaryReview": {
+      "cards": 11,
+      "originalBoundaryReviewsCompleted": 59,
+      "remainingBoundaryReviews": 66,
+      "sourceRegeneration": "passed; exactly eleven reviewed row records changed",
+      "tests": 509,
+      "testFiles": 8,
+      "targetedFollowup": "19 audit checks passed after correcting the new test close-button selector. Fourteen answer-clarity checks pass after updating the static inventory for fourteen source-proven explicit awards across 2017 and 2018; the 476 other checks passed on initial run.",
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 133,
+      "reviewedManualAssessments": 67,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Debenture-holder advice retains 4/7/4/7/7/6/5 prices, notes 6/5/4/2/7. Existing directors-fee and dividend-cover disclosures remain. New agreed-frame answer-screen checks remain open."
+    },
+    "accountingOriginalEscapeIssue": {
+      "issues": 1,
+      "uniqueCards": 1,
+      "runtimeContentChanges": 0,
+      "evidence": "accounting-original-issue.json",
+      "componentTests": 19,
+      "testFile": "test/markBankAuditNovember2026.test.tsx",
+      "testTypecheck": "passed",
+      "changedFileLint": "passed_no_warnings",
+      "visualReview": "Original paper 7 and scheme 10 visually read. Working in-card source reader and real-apostrophe copy verified by component test. Actual device/theme acceptance remains open."
+    },
+    "accounting2019BoundaryReview": {
+      "cards": 6,
+      "originalBoundaryReviewsCompleted": 65,
+      "remainingBoundaryReviews": 60,
+      "sourceRegeneration": "passed; exactly six 2019 row records, one 2016 fi-ligature normalization and one authored unpriced guidance field changed",
+      "tests": 518,
+      "testFiles": 8,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 132,
+      "reviewedManualAssessments": 72,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; English-review correspondence fingerprint updated only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Shareholder advice retains 2/7/7/7/7/5/5 prices. Unpriced investment guidance has no claim; dividend cover retains manual whole-task scoring. New agreed-frame answer-screen checks remain open.",
+      "glyphAndFingerprintFollowup": {
+        "files": 2,
+        "passed": 171,
+        "reason": "After expanding the single 2016 PDF fi ligature; global glyph scan and content fingerprints now pass."
+      }
+    },
+    "accounting2020BoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 74,
+      "remainingBoundaryReviews": 51,
+      "sourceRegeneration": "passed; exactly nine row records and one authored unpriced guidance field changed",
+      "tests": 533,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 131,
+      "reviewedManualAssessments": 80,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; the correspondence fingerprint was refreshed only after checking that the unpriced source-note field is the sole amendment, with source hashes, tasks and bindings unchanged",
+      "visualReview": "Original sources read; 2020 Higher Q5(b) revealed at 390×844 in light/dark in retained agreed frame a55347a8. Opening be/not-be award gives 2/40 with agreed selected outline. All seven blocks and unpriced guidance exposed in accessibility tree. Later-block scroll/full-app acceptance remains open after Chrome changed to another active task."
+    },
+    "accounting2021BoundaryReview": {
+      "cards": 4,
+      "originalBoundaryReviewsCompleted": 78,
+      "remainingBoundaryReviews": 47,
+      "sourceRegeneration": "passed; exactly four reviewed row records changed",
+      "tests": 524,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 131,
+      "reviewedManualAssessments": 84,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages, including the second page of the cash-flow answer. All four printed whole-task allocations remain manual. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2022MainBoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 87,
+      "remainingBoundaryReviews": 38,
+      "sourceRegeneration": "passed; exactly nine reviewed row records changed",
+      "tests": 535,
+      "testFiles": 9,
+      "targetedFollowup": "314 source-assessment and fingerprint checks passed after retiring the old figure-only dividend claim. The first run passed 534/535 and correctly detected that this claim could not be preserved as a whole policy award.",
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 130,
+      "reviewedManualAssessments": 92,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages, including the 2022 font-family decoding against page images. Eight loan-advice blocks keep 7/5/7/6/6/5/2/2 prices; three invalid figure claims are retired. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2022DeferredBoundaryReview": {
+      "cards": 6,
+      "originalBoundaryReviewsCompleted": 93,
+      "remainingBoundaryReviews": 32,
+      "sourceRegeneration": "passed; exactly six row records and one authored guidance field changed",
+      "tests": 544,
+      "testFiles": 9,
+      "targetedFollowup": "Fourteen answer-clarity checks passed after updating the static inventory for the two newly source-proven explicit whole-task awards; the other 530 checks passed in the initial run.",
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 128,
+      "reviewedManualAssessments": 96,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; only the 5(b) allocation-note field changed; all card identities, totals and source bindings remain",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Complete notes retain 4/3/2/5/2, shareholder blocks 2/7/7/7/7/5/5. Unpriced investment guidance and source-date disclosures remain separate from score claims. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2023BoundaryReview": {
+      "cards": 9,
+      "originalBoundaryReviewsCompleted": 102,
+      "remainingBoundaryReviews": 23,
+      "sourceRegeneration": "passed; exactly nine row records changed",
+      "tests": 567,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 128,
+      "reviewedManualAssessments": 105,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. All nine explanations retain whole-task manual assessment, existing scheme-error disclosures and source bindings. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2024BoundaryReview": {
+      "cards": 8,
+      "originalBoundaryReviewsCompleted": 110,
+      "remainingBoundaryReviews": 15,
+      "sourceRegeneration": "passed; exactly eight row records and two allocation-note fields changed",
+      "tests": 578,
+      "testFiles": 9,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 126,
+      "reviewedManualAssessments": 111,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; correspondence fingerprints refreshed only after asserting allocationEvidence was the sole changed English-review field; all original translated-source hashes, tasks and bindings remain",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. The eight loan blocks and fourteen cash-flow allocations preserve printed prices; six explanations remain manually assessed. New agreed-frame answer-screen checks remain open."
+    },
+    "accounting2025BoundaryReview": {
+      "cards": 5,
+      "originalBoundaryReviewsCompleted": 115,
+      "remainingBoundaryReviews": 10,
+      "sourceRegeneration": "passed; exactly five row records changed; authored cards and source maps remain byte-identical",
+      "tests": 588,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 126,
+      "reviewedManualAssessments": 116,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; source guard correctly rejected an erroneous opening-to-ongoing question change; enlarged original-paper review confirmed opening and all question/manifest changes were reverted before the successful rebuild",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. All five explanations preserve whole-task manual assessment, source wording and normalized font ligatures. New agreed-frame answer-screen checks remain open."
+    },
+    "agreedFrame2024Followup": {
+      "commit": "48959954b9dd881ac6bb30921df100f750281d3b",
+      "tests": 199,
+      "testFiles": 3,
+      "designComponents": "SessionScreen, AccountingAssessment, SourceMaterialReader and BusinessRubricPanel hashes unchanged",
+      "visualReview": "Open: native Chrome exposed the retained review tab, but tab selection did not change the active page and screenshot capture timed out. Owned preview stopped without closing other tabs."
+    },
+    "accounting2026BoundaryReview": {
+      "cards": 10,
+      "originalBoundaryReviewsCompleted": 125,
+      "remainingBoundaryReviews": 0,
+      "sourceRegeneration": "passed; exactly ten row records and two allocation-note fields changed",
+      "tests": 613,
+      "testFiles": 10,
+      "sourceReconciliation": "passed: 20820 checks, 70 editions, 1442 tasks",
+      "sourceAssessments": 124,
+      "reviewedManualAssessments": 124,
+      "changedTypeScriptLint": "passed_no_warnings",
+      "testTypecheck": "passed",
+      "authoredBuild": "passed; only two allocationEvidence fields changed in the English review before refreshing the correspondence fingerprint; all source hashes, task identities and bindings remain",
+      "visualReview": "Original papers and marking schemes visually reviewed at recorded pages. Seven debenture blocks preserve 7/5/6/8/6/5/3 prices; nine job-costing claims preserve 1/1/1/1/3/3/3/2/3. Eight whole-task explanations remain manually assessed. New agreed-frame answer-screen checks remain open."
+    },
+    "computerScienceAndBusinessSourcePresentation": {
+      "cards": 5,
+      "originalIssues": 6,
+      "tests": 620,
+      "testFiles": 5,
+      "finalFingerprintChecks": 167,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "generatorSyntax": "passed",
+      "computerScienceBuild": "passed; 582 cards, 620/620 asks, no dropped asks or orphan tasks; only two card records changed",
+      "businessPreservation": "all prior fields in the three authored records preserved; only exact source regions, inline presentation and assessed scope added",
+      "sourceEvidence": [
+        "computer-science-original-issues.json",
+        "business-original-source-presentation.json"
+      ],
+      "visualReview": "2023 OL Q16(a)(ii) phone question and line-preserved output visibly reviewed in both themes. Native Safari source/answer controls respond, but subsequent screenshots omit animated content; answer, reader and laptop visual acceptance are not claimed."
+    },
+    "agreedFrame2026ComputerScienceBusinessFollowup": {
+      "commit": "ceeb13445f65c8a629fa4ab9088380955c5e20d4",
+      "tests": 232,
+      "testFiles": 5,
+      "designComponents": "AccountingAssessment, SourceMaterialReader and BusinessRubricPanel unchanged; SessionScreen receives only the seven-line printed-output rendering block using existing design tokens",
+      "visualAcceptance": "Phone question/output checked; source reader, answer, laptop and full-app checks remain open because Safari captures omit animated content."
+    },
+    "engineeringAndHomeEconomicsOriginalIssues": {
+      "cards": 10,
+      "originalIssues": 8,
+      "tests": 398,
+      "testFiles": 12,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceBuilds": "passed; Engineering 2269 and Home Economics 1953 cards; zero dropped. Exactly six Engineering and four Home Economics runtime records changed.",
+      "reconciliation": "Engineering 2807/2807 asks and Home Economics 1908/1908 asks; zero open, orphan or unparsed tasks. Eleven pre-existing Home Economics census flags remain.",
+      "homeEconomicsAuthoring": "All 70 cards from the four original section builders reproduce the current authored data exactly.",
+      "engineeringAuthoring": "Full original Engineering author reproduces all 2,269 current authored cards exactly. Exact six-record replay, source hashes and conflict rejection pass. Local scheme/deferred-paper aliases were restored for verification.",
+      "agreedFrameTests": 48,
+      "agreedFrameTestFiles": 5,
+      "sourceEvidence": [
+        "engineering-original-issues.json",
+        "home-economics-original-issues.json"
+      ],
+      "visualReview": "2018 Higher flooring question, original paper reader at 125%, single two-page scheme table and 5/18 scoring visibly checked in Chrome at 390 × 844 in both themes. Other repaired cards, laptop review and signed-in navigation remain open.",
+      "finalFollowup": "42 Engineering/shared-reader checks pass after removing duplicated question figures already included in the complete source crops. All 181 final fingerprint/Engineering checks pass; exact runtime comparison confirms only the six Engineering and four Home Economics cards change, with all counts, IDs and references retained."
+    },
+    "historyOriginalIssues": {
+      "cards": 4,
+      "originalIssues": 4,
+      "tests": 403,
+      "testFiles": 8,
+      "finalFollowup": "87 tests across five History/shared-reader files pass after correcting the read-only assessment footer. Configured test type checking and changed-TypeScript lint pass.",
+      "reconciliation": "4943/4943 asks, 4943 cards, zero excluded, open, orphan or unparsed tasks. Eight pre-existing census flags remain.",
+      "authoring": "The full original author reproduces all 4943 current authored cards exactly. Eight PDF hashes and three exact source crops replay; conflicting edits are rejected.",
+      "preservation": "Exactly four runtime records change. All card IDs, references, question text, complete stems and task totals remain. All fourteen unpriced reference-row IDs and answer texts survive; the conflated Ricci r-1 whole-answer claim is retired.",
+      "sourceEvidence": "history-original-issues.json",
+      "sourceRoutes": "The 2016 Early Modern paper, 2016 scheme, 2013 Later Modern paper and 2022 deferred scheme return HTTP 200 application/pdf at their exact reader URLs.",
+      "agreedFrame": "75 distinct checks across four History, stem, essay and Home Economics files pass; the final 30-test repeat verifies the corrected footer and manual confidence grading.",
+      "visualReview": "Picture Y appears complete, without Picture X or neighbouring questions, in both 390 × 844 phone themes. The 2022 deferred model paragraphs are plain reading material in both themes; its published scale opens in the light reader, and the corrected whole-response footer is visible in both themes. Final Calvin-reader, Ricci scoring, laptop and signed-in checks remain open after ScreenCaptureKit failure -3811.",
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings"
+    },
+    "frenchOriginalIssues": {
+      "cards": 8,
+      "originalIssues": 4,
+      "tests": 250,
+      "testFiles": 5,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "authoring": "Original authoring reproduces all 260 legacy, 306 writing and 170 cloze records exactly. No Atlas or review ledgers rewritten. Fourteen source PDF hashes, seven exact crops and conflict rejection pass.",
+      "preservation": "Exactly four legacy, three writing and one cloze record change. All 2286 runtime IDs/references and task totals remain; no claim migrates from the retired r-1 whole-letter menu to a gap.",
+      "sourceEvidence": "french-original-issues.json",
+      "agreedFrameTests": 83,
+      "agreedFrameTestFiles": 4,
+      "visualReview": "Pending: native Chrome control timed out twice. No French device/theme visual acceptance is claimed.",
+      "reconciliation": "2012/2097 paper asks covered, 2286 cards, zero orphans or unparsed tasks. The 85 pre-existing open asks and 208 census flags remain; no coverage claim is expanded."
+    },
+    "dcgOriginalIssues": {
+      "individualCards": 2,
+      "sharedPromptScope": 1284,
+      "originalIssues": 2,
+      "tests": 217,
+      "testFiles": 7,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "authoring": "Original author reproduces all 1284 records exactly, including the earlier source-verified 2018 15-mark correction. Five original PDF hashes, both source bindings, idempotency and conflicting-binding rejection pass.",
+      "preservation": "All 1284 card IDs, references and every prior authored field remain. Exactly two original solution attachments are added; the typed assessed task stays visible on all 1284 cards.",
+      "sourceReconciliation": "1083/1083 asks; zero open, orphan or unparsed tasks. Nine existing census flags remain.",
+      "sourceEvidence": "dcg-original-solutions.json",
+      "agreedFrameTests": 146,
+      "agreedFrameTestFiles": 6,
+      "historyCIRepair": "Updated two strict History inventories for the source-verified Ricci six-option pool and Life cover positive/negative paragraph separation. No History runtime data changed.",
+      "visualReview": "2010 OL C1(c) reviewed in Chrome at 390 × 844 light/dark: original solution hidden before reveal, complete upright drawing after reveal/enlargement, 4/17 partial and 17/17 full awards. Other DCG cases and laptop review remain pending.",
+      "remoteChecks": "Commit 48c890b5 passed Verify and deploy, CodeQL, and Sidebar and module browser review; draft app deploy remains excluded."
+    },
+    "constructionOriginalIssues": {
+      "cards": 3,
+      "originalIssues": 4,
+      "tests": 386,
+      "testFiles": 7,
+      "sourceValidationTests": 6,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 16,
+      "agreedFrameTestFiles": 2,
+      "sourceEvidence": "construction-original-issues.json",
+      "preservation": "Exactly three authored/runtime cards change. All 1310 card identities/references, questions, rows, prices and original figures remain; 2020 paragraph breaks are restored by normal generation.",
+      "authoring": "Three exact inspected source regions and six original PDF hashes verified; replay is idempotent and rejects conflicting routes. Original validators pass for 2014, 2017 and 2020 Higher with source/figure and mutation checks.",
+      "reconciliation": "874/874 printed asks covered, 1310 cards, zero open, orphan, unparsed or excluded tasks.",
+      "visualReview": "Pending. Safari accessibility reports the complete typed task and page-5 reader for 2017 in both phone themes; native captures omit card content, then fail with noWindowsAvailable. This does not constitute visual acceptance.",
+      "coordination": "No answer rows or shared styles changed; retain Claude PR #453 answer-context improvements when integrating."
+    },
+    "economicsOriginalIssues": {
+      "cards": 3,
+      "originalIssues": 4,
+      "tests": 578,
+      "testFiles": 8,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 9,
+      "sourceEvidence": "economics-original-issues.json",
+      "preservation": "Exactly three runtime records and two authored records changed. All 2297 card identities/references/totals and row IDs remain; 2011 explanation rows become explicit criteria with published 0/2/4 steps and retain saved full-row claims. 2011/2018 generators reproduce all 143 authored records.",
+      "sourceValidation": "Six original PDF hashes and three exact question crops verified; replay is idempotent and rejects conflicting routes. Source-binding validation refuses malformed/out-of-range regions or uncovered bound pages.",
+      "generation": "2297 built; zero dropped. Historical coverage denominator, counts and ID/reference baseline retained; only the source-reviewed content fingerprint changes. Generic legacy census reports its pre-existing incomplete-year/orphan scope, so no whole-corpus coverage remeasurement is claimed.",
+      "visualReview": "Pending. Safari accessibility confirms all five choices/three restored blanks and Q9 page-4 reader in the agreed phone harness. Main card imagery remains blank; native capture failed -3811 and coordinate input failed noWindowsAvailable. A recovered Construction 2017 laptop capture shows the complete original figure, readable typed task and correct reader control."
+    },
+    "geographyOriginalIssues": {
+      "cards": 4,
+      "originalIssues": 4,
+      "sourceComponentDispositions": 3,
+      "archiveFollowup": 1,
+      "tests": 547,
+      "testFiles": 7,
+      "testTypecheck": "passed after narrowing the Higher-only parser fixture",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "agreedFrameTests": 13,
+      "sourceEvidence": "geography-original-issues.json",
+      "preservation": "Exactly four of 4641 authored cards change, matching complete before/after evidence; metadata, IDs/order, totals, criterion IDs/prices/permitted marks and saved SRP keys preserved. Only Geography contentHash changes, eac69e24a1fa1b8c to e129f6af4abdea71.",
+      "sourceValidation": "Eight original PDF hashes and six exact crops verified; guarded replay is idempotent and rejects a conflicting source route.",
+      "generation": "All 4641 cards regenerate exactly from 4316 base tasks across 38 reviewed sittings; --check passes with zero generated differences. Historical coverage denominator and refsHash remain unchanged.",
+      "visualReview": "13 source/reveal/scoring checks pass in approved-frame QA fb31807b. Safari confirms the precise 2013 page-3 reader in the phone harness, but screenshots omit the content; separate Chrome window is blank. Full phone/laptop/light/dark and signed-in review remain open."
+    },
+    "agriculturalScienceOriginalIssues": {
+      "cards": 6,
+      "originalIssues": 4,
+      "tests": 532,
+      "testFiles": 8,
+      "testTypecheck": "passed",
+      "changedTypeScriptLint": "passed_no_warnings",
+      "sourceEvidence": "agricultural-science-original-issues.json",
+      "preservation": "Exactly six of2549 generated cards change; every other generated card byte and all card IDs/concepts/references/typed questions/totals/order remain. Ordinary deck and raw authored inputs unchanged. Wrongly priced/repeated row keys retired; old claims cannot acquire a new meaning.",
+      "sourceValidation": "Six original PDF hashes, eleven full pages and nine distinct crops inspected; replay validates raw inputs and exact #442 predecessor, is idempotent and refuses conflicts.",
+      "generation": "2549 built, zero dropped. Historical coverage denominator/count/ref hash retained; only contentHash af832e9d6e6daf9f to181e51a7fef18f6b. Generic legacy census remains incomplete; no broader coverage remeasurement claimed.",
+      "standingBoundaryRule": "All six cards checked under section11: own question only, required report context retained, no neighbouring asks or response boxes in source crops.",
+      "validationRecovery": "Initial test assumptions corrected for unscored siblings, two-page reader and accessible original-print region name; all532 distinct tests pass across main run and final18-test rerun.",
+      "visualReview": "Current approved-frame CI review prepared; native capture remains unreliable. No visual or live acceptance claim."
+    },
+    "integration20261202": {
+      "sourceHead": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
+      "localEvidence": "main-integration-20261202.json",
+      "remoteRun": 46842301377,
+      "remoteResult": "12904passed,6failed,139skipped; four suites had old reader/label/boundary expectations after current-main integration. Corrections prepared; rerun pending. No failures waived.",
+      "followup": "All6failed cases now PASS among188tests; initial coverage-only failure saw the old Biology fingerprint before the independently proved amendment. Final167coverage testsPASS.295source/preservation/curriculum/deck testsPASS;4ChemistrytestsPASS; configuredtesttypesPASS; scopedTS lintPASS. Source-region helper is intentionally ESLint-ignored and is validated by node --check and region tests. Counts overlap; not summed."
+    },
+    "biologyTranscript": {
+      "source": "biology-original-issues.json",
+      "preservation": "biology-transcript-preservation.json",
+      "approvedFrameRun": 46849285408,
+      "approvedFrameStatus": "running; no visual acceptance yet"
+    }
+  },
+  "contentFingerprints": "content-fingerprint-amendments.json",
+  "additionalSourceConfirmedCases": [
+    "acc-2011-hl-q8(f)(i)",
+    "acc-2019-hl-q5(a)(iii)",
+    "acc-2020-hl-q4(d)",
+    "acc-2022-hl-q7(b)",
+    "acc-2022-ol-q7(c)",
+    "acc-2023-hl-deferred-q9(a)",
+    "acc-2023-hl-q8(a)(iv)",
+    "acc-2024-hl-q8(b)(ii)",
+    "acc-2026-hl-q8(d)",
+    "acc-2026-ol-q9(c)",
+    "phys-2013-ol-q3-ii"
+  ],
+  "sourceFollowup": "source-followup.json",
+  "progressPage": "https://mark-bank-fix-progress.nextstepuniinfo.chatgpt.site",
+  "designIntegrationReview": {
+    "record": "design-review.md",
+    "resolutionPatch": "design-integration.patch",
+    "designBase": "c975e6b7",
+    "auditBase": "692cdb1b8d611ae3b7b156566e3049efc3182950",
+    "localReviewCommit": "16bd6efdd10ccb576c89c7cb600b94bf5bca0edb",
+    "status": "representative_checks_passed_full_review_open",
+    "testFiles": 8,
+    "testsPassed": 341,
+    "testTypecheck": "passed",
+    "latestLocalReviewCommit": "fb31807b",
+    "latestChecks": {
+      "auditDataCommit": "37db2df5 plus four Geography repairs",
+      "files": 1,
+      "passed": 13,
+      "designChange": "No shared frame/style change; requested-subject-only QA harness loading.",
+      "visualAcceptance": "13 source/reveal/scoring checks pass in approved-frame QA fb31807b. Safari confirms the precise 2013 page-3 reader in the phone harness, but screenshots omit the content; separate Chrome window is blank. Full phone/laptop/light/dark and signed-in review remain open."
+    },
+    "printedOutputPatch": "printed-output-integration.patch",
+    "answerReaderPatch": "answer-reader-integration.patch",
+    "referenceAnswerPatch": "reference-answer-integration.patch"
+  },
+  "releaseAuthority": {
+    "instruction": "Alex, 1 December 2026 21:32 UTC; ALEX TO EVERY TERMINAL at top of STATUS.md",
+    "rule": "Codex merges each finished checked batch and verifies it live under R10. Wait for recorded dependencies, take main in once, regenerate, pass latest-head required checks and follow the serial MERGING/MERGED queue. Continue until all203 issues and required category-wide fixes are live.",
+    "dependencies": [
+      "PR #464 server-package fix",
+      "Construction stack #453/#466 before #461"
+    ],
+    "designRule": "PR #432 still merges only with separate authorization from Alex; card fixes use the approved design."
+  },
+  "chemistryStrongBase": {
+    "evidence": "chemistry-strong-base.json",
+    "preservation": "chemistry-preservation.json",
+    "cardId": "chem-2024-ol-q9-a-i",
+    "sourceAndComponent": "verified",
+    "browserAndRelease": "Four-mode visual acceptance: chemistry-strong-base-visual-20261202.json; release pending"
+  },
+  "externalSourceFindings": [
+    {
+      "cardId": "lt-2025-hl-b-3-c",
+      "finding": "Existing sourceMaterial.pages=[10] omits required passages onPDF4/7. Reported by Serving after actual EV/IV source inspection.",
+      "owner": "Codex serving review, STATUS2026-12-02T09:18UTC",
+      "evidence": "serving-review/lithuanian-source-20261202/2025-{EV,IV}-writing3-context.png and pinned eight originals",
+      "status": "Owner retains repair after map release; audit records without concurrent edit or counting as fixed."
+    }
+  ],
+  "chemistrySoap": {
+    "evidence": "chemistry-soap.json",
+    "preservation": "chemistry-soap-preservation.json",
+    "cardId": "chem-2026-hl-q2-b-i-iv",
+    "sourceAndComponent": "verified; original allocation conflict preserved explicitly, no calculated mark",
+    "browserAndRelease": "Four-mode visual acceptance: chemistry-soap-visual-20261202.json; release pending"
+  },
+  "chemistryReadability": {
+    "cards": [
+      "chem-2012-hl-q1-a",
+      "chem-2015-ol-q11-b-kc"
+    ],
+    "evidence": [
+      "chemistry-primary-standard.json",
+      "chemistry-kc.json",
+      "chemistry-readable-preservation.json",
+      "chemistry-primary-scoring-preservation.json",
+      "chemistry-readable-visual-20261202.json",
+      "chemistry-scoring-fit-visual-20261202.json"
+    ],
+    "sourceAndComponent": "Verified readable original question/context and Kc placement; actual visual review caught the preserved unpriced primary-standard rows, now separately corrected to the printed two-group3+2 tariff. Published totals remain unchanged.",
+    "browserAndRelease": "Primary3+2 award and Kc fitted-image follow-ups accepted in all four modes. See chemistry-scoring-fit-visual-20261202.json; release/live remain.",
+    "assessmentFollowup": {
+      "cardId": "chem-2012-hl-q1-a",
+      "publishedAllocation": "ANY TWO: (3 + 2)",
+      "assessment": "One selection per printed group; slash alternatives stay within each group. First correct group3, both5; retired r-1/r-2 claims cannot score.",
+      "validation": "437tests plus nine focused rerun, configured types/scopedlint/source replay/preservation PASS",
+      "remaining": "Release/live verification"
+    }
+  },
+  "arabicOriginalIssues": {
+    "evidence": [
+      "arabic-original-issues.json",
+      "arabic-preservation.json",
+      "arabic-visual-20261202.json"
+    ],
+    "cards": [
+      "ara-2021-ol-q10-d",
+      "ara-2023-ol-q12-b"
+    ],
+    "sourceAndComponent": "verified; question/answer vowel marks restored, exact own-task readers added, original underlining retained",
+    "browserAndRelease": "Four-mode visual scope PASS:26sheets/88unique captures actually read,42byte-identicalduplicates mapped,4fullsize desktopcaptures additionally inspected; release/live remain."
+  },
+  "physicsOriginalIssues": {
+    "evidence": [
+      "physics-original-issues.json",
+      "physics-preservation.json"
+    ],
+    "cards": [
+      "phys-2026-hl-q1-iv",
+      "phys-2026-hl-q4-vi-b",
+      "phys-2026-ol-q1-vi",
+      "phys-2023-ol-q2-i",
+      "phys-2017-ol-q11-h"
+    ],
+    "sourceAndComponent": "verified; all four original Physics issues have source/context repairs plus source-explicit partial/deduction awards",
+    "browserAndRelease": "Pending132-caseQA7a22d7d1 and actual four-mode inspection; release/live remain"
+  },
+  "numericGuidanceLive": "../numeric-guidance-live-20261202.json"
+}

@@ -26,6 +26,7 @@ from dataclasses import dataclass, field
 from typing import Any, Iterable, Sequence
 
 import fitz
+from geography_audit_20261201 import apply as apply_audit_repair
 
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
@@ -785,7 +786,7 @@ def build_task_cards(sitting: Sitting, task: Task, fileid: str,
             card['unpricedMarks'] = task.unpriced
         if task.note:
             card['note'] = task.note
-        cards.append(card)
+        cards.append(apply_audit_repair(card))
     return cards
 
 

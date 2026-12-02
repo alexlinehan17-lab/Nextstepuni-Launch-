@@ -52,7 +52,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b8b4dbca019c567cf931f0f4db8f67d9",
           "alt": "Question A-1 as printed. A 3D graphic of a tennis racket with an elliptical head, beside the major axis AB of an ellipse and a portion of the curve already drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -74,7 +75,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b8b4dbca019c567cf931f0f4db8f67d9",
           "alt": "Question A-1 as printed. A 3D graphic of a tennis racket with an elliptical head, beside the major axis AB of an ellipse and a portion of the curve already drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -99,7 +101,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "81824d6556f264cb5883d1ca246a0a11",
           "alt": "Question A-2 as printed. A 3D graphic of a training cone between a football and a basketball, beside the elevation on XY of the cone with the sphere B and the plan of the cone with the sphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -124,7 +127,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "81824d6556f264cb5883d1ca246a0a11",
           "alt": "Question A-2 as printed. A 3D graphic of a training cone between a football and a basketball, beside the elevation on XY of the cone with the sphere B and the plan of the cone with the sphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -149,7 +153,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "388bacde92f2461148aa1ec623be48a5",
           "alt": "Question A-3 as printed. A 3D graphic of a red lobby seat with its surfaces A and B marked, beside the incomplete elevation on XY and the plan of the seat set at an angle, with an arrow giving the viewing direction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -174,7 +179,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "388bacde92f2461148aa1ec623be48a5",
           "alt": "Question A-3 as printed. A 3D graphic of a red lobby seat with its surfaces A and B marked, beside the incomplete elevation on XY and the plan of the seat set at an angle, with an arrow giving the viewing direction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -198,7 +204,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7b1c99ac227c888f9d0c3fb0c2501663",
           "alt": "Question A-4 as printed. A 3D graphic of three stone steps, beside the isometric axes X, Y and Z and a partially completed drawing, with the elevation and incomplete plan of the steps positioned relative to the axes.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -223,7 +230,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7b1c99ac227c888f9d0c3fb0c2501663",
           "alt": "Question A-4 as printed. A 3D graphic of three stone steps, beside the isometric axes X, Y and Z and a partially completed drawing, with the elevation and incomplete plan of the steps positioned relative to the axes.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -249,7 +257,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ed54ccff07893d235fc50cffafd540b5",
           "alt": "Question B-1 as printed. A 3D graphic of a wooden fence with an enlarged balloon detail of a rail through a post, and Fig. B-1: the elevation on XY of the post and rail (100, 20, 20 and 20), the square rail's end (35, at 45 degrees), and the plan (100 by 60, at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -270,7 +279,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ed54ccff07893d235fc50cffafd540b5",
           "alt": "Question B-1 as printed. A 3D graphic of a wooden fence with an enlarged balloon detail of a rail through a post, and Fig. B-1: the elevation on XY of the post and rail (100, 20, 20 and 20), the square rail's end (35, at 45 degrees), and the plan (100 by 60, at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -296,7 +306,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61b6171473a7716156845d0ceec9fd0b",
           "alt": "Question B-2 as printed. A 3D graphic of a greenhouse with a compost bin attached, the bin's surface A marked, and Fig. B-2: the elevation on XY (60 high, 30 degree roof; the bin 30 high) and the plan (80 and 90; the bin 30 and 40 with a 45 degree face), with an arrow giving the auxiliary view's direction. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -322,7 +333,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61b6171473a7716156845d0ceec9fd0b",
           "alt": "Question B-2 as printed. A 3D graphic of a greenhouse with a compost bin attached, the bin's surface A marked, and Fig. B-2: the elevation on XY (60 high, 30 degree roof; the bin 30 high) and the plan (80 and 90; the bin 30 and 40 with a 45 degree face), with an arrow giving the auxiliary view's direction. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -345,7 +357,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "110946285be34fb3bf3fcaf2b725d51e",
           "alt": "Question B-3 as printed. A 3D graphic of a tent with a side window, the question text with its bulleted specification, and Fig. B-3: the elevation (65, 15 and 50) and the plan (90; 30, 30, 20, 30 and 30; 60 degrees) with the corner A and the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -367,7 +380,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "110946285be34fb3bf3fcaf2b725d51e",
           "alt": "Question B-3 as printed. A 3D graphic of a tent with a side window, the question text with its bulleted specification, and Fig. B-3: the elevation (65, 15 and 50) and the plan (90; 30, 30, 20, 30 and 30; 60 degrees) with the corner A and the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -406,7 +420,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7b11d43a960eb3876d0cd76ce9969cd8",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -443,7 +458,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7b11d43a960eb3876d0cd76ce9969cd8",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -478,13 +494,32 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The back page of the Section A booklet, exactly as it was printed for the examination.",
           "sourceFileid": "LC562GLP014EV"
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "Official solution",
+                "title": "Question C-1 · completed drawing",
+                "pages": [
+                      18
+                ],
+                "sourceFileid": "LC562GLP000EV",
+                "displayInline": true,
+                "attribution": "SEC Design and Communication Graphics 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The complete published Question C-1 drawing is shown for reference. Assess part (c) only, using the 17 marks on this card.",
+                "pageRotations": {
+                      "18": 90
+                }
+          }
+    ],
     questionFigure: {
           "candId": "dcg-2010-OL-paper-secC-q1-art",
           "src": "/exam-figures/dcg/markbank/dcg-2010-OL-paper-secC-q1-art.png",
           "srcHash": "7b11d43a960eb3876d0cd76ce9969cd8",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -511,7 +546,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5dc922942c95eb96c63c629b838c8884",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of an aircraft hangar with a hyperbolic paraboloid roof, and Fig. C-2: the elevation on XY of the surface ABCD (120 high) with its elements, and the rectangular plan (50 and 50, at 30 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -536,7 +572,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5dc922942c95eb96c63c629b838c8884",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of an aircraft hangar with a hyperbolic paraboloid roof, and Fig. C-2: the elevation on XY of the surface ABCD (120 high) with its elements, and the rectangular plan (50 and 50, at 30 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -562,7 +599,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5ea1455207145c38dc9b7c044c48ca67",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a green money box with a euro sign, and Fig. C-3: its elevation (55, 60 degrees, R15), end view (55, 25, 10 and 75) and plan with the coin opening. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -584,7 +622,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5ea1455207145c38dc9b7c044c48ca67",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a green money box with a euro sign, and Fig. C-3: its elevation (55, 60 degrees, R15), end view (55, 25, 10 and 75) and plan with the coin opening. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -610,7 +649,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8228332393182c6ddf06ce5b131fb3c8",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a pull-along duck toy and the cam motion in three bullets; part (b): a photograph of a trundle wheel and Fig. C-4(b), the circle C (diameter 60) on the line AB at the point P. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -631,7 +671,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8228332393182c6ddf06ce5b131fb3c8",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a pull-along duck toy and the cam motion in three bullets; part (b): a photograph of a trundle wheel and Fig. C-4(b), the circle C (diameter 60) on the line AB at the point P. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -657,7 +698,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8228332393182c6ddf06ce5b131fb3c8",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a pull-along duck toy and the cam motion in three bullets; part (b): a photograph of a trundle wheel and Fig. C-4(b), the circle C (diameter 60) on the line AB at the point P. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -679,7 +721,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -702,7 +745,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -724,7 +768,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -746,7 +791,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -769,7 +815,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -790,7 +837,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d2b1c20bb8a9c3ab5b9c18fd800b7f5b",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a data projector, the question text, Fig. C-5: dimensioned views of the mounting bracket (1) with the section line A-A, the fixing plate (2), the connecting pin (3), the M8 bolt (4), nut (5) and washer (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -815,7 +863,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6fb5dd4abbc7bbccac46b7834ef640e4",
           "alt": "Question A-1 as printed. A photograph of a traditional Irish telephone box, beside the isometric axes X, Y and Z and a partially completed drawing of the box, with its elevation and plan positioned relative to the axes.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -840,7 +889,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "96ed1f3119508b12c426f9503aac49b7",
           "alt": "Question A-2 as printed. A photograph of a post box on a wall with its surfaces A and B marked, beside the incomplete elevation on XY and the plan of the box set at an angle, and the given X1Y1 line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -864,7 +914,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "96ed1f3119508b12c426f9503aac49b7",
           "alt": "Question A-2 as printed. A photograph of a post box on a wall with its surfaces A and B marked, beside the incomplete elevation on XY and the plan of the box set at an angle, and the given X1Y1 line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -891,7 +942,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c69eb27a72dfa6d7fcf596115d424164",
           "alt": "Question A-3 as printed. A night photograph of the Samuel Beckett Bridge in Dublin and its reflection, beside the rectangle ABCV with the vertex V and a portion of the semi-parabola inscribed.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -914,7 +966,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c69eb27a72dfa6d7fcf596115d424164",
           "alt": "Question A-3 as printed. A night photograph of the Samuel Beckett Bridge in Dublin and its reflection, beside the rectangle ABCV with the vertex V and a portion of the semi-parabola inscribed.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -939,7 +992,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c8d8216838b74805c1e21092a29f9c16",
           "alt": "Question A-4 as printed. A 3D graphic of three candles, a cone and two cylinders, beside the elevation on XY of the cone A and the cylinder C, and the plan of the cone A and the cylinder B.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -963,7 +1017,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c8d8216838b74805c1e21092a29f9c16",
           "alt": "Question A-4 as printed. A 3D graphic of three candles, a cone and two cylinders, beside the elevation on XY of the cone A and the cylinder C, and the plan of the cone A and the cylinder B.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -987,7 +1042,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e0edb8e5a53f8291f5865387fcb67329",
           "alt": "Question B-1 as printed. A photograph of a bus shelter, the question text with its bulleted specification, and Fig. B-1: the elevation of the shelter (50 and 70) and its plan (110 by 60, at 30 degrees) with the corner A and the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1009,7 +1065,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e0edb8e5a53f8291f5865387fcb67329",
           "alt": "Question B-1 as printed. A photograph of a bus shelter, the question text with its bulleted specification, and Fig. B-1: the elevation of the shelter (50 and 70) and its plan (110 by 60, at 30 degrees) with the corner A and the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1032,7 +1089,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8b29d4a8d7fde9a772609cb43128857c",
           "alt": "Question B-2 as printed. A 3D graphic of playground equipment with a child, and Fig. B-2: the end of the tunnel (20, 75, 90 and 40), the incomplete elevation on XY (30, 30 and 100) and the plan of the square play area (80, at 30 degrees) with the tunnel. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1057,7 +1115,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8b29d4a8d7fde9a772609cb43128857c",
           "alt": "Question B-2 as printed. A 3D graphic of playground equipment with a child, and Fig. B-2: the end of the tunnel (20, 75, 90 and 40), the incomplete elevation on XY (30, 30 and 100) and the plan of the square play area (80, at 30 degrees) with the tunnel. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1083,7 +1142,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cee37862222b3a83c43d86a1ba3c44fa",
           "alt": "Question B-3 as printed. A 3D graphic of a model fireplace, and Fig. B-3: the elevation on XY (100 across, 75 high; the opening 20 and 20, 50 and 40; the hearth 10) and the plan (80, 10 and 30, with a 60 degree corner) with the surface A. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1109,7 +1169,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cee37862222b3a83c43d86a1ba3c44fa",
           "alt": "Question B-3 as printed. A 3D graphic of a model fireplace, and Fig. B-3: the elevation on XY (100 across, 75 high; the opening 20 and 20, 50 and 40; the hearth 10) and the plan (80, 10 and 30, with a 60 degree corner) with the surface A. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1148,7 +1209,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e449f40daa810573328bbeb76eade956",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1186,7 +1248,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e449f40daa810573328bbeb76eade956",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1224,7 +1287,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e449f40daa810573328bbeb76eade956",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1251,7 +1315,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7a734c7b48294e03b91c8ebb4426d55d",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a soap film on a bent wire hanger, and Fig. C-2: the elevation of the hyperbolic paraboloid surface ABCD, a square of side 80 at 45 degrees on XY, and its plan (80 and 30) with the elements and the curve. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1276,7 +1341,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7a734c7b48294e03b91c8ebb4426d55d",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a soap film on a bent wire hanger, and Fig. C-2: the elevation of the hyperbolic paraboloid surface ABCD, a square of side 80 at 45 degrees on XY, and its plan (80 and 30) with the elements and the curve. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1301,7 +1367,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7426c585c0990d786ab4e12a69a928d4",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a referee's whistle, and Fig. C-3: the elevation of the whistle (15, 70, 15 and R25) and its plan (20, 30, 40 and 10). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1323,7 +1390,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7426c585c0990d786ab4e12a69a928d4",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a referee's whistle, and Fig. C-3: the elevation of the whistle (15, 70, 15 and R25) and its plan (20, 30, 40 and 10). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1345,7 +1413,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "886ce8b5cbddd51d79ce114592b0acbc",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a remote control car with its engine, piston and crank circled, and Fig. C-4, the crank OA (45) and the arm AC (85, with B 40 from A); part (b): a photograph of the camshaft and the cam motion in three bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1371,7 +1440,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "886ce8b5cbddd51d79ce114592b0acbc",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a remote control car with its engine, piston and crank circled, and Fig. C-4, the crank OA (45) and the arm AC (85, with B 40 from A); part (b): a photograph of the camshaft and the cam motion in three bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1393,7 +1463,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1416,7 +1487,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1438,7 +1510,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1460,7 +1533,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1483,7 +1557,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1504,7 +1579,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1bb9beb744a6bcdce5ed4dd864e8ed78",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a hand on a brass door knocker, the question text, Fig. C-5: dimensioned views of the door plate (1), the swing arm (2), the spacers (3), the M8 washer (4), the M8 nut (5) and the M8 bolt (6), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2011 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1529,7 +1605,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "76017b0c3384955cf3d84e05f1280637",
           "alt": "Question A-1 as printed. A photograph of a wooden garage door with a semi-elliptical top, beside the major axis AB of the ellipse with the focal points F1 and F2 and the rectangular outline of the door.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1553,7 +1630,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "76017b0c3384955cf3d84e05f1280637",
           "alt": "Question A-1 as printed. A photograph of a wooden garage door with a semi-elliptical top, beside the major axis AB of the ellipse with the focal points F1 and F2 and the rectangular outline of the door.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1578,7 +1656,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9846d50cbe8664e462595b146ed2b96f",
           "alt": "Question A-2 as printed. A photograph of a garden water feature of three spheres, beside the elevation on XY of sphere A with the position C1, and the plan of the spheres A and B and the small blue sphere C.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1604,7 +1683,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9846d50cbe8664e462595b146ed2b96f",
           "alt": "Question A-2 as printed. A photograph of a garden water feature of three spheres, beside the elevation on XY of sphere A with the position C1, and the plan of the spheres A and B and the small blue sphere C.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1629,7 +1709,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "77c64b8c993df75cfd5ae6391c7a01bf",
           "alt": "Question A-3 as printed. A photograph of a traffic bollard, beside the isometric axes X and Y and a partially completed outline drawing of the bollard, with its elevation and plan positioned relative to the axes.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1651,7 +1732,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d74a2db481b1458a1b14a209aa23e692",
           "alt": "Question A-4 as printed. A 3D graphic of a hexagonal honey jar with a label being wrapped around it, beside the elevation of the label and the hexagonal portion of the jar and its plan, with arrows showing the label being folded round.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1674,7 +1756,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aa0a3000547d5eba9a56621432a3cfd7",
           "alt": "Question B-1 as printed. A photograph of three athletes on a coloured Olympic podium, and Fig. B-1: the end of the side blocks (40, 60 and 20), the elevation on XY (12, 50, 50, 20 and 40) and the plan (90; 15, 25 and 45; 60 degree angles). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1699,7 +1782,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aa0a3000547d5eba9a56621432a3cfd7",
           "alt": "Question B-1 as printed. A photograph of three athletes on a coloured Olympic podium, and Fig. B-1: the end of the side blocks (40, 60 and 20), the elevation on XY (12, 50, 50, 20 and 40) and the plan (90; 15, 25 and 45; 60 degree angles). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1723,7 +1807,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9dad2bef1a2cb9e796d32bc7db121e0c",
           "alt": "Question B-2 as printed. A photograph of a table tennis player at a table, the question text with its bulleted specification, and Fig. B-2: the elevation on XY of the table and net (50, 30 and 40) with the corner A, and its plan (65, 65 and 80; 10 and 30) at 60 and 30 degrees with the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1745,7 +1830,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9dad2bef1a2cb9e796d32bc7db121e0c",
           "alt": "Question B-2 as printed. A photograph of a table tennis player at a table, the question text with its bulleted specification, and Fig. B-2: the elevation on XY of the table and net (50, 30 and 40) with the corner A, and its plan (65, 65 and 80; 10 and 30) at 60 and 30 degrees with the spectator S. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1769,7 +1855,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0416802427ef6af6b6ddef7c3c090492",
           "alt": "Question B-3 as printed. A 3D graphic of an MP3 player in its docking station, and Fig. B-3: an isometric view of the station with its dimensions (120, 25, 100, 60, 30, 20, 55, 30, 30 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1792,7 +1879,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0416802427ef6af6b6ddef7c3c090492",
           "alt": "Question B-3 as printed. A 3D graphic of an MP3 player in its docking station, and Fig. B-3: an isometric view of the station with its dimensions (120, 25, 100, 60, 30, 20, 55, 30, 30 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1818,7 +1906,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0416802427ef6af6b6ddef7c3c090492",
           "alt": "Question B-3 as printed. A 3D graphic of an MP3 player in its docking station, and Fig. B-3: an isometric view of the station with its dimensions (120, 25, 100, 60, 30, 20, 55, 30, 30 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1857,7 +1946,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d1d289efa874517534b2fdd724ec27f1",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1894,7 +1984,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d1d289efa874517534b2fdd724ec27f1",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1932,7 +2023,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d1d289efa874517534b2fdd724ec27f1",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1959,7 +2051,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d3e85044c5c9fff69cb98c50ff1d68ba",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of an Irish hotel with a modern roof, and Fig. C-2: the elevation on XY of the hyperbolic paraboloid surface ABCD (20 and 80) and its plan (50 and 50, at 30 and 45 degrees) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -1984,7 +2077,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d3e85044c5c9fff69cb98c50ff1d68ba",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of an Irish hotel with a modern roof, and Fig. C-2: the elevation on XY of the hyperbolic paraboloid surface ABCD (20 and 80) and its plan (50 and 50, at 30 and 45 degrees) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2009,7 +2103,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c5ff5603fc0397190b3700b73dbcf6f3",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a Celtic Sweets box, and Fig. C-3: the elevation of the box on XY (70 across with an R50 top, 70 high, 40 at the base) and its plan (35 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2035,7 +2130,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c5ff5603fc0397190b3700b73dbcf6f3",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a Celtic Sweets box, and Fig. C-3: the elevation of the box on XY (70 across with an R50 top, 70 high, 40 at the base) and its plan (35 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2057,7 +2153,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "587dcdfb903f04443dac2c28dab38277",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a bicycle with its quick release cam circled and the cam motion in three bullets; part (b): a photograph of a helical waterslide and Fig. C-4, the elevation on XY (120 high) and plan (diameter 80) of a partially completed helix from A to B. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2078,7 +2175,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "587dcdfb903f04443dac2c28dab38277",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a photograph of a bicycle with its quick release cam circled and the cam motion in three bullets; part (b): a photograph of a helical waterslide and Fig. C-4, the elevation on XY (120 high) and plan (diameter 80) of a partially completed helix from A to B. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2100,7 +2198,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2123,7 +2222,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2145,7 +2245,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2168,7 +2269,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2190,7 +2292,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2212,7 +2315,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2233,7 +2337,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8519a0be82af122a11c240723e37f277",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of soap in hands with the soap dish, the question text, Fig. C-5: dimensioned views of the wall mount (1), the stem (2), the countersunk screw (3), the soap dish (4) and the dish support (5) with the section line A-A, the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2012 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2258,7 +2363,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e1f127335a3d39f30ee8295737b9700",
           "alt": "Question A-1 as printed. A photograph in a truncated hexagonal pyramid frame, beside the incomplete elevation on XY and hexagonal plan of a similar pyramid cut by the oblique plane VTH, and an auxiliary elevation on X1Y1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2282,7 +2388,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e1f127335a3d39f30ee8295737b9700",
           "alt": "Question A-1 as printed. A photograph in a truncated hexagonal pyramid frame, beside the incomplete elevation on XY and hexagonal plan of a similar pyramid cut by the oblique plane VTH, and an auxiliary elevation on X1Y1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2308,7 +2415,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e1dae5e034b7c97e9a1e1f12710a1faf",
           "alt": "Question A-2 as printed. A photograph of a toaster with a thought bubble of its outline, beside the plan of a similar toaster and a partially completed perspective view, with the picture plane PP, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2330,7 +2438,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "16cb8bc7ad95bf1fe08128945c627a03",
           "alt": "Question A-3 as printed. A 3D graphic of a toy box with a label wrapped around it, beside the elevation and the square plan of the box set at 45 degrees, and the label shown before it is wrapped, with arrows showing it being folded round.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2357,7 +2466,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a2f7f659df824cdc146b04d3f1795449",
           "alt": "Question A-4 as printed. A photograph of a parabolic water fountain in Sweden, beside the rectangle ABCD with the vertex V and a portion of the parabola drawn from it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2380,7 +2490,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a2f7f659df824cdc146b04d3f1795449",
           "alt": "Question A-4 as printed. A photograph of a parabolic water fountain in Sweden, beside the rectangle ABCD with the vertex V and a portion of the parabola drawn from it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2405,7 +2516,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46798d086aad353ac383ef9f74df7fe8",
           "alt": "Question B-1 as printed. A 3D graphic of a conductor at a music stand, and Fig. B-1: an isometric view of the stand with its dimensions (80, 30 degrees, 20, 120, 15, 13, 80, 63 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2428,7 +2540,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46798d086aad353ac383ef9f74df7fe8",
           "alt": "Question B-1 as printed. A 3D graphic of a conductor at a music stand, and Fig. B-1: an isometric view of the stand with its dimensions (80, 30 degrees, 20, 120, 15, 13, 80, 63 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2452,7 +2565,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46798d086aad353ac383ef9f74df7fe8",
           "alt": "Question B-1 as printed. A 3D graphic of a conductor at a music stand, and Fig. B-1: an isometric view of the stand with its dimensions (80, 30 degrees, 20, 120, 15, 13, 80, 63 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2478,7 +2592,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46798d086aad353ac383ef9f74df7fe8",
           "alt": "Question B-1 as printed. A 3D graphic of a conductor at a music stand, and Fig. B-1: an isometric view of the stand with its dimensions (80, 30 degrees, 20, 120, 15, 13, 80, 63 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2502,7 +2617,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aebb42a77cfe6cb23e530837ace7cdf3",
           "alt": "Question B-2 as printed. A photograph of a cordless phone in its charging unit, and Fig. B-2: the triangle abc with the axes X, Y and Z at 30 degrees, the end view of the unit (50, 20, 10, 30, 10 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 10, 30, 50 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2529,7 +2645,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aebb42a77cfe6cb23e530837ace7cdf3",
           "alt": "Question B-2 as printed. A photograph of a cordless phone in its charging unit, and Fig. B-2: the triangle abc with the axes X, Y and Z at 30 degrees, the end view of the unit (50, 20, 10, 30, 10 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 10, 30, 50 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2555,7 +2672,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "aebb42a77cfe6cb23e530837ace7cdf3",
           "alt": "Question B-2 as printed. A photograph of a cordless phone in its charging unit, and Fig. B-2: the triangle abc with the axes X, Y and Z at 30 degrees, the end view of the unit (50, 20, 10, 30, 10 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 10, 30, 50 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2578,7 +2696,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46555bc1add0527f4273bac890a92f71",
           "alt": "Question B-3 as printed. A 3D graphic of a wall intersecting a pillar, and Fig. B-3: the end of the wall (50, 15, 70 and 30), the incomplete elevation on XY (20, 20 and 100) and the plan with the pillar (66 by 115) at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2603,7 +2722,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "46555bc1add0527f4273bac890a92f71",
           "alt": "Question B-3 as printed. A 3D graphic of a wall intersecting a pillar, and Fig. B-3: the end of the wall (50, 15, 70 and 30), the incomplete elevation on XY (20, 20 and 100) and the plan with the pillar (66 by 115) at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2639,7 +2759,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "808bef6c9f4735edfc155f784751397d",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2675,7 +2796,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "808bef6c9f4735edfc155f784751397d",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2702,7 +2824,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "22d2d0f1b738e2f02c4a82980012ab16",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, photographs of a cufflink with a hyperbolic paraboloid face, and Fig. C-2: the elevation on XY of the surface ABCD (100 and 30) and its plan (44 and 76, with a 45 degree angle at C) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2727,7 +2850,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "22d2d0f1b738e2f02c4a82980012ab16",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, photographs of a cufflink with a hyperbolic paraboloid face, and Fig. C-2: the elevation on XY of the surface ABCD (100 and 30) and its plan (44 and 76, with a 45 degree angle at C) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2752,7 +2876,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "039b97a4f66d37640bafae8eced48334",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a table lamp with a blue lampshade, and Fig. C-3: the elevation of the lampshade (30 across the top, R50 arcs, 70 high, 15 and 15, 15 and 50) and its plan (80 by 50). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2778,7 +2903,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "039b97a4f66d37640bafae8eced48334",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a table lamp with a blue lampshade, and Fig. C-3: the elevation of the lampshade (30 across the top, R50 arcs, 70 high, 15 and 15, 15 and 50) and its plan (80 by 50). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2801,7 +2927,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a5774a644aef67b600edd4e6e4d5adf2",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of a motorbike with its engine circled and enlarged, the cam motion in three bullets, parts (a) and (b) with (b)'s three bullets, and Fig. C-4, a 3D graphic of the cam. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2828,7 +2955,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a5774a644aef67b600edd4e6e4d5adf2",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of a motorbike with its engine circled and enlarged, the cam motion in three bullets, parts (a) and (b) with (b)'s three bullets, and Fig. C-4, a 3D graphic of the cam. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2851,7 +2979,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2873,7 +3002,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2896,7 +3026,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2919,7 +3050,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2940,7 +3072,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2961,7 +3094,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ebe7ecc343eda008b7e7f899d419ddcd",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a bicycle repair stand with its clamp circled, the question text, Fig. C-5: dimensioned views of the bottom clamp jaw (1) with the section line A-A, the top clamp jaw (2), the clamping screw (3), the M8 bolt (4) and the M8 hex nut (5), the parts list naming them with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2013 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -2987,7 +3121,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3b0d9ba53a017ba7ad629fd3b4eac862",
           "alt": "Question A-1 as printed. A photograph of a pair of earrings made of elliptical stones, beside the major and minor axes of an ellipse with their auxiliary circles and a portion of the curve already drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3009,7 +3144,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3b0d9ba53a017ba7ad629fd3b4eac862",
           "alt": "Question A-1 as printed. A photograph of a pair of earrings made of elliptical stones, beside the major and minor axes of an ellipse with their auxiliary circles and a portion of the curve already drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3034,7 +3170,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d071d006a2a75af756b4153ad071a66d",
           "alt": "Question A-2 as printed. A photograph of a Luas tram, beside the plan set at an angle, the elevation on XY and the partially completed end elevation of the outline of one section of the tram with its power supply connector on top.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3058,7 +3195,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d071d006a2a75af756b4153ad071a66d",
           "alt": "Question A-2 as printed. A photograph of a Luas tram, beside the plan set at an angle, the elevation on XY and the partially completed end elevation of the outline of one section of the tram with its power supply connector on top.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3083,7 +3221,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c4994e9fb2544f6f1da5a32d3deef340",
           "alt": "Question A-3 as printed. A photograph of a hand placing a blue sphere beside a yellow sphere and a red cone, beside the elevation on XY of the cone A and the spheres B and C in mutual contact, and the plan of the cone A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3108,7 +3247,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c4994e9fb2544f6f1da5a32d3deef340",
           "alt": "Question A-3 as printed. A photograph of a hand placing a blue sphere beside a yellow sphere and a red cone, beside the elevation on XY of the cone A and the spheres B and C in mutual contact, and the plan of the cone A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3131,7 +3271,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "83703e238ac9cd50ef225d6bb765c7a0",
           "alt": "Question A-4 as printed. A photograph of a tennis player in front of the MELBOURNE logo, and the partially completed drawing of the logo as pages of a book, with construction lines to two vanishing points on a horizontal line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3155,7 +3296,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "83703e238ac9cd50ef225d6bb765c7a0",
           "alt": "Question A-4 as printed. A photograph of a tennis player in front of the MELBOURNE logo, and the partially completed drawing of the logo as pages of a book, with construction lines to two vanishing points on a horizontal line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3179,7 +3321,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2fe263de6663397a78031e89ef99906e",
           "alt": "Question B-1 as printed. A 3D graphic of a hand holding a lotion bottle with a semicircular lid, and Fig. B-1: the triangle abc with the axes X, Y and Z at 30 degrees, the incomplete isometric projection, the elevation (60, with the lid of radius R20 and a 60 degree angle) and the plan (100 across; 20, 40, 50 and 30 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3206,7 +3349,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2fe263de6663397a78031e89ef99906e",
           "alt": "Question B-1 as printed. A 3D graphic of a hand holding a lotion bottle with a semicircular lid, and Fig. B-1: the triangle abc with the axes X, Y and Z at 30 degrees, the incomplete isometric projection, the elevation (60, with the lid of radius R20 and a 60 degree angle) and the plan (100 across; 20, 40, 50 and 30 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3231,7 +3375,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2fe263de6663397a78031e89ef99906e",
           "alt": "Question B-1 as printed. A 3D graphic of a hand holding a lotion bottle with a semicircular lid, and Fig. B-1: the triangle abc with the axes X, Y and Z at 30 degrees, the incomplete isometric projection, the elevation (60, with the lid of radius R20 and a 60 degree angle) and the plan (100 across; 20, 40, 50 and 30 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3258,7 +3403,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "2fe263de6663397a78031e89ef99906e",
           "alt": "Question B-1 as printed. A 3D graphic of a hand holding a lotion bottle with a semicircular lid, and Fig. B-1: the triangle abc with the axes X, Y and Z at 30 degrees, the incomplete isometric projection, the elevation (60, with the lid of radius R20 and a 60 degree angle) and the plan (100 across; 20, 40, 50 and 30 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3281,7 +3427,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61ba5b788cf1bd2c21622808ff23dd67",
           "alt": "Question B-2 as printed. A 3D graphic of a stone structure with a tunnel cut through it, and Fig. B-2: the end of the tunnel (20, 25, 75 and 44), the incomplete elevation on XY (120 high) and the plan (100 by 60, set at 45 degrees, with the tunnel 10 from the corner). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3306,7 +3453,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61ba5b788cf1bd2c21622808ff23dd67",
           "alt": "Question B-2 as printed. A 3D graphic of a stone structure with a tunnel cut through it, and Fig. B-2: the end of the tunnel (20, 25, 75 and 44), the incomplete elevation on XY (120 high) and the plan (100 by 60, set at 45 degrees, with the tunnel 10 from the corner). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3331,7 +3479,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9f2d991a12e46f2d12610b72bb46ce24",
           "alt": "Question B-3 as printed. A 3D graphic of the outline of a house with a conservatory, and Fig. B-3: an isometric view of the structure with its dimensions (45, 45, 25, 60, 100, 30, 15, 15, 45 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3355,7 +3504,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9f2d991a12e46f2d12610b72bb46ce24",
           "alt": "Question B-3 as printed. A 3D graphic of the outline of a house with a conservatory, and Fig. B-3: an isometric view of the structure with its dimensions (45, 45, 25, 60, 100, 30, 15, 15, 45 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3381,7 +3531,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "9f2d991a12e46f2d12610b72bb46ce24",
           "alt": "Question B-3 as printed. A 3D graphic of the outline of a house with a conservatory, and Fig. B-3: an isometric view of the structure with its dimensions (45, 45, 25, 60, 100, 30, 15, 15, 45 and 60 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3420,7 +3571,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d878267a1e9c45900635f227f89d46cf",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3461,7 +3613,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d878267a1e9c45900635f227f89d46cf",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3488,7 +3641,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f2d7b941f9e716f0dab58ffcaa221931",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a multimedia player with a curved top, and Fig. C-2: the elevation on XY of the hyperbolic paraboloid surface ABCD (60 and 20) and its rectangular plan (55 and 55, set at 30 and 60 degrees) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3513,7 +3667,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f2d7b941f9e716f0dab58ffcaa221931",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a multimedia player with a curved top, and Fig. C-2: the elevation on XY of the hyperbolic paraboloid surface ABCD (60 and 20) and its rectangular plan (55 and 55, set at 30 and 60 degrees) with the elements. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3539,7 +3694,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d6ee6c485d6c789ddf898a44a96cd246",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a leather car headrest, and Fig. C-3: the end view of the headrest (10, R40, 70, 10 and 20) and its elevation (75 across). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3561,7 +3717,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d6ee6c485d6c789ddf898a44a96cd246",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a leather car headrest, and Fig. C-3: the end view of the headrest (10, R40, 70, 10 and 20) and its elevation (75 across). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3583,7 +3740,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ef386a3ea5f7990d27f4e39379a9a628",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a 3D graphic of a piston and Fig. C-4(a), the crank OP (50) and the connecting rod PR (90 and 45, with Q on it); part (b): a photograph of a helical DNA sculpture and Fig. C-4(b), the elevation on XY (120 high) and plan (diameter 90) of a partially completed helix from S to T. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3604,7 +3762,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ef386a3ea5f7990d27f4e39379a9a628",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): a 3D graphic of a piston and Fig. C-4(a), the crank OP (50) and the connecting rod PR (90 and 45, with Q on it); part (b): a photograph of a helical DNA sculpture and Fig. C-4(b), the elevation on XY (120 high) and plan (diameter 90) of a partially completed helix from S to T. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3627,7 +3786,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61dd73ab878301c01900a8487ed94a0d",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a toy tractor and trailer, the question text, Fig. C-5: dimensioned views of the tractor bracket (1), the trailer hitch (2) and the connecting pin (3), the parts list naming Tractor Bracket, Trailer Hitch and Connecting Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3650,7 +3810,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61dd73ab878301c01900a8487ed94a0d",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a toy tractor and trailer, the question text, Fig. C-5: dimensioned views of the tractor bracket (1), the trailer hitch (2) and the connecting pin (3), the parts list naming Tractor Bracket, Trailer Hitch and Connecting Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3672,7 +3833,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61dd73ab878301c01900a8487ed94a0d",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a toy tractor and trailer, the question text, Fig. C-5: dimensioned views of the tractor bracket (1), the trailer hitch (2) and the connecting pin (3), the parts list naming Tractor Bracket, Trailer Hitch and Connecting Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3695,7 +3857,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "61dd73ab878301c01900a8487ed94a0d",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a toy tractor and trailer, the question text, Fig. C-5: dimensioned views of the tractor bracket (1), the trailer hitch (2) and the connecting pin (3), the parts list naming Tractor Bracket, Trailer Hitch and Connecting Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2014 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3720,7 +3883,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a74f13ffded4611cf00f112129fb375b",
           "alt": "Question A-1 as printed. A 3D graphic of a calculator, beside its plan set at an angle below XY and its partially completed elevation and end view, with the projection arcs between them.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3744,7 +3908,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a74f13ffded4611cf00f112129fb375b",
           "alt": "Question A-1 as printed. A 3D graphic of a calculator, beside its plan set at an angle below XY and its partially completed elevation and end view, with the projection arcs between them.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3771,7 +3936,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "68a37d580b1f3fbead01cba0c74072d5",
           "alt": "Question A-2 as printed. A screenshot from the Angry Birds game showing a parabolic flight path, beside the rectangle ABCD with the vertex V and a portion of the parabola drawn near it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3794,7 +3960,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "68a37d580b1f3fbead01cba0c74072d5",
           "alt": "Question A-2 as printed. A screenshot from the Angry Birds game showing a parabolic flight path, beside the rectangle ABCD with the vertex V and a portion of the parabola drawn near it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3818,7 +3985,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "944d3890858c1b9a6fe199f7f27ed267",
           "alt": "Question A-3 as printed. A 3D graphic of a widescreen television on a rectangular stand, beside the plan of the television and stand and a partially completed two-point perspective drawing, with the picture plane PP, the spectator point S, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3841,7 +4009,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "944d3890858c1b9a6fe199f7f27ed267",
           "alt": "Question A-3 as printed. A 3D graphic of a widescreen television on a rectangular stand, beside the plan of the television and stand and a partially completed two-point perspective drawing, with the picture plane PP, the spectator point S, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3865,7 +4034,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3ce92336f68adaf155a804f21d3af8a",
           "alt": "Question A-4 as printed. A photograph of a toy of interlocking gear wheels, beside the horizontal line RS, the fixed circles A and B, the circles C and D, and the positions C1 and D1 marked.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3888,7 +4058,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3ce92336f68adaf155a804f21d3af8a",
           "alt": "Question A-4 as printed. A photograph of a toy of interlocking gear wheels, beside the horizontal line RS, the fixed circles A and B, the circles C and D, and the positions C1 and D1 marked.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3911,7 +4082,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3ce92336f68adaf155a804f21d3af8a",
           "alt": "Question A-4 as printed. A photograph of a toy of interlocking gear wheels, beside the horizontal line RS, the fixed circles A and B, the circles C and D, and the positions C1 and D1 marked.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3934,7 +4106,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3789a09ec57896482d72f5423dbeae48",
           "alt": "Question B-1 as printed. A 3D graphic of a school building whose brick main block intersects a green concrete tower, and Fig. B-1: the end view of the tower (30, 50 and 40), the incomplete elevation on XY (20 and 30) and the incomplete plan (35, 65, 60, 30, 10 and 60). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3959,7 +4132,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3789a09ec57896482d72f5423dbeae48",
           "alt": "Question B-1 as printed. A 3D graphic of a school building whose brick main block intersects a green concrete tower, and Fig. B-1: the end view of the tower (30, 50 and 40), the incomplete elevation on XY (20 and 30) and the incomplete plan (35, 65, 60, 30, 10 and 60). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3983,7 +4157,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6404513062f93c0b14369b3545b45cbe",
           "alt": "Question B-2 as printed. A 3D graphic of a dog kennel with a dog in its opening, and Fig. B-2: the triangle abc with the axes X, Y and Z, the elevation of the kennel front with its semicircular opening (R20, 60, 40, 30 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 70 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4010,7 +4185,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6404513062f93c0b14369b3545b45cbe",
           "alt": "Question B-2 as printed. A 3D graphic of a dog kennel with a dog in its opening, and Fig. B-2: the triangle abc with the axes X, Y and Z, the elevation of the kennel front with its semicircular opening (R20, 60, 40, 30 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 70 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4035,7 +4211,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6404513062f93c0b14369b3545b45cbe",
           "alt": "Question B-2 as printed. A 3D graphic of a dog kennel with a dog in its opening, and Fig. B-2: the triangle abc with the axes X, Y and Z, the elevation of the kennel front with its semicircular opening (R20, 60, 40, 30 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 70 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4062,7 +4239,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6404513062f93c0b14369b3545b45cbe",
           "alt": "Question B-2 as printed. A 3D graphic of a dog kennel with a dog in its opening, and Fig. B-2: the triangle abc with the axes X, Y and Z, the elevation of the kennel front with its semicircular opening (R20, 60, 40, 30 and 60 degrees), the incomplete isometric projection, and the plan (106 across; 70 and 50 at 45 degrees). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4088,7 +4266,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c25ac2638d29a1b598ad4e87253ce929",
           "alt": "Question B-3 as printed. A 3D graphic of a delicatessen counter with a sandwich display unit on top, and Fig. B-3: an isometric view of the structure with its dimensions (50, 80, 40, 90, 130, 30 degrees, 60, 30, 40 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4111,7 +4290,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c25ac2638d29a1b598ad4e87253ce929",
           "alt": "Question B-3 as printed. A 3D graphic of a delicatessen counter with a sandwich display unit on top, and Fig. B-3: an isometric view of the structure with its dimensions (50, 80, 40, 90, 130, 30 degrees, 60, 30, 40 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4137,7 +4317,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c25ac2638d29a1b598ad4e87253ce929",
           "alt": "Question B-3 as printed. A 3D graphic of a delicatessen counter with a sandwich display unit on top, and Fig. B-3: an isometric view of the structure with its dimensions (50, 80, 40, 90, 130, 30 degrees, 60, 30, 40 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4176,7 +4357,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b55ac963360eea220f1dfd51bb9c0d1c",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4217,7 +4399,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b55ac963360eea220f1dfd51bb9c0d1c",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4254,7 +4437,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b55ac963360eea220f1dfd51bb9c0d1c",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4281,7 +4465,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8849de5ff828160c32c1eba6afd4a72a",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of the Glasnevin Museum's curved roof, and Fig. C-2: the elevation of the hyperbolic paraboloid surface ABCD, a parallelogram on XY (30 and 50 high, sides at 30 degrees), and its plan (110 and 30) with the elements and the curve near C.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4306,7 +4491,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8849de5ff828160c32c1eba6afd4a72a",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of the Glasnevin Museum's curved roof, and Fig. C-2: the elevation of the hyperbolic paraboloid surface ABCD, a parallelogram on XY (30 and 50 high, sides at 30 degrees), and its plan (110 and 30) with the elements and the curve near C.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4332,7 +4518,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "24fe668608ecab14993716920d748dfa",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a blue kit bag with a sports logo and a handle, and Fig. C-3: the elevation of the bag (80 across the top, R80 arc, 50 and 15 high) and its plan (100 by 35). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4356,7 +4543,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "24fe668608ecab14993716920d748dfa",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a blue kit bag with a sports logo and a handle, and Fig. C-3: the elevation of the bag (80 across the top, R80 arc, 50 and 15 high) and its plan (100 by 35). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4378,7 +4566,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "24fe668608ecab14993716920d748dfa",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a blue kit bag with a sports logo and a handle, and Fig. C-3: the elevation of the bag (80 across the top, R80 arc, 50 and 15 high) and its plan (100 by 35). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4401,7 +4590,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8ee2b4f2f1ee70f929c7316c820cefe7",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, photographs of a rock climbing cam device and of a climber, the cam motion in three bullets, part (a) on the displacement diagram, part (b)'s three bullets for the cam profile, and a 3D graphic of a similar cam with its follower. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4428,7 +4618,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8ee2b4f2f1ee70f929c7316c820cefe7",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, photographs of a rock climbing cam device and of a climber, the cam motion in three bullets, part (a) on the displacement diagram, part (b)'s three bullets for the cam profile, and a 3D graphic of a similar cam with its follower. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4451,7 +4642,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4473,7 +4665,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4495,7 +4688,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4517,7 +4711,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4539,7 +4734,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4561,7 +4757,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4582,7 +4779,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "04d735b00347f8890814ce6a587ef860",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a handheld nutcracker with nuts, the question text, Fig. C-5: dimensioned views of the bottom handle (1) with the section line A-A and the top handle (2), the brass pin holder (3), the metal jaw (4) and the two pins (5 and 6), the parts list naming Bottom Handle, Top Handle, Brass Pin Holder, Metal Jaw, 50mm Pin and 42mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2015 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4608,7 +4806,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "136896ee7fdb7e22b30d9d5c4b0727d0",
           "alt": "Question A-1 as printed. The Irish Credit Union logo, beside the completed inner ellipse, a portion of the second ellipse that shares its minor axis, and the auxiliary circles of the construction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4630,7 +4829,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "136896ee7fdb7e22b30d9d5c4b0727d0",
           "alt": "Question A-1 as printed. The Irish Credit Union logo, beside the completed inner ellipse, a portion of the second ellipse that shares its minor axis, and the auxiliary circles of the construction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4654,7 +4854,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8d9b64a11c06223a91bedb532b52a819",
           "alt": "Question A-2 as printed. A photograph of a set of goalposts, beside the plan of similar goalposts and a partially completed two-point perspective view of them, with the picture plane PP, the spectator point S, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4677,7 +4878,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8d9b64a11c06223a91bedb532b52a819",
           "alt": "Question A-2 as printed. A photograph of a set of goalposts, beside the plan of similar goalposts and a partially completed two-point perspective view of them, with the picture plane PP, the spectator point S, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4703,7 +4905,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b703c1a66ad163257cc8f15f3c221064",
           "alt": "Question A-3 as printed. A 3D graphic of gym equipment, beside the elevation of the hemisphere A, the truncated cone B and the sphere C on XY, and the partially completed plan showing the hemisphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4728,7 +4931,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b703c1a66ad163257cc8f15f3c221064",
           "alt": "Question A-3 as printed. A 3D graphic of gym equipment, beside the elevation of the hemisphere A, the truncated cone B and the sphere C on XY, and the partially completed plan showing the hemisphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4753,7 +4957,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bd637508c72e36b25607f0123aa693b8",
           "alt": "Question A-4 as printed. A photograph of a house with a solar panel on its roof, beside the plan of the house and panel set at an angle, the partially completed elevation and the partially completed end view, with the projection arcs between them.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4777,7 +4982,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bd637508c72e36b25607f0123aa693b8",
           "alt": "Question A-4 as printed. A photograph of a house with a solar panel on its roof, beside the plan of the house and panel set at an angle, the partially completed elevation and the partially completed end view, with the projection arcs between them.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4801,7 +5007,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e72c670818548310fa7256b0af1668fb",
           "alt": "Question B-1 as printed. A 3D graphic of a USB memory key, and Fig. B-1: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the plan of the key (100 across, 40, 30, 20 and 10, set at 45 degrees), its elevation (75 and 15 with a semicircular end of radius R20), and an incomplete isometric projection. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4828,7 +5035,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e72c670818548310fa7256b0af1668fb",
           "alt": "Question B-1 as printed. A 3D graphic of a USB memory key, and Fig. B-1: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the plan of the key (100 across, 40, 30, 20 and 10, set at 45 degrees), its elevation (75 and 15 with a semicircular end of radius R20), and an incomplete isometric projection. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4853,7 +5061,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e72c670818548310fa7256b0af1668fb",
           "alt": "Question B-1 as printed. A 3D graphic of a USB memory key, and Fig. B-1: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the plan of the key (100 across, 40, 30, 20 and 10, set at 45 degrees), its elevation (75 and 15 with a semicircular end of radius R20), and an incomplete isometric projection. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4880,7 +5089,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e72c670818548310fa7256b0af1668fb",
           "alt": "Question B-1 as printed. A 3D graphic of a USB memory key, and Fig. B-1: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the plan of the key (100 across, 40, 30, 20 and 10, set at 45 degrees), its elevation (75 and 15 with a semicircular end of radius R20), and an incomplete isometric projection. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4905,7 +5115,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "080f1056a8051cfad96f13cc89720803",
           "alt": "Question B-2 as printed. A 3D graphic of a copper cooker hood, and Fig. B-2: an isometric view of the hood with its dimensions (130, 20, 15, 40, 20, 55, 15, 50, 60 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4929,7 +5140,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "080f1056a8051cfad96f13cc89720803",
           "alt": "Question B-2 as printed. A 3D graphic of a copper cooker hood, and Fig. B-2: an isometric view of the hood with its dimensions (130, 20, 15, 40, 20, 55, 15, 50, 60 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4955,7 +5167,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "080f1056a8051cfad96f13cc89720803",
           "alt": "Question B-2 as printed. A 3D graphic of a copper cooker hood, and Fig. B-2: an isometric view of the hood with its dimensions (130, 20, 15, 40, 20, 55, 15, 50, 60 and 30 degrees), the surface A, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -4978,7 +5191,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c23ac5c92d44bb18eb91803aee2c0d83",
           "alt": "Question B-3 as printed. A 3D graphic of a horse jumping a brick fence between two piers, and Fig. B-3: the incomplete elevation of the fence and piers (120, 95, 80 and 20), and their plan with the piers (80 by 35) set at 45 degrees, 190 apart. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5003,7 +5217,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c23ac5c92d44bb18eb91803aee2c0d83",
           "alt": "Question B-3 as printed. A 3D graphic of a horse jumping a brick fence between two piers, and Fig. B-3: the incomplete elevation of the fence and piers (120, 95, 80 and 20), and their plan with the piers (80 by 35) set at 45 degrees, 190 apart. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5042,7 +5257,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "38d048b98ae7b56de37114b0102ffc76",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5081,7 +5297,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "38d048b98ae7b56de37114b0102ffc76",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5108,7 +5325,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "667c0b6cc267db00ffa3af5bbbf676e6",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of deck chairs shaped as hyperbolic paraboloids, and Fig. C-2: the elevation (50 and 80 high) and plan (80 and 35, with the edge BA 70 long and 45 degree sides) of the hyperbolic paraboloid surface ABCD with its generators. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5133,7 +5351,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "667c0b6cc267db00ffa3af5bbbf676e6",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of deck chairs shaped as hyperbolic paraboloids, and Fig. C-2: the elevation (50 and 80 high) and plan (80 and 35, with the edge BA 70 long and 45 degree sides) of the hyperbolic paraboloid surface ABCD with its generators. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5158,7 +5377,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3bf3091d4712a7e51ee13bf25614d518",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of an electric guitar and its case, and Fig. C-3: the elevation of the case (R20, 30 and 45 degrees, 5) and its plan (120 long, 15 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5181,7 +5401,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3bf3091d4712a7e51ee13bf25614d518",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of an electric guitar and its case, and Fig. C-3: the elevation of the case (R20, 30 and 45 degrees, 5) and its plan (120 long, 15 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5203,7 +5424,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3bf3091d4712a7e51ee13bf25614d518",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of an electric guitar and its case, and Fig. C-3: the elevation of the case (R20, 30 and 45 degrees, 5) and its plan (120 long, 15 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5225,7 +5447,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3928b4b969cc60f6b03a4f7aca35417",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): photographs of a piston and of a jet ski, and Fig. C-4, the line diagram of the crank OA (60) and the arm AC (95, with B 50 from C); part (b): a photograph of a camshaft and the cam motion in three bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5246,7 +5469,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3928b4b969cc60f6b03a4f7aca35417",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner; part (a): photographs of a piston and of a jet ski, and Fig. C-4, the line diagram of the crank OA (60) and the arm AC (95, with B 50 from C); part (b): a photograph of a camshaft and the cam motion in three bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5269,7 +5493,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5291,7 +5516,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5313,7 +5539,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5336,7 +5563,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5358,7 +5586,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5379,7 +5608,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ac7ca1605af8c15e00fff135b2391d07",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a 3D graphic of books against a bookend, the question text, Fig. C-5: dimensioned details of the vertical side (1), the centre support with its regular octagon (2), the base with the section line A-A (3) and the two pins (4 and 5), the parts list naming Vertical Side, Centre Support, Base, 25mm Pin and 40mm Pin with their quantities, and a 3D graphic of the parts.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2016 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5405,7 +5635,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0642d477be6fa72be48f1a93c47d12cf",
           "alt": "Question A-1 as printed. A photograph of three stone steps at the entrance to a home, beside the plan of similar steps and a partially completed two-point perspective drawing of them, with the picture plane PP, the spectator point S, the vanishing points VP1 and VP2 and the ground line GL.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5428,7 +5659,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ab376046d9300cd731bfeaee77c957f0",
           "alt": "Question A-2 as printed. A photograph of a curved wooden glamping hut, beside the rectangles VABC and V1DBC with the axis BC and a portion of the first semi-parabola drawn from its vertex V.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5451,7 +5683,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ab376046d9300cd731bfeaee77c957f0",
           "alt": "Question A-2 as printed. A photograph of a curved wooden glamping hut, beside the rectangles VABC and V1DBC with the axis BC and a portion of the first semi-parabola drawn from its vertex V.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5477,7 +5710,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e605e602e0b19eabf56c83efb0e62f80",
           "alt": "Question A-3 as printed. A photograph of the Tom Clarke lifting bridge in Dublin raised, beside the elevation of the bridge in its closed position with the pivot point P, the point A, and the arc and 60 degree angle to the point A1 in the open position.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5503,7 +5737,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "73803a4996d87b75ea2ed0f2c1eb04f4",
           "alt": "Question A-4 as printed. A 3D graphic of a desk tidy made of a yellow cylinder, a red sphere and a green cone on a blue base, beside the elevation of the cylinder C, the truncated sphere A and the truncated cone B, and the partially completed plan showing the sphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5528,7 +5763,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "73803a4996d87b75ea2ed0f2c1eb04f4",
           "alt": "Question A-4 as printed. A 3D graphic of a desk tidy made of a yellow cylinder, a red sphere and a green cone on a blue base, beside the elevation of the cylinder C, the truncated sphere A and the truncated cone B, and the partially completed plan showing the sphere A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5552,7 +5788,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a96356d3b1472dedb53f672edd36afa2",
           "alt": "Question B-1 as printed. A photograph of the pyramid stage at the Glastonbury Festival, and Fig. B-1: the end of the canopy (50, 100, 60 and 45), the elevation of the square-based pyramid with its canopy (90 high, 22 from X), and the incomplete 100 square plan. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5576,7 +5813,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a96356d3b1472dedb53f672edd36afa2",
           "alt": "Question B-1 as printed. A photograph of the pyramid stage at the Glastonbury Festival, and Fig. B-1: the end of the canopy (50, 100, 60 and 45), the elevation of the square-based pyramid with its canopy (90 high, 22 from X), and the incomplete 100 square plan. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5600,7 +5838,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a96356d3b1472dedb53f672edd36afa2",
           "alt": "Question B-1 as printed. A photograph of the pyramid stage at the Glastonbury Festival, and Fig. B-1: the end of the canopy (50, 100, 60 and 45), the elevation of the square-based pyramid with its canopy (90 high, 22 from X), and the incomplete 100 square plan. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5625,7 +5864,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a96356d3b1472dedb53f672edd36afa2",
           "alt": "Question B-1 as printed. A photograph of the pyramid stage at the Glastonbury Festival, and Fig. B-1: the end of the canopy (50, 100, 60 and 45), the elevation of the square-based pyramid with its canopy (90 high, 22 from X), and the incomplete 100 square plan. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5649,7 +5889,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e22e1989ba045f9d35715fe1c8216a0",
           "alt": "Question B-2 as printed. A photograph of a red digital camera, and Fig. B-2: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the elevation of the camera body (100 by 60, with the lens of radius R24, 40 and 30 from its edges) set at 60 degrees, and its plan (100, 48, 30 and 25) set at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5676,7 +5917,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e22e1989ba045f9d35715fe1c8216a0",
           "alt": "Question B-2 as printed. A photograph of a red digital camera, and Fig. B-2: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the elevation of the camera body (100 by 60, with the lens of radius R24, 40 and 30 from its edges) set at 60 degrees, and its plan (100, 48, 30 and 25) set at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5702,7 +5944,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e22e1989ba045f9d35715fe1c8216a0",
           "alt": "Question B-2 as printed. A photograph of a red digital camera, and Fig. B-2: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the elevation of the camera body (100 by 60, with the lens of radius R24, 40 and 30 from its edges) set at 60 degrees, and its plan (100, 48, 30 and 25) set at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5729,7 +5972,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8e22e1989ba045f9d35715fe1c8216a0",
           "alt": "Question B-2 as printed. A photograph of a red digital camera, and Fig. B-2: the equilateral triangle abc with the axes X, Y and Z at 30 degrees, the elevation of the camera body (100 by 60, with the lens of radius R24, 40 and 30 from its edges) set at 60 degrees, and its plan (100, 48, 30 and 25) set at 45 degrees. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5754,7 +5998,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "247f7e60358c67dd9ff3d6af02758ec7",
           "alt": "Question B-3 as printed. A 3D graphic of a red fuel pump on a concrete plinth, and Fig. B-3: an isometric view of the pump and plinth with its dimensions (115, 30, 70, 40, 35, 35, 30 degrees, 10, 15, 90, 40 and 65), the surface A on the plinth, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5778,7 +6023,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "247f7e60358c67dd9ff3d6af02758ec7",
           "alt": "Question B-3 as printed. A 3D graphic of a red fuel pump on a concrete plinth, and Fig. B-3: an isometric view of the pump and plinth with its dimensions (115, 30, 70, 40, 35, 35, 30 degrees, 10, 15, 90, 40 and 65), the surface A on the plinth, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5804,7 +6050,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "247f7e60358c67dd9ff3d6af02758ec7",
           "alt": "Question B-3 as printed. A 3D graphic of a red fuel pump on a concrete plinth, and Fig. B-3: an isometric view of the pump and plinth with its dimensions (115, 30, 70, 40, 35, 35, 30 degrees, 10, 15, 90, 40 and 65), the surface A on the plinth, and the arrow giving the direction of the elevation. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5843,7 +6090,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "805f0f77ad07360ac8056e9cc945d381",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5880,7 +6128,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "805f0f77ad07360ac8056e9cc945d381",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5919,7 +6168,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "805f0f77ad07360ac8056e9cc945d381",
           "alt": "Question C-1, Geologic Geometry, as printed: the option banner and the question text only. The contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5945,7 +6195,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3b8492738ba46e1c3f14fa30261c575",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a hyperboloid sculpture of straight steel elements in Budapest, and Fig. C-2: the elevation of a similar hyperboloid of revolution (130 high, 65 to its waist) with its twelve elements, and the plan of the two circles (diameters 100 and 60) with the twelve points 30 degrees apart. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5971,7 +6222,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3b8492738ba46e1c3f14fa30261c575",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a hyperboloid sculpture of straight steel elements in Budapest, and Fig. C-2: the elevation of a similar hyperboloid of revolution (130 high, 65 to its waist) with its twelve elements, and the plan of the two circles (diameters 100 and 60) with the twelve points 30 degrees apart. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -5993,7 +6245,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a3b8492738ba46e1c3f14fa30261c575",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of a hyperboloid sculpture of straight steel elements in Budapest, and Fig. C-2: the elevation of a similar hyperboloid of revolution (130 high, 65 to its waist) with its twelve elements, and the plan of the two circles (diameters 100 and 60) with the twelve points 30 degrees apart. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6019,7 +6272,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6cb2ebee2149ccd610c261d609424058",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a perfume bottle and its blue storage box, and Fig. C-3: the elevation of the box (40, 15, 20, 70, R60 and 60) and its plan (35 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6042,7 +6296,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6cb2ebee2149ccd610c261d609424058",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a perfume bottle and its blue storage box, and Fig. C-3: the elevation of the box (40, 15, 20, 70, R60 and 60) and its plan (35 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6069,7 +6324,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "6cb2ebee2149ccd610c261d609424058",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a 3D graphic of a perfume bottle and its blue storage box, and Fig. C-3: the elevation of the box (40, 15, 20, 70, R60 and 60) and its plan (35 deep). Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6092,7 +6348,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7bf5de044b2929bf068734829ad995ac",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of the cam mechanism from a strimmer engine with the cam motion in three bullets, part (a) on the displacement diagram, part (b)'s three bullets for the cam profile, and a photograph of a strimmer. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6119,7 +6376,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7bf5de044b2929bf068734829ad995ac",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of the cam mechanism from a strimmer engine with the cam motion in three bullets, part (a) on the displacement diagram, part (b)'s three bullets for the cam profile, and a photograph of a strimmer. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6142,7 +6400,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "78862494fce2ff9f90b77571983b7f0a",
           "alt": "Question C-5, Assemblies, as printed. The option banner, the question text, Fig. C-5: the elevation and plan of the main body (1) with the section line A-A, the elevation and part plan of the base (2), and the brass insert (3), with the parts list naming Main Body, Base and Brass Insert, and a 3D graphic of the three parts. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6164,7 +6423,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "78862494fce2ff9f90b77571983b7f0a",
           "alt": "Question C-5, Assemblies, as printed. The option banner, the question text, Fig. C-5: the elevation and plan of the main body (1) with the section line A-A, the elevation and part plan of the base (2), and the brass insert (3), with the parts list naming Main Body, Base and Brass Insert, and a 3D graphic of the three parts. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6186,7 +6446,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "78862494fce2ff9f90b77571983b7f0a",
           "alt": "Question C-5, Assemblies, as printed. The option banner, the question text, Fig. C-5: the elevation and plan of the main body (1) with the section line A-A, the elevation and part plan of the base (2), and the brass insert (3), with the parts list naming Main Body, Base and Brass Insert, and a 3D graphic of the three parts. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6208,7 +6469,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "78862494fce2ff9f90b77571983b7f0a",
           "alt": "Question C-5, Assemblies, as printed. The option banner, the question text, Fig. C-5: the elevation and plan of the main body (1) with the section line A-A, the elevation and part plan of the base (2), and the brass insert (3), with the parts list naming Main Body, Base and Brass Insert, and a 3D graphic of the three parts. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6229,7 +6491,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "78862494fce2ff9f90b77571983b7f0a",
           "alt": "Question C-5, Assemblies, as printed. The option banner, the question text, Fig. C-5: the elevation and plan of the main body (1) with the section line A-A, the elevation and part plan of the base (2), and the brass insert (3), with the parts list naming Main Body, Base and Brass Insert, and a 3D graphic of the three parts. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6255,7 +6518,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7602c01e28cab5d0c1949c91189b9c85",
           "alt": "Question A-1 as printed. An aerial image of the oval design for the new children's hospital in Dublin, beside the drawing of the ellipse's major and minor auxiliary circles in red, portions of the ellipse and of the inner arcs in black, and a radius R marked in green.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6277,7 +6541,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7602c01e28cab5d0c1949c91189b9c85",
           "alt": "Question A-1 as printed. An aerial image of the oval design for the new children's hospital in Dublin, beside the drawing of the ellipse's major and minor auxiliary circles in red, portions of the ellipse and of the inner arcs in black, and a radius R marked in green.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6300,7 +6565,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7602c01e28cab5d0c1949c91189b9c85",
           "alt": "Question A-1 as printed. An aerial image of the oval design for the new children's hospital in Dublin, beside the drawing of the ellipse's major and minor auxiliary circles in red, portions of the ellipse and of the inner arcs in black, and a radius R marked in green.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6325,7 +6591,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "86184a933a279fade60d734439242833",
           "alt": "Question A-2 as printed. A photograph of three stone flower containers, beside the elevation of the cylinder B, the truncated cone A and the hemisphere C standing on the XY line, and the partially completed plan showing the cone A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6350,7 +6617,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "86184a933a279fade60d734439242833",
           "alt": "Question A-2 as printed. A photograph of three stone flower containers, beside the elevation of the cylinder B, the truncated cone A and the hemisphere C standing on the XY line, and the partially completed plan showing the cone A.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6376,7 +6644,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e9edcec0ca42a4cb6991c7e5758a4796",
           "alt": "Question A-3 as printed. A photograph of the Mary McAleese Boyne Valley Bridge, beside the plan of the bridge tower above the picture plane PP, the spectator point S, the vanishing points VP1 and VP2, the ground line GL and a partially completed perspective view of the tower.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6388,13 +6657,12 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 OL Section A Q4(a)",
     stem: "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.",
     questionText: "Complete the end view.",
-    tariffModel: {"kind":"fixed","notation":"(17)"}, totalMarks: 17,
+    tariffModel: {"kind":"fixed","notation":"(15)"}, totalMarks: 15,
     rows: [
-    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8 },
+    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8, contextNote: "The 2 presentation marks belong to the complete Q4, not to this standalone 15-mark part (a)." },
     { id: "dcg-2018-ol-a4a-r2", kind: "point", verbatim: "Points defined in end view", marks: 3 },
     { id: "dcg-2018-ol-a4a-r3", kind: "point", verbatim: "Complete visible end", marks: 2 },
     { id: "dcg-2018-ol-a4a-r4", kind: "point", verbatim: "Complete end view….(incl. hidden detail)", marks: 2 },
-    { id: "dcg-2018-ol-a4a-r5", kind: "point", verbatim: "Presentation", marks: 2, contextNote: "The scheme prices Presentation on the whole question, not on one part: claim it once, here, for the finished drawing." },
     ],
     questionFigure: {
           "candId": "dcg-2018-OL-paper-secA-q4-art",
@@ -6402,7 +6670,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "98f1ac238f2f6e355f4341ad74dfd0a1",
           "alt": "Question A-4 as printed. A photograph of a hexagonal concertina, beside the elevation of the instrument on the XY line, its plan at an angle below, and a partially completed end view, with red projection arcs between the views.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6426,7 +6695,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "98f1ac238f2f6e355f4341ad74dfd0a1",
           "alt": "Question A-4 as printed. A photograph of a hexagonal concertina, beside the elevation of the instrument on the XY line, its plan at an angle below, and a partially completed end view, with red projection arcs between the views.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6451,7 +6721,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28f6086c7512ff0f3b9382c98d864acd",
           "alt": "Question B-1 as printed. A photograph of a house with a bay window, and Fig. B-1: an isometric view of a similar structure with the surface A, an arrow showing the viewing direction, and dimensions 120, 34, 35, 60, 80, 10, 15, 30 and a 30 degree angle. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6475,7 +6746,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28f6086c7512ff0f3b9382c98d864acd",
           "alt": "Question B-1 as printed. A photograph of a house with a bay window, and Fig. B-1: an isometric view of a similar structure with the surface A, an arrow showing the viewing direction, and dimensions 120, 34, 35, 60, 80, 10, 15, 30 and a 30 degree angle. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6501,7 +6773,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28f6086c7512ff0f3b9382c98d864acd",
           "alt": "Question B-1 as printed. A photograph of a house with a bay window, and Fig. B-1: an isometric view of a similar structure with the surface A, an arrow showing the viewing direction, and dimensions 120, 34, 35, 60, 80, 10, 15, 30 and a 30 degree angle. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6524,7 +6797,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "463e673987c89757961e72d8a41a715d",
           "alt": "Question B-2 as printed. A graphic of a child beside a climbing pole with an enlarged detail of the steps, and Fig. B-2: the section through a step (20 at the top, 50 at the base, 50 high), the incomplete elevation of the pillar and steps on the XY line (30, 100 and 20), and the plan of the pillar set at 45 degrees with sides 70 and 100. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6549,7 +6823,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "463e673987c89757961e72d8a41a715d",
           "alt": "Question B-2 as printed. A graphic of a child beside a climbing pole with an enlarged detail of the steps, and Fig. B-2: the section through a step (20 at the top, 50 at the base, 50 high), the incomplete elevation of the pillar and steps on the XY line (30, 100 and 20), and the plan of the pillar set at 45 degrees with sides 70 and 100. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6573,7 +6848,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1cdcae05bb6288f75e4d1cbff187fce2",
           "alt": "Question B-3 as printed. A photograph of a crystal clock, and Fig. B-3: the equilateral triangle abc with the axonometric axes X, Y and Z and a 30 degree angle, the elevation of the clock positioned at the top right with its circular face of radius R30 (80, 25, 35 and 115), and the plan positioned below at 45 degrees (100 and 45), with construction semicircles in blue. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6600,7 +6876,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1cdcae05bb6288f75e4d1cbff187fce2",
           "alt": "Question B-3 as printed. A photograph of a crystal clock, and Fig. B-3: the equilateral triangle abc with the axonometric axes X, Y and Z and a 30 degree angle, the elevation of the clock positioned at the top right with its circular face of radius R30 (80, 25, 35 and 115), and the plan positioned below at 45 degrees (100 and 45), with construction semicircles in blue. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6626,7 +6903,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1cdcae05bb6288f75e4d1cbff187fce2",
           "alt": "Question B-3 as printed. A photograph of a crystal clock, and Fig. B-3: the equilateral triangle abc with the axonometric axes X, Y and Z and a 30 degree angle, the elevation of the clock positioned at the top right with its circular face of radius R30 (80, 25, 35 and 115), and the plan positioned below at 45 degrees (100 and 45), with construction semicircles in blue. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6652,7 +6930,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1cdcae05bb6288f75e4d1cbff187fce2",
           "alt": "Question B-3 as printed. A photograph of a crystal clock, and Fig. B-3: the equilateral triangle abc with the axonometric axes X, Y and Z and a 30 degree angle, the elevation of the clock positioned at the top right with its circular face of radius R30 (80, 25, 35 and 115), and the plan positioned below at 45 degrees (100 and 45), with construction semicircles in blue. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6691,7 +6970,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "49ac2e39e93620a4d74776c851d75136",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a motorway in a cutting; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6728,7 +7008,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "49ac2e39e93620a4d74776c851d75136",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a motorway in a cutting; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6769,7 +7050,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "49ac2e39e93620a4d74776c851d75136",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a motorway in a cutting; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page. Scale 1:1000.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6792,7 +7074,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "26cef5adf7e3302cfd776500a02c08d2",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of the Crossrail station in London's docklands, and Fig. C-2: the elevation of the model with the parabolic curve ABC (vertex B, 120 wide, 110 high) over a base (35, 70, 35, 10), the end view (140 across, 35 and 55, a 90 degree angle, 30, 70 and 10) and the plan below (110), with a 3D view of the model. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6817,7 +7100,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "26cef5adf7e3302cfd776500a02c08d2",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of the Crossrail station in London's docklands, and Fig. C-2: the elevation of the model with the parabolic curve ABC (vertex B, 120 wide, 110 high) over a base (35, 70, 35, 10), the end view (140 across, 35 and 55, a 90 degree angle, 30, 70 and 10) and the plan below (110), with a 3D view of the model. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6839,7 +7123,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "26cef5adf7e3302cfd776500a02c08d2",
           "alt": "Question C-2, Structural Forms, as printed. The option banner, a photograph of the Crossrail station in London's docklands, and Fig. C-2: the elevation of the model with the parabolic curve ABC (vertex B, 120 wide, 110 high) over a base (35, 70, 35, 10), the end view (140 across, 35 and 55, a 90 degree angle, 30, 70 and 10) and the plan below (110), with a 3D view of the model. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6865,7 +7150,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f69fb9767b888079ec85ee9e72ed7e23",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a photograph of a woman carrying a handbag, and Fig. C-3: the elevation of the bag (70 across the top with a curved top edge of radius R60, 80 high, 60 across the base, 20 and a 60 degree angle) and its plan, 25 deep. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6888,7 +7174,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f69fb9767b888079ec85ee9e72ed7e23",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a photograph of a woman carrying a handbag, and Fig. C-3: the elevation of the bag (70 across the top with a curved top edge of radius R60, 80 high, 60 across the base, 20 and a 60 degree angle) and its plan, 25 deep. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6910,7 +7197,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f69fb9767b888079ec85ee9e72ed7e23",
           "alt": "Question C-3, Surface Geometry, as printed. The option banner, a photograph of a woman carrying a handbag, and Fig. C-3: the elevation of the bag (70 across the top with a curved top edge of radius R60, 80 high, 60 across the base, 20 and a 60 degree angle) and its plan, 25 deep. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6933,7 +7221,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b2f48bcb5583c5562afa695f60519048",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of the Orbit Tower with its tunnel slide, Fig. C-4(a): the elevation of a cylinder (130 high) with a portion of the helix from A at the base and the point B at the top, and its plan, a circle of diameter 100 divided into twelve with a 30 degree angle and the points B,A; then part (b), the cam motion listed in four bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6955,7 +7244,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b2f48bcb5583c5562afa695f60519048",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. The option banner, a photograph of the Orbit Tower with its tunnel slide, Fig. C-4(a): the elevation of a cylinder (130 high) with a portion of the helix from A at the base and the point B at the top, and its plan, a circle of diameter 100 divided into twelve with a 30 degree angle and the points B,A; then part (b), the cam motion listed in four bullets. Scale 1:1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -6978,7 +7268,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7001,7 +7292,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7023,7 +7315,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7045,7 +7338,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7067,7 +7361,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7088,7 +7383,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "35774a2daa5eec59dda031eda06ab75f",
           "alt": "Question C-5, Assemblies, as printed. The option banner, a graphic of a space toy figure, Fig. C-5: dimensioned details of the four numbered parts of a toy spaceship (the main body with the section line A-A, the nose cone, the thruster and the wing), coloured 3D views of the parts, and the parts list naming Main body, Nose cone, Thruster and Wing with their quantities.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7112,7 +7408,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c031443bbb46cddf78eced5dd2de21f6",
           "alt": "Question A-1 as printed. A photograph of a stainless-steel sculpture of stacked spheres in the grounds of Trinity College Dublin, beside an orthographic drawing: at the right an elevation of four spheres of decreasing size resting in contact on a square base above the XY line, with sphere A lettered at the top and the point P and the position C marked by an orange arrow; a smaller circle lettered B is drawn in blue to the left; below the XY line, the incomplete plan showing concentric broken circles on the square base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7136,7 +7433,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c031443bbb46cddf78eced5dd2de21f6",
           "alt": "Question A-1 as printed. A photograph of a stainless-steel sculpture of stacked spheres in the grounds of Trinity College Dublin, beside an orthographic drawing: at the right an elevation of four spheres of decreasing size resting in contact on a square base above the XY line, with sphere A lettered at the top and the point P and the position C marked by an orange arrow; a smaller circle lettered B is drawn in blue to the left; below the XY line, the incomplete plan showing concentric broken circles on the square base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7161,7 +7459,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c031443bbb46cddf78eced5dd2de21f6",
           "alt": "Question A-1 as printed. A photograph of a stainless-steel sculpture of stacked spheres in the grounds of Trinity College Dublin, beside an orthographic drawing: at the right an elevation of four spheres of decreasing size resting in contact on a square base above the XY line, with sphere A lettered at the top and the point P and the position C marked by an orange arrow; a smaller circle lettered B is drawn in blue to the left; below the XY line, the incomplete plan showing concentric broken circles on the square base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7187,7 +7486,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "79c870647f6097c80db4c2527c5375d3",
           "alt": "Question A-2 as printed. A photograph of a stainless-steel espresso coffee machine, beside a partially completed two-point perspective construction: the rectangular plan of the machine body at the top, the picture plane PP and ground line GL drawn as blue lines, the station point S at the centre with red visual rays, green lines to the two vanishing points VP1 and VP2, and the start of the perspective view at the lower right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7213,7 +7513,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "33928b3de70872dbde4e2d8e7e7f9b7a",
           "alt": "Question A-3 as printed. A photograph of a two-hole paper punch with a magnified inset of its parabolic cutter, beside an outline elevation: a rectangle ABCD standing on the XY line with the vertex V marked on a green horizontal line BC, a chain-dotted vertical axis through V, and a portion of the left-hand side of the parabola drawn from A through two plotted points with magenta ordinates.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7235,7 +7536,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "33928b3de70872dbde4e2d8e7e7f9b7a",
           "alt": "Question A-3 as printed. A photograph of a two-hole paper punch with a magnified inset of its parabolic cutter, beside an outline elevation: a rectangle ABCD standing on the XY line with the vertex V marked on a green horizontal line BC, a chain-dotted vertical axis through V, and a portion of the left-hand side of the parabola drawn from A through two plotted points with magenta ordinates.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7258,7 +7560,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "33928b3de70872dbde4e2d8e7e7f9b7a",
           "alt": "Question A-3 as printed. A photograph of a two-hole paper punch with a magnified inset of its parabolic cutter, beside an outline elevation: a rectangle ABCD standing on the XY line with the vertex V marked on a green horizontal line BC, a chain-dotted vertical axis through V, and a portion of the left-hand side of the parabola drawn from A through two plotted points with magenta ordinates.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7282,7 +7585,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a23b4065a317f7cca6ca7704adb8b469",
           "alt": "Question A-4 as printed. An artist's impression of the curved glass Centre Parcs building in county Longford, beside an outline drawing of a similar structure made of tangential arcs and straight lines, standing on a horizontal base line, with two red arrows from arc centres marked by small target symbols and a short portion of the inner parallel surface drawn at the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7306,7 +7610,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a23b4065a317f7cca6ca7704adb8b469",
           "alt": "Question A-4 as printed. An artist's impression of the curved glass Centre Parcs building in county Longford, beside an outline drawing of a similar structure made of tangential arcs and straight lines, standing on a horizontal base line, with two red arrows from arc centres marked by small target symbols and a short portion of the inner parallel surface drawn at the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7332,7 +7637,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3c97ce465af5e4651bfd3243baa541e8",
           "alt": "Question B-1 as printed. A rendered 3D view of a red children's play structure, a shaped main block with a crawl tunnel through it, beside Fig. B-1: at the left the outline profile of the tunnel dimensioned 40 wide, 30 high and 15 to the apex with a 10 top; in the centre and right, the elevation of the structure above the XY line dimensioned 35, 30, 30 and 55; and below it the incomplete plan dimensioned 130 by 80, with centre lines in green and dimension lines in red.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7356,7 +7662,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3c97ce465af5e4651bfd3243baa541e8",
           "alt": "Question B-1 as printed. A rendered 3D view of a red children's play structure, a shaped main block with a crawl tunnel through it, beside Fig. B-1: at the left the outline profile of the tunnel dimensioned 40 wide, 30 high and 15 to the apex with a 10 top; in the centre and right, the elevation of the structure above the XY line dimensioned 35, 30, 30 and 55; and below it the incomplete plan dimensioned 130 by 80, with centre lines in green and dimension lines in red.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7380,7 +7687,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3c97ce465af5e4651bfd3243baa541e8",
           "alt": "Question B-1 as printed. A rendered 3D view of a red children's play structure, a shaped main block with a crawl tunnel through it, beside Fig. B-1: at the left the outline profile of the tunnel dimensioned 40 wide, 30 high and 15 to the apex with a 10 top; in the centre and right, the elevation of the structure above the XY line dimensioned 35, 30, 30 and 55; and below it the incomplete plan dimensioned 130 by 80, with centre lines in green and dimension lines in red.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7405,7 +7713,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3c97ce465af5e4651bfd3243baa541e8",
           "alt": "Question B-1 as printed. A rendered 3D view of a red children's play structure, a shaped main block with a crawl tunnel through it, beside Fig. B-1: at the left the outline profile of the tunnel dimensioned 40 wide, 30 high and 15 to the apex with a 10 top; in the centre and right, the elevation of the structure above the XY line dimensioned 35, 30, 30 and 55; and below it the incomplete plan dimensioned 130 by 80, with centre lines in green and dimension lines in red.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7429,7 +7738,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e938a41aa70c8782a8599ab576adeaf6",
           "alt": "Question B-2 as printed. Rendered 3D views of a red candle and a wooden candle holder, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z and the equilateral triangle abc drawn in magenta and green, a 30 degree angle marked, the elevation of the tapered holder positioned at the top right dimensioned 40, 35, 45 and 20, and the square plan below dimensioned 100 across and 60 on each side with a 45 degree angle and a circular hole of radius R15.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7456,7 +7766,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e938a41aa70c8782a8599ab576adeaf6",
           "alt": "Question B-2 as printed. Rendered 3D views of a red candle and a wooden candle holder, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z and the equilateral triangle abc drawn in magenta and green, a 30 degree angle marked, the elevation of the tapered holder positioned at the top right dimensioned 40, 35, 45 and 20, and the square plan below dimensioned 100 across and 60 on each side with a 45 degree angle and a circular hole of radius R15.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7482,7 +7793,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e938a41aa70c8782a8599ab576adeaf6",
           "alt": "Question B-2 as printed. Rendered 3D views of a red candle and a wooden candle holder, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z and the equilateral triangle abc drawn in magenta and green, a 30 degree angle marked, the elevation of the tapered holder positioned at the top right dimensioned 40, 35, 45 and 20, and the square plan below dimensioned 100 across and 60 on each side with a 45 degree angle and a circular hole of radius R15.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7508,7 +7820,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e938a41aa70c8782a8599ab576adeaf6",
           "alt": "Question B-2 as printed. Rendered 3D views of a red candle and a wooden candle holder, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z and the equilateral triangle abc drawn in magenta and green, a 30 degree angle marked, the elevation of the tapered holder positioned at the top right dimensioned 40, 35, 45 and 20, and the square plan below dimensioned 100 across and 60 on each side with a 45 degree angle and a circular hole of radius R15.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7533,7 +7846,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "325b98e775147b2459640b7310cca08b",
           "alt": "Question B-3 as printed. A rendered 3D view of three stone steps beside a portion of wall, and Fig. B-3: an isometric view of the same structure dimensioned 90, 60, 80, 45, 25, 15 and 15 in red, with the sloping surface lettered A in blue, a 30 degree angle marked on its lower edge, and a small pencil symbol showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7557,7 +7871,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "325b98e775147b2459640b7310cca08b",
           "alt": "Question B-3 as printed. A rendered 3D view of three stone steps beside a portion of wall, and Fig. B-3: an isometric view of the same structure dimensioned 90, 60, 80, 45, 25, 15 and 15 in red, with the sloping surface lettered A in blue, a 30 degree angle marked on its lower edge, and a small pencil symbol showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7583,7 +7898,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "325b98e775147b2459640b7310cca08b",
           "alt": "Question B-3 as printed. A rendered 3D view of three stone steps beside a portion of wall, and Fig. B-3: an isometric view of the same structure dimensioned 90, 60, 80, 45, 25, 15 and 15 in red, with the sloping surface lettered A in blue, a 30 degree angle marked on its lower edge, and a small pencil symbol showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7622,7 +7938,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "448561a2f50179fc9b93cb6f7387c738",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of an open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7659,7 +7976,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "448561a2f50179fc9b93cb6f7387c738",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of an open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7698,7 +8016,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "448561a2f50179fc9b93cb6f7387c738",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of an open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7725,7 +8044,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "200fdacd814f2469b7f43ca5918fec34",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a wooden watch with a saddle-shaped face, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, two straight edges meeting at B and D over a sagging green curve, dimensioned 40 high, with the corners A and C on the XY line; below it the plan, a square ABCD of 100 side set at 60 degrees to the horizontal and ruled with green elements in both directions.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7750,7 +8070,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "200fdacd814f2469b7f43ca5918fec34",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a wooden watch with a saddle-shaped face, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, two straight edges meeting at B and D over a sagging green curve, dimensioned 40 high, with the corners A and C on the XY line; below it the plan, a square ABCD of 100 side set at 60 degrees to the horizontal and ruled with green elements in both directions.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7776,7 +8097,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b117e994211dd11c9643af98f141084a",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a yellow Stanley tape measure and its storage box, beside Fig. C-3: the elevation of the box, a rectangle with a sloping top and a quarter arc of radius R40 whose centre is marked, dimensioned 65, 80, 60, 70 and 15; and below it the plan, a plain rectangle 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7799,7 +8121,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b117e994211dd11c9643af98f141084a",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a yellow Stanley tape measure and its storage box, beside Fig. C-3: the elevation of the box, a rectangle with a sloping top and a quarter arc of radius R40 whose centre is marked, dimensioned 65, 80, 60, 70 and 15; and below it the plan, a plain rectangle 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7821,7 +8144,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b117e994211dd11c9643af98f141084a",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a yellow Stanley tape measure and its storage box, beside Fig. C-3: the elevation of the box, a rectangle with a sloping top and a quarter arc of radius R40 whose centre is marked, dimensioned 65, 80, 60, 70 and 15; and below it the plan, a plain rectangle 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7844,7 +8168,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27b983d8eae2b5d2d85d55c474151598",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) prints a photograph of a red Ducati motorbike and a rendered camshaft with the displacement data as text, and no drawing. Part (b) prints a rendered view of a piston-and-crank assembly beside Fig. C-4(b): a line diagram with the crank OA of 45 horizontal from O, the rod AC of 100 rising to C on a green vertical axis, the point B marked on AC at 35 from A, and blue arrows showing C moving on the axis and A turning clockwise.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7871,7 +8196,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27b983d8eae2b5d2d85d55c474151598",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) prints a photograph of a red Ducati motorbike and a rendered camshaft with the displacement data as text, and no drawing. Part (b) prints a rendered view of a piston-and-crank assembly beside Fig. C-4(b): a line diagram with the crank OA of 45 horizontal from O, the rod AC of 100 rising to C on a green vertical axis, the point B marked on AC at 35 from A, and blue arrows showing C moving on the axis and A turning clockwise.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7894,7 +8220,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7916,7 +8243,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7939,7 +8267,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7961,7 +8290,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -7983,7 +8313,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8004,7 +8335,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8840765403a193ca9d585974a6cfa1b2",
           "alt": "Question C-5, Assemblies, as printed. Photographs of two mugs, beside Fig. C-5: dimensioned orthographic details of the four numbered parts of a mug tree -- the base with Ø50 and Ø20 diameters, the turned upright dimensioned 35, 45, 45, 55 with Ø10 holes, a branch of Ø10 and 55 plus 25 long, and the cap with R35 and Ø30 -- with the horizontal section line A-A drawn through the R75 and R90 plan, a rendered 3D view of the loose parts, and a parts-list table naming base, upright, branch and cap with quantities 1, 1, 6 and 1.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2019 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8030,7 +8362,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c8130fe92c04db4832cc745e4776a357",
           "alt": "Question A-1 as printed. A photograph of a drystone beehive hut beside the M1 motorway near Drogheda, beside an outline drawing: a red rectangle ABCD with A and D on the base, the vertex V marked on the top edge BC, a chain-dotted vertical axis through V, a portion of the parabola drawn in black through V and falling to the right, and red construction lines radiating from the top corner towards D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8052,7 +8385,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c8130fe92c04db4832cc745e4776a357",
           "alt": "Question A-1 as printed. A photograph of a drystone beehive hut beside the M1 motorway near Drogheda, beside an outline drawing: a red rectangle ABCD with A and D on the base, the vertex V marked on the top edge BC, a chain-dotted vertical axis through V, a portion of the parabola drawn in black through V and falling to the right, and red construction lines radiating from the top corner towards D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8075,7 +8409,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "c8130fe92c04db4832cc745e4776a357",
           "alt": "Question A-1 as printed. A photograph of a drystone beehive hut beside the M1 motorway near Drogheda, beside an outline drawing: a red rectangle ABCD with A and D on the base, the vertex V marked on the top edge BC, a chain-dotted vertical axis through V, a portion of the parabola drawn in black through V and falling to the right, and red construction lines radiating from the top corner towards D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8099,7 +8434,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "65fbb851f4c9b677d48d8dd333b30038",
           "alt": "Question A-2 as printed. A photograph looking along a pink-framed pedestrian bridge in Fitzgerald Park, Cork, with the arcs A, B and C labelled by black arrows, beside a partially completed outline of the structure: the black lower profile with the two given tangential arcs A and B struck in red from centres marked above, their radii lettered R, and a red vertical centre line through the middle.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8122,7 +8458,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "65fbb851f4c9b677d48d8dd333b30038",
           "alt": "Question A-2 as printed. A photograph looking along a pink-framed pedestrian bridge in Fitzgerald Park, Cork, with the arcs A, B and C labelled by black arrows, beside a partially completed outline of the structure: the black lower profile with the two given tangential arcs A and B struck in red from centres marked above, their radii lettered R, and a red vertical centre line through the middle.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8148,7 +8485,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "96dbebe1bcad0f79a9aea75ceb330097",
           "alt": "Question A-3 as printed. A rendered image of a granite garden bench, beside a partially completed two-point perspective construction: the rectangular plan of the bench at the top, the station point S at the centre with green lines to the picture plane PP, red visual rays radiating to the vanishing points VP1 and VP2 in magenta, the ground line GL at the lower left, and the start of the perspective view of the bench legs drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8173,7 +8511,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "082cb259673b71be8dc4545e41ee65cc",
           "alt": "Question A-4 as printed. A rendered 3D view of personal care products in geometric form, a blue hemisphere, a red truncated cone and a red cylinder resting in contact on a wooden table, beside an orthographic drawing: above the XY line the partially completed elevation with the truncated cone A at the right and the hemisphere C at the left, the cylinder shown by a broken outline; below, the plan with the concentric circles of cone A and the rectangle of cylinder B beside it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8197,7 +8536,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "082cb259673b71be8dc4545e41ee65cc",
           "alt": "Question A-4 as printed. A rendered 3D view of personal care products in geometric form, a blue hemisphere, a red truncated cone and a red cylinder resting in contact on a wooden table, beside an orthographic drawing: above the XY line the partially completed elevation with the truncated cone A at the right and the hemisphere C at the left, the cylinder shown by a broken outline; below, the plan with the concentric circles of cone A and the rectangle of cylinder B beside it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8222,7 +8562,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b6976c9746f2d5a7b47e801d61858975",
           "alt": "Question B-1 as printed. A rendered 3D view of a timber dog kennel with its door swung open, the door face lettered A, beside Fig. B-1: an isometric view of the same kennel dimensioned 100 long, 80 deep, 80 and 60 high, with the open door lettered A set at 30 degrees on a blue swing arc, the opening dimensioned 50 and 50, a 15 return, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8245,7 +8586,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b6976c9746f2d5a7b47e801d61858975",
           "alt": "Question B-1 as printed. A rendered 3D view of a timber dog kennel with its door swung open, the door face lettered A, beside Fig. B-1: an isometric view of the same kennel dimensioned 100 long, 80 deep, 80 and 60 high, with the open door lettered A set at 30 degrees on a blue swing arc, the opening dimensioned 50 and 50, a 15 return, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8271,7 +8613,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b6976c9746f2d5a7b47e801d61858975",
           "alt": "Question B-1 as printed. A rendered 3D view of a timber dog kennel with its door swung open, the door face lettered A, beside Fig. B-1: an isometric view of the same kennel dimensioned 100 long, 80 deep, 80 and 60 high, with the open door lettered A set at 30 degrees on a blue swing arc, the opening dimensioned 50 and 50, a 15 return, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8295,7 +8638,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f456e21c51777f53f9102b77e99a76eb",
           "alt": "Question B-2 as printed. A photograph of an orange roadside lifebuoy box, and a rendered 3D view of the same box, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, magenta construction arcs, the elevation of the box positioned at the top right with an R30 semicircular top and dimensions 30 and 15, and the plan below dimensioned 100 across, 25 deep and set at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8322,7 +8666,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f456e21c51777f53f9102b77e99a76eb",
           "alt": "Question B-2 as printed. A photograph of an orange roadside lifebuoy box, and a rendered 3D view of the same box, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, magenta construction arcs, the elevation of the box positioned at the top right with an R30 semicircular top and dimensions 30 and 15, and the plan below dimensioned 100 across, 25 deep and set at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8348,7 +8693,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f456e21c51777f53f9102b77e99a76eb",
           "alt": "Question B-2 as printed. A photograph of an orange roadside lifebuoy box, and a rendered 3D view of the same box, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, magenta construction arcs, the elevation of the box positioned at the top right with an R30 semicircular top and dimensions 30 and 15, and the plan below dimensioned 100 across, 25 deep and set at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8375,7 +8721,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f456e21c51777f53f9102b77e99a76eb",
           "alt": "Question B-2 as printed. A photograph of an orange roadside lifebuoy box, and a rendered 3D view of the same box, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, magenta construction arcs, the elevation of the box positioned at the top right with an R30 semicircular top and dimensions 30 and 15, and the plan below dimensioned 100 across, 25 deep and set at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8401,7 +8748,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d531e32c6b79112524480df1a64a55eb",
           "alt": "Question B-3 as printed. A rendered 3D view of a crazy-golf obstacle shaped like a car body with a tunnel through it, beside Fig. B-3: at the left the magenta outline profile of the tunnel dimensioned 20, 40, 10, 25 and 15; in the centre the elevation of the structure above the XY line dimensioned 55, 20, 65, 50 and 60; and below it the incomplete plan dimensioned 170 long by 90 deep with the divisions 25, 40 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8425,7 +8773,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d531e32c6b79112524480df1a64a55eb",
           "alt": "Question B-3 as printed. A rendered 3D view of a crazy-golf obstacle shaped like a car body with a tunnel through it, beside Fig. B-3: at the left the magenta outline profile of the tunnel dimensioned 20, 40, 10, 25 and 15; in the centre the elevation of the structure above the XY line dimensioned 55, 20, 65, 50 and 60; and below it the incomplete plan dimensioned 170 long by 90 deep with the divisions 25, 40 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8449,7 +8798,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d531e32c6b79112524480df1a64a55eb",
           "alt": "Question B-3 as printed. A rendered 3D view of a crazy-golf obstacle shaped like a car body with a tunnel through it, beside Fig. B-3: at the left the magenta outline profile of the tunnel dimensioned 20, 40, 10, 25 and 15; in the centre the elevation of the structure above the XY line dimensioned 55, 20, 65, 50 and 60; and below it the incomplete plan dimensioned 170 long by 90 deep with the divisions 25, 40 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8474,7 +8824,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d531e32c6b79112524480df1a64a55eb",
           "alt": "Question B-3 as printed. A rendered 3D view of a crazy-golf obstacle shaped like a car body with a tunnel through it, beside Fig. B-3: at the left the magenta outline profile of the tunnel dimensioned 20, 40, 10, 25 and 15; in the centre the elevation of the structure above the XY line dimensioned 55, 20, 65, 50 and 60; and below it the incomplete plan dimensioned 170 long by 90 deep with the divisions 25, 40 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8513,7 +8864,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b20df6395488ab8ebecae22736593e6c",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a terraced open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8550,7 +8902,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b20df6395488ab8ebecae22736593e6c",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a terraced open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8589,7 +8942,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b20df6395488ab8ebecae22736593e6c",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a terraced open-cast mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8616,7 +8970,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd532748d03833346f0fe543bd63c6bf",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a timber playground climbing frame with net panels, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid surface, a triangle-like outline from A up to B, across to C and down to D, ruled with green elements, dimensioned 85 and 65 high and 110 across with 30 degree angles at each side; below it the plan, a zig-zag of the same four corners with the 45 degree angle at B, ruled with green elements and dimensioned 50 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8641,7 +8996,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "cd532748d03833346f0fe543bd63c6bf",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a timber playground climbing frame with net panels, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid surface, a triangle-like outline from A up to B, across to C and down to D, ruled with green elements, dimensioned 85 and 65 high and 110 across with 30 degree angles at each side; below it the plan, a zig-zag of the same four corners with the 45 degree angle at B, ruled with green elements and dimensioned 50 and 25.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8667,7 +9023,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "07ce07dc996527c84da08d511d1e4db2",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a Magnum ice cream and its wrapper, beside Fig. C-3: above the XY line the elevation of the wrapper, a tall shape with an R20 semicircular top over flared sides that narrow to a 16 wide neck, dimensioned 50, 40, 20 and 20 with a red tangent circle drawn inside the top; below, the plan, a plain rectangle 20 deep with two broken lines across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8690,7 +9047,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "07ce07dc996527c84da08d511d1e4db2",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a Magnum ice cream and its wrapper, beside Fig. C-3: above the XY line the elevation of the wrapper, a tall shape with an R20 semicircular top over flared sides that narrow to a 16 wide neck, dimensioned 50, 40, 20 and 20 with a red tangent circle drawn inside the top; below, the plan, a plain rectangle 20 deep with two broken lines across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8712,7 +9070,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "07ce07dc996527c84da08d511d1e4db2",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a Magnum ice cream and its wrapper, beside Fig. C-3: above the XY line the elevation of the wrapper, a tall shape with an R20 semicircular top over flared sides that narrow to a 16 wide neck, dimensioned 50, 40, 20 and 20 with a red tangent circle drawn inside the top; below, the plan, a plain rectangle 20 deep with two broken lines across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8735,7 +9094,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27cf84987408cf74285554326ffeee83",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a Singer sewing machine with a magnified inset of its cam, and prints the displacement data as text with no drawing. Part (b) shows a photograph of fabric being fed under a sewing machine foot, beside Fig. C-4(b): a line diagram with the crank OA of 55 horizontal from O, the rod AC of 95 falling to C on a red chain-dotted vertical axis, the point B on AC 45 above C, and blue arrows showing A turning clockwise and C moving on the axis.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8762,7 +9122,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27cf84987408cf74285554326ffeee83",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a Singer sewing machine with a magnified inset of its cam, and prints the displacement data as text with no drawing. Part (b) shows a photograph of fabric being fed under a sewing machine foot, beside Fig. C-4(b): a line diagram with the crank OA of 55 horizontal from O, the rod AC of 95 falling to C on a red chain-dotted vertical axis, the point B on AC 45 above C, and blue arrows showing A turning clockwise and C moving on the axis.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8785,7 +9146,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27591166dad761ed106d20f87ef8563a",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a paint roller with a green handle, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body, a Ø8 rod 160 long with an R20 bend and a 134 stem, the waisted handle dimensioned 90, 40, 40, R10, R160, Ø60 and Ø8, and the roller of Ø48 and Ø38 dimensioned 134, 124 and 28 -- with the horizontal section line A-A drawn through the body, and a parts-list table naming main body, handle and roller with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8808,7 +9170,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27591166dad761ed106d20f87ef8563a",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a paint roller with a green handle, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body, a Ø8 rod 160 long with an R20 bend and a 134 stem, the waisted handle dimensioned 90, 40, 40, R10, R160, Ø60 and Ø8, and the roller of Ø48 and Ø38 dimensioned 134, 124 and 28 -- with the horizontal section line A-A drawn through the body, and a parts-list table naming main body, handle and roller with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8832,7 +9195,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27591166dad761ed106d20f87ef8563a",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a paint roller with a green handle, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body, a Ø8 rod 160 long with an R20 bend and a 134 stem, the waisted handle dimensioned 90, 40, 40, R10, R160, Ø60 and Ø8, and the roller of Ø48 and Ø38 dimensioned 134, 124 and 28 -- with the horizontal section line A-A drawn through the body, and a parts-list table naming main body, handle and roller with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8854,7 +9218,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27591166dad761ed106d20f87ef8563a",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a paint roller with a green handle, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body, a Ø8 rod 160 long with an R20 bend and a 134 stem, the waisted handle dimensioned 90, 40, 40, R10, R160, Ø60 and Ø8, and the roller of Ø48 and Ø38 dimensioned 134, 124 and 28 -- with the horizontal section line A-A drawn through the body, and a parts-list table naming main body, handle and roller with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8875,7 +9240,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "27591166dad761ed106d20f87ef8563a",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a paint roller with a green handle, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body, a Ø8 rod 160 long with an R20 bend and a 134 stem, the waisted handle dimensioned 90, 40, 40, R10, R160, Ø60 and Ø8, and the roller of Ø48 and Ø38 dimensioned 134, 124 and 28 -- with the horizontal section line A-A drawn through the body, and a parts-list table naming main body, handle and roller with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2021 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8901,7 +9267,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "02bbf96430ebd6e92a81614fa0fc9c26",
           "alt": "Question A-1 as printed. A photograph of a blue and grey wheeled storage bunker beside a person, and a partially completed two-point perspective construction: the rectangular plan of the bunker at the top right, the station point S at the centre with green lines to the picture plane PP, magenta visual rays radiating to the vanishing points VP1 and VP2, the ground line GL at the lower left, and the start of the perspective view of the bunker drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8927,7 +9294,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8810eb30d2c359ca0ed1e02595f2434c",
           "alt": "Question A-2 as printed. A photograph of the Wembley Stadium arch, beside an outline drawing: a red rectangle ABCD with A at the bottom left, the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines radiating from V and from A, two magenta ordinates, and a short black portion of the parabola drawn from A rising to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8949,7 +9317,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8810eb30d2c359ca0ed1e02595f2434c",
           "alt": "Question A-2 as printed. A photograph of the Wembley Stadium arch, beside an outline drawing: a red rectangle ABCD with A at the bottom left, the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines radiating from V and from A, two magenta ordinates, and a short black portion of the parabola drawn from A rising to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8972,7 +9341,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8810eb30d2c359ca0ed1e02595f2434c",
           "alt": "Question A-2 as printed. A photograph of the Wembley Stadium arch, beside an outline drawing: a red rectangle ABCD with A at the bottom left, the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines radiating from V and from A, two magenta ordinates, and a short black portion of the parabola drawn from A rising to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -8998,7 +9368,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1afa26bb2b96abcb8651ba99897e06ee",
           "alt": "Question A-3 as printed. A photograph of inflatable geometric play shapes, a blue cube, orange cylinder, red sphere, yellow and green cones, beside an orthographic drawing: above the XY line the elevation of a cone A, a cylinder B and a sphere C resting in mutual contact, the sphere drawn as a circle between the triangle and the rectangle; below it the partially completed plan, the circle of cone A beside the circle of cylinder B with green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9021,7 +9392,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "1afa26bb2b96abcb8651ba99897e06ee",
           "alt": "Question A-3 as printed. A photograph of inflatable geometric play shapes, a blue cube, orange cylinder, red sphere, yellow and green cones, beside an orthographic drawing: above the XY line the elevation of a cone A, a cylinder B and a sphere C resting in mutual contact, the sphere drawn as a circle between the triangle and the rectangle; below it the partially completed plan, the circle of cone A beside the circle of cylinder B with green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9045,7 +9417,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d6cb728a3741174da32a6b3a958aac23",
           "alt": "Question A-4 as printed. A photograph of a black ring box with its lid open, beside an orthographic drawing: above the XY line the partially completed elevation of the box with the lid swung up, and to the right the partially completed end view; below the XY line the plan of the box drawn at an angle, with magenta arcs showing the lid swinging through 90 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9069,7 +9442,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d6cb728a3741174da32a6b3a958aac23",
           "alt": "Question A-4 as printed. A photograph of a black ring box with its lid open, beside an orthographic drawing: above the XY line the partially completed elevation of the box with the lid swung up, and to the right the partially completed end view; below the XY line the plan of the box drawn at an angle, with magenta arcs showing the lid swinging through 90 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9093,7 +9467,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "893e6dfcbe538050734234fc1b82b5b2",
           "alt": "Question B-1 as printed. A photograph of a Tesla charging station beside a car, and Fig. B-1: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the station positioned at the top right with a central cut-out and an R20 semicircular head, dimensioned 40, 15, 35, 30, 15 and 15, and the plan below dimensioned 100 across, 60 and 25 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9120,7 +9495,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "893e6dfcbe538050734234fc1b82b5b2",
           "alt": "Question B-1 as printed. A photograph of a Tesla charging station beside a car, and Fig. B-1: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the station positioned at the top right with a central cut-out and an R20 semicircular head, dimensioned 40, 15, 35, 30, 15 and 15, and the plan below dimensioned 100 across, 60 and 25 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9146,7 +9522,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "893e6dfcbe538050734234fc1b82b5b2",
           "alt": "Question B-1 as printed. A photograph of a Tesla charging station beside a car, and Fig. B-1: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the station positioned at the top right with a central cut-out and an R20 semicircular head, dimensioned 40, 15, 35, 30, 15 and 15, and the plan below dimensioned 100 across, 60 and 25 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9173,7 +9550,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "893e6dfcbe538050734234fc1b82b5b2",
           "alt": "Question B-1 as printed. A photograph of a Tesla charging station beside a car, and Fig. B-1: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the station positioned at the top right with a central cut-out and an R20 semicircular head, dimensioned 40, 15, 35, 30, 15 and 15, and the plan below dimensioned 100 across, 60 and 25 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9199,7 +9577,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5665b8695fc9f2c1d5b73a37adbada83",
           "alt": "Question B-2 as printed. A photograph of a BMX freestyler in the air over an Olympic ramp course, and a coloured 3D view of two ramps meeting, beside Fig. B-2: above the XY line the elevation of the ramp structure dimensioned 15, 20, 45 and 40 across and 55 and 25 high with an R40 curve, and at the right the blue outline profile of the second ramp, 20 across the top, 50 at the base and 45 high; below, the incomplete plan dimensioned 195 long by 90 deep with 120 and 75 divisions and 20 returns.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9223,7 +9602,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5665b8695fc9f2c1d5b73a37adbada83",
           "alt": "Question B-2 as printed. A photograph of a BMX freestyler in the air over an Olympic ramp course, and a coloured 3D view of two ramps meeting, beside Fig. B-2: above the XY line the elevation of the ramp structure dimensioned 15, 20, 45 and 40 across and 55 and 25 high with an R40 curve, and at the right the blue outline profile of the second ramp, 20 across the top, 50 at the base and 45 high; below, the incomplete plan dimensioned 195 long by 90 deep with 120 and 75 divisions and 20 returns.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9248,7 +9628,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5665b8695fc9f2c1d5b73a37adbada83",
           "alt": "Question B-2 as printed. A photograph of a BMX freestyler in the air over an Olympic ramp course, and a coloured 3D view of two ramps meeting, beside Fig. B-2: above the XY line the elevation of the ramp structure dimensioned 15, 20, 45 and 40 across and 55 and 25 high with an R40 curve, and at the right the blue outline profile of the second ramp, 20 across the top, 50 at the base and 45 high; below, the incomplete plan dimensioned 195 long by 90 deep with 120 and 75 divisions and 20 returns.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9273,7 +9654,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "5665b8695fc9f2c1d5b73a37adbada83",
           "alt": "Question B-2 as printed. A photograph of a BMX freestyler in the air over an Olympic ramp course, and a coloured 3D view of two ramps meeting, beside Fig. B-2: above the XY line the elevation of the ramp structure dimensioned 15, 20, 45 and 40 across and 55 and 25 high with an R40 curve, and at the right the blue outline profile of the second ramp, 20 across the top, 50 at the base and 45 high; below, the incomplete plan dimensioned 195 long by 90 deep with 120 and 75 divisions and 20 returns.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9298,7 +9680,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0eb2737dad715317550098988e013607",
           "alt": "Question B-3 as printed. A rendered 3D view of a timber birdhouse with a round entrance hole on a chamfered base, beside Fig. B-3: an isometric view of the same birdhouse dimensioned 35 to the ridge, 70 to the eaves, 15 and 20 on the base, 70, 20, 20, 55 and 75 on the plan outline, with the chamfered front face lettered A in red, a green vertical centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9322,7 +9705,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0eb2737dad715317550098988e013607",
           "alt": "Question B-3 as printed. A rendered 3D view of a timber birdhouse with a round entrance hole on a chamfered base, beside Fig. B-3: an isometric view of the same birdhouse dimensioned 35 to the ridge, 70 to the eaves, 15 and 20 on the base, 70, 20, 20, 55 and 75 on the plan outline, with the chamfered front face lettered A in red, a green vertical centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9348,7 +9732,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0eb2737dad715317550098988e013607",
           "alt": "Question B-3 as printed. A rendered 3D view of a timber birdhouse with a round entrance hole on a chamfered base, beside Fig. B-3: an isometric view of the same birdhouse dimensioned 35 to the ridge, 70 to the eaves, 15 and 20 on the base, 70, 20, 20, 55 and 75 on the plan outline, with the chamfered front face lettered A in red, a green vertical centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9387,7 +9772,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3d1cf38d85956376f442aaf1e44bb94a",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a dual carriageway on the M8 motorway; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9428,7 +9814,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3d1cf38d85956376f442aaf1e44bb94a",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a dual carriageway on the M8 motorway; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9455,7 +9842,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "56c0c1e5a5d79d479fd9482729a28269",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a white beach art structure with a saddle-shaped top, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, the two high corners B and D with the low corners C and A between them, ruled with green elements, dimensioned 80 and 32 high; below it the plan, a square ABCD of 96 side set at 60 degrees to the horizontal and ruled with green elements in one direction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9480,7 +9868,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "56c0c1e5a5d79d479fd9482729a28269",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a white beach art structure with a saddle-shaped top, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, the two high corners B and D with the low corners C and A between them, ruled with green elements, dimensioned 80 and 32 high; below it the plan, a square ABCD of 96 side set at 60 degrees to the horizontal and ruled with green elements in one direction.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9506,7 +9895,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "97fe4387466bfb655434abfa214f023d",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a black excavator digger bucket, beside Fig. C-3: above the XY line the elevation, a curved profile with an R40 arc and a straight back falling to the XY line, dimensioned 80 high, 107 long and 10 at the top; below it the plan, a rectangle 70 deep by 50 plus 45 long, with four equal teeth of 10 and 10 and a 12 projection at the right-hand end.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9529,7 +9919,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "97fe4387466bfb655434abfa214f023d",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a black excavator digger bucket, beside Fig. C-3: above the XY line the elevation, a curved profile with an R40 arc and a straight back falling to the XY line, dimensioned 80 high, 107 long and 10 at the top; below it the plan, a rectangle 70 deep by 50 plus 45 long, with four equal teeth of 10 and 10 and a 12 projection at the right-hand end.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9551,7 +9942,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "97fe4387466bfb655434abfa214f023d",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a black excavator digger bucket, beside Fig. C-3: above the XY line the elevation, a curved profile with an R40 arc and a straight back falling to the XY line, dimensioned 80 high, 107 long and 10 at the top; below it the plan, a rectangle 70 deep by 50 plus 45 long, with four equal teeth of 10 and 10 and a 12 projection at the right-hand end.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9573,7 +9965,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "805bde5b7a30ccff82c36bd3bd5105ef",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a rendered grey plate cam on a shaft and prints the displacement data as text, with no drawing to copy. Part (b) shows a photograph of a helical silver earring on an ear, beside Fig. C-4(b): above the XY line the elevation of a cylinder 120 high with the point A on its base and B at the top, and a broken portion of the helix drawn from A; below it the plan, a circle of 90 diameter divided by twelve magenta radii at 30 degree intervals with A and B coincident on the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9595,7 +9988,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "805bde5b7a30ccff82c36bd3bd5105ef",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a rendered grey plate cam on a shaft and prints the displacement data as text, with no drawing to copy. Part (b) shows a photograph of a helical silver earring on an ear, beside Fig. C-4(b): above the XY line the elevation of a cylinder 120 high with the point A on its base and B at the top, and a broken portion of the helix drawn from A; below it the plan, a circle of 90 diameter divided by twelve magenta radii at 30 degree intervals with A and B coincident on the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9617,7 +10011,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "10ff6009ea09e59f8e8db75708a00e4e",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a stove-top coffee pot, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body with its handle, dimensioned 25, 25, 5, 20, 20, 85, 15, 25, 10 and 20 with a hexagonal plan across Ø40, Ø60 and Ø80 at 30 degrees; the lid dimensioned 20, 10, 15, 10 and 5 over a hexagonal plan; and the base dimensioned 20 and 30 over concentric circles of Ø40, Ø60 and Ø80 -- with a parts-list table naming main body, lid and base with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9639,7 +10034,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "10ff6009ea09e59f8e8db75708a00e4e",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a stove-top coffee pot, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body with its handle, dimensioned 25, 25, 5, 20, 20, 85, 15, 25, 10 and 20 with a hexagonal plan across Ø40, Ø60 and Ø80 at 30 degrees; the lid dimensioned 20, 10, 15, 10 and 5 over a hexagonal plan; and the base dimensioned 20 and 30 over concentric circles of Ø40, Ø60 and Ø80 -- with a parts-list table naming main body, lid and base with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9664,7 +10060,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "10ff6009ea09e59f8e8db75708a00e4e",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a stove-top coffee pot, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body with its handle, dimensioned 25, 25, 5, 20, 20, 85, 15, 25, 10 and 20 with a hexagonal plan across Ø40, Ø60 and Ø80 at 30 degrees; the lid dimensioned 20, 10, 15, 10 and 5 over a hexagonal plan; and the base dimensioned 20 and 30 over concentric circles of Ø40, Ø60 and Ø80 -- with a parts-list table naming main body, lid and base with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9687,7 +10084,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "10ff6009ea09e59f8e8db75708a00e4e",
           "alt": "Question C-5, Assemblies, as printed. A rendered 3D view of a stove-top coffee pot, beside Fig. C-5: dimensioned orthographic details of the three numbered parts -- the main body with its handle, dimensioned 25, 25, 5, 20, 20, 85, 15, 25, 10 and 20 with a hexagonal plan across Ø40, Ø60 and Ø80 at 30 degrees; the lid dimensioned 20, 10, 15, 10 and 5 over a hexagonal plan; and the base dimensioned 20 and 30 over concentric circles of Ø40, Ø60 and Ø80 -- with a parts-list table naming main body, lid and base with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2022 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9712,7 +10110,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "93779c7e138a8e212a0c44d44365ad33",
           "alt": "Question A-1 as printed. A photograph of an elliptical pool table in a science museum, beside an ellipse construction: the black hexagonal outer frame of the table, the red major and minor circles drawn concentrically inside it, green chain-dotted axes through the centre, a magenta radius line struck out to the major circle with its ordinate dropped, and a short black portion of the ellipse already drawn at the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9734,7 +10133,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "93779c7e138a8e212a0c44d44365ad33",
           "alt": "Question A-1 as printed. A photograph of an elliptical pool table in a science museum, beside an ellipse construction: the black hexagonal outer frame of the table, the red major and minor circles drawn concentrically inside it, green chain-dotted axes through the centre, a magenta radius line struck out to the major circle with its ordinate dropped, and a short black portion of the ellipse already drawn at the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9756,7 +10156,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "93779c7e138a8e212a0c44d44365ad33",
           "alt": "Question A-1 as printed. A photograph of an elliptical pool table in a science museum, beside an ellipse construction: the black hexagonal outer frame of the table, the red major and minor circles drawn concentrically inside it, green chain-dotted axes through the centre, a magenta radius line struck out to the major circle with its ordinate dropped, and a short black portion of the ellipse already drawn at the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9781,7 +10182,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a958bf43601abd6a8f260214d92987df",
           "alt": "Question A-2 as printed. A photograph of grey rattan sun loungers beside a pool, and a partially completed two-point perspective construction: the rectangular plan of the lounger at the top left, the station point S at the centre with green lines, the picture plane PP running across at an angle, magenta visual rays radiating to the vanishing points VP1 and VP2, the ground line GL at the lower right, and the start of the perspective view of the lounger drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9806,7 +10208,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ca22dc63d53bbe47424ab5ff99d6f696",
           "alt": "Question A-3 as printed. A photograph of a Dunlop tennis-ball tube with three balls beside it, one arrowed D, and an orthographic drawing: above the XY line the partially completed elevation of the cylindrical container A as a rectangle with the sphere B as a circle touching it; below it the plan showing the circle of container A with the circles of spheres B and C in contact around it, all on green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9832,7 +10235,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ca22dc63d53bbe47424ab5ff99d6f696",
           "alt": "Question A-3 as printed. A photograph of a Dunlop tennis-ball tube with three balls beside it, one arrowed D, and an orthographic drawing: above the XY line the partially completed elevation of the cylindrical container A as a rectangle with the sphere B as a circle touching it; below it the plan showing the circle of container A with the circles of spheres B and C in contact around it, all on green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9856,7 +10260,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4a29122ccd046fe32c17353d77599040",
           "alt": "Question A-4 as printed. A photograph of a yellow WET FLOOR caution sign, beside an orthographic drawing: above the XY line the partially completed elevation of the sign as a trapezium with a cut-out foot, and at the right the partially completed triangular end view; below the XY line the plan of the A-frame sign drawn at an angle, with magenta arcs swinging its two leaves round to the end view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9882,7 +10287,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4a29122ccd046fe32c17353d77599040",
           "alt": "Question A-4 as printed. A photograph of a yellow WET FLOOR caution sign, beside an orthographic drawing: above the XY line the partially completed elevation of the sign as a trapezium with a cut-out foot, and at the right the partially completed triangular end view; below the XY line the plan of the A-frame sign drawn at an angle, with magenta arcs swinging its two leaves round to the end view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9907,7 +10313,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f3577527fafdb3e85bd01ebf0046d53f",
           "alt": "Question B-1 as printed. A photograph of children playing in a boat-shaped outdoor sandpit under a canopy, beside Fig. B-1: an isometric view of the same boat structure, a square upper box of 60 by 60 and 65 high standing on a chamfered base 120 by 80 and 15 deep, dimensioned 10, 10, 15 and 10, with the chamfered end face lettered A in red at a 30 degree angle, a green centre line, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9930,7 +10337,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f3577527fafdb3e85bd01ebf0046d53f",
           "alt": "Question B-1 as printed. A photograph of children playing in a boat-shaped outdoor sandpit under a canopy, beside Fig. B-1: an isometric view of the same boat structure, a square upper box of 60 by 60 and 65 high standing on a chamfered base 120 by 80 and 15 deep, dimensioned 10, 10, 15 and 10, with the chamfered end face lettered A in red at a 30 degree angle, a green centre line, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9956,7 +10364,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f3577527fafdb3e85bd01ebf0046d53f",
           "alt": "Question B-1 as printed. A photograph of children playing in a boat-shaped outdoor sandpit under a canopy, beside Fig. B-1: an isometric view of the same boat structure, a square upper box of 60 by 60 and 65 high standing on a chamfered base 120 by 80 and 15 deep, dimensioned 10, 10, 15 and 10, with the chamfered end face lettered A in red at a 30 degree angle, a green centre line, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -9982,7 +10391,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0032ff0c0ebda06b948b6defec703f07",
           "alt": "Question B-2 as printed. A photograph of a modern dark A-frame house among pine trees, and a blue and yellow 3D view of two intersecting triangular prisms, beside Fig. B-2: above the XY line the elevation of the house, a triangular prism with 60 degree base angles crossing a second one, dimensioned 20, 25, 10 and 15, and at the right the blue outline profile of the second prism, 50 across and 60 high; below, the incomplete plan dimensioned 30, 90 and 55 long by 25, 50 and 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10004,7 +10414,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0032ff0c0ebda06b948b6defec703f07",
           "alt": "Question B-2 as printed. A photograph of a modern dark A-frame house among pine trees, and a blue and yellow 3D view of two intersecting triangular prisms, beside Fig. B-2: above the XY line the elevation of the house, a triangular prism with 60 degree base angles crossing a second one, dimensioned 20, 25, 10 and 15, and at the right the blue outline profile of the second prism, 50 across and 60 high; below, the incomplete plan dimensioned 30, 90 and 55 long by 25, 50 and 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10029,7 +10440,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0032ff0c0ebda06b948b6defec703f07",
           "alt": "Question B-2 as printed. A photograph of a modern dark A-frame house among pine trees, and a blue and yellow 3D view of two intersecting triangular prisms, beside Fig. B-2: above the XY line the elevation of the house, a triangular prism with 60 degree base angles crossing a second one, dimensioned 20, 25, 10 and 15, and at the right the blue outline profile of the second prism, 50 across and 60 high; below, the incomplete plan dimensioned 30, 90 and 55 long by 25, 50 and 25 deep.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10053,7 +10465,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "197425d0f985e6547632b6a1de9f57b6",
           "alt": "Question B-3 as printed. A photograph of a timber arbor bench with an arched opening, and a rendered 3D view of the same arbor, beside Fig. B-3: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue from the origin and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the gabled outline with an R24 arched seating recess dimensioned 60, 80, 15, 30 and 15, and the plan below dimensioned 100 across, 60, 25 and 30 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10080,7 +10493,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "197425d0f985e6547632b6a1de9f57b6",
           "alt": "Question B-3 as printed. A photograph of a timber arbor bench with an arched opening, and a rendered 3D view of the same arbor, beside Fig. B-3: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue from the origin and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the gabled outline with an R24 arched seating recess dimensioned 60, 80, 15, 30 and 15, and the plan below dimensioned 100 across, 60, 25 and 30 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10105,7 +10519,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "197425d0f985e6547632b6a1de9f57b6",
           "alt": "Question B-3 as printed. A photograph of a timber arbor bench with an arched opening, and a rendered 3D view of the same arbor, beside Fig. B-3: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue from the origin and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the gabled outline with an R24 arched seating recess dimensioned 60, 80, 15, 30 and 15, and the plan below dimensioned 100 across, 60, 25 and 30 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10131,7 +10546,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "197425d0f985e6547632b6a1de9f57b6",
           "alt": "Question B-3 as printed. A photograph of a timber arbor bench with an arched opening, and a rendered 3D view of the same arbor, beside Fig. B-3: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue from the origin and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the gabled outline with an R24 arched seating recess dimensioned 60, 80, 15, 30 and 15, and the plan below dimensioned 100 across, 60, 25 and 30 at 45 degrees.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10170,7 +10586,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3930be0a557aacea79c7b2b3cc82f36b",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a dual carriageway running through a cutting; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10208,7 +10625,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3930be0a557aacea79c7b2b3cc82f36b",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a dual carriageway running through a cutting; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10235,7 +10653,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0f41936b98cb723267a905d8448ee4c0",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a white saddle-shaped shade canopy over beach seating, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, the high corners A at 70 and C at 60 with the low corners B at 15 and D at 10, ruled with green elements; below it the plan, the quadrilateral ABCD with 45 degree angles at A, dimensioned 40, 60 and 140 across, ruled with two families of green elements.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10260,7 +10679,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0f41936b98cb723267a905d8448ee4c0",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a white saddle-shaped shade canopy over beach seating, beside Fig. C-2: above the XY line the elevation of the hyperbolic paraboloid, the high corners A at 70 and C at 60 with the low corners B at 15 and D at 10, ruled with green elements; below it the plan, the quadrilateral ABCD with 45 degree angles at A, dimensioned 40, 60 and 140 across, ruled with two families of green elements.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10284,7 +10704,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "50e267904459b1cf0916b37c72532991",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a BIC biro storage box, and a blue and yellow 3D view of the same box, beside Fig. C-3: above the XY line the elevation at the left, a 60 wide upright 145 high with an R10 semicircular thumb cut-out, and the end view at the right, 60 wide with a 50 degree sloping top, dimensioned 90 and 120 high.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10307,7 +10728,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "50e267904459b1cf0916b37c72532991",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a BIC biro storage box, and a blue and yellow 3D view of the same box, beside Fig. C-3: above the XY line the elevation at the left, a 60 wide upright 145 high with an R10 semicircular thumb cut-out, and the end view at the right, 60 wide with a 50 degree sloping top, dimensioned 90 and 120 high.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10334,7 +10756,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "50e267904459b1cf0916b37c72532991",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a BIC biro storage box, and a blue and yellow 3D view of the same box, beside Fig. C-3: above the XY line the elevation at the left, a 60 wide upright 145 high with an R10 semicircular thumb cut-out, and the end view at the right, 60 wide with a 50 degree sloping top, dimensioned 90 and 120 high.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10357,7 +10780,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "37fbedd6618dc874e60a05558231d128",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a circular airport control tower with a helical ramp, beside Fig. C-4: above the XY line the elevation of the tower, a Ø60 shaft 90 high under a 120 wide drum 40 deep, with A at the foot and B at the top of the shaft and a partly drawn helix between them; below it the plan, the Ø60 circle divided by twelve blue radii inside the larger drum circle, with A and B coincident. Part (b) shows photographs of a truck camshaft and a blue DAF truck, and prints the displacement data as text with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10378,7 +10802,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "37fbedd6618dc874e60a05558231d128",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a circular airport control tower with a helical ramp, beside Fig. C-4: above the XY line the elevation of the tower, a Ø60 shaft 90 high under a 120 wide drum 40 deep, with A at the foot and B at the top of the shaft and a partly drawn helix between them; below it the plan, the Ø60 circle divided by twelve blue radii inside the larger drum circle, with A and B coincident. Part (b) shows photographs of a truck camshaft and a blue DAF truck, and prints the displacement data as text with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10401,7 +10826,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10423,7 +10849,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10444,7 +10871,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10466,7 +10894,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10488,7 +10917,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10509,7 +10939,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "28bb25ea6c344fb1215444b5448f96c4",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a purple lava lamp and an exploded 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the base dimensioned 30, 50, 10, 8 and 8 over a Ø100 and Ø50 plan with the section line A-A across it, the holder dimensioned 60, 30, 10, 40 and 10 over a Ø90 and Ø50 plan, the tapered lamp dimensioned 30, 15, 5, 160, 5 and 10 over a Ø90 and Ø60 plan, and the R32 domed top dimensioned 15 over a Ø60 and Ø30 plan -- with a parts-list table naming base, holder, lamp and top with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2023 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10535,7 +10966,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "16ea1bbfb982f90e3d6072d6f88a1ca4",
           "alt": "Question A-1 as printed. A night photograph of the Gateway Arch monument in St Louis, beside an outline drawing: a red rectangle ABCD with the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines running from V down to the right-hand side, two magenta ordinates, and a short black portion of the parabola drawn from V falling to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10557,7 +10989,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "16ea1bbfb982f90e3d6072d6f88a1ca4",
           "alt": "Question A-1 as printed. A night photograph of the Gateway Arch monument in St Louis, beside an outline drawing: a red rectangle ABCD with the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines running from V down to the right-hand side, two magenta ordinates, and a short black portion of the parabola drawn from V falling to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10580,7 +11013,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "16ea1bbfb982f90e3d6072d6f88a1ca4",
           "alt": "Question A-1 as printed. A night photograph of the Gateway Arch monument in St Louis, beside an outline drawing: a red rectangle ABCD with the vertex V marked on the top edge BC, a green chain-dotted axis below V, magenta construction lines running from V down to the right-hand side, two magenta ordinates, and a short black portion of the parabola drawn from V falling to the right.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10605,7 +11039,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0acbbffbbc75c3a9e50fdbe694aa05d3",
           "alt": "Question A-2 as printed. A photograph of a blue Integral USB flash drive, beside a partially completed two-point perspective construction: the rectangular plan of the drive at the top left, the station point S at the centre with green lines to the picture plane PP, magenta visual rays radiating to the vanishing points VP1 and VP2, the ground line GL at the lower right, and the start of the perspective view of the drive drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10630,7 +11065,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8efdb5c19c3ce73276439cc520421e35",
           "alt": "Question A-3 as printed. A photograph of a pair of pyramid-shaped salt and pepper shakers on a wooden board, beside an orthographic drawing: above the XY line the completed elevation of the rectangular-based pyramid with an inclined cut across it at the left, and the partially completed end view at the right; below the XY line the partially completed plan, the pyramid drawn as a quadrilateral with its diagonals, and magenta arcs swinging round to the end view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10653,7 +11089,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8efdb5c19c3ce73276439cc520421e35",
           "alt": "Question A-3 as printed. A photograph of a pair of pyramid-shaped salt and pepper shakers on a wooden board, beside an orthographic drawing: above the XY line the completed elevation of the rectangular-based pyramid with an inclined cut across it at the left, and the partially completed end view at the right; below the XY line the partially completed plan, the pyramid drawn as a quadrilateral with its diagonals, and magenta arcs swinging round to the end view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10679,7 +11116,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8b38dccf12cc8990f31b2316c1e13174",
           "alt": "Question A-4 as printed. A photograph of the Google Maps icon with its red location pin, beside a partially completed outline of a symmetrical pin: the R30 head arc drawn in black about the centre on a green horizontal axis, the R70 tail arc falling to a point at the foot marked by a small blue target symbol, and a green chain-dotted vertical axis through both; only the right-hand side of the pin is drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10701,7 +11139,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "8b38dccf12cc8990f31b2316c1e13174",
           "alt": "Question A-4 as printed. A photograph of the Google Maps icon with its red location pin, beside a partially completed outline of a symmetrical pin: the R30 head arc drawn in black about the centre on a green horizontal axis, the R70 tail arc falling to a point at the foot marked by a small blue target symbol, and a green chain-dotted vertical axis through both; only the right-hand side of the pin is drawn.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10725,7 +11164,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a49e2172b02e4af275dda18333c87232",
           "alt": "Question B-1 as printed. A photograph of a blue indoor electronic garden with a lamp arm over planted herbs, and a simplified 3D view of the same, beside Fig. B-1: an isometric view of the structure, a base block 120 by 70 by 40 with a chamfered end face lettered A at 30 degrees, a 20 wide upright rising 70, and a 40 by 40 lamp head at the top dimensioned 20 and 15, with a green centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10748,7 +11188,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a49e2172b02e4af275dda18333c87232",
           "alt": "Question B-1 as printed. A photograph of a blue indoor electronic garden with a lamp arm over planted herbs, and a simplified 3D view of the same, beside Fig. B-1: an isometric view of the structure, a base block 120 by 70 by 40 with a chamfered end face lettered A at 30 degrees, a 20 wide upright rising 70, and a 40 by 40 lamp head at the top dimensioned 20 and 15, with a green centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10774,7 +11215,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "a49e2172b02e4af275dda18333c87232",
           "alt": "Question B-1 as printed. A photograph of a blue indoor electronic garden with a lamp arm over planted herbs, and a simplified 3D view of the same, beside Fig. B-1: an isometric view of the structure, a base block 120 by 70 by 40 with a chamfered end face lettered A at 30 degrees, a 20 wide upright rising 70, and a 40 by 40 lamp head at the top dimensioned 20 and 15, with a green centre line and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10798,7 +11240,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "177cd8ca9dd13e8f694b1bbf806a2489",
           "alt": "Question B-2 as printed. An aerial photograph of a stone arch viaduct on the Waterford Greenway, and a rendered 3D view of one arch, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the bridge positioned at the top right, 60 wide and 90 high with an R25 semicircular arch and a 45 deep pier and a 10 cycle lane, and the plan below, a 50 by 50 square at 45 degrees dimensioned 60, 40 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10823,7 +11266,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "177cd8ca9dd13e8f694b1bbf806a2489",
           "alt": "Question B-2 as printed. An aerial photograph of a stone arch viaduct on the Waterford Greenway, and a rendered 3D view of one arch, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the bridge positioned at the top right, 60 wide and 90 high with an R25 semicircular arch and a 45 deep pier and a 10 cycle lane, and the plan below, a 50 by 50 square at 45 degrees dimensioned 60, 40 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10848,7 +11292,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "177cd8ca9dd13e8f694b1bbf806a2489",
           "alt": "Question B-2 as printed. An aerial photograph of a stone arch viaduct on the Waterford Greenway, and a rendered 3D view of one arch, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the bridge positioned at the top right, 60 wide and 90 high with an R25 semicircular arch and a 45 deep pier and a 10 cycle lane, and the plan below, a 50 by 50 square at 45 degrees dimensioned 60, 40 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10873,7 +11318,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "177cd8ca9dd13e8f694b1bbf806a2489",
           "alt": "Question B-2 as printed. An aerial photograph of a stone arch viaduct on the Waterford Greenway, and a rendered 3D view of one arch, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in magenta and the equilateral triangle abc in green, a 30 degree angle marked, the elevation of the bridge positioned at the top right, 60 wide and 90 high with an R25 semicircular arch and a 45 deep pier and a 10 cycle lane, and the plan below, a 50 by 50 square at 45 degrees dimensioned 60, 40 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10898,7 +11344,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "852cea9fd59ad2ebe54366b38941beea",
           "alt": "Question B-3 as printed. A photograph of the Ceide Fields visitor centre, a glazed pyramid set into a hillside, and a yellow and blue 3D view of two intersecting pyramids, beside Fig. B-3: at the left the magenta outline profile of the entrance, 70 wide, 20 and 15 high with a 25 ridge; in the centre the elevation of the building, a 40 high truncated pyramid carrying a 20 wide upper pyramid 40 high; below, the incomplete plan, a 150 by 150 square with its diagonals and the 20 deep entrance projecting from the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10925,7 +11372,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "852cea9fd59ad2ebe54366b38941beea",
           "alt": "Question B-3 as printed. A photograph of the Ceide Fields visitor centre, a glazed pyramid set into a hillside, and a yellow and blue 3D view of two intersecting pyramids, beside Fig. B-3: at the left the magenta outline profile of the entrance, 70 wide, 20 and 15 high with a 25 ridge; in the centre the elevation of the building, a 40 high truncated pyramid carrying a 20 wide upper pyramid 40 high; below, the incomplete plan, a 150 by 150 square with its diagonals and the 20 deep entrance projecting from the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10950,7 +11398,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "852cea9fd59ad2ebe54366b38941beea",
           "alt": "Question B-3 as printed. A photograph of the Ceide Fields visitor centre, a glazed pyramid set into a hillside, and a yellow and blue 3D view of two intersecting pyramids, beside Fig. B-3: at the left the magenta outline profile of the entrance, 70 wide, 20 and 15 high with a 25 ridge; in the centre the elevation of the building, a 40 high truncated pyramid carrying a 20 wide upper pyramid 40 high; below, the incomplete plan, a 150 by 150 square with its diagonals and the 20 deep entrance projecting from the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -10989,7 +11438,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0bf36fa55423ff695479126d089fe8e6",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of a working open mine with haul roads and a green pool; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11026,7 +11476,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0bf36fa55423ff695479126d089fe8e6",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of a working open mine with haul roads and a green pool; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11065,7 +11516,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0bf36fa55423ff695479126d089fe8e6",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and an aerial photograph of a working open mine with haul roads and a green pool; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11091,7 +11543,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "de882df5b37590fd03105fe9d63dc31e",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a 3D printed pencil holder with pencils splayed in it, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution, its waisted outline drawn over twelve crossing blue straight-line elements, dimensioned 70 and 70 high; below it the plan, an outer circle of Ø100 and an inner circle of Ø60 with twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11116,7 +11569,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "de882df5b37590fd03105fe9d63dc31e",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a 3D printed pencil holder with pencils splayed in it, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution, its waisted outline drawn over twelve crossing blue straight-line elements, dimensioned 70 and 70 high; below it the plan, an outer circle of Ø100 and an inner circle of Ø60 with twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11138,7 +11592,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "de882df5b37590fd03105fe9d63dc31e",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a 3D printed pencil holder with pencils splayed in it, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution, its waisted outline drawn over twelve crossing blue straight-line elements, dimensioned 70 and 70 high; below it the plan, an outer circle of Ø100 and an inner circle of Ø60 with twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11163,7 +11618,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "01663e3ade2bb3c57c119c7c1ee30389",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a red Honda car tissue box with a tissue drawn through its top, beside Fig. C-3: above the XY line the elevation of the box, a long low shape with R30 rounded ends; below it the plan, a rectangle 130 by 60 carrying a rounded-end slot dimensioned 20 and 20 with R10 ends, drawn on green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11186,7 +11642,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "01663e3ade2bb3c57c119c7c1ee30389",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a red Honda car tissue box with a tissue drawn through its top, beside Fig. C-3: above the XY line the elevation of the box, a long low shape with R30 rounded ends; below it the plan, a rectangle 130 by 60 carrying a rounded-end slot dimensioned 20 and 20 with R10 ends, drawn on green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11212,7 +11669,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "01663e3ade2bb3c57c119c7c1ee30389",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a red Honda car tissue box with a tissue drawn through its top, beside Fig. C-3: above the XY line the elevation of the box, a long low shape with R30 rounded ends; below it the plan, a rectangle 130 by 60 carrying a rounded-end slot dimensioned 20 and 20 with R10 ends, drawn on green centre lines.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11235,7 +11693,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4e3e7b5da8e8f1d3be867606ace8767a",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of an orange cherry picker working against a wall, beside Fig. C-4: a line diagram with the crank OA of 50 vertical from O, the rod AC of 105 falling to C on a green horizontal axis, the point B on AC 50 from C, a blue arc showing A turning clockwise and a blue arrow showing C moving along the axis. Part (b) shows a rendered dark red plate cam and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11256,7 +11715,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4e3e7b5da8e8f1d3be867606ace8767a",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of an orange cherry picker working against a wall, beside Fig. C-4: a line diagram with the crank OA of 50 vertical from O, the rod AC of 105 falling to C on a green horizontal axis, the point B on AC 50 from C, a blue arc showing A turning clockwise and a blue arrow showing C moving along the axis. Part (b) shows a rendered dark red plate cam and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11279,7 +11739,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11301,7 +11762,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11323,7 +11785,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11345,7 +11808,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11366,7 +11830,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11387,7 +11852,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f7153028f6a7c49cbd2dd1eef10e9d43",
           "alt": "Question C-5, Assemblies, as printed. A photograph of lit solar pathway lamps and a rendered 3D view of the lamp's parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the top dimensioned 60, R30, 8, 10, 30 and 5 over a Ø120, Ø110 and Ø60 plan with the section line A-A across it, the conical lamp dimensioned 60, 5, 5 and Ø20 over a Ø110 and Ø60 plan, the pole dimensioned 145, 25, 15, 8, 5 and Ø20 over a Ø60, Ø40 and Ø24 plan, and the solar panel, a 60 by 40 plate 8 thick -- with a parts-list table naming top, lamp, pole and solar panel with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11412,7 +11878,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "982d232f8d29fbeecfecf83171334337",
           "alt": "Question A-1 as printed. A photograph of a wood-veneer television unit, beside a partially completed two-point perspective construction: the rectangular plan of the unit at the top left, the station point S at the centre with green lines to the picture plane PP, magenta visual rays radiating to the vanishing points VP1 and VP2, the ground line GL at the lower right, and the start of the perspective view of the unit drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11437,7 +11904,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f6b91e129ee27515a6bbe3e10377550b",
           "alt": "Question A-2 as printed. A photograph of circular concrete outdoor planter seats, beside an ellipse construction: the black inner ellipse drawn about the centre, the red major and minor circles of the outer ellipse drawn concentrically outside it, green chain-dotted axes through the centre, a magenta radius struck up to the major circle with its ordinate, and a short black portion of the outer ellipse already drawn at the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11459,7 +11927,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f6b91e129ee27515a6bbe3e10377550b",
           "alt": "Question A-2 as printed. A photograph of circular concrete outdoor planter seats, beside an ellipse construction: the black inner ellipse drawn about the centre, the red major and minor circles of the outer ellipse drawn concentrically outside it, green chain-dotted axes through the centre, a magenta radius struck up to the major circle with its ordinate, and a short black portion of the outer ellipse already drawn at the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11481,7 +11950,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "f6b91e129ee27515a6bbe3e10377550b",
           "alt": "Question A-2 as printed. A photograph of circular concrete outdoor planter seats, beside an ellipse construction: the black inner ellipse drawn about the centre, the red major and minor circles of the outer ellipse drawn concentrically outside it, green chain-dotted axes through the centre, a magenta radius struck up to the major circle with its ordinate, and a short black portion of the outer ellipse already drawn at the left.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11505,7 +11975,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "952666e65432d999e4ef5aeab3306f43",
           "alt": "Question A-3 as printed. A photograph of a green round baler in a field with a bale behind it, beside an outline elevation: the body of the baler drawn in black with its two wheels, the pivot P marked by a red target symbol on the body, the point A at the top left of the raised rear door with a blue arrow showing it swinging downward, and the magenta arc of its travel running round to the position A1 at the wheel centre.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11526,7 +11997,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "952666e65432d999e4ef5aeab3306f43",
           "alt": "Question A-3 as printed. A photograph of a green round baler in a field with a bale behind it, beside an outline elevation: the body of the baler drawn in black with its two wheels, the pivot P marked by a red target symbol on the body, the point A at the top left of the raised rear door with a blue arrow showing it swinging downward, and the magenta arc of its travel running round to the position A1 at the wheel centre.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11549,7 +12021,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "877799c9e52fc3d107ca8f9b7d5c88d9",
           "alt": "Question A-4 as printed. The red Nintendo Switch logo, beside a partially completed outline of the same logo: the two U-shaped halves drawn in black on either side of a green horizontal centre line, a circle already drawn inside the right-hand half, three small red cross centre marks, and the point P marked by a red cross above the left-hand half.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11574,7 +12047,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "877799c9e52fc3d107ca8f9b7d5c88d9",
           "alt": "Question A-4 as printed. The red Nintendo Switch logo, beside a partially completed outline of the same logo: the two U-shaped halves drawn in black on either side of a green horizontal centre line, a circle already drawn inside the right-hand half, three small red cross centre marks, and the point P marked by a red cross above the left-hand half.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11599,7 +12073,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4b421486deef616e8b9978a55975b11b",
           "alt": "Question B-1 as printed. A photograph of a modern two-gable house, and a green and blue 3D view of three intersecting gabled structures, beside Fig. B-1: above the XY line the elevation, a 65 high gable at 45 degrees beside a lower gable at 40 degrees, and at the right the blue outline profile of the central structure, 60 wide, 50 to the eaves and 25 to the ridge; below it the incomplete plan, 120 and 80 deep by 60, 50 and 70 across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11626,7 +12101,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4b421486deef616e8b9978a55975b11b",
           "alt": "Question B-1 as printed. A photograph of a modern two-gable house, and a green and blue 3D view of three intersecting gabled structures, beside Fig. B-1: above the XY line the elevation, a 65 high gable at 45 degrees beside a lower gable at 40 degrees, and at the right the blue outline profile of the central structure, 60 wide, 50 to the eaves and 25 to the ridge; below it the incomplete plan, 120 and 80 deep by 60, 50 and 70 across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11651,7 +12127,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "4b421486deef616e8b9978a55975b11b",
           "alt": "Question B-1 as printed. A photograph of a modern two-gable house, and a green and blue 3D view of three intersecting gabled structures, beside Fig. B-1: above the XY line the elevation, a 65 high gable at 45 degrees beside a lower gable at 40 degrees, and at the right the blue outline profile of the central structure, 60 wide, 50 to the eaves and 25 to the ridge; below it the incomplete plan, 120 and 80 deep by 60, 50 and 70 across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11675,7 +12152,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "94fca7ee44d50b7898df9127fd4c6018",
           "alt": "Question B-2 as printed. A photograph of a curved-roof sports dugout with blue and white seats, and a blue and grey 3D view of the same, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the R42 curved shelter over the seat, dimensioned 85, 23, 10, 15 and 21, and the plan below, a 100 by 42 rectangle at 45 degrees dimensioned 57 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11700,7 +12178,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "94fca7ee44d50b7898df9127fd4c6018",
           "alt": "Question B-2 as printed. A photograph of a curved-roof sports dugout with blue and white seats, and a blue and grey 3D view of the same, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the R42 curved shelter over the seat, dimensioned 85, 23, 10, 15 and 21, and the plan below, a 100 by 42 rectangle at 45 degrees dimensioned 57 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11725,7 +12204,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "94fca7ee44d50b7898df9127fd4c6018",
           "alt": "Question B-2 as printed. A photograph of a curved-roof sports dugout with blue and white seats, and a blue and grey 3D view of the same, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the R42 curved shelter over the seat, dimensioned 85, 23, 10, 15 and 21, and the plan below, a 100 by 42 rectangle at 45 degrees dimensioned 57 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11751,7 +12231,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "94fca7ee44d50b7898df9127fd4c6018",
           "alt": "Question B-2 as printed. A photograph of a curved-roof sports dugout with blue and white seats, and a blue and grey 3D view of the same, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the R42 curved shelter over the seat, dimensioned 85, 23, 10, 15 and 21, and the plan below, a 100 by 42 rectangle at 45 degrees dimensioned 57 and 100.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11775,7 +12256,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ddd6ccff9bd4888c22653e957a3f8460",
           "alt": "Question B-3 as printed. A photograph of a Triple Turn arcade game cabinet, and a red and blue 3D view of the same shape, beside Fig. B-3: an isometric view of the cabinet, 120 high and 140 deep by 70 wide, with a 45 degree sloping console face, dimensioned 15, 25, 35, 60, 20, 15 and 40, the small front face lettered A in red, green centre lines, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11798,7 +12280,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ddd6ccff9bd4888c22653e957a3f8460",
           "alt": "Question B-3 as printed. A photograph of a Triple Turn arcade game cabinet, and a red and blue 3D view of the same shape, beside Fig. B-3: an isometric view of the cabinet, 120 high and 140 deep by 70 wide, with a 45 degree sloping console face, dimensioned 15, 25, 35, 60, 20, 15 and 40, the small front face lettered A in red, green centre lines, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11824,7 +12307,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "ddd6ccff9bd4888c22653e957a3f8460",
           "alt": "Question B-3 as printed. A photograph of a Triple Turn arcade game cabinet, and a red and blue 3D view of the same shape, beside Fig. B-3: an isometric view of the cabinet, 120 high and 140 deep by 70 wide, with a 45 degree sloping console face, dimensioned 15, 25, 35, 60, 20, 15 and 40, the small front face lettered A in red, green centre lines, and a small pencil symbol showing the direction of view.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11863,7 +12347,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3e22f3f41c673eaf446e28d0dae32df9",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a country road running between two cuttings; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11901,7 +12386,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "3e22f3f41c673eaf446e28d0dae32df9",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of a country road running between two cuttings; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11928,7 +12414,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e8b193bc8e01c7444ab9d3f6947800eb",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of coloured HyperTiles hyperbolic paraboloid game pieces on a table, beside Fig. C-2: above the XY line the elevation, a tall triangle with D at the apex 95 high, A and C on the XY line, the point B at 70, and a sagging green-ruled surface beneath the apex; below it the plan, a square ABCD of 105 side set at 45 degrees, ruled with two families of green elements.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11953,7 +12440,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "e8b193bc8e01c7444ab9d3f6947800eb",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of coloured HyperTiles hyperbolic paraboloid game pieces on a table, beside Fig. C-2: above the XY line the elevation, a tall triangle with D at the apex 95 high, A and C on the XY line, the point B at 70, and a sagging green-ruled surface beneath the apex; below it the plan, a square ABCD of 105 side set at 45 degrees, ruled with two families of green elements.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -11978,7 +12466,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d9f1425961339e13d71af828ddfa0ba4",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a white Zappi electric car charging station on a brick wall, and a blue and yellow 3D view of the same shape, beside Fig. C-3: above the XY line the elevation, an arched outline with R45 and R35 arcs over straight sides that meet in a point at the foot, dimensioned 95 high, 25 at the foot and 10 across the wall; below it the plan, a plain rectangle 25 deep with a broken centre line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12001,7 +12490,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d9f1425961339e13d71af828ddfa0ba4",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a white Zappi electric car charging station on a brick wall, and a blue and yellow 3D view of the same shape, beside Fig. C-3: above the XY line the elevation, an arched outline with R45 and R35 arcs over straight sides that meet in a point at the foot, dimensioned 95 high, 25 at the foot and 10 across the wall; below it the plan, a plain rectangle 25 deep with a broken centre line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12027,7 +12517,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d9f1425961339e13d71af828ddfa0ba4",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a white Zappi electric car charging station on a brick wall, and a blue and yellow 3D view of the same shape, beside Fig. C-3: above the XY line the elevation, an arched outline with R45 and R35 arcs over straight sides that meet in a point at the foot, dimensioned 95 high, 25 at the foot and 10 across the wall; below it the plan, a plain rectangle 25 deep with a broken centre line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12050,7 +12541,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bc65f3be8a125fe73245770ddcb6b5d7",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a JCB excavator boring with an auger, beside Fig. C-4: above the XY line the elevation of the cylinder 120 high with A at the foot right and B at the top, and a partly drawn helix between them; below it the plan, a Ø90 circle divided by twelve blue radii with A and B coincident at the foot. Part (b) shows a photograph of a camshaft and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12071,7 +12563,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "bc65f3be8a125fe73245770ddcb6b5d7",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a JCB excavator boring with an auger, beside Fig. C-4: above the XY line the elevation of the cylinder 120 high with A at the foot right and B at the top, and a partly drawn helix between them; below it the plan, a Ø90 circle divided by twelve blue radii with A and B coincident at the foot. Part (b) shows a photograph of a camshaft and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12094,7 +12587,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12116,7 +12610,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12139,7 +12634,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12161,7 +12657,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12182,7 +12679,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12203,7 +12701,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "7c1bb4317b69bc1b88b825845a2dc1d3",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a white wireless camera on its stand and a second photograph of the assembled camera on a shelf, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the camera, a 120 by 120 rounded square 65 deep with R15 and R25 corners and a Ø30 and Ø20 lens, carrying the section line A-A; the stem, Ø8 and R12 dimensioned 15 and 45 over a Ø24 and Ø16 plan; the base, a shallow R12 and R5 form dimensioned 100, 132, 16 and 12 with Ø40 seats; and the SD card, 30 by 22 and 5 thick -- with a parts-list table naming camera, stem, base and SD card with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2025 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12229,7 +12728,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0d513fbc7d0ebf21a29a3469a6ee3419",
           "alt": "Question A-1 as printed. A photograph of the parabolic brick arch of a building at Montserrat in Spain, beside an outline drawing: a red rectangle ABCD with B and C at the top, the vertex V marked on the top edge, a green chain-dotted axis below V, magenta construction lines running from V down towards D with two magenta ordinates, and a short black portion of the parabola drawn falling to D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12251,7 +12751,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0d513fbc7d0ebf21a29a3469a6ee3419",
           "alt": "Question A-1 as printed. A photograph of the parabolic brick arch of a building at Montserrat in Spain, beside an outline drawing: a red rectangle ABCD with B and C at the top, the vertex V marked on the top edge, a green chain-dotted axis below V, magenta construction lines running from V down towards D with two magenta ordinates, and a short black portion of the parabola drawn falling to D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12274,7 +12775,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "0d513fbc7d0ebf21a29a3469a6ee3419",
           "alt": "Question A-1 as printed. A photograph of the parabolic brick arch of a building at Montserrat in Spain, beside an outline drawing: a red rectangle ABCD with B and C at the top, the vertex V marked on the top edge, a green chain-dotted axis below V, magenta construction lines running from V down towards D with two magenta ordinates, and a short black portion of the parabola drawn falling to D.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12297,7 +12799,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "dda909504f5179d36e66264207985b88",
           "alt": "Question A-2 as printed. A photograph of a black twin-lens disco lights projector, beside a partially completed elevation: only the right-hand half of the symmetrical projector is drawn in black, its faceted body carrying a large circle with a red cross at its centre, a green chain-dotted vertical centre line at the left, and the point P marked by a red cross to the left of the centre line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12322,7 +12825,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "dda909504f5179d36e66264207985b88",
           "alt": "Question A-2 as printed. A photograph of a black twin-lens disco lights projector, beside a partially completed elevation: only the right-hand half of the symmetrical projector is drawn in black, its faceted body carrying a large circle with a red cross at its centre, a green chain-dotted vertical centre line at the left, and the point P marked by a red cross to the left of the centre line.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12347,7 +12851,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b33f1c047ba645f264a44ecced1a12f1",
           "alt": "Question A-3 as printed. A photograph of an award-winning dark-clad building in Clontarf, Dublin, beside an orthographic drawing: at the upper left the auxiliary elevation of the building drawn on the X1Y1 line, which runs diagonally in red; at the right the partially completed elevation above the XY line; and at the lower centre the partially completed plan, set at an angle, with magenta projectors running between the three views.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12371,7 +12876,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b33f1c047ba645f264a44ecced1a12f1",
           "alt": "Question A-3 as printed. A photograph of an award-winning dark-clad building in Clontarf, Dublin, beside an orthographic drawing: at the upper left the auxiliary elevation of the building drawn on the X1Y1 line, which runs diagonally in red; at the right the partially completed elevation above the XY line; and at the lower centre the partially completed plan, set at an angle, with magenta projectors running between the three views.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12397,7 +12903,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "b4e0c91a59cbeff7b95ce8cf7f80ce06",
           "alt": "Question A-4 as printed. A photograph of a tan leather sofa in a living room, beside a partially completed two-point perspective construction: the rectangular plan of the sofa at the top right, the station point S at the centre with the green line to the picture plane PP, magenta visual rays radiating to the vanishing points VP1 and VP2 in red, the ground line GL at the lower left, and the start of the perspective view of the sofa drawn in black.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12421,7 +12928,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "871d44502e1ca85bb0b23ef4d4499021",
           "alt": "Question B-1 as printed. A photograph of a black card terminal machine, and a grey 3D view of the same shape, beside Fig. B-1: an isometric view of the machine, 140 long, 60 wide and 45 high, with a raised keypad block dimensioned 20, 15, 50, 20, 20, 20 and 25 and a 45 degree chamfered front face lettered A in red, green centre lines, and a blue arrow showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12444,7 +12952,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "871d44502e1ca85bb0b23ef4d4499021",
           "alt": "Question B-1 as printed. A photograph of a black card terminal machine, and a grey 3D view of the same shape, beside Fig. B-1: an isometric view of the machine, 140 long, 60 wide and 45 high, with a raised keypad block dimensioned 20, 15, 50, 20, 20, 20 and 25 and a 45 degree chamfered front face lettered A in red, green centre lines, and a blue arrow showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12470,7 +12979,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "871d44502e1ca85bb0b23ef4d4499021",
           "alt": "Question B-1 as printed. A photograph of a black card terminal machine, and a grey 3D view of the same shape, beside Fig. B-1: an isometric view of the machine, 140 long, 60 wide and 45 high, with a raised keypad block dimensioned 20, 15, 50, 20, 20, 20 and 25 and a 45 degree chamfered front face lettered A in red, green centre lines, and a blue arrow showing the direction of view for the elevation.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12494,7 +13004,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "eb4931a8a060a46e61dffd435ce2815b",
           "alt": "Question B-2 as printed. A photograph of a green polytunnel greenhouse with a person and plants inside, and a green 3D view of the same shape, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the 76 wide house with a semicircular top dimensioned 40, 20, 20 and 20 and the doorway inside it, and the plan below, a 76 by 95 rectangle set at 45 degrees inside a green semicircle, with a 100 dimension across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12519,7 +13030,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "eb4931a8a060a46e61dffd435ce2815b",
           "alt": "Question B-2 as printed. A photograph of a green polytunnel greenhouse with a person and plants inside, and a green 3D view of the same shape, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the 76 wide house with a semicircular top dimensioned 40, 20, 20 and 20 and the doorway inside it, and the plan below, a 76 by 95 rectangle set at 45 degrees inside a green semicircle, with a 100 dimension across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12544,7 +13056,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "eb4931a8a060a46e61dffd435ce2815b",
           "alt": "Question B-2 as printed. A photograph of a green polytunnel greenhouse with a person and plants inside, and a green 3D view of the same shape, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the 76 wide house with a semicircular top dimensioned 40, 20, 20 and 20 and the doorway inside it, and the plan below, a 76 by 95 rectangle set at 45 degrees inside a green semicircle, with a 100 dimension across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12570,7 +13083,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "eb4931a8a060a46e61dffd435ce2815b",
           "alt": "Question B-2 as printed. A photograph of a green polytunnel greenhouse with a person and plants inside, and a green 3D view of the same shape, beside Fig. B-2: an incomplete isometric projection by the axonometric axes method, with the axes X, Y and Z in blue and the equilateral triangle abc in green, a 30 degree angle marked, the elevation positioned at the top right showing the 76 wide house with a semicircular top dimensioned 40, 20, 20 and 20 and the doorway inside it, and the plan below, a 76 by 95 rectangle set at 45 degrees inside a green semicircle, with a 100 dimension across.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12595,7 +13109,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "118da3825608f05e1521fda73de95cab",
           "alt": "Question B-3 as printed. A photograph of a concrete skate park in Castlebar, county Mayo, and a blue and yellow 3D view of two ramps with a beam between them, beside Fig. B-3: at the left the blue outline profile of the beam, 50 wide and 30 plus 10 high; in the centre the elevation of the ramp structure 45 high with a 20 top and an R40 curved end; below, the incomplete plan, 80 deep by 70, 75 and 70 long with 15 returns and magenta projectors across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12622,7 +13137,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "118da3825608f05e1521fda73de95cab",
           "alt": "Question B-3 as printed. A photograph of a concrete skate park in Castlebar, county Mayo, and a blue and yellow 3D view of two ramps with a beam between them, beside Fig. B-3: at the left the blue outline profile of the beam, 50 wide and 30 plus 10 high; in the centre the elevation of the ramp structure 45 high with a 20 top and an R40 curved end; below, the incomplete plan, 80 deep by 70, 75 and 70 long with 15 returns and magenta projectors across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12646,7 +13162,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "118da3825608f05e1521fda73de95cab",
           "alt": "Question B-3 as printed. A photograph of a concrete skate park in Castlebar, county Mayo, and a blue and yellow 3D view of two ramps with a beam between them, beside Fig. B-3: at the left the blue outline profile of the beam, 50 wide and 30 plus 10 high; in the centre the elevation of the ramp structure 45 high with a 20 top and an R40 curved end; below, the incomplete plan, 80 deep by 70, 75 and 70 long with 15 returns and magenta projectors across it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12685,7 +13202,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d81f139334845e00a97d1d1f46fee732",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of an excavator loading a haul truck at a mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12722,7 +13240,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d81f139334845e00a97d1d1f46fee732",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of an excavator loading a haul truck at a mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12761,7 +13280,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d81f139334845e00a97d1d1f46fee732",
           "alt": "Question C-1, Geologic Geometry, as printed. The Applied Graphics option banner, the question text and a photograph of an excavator loading a haul truck at a mine; the contour map the question is answered on is printed on the back page of the Section A booklet and is not part of this page.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12788,7 +13308,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "79a1e1168a1eee9e2f5b8763affbc204",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a round kitchen table on a splayed timber pedestal, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution pedestal, its waisted outline drawn over twelve crossing blue straight-line elements under the table top, dimensioned 62, 130 and 62; below it the plan, an outer circle of Ø120 with Ø90 and Ø50 circles inside it, twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12814,7 +13335,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "79a1e1168a1eee9e2f5b8763affbc204",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a round kitchen table on a splayed timber pedestal, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution pedestal, its waisted outline drawn over twelve crossing blue straight-line elements under the table top, dimensioned 62, 130 and 62; below it the plan, an outer circle of Ø120 with Ø90 and Ø50 circles inside it, twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12836,7 +13358,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "79a1e1168a1eee9e2f5b8763affbc204",
           "alt": "Question C-2, Structural Forms, as printed. A photograph of a round kitchen table on a splayed timber pedestal, beside Fig. C-2: above the XY line the elevation of the hyperboloid of revolution pedestal, its waisted outline drawn over twelve crossing blue straight-line elements under the table top, dimensioned 62, 130 and 62; below it the plan, an outer circle of Ø120 with Ø90 and Ø50 circles inside it, twelve points spaced at 30 degrees round the inner circle and the blue elements drawn tangential to it.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12862,7 +13385,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "95a44c7f39c1ef5bd14b884d9c4d22f1",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a blue pencil case full of pencils, and a blue 3D view of the same shape, beside Fig. C-3: above the XY line the elevation at the left, a plain rectangle 100 long divided by a line near its foot, and the end view at the right, 60 wide and 45 high with an R18 domed top over splayed sides and a 12 base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12885,7 +13409,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "95a44c7f39c1ef5bd14b884d9c4d22f1",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a blue pencil case full of pencils, and a blue 3D view of the same shape, beside Fig. C-3: above the XY line the elevation at the left, a plain rectangle 100 long divided by a line near its foot, and the end view at the right, 60 wide and 45 high with an R18 domed top over splayed sides and a 12 base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12911,7 +13436,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "95a44c7f39c1ef5bd14b884d9c4d22f1",
           "alt": "Question C-3, Surface Geometry, as printed. A photograph of a blue pencil case full of pencils, and a blue 3D view of the same shape, beside Fig. C-3: above the XY line the elevation at the left, a plain rectangle 100 long divided by a line near its foot, and the end view at the right, 60 wide and 45 high with an R18 domed top over splayed sides and a 12 base.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12938,7 +13464,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "69db26b0239c2d1be7a5f24c76f530e3",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a green push-along dog toy, beside Fig. C-4: the circle C of Ø70 standing on the ground line AB, divided by twelve magenta radii, with the point P marked at the top of the circle, a blue arrow showing clockwise rotation, and magenta ordinates stepped out along AB to the right. Part (b) shows a rendered green plate cam and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12959,7 +13486,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "69db26b0239c2d1be7a5f24c76f530e3",
           "alt": "Question C-4, Dynamic Mechanisms, as printed. Part (a) shows a photograph of a green push-along dog toy, beside Fig. C-4: the circle C of Ø70 standing on the ground line AB, divided by twelve magenta radii, with the point P marked at the top of the circle, a blue arrow showing clockwise rotation, and magenta ordinates stepped out along AB to the right. Part (b) shows a rendered green plate cam and prints the displacement data as text, with no drawing.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -12982,7 +13510,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13003,7 +13532,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13025,7 +13555,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13047,7 +13578,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13068,7 +13600,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -13089,7 +13622,8 @@ export const CARDS: SecCard[] = [
           "srcHash": "d790a6e48e6232f1f296d9decb56e31f",
           "alt": "Question C-5, Assemblies, as printed. A photograph of a red Igloo cool box and a 3D view of its parts, beside Fig. C-5: dimensioned orthographic details of the four numbered parts -- the body, 140 by 84 in elevation over a 150 by 100 rounded plan with R20 and R15 corners and the section line A-A across it; the lid, 15 and 12 thick over a 150 by 100 rounded plan with R20 corners; the handle, an inverted U 186 long and 60 high with R20 and R10 bends and a 70 side view; and the divider, 84 by 55 and 5 thick -- with a parts-list table naming body, lid, handle and divider with a quantity of one each.",
           "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission"
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2026 Ordinary Level — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
 ];

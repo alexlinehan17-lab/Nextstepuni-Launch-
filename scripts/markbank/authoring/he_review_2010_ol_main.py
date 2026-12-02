@@ -90,7 +90,8 @@ def a_build():
  payments=named(select(s[12],'(2 @ 3 marks)'),['Credit card:','Laser Card:','Direct Debit / Standing Order:'])
  c=add(12,'1-1',6,[menu('payments','Two payment methods',2,3,payments)],'2 explanations × 3');c['rows'][0]['openList']=False
  assert len(cards)==16 and sum(c['totalMarks'] for c in cards)==72
- return cards
+ from he_audit_20261130 import apply
+ return apply(cards, ['he-2010-ol-sa-q7'])
 if __name__=='__main__':
  cards=a_build()
  if '--write' in sys.argv:transcript();write_section('A',cards,dict(tasks=16,marks=72,selectionDecisions='A1,6,9,10 independent companion asks split only at their published tariffs. Printed choose-two pools retained. Flour names and dependent uses remain three paired groups. No invented partial-credit ladders.'))

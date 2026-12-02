@@ -343,6 +343,16 @@ export interface CardSourceMaterial {
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  /** Source-reviewed text for these exact crops, keyed by PDF page. Use when
+   * column order or PDF glyphs corrupt extraction; never include neighbouring
+   * questions or replace the original printed figures. */
+  transcripts?: Record<number, string>;
+  /** Show a reviewed reading copy immediately when fitted print is too small.
+   * Requires transcripts and exact source regions; the original stays visible. */
+  transcriptInitiallyOpen?: boolean;
+  /** Exact, unique phrases underlined in the original print. Never inferred
+   * emphasis; these phrases must occur in the corresponding reviewed transcript. */
+  transcriptUnderlines?: Record<number, string[]>;
   /** Attributed reading editions for named studied works absent from the paper. */
   texts?: SupplementaryReading[];
   /** Published reading copies for named studied works absent from this paper. */
@@ -571,6 +581,9 @@ export interface SecCardBase extends CardBase {
   };
   /** Verbatim from the QUESTION PAPER — not the scheme. Required, always. */
   questionText: string;
+  /** Source-verified program output following the prompt. Spaces and line
+   * breaks carry meaning; this is printed question content, never a solution. */
+  printedOutput?: string;
   /** Names a separately priced task within a shared printed instruction. */
   practiceFocus?: string;
   /** Printed MCQ options, in paper order; no answer key is included here. */
@@ -620,6 +633,9 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-reviewed examples for a whole-response assessment. These rows are
+   * reading material, not required parts or individually claimable answers. */
+  answerPresentation?: 'reference';
   /** SEC credit scales, verified against the original scheme. Component scales
    * belong to one indivisible task; their awards sum to the question total. */
   mathematicsScale?: {
@@ -709,7 +725,7 @@ export interface SecPointCardBase extends SecCardBase {
    * studied as a self-check and never scored, as a no-scheme card is not: its
    * result carries no marks, and no grade is suggested.
    */
-  unpricedSection?: { label: string; totalMarks: number };
+  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme' };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -1381,6 +1397,10 @@ export interface AccountingRubric {
    * the crop and the half-mark stepper.
    */
   rows?: AccountingRow[];
+  /** A reviewed fallback for incomplete or misassociated extracted rows. Show
+   * the original scheme inline and use manual task marks; old row claims must
+   * not contribute to the score. Retain row IDs for historical data integrity. */
+  sourceOnlyAssessment?: boolean;
   /**
    * Set only on a task its deferred scheme sets out no solution for (the SEC's page-2 note: a deferred scheme "will
    * only have been finalised for the questions attempted by the candidates"). The card shows UNPRINTED_ANSWER, then
@@ -1431,6 +1451,9 @@ export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
   items: BusinessExpectedItem[];
+  /** Source-reviewed examples or workings that do not each map to one full
+   * response allocation. Read them alongside the published mark controls. */
+  presentation?: 'reference';
   /**
    * Read from the page's word positions rather than its text layer (bus_expected.py stage B): a table's rows, a
    * tick under a column header, "True"/"False" beside a statement. Every word is one the page prints; an item
@@ -1744,8 +1767,10 @@ export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this
 export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
 
 /** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
-export const unpricedSectionLine = (section: { label: string; totalMarks: number }): string =>
-  UNPRICED_SECTION_LINE.replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
+export const unpricedSectionLine = (section: { label: string; totalMarks: number; allocationSource?: 'scheme' }): string =>
+  (section.allocationSource === 'scheme'
+    ? 'The marking scheme allocates {total} marks across {label}. It does not give this part a fixed mark allocation.'
+    : UNPRICED_SECTION_LINE).replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
 
 /** Where a card shows its marks in a chip, the section's printed total: "Parte I: 30m in all". */
 export const unpricedSectionChip = (section: { label: string; totalMarks: number }): string =>
@@ -2670,6 +2695,7 @@ export function tariffReconciles(card: SecCard): boolean {
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
       && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
       && Number.isInteger(section.totalMarks) && section.totalMarks > 0
+      && (section.allocationSource === undefined || section.allocationSource === 'scheme')
       && rows.length > 0 && rows.every(row => row.kind === 'point' && row.marks === null
         && !row.group && !row.permittedMarks && !row.parts && !row.route && !row.unprinted
         && row.verbatim.trim().length > 0 && row.verbatim !== NO_SCHEME_PUBLISHED

@@ -108,13 +108,57 @@
       "pages": [
         28,
         29
-      ]
+      ],
+      "regions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.92066803,
+            0.10095012
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true
     },
     "agsci-2021-hl-q14civ": {
       "pages": [
         28,
         30
-      ]
+      ],
+      "regions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.13440409,
+            0.06175772,
+            0.91562788,
+            0.12232779
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true
     },
     "agsci-2021-hl-q15aiii": {
       "pages": [
@@ -3246,7 +3290,8 @@
             0.44893112
           ]
         }
-      ]
+      ],
+      "displayInline": true
     },
     "agsci-2025-hl-q1c": {
       "pages": [
@@ -3735,9 +3780,398 @@
       "pages": [
         11
       ]
+    },
+    "agsci-2020-hl-q5ai": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.32304038,
+            0.92402814,
+            0.38004751
+          ]
+        }
+      ],
+      "kind": "text"
+    },
+    "agsci-2021-hl-q14cii": {
+      "pages": [
+        28,
+        29
+      ],
+      "regions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.20665083,
+            0.92066803,
+            0.24584323
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true
+    },
+    "agsci-2021-hl-q14ciii": {
+      "pages": [
+        28,
+        29
+      ],
+      "regions": [
+        {
+          "p": 28,
+          "r": [
+            0.08400256,
+            0.06175772,
+            0.92066803,
+            0.77434679
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.13440409,
+            0.34679335,
+            0.92066803,
+            0.36579572
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true
     }
   },
-  "biology": {},
+  "biology": {
+    "bio-2017-hl-q12-b-ii": {
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.17136522,
+            0.1567696,
+            0.92402814,
+            0.1935867
+          ]
+        }
+      ]
+    },
+    "bio-2020-ol-q5-d": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.72565321,
+            0.30912941,
+            0.87292162
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+      }
+    },
+    "bio-2012-ol-q1": {
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.09240281,
+            0.11876485,
+            0.93242839,
+            0.43942993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question"
+    },
+    "bio-2020-ol-q5-a": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.30912941,
+            0.5736342,
+            0.48721484,
+            0.72565321
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+      }
+    },
+    "bio-2020-ol-q5-b": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.48721484,
+            0.5736342,
+            0.69890128,
+            0.72565321
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+      }
+    },
+    "bio-2020-ol-q5-c": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.69890128,
+            0.5736342,
+            0.90722762,
+            0.72565321
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+      }
+    },
+    "bio-2020-ol-q5-e": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.30912941,
+            0.72565321,
+            0.48721484,
+            0.87292162
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+      }
+    },
+    "bio-2020-ol-q5-f": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.48721484,
+            0.72565321,
+            0.69890128,
+            0.87292162
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+      }
+    },
+    "bio-2020-ol-q5-g": {
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09240281,
+            0.42280285,
+            0.90722762,
+            0.55819477
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.1411243,
+            0.5736342,
+            0.30912941,
+            0.72565321
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.69890128,
+            0.72565321,
+            0.90722762,
+            0.87292162
+          ]
+        }
+      ],
+      "displayInline": true,
+      "stripStem": true,
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+      }
+    }
+  },
   "business": {
     "bus-2021-ol-s1-q10": {
       "pages": [
@@ -4065,6 +4499,103 @@
         12
       ],
       "stripStem": true
+    },
+    "chem-2024-ol-q9-a-i": {
+      "kind": "text",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.04032123,
+            0.06413302,
+            0.91562788,
+            0.08669834
+          ]
+        }
+      ]
+    },
+    "chem-2026-hl-q2-b-i-iv": {
+      "kind": "text",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09072276,
+            0.29691211,
+            0.91562788,
+            0.46793349
+          ]
+        }
+      ]
+    },
+    "chem-2012-hl-q1-a": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.10080307,
+            0.12589074,
+            0.88706701,
+            0.28503563
+          ]
+        }
+      ],
+      "transcripts": {
+        "2": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\n\nThe balanced equation for the titration reaction was:\n2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\n\n(a) Explain the underlined term. (5)"
+      },
+      "transcriptInitiallyOpen": true,
+      "transcriptUnderlines": {
+        "2": [
+          "primary standard"
+        ]
+      }
+    },
+    "chem-2015-ol-q11-b-kc": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.11088338,
+            0.28503563,
+            0.92738824,
+            0.35154394
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.16800512,
+            0.37410926,
+            0.88706701,
+            0.39548694
+          ]
+        }
+      ],
+      "transcripts": {
+        "7": "(b) A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.\n\nN₂ + 3H₂ ⇌ 2NH₃\n\nWrite the equilibrium constant (Kc) expression for this reaction."
+      },
+      "transcriptInitiallyOpen": true,
+      "transcriptUnderlines": {
+        "7": [
+          "chemical equilibrium"
+        ]
+      }
     }
   },
   "construction-studies": {
@@ -8371,9 +8902,18 @@
     },
     "econ-2026-ol-q14-c-i": {
       "pages": [
-        20,
-        21,
         22
+      ],
+      "regions": [
+        {
+          "p": 22,
+          "r": [
+            0.08736266,
+            0.06175772,
+            0.92066803,
+            0.29453682
+          ]
+        }
       ]
     },
     "econ-2026-ol-q14-c-ii": {
@@ -11803,6 +12343,17 @@
     "econ-2018-ol-sa-q9": {
       "pages": [
         4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.08736266,
+            0.67695962,
+            0.92066803,
+            0.85510689
+          ]
+        }
       ]
     },
     "econ-2018-ol-sb-q1-a-i": {
@@ -16303,6 +16854,17 @@
     "econ-2011-ol-sb-q2-b": {
       "pages": [
         5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.08736266,
+            0.45130641,
+            0.9492289,
+            0.64489311
+          ]
+        }
       ]
     },
     "econ-2011-ol-sb-q2-c-i-advantage": {
@@ -18165,6 +18727,180 @@
         3
       ],
       "stripStem": true
+    },
+    "phys-2026-hl-q1-iv": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.04368133,
+            0.18646081,
+            0.91394783,
+            0.33610451
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.09072276,
+            0.46793349,
+            0.91226778,
+            0.51306413
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.09072276,
+            0.51543943,
+            0.91226778,
+            0.5391924
+          ]
+        }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "transcripts": {
+        "2": "In an experiment to verify Boyle’s law, a student measured the volume V of a fixed mass of gas at different values of the pressure p. The temperature was kept constant.\n\nThe following data were recorded.\np (kPa)     100   120   140   160   180   220\nV (cm³)      52    43    36    32    29    23\n\n(iii) Draw a suitable graph to show the relationship between the pressure and the volume of the gas.\n\n(iv) Explain how your graph verifies Boyle’s law."
+      },
+      "transcriptInitiallyOpen": true
+    },
+    "phys-2026-hl-q4-vi-b": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.04368133,
+            0.06413302,
+            0.91562788,
+            0.32897862
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.09072276,
+            0.49049881,
+            0.91226778,
+            0.51425178
+          ]
+        },
+        {
+          "p": 5,
+          "r": [
+            0.13944425,
+            0.54513064,
+            0.91226778,
+            0.56888361
+          ]
+        }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "transcripts": {
+        "5": "In an experiment to measure the specific latent heat of vaporisation of water, a student used a copper calorimeter containing water. Before introducing dry steam to the water in the calorimeter, the water was cooled to a temperature below room temperature.\n\nThe following data were recorded.\nmass of copper calorimeter (g)  64.6\ninitial mass of calorimeter + water (g)  144.7\nfinal mass of calorimeter + water + condensed steam (g)  145.8\ninitial temperature of calorimeter and cooled water (°C)  13\nfinal temperature of calorimeter and water (°C)  21\n\n(vi) Use the data given to calculate\n(b) the mass of steam used,"
+      },
+      "transcriptInitiallyOpen": true
+    },
+    "phys-2026-ol-q1-vi": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.04368133,
+            0.17577197,
+            0.96098926,
+            0.38836105
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.09072276,
+            0.47980998,
+            0.91226778,
+            0.5736342
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.09072276,
+            0.8087886,
+            0.91226778,
+            0.83372922
+          ]
+        }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "transcripts": {
+        "2": "A student carried out an experiment to measure the value for the acceleration due to gravity g.\nShe drew the following diagram to show the apparatus that she used.\n\nThe following data were recorded.\ns (cm)    65     70     75     80     85     90\nt (s)     0.36   0.38   0.39   0.40   0.41   0.43\n\n(vi) Use the data to draw a graph of 2s (y–axis) against t² (x–axis)."
+      },
+      "transcriptInitiallyOpen": true
+    },
+    "phys-2023-ol-q2-i": {
+      "kind": "question",
+      "displayInline": true,
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.09072276,
+            0.51781473,
+            0.91562788,
+            0.58788599
+          ]
+        }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "transcripts": {
+        "2": "A student carried out an experiment to measure the focal length f of a concave mirror. She measured the object distance u to be 20 cm and the image distance v to be 61 cm.\n\n(i) Draw a labelled diagram of the apparatus used in this experiment."
+      },
+      "transcriptInitiallyOpen": true
+    },
+    "phys-2017-ol-q11-h": {
+      "kind": "text",
+      "displayInline": false,
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.09072276,
+            0.06532067,
+            0.91562788,
+            0.62470309
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13944425,
+            0.81947743,
+            0.91562788,
+            0.86579572
+          ]
+        }
+      ],
+      "sourceFileid": "LC021GLP000EV"
     }
   },
   "arabic": {

@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "d70537129a79e4be",
+    "contentHash": "3e765bc15bd99125",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -16,7 +16,7 @@
   },
   "agricultural-science": {
     "cards": 2549,
-    "contentHash": "f237f660efa9bd4b",
+    "contentHash": "137e40f64356fe88",
     "coveragePct": 100.0,
     "covered": 2927,
     "excluded": 0,
@@ -31,7 +31,7 @@
   },
   "ancient-greek": {
     "cards": 404,
-    "contentHash": "20c4392f54a33e25",
+    "contentHash": "9e00542315ed6d54",
     "coveragePct": 100.0,
     "covered": 408,
     "excluded": 350,
@@ -94,7 +94,7 @@
   },
   "biology": {
     "cards": 6597,
-    "contentHash": "4d960d74f6563f0f",
+    "contentHash": "31d6edc863583571",
     "coveragePct": 100.0,
     "covered": 5876,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "5d7825b237a0ffd9",
+    "contentHash": "304135fd0e851aa5",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "4568d7443ae4904f",
+    "contentHash": "9d48e1e6de47f3d2",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,
@@ -169,7 +169,7 @@
   },
   "computer-science": {
     "cards": 582,
-    "contentHash": "023d1dc407016e6e",
+    "contentHash": "300866392fbe9b64",
     "coveragePct": 100.0,
     "covered": 620,
     "excluded": 0,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "d05bf5fe3bd76a68",
+    "contentHash": "e1b637d897ff156f",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -244,7 +244,7 @@
   },
   "dcg": {
     "cards": 1284,
-    "contentHash": "5c9495ca47f289d4",
+    "contentHash": "549fb4e341473556",
     "coveragePct": 100.0,
     "covered": 1083,
     "excluded": 0,
@@ -274,7 +274,7 @@
   },
   "economics": {
     "cards": 2297,
-    "contentHash": "ac3c362030d1724a",
+    "contentHash": "8b08438015cfea8b",
     "coveragePct": 100.0,
     "covered": 2268,
     "excluded": 0,
@@ -289,7 +289,7 @@
   },
   "engineering": {
     "cards": 2269,
-    "contentHash": "23ab34d47c1060f6",
+    "contentHash": "9c380767b104cf9c",
     "coveragePct": 100.0,
     "covered": 2807,
     "excluded": 0,
@@ -349,7 +349,7 @@
   },
   "french": {
     "cards": 2286,
-    "contentHash": "b97f0df69723b1e5",
+    "contentHash": "0646e705641395c8",
     "coveragePct": 95.9,
     "covered": 2012,
     "excluded": 0,
@@ -364,7 +364,7 @@
   },
   "geography": {
     "cards": 4641,
-    "contentHash": "eac69e24a1fa1b8c",
+    "contentHash": "e129f6af4abdea71",
     "coveragePct": 100.0,
     "covered": 4316,
     "excluded": 0,
@@ -394,7 +394,7 @@
   },
   "history": {
     "cards": 4943,
-    "contentHash": "8802fc867bca0910",
+    "contentHash": "e0ba39675f198b90",
     "coveragePct": 100.0,
     "covered": 4943,
     "excluded": 0,
@@ -409,7 +409,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "5568efefaf99e3e7",
+    "contentHash": "31192cc2c1a85f17",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,
@@ -529,7 +529,7 @@
   },
   "lithuanian": {
     "cards": 775,
-    "contentHash": "d49b7296eaa63f68",
+    "contentHash": "0638a61d97648a68",
     "coveragePct": 100.0,
     "covered": 775,
     "excluded": 0,
@@ -634,7 +634,7 @@
   },
   "physics": {
     "cards": 4059,
-    "contentHash": "70f52ffc394db870",
+    "contentHash": "1372bdf8976f9af1",
     "coveragePct": 100.0,
     "covered": 3250,
     "excluded": 0,

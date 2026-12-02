@@ -41,6 +41,8 @@ interface AuthoredGeographyCriterion {
   permittedMarks: number[];
   guidanceKind: GeographyGuidanceKind;
   guidance: string[];
+  /** Source-reviewed parser spelling; displayed scheme wording stays verbatim. */
+  allocationGuidance?: string[];
 }
 
 interface AuthoredGeographyCard {
@@ -106,8 +108,9 @@ const reviewedCriteria = (card: AuthoredGeographyCard): GeographyCriterion[] => 
   const lineKeys = criteria.map(source => JSON.stringify(source.guidance));
   let previousRowText: string | undefined;
   const out = criteria.map((source, index) => {
+    const { allocationGuidance, ...published } = source;
     const criterion: GeographyCriterion = {
-      ...source,
+      ...published,
       permittedMarks: [...source.permittedMarks],
       guidance: [...source.guidance],
     };
@@ -116,7 +119,8 @@ const reviewedCriteria = (card: AuthoredGeographyCard): GeographyCriterion[] => 
       ? { index: lineKeys.slice(0, index).filter(key => key === lineKeys[index]).length, count: siblings }
       : undefined;
     const allocation = parseGeographyCriterionAllocation(
-      { level: card.level, questionText: card.questionText, columnLabels, previousRowText, pointRoutes, share }, criterion);
+      { level: card.level, questionText: card.questionText, columnLabels, previousRowText, pointRoutes, share },
+      allocationGuidance ? { ...criterion, guidance: allocationGuidance } : criterion);
     const rows = allocation?.groups.flatMap(group => group.rows) ?? [];
     previousRowText = rows.length ? rows[rows.length - 1].text : undefined;
     if (allocation) criterion.allocation = allocation;

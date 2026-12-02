@@ -33,7 +33,8 @@ def verify():
     by_id = {c['id']: c for c in cards}
     assert all(c['tariffModel']['kind'] == 'fixed' for c in cards)
     assert by_id['lcvp-2024-cl-c7aii']['questionRef'].endswith('Q7(a)')
-    assert by_id['lcvp-2024-cl-c7aii']['conceptId'] == 'c7aii'
+    # The canonical identity map retains this task's original named concept.
+    assert by_id['lcvp-2024-cl-c7aii']['conceptId'] == 'brief-overview-role-activity'
     assert by_id['lcvp-2024-cl-c7aii']['totalMarks'] == 4
     for cid in ['c2a', 'c7aii']:
         assert by_id['lcvp-2024-cl-' + cid]['questionText'].count('(i)') == 1

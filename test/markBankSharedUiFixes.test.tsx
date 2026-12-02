@@ -174,11 +174,11 @@ describe('econ-2020-hl-sb-q7-b-iii: a menu shows its own label', () => {
 });
 
 describe('es-2010-hl-b-5: the mark stops at the first printed line break', () => {
-  test('each of the two statements is underlined; the printed "O" between them reads plain', () => {
+  test('both statements and the printed "O" remain verbatim without app-added underlining', () => {
     renderSession(card(SPANISH_HIGHER, 'es-2010-hl-b-5'));
     const question = screen.getByTestId('mark-bank-question-text');
     const marked = [...question.querySelectorAll('span')].filter(span => span.style.textDecorationLine === 'underline' || span.style.backgroundImage);
-    expect(marked.map(span => span.textContent)).toEqual(['El invento más importante del siglo pasado.', 'El silencio no existe en el mundo moderno.']);
+    expect(marked).toEqual([]);
     expect(question.textContent).toContain('El invento más importante del siglo pasado.\nO\nEl silencio no existe en el mundo moderno.');
   });
 
@@ -228,7 +228,7 @@ describe('es-2010-hl-b-5: the mark stops at the first printed line break', () =>
     for (const text of [long, choice]) expect(emphasisSegments(text).map(s => s.text).join('')).toBe(text);
   });
 
-  test('Irish prose and poetry passages read plain; the Spanish statements keep their marks', () => {
+  test('Irish and Spanish questions preserve their text without app-added emphasis', () => {
     const marks = (c: SecCard) => {
       renderSession(c);
       const question = screen.getByTestId('mark-bank-question-text');
@@ -239,7 +239,7 @@ describe('es-2010-hl-b-5: the mark stops at the first printed line break', () =>
     // irish-2026-hl-p2-prose-2b-a underlined two whole paragraphs (nine phone lines each).
     expect(marks(card(IRISH_HIGHER, 'irish-2026-hl-p2-prose-2b-a'))).toEqual([]);
     expect(marks(card(IRISH_ORDINARY, 'irish-2023-ol-p2-poetry-3b-a'))).toEqual([]);
-    expect(marks(card(SPANISH_HIGHER, 'es-2010-hl-b-5'))).toEqual(['El invento más importante del siglo pasado.', 'El silencio no existe en el mundo moderno.']);
+    expect(marks(card(SPANISH_HIGHER, 'es-2010-hl-b-5'))).toEqual([]);
   });
 
   test('nothing else changes in the split', () => {

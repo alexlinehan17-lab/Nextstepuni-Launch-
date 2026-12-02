@@ -11,7 +11,10 @@
   transition: background 160ms, border-color 160ms;
 }
 button.mb-claim-row { grid-template-columns: 20px minmax(0, 1fr) auto; cursor: pointer; }
-button.mb-claim-row:disabled { cursor: default; opacity: .55; }
+/* An unavailable claim must not make the revealed answer harder to read. */
+button.mb-claim-row:disabled { cursor: default; }
+button.mb-claim-row:disabled .mb-claim-check,
+button.mb-claim-row:disabled .mb-claim-chip { opacity: .55; }
 /* A stepped row keeps at least 9em for its words, so a row with many mark
    buttons never squeezes its text to one letter per line (Geography #271). */
 .mb-claim-row--stepped { grid-template-columns: minmax(9em, 1fr) auto; }

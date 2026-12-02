@@ -5174,7 +5174,20 @@
    },
    "additionalTopicIds": [
     "business-2-12"
-   ]
+   ],
+   "sourceRegions": [
+    {
+     "p": 7,
+     "r": [
+      0.0756023,
+      0.53444181,
+      0.94082865,
+      0.70546318
+     ]
+    }
+   ],
+   "sourceDisplayInline": true,
+   "practiceFocus": "2010 OL Section 2 Q3(A)(i) only."
   },
   {
    "id": "bus-2010-ol-s2-q3aii",
@@ -27481,7 +27494,20 @@
      ],
      "lifted": "slice"
     }
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 4,
+     "r": [
+      0.04200128,
+      0.43705463,
+      0.97106957,
+      0.85629454
+     ]
+    }
+   ],
+   "sourceDisplayInline": true,
+   "practiceFocus": "2012 HL Section 1 Q10(ii) only."
   },
   {
    "id": "bus-2012-hl-s1-q10iii",
@@ -41042,26 +41068,28 @@
     "markingGuideNote": "Use the published answer key and the cumulative mark sequence above. Each correct statement or match counts once.",
     "expected": {
      "page": 12,
+     "lifted": "slice",
+     "presentation": "reference",
      "items": [
       {
-       "id": "e1",
-       "text": "Sentence True or False"
-      },
-      {
        "id": "e2",
-       "text": "Batch Production is used when making a single, one off, False unique product."
+       "text": "Batch Production is used when making a single, one off, unique product. — False"
       },
       {
        "id": "e3",
-       "text": "In a Hire Purchase agreement legal ownership of the good False transfers to the buyer when the first instalment is made."
+       "text": "In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first instalment is made. — False"
       },
       {
        "id": "e4",
-       "text": "A Cash Flow deficit can be addressed by negotiating a True shorter period of credit with debtors."
+       "text": "A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors. — True"
       },
       {
        "id": "e5",
-       "text": "A sole trader is an ownership structure that benefits from False limited liability."
+       "text": "A sole trader is an ownership structure that benefits from limited liability. — False"
+      },
+      {
+       "id": "e6",
+       "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
       }
      ]
     }
@@ -42363,18 +42391,6 @@
      "page": 9,
      "items": [
       {
-       "id": "e1",
-       "text": "Social Needs"
-      },
-      {
-       "id": "e2",
-       "text": "Security/Safety Needs"
-      },
-      {
-       "id": "e3",
-       "text": "Physiological/Physical Needs 3 Three reasons why a person would consider becoming an entrepreneur:"
-      },
-      {
        "id": "e4",
        "text": "Own boss / self‐employed / independent / own decisions"
       },
@@ -42402,7 +42418,8 @@
        "id": "e10",
        "text": "To continue family tradition."
       }
-     ]
+     ],
+     "presentation": "reference"
     }
    }
   },
@@ -67454,7 +67471,18 @@
       }
      ]
     }
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 3,
+     "r": [
+      0.08736266,
+      0.71615202,
+      0.94754885,
+      0.74346793
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2015-hl-s1-q7b",
@@ -197102,18 +197130,10 @@
      "page": 60,
      "items": [
       {
-       "id": "e1",
-       "text": "Calculations:"
-      },
-      {
        "id": "e2",
-       "text": "Break Even Point ="
-      },
-      {
-       "id": "e3",
-       "text": "Fixed Costs/Contribution per unit Calculations",
+       "text": "Break Even Point = Fixed Costs/Contribution per unit",
        "detail": [
-        "= 40,000/10 = 4,000 units only:"
+        "= 40,000/10 = 4,000 units"
        ]
       },
       {
@@ -197126,46 +197146,9 @@
        "detail": [
         "= €160,000 – €120,000 = €40,000"
        ]
-      },
-      {
-       "id": "e6",
-       "text": "Chart:"
-      },
-      {
-       "id": "e7",
-       "text": "Chart:",
-       "detail": [
-        "The table below contains information about annotations used for marking throughout the",
-        "exam paper"
-       ]
-      },
-      {
-       "id": "e8",
-       "text": "Annotation Use"
-      },
-      {
-       "id": "e9",
-       "text": "Correct element (n marks)",
-       "detail": [
-        "No marks awarded. Answer incorrect or insufficient.",
-        "Page seen by examiner / Information not valid.",
-        "Candidate’s own figure earns marks.",
-        "Surplus answer or part of answer.",
-        "Marks awarded elsewhere.",
-        "L2 2 Marks awarded for linking to text.",
-        "L3 3 Marks awarded for linking to text.",
-        "L4 4 Marks awarded for linking to text."
-       ]
-      },
-      {
-       "id": "e10",
-       "text": "Evaluation"
-      },
-      {
-       "id": "e11",
-       "text": "EVAL"
       }
-     ]
+     ],
+     "presentation": "reference"
     }
    }
   },

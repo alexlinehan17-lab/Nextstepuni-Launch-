@@ -1733,11 +1733,21 @@ export const CARDS: SecCard[] = [
           "label": "ORIGINAL QUESTION 9",
           "title": "Reinforced strip foundation and concrete quality",
           "pages": [
-                1,
                 5
           ],
           "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c)."
+          "presentationNote": "Original sketch retained. All four printed stages in (b) are required, each separately marked; the scheme accepts either the slump test or the cube test in (c).",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.05040153,
+                            0.04631829,
+                            0.97442967,
+                            0.35866983
+                      ]
+                }
+          ]
     },
     questionFigure: {
           "candId": "construction-studies-2017-HL-q9-original",
@@ -1746,7 +1756,7 @@ export const CARDS: SecCard[] = [
           "alt": "Original SEC 2017 Higher Construction Studies Question 9: the printed question with a sketch of a cavity wall on a reinforced strip foundation.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2017 Higher Level — © State Examinations Commission.",
-          "includesPrompt": true
+          "includesPrompt": false
     },
     figure: {
           "candId": "construction-studies-2017-HL-q9-test",
@@ -19704,7 +19714,7 @@ export const CARDS: SecCard[] = [
     id: "cons-2020-hl-q3-complete", topicId: "cons-1-2", conceptId: "bungalow-adaptation-complete",
     section: "B", questionRef: "2020 HL Q3 — complete",
     stem: "The drawing shows the floor plan and front elevation of a semi-detached bungalow. The internal wall A-A is load-bearing. The rear wall of the house is south facing. The owners intend to modify the internal layout to: make it fit for use by a person with limited mobility; create a bright open-plan kitchen/living space.",
-    questionText: "(a) Discuss in detail, three design considerations necessary when modifying the internal layout of the house shown to meet the needs of a person with limited mobility. (b) Using notes and freehand sketches, show a revised internal layout that incorporates each of the design considerations you outlined at 3(a) above and include the open-plan kitchen/living space. Justify your choices. (c) Discuss two advantages and two disadvantages of open-plan living in a domestic house.",
+    questionText: "(a) Discuss in detail, three design considerations necessary when modifying the internal layout of the house shown to meet the needs of a person with limited mobility.\n\n(b) Using notes and freehand sketches, show a revised internal layout that incorporates each of the design considerations you outlined at 3(a) above and include the open-plan kitchen/living space. Justify your choices.\n\n(c) Discuss two advantages and two disadvantages of open-plan living in a domestic house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 60,
     rows: [
     { id: "a-consideration-1", kind: "criterion", verbatim: "Design consideration 1 - (3 for point, 3 for discussion)", marks: 6, contextNote: "Point 3 and discussion 3. Such as: doors — a 300 mm clear space at the leading edge and 800 mm clear internal openings; corridors too narrow.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"point","verbatim":"point","marks":3,"permittedMarks":[0,1,2,3]},{"id":"discussion","verbatim":"discussion","marks":3,"permittedMarks":[0,1,2,3]}] },
@@ -19725,11 +19735,21 @@ export const CARDS: SecCard[] = [
           "label": "ORIGINAL QUESTION 3",
           "title": "Adapting a bungalow for limited mobility and open-plan living",
           "pages": [
-                1,
                 3
           ],
           "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked."
+          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0756023,
+                            0.06294537,
+                            0.97442967,
+                            0.50118765
+                      ]
+                }
+          ]
     },
     questionFigure: {
           "candId": "construction-studies-2020-HL-q3-original",
@@ -19738,7 +19758,7 @@ export const CARDS: SecCard[] = [
           "alt": "Original SEC 2020 Higher Construction Studies Question 3: the printed question with the floor plan and front elevation of a semi-detached bungalow, wall A-A marked.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
-          "includesPrompt": true
+          "includesPrompt": false
     },
     figure: {
           "candId": "construction-studies-2020-HL-q3-layout",
@@ -23970,11 +23990,21 @@ export const CARDS: SecCard[] = [
           "label": "ORIGINAL QUESTION 3",
           "title": "Converting a storeroom to a study",
           "pages": [
-                1,
                 2
           ],
           "attribution": "SEC Leaving Certificate Construction Studies 2014 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs."
+          "presentationNote": "Original elevation and plan retained. The requirements, layout and external design are open responses; the scheme gives model designs.",
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05040153,
+                            0.59976247,
+                            0.97442967,
+                            0.93824228
+                      ]
+                }
+          ]
     },
     questionFigure: {
           "candId": "construction-studies-2014-HL-q3-original",
@@ -23983,7 +24013,7 @@ export const CARDS: SecCard[] = [
           "alt": "Original SEC 2014 Higher Construction Studies Question 3: the printed question with the elevation, ground floor plan and rear garden of a semi-detached house with a storeroom, wall A-A marked.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Construction Studies 2014 Higher Level — © State Examinations Commission.",
-          "includesPrompt": true
+          "includesPrompt": false
     },
     figure: {
           "candId": "construction-studies-2014-HL-q3-layout",

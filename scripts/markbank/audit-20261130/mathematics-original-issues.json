@@ -1,0 +1,194 @@
+{
+  "scope": "All five unique examples behind the four original Mathematics issues. This is source and component verification, not full visual acceptance or all-Maths certification.",
+  "snapshot": "/tmp/markbank-current-9a669937.json; Maths runtime files remain byte-equivalent to that commit.",
+  "relatedPR": {
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/445",
+    "statusAtReview": "OPEN",
+    "head": "63106a8b67817477bbf7bbb2d67fd0eee64813ff",
+    "scope": "Separate typed-stem transcription work; existing printed-question and scheme routes are unchanged. Coordinator owns integration."
+  },
+  "componentChecks": {
+    "files": 4,
+    "passed": 34,
+    "testFiles": [
+      "test/markBankAuditNovember2026.test.tsx",
+      "test/mathematicsSourceReader.test.tsx",
+      "test/mathematicsScale.test.tsx",
+      "test/markBankFigureZoom.test.tsx"
+    ],
+    "typecheck": "passed",
+    "changedFileLint": "passed_no_warnings",
+    "limit": "DOM/component checks with PDF rendering mocked; original PDFs and image assets separately inspected. Actual browser/theme/device checks remain open.",
+    "targetedFollowup": "18 audit tests pass again after tightening exact-page assertions and clearing document-call history."
+  },
+  "cards": [
+    {
+      "cardId": "maths-2017-ol-p1-q1-a",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2017/LC003GLP100EV.pdf",
+          "sha256": "c19363c2d76d651c52ea9e1f17915f2295cffd8e9f36da2c24fc95be571a7f69",
+          "visuallyReadPages": [
+            3
+          ]
+        },
+        {
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2017/LC003GLP000EV.pdf",
+          "sha256": "690a3906d4a062d85e6d70258c22aeaced2e5c710da01a35d5930f0aa3a7e7c8",
+          "visuallyReadPages": [
+            8
+          ]
+        }
+      ],
+      "visuallyReadCurrentAssets": [
+        {
+          "field": "questionFigure",
+          "path": "public/exam-figures/maths/markbank/maths-2017-OL-ask-p1-q1-a.png",
+          "sha256": "9eba24d27b3a46991a8e47f9ad56f059283bc3a333e500accaec3f061a56367b"
+        }
+      ],
+      "finding": "The current crop contains the complete 2017 machine-depreciation question, including 30000, 15% and five years. Its wide aspect explains the small fitted phone text. The existing FigureZoom control opens the same image and allows enlargement; final phone visual acceptance stays open.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone/laptop themes, zoom and full-app navigation in Claude’s agreed frame."
+    },
+    {
+      "cardId": "maths-2019-hl-p2-q9-a",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2019/LC003ALP200EV.pdf",
+          "sha256": "0d5bce2d1d9586738606e06a17a91ab9b380682d04449836ef17af32db6b0926",
+          "visuallyReadPages": [
+            22
+          ]
+        },
+        {
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2019/LC003ALP000EV.pdf",
+          "sha256": "939dabdcff1d17b57e98911cb035dd928e1c997b235d4479029438c61fe34383",
+          "visuallyReadPages": [
+            47
+          ]
+        }
+      ],
+      "visuallyReadCurrentAssets": [],
+      "finding": "The question and diagram match paper page 22. Scheme page 47 contains the complete cosine-rule solution ending 54.4 and its 10C (0/4/7/10) notes. The shared audit renderer embeds this original scheme page on reveal even without a solution-image asset.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone/laptop themes, zoom and full-app navigation in Claude’s agreed frame."
+    },
+    {
+      "cardId": "maths-2011-hl-p2-q6-a",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2011/LC003ALP200EV.pdf",
+          "sha256": "96436c3a82db0f6c14263a46b0c054fd2ccf51cbd110a8d29afbc0fe16d7a142",
+          "visuallyReadPages": [
+            4
+          ]
+        },
+        {
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2011/LC003ALP000EV.pdf",
+          "sha256": "cd69d31b3c60b729b8de0886ec7271ce3a08ac39ffe77e2f025b2422239c850e",
+          "visuallyReadPages": [
+            53
+          ]
+        }
+      ],
+      "visuallyReadCurrentAssets": [
+        {
+          "field": "questionFigure",
+          "path": "public/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q6-a.png",
+          "sha256": "10cf3e33d4cefdea6eac3b53a933e8a0ac475e96b39f34474edfffdea1b1112c"
+        },
+        {
+          "field": "figure",
+          "path": "public/exam-figures/maths/markbank/maths-2011-HL-scheme-p053-i0.png",
+          "sha256": "9386d63138f3eb36be4dfe50deb0db3312d7ac66d6cbfbcd63069ad8e76a6f05"
+        }
+      ],
+      "finding": "Paper page 4 contains Q6(a) below Q5. The card crop isolates the correct adults-and-children question. Scheme page 53 and the current solution asset contain 2!×4!=48, blunder -3, both three-mark attempts and worthless 6!. Source-page binding is already correct; earlier content at the top of a full page is not a wrong-file binding.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone/laptop themes, zoom and full-app navigation in Claude’s agreed frame."
+    },
+    {
+      "cardId": "maths-2012-ol-p2-q4-a",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2012/LC003GLP200EV.pdf",
+          "sha256": "47c0ff2c6be7913b56a5860df7f1c4c45cb46eadb6c4669534f709fa2327a15a",
+          "visuallyReadPages": [
+            6
+          ]
+        },
+        {
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2012/LC003GLP000EV.pdf",
+          "sha256": "e85db588977d87d8b54f14af6f0cc92754bfa7c01417284023937d2e08903cbd",
+          "visuallyReadPages": [
+            42,
+            61
+          ]
+        }
+      ],
+      "visuallyReadCurrentAssets": [
+        {
+          "field": "questionFigure",
+          "path": "public/exam-figures/maths/markbank/maths-2012-OL-ask-p2-q4-a.png",
+          "sha256": "58f5a46838d4425677d941ddcb27a137aceaaae8186da1c5ea73ca9a8104d32a"
+        },
+        {
+          "field": "figure",
+          "path": "public/exam-figures/maths/markbank/maths-2012-OL-scheme-p042-i1.png",
+          "sha256": "2ac95f3dc0226aa887718df0910cd8c79ac0ef3e599015ad72ddec031a465e77"
+        }
+      ],
+      "finding": "Paper page 6 contains Q4 below the prior question. The complete card crop retains both equal-radius circles, centre (0,0), point (5,0) and the request for c1. Scheme pages 42/61 and the current solution asset contain x²+y²=25 and the exact 10C (0/4/7/10) notes. Preserve this complete crop and existing bindings.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone/laptop themes, zoom and full-app navigation in Claude’s agreed frame."
+    },
+    {
+      "cardId": "maths-2012-hl-p2-q6b",
+      "reviewedAt": "2026-11-30",
+      "sources": [
+        {
+          "kind": "paper",
+          "source": "paper-trail-corpus/exampapers/2012/LC003ALP200EV.pdf",
+          "sha256": "472f497e414a29cec4c855bed37d840e89ab417466a50958c93516508775a066",
+          "visuallyReadPages": [
+            10,
+            11
+          ]
+        },
+        {
+          "kind": "scheme",
+          "source": "paper-trail-corpus/markingschemes/2012/LC003ALP000EV.pdf",
+          "sha256": "577ad1539a1f3b470b715047d5e4643171b6130cb4bba23ffa90579976540876",
+          "visuallyReadPages": [
+            55,
+            56,
+            72
+          ]
+        }
+      ],
+      "visuallyReadCurrentAssets": [
+        {
+          "field": "figure",
+          "path": "public/exam-figures/maths/markbank/maths-2012-HL-scheme-p055-i0.png",
+          "sha256": "a0dff190f27b4c8c3eb67efbb6274011fd448b5e9d1ce52c1687cf71f2b37fee"
+        }
+      ],
+      "finding": "Paper page 10 contains the complete Q6B incircle proof; page 11 is its working space. The current tall solution asset includes the diagram, all four printed proof routes and the 25E notes from scheme pages 55,56,72. The existing sourceNote explicitly corrects the two printed PBR labels to PCR. The audit renderer preserves natural proportions and enlargement; final phone visual acceptance stays open.",
+      "runtimeContentChange": false,
+      "remaining": "Verify actual phone/laptop themes, zoom and full-app navigation in Claude’s agreed frame."
+    }
+  ]
+}

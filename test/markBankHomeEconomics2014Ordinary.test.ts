@@ -30,7 +30,7 @@ describe('2014 Ordinary Home Economics: independently swept original sources', (
       const c = get(`sa-q${n}`);
       expect(c.tariffModel?.kind).toBe('questionTotal');
       expect(c.rows.every(r => r.marks === null && !r.permittedMarks && !r.parts)).toBe(true);
-      expect(c.rows[0].contextNote).toContain('no per-answer allocation');
+      expect(c.rows[0].contextNote).toContain(n === 2 ? '6 marks for the complete question.' : 'no per-answer allocation');
     }
     expect(get('sa-q5').questionText).toContain('List two effects of cooking on cheese.');
     expect(get('sa-q11').questionText).toContain('Explain why natural fibres');

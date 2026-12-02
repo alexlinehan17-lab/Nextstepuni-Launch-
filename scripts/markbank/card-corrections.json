@@ -1,5 +1,71 @@
 {
  "chemistry": {
+  "chem-2024-ol-q9-a-i": {
+   "reason": "2024 Ordinary scheme PDF14 prints two mutually exclusive6mark definitions, each with two3mark units; general rule3 on PDF3 forbids combining opposite sides of //. Retire both conflated row IDs so old mixed selections cannot award marks. Question, total, tariff, topic and identity unchanged. Original own-task paper/scheme regions inspected.",
+   "set": {
+    "rows": [
+     {
+      "id": "proton-tendency",
+      "kind": "point",
+      "verbatim": "good tendency to",
+      "marks": 3,
+      "route": "a",
+      "openList": true,
+      "contextNote": "Use one definition. Do not combine parts from the two routes."
+     },
+     {
+      "id": "proton-acceptance",
+      "kind": "point",
+      "verbatim": "accept H⁺",
+      "marks": 3,
+      "route": "a",
+      "openList": true
+     },
+     {
+      "id": "hydroxide-dissociation",
+      "kind": "point",
+      "verbatim": "fully dissociates (in water)",
+      "marks": 3,
+      "route": "b",
+      "openList": true
+     },
+     {
+      "id": "hydroxide-production",
+      "kind": "point",
+      "verbatim": "to produce OH⁻",
+      "marks": 3,
+      "route": "b",
+      "openList": true
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q9(a)(i) — strong base",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.04031445,
+         0.06413911,
+         0.91547402,
+         0.12946599
+        ]
+       }
+      ],
+      "sourceFileid": "LC022GLP000EV",
+      "attribution": "SEC Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The two definitions are alternative routes to the same six marks."
+     }
+    ]
+   }
+  },
   "chem-2023-ol-q6-b": {
    "reason": "Keeps the older stable identity for the one printed Q6(b)(i)-(iv) task; the later card is an exact duplicate.",
    "set": {
@@ -283,6 +349,198 @@
    "reason": "Duplicated chem-2021-ol-q11d-b-fig (both cited Q11(d)B(i)).",
    "drop": true,
    "replacementId": "chem-2021-ol-q11d-b-fig"
+  },
+  "chem-2026-hl-q2-b-i-iv": {
+   "reason": "Original2026 scheme PDF7 prints [6+3+2+2+2] for four asks, but separates brine and filtration with //; general rule3 on PDF3 forbids combining those alternatives. Preserve15published marks and all source guidance without inventing allocation or a calculated score. Retire five ambiguous old claim IDs. All source crops exclude Q2(a)/(c).",
+   "set": {
+    "questionText": "(i) Name the type of reaction that occurred during reflux.\n(ii) Identify a suitable solvent for use in the preparation of soap.\n\nThe solvent was removed by distillation.\n(iii) Why was it desirable to remove the solvent after the reflux?\n(iv) How was the soap isolated from the other substances left in the reaction mixture?",
+    "tariffModel": {
+     "kind": "questionTotal"
+    },
+    "answerPresentation": "reference",
+    "rows": [
+     {
+      "id": "soap-guidance-1",
+      "kind": "point",
+      "verbatim": "saponification / base hydrolysis / substitution",
+      "marks": null,
+      "contextNote": "(i)"
+     },
+     {
+      "id": "soap-guidance-2",
+      "kind": "point",
+      "verbatim": "ethanol / alcohol",
+      "marks": null,
+      "contextNote": "(ii)"
+     },
+     {
+      "id": "soap-guidance-3",
+      "kind": "point",
+      "verbatim": "soap is soluble in the solvent / maximise yield of soap",
+      "marks": null,
+      "contextNote": "(iii)"
+     },
+     {
+      "id": "soap-guidance-4",
+      "kind": "point",
+      "verbatim": "reference to using brine //\nreference to filtration",
+      "marks": null,
+      "contextNote": "(iv)"
+     }
+    ],
+    "notes": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here.",
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q2(b)(i)–(iv) — preparation of soap",
+      "pages": [
+       7
+      ],
+      "regions": [
+       {
+        "p": 7,
+        "r": [
+         0.09072276,
+         0.40973872,
+         0.91562788,
+         0.62945368
+        ]
+       }
+      ],
+      "sourceFileid": "LC022ALP000EV",
+      "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The scheme prints five awards, [6+3+2+2+2], but marks the two answers to (iv) as alternatives. Use the original guidance to review your answer; no exam mark is calculated here."
+     },
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "MARKING SYMBOLS",
+      "title": "General rules 2–4",
+      "pages": [
+       3
+      ],
+      "regions": [
+       {
+        "p": 3,
+        "r": [
+         0.09072276,
+         0.23634204,
+         0.91562788,
+         0.37529691
+        ]
+       }
+      ],
+      "sourceFileid": "LC022ALP000EV",
+      "attribution": "SEC Chemistry 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "A single slash separates equivalent answers. A double slash separates mutually exclusive answers."
+     }
+    ]
+   }
+  },
+  "chem-2012-hl-q1-a": {
+   "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content. Follow-up visual review found the old unpriced rows still advertised calculated marks. Keep the two printed //-separated groups intact and apply the source ANY TWO (3+2) ladder, with slash-separated equivalents contained inside each group. Retire the old unpriced claim IDs.",
+   "set": {
+    "questionFigureKey": null,
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q1(a) — primary standard",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.10079358,
+         0.07601943,
+         0.88698352,
+         0.16272909
+        ]
+       }
+      ],
+      "sourceFileid": "LC022ALP000EV",
+      "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+     }
+    ],
+    "tariffModel": {
+     "kind": "fixed"
+    },
+    "rows": [
+     {
+      "id": "primary-standard-points",
+      "kind": "anyN",
+      "verbatim": "Explain the underlined term.",
+      "marks": 5,
+      "group": {
+       "claimMax": 2,
+       "perOption": 3,
+       "perOptionSteps": [
+        3,
+        2
+       ],
+       "options": [
+        "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)",
+        "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)"
+       ]
+      },
+      "contextNote": "The first correct point earns 3 marks; the second earns 2 more. Count at most one point from each printed group. Slash-separated phrases are alternatives for the same point; equivalent wording is acceptable."
+     }
+    ],
+    "notes": "The source prices two separate points together at 3 + 2 marks. Each group below contains alternative wording for one point."
+   }
+  },
+  "chem-2015-ol-q11-b-kc": {
+   "reason": "Original2015 paper PDF7 and scheme PDF15 inspected. Default phone fraction was reduced to a tiny full-width scheme strip and an authoring note. Show a focussed original fraction behind reveal, plus its complete6mark scheme row in the reader; retain original six-mark row identity and scoring. Own paper reader preserves required equation and only the Kc ask, with a readable reviewed copy.",
+   "set": {
+    "questionFigureKey": null,
+    "figureKey": "chemistry-2015-OL-scheme-q11b-kc-fraction",
+    "rows": [
+     {
+      "id": "r-1",
+      "kind": "point",
+      "verbatim": "Write the equilibrium constant (Kc) expression for this reaction.",
+      "marks": 6,
+      "openList": true,
+      "contextNote": "Compare your complete expression with the original fraction above.",
+      "ask": true
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "pages": [
+       15
+      ],
+      "sourceFileid": "LC022GLP000EV",
+      "attribution": "SEC Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission.",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q11(b) — the six-mark expression",
+      "regions": [
+       {
+        "p": 15,
+        "r": [
+         0.08735444,
+         0.29219969,
+         0.92058138,
+         0.34208744
+        ]
+       }
+      ],
+      "presentationNote": "The source gives six marks for the complete expression."
+     }
+    ]
+   }
   }
  },
  "biology": {
@@ -430,6 +688,196 @@
    "set": {
     "questionText": "1. On the graph paper in your answerbook, plot line graphs to illustrate the data obtained by the botanist. Put the relative IAA concentrations (0, 10⁻¹, 10⁰, 10¹, 10²) on the horizontal axis."
    }
+  },
+  "bio-2017-hl-q12-b-ii": {
+   "reason": "Restore the original own-part genotype guidance. The source uses baseline N/n, not superscripts; its smaller raised underscore is a visible dash, restored as a dash in the typed fallback. Preserve the existing unscored Q12(b)(ii) practice and published shared27-mark allocation; exclude adjacent natural-selection and protein questions.",
+   "set": {
+    "rows": [
+     {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "Haemophilia gene recessive and sex-linked",
+      "marks": null,
+      "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+     },
+     {
+      "id": "r2",
+      "kind": "point",
+      "verbatim": "Son — XNY-",
+      "marks": null
+     },
+     {
+      "id": "r3",
+      "kind": "point",
+      "verbatim": "Mother — XNXN or XNXn",
+      "marks": null
+     },
+     {
+      "id": "r4",
+      "kind": "point",
+      "verbatim": "Father — XnY-",
+      "marks": null
+     },
+     {
+      "id": "r5",
+      "kind": "point",
+      "verbatim": "Son gets XN from egg (or from mother)",
+      "marks": null
+     },
+     {
+      "id": "r6",
+      "kind": "point",
+      "verbatim": "Son gets Y- from sperm (or from father)",
+      "marks": null,
+      "contextNote": "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender"
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q12(b)(ii) — genotypes and explanation",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.17973527,
+         0.30644242,
+         0.85668211,
+         0.50479857
+        ]
+       }
+      ],
+      "sourceFileid": "LC025ALP000EV",
+      "attribution": "SEC Biology 2017 marking scheme — © State Examinations Commission.",
+      "presentationNote": "Original guidance for this question."
+     }
+    ]
+   }
+  },
+  "bio-2020-ol-q5-d": {
+   "reason": "Replace the whole-Q5 grid with its exact instruction/complete word bank/completed example and own(d)cell only. Remove neighbouring(a,b,c,e,f,g)tasks; keep the existing unscored subpart and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2012-ol-q1": {
+   "reason": "Retain the complete Q1 stem/part hierarchy and exact own-question reader, excluding Q2. Group slash alternatives under their original seven asks and show them as complete reference guidance, never separate claimable points. Preserve the published20total and existing whole-question treatment. The source prints ascending2(1)+3(2)+2(6); no reordering, per-answer score or new intermediate award is inferred. General Section A surplus-answer rule retained verbatim.",
+   "set": {
+    "answerPresentation": "reference",
+    "rows": [
+     {
+      "id": "q1-guidance-1",
+      "kind": "point",
+      "verbatim": "(a)(i) — Tuna",
+      "marks": null,
+      "contextNote": "Published allocation for the whole question: 2(1) + 3(2) + 2(6). In Section A a surplus wrong answer cancels the marks awarded for a correct answer."
+     },
+     {
+      "id": "q1-guidance-2",
+      "kind": "point",
+      "verbatim": "(a)(ii) — Crisps / “Butter” (on bread) [not ‘spread’]",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-3",
+      "kind": "point",
+      "verbatim": "(b)(i) — B or C",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-4",
+      "kind": "point",
+      "verbatim": "(b)(ii) — Bread or Sweetcorn / Apple",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-5",
+      "kind": "point",
+      "verbatim": "(c) — Keratin / Myosin / Collagen",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-6",
+      "kind": "point",
+      "verbatim": "(d) — Energy (storage) / Insulation / Cell Membranes / (Storage of fat soluble) vitamins / Protection",
+      "marks": null
+     },
+     {
+      "id": "q1-guidance-7",
+      "kind": "point",
+      "verbatim": "(e) — Metabolism",
+      "marks": null
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q1 — complete published answers and allocation",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.10919305,
+         0.11996816,
+         0.8903433,
+         0.28626067
+        ]
+       }
+      ],
+      "sourceFileid": "LC025GLP000EV",
+      "attribution": "SEC Biology 2012 marking scheme — © State Examinations Commission.",
+      "presentationNote": "Original guidance for this question."
+     }
+    ]
+   }
+  },
+  "bio-2020-ol-q5-a": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(a) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-b": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(b) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-c": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(c) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-e": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(e) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-f": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(f) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
+  },
+  "bio-2020-ol-q5-g": {
+   "reason": "Retain the complete shared instruction, word bank and completed example, then only cell(g) and its answer box. Exclude all other assessed cells. Preserve the existing unscored practice, wording and shared20-mark allocation.",
+   "set": {
+    "questionFigureKey": null
+   }
   }
  },
  "physics": {
@@ -487,6 +935,197 @@
    "reason": "Bundled Q14(d)(iv) and (v), which the scheme prices apart and which are carded on their own (phys-2021-ol-q14d-iv-fig, phys-2021-ol-q14d-v-fig).",
    "drop": true,
    "replacementId": "phys-2021-ol-q14d-iv-fig"
+  },
+  "phys-2026-hl-q1-iv": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q1(iv)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.63182898,
+         0.93746855,
+         0.67339667
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "notes": "The graph setup in part (iii) is necessary context for “your graph” in part (iv). This card assesses only part (iv), worth 5 marks."
+   }
+  },
+  "phys-2026-hl-q4-vi-b": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q4(vi)(b)",
+      "pages": [
+       9
+      ],
+      "regions": [
+       {
+        "p": 9,
+        "r": [
+         0.16464501,
+         0.7280285,
+         0.9425087,
+         0.77553444
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ]
+   }
+  },
+  "phys-2026-ol-q1-vi": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 OL Q1(vi)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.71615202,
+         0.9425087,
+         0.80522565
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "figureKey": null
+   }
+  },
+  "phys-2023-ol-q2-i": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2023 OL Q2(i)",
+      "pages": [
+       7
+      ],
+      "regions": [
+       {
+        "p": 7,
+        "r": [
+         0.13942081,
+         0.10333524,
+         0.91547402,
+         0.16628659
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "rows": [
+     {
+      "id": "apparatus-diagram",
+      "kind": "criterion",
+      "verbatim": "object, mirror, screen",
+      "marks": 12,
+      "permittedMarks": [
+       0,
+       5,
+       6,
+       8,
+       9,
+       11,
+       12
+      ],
+      "contextNote": "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0."
+     }
+    ],
+    "notes": "Place the complete diagram using the original 6 + 3 + 3 award and the one-mark deduction when no label is present. The old apparatus ticks are retired because they could not record the deduction."
+   }
+  },
+  "phys-2017-ol-q11-h": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2017 OL Q11(h)",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.11592742,
+         0.83155145,
+         0.79973117,
+         0.90163936
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "stem": "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+    "rows": [
+     {
+      "id": "r1",
+      "kind": "criterion",
+      "verbatim": "(P=IV= 13 × 220= ) 2860 W",
+      "marks": 7,
+      "contextNote": "7 or 4: partial answer (4).",
+      "permittedMarks": [
+       0,
+       4,
+       7
+      ]
+     }
+    ]
+   }
   }
  },
  "business": {
@@ -58630,27 +59269,68 @@
    "replacementId": "agsci-2025-hl-q12a"
   },
   "agsci-2021-hl-q14ci": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14cii": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14ciii": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14civ": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged. The published pool and its explanations appear once in the original scheme. The explicit 3(2) allocation becomes a bounded 0/2/4/6 assessment; three ambiguous repeated-pool claim rows retire without reusing their saved keys.",
    "set": {
-    "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
+    "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Health-plan recommendations and conditions",
+      "pages": [
+       27
+      ],
+      "regions": [
+       {
+        "p": 27,
+        "r": [
+         0.18816573,
+         0.23634204,
+         0.89882737,
+         0.63539192
+        ]
+       }
+      ],
+      "sourceFileid": "LC024ALP000EV",
+      "attribution": "SEC Agricultural Science 2021 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "Complete published recommendation pool, supporting explanations and life-cycle condition for this part."
+     }
+    ],
+    "rows": [
+     {
+      "id": "recommendations-count",
+      "kind": "criterion",
+      "verbatim": "Provide health plan with three recommendations",
+      "marks": 6,
+      "permittedMarks": [
+       0,
+       2,
+       4,
+       6
+      ],
+      "contextNote": "Award 2 marks for each distinct recommendation supported by the report, up to three recommendations (6 marks). Use the complete guidance above. Liming, draining, ducks or geese, and fencing off water require reference to the liver fluke life cycle. Count each recommendation once."
+     }
+    ]
    }
   },
   "agsci-2025-hl-q1a": {

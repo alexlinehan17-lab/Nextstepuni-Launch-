@@ -37,6 +37,8 @@ export const businessExpectedId = (item: string): BusinessScoreId => `business:e
 export const BUSINESS_OTHER_RESPONSE = 'other';
 
 export type BusinessExpectedLayout =
+  /** Source text whose items are not independently priced response claims. */
+  | { kind: 'reference'; items: BusinessExpectedItem[] }
   /** Every response names one printed item ("Gross pay", "PAYE"): the item sits under its response. */
   | { kind: 'per-response'; items: Map<string, BusinessExpectedItem> }
   /** One printed pool the responses draw from ("Benefit 1", "Benefit 2" over five bullets). */
@@ -44,10 +46,22 @@ export type BusinessExpectedLayout =
 
 const compact = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
+/** A published sequence prices the correct-answer count, not each printed example. */
+export function businessHasCumulativeExamples(rubric: BusinessRubric): boolean {
+  if ((rubric.expected?.items.length ?? 0) < 2 || rubric.responses.length !== 1) return false;
+  const allocations = rubric.responses[0].allocations;
+  return allocations.length === 1
+    && allocations[0].label.startsWith('Total from the published')
+    && allocations[0].permittedMarks.length > 2;
+}
+
 /** How the scheme's printed responses map onto the card's responses. */
 export function businessExpectedLayout(rubric: BusinessRubric): BusinessExpectedLayout | null {
   const expected = rubric.expected;
   if (!expected?.items.length) return null;
+  if (expected.presentation === 'reference' || businessHasCumulativeExamples(rubric)) {
+    return { kind: 'reference', items: expected.items };
+  }
   const perResponse = new Map<string, BusinessExpectedItem>();
   const taken = new Set<string>();
   for (const response of rubric.responses) {

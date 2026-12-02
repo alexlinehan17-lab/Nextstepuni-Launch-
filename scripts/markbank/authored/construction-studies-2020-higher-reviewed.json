@@ -2187,18 +2187,28 @@
           }
         ],
         "questionFigureKey": "construction-studies-2020-HL-q3-original",
-        "questionFigureIncludesPrompt": true,
+        "questionFigureIncludesPrompt": false,
         "figureKey": "construction-studies-2020-HL-q3-layout",
         "sourceMaterial": {
           "kind": "source-illustration",
           "label": "ORIGINAL QUESTION 3",
           "title": "Adapting a bungalow for limited mobility and open-plan living",
           "pages": [
-            1,
             3
           ],
           "attribution": "SEC Leaving Certificate Construction Studies 2020 Higher Level — © State Examinations Commission.",
-          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked."
+          "presentationNote": "Original plan and elevation retained. Considerations and layouts are open responses; the scheme gives a model layout. Part (c) requires both two advantages and two disadvantages, separately marked.",
+          "regions": [
+            {
+              "p": 3,
+              "r": [
+                0.0756023,
+                0.06294537,
+                0.97442967,
+                0.50118765
+              ]
+            }
+          ]
         },
         "taskGroups": [
           {
@@ -11619,10 +11629,11 @@
     {
       "cardId": "cons-2020-hl-q3-complete",
       "priorSha256": "bd5641b647228c90d3dc535fb25c1fa2b3d23a5b4072bccb6b1c4952e9b2a2ef",
-      "correctedSha256": "a94557bb682d2098250b7e64769919508c5e0cacedab6245a72f751b230df644",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "correctedSha256": "326e31ceda995d2ea116d937c44b449ad22f6b4ba8babdc658379d4b4eb7b640",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged. 2 Dec 2026: retain the latest released scheme rows while applying the inspected audit own-question region and keeping the typed task visible; every other field remains exact.",
       "supersededSha256": [
-        "46a1230b4bb8f6e49348ca0b8792cca6bd828c79626efe73db1c72cdb897453a"
+        "46a1230b4bb8f6e49348ca0b8792cca6bd828c79626efe73db1c72cdb897453a",
+        "a94557bb682d2098250b7e64769919508c5e0cacedab6245a72f751b230df644"
       ]
     },
     {

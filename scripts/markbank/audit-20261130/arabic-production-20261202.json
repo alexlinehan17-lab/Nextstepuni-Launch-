@@ -1,0 +1,311 @@
+{
+  "verifiedAt": "2026-12-02T13:12:33.911Z",
+  "pr": 487,
+  "checkedHead": "b9640bb2c7168c740b13ab9d0ca194c26c97498a",
+  "mergedMain": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "productionWorkflow": 46880886671,
+  "workflowConclusion": "success",
+  "method": "Executed the deployed public loader, identified by its inspected unique semantic signature and actual consumer import. Compared every full Arabic runtime object and order against the checked release. No account data read.",
+  "domains": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-BrJhweqt.js",
+      "entrySha256": "be7362132ded01e08f13a1698579634cd71cc075249e809e7aed107e4ba0f5fa",
+      "loaderAsset": "assets/curriculum-CUYKokG4.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-C88YD65S.js",
+      "decks": [
+        {
+          "level": "higher",
+          "cards": 186,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "f6e9854ad1e975971b0e9475f58b4b8ade2e256be373c777bdc102cfe6f79486",
+          "repairs": []
+        },
+        {
+          "level": "ordinary",
+          "cards": 186,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "36156552d3197ce3fcd5838fe070bad6b961202dcee0664826f0af6698298170",
+          "repairs": [
+            {
+              "id": "ara-2021-ol-q10-d",
+              "sha256": "9cfc80855371d1edc577f67dedf93d925849be428f885ced584ef8e719e96996",
+              "question": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ - فنجانُ)",
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.30240921,
+                    0.16508314,
+                    0.89042711,
+                    0.20071259
+                  ]
+                },
+                {
+                  "p": 10,
+                  "r": [
+                    0.12432379,
+                    0.31591449,
+                    0.8702665,
+                    0.35391924
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.62351544,
+                    0.2167266,
+                    0.73990499,
+                    0.25200767
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ara-2023-ol-q12-b",
+              "sha256": "44165dad4ce86e7c448158dc7e15caa1b08b30012e208f66030b1b662c004104",
+              "question": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) صار القمح خبز.",
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.31915608,
+                    0.08076777,
+                    0.89531679,
+                    0.11877613
+                  ]
+                },
+                {
+                  "p": 10,
+                  "r": [
+                    0.70046361,
+                    0.16509883,
+                    0.88859772,
+                    0.20310719
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 15,
+                  "r": [
+                    0.52731591,
+                    0.19320588,
+                    0.79928741,
+                    0.23688721
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "underlineImageSha256": "f83e959271d304b024a1ef149fc23be5a7bfc835e0b66599d0322ab494efe591",
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-BrJhweqt.js",
+          "bytes": 377800,
+          "sha256": "be7362132ded01e08f13a1698579634cd71cc075249e809e7aed107e4ba0f5fa"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/curriculum-CUYKokG4.js",
+          "bytes": 412526,
+          "sha256": "5843c9dde86c451d14c2a7bb440e1fd9644c40485cdb95240a92f888a3df05ad"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-B8UVS5DU.js",
+          "bytes": 93582,
+          "sha256": "7f26819a3392e715e6cc3981c61f07be5254ca9c8bc149b496884a406daa0096"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/studyQuizPlan-C88YD65S.js",
+          "bytes": 76555,
+          "sha256": "a1cc222c2e25fa8dce1cb2cb17e876f952cb8bb3831b6081a590c67bc0200cfc"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/higher-DaX039S7.js",
+          "bytes": 247786,
+          "sha256": "66b42abbc4e4b0ef30e2cdccf45c752c834c4951352fc5421382e34bf05f3944"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ordinary-DTxPlIS_.js",
+          "bytes": 241605,
+          "sha256": "11d229193465f187b935fb4eed514daeae356bd51ed93d00a841218f18da8b58"
+        }
+      ]
+    },
+    {
+      "base": "https://nextstepuni-app.web.app/",
+      "main": "/assets/main-BrJhweqt.js",
+      "entrySha256": "be7362132ded01e08f13a1698579634cd71cc075249e809e7aed107e4ba0f5fa",
+      "loaderAsset": "assets/curriculum-CUYKokG4.js",
+      "loaderExport": "h",
+      "actualConsumer": "assets/studyQuizPlan-C88YD65S.js",
+      "decks": [
+        {
+          "level": "higher",
+          "cards": 186,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "f6e9854ad1e975971b0e9475f58b4b8ade2e256be373c777bdc102cfe6f79486",
+          "repairs": []
+        },
+        {
+          "level": "ordinary",
+          "cards": 186,
+          "fullObjectsIdsAndOrderExact": true,
+          "sha256": "36156552d3197ce3fcd5838fe070bad6b961202dcee0664826f0af6698298170",
+          "repairs": [
+            {
+              "id": "ara-2021-ol-q10-d",
+              "sha256": "9cfc80855371d1edc577f67dedf93d925849be428f885ced584ef8e719e96996",
+              "question": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ - فنجانُ)",
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.30240921,
+                    0.16508314,
+                    0.89042711,
+                    0.20071259
+                  ]
+                },
+                {
+                  "p": 10,
+                  "r": [
+                    0.12432379,
+                    0.31591449,
+                    0.8702665,
+                    0.35391924
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.62351544,
+                    0.2167266,
+                    0.73990499,
+                    0.25200767
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ara-2023-ol-q12-b",
+              "sha256": "44165dad4ce86e7c448158dc7e15caa1b08b30012e208f66030b1b662c004104",
+              "question": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) صار القمح خبز.",
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.31915608,
+                    0.08076777,
+                    0.89531679,
+                    0.11877613
+                  ]
+                },
+                {
+                  "p": 10,
+                  "r": [
+                    0.70046361,
+                    0.16509883,
+                    0.88859772,
+                    0.20310719
+                  ]
+                }
+              ],
+              "schemeRegions": [
+                {
+                  "p": 15,
+                  "r": [
+                    0.52731591,
+                    0.19320588,
+                    0.79928741,
+                    0.23688721
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "underlineImageSha256": "f83e959271d304b024a1ef149fc23be5a7bfc835e0b66599d0322ab494efe591",
+      "sources": [
+        {
+          "url": "https://nextstepuni-app.web.app/assets/main-BrJhweqt.js",
+          "bytes": 377800,
+          "sha256": "be7362132ded01e08f13a1698579634cd71cc075249e809e7aed107e4ba0f5fa"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/curriculum-CUYKokG4.js",
+          "bytes": 412526,
+          "sha256": "5843c9dde86c451d14c2a7bb440e1fd9644c40485cdb95240a92f888a3df05ad"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/InnovationZone-B8UVS5DU.js",
+          "bytes": 93582,
+          "sha256": "7f26819a3392e715e6cc3981c61f07be5254ca9c8bc149b496884a406daa0096"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/studyQuizPlan-C88YD65S.js",
+          "bytes": 76555,
+          "sha256": "a1cc222c2e25fa8dce1cb2cb17e876f952cb8bb3831b6081a590c67bc0200cfc"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/higher-DaX039S7.js",
+          "bytes": 247786,
+          "sha256": "66b42abbc4e4b0ef30e2cdccf45c752c834c4951352fc5421382e34bf05f3944"
+        },
+        {
+          "url": "https://nextstepuni-app.web.app/assets/ordinary-DTxPlIS_.js",
+          "bytes": 241605,
+          "sha256": "11d229193465f187b935fb4eed514daeae356bd51ed93d00a841218f18da8b58"
+        }
+      ]
+    }
+  ],
+  "nativeReview": {
+    "verifiedAt": "2026-12-02T13:15:58.643444+00:00",
+    "browser": "Authenticated native Chrome, isolated duplicate of an existing signed-in tab",
+    "cards": [
+      {
+        "id": "ara-2021-ol-q10-d",
+        "observed": [
+          "All three exact vowel choices visible before reveal",
+          "Own common instruction and(d) sentence only in original reader",
+          "Answer فنجانَ and original three-mark row visible only after reveal"
+        ]
+      },
+      {
+        "id": "ara-2023-ol-q12-b",
+        "observed": [
+          "Original خبز underline visible on card",
+          "Own common instruction and(b) sentence only in original reader",
+          "Original خبزاً: خبر صار منصوب /3marks row visible after reveal"
+        ]
+      }
+    ],
+    "actualSettledScreenshotsInspected": 7,
+    "additionalAccessibilityStatesInspected": true,
+    "gradeButtonsPressed": false,
+    "answerTextEntered": false,
+    "markSelectionsChanged": false,
+    "ownedTabClosed": true,
+    "scope": "Live functional/content verification. Four-mode approved-design acceptance remains in arabic-visual-20261202.json; the production frame is not acceptance of #432."
+  },
+  "result": "PASS: both production domains and authenticated native app; all372 full card objects and original underline exact checked release."
+}

@@ -87,7 +87,8 @@ describe('Ways In across the Mark Bank corpus', () => {
       expect(payload, card.id).not.toHaveProperty('schemeCitation');
       expect(payload, card.id).not.toHaveProperty('tariffModel');
       expect(payload, card.id).not.toHaveProperty('schemeRegion');
-      expect(Object.keys(source.answerShape ?? {}), card.id).toEqual(['totalMarks']);
+      // Unscored practice has no standalone tariff to pass to Ways In.
+      expect(Object.keys(source.answerShape ?? {}), card.id).toEqual(card.totalMarks > 0 ? ['totalMarks'] : []);
     }
   }, CORPUS_TEST_TIMEOUT_MS);
 

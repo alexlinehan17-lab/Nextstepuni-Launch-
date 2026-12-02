@@ -1,0 +1,104 @@
+{
+  "goalStarted": "2026-11-30T17:44:26Z",
+  "objective": "Complete every one of the 203 audit issues in all 25 categories with evidence-backed outcomes and make every fix live. Do not stop between batches or wait for keep going.",
+  "scope": {
+    "originalIssues": 203,
+    "distinctIssueExamples": 211,
+    "auditCategories": 25,
+    "candidateMembershipsAreNotErrorCount": true
+  },
+  "completionRule": "All 203 issues have evidence-backed outcomes; all required category-wide fixes and source reviews are complete, accepted in the approved design and confirmed in the live app. An open PR, passing checks, a source-only disposition, a batch or progress publication is not full completion.",
+  "workstreams": [
+    {
+      "id": "accounting",
+      "status": "active",
+      "next": "All 125 original Accounting boundary candidates are source reviewed; seventeen additional tasks are complete. Verify the complete explanations, eighteen source-priced multi-block answers and five rebuilt wrong-task answers in the agreed design. Three source-reviewed wrong-task cases intentionally retain manual whole-task scoring."
+    },
+    {
+      "id": "original-issues",
+      "status": "active",
+      "next": "Four original Biology issues now have source/component dispositions; nine scoped repairs include all seven2020Q5 own-cell boundaries. Continue all147remaining original issues and wider category/section11 faults; Geography archive follow-up and2012Biology allocation limitation remain explicit."
+    },
+    {
+      "id": "source-dependencies",
+      "status": "queued",
+      "categories": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S16",
+        "MATHS"
+      ],
+      "next": "Verify source identity/routes and required context; fix confirmed omissions with complete source-faithful presentation."
+    },
+    {
+      "id": "answer-content",
+      "status": "queued",
+      "categories": [
+        "S8",
+        "S9",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "O1"
+      ],
+      "next": "Review source-supported answer grouping, completeness, glyphs, official guidance and renderer behavior; preserve valid no-change cases."
+    },
+    {
+      "id": "scoring",
+      "status": "active",
+      "categories": [
+        "S11",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "next": "All 612 T3 triggers now have evidence-backed dispositions; retain explicit user-approved exceptions and visible unresolved source limits. Continue the 25 other Business allocation shapes and wider T1/S11 scoring review."
+    },
+    {
+      "id": "shared-ui",
+      "status": "in_progress",
+      "categories": [
+        "O2",
+        "O3",
+        "O4"
+      ],
+      "next": "Media/assessment/open-answer approved-frame run46780007026 PASS36cases, fixture captures independently inspected. Arabic/French-grid untouched state pushedfdba8379 (23tests/types/lintPASS); actual Arabic card and nine Biology repairs are under four-mode review in46783259734."
+    },
+    {
+      "id": "final-verification",
+      "status": "queued",
+      "next": "After #464 and #453/#466, take main in once, regenerate outputs, pass final-head required checks, finish approved-design acceptance, merge checked batches under the STATUS queue and confirm live."
+    }
+  ],
+  "visualBlocker": "Agricultural Science and synthetic shared-media/open-answer four-mode checks accepted within their recorded scope. Biology and actual Arabic grid review pending. No full audit/main/live acceptance.",
+  "issueLedger": "issue-resolution-ledger.json",
+  "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
+  "coordination": {
+    "classicalStudies": "The Classical authoring terminal owns repairs to the four existing Classical audit examples. Record its evidence and outcomes here; do not duplicate edits."
+  },
+  "standingCardBoundaryRule": {
+    "authority": "Alex 1 Dec 22:09 UTC, STATUS.md and CARD-STANDARD.md section 11",
+    "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
+    "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
+    "currentBatch": "Nine Biology repairs: thirteen source panels inspected; each of seven2020cells retains word bank/example plus only its own ask. Broader previous repairs still subject to the standing check."
+  },
+  "releaseBoundaryHandoffs": {
+    "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",
+    "construction": "0d819c96 four-card source handoff delivered; follow-up dfca60d7 fixes complete-Q3 mirror with full original guide/60marks. Initial377tests and follow-up369tests/types/lint/replay pass. Reader regenerates on restored final source; design/live pending.",
+    "maths": "e1a55b68 source handoff delivered: two question/four scheme-reader boundaries, required graph/values/units rules, whole FoundationQ6 retained.5188IDs/5184unchanged,294tests/types/lint/replay pass. Final reader/design/live pending.",
+    "appliedMaths": "Source5228f4d6+23e5887c+703c6a25 delivered:19 own-question/eight own-answer boundaries.1581 IDs,1562 full objects unchanged; native Irish fields/marks/Atlas preserved.368 initial +357 follow-up tests, source replay and zero-open/orphan reconciliation pass. Reader final restored-input/approved-design/main/live checks pending."
+  },
+  "approvedFrameRunnerEvidence": [
+    "agricultural-science-design-review.json",
+    "shared-assessment-review.json"
+  ],
+  "sharedAssessmentEvidence": "shared-assessment-review.json"
+}

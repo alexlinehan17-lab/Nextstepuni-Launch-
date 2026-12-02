@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 import { taskGroupsFault } from './taskGroups.mjs';
-import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -41,6 +40,7 @@ import { deferredCard } from './deferredIds.mjs';
 import { audioMaterialFault, audioQuestionPaperFileid } from './audioMaterial.mjs';
 import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
+import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -658,7 +658,9 @@ function unpricedSectionFault(c) {
   if (s === undefined) return 'a card with no total of its own must name the section its paper prices (unpricedSection)';
   if (c.noScheme) return 'an unpriced-section card has a scheme to lift its answers from';
   if (typeof s !== 'object' || s === null || typeof s.label !== 'string' || !s.label.length || s.label !== s.label.trim()
-    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0 || Object.keys(s).some(k => !['label', 'totalMarks'].includes(k))) {
+    || !Number.isInteger(s.totalMarks) || s.totalMarks <= 0
+    || (s.allocationSource !== undefined && s.allocationSource !== 'scheme')
+    || Object.keys(s).some(k => !['label', 'totalMarks', 'allocationSource'].includes(k))) {
     return 'unpricedSection is { label: the section as printed, totalMarks: its printed total }';
   }
   if ((c.tariffModel ?? {}).kind !== 'questionTotal') return 'an unpriced-section card has the questionTotal tariff';
@@ -1428,6 +1430,7 @@ for (const raw of rawCards) {
     const pages = Array.isArray(binding) ? binding : binding.pages;
     const sourceKind = !Array.isArray(binding) && binding.kind === 'text'
       ? 'source-text'
+      : !Array.isArray(binding) && binding.kind === 'question' ? 'source-question'
       : 'source-illustration';
     const sourceTitle = sourceKind === 'source-text' ? 'Source and question' : 'Official question page';
     card.sourceMaterial = {
@@ -1973,6 +1976,12 @@ for (const c of cards) {
   } as SecCard,` });
     continue;
   }
+  if (c.answerPresentation !== undefined && (c.answerPresentation !== 'reference'
+      || c.tariffModel?.kind !== 'questionTotal' || !c.rows?.length
+      || c.rows.some(row => row.marks !== null || row.group || row.parts || row.route || row.permittedMarks)
+      || c.answerVariants?.length || c.questionBonus)) {
+    throw new Error(`${c.id}: reference answers require unpriced whole-response guidance`);
+  }
   if (c.questionFigureIncludesPrompt !== undefined
       && (typeof c.questionFigureIncludesPrompt !== 'boolean' || !c.questionFigureKey)) {
     throw new Error(`${c.id}: questionFigureIncludesPrompt requires a question figure and a boolean value`);
@@ -2335,7 +2344,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.printedOutput ? `\n    printedOutput: ${q(c.printedOutput)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}

@@ -1,0 +1,102 @@
+{
+  "base": "bfd8946d966e1f60a3bb69834627ac694a457726",
+  "cards": 6597,
+  "changed": 9,
+  "fullObjectsUnchanged": 6588,
+  "cardIdsAndOrder": "unchanged",
+  "identitiesQuestionTextMarksAndAtlas": "unchanged; duplicate typed stem removed only where complete printed stem now appears inline; answer grouping and dash repair separately recorded",
+  "differences": [
+    {
+      "cardId": "bio-2017-hl-q12-b-ii",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "ef562202a0c5587e97a6316877cc3de680d82230210d010a22ac20e3481ae6d9",
+      "afterSha256": "4ce60e5bb81bab47ba458b0ee31b5bd80b073964a9bbb8e5fb2325367792aa6a"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-a",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "b7f6e3714aa609ec75cf26876fefb31aaf60f481de806a7f2b21bea0b316e4e0",
+      "afterSha256": "f0350366610dfc5840683679df399eb093e769b70b1787abec1fa2811ff0d99a"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-b",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "9b8a2c8a2fa0ffe9f1e4b32c274745a7890dc8795c96681f55db8366c33129ea",
+      "afterSha256": "c951ec51e506144bfe920d88a56fc0c0e22a5bfc0315439632fe253967eb24b2"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-c",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "09ac4d35cd86f8dcae6d26a7e39bc27d7909f229ab97e3b7fea87dae80214c05",
+      "afterSha256": "37771b7193e9b9a9d1b14c1d20e331da10c993f3bad18d414a177ba56bfe24d8"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-d",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "b4c4045f90659acfbbd40cc80346865e0a21897f932f59b3dfb5da5178b3017a",
+      "afterSha256": "283431767479defc5aec777d2d13e7f776e779e2dfd5739491c9b41034763ccf"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-e",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "d0214bd5489f11205f74796c49f5ef78b08567f82d2cb42fa24588b71c9d7a09",
+      "afterSha256": "20ca03bb8e796b67f07b93a72bcd8b4bc4055fe28b50f6cad9c45079b66a34c7"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-f",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "37c18cafd039df41caa723bfcb6928567233ee8791bd2bd67ac2be68753d3476",
+      "afterSha256": "6bcc29557591e51c83f97ce5e62d03f31539a59cd2231783f96fb78ad0011e9d"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-g",
+      "fields": [
+        "stem",
+        "questionFigure",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "19986691fa86add01a6e04d326f0e026049ffdda1e0a5fc7e8d97315c09f6551",
+      "afterSha256": "498c24ca42e88696f64c03459a23eb008bfc75944e1fdaa5d292cb4db17e2dc7"
+    },
+    {
+      "cardId": "bio-2012-ol-q1",
+      "fields": [
+        "stem",
+        "rows",
+        "answerPresentation",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "01c2c88709b18c15fbdeb46ace4abc0c6e32d8919bd704e4299568f65679bd25",
+      "afterSha256": "eaf6ac71fd4b373bd9f627fc7cd4c792faeccf0ecaa54e7fd8f687d305c882d4"
+    }
+  ]
+}

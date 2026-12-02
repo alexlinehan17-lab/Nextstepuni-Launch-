@@ -1,0 +1,779 @@
+{
+  "scope": "The remaining 41 Russian T3 triggers only. Original scheme pages were read visually; current marking structures are pinned. No content/mark changes or whole-subject certification.",
+  "reviewedAt": "2026-11-30",
+  "cards": [
+    {
+      "cardId": "ru-2011-hl-c1-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints three two-mark details, named one-mark partials and explicit zero guidance. Keep the existing manual detail controls and full/partial pools; the flag denies an invented universal partial-to-full pairing.",
+      "currentCardSha256": "dad2b38a8c6ca0e42ffd91ecad479af96e5f622a7a013e3bf80481b4a45f6646",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC099ALP000EV.pdf",
+          "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+          "pages": [
+            5,
+            6
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2011-hl-c1-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints two two-mark details and one named one-mark partial. Keep the whole pools and manual distinct-detail controls without manufacturing a unique partial-to-full pairing.",
+      "currentCardSha256": "050982e3ebbd2e6466830ae157ff12ab21223a6f1f9232e33225bca1b1e87daf",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC099ALP000EV.pdf",
+          "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+          "pages": [
+            5,
+            6
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2011-hl-sd",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source page 11 explicitly prints ten two-mark gap answers and named one-mark alternatives. The flag denies an unprinted unique-use restriction; keep the printed options/prices.",
+      "currentCardSha256": "7e59c90182b469e1ff4b914b6e506fbe89727f6d8e39be2143e0882b512ae65a",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC099ALP000EV.pdf",
+          "sha256": "0e0ba4dc7e9bffee7675b899d8380ed4102c50d5c0c84ffb7decf39362e5979e",
+          "pages": [
+            11
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2011-ol-ir1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source gives six plus-separated date/time/year components and six total marks despite a general two-per-concept rule. The current six answer rows remain unpriced with questionTotal assessment; no choose-three rule or one-mark atom price has been invented. Preserve the existing source ambiguity and confidence-only treatment.",
+      "currentCardSha256": "8751edac28e1ccd619371c033ee373d801487b56ae92d73e81f22e3b9e817c4f",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC099GLP000EV.pdf",
+          "sha256": "e4160e18369177d720c75bfba145a13289b352affa583db0881a37b058df1716",
+          "pages": [
+            4
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ],
+      "existingSourceLimitationRetained": true
+    },
+    {
+      "cardId": "ru-2012-ol-ir1-iv-c",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The scheme explicitly gives four marks for the correct bill and a general one-mark partial rule. Current whole-bill 0/1/4 controls retain that rule and invent no prices for individual menu entries.",
+      "currentCardSha256": "e62fa553a903d97d81ff09b74215c487bf2dc83b32956a42d4c61c1ff80b13f4",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2012/LC099GLP000EV.pdf",
+          "sha256": "8dfb1ad867bbb88bbbaf13a5608bd0c0c9c94eae8a792f6f4104e13cb17d0071",
+          "pages": [
+            4
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2013-ol-ir1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source page 4 prints eight translations at two marks, total sixteen. The card does not invent an additional handwriting award from the question wording.",
+      "currentCardSha256": "fed1d4cc6c5639dca71fee13ca17597a2db9803cad5fb3c55030ca42e91fe9c5",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC099GLP000EV.pdf",
+          "sha256": "0aafd6dfe0224a50fd53f45934ebb0e32e9241b05ba51c2854e8b712a792a0be",
+          "pages": [
+            4
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2014-hl-c2-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints four distinct content details at two each plus two discretionary marks, permits intelligible one-mark partials and says omission of Lucy/Serezha alone must not reduce discretion. Existing manual distinct-detail controls retain that allocation without invented main/secondary pairings or double credit.",
+      "currentCardSha256": "661f18d6e2978927f3f82bb8035e8e51d74021e5bc435af212068291ac206baa",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC099ALP000EV.pdf",
+          "sha256": "fb5cfc36f2f64fc1a8fc068bbad392ff99eb2ff5792c37267dfcabc0d0ad1f48",
+          "pages": [
+            6,
+            7
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2014-ol-la2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints the whole ten-mark sorting exercise with ten exact nouns/adjectives and no internal tariff. All ten current answer rows are unpriced under questionTotal. No one-mark-per-word rule has been invented.",
+      "currentCardSha256": "cb533d570b181580298c6b20f01bad6671356d34cdf04b7e5979052f876f05b0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC099GLP000EV.pdf",
+          "sha256": "b3186b37ad28e970e617c4c9fc3710628400da21c59a2dd18e51f444799e2d3c",
+          "pages": [
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2015-ol-la1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints six marks for the whole handwriting exercise, minus half a mark per incorrectly formed letter, without repeat-error penalties. Current whole-exercise half-mark controls match this. The scheme prints targets and blank handwritten lines; the card does not invent per-phrase prices or handwritten model answers.",
+      "currentCardSha256": "ecb7435e60ee815ee756ec7966944a253acfb86948ddbdea3b7afde4ce062e5c",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2015/LC099GLP000EV.pdf",
+          "sha256": "6dab67571e6bf05778257e96590973615860ba212d718eb19742c73cfdf5ef88",
+          "pages": [
+            4
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2016-hl-l4-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The general source rule is two marks per correct point. Page 17 explicitly permits full-credit details from paired Q2(i), but its named one-mark started-doing-music partial is priced only there. Current two manual 0/2 full-detail slots preserve the four-mark maximum and visibly leave that transferred partial unassessed. The original ambiguity remains; no one-mark transfer or partial-to-full association is invented.",
+      "currentCardSha256": "c5f323ae2e018992f78e0adcd8728828c3a164bea23006534d2343fabfb0c2ef",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2016/LC099ALP000EV.pdf",
+          "sha256": "ec7771b35c2c806b9e0f2cc8a35626cd3a8e85a9c991afc8089f4319decc19e4",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ],
+      "existingSourceLimitationRetained": true
+    },
+    {
+      "cardId": "ru-2018-hl-l1-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "258b85033f64ff4998600a87ce13e2779d61fe384110f8992c2aa964b8aa66d6",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l1-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "0f2203b33612cf1e792bcc58877b2ca1ed2ef6226a7e00db0c3f8c3de47c6038",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l1-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "deea7999a1f81e21fa3ad3affa4056a3950bd516c1b33d714f982a8af28fffa5",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l1-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "849804b596c575a1eabf21bcc9d57107aaf58d80beeca8e7af9690633654f949",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l1-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "cbb533acd13e043bfa81a40b0c0173e3b34637ea7ae9b04b2505cd2c9d5c8954",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l1-5",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "0eb0fa694809382c36448eae30b24342920415388c1e3a3f4d93aae49fdd9316",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l2-1",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "8b6615ec02db50bf8e06ffac61316de7e194f77cfd194bb5a36878f6c8a7f3b5",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l2-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "41c9d5519516f7c29fafc0e13d3ea1d61dd88bf923aca2289e23ad64952802b8",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l2-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "29e3dc1f395a6d818900fd188a1f6f7567c863d1ab1a8b64ec373e147516544a",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l2-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "bce312dd4ad06db9148929aed4c927a865070d652950a77195162ef0d968a98c",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l2-4",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "96df2256761f80f3a38b67a20eb6a31414f7db85374fc34153e9fcf74962c840",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            16
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l3-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "e229ba626b7952315cc418a99158609557edcb36f78d94da606abb8d4c5fb2ba",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l3-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "6d8a1d49e347736515ecc0034cbe9ce2b1b99677322c89924b04f0d87dd3774b",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l3-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "cb5be2a96eaddb5bda54e5400000816a6c76458f90dd7ea444207f5f67de0a8f",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l3-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "c65dff3e66096d66b653e82c2b3b2d7af0cfabcf925c77f13431719561ecdb86",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l3-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "06d11eac8b2088f1229f7193dc2704037cb7ca02bb0447fb2304b26ac02f2f87",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l4-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "c93afb4c920d09f89cf5a45ecf4b36df15fc94620a24db2c3f8d13f3a5d65378",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l4-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "c5d82a52e9819e00b0a6ecd188c6bd971ba415555506a5b38cafa41e16893794",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l4-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "f22327e604646faf0215b61f14dd79af5df68309ed9bd4650a396da67994e29b",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2018-hl-l4-3",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source explicitly awards two per correct point and permits half-details from two segments together to earn one two-mark point. Current distinct-response criteria allow only 0 or 2, and the complete combination rule remains visible. No one-mark price for an arbitrary half-detail is invented.",
+      "currentCardSha256": "50743323bbd665038ced119a18b34e2f1e1c728f146941f61d83eb6eea2011b2",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC099ALP000EV.pdf",
+          "sha256": "3a850731dfc2acd40b0df080a8910776105b541dee97dadaa94c353331a5360a",
+          "pages": [
+            15,
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-1-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "42b6421f87c7b73b1e6e2f5592a801a2294951bb796bd0f8f112120a81f5ad62",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-1-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "c692ca86aa3987439a1561d406ba424d85deb5550ec306dafe6753b15683b9a2",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "c42a14c0371f6990759b72aefe42c879ec2327ab779db0255743afe387301599",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-2-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "3b50c84104f3d5d0a71864df4a65068cc4513b00334188aa54ebeb2e01b87275",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-2-iii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "64f514d83efb355d3c03110030d5f53d519bf29bc8fd516cb1a962883844b6d3",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-3-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "c3016f90128c46a48d45ccaaf34148bbd12e1ce7148a306f08d23c294a498b12",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-3-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "637c34f5fe31623b5129c0ea279f03a58f93bbd0e1f5b9d9915c0c82ce5016f1",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-4-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "ccb5c1c1b5e270a16286aee609476cd6d1077dde55040d8c52c160bf6846e555",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-c1-4-ii",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "Source pages 4–5 explicitly give two marks per detail and print each task quota. Every current answer option remains two marks under that quota. The flag explicitly denies an unprinted one-mark partial or semantic exclusion; retain the published whole-detail rule.",
+      "currentCardSha256": "9e0ddd153ff60c55c0ea9b4701bb7acb249855df7a8d299f645e04399aae55d0",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            4,
+            5
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2020-hl-l1-2",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The original page 17 explicitly prices one suitcase at one mark and a bag/purse at one mark. Both current rows remain one mark. This particular answer uses the printed 1+1 allocation, not the inferred general listening price approved for other asks.",
+      "currentCardSha256": "24fcb72ca9a6a9e47fcfffe12c6179838d6e72474f0fb8fc0adabdc2c71d02f7",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2020/LC099ALP000EV.pdf",
+          "sha256": "7ac8daeec37224d7082fe61f3e6a6bf5c6c99429580bc25bfa5efd2ff888d55f",
+          "pages": [
+            17
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    },
+    {
+      "cardId": "ru-2021-hl-la2-i",
+      "category": "T3",
+      "subject": "russian",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The source prints five dictionary forms at two marks each, lists the exact forms and gives conflicting general language allowance versus specific translated-phrase zero guidance. The existing card preserves both statements and the five exact priced forms; the flagged note refuses to invent translated alternatives or an automatic language penalty.",
+      "currentCardSha256": "bbc57c7abf725a9dc690bd5d7a0150075fc70c30b074067ab9a5e526f25953e4",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/markingschemes/2021/LC099ALP000EV.pdf",
+          "sha256": "7339c36919457d79424b100fb782372daf99d8c790dbe26ca5d69900779d3b41",
+          "pages": [
+            10
+          ],
+          "visuallyReadInThisFollowup": true
+        }
+      ]
+    }
+  ]
+}

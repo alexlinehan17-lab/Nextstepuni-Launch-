@@ -70,7 +70,8 @@ describe('independently scored language listening sessions', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
     const answer = screen.getByRole('button', { name: 'Fixture answer two · 2m' });
     expect(answer).toHaveAttribute('aria-pressed', 'false');
-    fireEvent.click(screen.getByRole('button', { name: 'Second response' }));
+    expect(screen.queryByRole('button', { name: 'Second response' })).toBeNull();
+    expect(answer).toBeEnabled();
     fireEvent.click(answer);
     fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));

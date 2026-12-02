@@ -1,0 +1,367 @@
+{
+  "reviewedAt": "2026-11-30",
+  "authority": "Original SEC question papers, contour map and marking schemes visually reviewed; Claude agreed Mark Bank frame retained.",
+  "cards": [
+    {
+      "cardId": "dcg-2010-ol-c1c",
+      "before": {
+        "id": "dcg-2010-ol-c1c",
+        "topicId": "design-and-communication-graphics-2-2",
+        "conceptId": "dcg-2-2",
+        "level": "ordinary",
+        "year": 2010,
+        "subjectId": "dcg",
+        "section": "C",
+        "questionRef": "2010 OL Section C Q1(c)",
+        "questionText": "C, D and E are outcrop points on the surface of a stratum of ore. Determine the strike and dip of the stratum.",
+        "stem": "The accompanying map, located on the back page of Section A, shows ground contours at five metre vertical intervals.",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2010-OL-paper-secC-q1-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(17)"
+        },
+        "totalMarks": 17,
+        "rows": [
+          {
+            "id": "dcg-2010-ol-c1c-r1",
+            "kind": "point",
+            "verbatim": "Join the points in plan",
+            "marks": 4
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r2",
+            "kind": "point",
+            "verbatim": "Draw the triangle in elevation",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r3",
+            "kind": "point",
+            "verbatim": "Horizontal line in elevation",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r4",
+            "kind": "point",
+            "verbatim": "Strike in plan",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r5",
+            "kind": "point",
+            "verbatim": "Viewing direction for dip",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r6",
+            "kind": "point",
+            "verbatim": "Determine dip (2 heights, edge view)",
+            "marks": 3
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "Contour Map",
+          "title": "The contour map for Question C-1, on the back page of the Section A booklet",
+          "pages": [
+            3
+          ],
+          "pageRotations": {
+            "3": 270
+          },
+          "sourceLabel": "Section A",
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level, Section A — © State Examinations Commission.",
+          "presentationNote": "The back page of the Section A booklet, exactly as it was printed for the examination."
+        },
+        "notes": "The scheme heads this 'Strike and dip' and prices it at 17. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly."
+      },
+      "after": {
+        "id": "dcg-2010-ol-c1c",
+        "topicId": "design-and-communication-graphics-2-2",
+        "conceptId": "dcg-2-2",
+        "level": "ordinary",
+        "year": 2010,
+        "subjectId": "dcg",
+        "section": "C",
+        "questionRef": "2010 OL Section C Q1(c)",
+        "questionText": "C, D and E are outcrop points on the surface of a stratum of ore. Determine the strike and dip of the stratum.",
+        "stem": "The accompanying map, located on the back page of Section A, shows ground contours at five metre vertical intervals.",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2010-OL-paper-secC-q1-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(17)"
+        },
+        "totalMarks": 17,
+        "rows": [
+          {
+            "id": "dcg-2010-ol-c1c-r1",
+            "kind": "point",
+            "verbatim": "Join the points in plan",
+            "marks": 4
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r2",
+            "kind": "point",
+            "verbatim": "Draw the triangle in elevation",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r3",
+            "kind": "point",
+            "verbatim": "Horizontal line in elevation",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r4",
+            "kind": "point",
+            "verbatim": "Strike in plan",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r5",
+            "kind": "point",
+            "verbatim": "Viewing direction for dip",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2010-ol-c1c-r6",
+            "kind": "point",
+            "verbatim": "Determine dip (2 heights, edge view)",
+            "marks": 3
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "Contour Map",
+          "title": "The contour map for Question C-1, on the back page of the Section A booklet",
+          "pages": [
+            3
+          ],
+          "pageRotations": {
+            "3": 270
+          },
+          "sourceLabel": "Section A",
+          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2010 Ordinary Level, Section A — © State Examinations Commission.",
+          "presentationNote": "The back page of the Section A booklet, exactly as it was printed for the examination."
+        },
+        "notes": "The scheme heads this 'Strike and dip' and prices it at 17. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "Official solution",
+            "title": "Question C-1 · completed drawing",
+            "pages": [
+              18
+            ],
+            "sourceFileid": "LC562GLP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The complete published Question C-1 drawing is shown for reference. Assess part (c) only, using the 17 marks on this card.",
+            "pageRotations": {
+              "18": 90
+            }
+          }
+        ],
+        "questionFigureIncludesPrompt": false
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2010/LC562GLP000EV.pdf",
+          "sha256": "4966359e2783aaf8a1ca225bb322d42037af7b1a87f5afe6e6025fc48e617f80",
+          "visuallyVerifiedPdfPages": [
+            5
+          ]
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2010/LC562GLP000EV.pdf",
+          "sha256": "35b8cef6c50e36799401574881b4d555d915233f40d012432ef492892dde43ce",
+          "visuallyVerifiedPdfPages": [
+            9,
+            18
+          ]
+        },
+        {
+          "kind": "contour-map",
+          "path": "paper-trail-corpus/exampapers/2010/LC562GLP014EV.pdf",
+          "sha256": "774abff5fa019f5a5f552b277d061a1250b314f542a1e1da9d69e90ecca05500",
+          "visuallyVerifiedPdfPages": [
+            3
+          ]
+        }
+      ],
+      "resolution": "Restore the official completed drawing behind reveal, using the original scheme PDF at its exact solution page. Keep all original geometry and construction lines; the other parts in this full drawing do not add marks. No question, figure, marking row, saved key or tariff changes."
+    },
+    {
+      "cardId": "dcg-2025-hl-b2d",
+      "before": {
+        "id": "dcg-2025-hl-b2d",
+        "topicId": "design-and-communication-graphics-0-11",
+        "conceptId": "dcg-0-11",
+        "level": "higher",
+        "year": 2025,
+        "subjectId": "dcg",
+        "section": "B",
+        "questionRef": "2025 HL Section B Q2(d)",
+        "questionText": "Determine the horizontal and vertical traces of the plane ABC.",
+        "stem": "The image on the right shows an indoor adventure centre in Abu Dhabi. The building includes a series of intersecting planar triangular surfaces. Fig. B-2 shows the plan and elevation of three intersecting planar surfaces. The horizontal and vertical coordinates for points A, B, C, D, and E are given. A: 160 --- 0 --- 95 B: 130 --- 20 --- 30 C: 200 --- 40 --- 50 D: 110 --- 70 --- 75 E: 190 --- 105 --- 10",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2025-HL-paper-secB-q2-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(10)"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "dcg-2025-hl-b2d-r1",
+            "kind": "point",
+            "verbatim": "Establish a second point on the horizontal trace",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r2",
+            "kind": "point",
+            "verbatim": "Draw the horizontal trace",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r3",
+            "kind": "point",
+            "verbatim": "Determine a second point on the vertical trace",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r4",
+            "kind": "point",
+            "verbatim": "Draw the vertical trace",
+            "marks": 2
+          }
+        ],
+        "notes": "The scheme heads this 'Determine horizontal and vertical traces of plane ABC' and prices it at 10. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly."
+      },
+      "after": {
+        "id": "dcg-2025-hl-b2d",
+        "topicId": "design-and-communication-graphics-0-11",
+        "conceptId": "dcg-0-11",
+        "level": "higher",
+        "year": 2025,
+        "subjectId": "dcg",
+        "section": "B",
+        "questionRef": "2025 HL Section B Q2(d)",
+        "questionText": "Determine the horizontal and vertical traces of the plane ABC.",
+        "stem": "The image on the right shows an indoor adventure centre in Abu Dhabi. The building includes a series of intersecting planar triangular surfaces. Fig. B-2 shows the plan and elevation of three intersecting planar surfaces. The horizontal and vertical coordinates for points A, B, C, D, and E are given. A: 160 --- 0 --- 95 B: 130 --- 20 --- 30 C: 200 --- 40 --- 50 D: 110 --- 70 --- 75 E: 190 --- 105 --- 10",
+        "figureKey": "",
+        "questionFigureKey": "dcg-2025-HL-paper-secB-q2-art",
+        "labelKey": [],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "(10)"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "dcg-2025-hl-b2d-r1",
+            "kind": "point",
+            "verbatim": "Establish a second point on the horizontal trace",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r2",
+            "kind": "point",
+            "verbatim": "Draw the horizontal trace",
+            "marks": 2
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r3",
+            "kind": "point",
+            "verbatim": "Determine a second point on the vertical trace",
+            "marks": 3
+          },
+          {
+            "id": "dcg-2025-hl-b2d-r4",
+            "kind": "point",
+            "verbatim": "Draw the vertical trace",
+            "marks": 2
+          }
+        ],
+        "notes": "The scheme heads this 'Determine horizontal and vertical traces of plane ABC' and prices it at 10. Construction lines must be shown on all solutions, and the scheme notes that other valid solutions are acceptable and are marked accordingly.",
+        "additionalSourceMaterials": [
+          {
+            "kind": "marking-scheme",
+            "documentKind": "scheme",
+            "label": "Official solution",
+            "title": "Question B-2 · completed drawing",
+            "pages": [
+              18
+            ],
+            "sourceFileid": "LC562ALP000EV",
+            "displayInline": true,
+            "attribution": "SEC Design and Communication Graphics 2025 Higher Level marking scheme — © State Examinations Commission.",
+            "presentationNote": "The complete published Question B-2 drawing is shown for reference. Assess part (d) only, using the 10 marks on this card."
+          }
+        ],
+        "questionFigureIncludesPrompt": false
+      },
+      "sources": [
+        {
+          "kind": "paper",
+          "path": "paper-trail-corpus/exampapers/2025/LC562ALP039EV.pdf",
+          "sha256": "2a82e6199ddba4a7c4f633c53c4ee2f20e96f725db63428c1566dcccc74e1fc3",
+          "visuallyVerifiedPdfPages": [
+            3
+          ]
+        },
+        {
+          "kind": "scheme",
+          "path": "paper-trail-corpus/markingschemes/2025/LC562ALP000EV.pdf",
+          "sha256": "10284f9e34cfd88f69ce74db64e7901b060c36d9f3da7e7c4138ac7253dec65a",
+          "visuallyVerifiedPdfPages": [
+            7,
+            18
+          ]
+        }
+      ],
+      "resolution": "Restore the official completed drawing behind reveal, using the original scheme PDF at its exact solution page. Keep all original geometry and construction lines; the other parts in this full drawing do not add marks. No question, figure, marking row, saved key or tariff changes."
+    }
+  ],
+  "sharedPresentation": {
+    "cards": 1284,
+    "rule": "Show each existing typed assessed task and stem beside the complete shared question image. Do not remove any original geometry, labels, table, prior part, condition or word.",
+    "field": "questionFigureIncludesPrompt",
+    "value": false,
+    "snapshotCommit": "506e0304daf83a79a7da9165bfbaf87fb53d6ed3",
+    "beforeAuthoredSha256": "f85e0a6d77a571665a6616a69361210a4a485a522b63475061f86f0e3e6056f0",
+    "preservation": "All 1284 records compared: every prior field is byte-for-byte identical as a JSON value, and card order is unchanged. The only additions are the shared prompt flag and two original-solution bindings."
+  },
+  "liveSourceChecks": [
+    {
+      "path": "papers/lc/design-and-communication-graphics/2010/scheme/LC562GLP000EV.pdf",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2010%2Fscheme%2FLC562GLP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": "1253811"
+    },
+    {
+      "path": "papers/lc/design-and-communication-graphics/2025/scheme/LC562ALP000EV.pdf",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2025%2Fscheme%2FLC562ALP000EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": "5121719"
+    },
+    {
+      "path": "papers/lc/design-and-communication-graphics/2010/paper/LC562GLP014EV.pdf",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fdesign-and-communication-graphics%2F2010%2Fpaper%2FLC562GLP014EV.pdf?alt=media",
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": "942413"
+    }
+  ]
+}

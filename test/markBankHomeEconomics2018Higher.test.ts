@@ -1,3 +1,4 @@
+import audit from '../scripts/markbank/audit-20261130/home-economics-original-issues.json';
 import { describe, expect, it } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/home-economics/higher';
 import { tariffReconciles } from '../types/markBank';
@@ -78,7 +79,10 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q1aiii').rows[0].contextNote).toContain('No separate importance/regulation quota');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
-    for (const text of ['Stone carpeting', 'Marble/travertine', 'Block Parquet', 'Tufted', 'linoleum']) expect(get('sc-q1bii').rows[0].contextNote).toContain(text);
+    const flooring = audit.cards.find(c => c.cardId === 'he-2018-hl-sc-q1bii')!;
+    const sourceText = flooring.crops.map(c => c.sourceText).join(' ').replace(/\s+/g, ' ');
+    for (const text of ['Stone carpeting', 'Marble/travertine', 'Block Parquet', 'Tufted', 'linoleum']) expect(sourceText).toContain(text);
+    expect(get('sc-q1bii').additionalSourceMaterials).toEqual(flooring.after.additionalSourceMaterials);
     expect(get('sc-q1ci').rows[0].contextNote).toContain('sustainability of EACH');
     expect(get('sc-q1ci').rows[0].contextNote).toContain('ANY THREE sources');
     expect(get('sc-q1ci').rows[0].contextNote).toContain('no required mix of energy-source types or internal mark split');

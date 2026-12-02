@@ -1,0 +1,3044 @@
+{
+  "cards": [
+    {
+      "cardId": "he-2010-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 8,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 5,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 10,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 5,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 10,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2010-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 9,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2011-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 1,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 1,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2012-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 5,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2013-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 11,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 5,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2014-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 1,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2015-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 5,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2016-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 1,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 6,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 1,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2017-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-hl-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 9,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q1",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q10",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 4,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q11",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q12",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q2",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q3",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 2,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q4",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q5",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q6",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q7",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q8",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    },
+    {
+      "cardId": "he-2018-ol-sa-q9",
+      "category": "T3",
+      "subject": "home-economics",
+      "disposition": "trigger_not_a_defect",
+      "finding": "The flag is the explicit statement that no separate answer marks have been inferred. All current answer rows are unpriced and the card uses the published six-mark whole-question tariff. Verified against the existing original-page review and task census, whose paper and scheme hashes still match. No scoring change; this resolves the T3 trigger only.",
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "publishedTotal": 6,
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "answerRows": 3,
+      "allAnswerRowsUnpriced": true
+    }
+  ],
+  "editions": [
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2010-hl-main-review.json",
+      "reviewSha256": "19ad66cc646db72caa380b7bc8d3774f08647205077495495eede4a2890fbdcf",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2010/LC098ALP000EV.pdf",
+          "sha256": "80a5625b3ef38cc0dbd0337e68dfe34dccba86bea005133aa0b7576ba3270df3"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2010/LC098ALP000EV.pdf",
+          "sha256": "c18db92c5e9645dd372a558edf73e71c524d3333d47cdca72bcf9b84c5e61bcb"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All twelve pages reviewed: cover/instructions1; SectionA2–5; B6–8; C9–11; blank12.",
+        "scheme": "All thirty-three pages reviewed: cover1,blank2,guidance3,A4–6,B7–12,C13–19,blank20,separate coursework21–32,backcover33."
+      },
+      "tariffDecision": "Whole-question six-mark tariffs only; all answer rows unpriced. No inferred partial ladder or per-item value."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2011-hl-main-review.json",
+      "reviewSha256": "52d6442f7d0d2f59827e7960ff261b08d8e9d79a9ccded96fb10cd90400e5189",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2011/LC098ALP000EV.pdf",
+          "sha256": "4acfe59d0dc12db9f1b745b2fd1f8d9dfeb9283e6aa2c44e41ccceb1071969c3"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2011/LC098ALP000EV.PDF",
+          "sha256": "9b34c478f6f8dd4e64ce212b8f537e490495754c8ecb21e1f0341b1cba89eb8d"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages visually inspected: cover/instructions 1; Section A 2–5; B 6–8; C 9–11; explicit blank 12.",
+        "scheme": "All 32 original pages visually inspected: cover 1, blank 2, guidance 3; A 4–6; B 7–13; C 14–19; separate Food Studies coursework 20–30; blank 31; backcover 32.",
+        "evidence": "tmp/pdfs/home-economics-review/2011-hl-main: paper-01..03.png and scheme-01..08.png, full source texts and hash inventory.",
+        "method": "Full independent page sweep before authoring or parser reconciliation; all 44 physical pages including covers/blanks/coursework were inspected."
+      },
+      "tariffDecision": "Every question retains the published six-mark whole-question total. Unpriced answer rows and visible total-only guidance; no per-answer value or partial ladder invented. A9/A10 companion asks remain complete because the source gives no separate tariffs."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-hl-main-review.json",
+      "reviewSha256": "7ddc1ed8bc0cd6ec461ce4b2d6a6274f534d54bb8d26ea41359ca7a725b17ef8",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2012/LC098ALP000EV.pdf",
+          "sha256": "545d922fd61d92a465f64d68bfd95dd898cc7506e6710f1c679eb2d322da4d20"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2012/LC098ALP000EV.pdf",
+          "sha256": "522426f0c1258dfe6db2c0a41674482e911e906af28b0af771e2598523402dc8"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 physical pages independently inspected: cover/instructions 1, Section A 2–5, Section B 6–8, Section C 9–11, explicit blank 12.",
+        "scheme": "All 36 physical pages independently inspected: cover 1, blank 2, guidance 3; A 4–6; B 7–13; C 14–19; blank 20; separate food studies coursework 21–33; blank 34–35; back cover 36.",
+        "evidence": "tmp/pdfs/home-economics-review/2012-hl-main: paper-01..03 and scheme-01..09 contacts, original extracted texts and hash inventory.",
+        "method": "Independent full original-page inspection completed before authoring and before relying on raw parser counts."
+      },
+      "tariffDecision": "Published whole-question six-mark totals only. Full unpriced source rows plus visible total-only explanation; no per-answer split or partial ladder invented. All companion asks and original table/diagram inputs retained."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2012-ol-main-review.json",
+      "reviewSha256": "5fbf9331f5646e8db54c84cd59b0bb99ae4f3e5a641288a23a28f2089503fc59",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2012/LC098GLP000EV.pdf",
+          "sha256": "c92998f0e2ff944108a0615022a899b910776248b2fe219317c6d08dadb5c4b1"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2012/LC098GLP000EV.pdf",
+          "sha256": "3f3fbde5c556d4d9d94935ffc2965da75ec01e1e59f59446dea64d5343529b50"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages independently inspected: cover/instructions 1, A 2–5, B 6–8, C 9–11, blank 12.",
+        "scheme": "All 32 original pages independently inspected: cover 1, blank 2, guidance 3, A 4–6, B 7–12, C 13–18, separate coursework 19–30, blank 31 and back cover 32.",
+        "evidence": "tmp/pdfs/home-economics-review/2012-ol-main: all paper-01..03 and scheme-01..08 contacts inspected, original texts and hash inventory saved.",
+        "method": "Full independent visual sweep and manual priced-task ledger completed before authoring or trusting parser/card counts."
+      },
+      "tariffDecision": "All twelve whole six-mark totals retained; full unpriced source answers and visible total-only explanation. Companion asks and table inputs retained, no invented granular tariffs."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-hl-main-review.json",
+      "reviewSha256": "205ad847be9da3571e8d95a2c2da37a713c9affcee213e45deb30aa20d57f6c4",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2013/LC098ALP000EV.pdf",
+          "sha256": "066d568cef0b12060037c81a0be9eab1bc9129cf9550f38a91166ba47509727d"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC098ALP000EV.pdf",
+          "sha256": "5ec2779ff9fd711f73e3db8216f6fad1405fc5c141929c8dcbedf6b3d97985d6"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 physical pages inspected: cover/instructions1, A2–5, B6–8, C9–11, blank12.",
+        "scheme": "All36 physical pages inspected: cover1, source-use notice2, guidance3, A4–7, B8–13, C14–21, blank22, separate coursework23–33, blanks34–35, backcover36.",
+        "evidence": "tmp/pdfs/home-economics-review/2013-hl-main: paper-01..03 and scheme-01..09 visually inspected, complete extracted text and hash inventory saved.",
+        "method": "Independent full original-page visual sweep and priced-task ledger before authoring or parser/card counts."
+      },
+      "tariffDecision": "Whole six-mark questions with complete unpriced source answer rows and visible total-only guidance. A11 choose2 of3 retained; paired flour/use, spread/example and expenditure/example prompts stay complete. No unprinted tariffs or inferred flour/use pairings."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2013-ol-main-review.json",
+      "reviewSha256": "2e00b4dbd82fc48df268a8e0c393c8d008bf86493853aee45a313168a1cc28c5",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2013/LC098GLP000EV.pdf",
+          "sha256": "4e08ed9a0032d4e91f1e46110e82960b8e8c50dd0b192d47b697224c0c9a0d7e"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2013/LC098GLP000EV.pdf",
+          "sha256": "d52c45073f9ac1867280624c21467101b3be27f3a674dc216f8211db9dc7c98c"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover/instructions1; A2–5; B6–8; C9–11; blank12.",
+        "scheme": "All 36 original pages inspected: cover1, source-use notice2, instructions3, A4–7, B8–13, C14–20, blanks21–22, separate coursework23–33, blanks34–35, backcover36.",
+        "evidence": "tmp/pdfs/home-economics-review/2013-ol-main: paper-01..03 and scheme-01..09 all visually inspected; original text and hashes retained.",
+        "method": "Independent full original-page sweep and manual priced-task census before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "All twelve original whole6 tariffs, complete companion prompts and full source guidance retained without inferred splits. Original A2 word-pool/answer spelling discrepancy visible; source safety-feature/use list associations preserved."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-hl-main-review.json",
+      "reviewSha256": "cdd40434ddaa0cc298ee6cee6e8ad4949f93db618ddeafe1a537b9810bcba091",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2014/LC098ALP000EV.pdf",
+          "sha256": "520a2a2ab00814b34453c21b7dd78323d855b08c778513672244b96dc17a3ef6"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC098ALP000EV.pdf",
+          "sha256": "93331547487b86d251bd7bd632f6f06ed248f7a3f0165408a15b864f268f0706"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover/instructions1; A2–5; B6–8; C9–11; blank12.",
+        "scheme": "All 40 original pages inspected: cover1, source-use notice2, instructions3, A4–7, B8–18, C19–27, blank28, separate coursework29–39, backcover40.",
+        "evidence": "tmp/pdfs/home-economics-review/2014-hl-main: paper-01..03 and scheme-01..10 all visually inspected; original texts and hashes retained.",
+        "method": "Full independent original-page visual sweep and manual priced-task ledger before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "All twelve printed whole-six tariffs and complete companion prompts retained with unpriced source rows and visible guidance. Three cheese pairs from all five source classes; all other original pools retained. Original crystallisation wording visible, no invented correction."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2014-ol-main-review.json",
+      "reviewSha256": "03bdfa22bf91ad0d4a1ab0a13d182900f83f31df18cf5fc85845b60fa6ec897f",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2014/LC098GLP000EV.pdf",
+          "sha256": "42e680a67b38aa3c7c13b7cc73c1feb32c0230e81cd9ac67fd51a37a394b2df6"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2014/LC098GLP000EV.pdf",
+          "sha256": "755b7743b1dc19b8dca4d37ef254c34e5ac3a3ba7b6c17a8c0f66165f4bba044"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 original pages inspected: cover/instructions1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All36 original pages inspected: cover1,source-use notice2,instructions3,A4–7,B8–14,C15–22,separate coursework23–33,blanks34–35,backcover36.",
+        "evidence": "tmp/pdfs/home-economics-review/2014-ol-main: paper-01..03 and scheme-01..09 all visually inspected; original texts/hashes retained.",
+        "method": "Independent full original-page sweep and manual priced-task ledger before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "Twelve printed whole-six questions retain all unpriced source answers, complete companion prompts and original pools. No invented per-answer marks or one-per-source-line quota. Vitamin/iron, cheese tick/effects, PAYE/use and fibre/reason companions intact; three meat blanks preserved."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-hl-main-review.json",
+      "reviewSha256": "f29d9eb660be501cb3493e0f74a7b5cc9784786505b245562087e4f24f95d001",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2015/LC098ALP000EV.pdf",
+          "sha256": "f983bc14638b99ad8c57e4c19dd44d2ff2037acf389b49d0c5cb0c25bcdd7047"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2015/LC098ALP000EV.pdf",
+          "sha256": "ed9467e251cfdf8084d1efc7dea7db47783b11c9a6f63fdcf7a87af0ae71bbdf"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 original pages inspected: cover1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All37 original pages inspected: cover1,source-use notice2,written cover/instructions3,A4–7,B8–15,C16–23,blank24,separate coursework25–35,blank36,backcover37.",
+        "evidence": "tmp/pdfs/home-economics-review/2015-hl-main: paper-01..03 and scheme-01..10 all visually inspected; original texts/hashes retained.",
+        "method": "Independent full original-page visual sweep and manual priced-task ledger before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "All twelve printed whole-six tariffs retain unpriced original responses and complete companion asks. All six sauce classes and three enzyme-control treatments remain available with choose-two guidance. Complete carbohydrate table associations retained, plus original source wording note for thermostat."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2015-ol-main-review.json",
+      "reviewSha256": "9d11be54464eb2e2cc751f9b6060bba4f3b94fe133b85957a77ce4e68215ec7a",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2015/LC098GLP000EV.pdf",
+          "sha256": "e0aa871c86189030c12b785043448cb825fc6d3b2c2378bce9b59a0817e9f0f0"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2015/LC098GLP000EV.pdf",
+          "sha256": "1f24cb97ca1b4b1a6d68455ac4286339ffbe442cca28f839b700a1cdcb5727f1"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 original pages inspected: cover1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All36 original pages inspected: cover1,source-use notice2,written cover/instructions3,A4–6,B7–12,C13–19,blank20,separate coursework21–31,blanks32–35,backcover36.",
+        "evidence": "tmp/pdfs/home-economics-review/2015-ol-main: paper-01..03 and scheme-01..09 all visually inspected; original texts/hashes retained.",
+        "method": "Independent full original-page visual sweep and manual priced-task ledger before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "All12 whole-six tariffs retain unpriced source answers. Complete VitaminC functions/sources, packaging qualities/materials, credit/advantage, loyalty/name and rights/SmallClaims companion asks; two fixed true-false grids and closed cheese matching retained. No invented per-answer price or one-per-source-line quota."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-hl-main-review.json",
+      "reviewSha256": "a24b6281fc88c258852b76e05be2f030b509d0c602dc3f70f15795979aa7e17a",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2016/LC098ALP000EV.pdf",
+          "sha256": "eed9c2b03c01e4036bd52faddd45555384a12610eb90efd4291300eab9faa51b"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2016/LC098ALP000EV.pdf",
+          "sha256": "3be6624649c45c3c1dbe76b68189c55f2a90a8c40cc42478a3d633ea3a63641b"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All 40 original pages inspected: cover1,source-use notice2,guidance/instructions3,A4–8,B9–17,C18–25,blank26,separate coursework27–37,blanks38–39,backcover40.",
+        "evidence": "tmp/pdfs/home-economics-review/2016-hl-main: paper-01..03 and scheme-01..10 all visually inspected; original texts/hashes retained.",
+        "method": "Independent full original-page visual sweep and manual priced-task ledger before authoring or parser/card-count inspection."
+      },
+      "tariffDecision": "All 12 whole-six tariffs retain unpriced full source guidance and every companion ask. Complete source pools, ANY TWO of THREE named food categories, both HACCP pairs and original source anomalies retained. Original folate sentence stays intact across answer lines."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2016-ol-main-review.json",
+      "reviewSha256": "d11ea29801db21b83149c73a300909729e82274bc2d346438aad921d1e6e0d14",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2016/LC098GLP000EV.pdf",
+          "sha256": "23c89d7a9e410e4df2ceff7ea713dda2160513c7619d0ce76bbf71ad534f59a3"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2016/LC098GLP000EV.pdf",
+          "sha256": "18c3106ebc93d5d23dbe807fd53c5337e31acebea0bf7e6ea3c385c391da55cc"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 original pages seen:cover1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All36 original pages seen:cover1,notice2,guidance3,A4–7,B8–14,C15–22,separate coursework23–33,blanks34–35,backcover36.",
+        "evidence": "tmp/pdfs/home-economics-review/2016-ol-main:paper-01..03 and scheme-01..09 all visually inspected.",
+        "method": "Full original-page independent visual review and manual priced ledger before any2016Ordinary parser/card inspection."
+      },
+      "tariffDecision": "All twelve whole-six tariffs retain unpriced full source rows, every companion ask, complete cloze/true-false/category/appliance tables and care symbols. No one-per-answer-line quotas or inferred per-row marks."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-hl-main-review.json",
+      "reviewSha256": "fe0849881159254987bf7f1a9c209bf4cb1a1e2c8ccf15b90a2496be1370ca37",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC098ALP000EV.pdf",
+          "sha256": "b6d772120643fe1d8dd51a7704a37b57d216cc1beebe2fb3b987bd6d3ffc702e"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC098ALP000EV.pdf",
+          "sha256": "ebdd081ae16bce2f3d4579652be79629d468be5ff0ab6444fc5893ee8459675c"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover1, A2–5, B6–8, C9–11, explicit blank12.",
+        "scheme": "All 40 original pages inspected: cover1, notice2, guidance3, A4–7, B8–17, C18–25, blank26, separate coursework27–36, blanks37–39, backcover40.",
+        "evidence": "tmp/pdfs/home-economics-review/2017-hl-main: paper-01..03 and scheme-01..10 all individually inspected.",
+        "method": "Independent full-page visual review and manual task/pricing ledger saved before any 2017 parser/author/card inspection."
+      },
+      "tariffDecision": "All 12 original whole-six tariffs retain unpriced source guidance and all companion asks; no invented per-answer steps. Five full bacteria profiles and two name-only alternatives, complete original fermentation equation, unrestricted example/payment pools and historical source wording retained."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2017-ol-main-review.json",
+      "reviewSha256": "d7c93621abab3fd66590db69e58eb807e6970067f88bcb00eb8d72f6a8b8b59b",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2017/LC098GLP000EV.pdf",
+          "sha256": "b6a03df9bccb63758498c363de21dbafb0b76dc8c00ed118ccb892ec851fd7ce"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2017/LC098GLP000EV.pdf",
+          "sha256": "d11f346fc0a130b450444da8070ace4e386a6351034729825e3de5eb525fa737"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover 1, A 2–5, B 6–8, C 9–11, explicit blank 12.",
+        "scheme": "All 32 original pages inspected: cover 1, notice 2, guidance 3, A 4–7, B 8–13, C 14–20, separate coursework 21–30, blank 31, back cover 32.",
+        "evidence": "tmp/pdfs/home-economics-review/2017-ol-main: paper-01..03 and scheme-01..08 all individually viewed.",
+        "method": "Independent original-page sweep and this manual task/pricing ledger completed before any 2017 Ordinary parser or authored-card inspection."
+      },
+      "tariffDecision": "All twelve whole-six tariffs preserve every companion ask, complete source pools and original tables/cloze/energy label, with unpriced source rows and no invented per-answer allocation."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-hl-main-review.json",
+      "reviewSha256": "5c54fd77b485770ca4265c4ec64a07499b87b377b222b43e7fe713105d8ef180",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2018/LC098ALP000EV.pdf",
+          "sha256": "ee04fa824be50891a0f3dc3ca302824c0376f365a42af6ddd0ce4965a6e665a0"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC098ALP000EV.pdf",
+          "sha256": "33abfca7e608003644b9f6a5bb68a52d4d828c429f8a826329c609b7b296e333"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All 12 original pages inspected: cover 1, A 2–5, B 6–8, C 9–11, explicit blank 12.",
+        "scheme": "All 40 original pages inspected: cover 1, notice 2, rubric/guidance 3, A 4–7, B 8–16, C 17–25, blank 26, separate coursework 27–36, blanks 37–39, back cover 40.",
+        "evidence": "tmp/pdfs/home-economics-review/2018-hl-main: paper-01..03 and scheme-01..10 all individually viewed.",
+        "method": "Independent original-page visual sweep and this manual task/pricing ledger saved before any 2018 parser/card/author inspection."
+      },
+      "tariffDecision": "Whole-six questions retain all companion asks, coherent pancreatic/intestine profiles, the original lactase-product wording, full textile/property choices plus finish, original symbol and temperature ranges, unrestricted answer-line pools and historical tax wording. No invented per-answer allocation."
+    },
+    {
+      "reviewPath": "scripts/markbank/authoring/home-economics/2018-ol-main-review.json",
+      "reviewSha256": "18e1d68083a79304feb59ee26cd01116c40eaa97205b9c7fe0822d43228e9b8a",
+      "sources": [
+        {
+          "path": "paper-trail-corpus/exampapers/2018/LC098GLP000EV.pdf",
+          "sha256": "8d04d3858090b7db4c13222c2e806d11b719b40783c428bc3490e010ab5902c9"
+        },
+        {
+          "path": "paper-trail-corpus/markingschemes/2018/LC098GLP000EV.pdf",
+          "sha256": "a4bd923c2c0e8b37427b4ff7a99a23347f5eefc9e829631a1b28d3e0371a79fd"
+        }
+      ],
+      "priorVisualSweep": {
+        "paper": "All12 pages viewed: cover1,A2–5,B6–8,C9–11,blank12.",
+        "scheme": "All32 pages viewed: cover1,notice2,rubric/guidance3,A4–7,B8–13,C14–20,separatecoursework21–30,blank31,backcover32.",
+        "evidence": "tmp/pdfs/home-economics-review/2018-ol-main: paper01..03 andscheme01..08 individually viewed.",
+        "method": "Original visual sweep/manual tariff ledger saved BEFORE any2018OL parser/card/author inspection."
+      },
+      "tariffDecision": "Whole-six original tasks preserve all companion asks, complete truth/false tick positions, cloze alternatives including Enzymes/yeast, full safe-food guidance, credit comparison AND both car-credit names, both textile symbols and unrestricted answer-line pools. No invented per-answer allocation."
+    }
+  ],
+  "reviewedAt": "2026-11-30",
+  "snapshotCommit": "9a669937",
+  "unchangedThroughCommit": "b3f36ddd",
+  "scope": "Only the T3 inferred-allocation trigger. Prior full source-review evidence is reconciled, not newly claimed as a complete visual review of all 192 answers.",
+  "newVisualSpotChecks": [
+    {
+      "source": "paper-trail-corpus/markingschemes/2010/LC098ALP000EV.pdf",
+      "page": 4,
+      "finding": "Section A explicitly assigns six marks per question; whole questions show no priced answer splits."
+    },
+    {
+      "source": "paper-trail-corpus/markingschemes/2018/LC098GLP000EV.pdf",
+      "page": 3,
+      "finding": "Section A explicitly assigns six marks per question."
+    }
+  ]
+}

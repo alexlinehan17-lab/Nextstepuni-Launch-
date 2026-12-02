@@ -1,0 +1,895 @@
+{
+  "main": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "auditParent": "10dc4c822aa4d2bf8d481616a9ebad9b498e12a8",
+  "status": "source integration and local checks; final approved-frame/current-head CI/live gates remain",
+  "runtime": {
+    "subjects": 55,
+    "decks": 95,
+    "cardsBeforeAndAfter": 81457,
+    "identitiesAndOrder": "exact",
+    "menusAndStudio": "zero missing, zero fallback",
+    "changedObjects": 1504,
+    "allOtherFullObjects": "exact",
+    "dispositions": "Individual IDs use changed-card-ids.json plus three separately source-confirmed retained Accounting tasks from implementation.json/additionalSourceConfirmedCases. 1281 other DCG records add only questionFigure.includesPrompt=false; each complete previous object is otherwise exact. These metadata tags are not 1281 newly source-reviewed tasks."
+  },
+  "subjects": [
+    {
+      "subject": "accounting",
+      "level": "higher",
+      "cards": 798,
+      "changed": 127
+    },
+    {
+      "subject": "accounting",
+      "level": "ordinary",
+      "cards": 644,
+      "changed": 23
+    },
+    {
+      "subject": "biology",
+      "level": "higher",
+      "cards": 3396,
+      "changed": 10
+    },
+    {
+      "subject": "biology",
+      "level": "ordinary",
+      "cards": 3205,
+      "changed": 8
+    },
+    {
+      "subject": "chemistry",
+      "level": "higher",
+      "cards": 2083,
+      "changed": 1
+    },
+    {
+      "subject": "chemistry",
+      "level": "ordinary",
+      "cards": 1572,
+      "changed": 0
+    },
+    {
+      "subject": "physics",
+      "level": "higher",
+      "cards": 2189,
+      "changed": 0
+    },
+    {
+      "subject": "physics",
+      "level": "ordinary",
+      "cards": 1870,
+      "changed": 1
+    },
+    {
+      "subject": "agricultural-science",
+      "level": "higher",
+      "cards": 1292,
+      "changed": 8
+    },
+    {
+      "subject": "agricultural-science",
+      "level": "ordinary",
+      "cards": 1257,
+      "changed": 0
+    },
+    {
+      "subject": "business",
+      "level": "higher",
+      "cards": 984,
+      "changed": 4
+    },
+    {
+      "subject": "business",
+      "level": "ordinary",
+      "cards": 1179,
+      "changed": 2
+    },
+    {
+      "subject": "home-economics",
+      "level": "higher",
+      "cards": 1026,
+      "changed": 1
+    },
+    {
+      "subject": "home-economics",
+      "level": "ordinary",
+      "cards": 927,
+      "changed": 3
+    },
+    {
+      "subject": "economics",
+      "level": "higher",
+      "cards": 1214,
+      "changed": 0
+    },
+    {
+      "subject": "economics",
+      "level": "ordinary",
+      "cards": 1083,
+      "changed": 3
+    },
+    {
+      "subject": "construction-studies",
+      "level": "higher",
+      "cards": 784,
+      "changed": 3
+    },
+    {
+      "subject": "construction-studies",
+      "level": "ordinary",
+      "cards": 526,
+      "changed": 0
+    },
+    {
+      "subject": "maths",
+      "level": "higher",
+      "cards": 1917,
+      "changed": 0
+    },
+    {
+      "subject": "maths",
+      "level": "ordinary",
+      "cards": 2134,
+      "changed": 0
+    },
+    {
+      "subject": "maths",
+      "level": "foundation",
+      "cards": 1137,
+      "changed": 0
+    },
+    {
+      "subject": "english",
+      "level": "higher",
+      "cards": 917,
+      "changed": 0
+    },
+    {
+      "subject": "english",
+      "level": "ordinary",
+      "cards": 2188,
+      "changed": 0
+    },
+    {
+      "subject": "irish",
+      "level": "higher",
+      "cards": 1750,
+      "changed": 0
+    },
+    {
+      "subject": "irish",
+      "level": "ordinary",
+      "cards": 1481,
+      "changed": 0
+    },
+    {
+      "subject": "irish",
+      "level": "foundation",
+      "cards": 1006,
+      "changed": 0
+    },
+    {
+      "subject": "art",
+      "level": "higher",
+      "cards": 990,
+      "changed": 0
+    },
+    {
+      "subject": "art",
+      "level": "ordinary",
+      "cards": 880,
+      "changed": 0
+    },
+    {
+      "subject": "geography",
+      "level": "higher",
+      "cards": 2495,
+      "changed": 2
+    },
+    {
+      "subject": "geography",
+      "level": "ordinary",
+      "cards": 2146,
+      "changed": 2
+    },
+    {
+      "subject": "politics-and-society",
+      "level": "higher",
+      "cards": 263,
+      "changed": 0
+    },
+    {
+      "subject": "politics-and-society",
+      "level": "ordinary",
+      "cards": 360,
+      "changed": 0
+    },
+    {
+      "subject": "computer-science",
+      "level": "higher",
+      "cards": 350,
+      "changed": 1
+    },
+    {
+      "subject": "computer-science",
+      "level": "ordinary",
+      "cards": 232,
+      "changed": 1
+    },
+    {
+      "subject": "engineering",
+      "level": "higher",
+      "cards": 1452,
+      "changed": 4
+    },
+    {
+      "subject": "engineering",
+      "level": "ordinary",
+      "cards": 817,
+      "changed": 2
+    },
+    {
+      "subject": "religious-education",
+      "level": "higher",
+      "cards": 377,
+      "changed": 0
+    },
+    {
+      "subject": "religious-education",
+      "level": "ordinary",
+      "cards": 409,
+      "changed": 0
+    },
+    {
+      "subject": "lcvp",
+      "level": "common",
+      "cards": 905,
+      "changed": 0
+    },
+    {
+      "subject": "technology",
+      "level": "higher",
+      "cards": 1239,
+      "changed": 0
+    },
+    {
+      "subject": "technology",
+      "level": "ordinary",
+      "cards": 1101,
+      "changed": 0
+    },
+    {
+      "subject": "physical-education",
+      "level": "higher",
+      "cards": 496,
+      "changed": 0
+    },
+    {
+      "subject": "physical-education",
+      "level": "ordinary",
+      "cards": 390,
+      "changed": 0
+    },
+    {
+      "subject": "history",
+      "level": "higher",
+      "cards": 1855,
+      "changed": 2
+    },
+    {
+      "subject": "history",
+      "level": "ordinary",
+      "cards": 3088,
+      "changed": 2
+    },
+    {
+      "subject": "french",
+      "level": "higher",
+      "cards": 942,
+      "changed": 2
+    },
+    {
+      "subject": "french",
+      "level": "ordinary",
+      "cards": 1344,
+      "changed": 6
+    },
+    {
+      "subject": "german",
+      "level": "higher",
+      "cards": 839,
+      "changed": 0
+    },
+    {
+      "subject": "german",
+      "level": "ordinary",
+      "cards": 937,
+      "changed": 0
+    },
+    {
+      "subject": "applied-maths",
+      "level": "higher",
+      "cards": 811,
+      "changed": 0
+    },
+    {
+      "subject": "applied-maths",
+      "level": "ordinary",
+      "cards": 770,
+      "changed": 0
+    },
+    {
+      "subject": "spanish",
+      "level": "higher",
+      "cards": 1342,
+      "changed": 0
+    },
+    {
+      "subject": "spanish",
+      "level": "ordinary",
+      "cards": 926,
+      "changed": 0
+    },
+    {
+      "subject": "italian",
+      "level": "higher",
+      "cards": 1145,
+      "changed": 0
+    },
+    {
+      "subject": "italian",
+      "level": "ordinary",
+      "cards": 1036,
+      "changed": 0
+    },
+    {
+      "subject": "russian",
+      "level": "higher",
+      "cards": 714,
+      "changed": 0
+    },
+    {
+      "subject": "russian",
+      "level": "ordinary",
+      "cards": 781,
+      "changed": 0
+    },
+    {
+      "subject": "japanese",
+      "level": "higher",
+      "cards": 1053,
+      "changed": 0
+    },
+    {
+      "subject": "japanese",
+      "level": "ordinary",
+      "cards": 888,
+      "changed": 0
+    },
+    {
+      "subject": "polish",
+      "level": "higher",
+      "cards": 468,
+      "changed": 0
+    },
+    {
+      "subject": "polish",
+      "level": "ordinary",
+      "cards": 337,
+      "changed": 0
+    },
+    {
+      "subject": "portuguese",
+      "level": "higher",
+      "cards": 450,
+      "changed": 0
+    },
+    {
+      "subject": "portuguese",
+      "level": "ordinary",
+      "cards": 294,
+      "changed": 0
+    },
+    {
+      "subject": "romanian",
+      "level": "higher",
+      "cards": 187,
+      "changed": 0
+    },
+    {
+      "subject": "dutch",
+      "level": "higher",
+      "cards": 219,
+      "changed": 0
+    },
+    {
+      "subject": "lithuanian",
+      "level": "higher",
+      "cards": 440,
+      "changed": 1
+    },
+    {
+      "subject": "lithuanian",
+      "level": "ordinary",
+      "cards": 335,
+      "changed": 0
+    },
+    {
+      "subject": "latvian",
+      "level": "higher",
+      "cards": 167,
+      "changed": 0
+    },
+    {
+      "subject": "czech",
+      "level": "higher",
+      "cards": 155,
+      "changed": 0
+    },
+    {
+      "subject": "classical-studies",
+      "level": "higher",
+      "cards": 240,
+      "changed": 0
+    },
+    {
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "cards": 276,
+      "changed": 0
+    },
+    {
+      "subject": "latin",
+      "level": "higher",
+      "cards": 149,
+      "changed": 0
+    },
+    {
+      "subject": "latin",
+      "level": "ordinary",
+      "cards": 82,
+      "changed": 0
+    },
+    {
+      "subject": "arabic",
+      "level": "higher",
+      "cards": 186,
+      "changed": 0
+    },
+    {
+      "subject": "arabic",
+      "level": "ordinary",
+      "cards": 186,
+      "changed": 0
+    },
+    {
+      "subject": "ancient-greek",
+      "level": "higher",
+      "cards": 369,
+      "changed": 1
+    },
+    {
+      "subject": "ancient-greek",
+      "level": "ordinary",
+      "cards": 35,
+      "changed": 0
+    },
+    {
+      "subject": "modern-greek",
+      "level": "higher",
+      "cards": 142,
+      "changed": 0
+    },
+    {
+      "subject": "hungarian",
+      "level": "higher",
+      "cards": 219,
+      "changed": 0
+    },
+    {
+      "subject": "bulgarian",
+      "level": "higher",
+      "cards": 219,
+      "changed": 0
+    },
+    {
+      "subject": "slovakian",
+      "level": "higher",
+      "cards": 206,
+      "changed": 0
+    },
+    {
+      "subject": "swedish",
+      "level": "higher",
+      "cards": 191,
+      "changed": 0
+    },
+    {
+      "subject": "maltese",
+      "level": "higher",
+      "cards": 77,
+      "changed": 0
+    },
+    {
+      "subject": "estonian",
+      "level": "higher",
+      "cards": 172,
+      "changed": 0
+    },
+    {
+      "subject": "finnish",
+      "level": "higher",
+      "cards": 168,
+      "changed": 0
+    },
+    {
+      "subject": "croatian",
+      "level": "higher",
+      "cards": 151,
+      "changed": 0
+    },
+    {
+      "subject": "danish",
+      "level": "higher",
+      "cards": 126,
+      "changed": 0
+    },
+    {
+      "subject": "slovenian",
+      "level": "higher",
+      "cards": 60,
+      "changed": 0
+    },
+    {
+      "subject": "mandarin-chinese",
+      "level": "higher",
+      "cards": 114,
+      "changed": 0
+    },
+    {
+      "subject": "mandarin-chinese",
+      "level": "ordinary",
+      "cards": 87,
+      "changed": 0
+    },
+    {
+      "subject": "ukrainian",
+      "level": "higher",
+      "cards": 26,
+      "changed": 0
+    },
+    {
+      "subject": "dcg",
+      "level": "higher",
+      "cards": 767,
+      "changed": 767
+    },
+    {
+      "subject": "dcg",
+      "level": "ordinary",
+      "cards": 517,
+      "changed": 517
+    },
+    {
+      "subject": "music",
+      "level": "higher",
+      "cards": 904,
+      "changed": 0
+    },
+    {
+      "subject": "music",
+      "level": "ordinary",
+      "cards": 804,
+      "changed": 0
+    }
+  ],
+  "snapshots": [
+    {
+      "path": "/tmp/serving-source-construction-final-20261202.json",
+      "sha256": "1476f4c8f04e3224ccb38041d0cb769ff5bfbef7a73b7597bf1a15fd0c03a2a1"
+    },
+    {
+      "path": "/tmp/markbank-audit-merged-canonical.json",
+      "sha256": "1e0e56f5546a1e66ea079197062221b577e07dfd1b530fbaa4d1b98451d198c1"
+    },
+    {
+      "path": "/tmp/markbank-audit-merged-canonical-comparison.json",
+      "sha256": "6f9b0a09e2c723860da3afa736e346794b99483f45032683c475cb9526f28832"
+    },
+    {
+      "path": "/tmp/markbank-audit-main-union.json",
+      "sha256": "37809f3c7b91f1e302cfecf6b6fbfa77a199a0d7c94f512cc7a3fc0b0b08339e"
+    }
+  ],
+  "regeneration": {
+    "main": "316f27b4494450eff91061dd5670eaa7091fcecb",
+    "subjects": [
+      {
+        "subject": "agricultural-science",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/agricultural-science.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-agricultural-science.log",
+        "logSha256": "2b1e31b347fcce3bce69a40b283700f6d3262eb61a178eab9c81ad441c492a1b"
+      },
+      {
+        "subject": "ancient-greek",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/ancient-greek.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-ancient-greek.log",
+        "logSha256": "58be851ff28d0806272237b5a2e302424a9f5d022969363f7179d54b15d84ec4"
+      },
+      {
+        "subject": "biology",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/biology.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-biology.log",
+        "logSha256": "448f8f9e7c9a67dcda1998eb0a96eab2a7c4a4d661b5350bf98de1b2bf6dd876"
+      },
+      {
+        "subject": "chemistry",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/chemistry.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-chemistry.log",
+        "logSha256": "4eec6213a1b1ea648297590f771644b69593376de0a72d39ace673547db2484d"
+      },
+      {
+        "subject": "computer-science",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/computer-science.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-computer-science.log",
+        "logSha256": "74eb68e09434b262be1e55cdab2070408fde1cd7498ffc5d467e94a83b5e566a"
+      },
+      {
+        "subject": "construction-studies",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/construction-studies.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-construction-studies.log",
+        "logSha256": "21ea1a0669fade89327091a76d79b73cc6a1ae1546b47f9836e2bf0b5718d198"
+      },
+      {
+        "subject": "dcg",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/dcg.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-dcg.log",
+        "logSha256": "c00afbdd7313b7ab0fdd4e7ea6b71104ff37c8b89a67b6bddb6a984b70ffd0e5"
+      },
+      {
+        "subject": "economics",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/economics.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-economics.log",
+        "logSha256": "6809544ac45e16386acf3c89f7ec01fa69f950c27cb4787d95cf6116304ef3f5"
+      },
+      {
+        "subject": "engineering",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/engineering.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-engineering.log",
+        "logSha256": "a824c839895a2502fd1ee1e0cf212f384d3ae2759ce2de3663dfd9f1d2109ae5"
+      },
+      {
+        "subject": "french",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/french.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-french.log",
+        "logSha256": "76988dbf1be2db7e148a54196fcab3241b417d000eace77e1676274a3e815883"
+      },
+      {
+        "subject": "history",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/history.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-history.log",
+        "logSha256": "c8263267e54856aed2418f9234ae16ccc844ed2a7471db25ac2c58806ac33e44"
+      },
+      {
+        "subject": "home-economics",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/home-economics.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-home-economics.log",
+        "logSha256": "27e481aa368e7d661c2eefe00c4d62525d49a5336b2bf4ddcbd505865105a014"
+      },
+      {
+        "subject": "lithuanian",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/lithuanian.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-lithuanian.log",
+        "logSha256": "20dd1196ed4d1890c3da6930336b0682573d0e76e3a4dc25dbd29e97e49ca6df"
+      },
+      {
+        "subject": "physics",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/physics.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-physics.log",
+        "logSha256": "e74d554660fa9f1c29698b0a76360d92de4d7a6faee9b4f16d050ad275e2a2fd"
+      },
+      {
+        "subject": "geography",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/geography.json"
+        ],
+        "exitCode": 1,
+        "log": "/tmp/markbank-audit-merged-geography.log",
+        "logSha256": "fbfb96c8908075fa8c7e1c605030fc2fb5cba86f61896534a5386623b2f22a36"
+      },
+      {
+        "subject": "geography",
+        "command": [
+          "python3",
+          "scripts/markbank/authoring/geography_cards.py"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-geography.log",
+        "logSha256": "8d3c9fa58391a3ba02ccb0691c04ae076bd91db37a91651bab13bcbaba3e481d"
+      },
+      {
+        "subject": "business",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/business.json",
+          "--allow-incomplete-business-review"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-business.log",
+        "logSha256": "c54dcd56f9f385b874fe3ad2ad84c087786e7fb152bfaf9f8d0d8150d30481c5"
+      },
+      {
+        "subject": "maths",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/maths.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-maths.log",
+        "logSha256": "a7c8e855661defda21aa60c99c37a7f3deb1b2ed916eab591be96c2b2a34cc58"
+      },
+      {
+        "subject": "applied-maths",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/applied-maths.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-applied-maths.log",
+        "logSha256": "97625c6e8866fa03bd72b79cf8bedb62932c2ae7c0fd7f47f94861a5aa5eb869"
+      },
+      {
+        "subject": "arabic",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/arabic.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-arabic.log",
+        "logSha256": "892793874cfd1b5bee277e1c05cb3bb1d4306d184f5892f1341fd00996606741"
+      },
+      {
+        "subject": "lcvp",
+        "command": [
+          "node",
+          "scripts/markbank/build-deck.mjs",
+          "scripts/markbank/authored/lcvp.json"
+        ],
+        "exitCode": 0,
+        "log": "/tmp/markbank-audit-merged-lcvp.log",
+        "logSha256": "4c1fbd155857b48d5f6a1a78e11d47e9e6019902e67ca3ec3aeff52a9cab50e2"
+      }
+    ]
+  },
+  "reproductionCorrections": [
+    "Geography uses geography_cards.py, not a nonexistent authored/geography.json.",
+    "Applied reviewed source uses build-applied-reviewed.mjs and am_steps.py. The unsuitable raw build was restored in full from main before that guarded pipeline; every1581card/source proof passes.135missing read-only PDF aliases mounted from existing pinned corpus.",
+    "Merged duplicate sourceBindingRegions import removed; all guarded generators retain validation."
+  ],
+  "constructionHashAmendment": [
+    {
+      "cardId": "cons-2020-hl-q3-complete",
+      "before": "a94557bb682d2098250b7e64769919508c5e0cacedab6245a72f751b230df644",
+      "after": "326e31ceda995d2ea116d937c44b449ad22f6b4ba8babdc658379d4b4eb7b640",
+      "fields": [
+        "sourceMaterial",
+        "questionFigureIncludesPrompt"
+      ]
+    }
+  ],
+  "contentFingerprintAmendments": [
+    {
+      "subject": "agricultural-science",
+      "before": "181e51a7fef18f6b",
+      "after": "137e40f64356fe88",
+      "countsReferencesCoverageDenominators": "unchanged; all81457 live identities/order and all95routes independently replayed after canonical regeneration"
+    },
+    {
+      "subject": "business",
+      "before": "629925a09bb90e1b",
+      "after": "304135fd0e851aa5",
+      "countsReferencesCoverageDenominators": "unchanged; all81457 live identities/order and all95routes independently replayed after canonical regeneration"
+    },
+    {
+      "subject": "construction-studies",
+      "before": "ad66a9ffcbc3343e",
+      "after": "e1b637d897ff156f",
+      "countsReferencesCoverageDenominators": "unchanged; all81457 live identities/order and all95routes independently replayed after canonical regeneration"
+    }
+  ],
+  "checks": {
+    "broad": "491 tests across17files PASS, including required fullDeck/curriculum/preservation",
+    "followup": "39 tests across4files PASS; configured test types and scoped lint PASS",
+    "coverage": "209 tests across3files PASS; build-deck syntax PASS. Initial16 Applied fixture errors were missing sparse public/paper-answers files; expanded tracked checkout and replayed all3files."
+  },
+  "sharedFindings": {
+    "numericInstructions": "Numeric-only and mixed controls now receive accurate directions; explicit full marks label for numeric-only tasks. Existing scoring unchanged.",
+    "sourceText": "Text extraction now uses the same authored regions and rejects PDF runs crossing the crop edge; required separated context retained. Regression reproduces same-page and beside-task leakage.",
+    "gridTotal": "Untouched total is a dash; explicit zero and positive awards remain numeric. Gate/lower-scale validity matches selected controls."
+  },
+  "browser": {
+    "previousRun": 46836694725,
+    "previousResult": "80cases PASS; independent inspection found whole-page optional text and untouched aggregate display faults. No blanket acceptance.",
+    "newHead": "9ca53c726438331c4fffe6fce8c2b3bfaf16e266",
+    "newRun": 46840398175,
+    "newScope": "88cases including all seven actual Biology cell transcripts and numeric/mixed marking fixtures",
+    "status": "Run46840398175 failed only fixture types: old isolated atlasModel helper accepted one argument. Source main helper is correct and local types pass; QA helper aligned to main for replay. No new browser acceptance."
+  }
+}

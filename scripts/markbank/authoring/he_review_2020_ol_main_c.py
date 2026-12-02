@@ -63,7 +63,8 @@ def build():
  add(3,'c','i','3-11',18,[criterion(f'heading-{i}',head,2,[0,2,3],select(model,'(graded 3:2:0)')) for i,(head,model) in enumerate(zip(heads,models),1)],'TWO points3 for EACH of three required changes; original continuation retained')
  judged(3,'c','ii','3-9',3,[0,2,4],'points','Historical 2020 source wording: '+select(select(s[21],'(ii)'),'(graded 4:2:0)'))
  assert len(cards)==22 and sum(c['totalMarks'] for c in cards)==275
- return cards
+ from he_audit_20261130 import apply
+ return apply(cards, ['he-2020-ol-sc-q1aiii'])
 if __name__=='__main__':
  cards=build()
  if '--write' in sys.argv:write_section('C',cards,dict(tasks=22,marks=275,selectionDecisions='Full floorplan/photo source inputs, all professional/ventilation/finish/fabric/colour/support/childcare alternatives with visible name-only gaps, required headings and flexible categories, precise original partial ladders, and cross-page continuations.'))
