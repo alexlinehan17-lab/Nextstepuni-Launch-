@@ -8,12 +8,20 @@ assert.ok(batch?.head && batch.cases.length && batch.ready, 'Only final generate
 execFileSync('git', ['fetch', '--no-tags', '--depth=1', 'origin', batch.head], { stdio: 'inherit' });
 const paths = [...new Set(batch.cases.map(item => item.subjectId))].flatMap(subject => [`components/MarkBank/cards/${subject}/`, `public/exam-figures/${subject}/`]);
 if (process.env.READER_BATCH === 'maths') paths.push('components/MarkBank/MathematicsScalePanel.tsx', 'types/markBank.ts');
-if (process.env.READER_BATCH === 'applied') paths.push('components/MarkBank/AppliedMathematicsRubricPanel.tsx');
 const files = execFileSync('git', ['ls-tree', '-r', '--name-only', batch.head, '--', ...paths], { encoding: 'utf8' }).trim().split('\n');
 assert.ok(files.length);
 for (const path of files) {
   const data = execFileSync('git', ['show', `${batch.head}:${path}`], { maxBuffer: 64 * 1024 * 1024 });
   mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, data);
+}
+if (process.env.READER_BATCH === 'applied') {
+  const path = 'components/MarkBank/AppliedMathematicsRubricPanel.tsx';
+  const source = execFileSync('git', ['show', `${batch.head}:${path}`], { encoding: 'utf8' });
+  const frame = readFileSync(path, 'utf8')
+    .replace("import { MarkTick } from './ClaimRows';\n", '')
+    .replace(' className="mb-mark-btn"', '')
+    .replace('{hasCredit && credit === mark && <MarkTick />}', '');
+  assert.equal(frame, source, 'Approved Applied frame must differ only in its existing button class/tick');
 }
 if (batch.sharedStatePatch) {
   const path = 'components/MarkBank/SessionScreen.tsx';
