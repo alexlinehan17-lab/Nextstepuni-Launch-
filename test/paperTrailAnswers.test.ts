@@ -162,7 +162,7 @@ describe('Paper Trail answer sidecars — shape', () => {
             expect(task.parentN === undefined && task.practiceTask === undefined && !/^\d+$/.test(task.n), `${id} own key`).toBe(true);
             expect(task.paperRegion?.length, `${id} explicit paper region`).toBeGreaterThan(0);
             expect(Number.isInteger(task.printOrder) && task.printOrder! > 0, `${id} printOrder`).toBe(true);
-            expect(paperRegionFor(map.q, task.n), `${id} usable paper region`).toEqual(task.paperRegion);
+            expect(paperRegionFor(map.q, task.n, map.maxCropPages), `${id} usable paper region`).toEqual(task.paperRegion);
             continue;
           }
           if (task.parentN) {
@@ -173,7 +173,7 @@ describe('Paper Trail answer sidecars — shape', () => {
             expect(subTasksOnly ? /^\d+$/.test(task.parentN) : parents.has(task.parentN), `${id} parent retained`).toBe(true);
             expect(typeof task.label === 'string' && task.label.trim().length > 0, `${id} label`).toBe(true);
             expect(task.paperRegion?.length, `${id} explicit paper region`).toBeGreaterThan(0);
-            expect(paperRegionFor(map.q, task.n), `${id} usable paper region`).toEqual(task.paperRegion);
+            expect(paperRegionFor(map.q, task.n, map.maxCropPages), `${id} usable paper region`).toEqual(task.paperRegion);
             continue;
           }
           // Rooted in a retained printed question, optionally through its
@@ -185,13 +185,13 @@ describe('Paper Trail answer sidecars — shape', () => {
           expect(task.paperRegion?.length, `${id} explicit paper region`).toBeGreaterThan(0);
           expect(task.paperRegion![0].p, `${id} anchor page is the region's first page`).toBe(task.pP);
           // The reader accepts the audited region as-is (validity + page span).
-          expect(paperRegionFor(map.q, task.n), `${id} usable paper region`).toEqual(task.paperRegion);
+          expect(paperRegionFor(map.q, task.n, map.maxCropPages), `${id} usable paper region`).toEqual(task.paperRegion);
         }
         // A task's page reference must never shorten or extend a printed
         // question's crop: derived regions match the tasks-free map exactly.
         for (const question of printed) {
-          expect(paperRegionFor(map.q, question.n), `${file} Q${question.n} crop unaffected by tasks`)
-            .toEqual(paperRegionFor(printed, question.n));
+          expect(paperRegionFor(map.q, question.n, map.maxCropPages), `${file} Q${question.n} crop unaffected by tasks`)
+            .toEqual(paperRegionFor(printed, question.n, map.maxCropPages));
         }
       }
     });

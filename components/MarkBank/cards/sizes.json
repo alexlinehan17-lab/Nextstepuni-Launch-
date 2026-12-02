@@ -1,6 +1,6 @@
 {
  "biology": {
-  "higher": 3392,
+  "higher": 3396,
   "ordinary": 3205
  },
  "chemistry": {
@@ -105,7 +105,7 @@
   "ordinary": 888
  },
  "classical-studies": {
-  "higher": 275,
+  "higher": 281,
   "ordinary": 350
  },
  "latin": {

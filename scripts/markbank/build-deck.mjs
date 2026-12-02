@@ -2526,6 +2526,10 @@ ${SUBJECT_ID === 'french' ? `  ...writingCardsForLevel(${q(level)}),\n  ...readi
  * always rewritten, so a subject that loses every card at a level still ends
  * up with an honestly empty module rather than a stale one. */
 const sizes = {};
+// loadCards retains these original Biology cards unless a generated question
+// supersedes them. Count the same retained identities in the eager menu total.
+const biologyLegacy = SUBJECT_ID === 'biology'
+  ? JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/biology-legacy-identities.json'), 'utf8')) : [];
 const rubricIds = new Set([...businessRubrics, ...reRubricCards].map(card => card.id));
 for (const level of LEVELS) {
   const levelCards = out.filter(c => c.level === level && !rubricIds.has(c.id)).map(c => c.code);
@@ -2544,6 +2548,14 @@ for (const level of LEVELS) {
       .flatMap(name => JSON.parse(readFileSync(resolve(OUT_DIR, name), 'utf8'))).filter(card => card.level === level).length
     : 0;
   sizes[level] = reviewedOverlaySubject ? new Set([...originalIds.filter(id => !Object.hasOwn(reviewedAliases, id)), ...reviewedIds]).size : levelCards.length + additionsCount + levelRubrics;
+  if (biologyLegacy.length) {
+    const generatedRefs = new Set(levelCards.map(code => {
+      const literal = code.match(/questionRef: ("(?:[^"\\]|\\.)*")/);
+      if (!literal) throw new Error('Generated Biology card has no question reference');
+      return JSON.parse(literal[1]);
+    }));
+    sizes[level] += biologyLegacy.filter(card => card.level === level && !generatedRefs.has(card.questionRef)).length;
+  }
   process.stderr.write(`  ${level}: ${sizes[level]} cards -> components/MarkBank/cards/${SUBJECT_ID}/${level}.ts\n`);
 }
 

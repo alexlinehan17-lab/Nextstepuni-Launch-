@@ -160,5 +160,17 @@
     "alt": "The original q7c-v task and its three unselected answer boxes.",
     "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
     "md5": "927ba3174d72148919a4cbf93e004aa3"
+  },
+  "classical-studies-2010-hl-photograph-c": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-c.png",
+    "md5": "f7a6eb17747f0fd9e735453b926c267c",
+    "alt": "Photograph C. The complete sculpture shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2010-hl-photograph-d": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-d.png",
+    "md5": "b4d690786233b79d13a3eebb4dce6aa0",
+    "alt": "Photograph D. The complete temple plan and scale shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level, Paper X — © State Examinations Commission."
   }
 }

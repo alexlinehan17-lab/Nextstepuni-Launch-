@@ -1,5 +1,5 @@
 {
-  "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "base": "abe06059694393ae19964dbbf0252c6eb49e4782",
   "sourceHeads": {
     "physics": "04ea757e5abd9d5c678e4d96ada583e54f64b92d",
     "ancient-greek": "1ab67c17d6c31b61c620aaf300c7fe279b29bbec",
@@ -123,15 +123,47 @@
       "contentHash": "9b8825f3e296a233"
     }
   },
-  "chemistryFingerprintBefore": "4568d7443ae4904f",
+  "chemistryFingerprintBefore": "9b8825f3e296a233",
   "scope": "Seven repaired existing tasks and one additive metre task; no other existing full card object changed. The original Greek10mark task retains its exact wording and total as6+4.",
   "checks": {
     "tests": 633,
     "suites": 12,
-    "configuredTypes": "PASS after restoring7exactHEADfixtures omitted by sparse cherry-pick; initial failure retained",
+    "configuredTypes": "PASS after restoring seven exact merged-index fixtures omitted by sparse merge; initial failure retained",
     "scopedESLint": "PASS",
     "originalSourceReplay": "Physics100cards/3invalidroutes/3owncrops; allGreekownregions; all4Chemistryoverlays/regions and original fraction reproduced",
     "approvedDesign": "Physics/Greek prior accepted exact-source receipts retained; Chemistry three priced repairs prior accepted; reference guidance fresh8cases/all18sheets accepted",
-    "release": "Current main integration/final CI/production pending; Serving490 goesnext"
+    "release": "Mainabe060 integrated;633tests/12suites/types/lint/source/canonical PASS; final-head CI/merge/live pending"
+  },
+  "mainIntegration": {
+    "at": "2026-12-02T16:51:58.340385+00:00",
+    "main": "abe06059694393ae19964dbbf0252c6eb49e4782",
+    "previousHead": "9fbd66037a5adda3e45e73024f07beb7d16c91a2",
+    "exactIncomingNonSharedFiles": 117,
+    "exactPreviousReleaseNonSharedFiles": 55,
+    "sharedFiles": 6,
+    "generatedSemanticUnion": [
+      "components/MarkBank/cards/sizes.json",
+      "components/landing/subjectShowcase.json",
+      "scripts/markbank/coverage-baseline.json",
+      "test/fixtures/atlasModelKnownMisses.json"
+    ],
+    "codeReview": "Builder adds only current-main Biology legacy counting to the existing release; preservation test adds only six current-main Classical cards. All eight target card objects remain exact approvedQA d324.",
+    "scopeExcluded": [
+      "DCG9985 source repairs",
+      "Unlisted-answer contract3091",
+      "Design432",
+      "allQAbranches"
+    ],
+    "initialPreparationFailures": [
+      "Two merge preparation attempts stopped on local symlinks before merge. Alias links were removed, targets retained, clean no-commit merge succeeded, aliases restored.",
+      "The8GiB free-space guard stopped before generation while available disk was temporarily5.1GiB; next inspection showed10.4GiB and guarded rerun passed. No files deleted.",
+      "Sparse merge omitted seven exact tracked fixtures; typecheck failed, exact merged-index fixtures restored and configured types/lint passed."
+    ],
+    "logHashes": {
+      "/tmp/markbank-combined-tests.log": "ba0cfcbb5fcfcef95edfc2914e059327e20a26f3789dec90a16dd8574c55c39d",
+      "/tmp/markbank-495-types2.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "/tmp/markbank-495-lint2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/tmp/markbank-combined-preservation.log": "06915e2b95d9cc94491a5a3966c6fd8f002cc91dafb920b45c4e4781f8d8df63"
+    }
   }
 }
