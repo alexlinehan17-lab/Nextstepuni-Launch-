@@ -6659,4 +6659,135 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The original printed source required for this question."
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q7", topicId: "classical-studies-2-2", conceptId: "influence-life-alexander-caesar-hephaestion-olympias",
+    section: "A", questionRef: "2026 HL Q7",
+    questionText: "Briefly discuss the influence that any two of the following had on the life of Alexander or Caesar.\n• Hephaestion; Olympias; Cleitus the Black.\n• Mark Antony; Brutus; Cleopatra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "responses", kind: "criterion", verbatim: "10 marks each, choose any two. A detailed analysis of their impact on Alexander or Caesar.", marks: 20, contextNote: "8-10 marks: full, focused discussion of relationship, elaborates on influence, supported by evidence.\n5-7 marks: good discussion of influence, some supporting evidence. Lacking detail or focus.\n1-4 marks: attempt at discussion, lacking evidence.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"person-1","verbatim":"Person 1","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"person-2","verbatim":"Person 2","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                9
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.14,
+                      0.91,
+                      0.2
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8a", topicId: "classical-studies-2-2", conceptId: "does-plutarch-reveal-character-alexander-caesar",
+    section: "A", questionRef: "2026 HL Q8(a)",
+    stem: "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Alexander the Great by Plutarch ☐\n\nFor when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour.\n\nExtract B: Julius Caesar by Plutarch ☐\n\nCaesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.",
+    questionText: "What does this extract from Plutarch reveal about the character of Alexander or Caesar? Support your answer with analysis of the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "detailed analysis of one extract.", marks: 7, contextNote: "7 marks: very good, well-developed analysis of what the extract reveals about the chosen character.\n4 marks: good analysis of what extract reveals about the chosen character, with some development.\n2 marks: general points about character, analysis lacking.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "EXTRACTS A AND B",
+          "title": "Extracts A and B",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.523
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The complete original extracts and printed choice."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8b", topicId: "classical-studies-2-4", conceptId: "another-ancient-author-study-alexander-caesar",
+    section: "A", questionRef: "2026 HL Q8(b)",
+    stem: "Extract A: Alexander the Great by Plutarch\n\nExtract B: Julius Caesar by Plutarch",
+    questionText: "Name another ancient author from your study of Alexander or Caesar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "any valid primary source.", marks: 1, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+                11
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.065,
+                      0.91,
+                      0.088
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q8c", topicId: "classical-studies-2-4", conceptId: "does-ancient-author-plutarch-source-alexander",
+    section: "A", questionRef: "2026 HL Q8(c)",
+    stem: "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Alexander the Great by Plutarch ☐\n\nFor when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour.\n\nExtract B: Julius Caesar by Plutarch ☐\n\nCaesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.\n\nContext from part (b):\nanother ancient author from your study of Alexander or Caesar.",
+    questionText: "How does this ancient author compare with Plutarch as a source on Alexander or Caesar? Support your answer with examples from your chosen author and Plutarch. You may refer to the above extracts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "developed comparison with examples from both texts.", marks: 12, contextNote: "11-12 marks: full, very detailed answer, specific evidence from both texts.\n8-10 marks: good, mostly detailed answer, examples from both texts.\n5-7 marks: partial, lacking detail, example from one text.\n1-4 marks: very basic, generic, no detail.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "EXTRACTS A AND B",
+          "title": "Extracts A and B",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.523
+                ]
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The complete original extracts and printed choice."
+    },
+  } as SecCard,
 ];

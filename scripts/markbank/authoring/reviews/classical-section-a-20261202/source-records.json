@@ -1,0 +1,142 @@
+{
+  "base": "b74642364d87d06cc7142f246db00670fc2babcf",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2026-hl-q7",
+      "paperPdfPage": 9,
+      "schemePdfPage": 9,
+      "questionText": "Briefly discuss the influence that any two of the following had on the life of Alexander or Caesar.\n• Hephaestion; Olympias; Cleitus the Black.\n• Mark Antony; Brutus; Cleopatra.",
+      "completePublishedEntry": "10 marks each, choose any two. A detailed analysis of their impact on Alexander or Caesar.\n8-10 marks: full, focused discussion of relationship, elaborates on influence, supported by evidence.\n5-7 marks: good discussion of influence, some supporting evidence. Lacking detail or focus.\n1-4 marks: attempt at discussion, lacking evidence.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "topicId": "classical-studies-2-2",
+      "heading": "classical-studies-higher-power-and-identity",
+      "sourceRegion": "classical-studies-2026-hl-q7-question",
+      "dependency": "All six named choices retained. TV/film stills G/H are illustrative, not evidence requested by this influence question; source paper/Paper X inspected and both omitted with their leads.",
+      "selection": "One choose-two-of-six card, exactly two 10-mark response slots.",
+      "glyphMapping": null,
+      "filing": "Canonical 2026 Characterisation for influence/character; Prescribed Literary Sources for source naming/comparison; existing Power and Identity Atlas crosswalk."
+    },
+    {
+      "id": "clas-2026-hl-q8a",
+      "paperPdfPage": 10,
+      "schemePdfPage": 9,
+      "questionText": "What does this extract from Plutarch reveal about the character of Alexander or Caesar? Support your answer with analysis of the text.",
+      "completePublishedEntry": "7 marks: detailed analysis of one extract.\n7 marks: very good, well-developed analysis of what the extract reveals about the chosen character.\n4 marks: good analysis of what extract reveals about the chosen character, with some development.\n2 marks: general points about character, analysis lacking.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "topicId": "classical-studies-2-2",
+      "heading": "classical-studies-higher-power-and-identity",
+      "sourceRegion": "classical-studies-2026-hl-q8-passages",
+      "dependency": "Both complete same-topic/same-grid extracts, exact introductions and printed choice retained. No sibling ask.",
+      "selection": "Same-grid/same-topic choice remains one task; no author/character expansion.",
+      "glyphMapping": "Printed check mark U+F0FC mapped to ✓; two drawn empty boxes represented as ☐ beside their exact headings, verified on paper10 and final crop.",
+      "filing": "Canonical 2026 Characterisation for influence/character; Prescribed Literary Sources for source naming/comparison; existing Power and Identity Atlas crosswalk."
+    },
+    {
+      "id": "clas-2026-hl-q8b",
+      "paperPdfPage": 11,
+      "schemePdfPage": 9,
+      "questionText": "Name another ancient author from your study of Alexander or Caesar.",
+      "completePublishedEntry": "1 mark: any valid primary source.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1
+      ],
+      "topicId": "classical-studies-2-4",
+      "heading": "classical-studies-higher-power-and-identity",
+      "sourceRegion": "classical-studies-2026-hl-q8b-question",
+      "dependency": "Both original Plutarch headings supply the necessary another-author reference; whole passages and sibling asks not required.",
+      "selection": "Same-grid/same-topic choice remains one task; no author/character expansion.",
+      "glyphMapping": null,
+      "filing": "Canonical 2026 Characterisation for influence/character; Prescribed Literary Sources for source naming/comparison; existing Power and Identity Atlas crosswalk."
+    },
+    {
+      "id": "clas-2026-hl-q8c",
+      "paperPdfPage": 11,
+      "schemePdfPage": 9,
+      "questionText": "How does this ancient author compare with Plutarch as a source on Alexander or Caesar? Support your answer with examples from your chosen author and Plutarch. You may refer to the above extracts.",
+      "completePublishedEntry": "12 marks: developed comparison with examples from both texts.\n11-12 marks: full, very detailed answer, specific evidence from both texts.\n8-10 marks: good, mostly detailed answer, examples from both texts.\n5-7 marks: partial, lacking detail, example from one text.\n1-4 marks: very basic, generic, no detail.",
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "topicId": "classical-studies-2-4",
+      "heading": "classical-studies-higher-power-and-identity",
+      "sourceRegion": "classical-studies-2026-hl-q8-passages",
+      "dependency": "Both complete extracts plus neutral prior-part fact; no copied part (b) question or part (a) ask.",
+      "selection": "Same-grid/same-topic choice remains one task; no author/character expansion.",
+      "glyphMapping": "Printed check mark U+F0FC mapped to ✓; two drawn empty boxes represented as ☐ beside their exact headings, verified on paper10 and final crop.",
+      "filing": "Canonical 2026 Characterisation for influence/character; Prescribed Literary Sources for source naming/comparison; existing Power and Identity Atlas crosswalk."
+    }
+  ]
+}

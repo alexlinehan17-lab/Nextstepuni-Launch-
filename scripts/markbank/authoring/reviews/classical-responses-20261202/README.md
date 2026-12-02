@@ -63,3 +63,12 @@ Content hash ab310d89b7a46334. The Atlas presence ratchet removes only the newly
 represented Q5/Q6/Q9/Q10, not an entire sitting. The first four guidance cards'
 exact d4 deck check and 16 browser modes passed in prior runs; this eleven-card
 extension still requires its own actual-app and exact-head provenance checks.
+
+Follow-on: classical-section-a-20261202 adds the four remaining 2026 Higher
+Section A tasks after this b746 checkpoint. This directory's helper/verifier
+remains a historical 537-card checkpoint. The independent-prior-ten.json file
+is the serving terminal's original source verdict; all ten current authored
+SHA256 values were checked and match. The eleven-card actual browser review
+46787148866 and exact b746 Deck test pass; all 27 comparison sheets inspected.
+See approved-design-first-pass/ for scoped results and remaining shared copy
+and untouched-total findings. No full visual or live acceptance implied.
