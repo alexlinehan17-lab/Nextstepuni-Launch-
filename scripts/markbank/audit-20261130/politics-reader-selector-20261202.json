@@ -16,5 +16,14 @@
   },
   "rerun": "Politics20 only; earlier116 reader run46957333628 continues independently with identical application source.",
   "neverMergeQa": true,
-  "visualAccepted": false
+  "visualAccepted": false,
+  "secondFailure": {
+    "run": 46959262506,
+    "artifact": 15648935346,
+    "sha256": "bf3de40eacbe343d14024f92ad9f386a346c5da1965a6c15c3f698f54d9e3b2f",
+    "actuallyViewed": "REVIEW/audit-politics-70b-20261202/politics-own/failure.png",
+    "finding": "Actual approved non-stepped claim control has the exact accessible name Both non-Irish nationalities must be named \u00b7 1m. Harness incorrectly used the stepped-band Claim label. Own Census data, guidance and unplaced state are present.",
+    "fix": "Use exact existing non-stepped accessible name scoped to Complete response and assert false/true aria-pressed around the click. No application, source, visual style or tariff change.",
+    "at": "2026-12-02T21:44:44.474778+00:00"
+  }
 }

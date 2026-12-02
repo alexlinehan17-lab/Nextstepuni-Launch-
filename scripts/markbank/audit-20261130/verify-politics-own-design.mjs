@@ -128,7 +128,11 @@ try {
         assert.equal(await page.getByText(/One strength and one limitation/).count(), 0);
         await captureReader(openSource(repair.answerFromPaper.source), `${name}-paper-answer`, repair.answerFromPaper.source, viewport.width === 390 ? 200 : 100);
         const row = allocation.parts[0].rows[0];
-        await page.getByRole('button', { name: new RegExp(`^Claim 1 mark(?:s)? for ${escape(row.text)}$`) }).click();
+        const answerRow = page.getByRole('region', { name: allocation.parts[0].label, exact: true })
+          .getByRole('button', { name: `${row.text} · ${row.marks}m`, exact: true });
+        assert.equal(await answerRow.getAttribute('aria-pressed'), 'false');
+        await answerRow.click();
+        assert.equal(await answerRow.getAttribute('aria-pressed'), 'true');
       } else {
         assert.equal(await page.getByRole('region', { name: 'Points the scheme lists', exact: true }).count(), 0, 'No invented model answers');
         assert.equal(await page.getByText('Not placed', { exact: true }).count(), allocation.parts.length);
