@@ -616,7 +616,7 @@
         }
       ],
       "questionText": "Write down the period and range of f.",
-      "stem": "f is the periodic function defined for all real x by the original graph."
+      "stem": "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram."
     },
     {
       "suffix": "7-a-ii",
@@ -645,7 +645,7 @@
         }
       ],
       "questionText": "Find f(71).",
-      "stem": "f is the periodic function defined for all real x by the original graph."
+      "stem": "f: x → f(x) is a periodic function defined for x ∈ ℝ. The period is as indicated in the diagram."
     },
     {
       "suffix": "7-b-i",
@@ -738,7 +738,7 @@
         }
       ],
       "questionText": "Find the tangent to y = f(x) at P(1, 3).",
-      "stem": "f(x) = 2x + 1/x, for real x ≠ 0.",
+      "stem": "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0.",
       "markingNote": "The original scheme caps a derivative simplified to a constant as shown at two attempt marks for each step (four total)."
     },
     {
@@ -769,7 +769,7 @@
         }
       ],
       "questionText": "Q is another point on y = f(x) whose tangent is parallel to the tangent at P(1, 3). Find Q.",
-      "stem": "f(x) = 2x + 1/x, for real x ≠ 0."
+      "stem": "Let f(x) = 2x + 1/x, where x ∈ ℝ and x ≠ 0. Q is another point on the curve y = f(x) such that the tangent at Q is parallel to the tangent at P."
     },
     {
       "suffix": "8-a",
@@ -972,7 +972,7 @@
         }
       ],
       "questionText": "Copy and complete the original table of f(x).",
-      "stem": "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+      "stem": "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
       "markingNote": "All five missing entries are required in one fifteen-mark task. No separate cell tariff is published. When no work is shown, each missing or incorrect value loses three marks, subject to the published attempt rule."
     },
     {
@@ -1003,7 +1003,7 @@
         }
       ],
       "questionText": "Copy and complete the original graph from x = −5 to x = 1.",
-      "stem": "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+      "stem": "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2. The diagram shows part of the graph of the function f.",
       "markingNote": "The original solution diagram also includes g from part (iii); score only f here. Follow through table values unless oversimplified. If part (i) earned zero, at most attempt three, unless the work is independently redone as the source allows."
     },
     {
@@ -1034,7 +1034,7 @@
         }
       ],
       "questionText": "On the same diagram, draw g(x) = x + 2 for −5 ≤ x ≤ 1.",
-      "stem": "f(x) = 1/(x + 2), where x is real and x ≠ −2. Complete f’s original graph from x = −5 to x = 1.",
+      "stem": "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
       "markingNote": "The shared original solution diagram includes both curves. Score only g here; two correct points and the correct line earn ten marks."
     },
     {
@@ -1065,7 +1065,7 @@
         }
       ],
       "questionText": "Use your graphs to estimate the range of x for which f(x) ≤ g(x).",
-      "stem": "f(x) = 1/(x + 2), where x is real and x ≠ −2. g(x) = x + 2, drawn for −5 ≤ x ≤ 1; complete the original graph of f on that same interval."
+      "stem": "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2."
     },
     {
       "suffix": "9-v",
@@ -1095,7 +1095,7 @@
         }
       ],
       "questionText": "Prove that y = f(x) has no turning points.",
-      "stem": "f(x) = 1/(x + 2), where x is real and x ≠ −2.",
+      "stem": "Let f(x) = 1/(x + 2), where x ∈ ℝ and x ≠ −2.",
       "markingNote": "Seven marks for the derivative and three for the conclusion. The derivative is negative on each interval of its domain; x = −2 is excluded."
     }
   ],

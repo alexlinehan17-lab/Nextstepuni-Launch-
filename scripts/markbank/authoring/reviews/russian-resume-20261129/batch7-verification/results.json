@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-29T22:18:40.734862+00:00",
+  "head": "2e4b888a23566a3b93b5edb7d6370316ecf2450c",
+  "results": [
+    {
+      "check": "subject-tests",
+      "exitCode": 1
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck-test",
+      "exitCode": 0
+    },
+    {
+      "check": "build",
+      "exitCode": 0
+    }
+  ],
+  "distRemoved": true
+}

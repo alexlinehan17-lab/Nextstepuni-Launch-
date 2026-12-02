@@ -50155,7 +50155,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-q8-c-i", topicId: "maths-5-2", conceptId: "p1-q8-c-i",
     section: "A", questionRef: "2012 HL Paper 1 Q8(c)(i)",
-    stem: "f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents.",
+    stem: "The function f is given by f(x) = x² + k, where k is a positive constant. The tangent to the curve y = f(x) at the point (a, f(a)) passes through the origin, where a > 0.",
     questionText: "Express a in terms of k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -50177,7 +50177,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-q8-c-i.png",
           "srcHash": "4fba62ed07b20069c7d6ce1991265752",
-          "alt": "The question as printed on the paper — f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents. Express a in terms of k.",
+          "alt": "The question as printed on the paper — The function f is given by f(x) = x² + k, where k is a positive constant. The tangent to the curve y = f(x) at the point (a, f(a)) passes through the origin, where a > 0. Express a in terms of k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50198,7 +50198,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-q8-c-ii", topicId: "maths-5-2", conceptId: "p1-q8-c-ii",
     section: "A", questionRef: "2012 HL Paper 1 Q8(c)(ii)",
-    stem: "f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents. Part (i) asks for a in terms of k.",
+    stem: "The function f is given by f(x) = x² + k, where k is a positive constant.",
     questionText: "The tangent at (−a, f(−a)) also passes through the origin. Find, in terms of k, the area enclosed by the two tangents and the curve.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -50220,7 +50220,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-q8-c-ii.png",
           "srcHash": "6ceb77ef992b65b797324a6eb636b238",
-          "alt": "The question as printed on the paper — f(x) = x² + k, where k is positive. The tangent at (a, f(a)) passes through the origin and a > 0. The original diagram shows the curve and both tangents. Part (i) asks for a in terms of k. The tangent at (−a, f(−a)) also passes through the origin. Find, in terms of k, the area enclosed by the two tangents and the curve.",
+          "alt": "The question as printed on the paper — The function f is given by f(x) = x² + k, where k is a positive constant. The tangent at (−a, f(−a)) also passes through the origin. Find, in terms of k, the area enclosed by the two tangents and the curve.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50690,7 +50690,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q5-a", topicId: "maths-1-7", conceptId: "p2-q5-a",
     section: "A", questionRef: "2012 HL Paper 2 Q5(a)",
-    stem: "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection.",
+    stem: "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. The company has a machine that produces batteries with diameters that are normally distributed with mean 20 mm and standard deviation 0·1 mm.",
     questionText: "A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -50715,7 +50715,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q5-a.png",
           "srcHash": "dbe54ed3b62390b96198c576dbd67baf",
-          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
+          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. The company has a machine that produces batteries with diameters that are normally distributed with mean 20 mm and standard deviation 0·1 mm. A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50736,7 +50736,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q5-b", topicId: "maths-1-7", conceptId: "p2-q5-b",
     section: "A", questionRef: "2012 HL Paper 2 Q5(b)",
-    stem: "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. The original diameters were normally distributed with mean 20 mm and standard deviation 0·1 mm.",
+    stem: "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. A setting on the machine slips, so that the mean diameter of the batteries increases to 20·05 mm, while the standard deviation remains unchanged.",
     questionText: "A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50761,7 +50761,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q5-b.png",
           "srcHash": "0685a109895223154f40b131e6ae6ebf",
-          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. The original diameters were normally distributed with mean 20 mm and standard deviation 0·1 mm. A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
+          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. A setting on the machine slips, so that the mean diameter of the batteries increases to 20·05 mm, while the standard deviation remains unchanged. A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50828,7 +50828,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q6a-a-ii", topicId: "maths-2-1", conceptId: "p2-q6a-a-ii",
     section: "A", questionRef: "2012 HL Paper 2 Q6A(a)(ii)",
-    stem: "Part (a)(i): construct A from the supplied B and C so that |∠ABC| = 60°, without a protractor or setsquare.",
     questionText: "Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50852,7 +50851,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q6A-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q6A-a-ii.png",
           "srcHash": "741966ccccd4d9b96bbcd0b559414327",
-          "alt": "The question as printed on the paper — Part (a)(i): construct A from the supplied B and C so that |∠ABC| = 60°, without a protractor or setsquare. Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
+          "alt": "The question as printed on the paper — Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50873,7 +50872,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q6a-b", topicId: "maths-2-1", conceptId: "p2-q6a-b",
     section: "A", questionRef: "2012 HL Paper 2 Q6A(b)",
-    stem: "The parallel lines l₁, l₂, l₃ and l₄ make equal intercepts on transversal k. FG is parallel to k, and HG is parallel to ED. Use the original diagram.",
+    stem: "In the diagram, l₁, l₂, l₃, and l₄ are parallel lines that make intercepts of equal length on the transversal k. FG is parallel to k, and HG is parallel to ED.",
     questionText: "Prove that triangles CDE and FGH are congruent.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -50899,7 +50898,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q6A-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q6A-b.png",
           "srcHash": "1f56afd7f2affdc358e188fd33c1e4c5",
-          "alt": "The question as printed on the paper — The parallel lines l₁, l₂, l₃ and l₄ make equal intercepts on transversal k. FG is parallel to k, and HG is parallel to ED. Use the original diagram. Prove that triangles CDE and FGH are congruent.",
+          "alt": "The question as printed on the paper — In the diagram, l₁, l₂, l₃, and l₄ are parallel lines that make intercepts of equal length on the transversal k. FG is parallel to k, and HG is parallel to ED. Prove that triangles CDE and FGH are congruent.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -50970,7 +50969,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-a-i", topicId: "maths-1-6", conceptId: "p2-q7-a-i",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(i)",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50992,7 +50991,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-i.png",
           "srcHash": "0d792b08b3a8423dca01a6d5decddfd4",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51013,7 +51012,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-a-ii", topicId: "maths-1-6", conceptId: "p2-q7-a-ii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(ii)",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51035,7 +51034,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-ii.png",
           "srcHash": "bc09fc7c4d5412ef0e0b9212ace44eb4",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51056,7 +51055,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-a-iii", topicId: "maths-1-6", conceptId: "p2-q7-a-iii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(iii)",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51080,7 +51079,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-iii.png",
           "srcHash": "c86be22e343cff7b655388c6116bd2d6",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51101,7 +51100,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-b", topicId: "maths-1-6", conceptId: "p2-q7-b",
     section: "B", questionRef: "2012 HL Paper 2 Q7(b)",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears.",
     questionText: "What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51125,7 +51124,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-b.png",
           "srcHash": "2a4e69130d799a8423325e11e991b476",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51146,7 +51145,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-c", topicId: "maths-1-6", conceptId: "p2-q7-c",
     section: "B", questionRef: "2012 HL Paper 2 Q7(c)",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Regarding the relationship between the arrears rate and the interest rate for September 2011, the authors of the report state: “The direction of causality … is important” and they go on to discuss this.",
     questionText: "The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51170,7 +51169,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-c.png",
           "srcHash": "bb44d18d39be01a0e3da563cc0e07f31",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Regarding the relationship between the arrears rate and the interest rate for September 2011, the authors of the report state: “The direction of causality … is important” and they go on to discuss this. The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51191,7 +51190,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-d-i", topicId: "maths-1-2", conceptId: "p2-q7-d-i",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(i)",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51215,7 +51214,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-i.png",
           "srcHash": "7e5998b5898dace379fdbc6f0506655c",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51236,7 +51235,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-d-ii", topicId: "maths-1-2", conceptId: "p2-q7-d-ii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(ii)",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51260,7 +51259,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-ii.png",
           "srcHash": "9ed1b598cf96f291af41a075202ac444",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51281,7 +51280,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-d-iii", topicId: "maths-1-2", conceptId: "p2-q7-d-iii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(iii)",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51306,7 +51305,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-iii.png",
           "srcHash": "0094703eb193bdef7c8a67f7292f5ace",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51327,7 +51326,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q7-e", topicId: "maths-1-7", conceptId: "p2-q7-e",
     section: "B", questionRef: "2012 HL Paper 2 Q7(e)",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. The study described in part (d) was so large that it can be assumed to represent the population. Suppose that, in early 2012, researchers want to know whether the proportion of properties in negative equity has changed. They analyse 2000 randomly selected properties with mortgages. They discover that 552 of them are in negative equity.",
     questionText: "Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -51354,7 +51353,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-e.png",
           "srcHash": "1d9df9440e524340d4a783dd0be2b2bb",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. The study described in part (d) was so large that it can be assumed to represent the population. Suppose that, in early 2012, researchers want to know whether the proportion of properties in negative equity has changed. They analyse 2000 randomly selected properties with mortgages. They discover that 552 of them are in negative equity. Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51376,7 +51375,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q8-a", topicId: "maths-2-3", conceptId: "p2-q8-a",
     section: "B", questionRef: "2012 HL Paper 2 Q8(a)",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 55,
     rows: [
@@ -51400,7 +51399,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-a.png",
           "srcHash": "436f43e56e698015fd1963a6b9f8fe1a",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51421,7 +51420,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q8-b", topicId: "maths-2-3", conceptId: "p2-q8-b",
     section: "B", questionRef: "2012 HL Paper 2 Q8(b)",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (a) puts R 24 cm right and 7 cm above P.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51446,7 +51445,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-b.png",
           "srcHash": "efdab34d444a38c83b7c59c1bd61ec68",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (a) puts R 24 cm right and 7 cm above P. In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51467,7 +51466,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q8-c", topicId: "maths-2-3", conceptId: "p2-q8-c",
     section: "B", questionRef: "2012 HL Paper 2 Q8(c)",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (b) compares the location errors caused by a 1° error in each angle; for a small angle, the movement is approximately the arc length.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. The answer to part (b) above depends on the particular position of the arm. That is, in certain positions, the location of R is more sensitive to small errors in α than to small errors in β, while in other positions, the reverse is true.",
     questionText: "The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51491,7 +51490,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-c.png",
           "srcHash": "db8f1dd4a3c4ab0130b4aef06552fa34",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (b) compares the location errors caused by a 1° error in each angle; for a small angle, the movement is approximately the arc length. The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. The answer to part (b) above depends on the particular position of the arm. That is, in certain positions, the location of R is more sensitive to small errors in α than to small errors in β, while in other positions, the reverse is true. The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51512,7 +51511,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-q8-d", topicId: "maths-2-3", conceptId: "p2-q8-d",
     section: "B", questionRef: "2012 HL Paper 2 Q8(d)",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51536,7 +51535,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-d.png",
           "srcHash": "baeb737aac9488ef0bab4d0d1d52aaa8",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -51646,7 +51645,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q2-a", topicId: "maths-3-1", conceptId: "p1-project-q2-a",
     section: "A", questionRef: "2012 HL Paper 1 Q2(a) — Project Maths",
-    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G.",
+    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below.",
     questionText: "There are three regions in the diagram that represent empty sets. One of these is shaded. Shade in the other two.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -51669,7 +51668,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q2-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q2-a.png",
           "srcHash": "f1a8d30761017c2a145f2b7142618e99",
-          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G. There are three regions in the diagram that represent empty sets. One of these is shaded. Shade in the other two.",
+          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below. There are three regions in the diagram that represent empty sets. One of these is shaded. Shade in the other two.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -51690,7 +51689,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q2-b", topicId: "maths-3-1", conceptId: "p1-project-q2-b",
     section: "A", questionRef: "2012 HL Paper 1 Q2(b) — Project Maths",
-    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G.",
+    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below.",
     questionText: "Insert each of the following numbers in its correct region on the diagram: √2, 7, √3 − i, 4 + 3i, 1/2, 1/2 + 2i.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51714,7 +51713,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q2-b.png",
           "srcHash": "3b6d04c8374d204977e7999cf95e99a6",
-          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G. Insert each of the following numbers in its correct region on the diagram: √2, 7, √3 − i, 4 + 3i, 1/2, 1/2 +… Full card prompt: Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G. Insert each of the following numbers in its correct region on the diagram: √2, 7, √3 − i, 4 + 3i, 1/2, 1/2 + 2i.",
+          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below. Insert each of the following numbers in its correct region on the diagram: √2, 7, √3 − i, 4 + 3i, 1/2, 1/2 + 2i.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -51735,7 +51734,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q2-c", topicId: "maths-3-1", conceptId: "p1-project-q2-c",
     section: "A", questionRef: "2012 HL Paper 1 Q2(c) — Project Maths",
-    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G.",
+    stem: "Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below.",
     questionText: "Consider the product ab, where a ∈ G and b ∈ ℚ. There is a non-empty region in the diagram where ab cannot be. Write the word “here” in this region.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51759,7 +51758,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q2-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q2-c.png",
           "srcHash": "24b3b31316c64929768894811e4b9dad",
-          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the original Venn diagram showing ℂ, ℝ, ℚ, ℤ and G. Consider the product ab, where a ∈ G and b ∈ ℚ. There is a non-empty region in the diagram where ab cannot be. Write the word “here” in this region.",
+          "alt": "The question as printed on the paper — Let G be the set {x + yi | x, y ∈ ℤ, i² = −1}. Consider the Venn diagram below. Consider the product ab, where a ∈ G and b ∈ ℚ. There is a non-empty region in the diagram where ab cannot be. Write the word “here” in this region.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -51959,7 +51958,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q5-a", topicId: "maths-4-2", conceptId: "p1-project-q5-a",
     section: "A", questionRef: "2012 HL Paper 1 Q5(a) — Project Maths",
-    stem: "The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves.",
+    stem: "The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7.",
     questionText: "Find the co-ordinates of the two points where the curves y = f(x) and y = g(x) intersect.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51984,7 +51983,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q5-a.png",
           "srcHash": "8acf062ce4bee62acba7fcb4eb3f38f7",
-          "alt": "The question as printed on the paper — The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves. Find the co-ordinates of the two points where the curves y = f(x) and y = g(x) intersect.",
+          "alt": "The question as printed on the paper — The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7. Find the co-ordinates of the two points where the curves y = f(x) and y = g(x) intersect.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52005,7 +52004,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q5-b", topicId: "maths-5-2", conceptId: "p1-project-q5-b",
     section: "A", questionRef: "2012 HL Paper 1 Q5(b) — Project Maths",
-    stem: "The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves.",
+    stem: "The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7.",
     questionText: "Find the area of the region enclosed between the two curves.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -52030,7 +52029,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q5-b.png",
           "srcHash": "4081713462cc675f0f2c577aeca237c8",
-          "alt": "The question as printed on the paper — The functions f and g are defined for x ∈ ℝ as f(x) = 2x² − 3x + 2 and g(x) = x² + x + 7. Refer to the original sketch of the two curves. Find the area of the region enclosed between the two curves.",
+          "alt": "The question as printed on the paper — The functions f and g are defined for x ∈ ℝ as f: x ↦ 2x² − 3x + 2 and g: x ↦ x² + x + 7. Find the area of the region enclosed between the two curves.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52363,7 +52362,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-a", topicId: "maths-3-4", conceptId: "p1-project-q8-a",
     section: "B", questionRef: "2012 HL Paper 1 Q8(a) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams.",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "By expressing r² in terms of h, show that the capacity of the cup, in cm³, is V = (π/3)h(81 − h²).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -52385,7 +52384,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-a.png",
           "srcHash": "3d5c7fec161e0803aeb53f6f6468205a",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. By expressing r² in terms of h, show that the capacity of the cup, in cm³, is V = (π/3)h(81 − h²).",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. By expressing r² in terms of h, show that the capacity of the cup, in cm³, is V = (π/3)h(81 − h²).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52406,7 +52405,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-b", topicId: "maths-4-2", conceptId: "p1-project-q8-b",
     section: "B", questionRef: "2012 HL Paper 1 Q8(b) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³.",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "There are two positive values of h for which the capacity of the cup is 154π/3. One of these values is an integer. Find the two values. Give the non-integer value correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -52431,7 +52430,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-b.png",
           "srcHash": "8dd4220278a0ba32bcc3d19a174d03f7",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. There are two positive values of h for which the capacity of the cup is 154π/3. One of these values is an integer. Find the two values. Give the non-integer value correct to two decimal places.",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. There are two positive values of h for which the capacity of the cup is 154π/3. One of these values is an integer. Find the two values. Give the non-integer value correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52452,7 +52451,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-c", topicId: "maths-5-2", conceptId: "p1-project-q8-c",
     section: "B", questionRef: "2012 HL Paper 1 Q8(c) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³.",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "Find the maximum possible volume of the cup, correct to the nearest cm³.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52477,7 +52476,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-c.png",
           "srcHash": "175a70402387322a477a55ccbd532038",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Find the maximum possible volume of the cup, correct to the nearest cm³.",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. Find the maximum possible volume of the cup, correct to the nearest cm³.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52498,7 +52497,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-d", topicId: "maths-3-4", conceptId: "p1-project-q8-d",
     section: "B", questionRef: "2012 HL Paper 1 Q8(d) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Part (b): find both positive heights giving volume 154π/3. Part (c): find the maximum possible volume.",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "Complete the table to show the radius, height, and capacity of each of the cups involved in parts (b) and (c). In each case, give the radius and height correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52524,7 +52523,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-d.png",
           "srcHash": "4ec7b090848e0ff43010ca14d36549c3",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Part (b): find both positive heights giving volume 154π/3. Part (c): find the maximum possible volume. Complete the table to show the radius, height, and capacity of each of the cups involved in parts (b) and (c). In each case, give the radius and height correct to two decimal places.",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. Complete the table to show the radius, height, and capacity of each of the cups involved in parts (b) and (c). In each case, give the radius and height correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52545,7 +52544,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-e", topicId: "maths-3-4", conceptId: "p1-project-q8-e",
     section: "B", questionRef: "2012 HL Paper 1 Q8(e) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Compare the two cups with capacity 154π/3 and the cup of maximum volume; calculate their radii and heights as in parts (b)–(d).",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "In practice, which one of the three cups above is the most reasonable shape for a conical cup? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52572,7 +52571,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-e.png",
           "srcHash": "3d608e42d51757ead7e8a42fa5d34682",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Compare the two cups with capacity 154π/3 and the cup of maximum volume; calculate their radii and heights as in parts (b)–(d). In practice, which one of the three cups above is the most reasonable shape for a conical cup? Give a reason for your answer.",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. In practice, which one of the three cups above is the most reasonable shape for a conical cup? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -52593,7 +52592,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p1-project-q8-f", topicId: "maths-2-3", conceptId: "p1-project-q8-f",
     section: "B", questionRef: "2012 HL Paper 1 Q8(f) — Project Maths",
-    stem: "A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Parts (b)–(e): compare the two cups with capacity 154π/3 and the maximum-volume cup; select and justify the most reasonable cup.",
+    stem: "A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h.",
     questionText: "For the cup you have chosen in part (e), find the measure of the angle AOB that must be cut from the circular disc in order to make the cup. Give your answer in degrees, correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52619,7 +52618,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p1-project-q8-f",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p1-project-q8-f.png",
           "srcHash": "0817116e595de5d7b5a94e67cb355025",
-          "alt": "The question as printed on the paper — A company makes conical drinking cups from a sector AOB cut from a circular piece of waterproof paper of radius 9 cm. Edges AO and OB are joined. The rim radius is r and the cup height is h. Refer to the original sector and cup diagrams. The capacity is V = (π/3)h(81 − h²) cm³. Parts (b)–(e): compare the two cups with capacity 154π/3 and the maximum-volume cup; select and justify the most reasonable cup. For the cup you have chosen in part (e), find the measure of the angle AOB that must be cut from the circular disc in order to make the cup. Give your answer in degrees, correct to the nearest degree.",
+          "alt": "The question as printed on the paper — A company uses waterproof paper to make disposable conical drinking cups. To make each cup, a sector AOB is cut from a circular piece of paper of radius 9 cm. The edges AO and OB are then joined to form the cup, as shown. The radius of the rim of the cup is r, and the height of the cup is h. For the cup you have chosen in part (e), find the measure of the angle AOB that must be cut from the circular disc in order to make the cup. Give your answer in degrees, correct to the nearest degree.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -53448,7 +53447,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q5-a", topicId: "maths-1-7", conceptId: "p2-project-q5-a",
     section: "A", questionRef: "2012 HL Paper 2 Q5(a) — Project Maths",
-    stem: "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection.",
+    stem: "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. The company has a machine that produces batteries with diameters that are normally distributed with mean 20 mm and standard deviation 0·1 mm.",
     questionText: "A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -53473,7 +53472,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q5-a.png",
           "srcHash": "dbe54ed3b62390b96198c576dbd67baf",
-          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
+          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. The company has a machine that produces batteries with diameters that are normally distributed with mean 20 mm and standard deviation 0·1 mm. A machine produces normally distributed battery diameters with mean 20 mm and standard deviation 0·1 mm. Out of every 10 000 batteries, how many on average are rejected?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53494,7 +53493,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q5-b", topicId: "maths-1-7", conceptId: "p2-project-q5-b",
     section: "A", questionRef: "2012 HL Paper 2 Q5(b) — Project Maths",
-    stem: "A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. The original diameters were normally distributed with mean 20 mm and standard deviation 0·1 mm.",
+    stem: "A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. A setting on the machine slips, so that the mean diameter of the batteries increases to 20·05 mm, while the standard deviation remains unchanged.",
     questionText: "A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53519,7 +53518,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q5-b.png",
           "srcHash": "0685a109895223154f40b131e6ae6ebf",
-          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter is supposed to be 20 mm with tolerance 0·25 mm; batteries outside this tolerance are rejected, and this is the only reason for rejection. The original diameters were normally distributed with mean 20 mm and standard deviation 0·1 mm. A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
+          "alt": "The question as printed on the paper — A company produces calculator batteries. The diameter of the batteries is supposed to be 20 mm. The tolerance is 0·25 mm. Any batteries outside this tolerance are rejected. You may assume that this is the only reason for rejecting the batteries. A setting on the machine slips, so that the mean diameter of the batteries increases to 20·05 mm, while the standard deviation remains unchanged. A machine setting slips and the mean diameter increases to 20·05 mm, with standard deviation unchanged. Find the percentage increase in the rejection rate.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53586,7 +53585,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q6a-a-ii", topicId: "maths-2-1", conceptId: "p2-project-q6a-a-ii",
     section: "A", questionRef: "2012 HL Paper 2 Q6A(a)(ii) — Project Maths",
-    stem: "Part (a)(i): construct A from the supplied B and C so that |∠ABC| = 60°, without a protractor or setsquare.",
     questionText: "Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53610,7 +53608,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q6A-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q6A-a-ii.png",
           "srcHash": "741966ccccd4d9b96bbcd0b559414327",
-          "alt": "The question as printed on the paper — Part (a)(i): construct A from the supplied B and C so that |∠ABC| = 60°, without a protractor or setsquare. Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
+          "alt": "The question as printed on the paper — Hence construct, on the same diagram, and using a compass and straight edge only, an angle of 15°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53631,7 +53629,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q6a-b", topicId: "maths-2-1", conceptId: "p2-project-q6a-b",
     section: "A", questionRef: "2012 HL Paper 2 Q6A(b) — Project Maths",
-    stem: "The parallel lines l₁, l₂, l₃ and l₄ make equal intercepts on transversal k. FG is parallel to k, and HG is parallel to ED. Use the original diagram.",
+    stem: "In the diagram, l₁, l₂, l₃, and l₄ are parallel lines that make intercepts of equal length on the transversal k. FG is parallel to k, and HG is parallel to ED.",
     questionText: "Prove that triangles CDE and FGH are congruent.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -53657,7 +53655,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-project-q6A-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-project-q6A-b.png",
           "srcHash": "7eaae63c90ab71a2449f6af3a300c92c",
-          "alt": "The question as printed on the paper — The parallel lines l₁, l₂, l₃ and l₄ make equal intercepts on transversal k. FG is parallel to k, and HG is parallel to ED. Use the original diagram. Prove that triangles CDE and FGH are congruent.",
+          "alt": "The question as printed on the paper — In the diagram, l₁, l₂, l₃, and l₄ are parallel lines that make intercepts of equal length on the transversal k. FG is parallel to k, and HG is parallel to ED. Prove that triangles CDE and FGH are congruent.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level Project Maths Phase 3 — © State Examinations Commission"
     },
@@ -53728,7 +53726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-a-i", topicId: "maths-1-6", conceptId: "p2-project-q7-a-i",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(i) — Project Maths",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53750,7 +53748,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-i.png",
           "srcHash": "0d792b08b3a8423dca01a6d5decddfd4",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the arrears rates?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53771,7 +53769,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-a-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-ii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(ii) — Project Maths",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53793,7 +53791,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-ii.png",
           "srcHash": "bc09fc7c4d5412ef0e0b9212ace44eb4",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the rates of interest being paid?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53814,7 +53812,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-a-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-a-iii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(a)(iii) — Project Maths",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to:",
     questionText: "What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -53838,7 +53836,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-a-iii.png",
           "srcHash": "c86be22e343cff7b655388c6116bd2d6",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Paying close attention to the scales on the charts, what can you say about the change from September 2009 to September 2011 with regard to: What can you say about the change from September 2009 to September 2011 with regard to the relationship between the arrears rate and the interest rate?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53859,7 +53857,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-b", topicId: "maths-1-6", conceptId: "p2-project-q7-b",
     section: "B", questionRef: "2012 HL Paper 2 Q7(b) — Project Maths",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears.",
     questionText: "What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53883,7 +53881,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-b.png",
           "srcHash": "2a4e69130d799a8423325e11e991b476",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. What additional information would you need before you could estimate the median interest rate being paid by mortgage holders in September 2011?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53904,7 +53902,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-c", topicId: "maths-1-6", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2012 HL Paper 2 Q7(c) — Project Maths",
-    stem: "In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Regarding the relationship between the arrears rate and the interest rate for September 2011, the authors of the report state: “The direction of causality … is important” and they go on to discuss this.",
     questionText: "The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -53928,7 +53926,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-c.png",
           "srcHash": "bb44d18d39be01a0e3da563cc0e07f31",
-          "alt": "The question as printed on the paper — In arrears means a mortgage repayment is overdue by 90 days or more. The two original charts compare September 2009 and September 2011. Each dot represents a group paying a particular interest rate to a lender; the arrears rate is the percentage in arrears. Pay attention to the different axis scales. The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. Regarding the relationship between the arrears rate and the interest rate for September 2011, the authors of the report state: “The direction of causality … is important” and they go on to discuss this. The report says “The direction of causality … is important” regarding the September 2011 relationship. Explain what “direction of causality” means in this context.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53949,7 +53947,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-d-i", topicId: "maths-1-2", conceptId: "p2-project-q7-d-i",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(i) — Project Maths",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -53973,7 +53971,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-i.png",
           "srcHash": "7e5998b5898dace379fdbc6f0506655c",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from all those examined will be in negative equity. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -53994,7 +53992,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-d-ii", topicId: "maths-1-2", conceptId: "p2-project-q7-d-ii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(ii) — Project Maths",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -54018,7 +54016,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-ii.png",
           "srcHash": "9ed1b598cf96f291af41a075202ac444",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from those in negative equity will also be in arrears. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54039,7 +54037,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-d-iii", topicId: "maths-1-2", conceptId: "p2-project-q7-d-iii",
     section: "B", questionRef: "2012 HL Paper 2 Q7(d)(iii) — Project Maths",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity.",
     questionText: "Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -54064,7 +54062,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-d-iii",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-d-iii.png",
           "srcHash": "0094703eb193bdef7c8a67f7292f5ace",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. A property is said to be in “negative equity” if the person owes more on the mortgage than the property is worth. A report about mortgaged properties in Ireland in December 2010 has the following information: ▪ Of the 475 136 properties examined, 145 414 of them were in negative equity. ▪ Of the ones in negative equity, 11644 were in arrears. ▪ There were 317 355 properties that were neither in arrears nor in negative equity. Find the probability that a property selected at random from those in arrears will also be in negative equity. Give your answer correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54085,7 +54083,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q7-e", topicId: "maths-1-7", conceptId: "p2-project-q7-e",
     section: "B", questionRef: "2012 HL Paper 2 Q7(e) — Project Maths",
-    stem: "A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more.",
+    stem: "To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. The study described in part (d) was so large that it can be assumed to represent the population. Suppose that, in early 2012, researchers want to know whether the proportion of properties in negative equity has changed. They analyse 2000 randomly selected properties with mortgages. They discover that 552 of them are in negative equity.",
     questionText: "Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -54112,7 +54110,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q7-e.png",
           "srcHash": "1d9df9440e524340d4a783dd0be2b2bb",
-          "alt": "The question as printed on the paper — A property is in negative equity when its mortgage debt exceeds its value. In December 2010, 475 136 mortgaged properties were examined: 145 414 were in negative equity; 11 644 of those were also in arrears; 317 355 were in neither arrears nor negative equity. In arrears means 90 days or more. Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
+          "alt": "The question as printed on the paper — To buy a home, people usually take out loans called mortgages. If one of the repayments is not made on time, the mortgage is said to be in arrears. One way of considering how much difficulty the borrowers in a country are having with their mortgages is to look at the percentage of all mortgages that are in arrears for 90 days or more. For the rest of this question, the term in arrears means in arrears for 90 days or more. The two charts below are from a report about mortgages in Ireland. The charts are intended to illustrate the connection, if any, between the percentage of mortgages that are in arrears and the interest rates being charged for mortgages. Each dot on the charts represents a group of people paying a particular interest rate to a particular lender. The arrears rate is the percentage in arrears. The study described in part (d) was so large that it can be assumed to represent the population. Suppose that, in early 2012, researchers want to know whether the proportion of properties in negative equity has changed. They analyse 2000 randomly selected properties with mortgages. They discover that 552 of them are in negative equity. Treat the December 2010 study as the population. In early 2012, 552 of 2000 randomly selected mortgaged properties are in negative equity. Use a hypothesis test at the 5% significance level to decide whether there is sufficient evidence that the proportion has changed. State the null hypothesis and conclusion clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54134,7 +54132,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q8-a", topicId: "maths-2-3", conceptId: "p2-project-q8-a",
     section: "B", questionRef: "2012 HL Paper 2 Q8(a) — Project Maths",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 55,
     rows: [
@@ -54158,7 +54156,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-a.png",
           "srcHash": "436f43e56e698015fd1963a6b9f8fe1a",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. Determine α and β to locate R 24 cm to the right of P and 7 cm higher. Give the angles correct to the nearest degree.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54179,7 +54177,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q8-b", topicId: "maths-2-3", conceptId: "p2-project-q8-b",
     section: "B", questionRef: "2012 HL Paper 2 Q8(b) — Project Maths",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (a) puts R 24 cm right and 7 cm above P.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -54204,7 +54202,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-b.png",
           "srcHash": "efdab34d444a38c83b7c59c1bd61ec68",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (a) puts R 24 cm right and 7 cm above P. In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. In the position from part (a), which causes the greater error in R’s location: a 1° error in α or in β? Justify your answer. For motion through a small angle, assume distance from the starting point equals the arc length travelled.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54225,7 +54223,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q8-c", topicId: "maths-2-3", conceptId: "p2-project-q8-c",
     section: "B", questionRef: "2012 HL Paper 2 Q8(c) — Project Maths",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (b) compares the location errors caused by a 1° error in each angle; for a small angle, the movement is approximately the arc length.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. The answer to part (b) above depends on the particular position of the arm. That is, in certain positions, the location of R is more sensitive to small errors in α than to small errors in β, while in other positions, the reverse is true.",
     questionText: "The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -54249,7 +54247,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-c.png",
           "srcHash": "db8f1dd4a3c4ab0130b4aef06552fa34",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Part (b) compares the location errors caused by a 1° error in each angle; for a small angle, the movement is approximately the arc length. The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. The answer to part (b) above depends on the particular position of the arm. That is, in certain positions, the location of R is more sensitive to small errors in α than to small errors in β, while in other positions, the reverse is true. The answer to part (b) depends on the position of the arm. Describe, with justification, when R’s location is more sensitive to small errors in α than in β, and when the reverse is true.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -54270,7 +54268,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Higher Level — © State Examinations Commission.",
     id: "maths-2012-hl-p2-project-q8-d", topicId: "maths-2-3", conceptId: "p2-project-q8-d",
     section: "B", questionRef: "2012 HL Paper 2 Q8(d) — Project Maths",
-    stem: "The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram.",
+    stem: "The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°.",
     questionText: "Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -54294,7 +54292,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-HL-ask-p2-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2012-HL-ask-p2-q8-d.png",
           "srcHash": "baeb737aac9488ef0bab4d0d1d52aaa8",
-          "alt": "The question as printed on the paper — The robotic arm moves in a vertical plane. P and the segment lengths are fixed; α and β each vary from 0° to 180°. |PQ| = 20 cm and |QR| = 12 cm. Use the original labelled diagram. Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
+          "alt": "The question as printed on the paper — The diagram is a representation of a robotic arm that can move in a vertical plane. The point P is fixed, and so are the lengths of the two segments of the arm. The controller can vary the angles α and β from 0° to 180°. Illustrate all possible locations of R on the coordinate diagram. Take P as the origin and each unit as one centimetre in reality. Both α and β can vary only from 0° to 180°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Higher Level — © State Examinations Commission"
     },
@@ -57421,7 +57419,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-a-i", topicId: "maths-1-2", conceptId: "p2-q7-a-i",
     section: "A", questionRef: "2011 HL Paper 2 Q7(a)(i)",
-    stem: "A team of four is selected from seven girls and five boys.",
+    stem: "A team of four is selected from a group of seven girls and five boys.",
     questionText: "How many different selections are possible?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57443,7 +57441,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-a-i.png",
           "srcHash": "78bb12f48200d4007793aa3e5919e2f5",
-          "alt": "The question as printed on the paper — A team of four is selected from seven girls and five boys. How many different selections are possible?",
+          "alt": "The question as printed on the paper — A team of four is selected from a group of seven girls and five boys. How many different selections are possible?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -57464,7 +57462,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-a-ii", topicId: "maths-1-2", conceptId: "p2-q7-a-ii",
     section: "A", questionRef: "2011 HL Paper 2 Q7(a)(ii)",
-    stem: "A team of four is selected from seven girls and five boys.",
+    stem: "A team of four is selected from a group of seven girls and five boys.",
     questionText: "How many selections include at least one girl?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57487,7 +57485,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-a-ii.png",
           "srcHash": "086308f271b7bf48d719a0d80b4950e8",
-          "alt": "The question as printed on the paper — A team of four is selected from seven girls and five boys. How many selections include at least one girl?",
+          "alt": "The question as printed on the paper — A team of four is selected from a group of seven girls and five boys. How many selections include at least one girl?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -57508,7 +57506,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-b-i", topicId: "maths-1-2", conceptId: "p2-q7-b-i",
     section: "A", questionRef: "2011 HL Paper 2 Q7(b)(i)",
-    stem: "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+    stem: "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. One of the paths from A to H is A-B-D-H.",
     questionText: "One path from A to H is A–B–D–H. List the other two.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57530,7 +57528,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-b-i.png",
           "srcHash": "2e437fd79819caca5c8e95de3bdbd848",
-          "alt": "The question as printed on the paper — A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q. One path from A to H is A–B–D–H. List the other two.",
+          "alt": "The question as printed on the paper — A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. One of the paths from A to H is A-B-D-H. One path from A to H is A–B–D–H. List the other two.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -57551,7 +57549,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-b-ii", topicId: "maths-1-2", conceptId: "p2-q7-b-ii",
     section: "A", questionRef: "2011 HL Paper 2 Q7(b)(ii)",
-    stem: "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+    stem: "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed.",
     questionText: "Find the probability that the marble passes through H or J.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57574,7 +57572,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-b-ii.png",
           "srcHash": "a5cc92ff235e256b59de3b126209f120",
-          "alt": "The question as printed on the paper — A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q. Find the probability that the marble passes through H or J.",
+          "alt": "The question as printed on the paper — A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. Find the probability that the marble passes through H or J.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -57595,7 +57593,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-b-iii", topicId: "maths-1-2", conceptId: "p2-q7-b-iii",
     section: "A", questionRef: "2011 HL Paper 2 Q7(b)(iii)",
-    stem: "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+    stem: "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed.",
     questionText: "Find the probability that the marble lands at N.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57618,7 +57616,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-b-iii.png",
           "srcHash": "10907ce6d27c001df9a8e22e97d6368a",
-          "alt": "The question as printed on the paper — A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q. Find the probability that the marble lands at N.",
+          "alt": "The question as printed on the paper — A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. Find the probability that the marble lands at N.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -57639,7 +57637,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q7-b-iv", topicId: "maths-1-2", conceptId: "p2-q7-b-iv",
     section: "A", questionRef: "2011 HL Paper 2 Q7(b)(iv)",
-    stem: "A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q.",
+    stem: "A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. Two marbles fall from A, one after the other, without affecting each other.",
     questionText: "Two marbles fall independently from A. Find the probability that both land at P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -57661,7 +57659,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q7-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q7-b-iv.png",
           "srcHash": "9f9030e6f6d99cc91cf9f9516151b879",
-          "alt": "The question as printed on the paper — A marble falls from A along the original triangular network. Every path to the bottom row is equally likely. The rows are A; B,C; D,E,F; G,H,J,K; L,M,N,P,Q. Two marbles fall independently from A. Find the probability that both land at P.",
+          "alt": "The question as printed on the paper — A marble falls down from A and must follow one of the paths indicated on the diagram. All paths from A to the bottom row are equally likely to be followed. Two marbles fall from A, one after the other, without affecting each other. Two marbles fall independently from A. Find the probability that both land at P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58252,7 +58250,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-a-i", topicId: "maths-4-1", conceptId: "p2-q10-a-i",
     section: "B", questionRef: "2011 HL Paper 2 Q10(a)(i)",
-    stem: "Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c.",
+    stem: "A Cayley table for the group ({a,b,c},∗) is shown.",
     questionText: "Write down the identity element.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58274,7 +58272,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-a-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-a-i.png",
           "srcHash": "a093aeb8b2a13cdfc5e1b7a452e9b073",
-          "alt": "The question as printed on the paper — Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c. Write down the identity element.",
+          "alt": "The question as printed on the paper — A Cayley table for the group ({a,b,c},∗) is shown. Write down the identity element.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58295,7 +58293,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-a-ii", topicId: "maths-4-1", conceptId: "p2-q10-a-ii",
     section: "B", questionRef: "2011 HL Paper 2 Q10(a)(ii)",
-    stem: "Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c.",
+    stem: "A Cayley table for the group ({a,b,c},∗) is shown.",
     questionText: "Write down the inverse of each element.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58318,7 +58316,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-a-ii.png",
           "srcHash": "aa7b4c763f4663f6cedf333f9d1675d3",
-          "alt": "The question as printed on the paper — Use the original Cayley table for the group ({a, b, c}, *): row a is c,a,b; row b is a,b,c; row c is b,c,a, in column order a,b,c. Write down the inverse of each element.",
+          "alt": "The question as printed on the paper — A Cayley table for the group ({a,b,c},∗) is shown. Write down the inverse of each element.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58339,7 +58337,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-b-i", topicId: "maths-4-1", conceptId: "p2-q10-b-i",
     section: "B", questionRef: "2011 HL Paper 2 Q10(b)(i)",
-    stem: "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D.",
+    stem: "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D.",
     questionText: "Write one element x of order 3 in permutation form, and describe the symmetry geometrically.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -58362,7 +58360,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-b-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-b-i.png",
           "srcHash": "a24605ae6fc782d08634b6e9596e0591",
-          "alt": "The question as printed on the paper — The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Write one element x of order 3 in permutation form, and describe the symmetry geometrically.",
+          "alt": "The question as printed on the paper — A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Write one element x of order 3 in permutation form, and describe the symmetry geometrically.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58383,7 +58381,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-b-ii", topicId: "maths-4-1", conceptId: "p2-q10-b-ii",
     section: "B", questionRef: "2011 HL Paper 2 Q10(b)(ii)",
-    stem: "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D.",
+    stem: "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D.",
     questionText: "Write one element y of order 2 in permutation form, and describe the symmetry geometrically.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -58406,7 +58404,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-b-ii.png",
           "srcHash": "33ede541b450e01e1cb1e14a943e1a6b",
-          "alt": "The question as printed on the paper — The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Write one element y of order 2 in permutation form, and describe the symmetry geometrically.",
+          "alt": "The question as printed on the paper — A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Write one element y of order 2 in permutation form, and describe the symmetry geometrically.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58427,7 +58425,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-b-iii", topicId: "maths-4-1", conceptId: "p2-q10-b-iii",
     section: "B", questionRef: "2011 HL Paper 2 Q10(b)(iii)",
-    stem: "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description.",
+    stem: "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D.",
     questionText: "Show that x ∘ y ≠ y ∘ x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -58450,7 +58448,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-b-iii.png",
           "srcHash": "eda6d736f1acc4f88442ec886dfe9a82",
-          "alt": "The question as printed on the paper — The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description. Show that x ∘ y ≠ y ∘ x.",
+          "alt": "The question as printed on the paper — A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Show that x ∘ y ≠ y ∘ x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58471,7 +58469,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-b-iv", topicId: "maths-4-1", conceptId: "p2-q10-b-iv",
     section: "B", questionRef: "2011 HL Paper 2 Q10(b)(iv)",
-    stem: "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description.",
+    stem: "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let S be the set {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity transformation.",
     questionText: "Let S = {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity. Show that S is not closed under composition.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58494,7 +58492,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-b-iv.png",
           "srcHash": "583a8a8e84fb4473ea003cb59550c3de",
-          "alt": "The question as printed on the paper — The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description. Let S = {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity. Show that S is not closed under composition.",
+          "alt": "The question as printed on the paper — A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let S be the set {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity transformation. Let S = {e, x, y, x ∘ y, y ∘ x, x ∘ x}, where e is the identity. Show that S is not closed under composition.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58515,7 +58513,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p2-q10-b-v", topicId: "maths-4-1", conceptId: "p2-q10-b-v",
     section: "B", questionRef: "2011 HL Paper 2 Q10(b)(v)",
-    stem: "The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description. The preceding tasks show x ∘ y ≠ y ∘ x and that S = {e, x, y, x ∘ y, y ∘ x, x ∘ x} is not closed.",
+    stem: "A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let H be a subgroup of G. Let x ∈ H and y ∈ H.",
     questionText: "Let H be a subgroup of G with x and y in H. Show that H = G.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58538,7 +58536,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q10-b-v",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q10-b-v.png",
           "srcHash": "4e38d80c4df944988ec8b2ca0a6fccc0",
-          "alt": "The question as printed on the paper — The twelve rotational symmetries of a regular tetrahedron form a group G under composition. Represent symmetries as permutations of the vertices A, B, C and D. Choose x of order 3 and y of order 2, giving each permutation and its geometrical description. The preceding tasks show x ∘ y ≠ y ∘ x and that S = {e, x, y, x ∘ y, y ∘ x, x ∘ x} is not closed. Let H be a subgroup of G with x and y in H. Show that H = G.",
+          "alt": "The question as printed on the paper — A regular tetrahedron has twelve rotational symmetries. These form a group G under composition, ∘. The symmetries can be represented as permutations of the vertices A, B, C and D. Let H be a subgroup of G. Let x ∈ H and y ∈ H. Let H be a subgroup of G with x and y in H. Show that H = G.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },
@@ -58949,7 +58947,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2011 Higher Level — © State Examinations Commission.",
     id: "maths-2011-hl-p1-project-q2-b", topicId: "maths-3-1", conceptId: "p1-project-q2-b",
     section: "A", questionRef: "2011 HL Paper 1 Q2(b)(i), (b)(ii) — Project Maths",
-    stem: "A complex number z has modulus greater than 1. The three numbers z, z² and z³ are shown on the original Argand diagram; one lies on the imaginary axis.",
+    stem: "A complex number z has modulus greater than 1. The three numbers z, z², and z³ are shown on the Argand diagram. One of them lies on the imaginary axis, as shown.",
     questionText: "Label the three points to show which corresponds to each number. Find θ, the argument of z.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -58971,7 +58969,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p1-project-q2-b-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p1-project-q2-b-i.png",
           "srcHash": "1bb59c3400a52336357f8021305b75d3",
-          "alt": "The question as printed on the paper — A complex number z has modulus greater than 1. The three numbers z, z² and z³ are shown on the original Argand diagram; one lies on the imaginary axis. Label the three points to show which corresponds to each number. Find θ, the argument of z.",
+          "alt": "The question as printed on the paper — A complex number z has modulus greater than 1. The three numbers z, z², and z³ are shown on the Argand diagram. One of them lies on the imaginary axis, as shown. Label the three points to show which corresponds to each number. Find θ, the argument of z.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -64168,7 +64166,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q5-b-i", topicId: "maths-2-3", conceptId: "p2-q5-b-i",
     section: "A", questionRef: "2010 HL Paper 2 Q5(b)(i)",
-    stem: "The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram.",
+    stem: "A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram.",
     questionText: "Using the cosine rule, show that cos A + cos C = 7/8.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -64190,7 +64188,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q5-b-i.png",
           "srcHash": "ee072c8f7efbbac1abdacabc05c2c818",
-          "alt": "The question as printed on the paper — The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram. Using the cosine rule, show that cos A + cos C = 7/8.",
+          "alt": "The question as printed on the paper — A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram. Using the cosine rule, show that cos A + cos C = 7/8.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -64211,7 +64209,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q5-b-ii", topicId: "maths-2-3", conceptId: "p2-q5-b-ii",
     section: "A", questionRef: "2010 HL Paper 2 Q5(b)(ii)",
-    stem: "The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram.",
+    stem: "A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram.",
     questionText: "Show that cos(A + C) = −9/16.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -64233,7 +64231,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q5-b-ii.png",
           "srcHash": "8b8d36178b6b38dbdbd233cd3a098f3c",
-          "alt": "The question as printed on the paper — The triangle has sides 4, 5 and 6, with angles A, B and C labelled in the original diagram. Show that cos(A + C) = −9/16.",
+          "alt": "The question as printed on the paper — A triangle has sides of lengths 4, 5 and 6. The angles of the triangle are A, B and C, as in the diagram. Show that cos(A + C) = −9/16.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -64297,7 +64295,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q5-c-ii", topicId: "maths-2-3", conceptId: "p2-q5-c-ii",
     section: "A", questionRef: "2010 HL Paper 2 Q5(c)(ii)",
-    stem: "Use the identity (cos A + cos B)² + (sin A + sin B)² = 2 + 2 cos(A − B).",
     questionText: "Hence solve (cos 4x + cos x)² + (sin 4x + sin x)² = 2 + 2√3 sin 3x for 0° ≤ x ≤ 360°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -64319,7 +64316,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q5-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q5-c-ii.png",
           "srcHash": "bf963397ed697c650f7b2e7e0f016268",
-          "alt": "The question as printed on the paper — Use the identity (cos A + cos B)² + (sin A + sin B)² = 2 + 2 cos(A − B). Hence solve (cos 4x + cos x)² + (sin 4x + sin x)² = 2 + 2√3 sin 3x for 0° ≤ x ≤ 360°.",
+          "alt": "The question as printed on the paper — Hence solve (cos 4x + cos x)² + (sin 4x + sin x)² = 2 + 2√3 sin 3x for 0° ≤ x ≤ 360°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65199,7 +65196,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-a-i", topicId: "maths-4-1", conceptId: "p2-q10-a-i",
     section: "B", questionRef: "2010 HL Paper 2 Q10(a)(i)",
-    stem: "The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer.",
+    stem: "The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}.",
     questionText: "Find the identity element.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -65221,7 +65218,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-a-i",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-a-i.png",
           "srcHash": "33ec9b46ece06922c32f33f0632ccb4a",
-          "alt": "The question as printed on the paper — The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer. Find the identity element.",
+          "alt": "The question as printed on the paper — The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}. Find the identity element.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65243,7 +65240,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-a-ii", topicId: "maths-4-1", conceptId: "p2-q10-a-ii",
     section: "B", questionRef: "2010 HL Paper 2 Q10(a)(ii)",
-    stem: "The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer.",
+    stem: "The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}.",
     questionText: "Express the inverse of x in terms of x.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -65265,7 +65262,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-a-ii.png",
           "srcHash": "a8026e3bb97faff595255765377a13dd",
-          "alt": "The question as printed on the paper — The operation is x ∗ y = x + y − xy. See the original printed domain and the source correction attached to the answer. Express the inverse of x in terms of x.",
+          "alt": "The question as printed on the paper — The binary operation ∗ is defined by x ∗ y = x + y − xy, where x, y ∈ ℝ\\{−1}. Express the inverse of x in terms of x.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65287,7 +65284,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-b-i", topicId: "maths-4-1", conceptId: "p2-q10-b-i",
     section: "B", questionRef: "2010 HL Paper 2 Q10(b)(i)",
-    stem: "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition.",
+    stem: "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition.",
     questionText: "Write down the inverses of b and d.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -65309,7 +65306,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-b-i.png",
           "srcHash": "bba99348a79d68f17b37ef1c9ad34956",
-          "alt": "The question as printed on the paper — G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. Write down the inverses of b and d.",
+          "alt": "The question as printed on the paper — G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. Write down the inverses of b and d.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65330,7 +65327,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-b-ii", topicId: "maths-4-1", conceptId: "p2-q10-b-ii",
     section: "B", questionRef: "2010 HL Paper 2 Q10(b)(ii)",
-    stem: "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition.",
+    stem: "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition.",
     questionText: "Verify that (b ∘ d)⁻¹ = d⁻¹ ∘ b⁻¹.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -65352,7 +65349,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-b-ii.png",
           "srcHash": "28b0d835c74a3cf9326c82011ea05373",
-          "alt": "The question as printed on the paper — G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. Verify that (b ∘ d)⁻¹ = d⁻¹ ∘ b⁻¹.",
+          "alt": "The question as printed on the paper — G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. Verify that (b ∘ d)⁻¹ = d⁻¹ ∘ b⁻¹.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65373,7 +65370,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-b-iii", topicId: "maths-4-1", conceptId: "p2-q10-b-iii",
     section: "B", questionRef: "2010 HL Paper 2 Q10(b)(iii)",
-    stem: "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition.",
+    stem: "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition.",
     questionText: "Write down all subgroups of G of order 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -65395,7 +65392,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-b-iii.png",
           "srcHash": "63a7b74070eef1ed495dde02a0fea530",
-          "alt": "The question as printed on the paper — G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. Write down all subgroups of G of order 2.",
+          "alt": "The question as printed on the paper — G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. Write down all subgroups of G of order 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65416,7 +65413,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-b-iv", topicId: "maths-4-1", conceptId: "p2-q10-b-iv",
     section: "B", questionRef: "2010 HL Paper 2 Q10(b)(iv)",
-    stem: "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition.",
+    stem: "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition.",
     questionText: "K is the subgroup of G of order 3. List its elements.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -65438,7 +65435,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-b-iv.png",
           "srcHash": "eafcd12a052fed46588e4030741650b1",
-          "alt": "The question as printed on the paper — G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. K is the subgroup of G of order 3. List its elements.",
+          "alt": "The question as printed on the paper — G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. K is the subgroup of G of order 3. List its elements.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -65459,7 +65456,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-q10-b-v", topicId: "maths-4-1", conceptId: "p2-q10-b-v",
     section: "B", questionRef: "2010 HL Paper 2 Q10(b)(v)",
-    stem: "G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. K is the subgroup of order 3. H = {1, w, w²} is a group under multiplication, where w³ = 1.",
+    stem: "G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. H is a group under multiplication, where H = {1, w, w²} and w³ = 1.",
     questionText: "Give an isomorphism from K under composition to H under multiplication, fully justifying that it is an isomorphism.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -65481,7 +65478,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-q10-b-v",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-q10-b-v.png",
           "srcHash": "aa76b7da0f2930bb488a64b84fcbcfae",
-          "alt": "The question as printed on the paper — G is the group of the six permutations of {1, 2, 3} labelled a, b, c, d, f and g in the original table. The operation is composition. K is the subgroup of order 3. H = {1, w, w²} is a group under multiplication, where w³ = 1. Give an isomorphism from K under composition to H under multiplication, fully justifying that it is an isomorphism.",
+          "alt": "The question as printed on the paper — G is the set of permutations of {1, 2, 3} and the six elements of G are as follows: (G, ∘) is a group, where ∘ denotes composition. H is a group under multiplication, where H = {1, w, w²} and w³ = 1. Give an isomorphism from K under composition to H under multiplication, fully justifying that it is an isomorphism.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level — © State Examinations Commission"
     },
@@ -66448,7 +66445,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-a", topicId: "maths-1-6", conceptId: "p2-project-q7-a",
     section: "B", questionRef: "2010 HL Paper 2 Q7(a) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
     questionText: "Estimate the correlation coefficient from the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66470,7 +66467,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-a.png",
           "srcHash": "82f1ff40a9ee79fb2fbde036f23325bf",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Estimate the correlation coefficient from the diagram.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. Estimate the correlation coefficient from the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66491,7 +66488,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-b", topicId: "maths-1-6", conceptId: "p2-project-q7-b",
     section: "B", questionRef: "2010 HL Paper 2 Q7(b) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
     questionText: "Circle the outlier and write down both the person’s age and maximum heart rate.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66513,7 +66510,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-b.png",
           "srcHash": "0efd855d3918241056087cca34c42b67",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Circle the outlier and write down both the person’s age and maximum heart rate.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. Circle the outlier and write down both the person’s age and maximum heart rate.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66534,7 +66531,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-c", topicId: "maths-1-6", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2010 HL Paper 2 Q7(c) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The line of best fit is shown on the diagram.",
     questionText: "Use the line of best fit to estimate the maximum heart rate of a 44-year-old person.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66556,7 +66553,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-c.png",
           "srcHash": "f967dd9e67067464d0e7d09381dcbb79",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Use the line of best fit to estimate the maximum heart rate of a 44-year-old person.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The line of best fit is shown on the diagram. Use the line of best fit to estimate the maximum heart rate of a 44-year-old person.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66577,7 +66574,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-d", topicId: "maths-1-6", conceptId: "p2-project-q7-d",
     section: "B", questionRef: "2010 HL Paper 2 Q7(d) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
     questionText: "Take suitable readings from the diagram and calculate the slope of the line of best fit.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66600,7 +66597,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-d",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-d.png",
           "srcHash": "6346de4a3e60929bc6078e2507def9ad",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Take suitable readings from the diagram and calculate the slope of the line of best fit.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. Take suitable readings from the diagram and calculate the slope of the line of best fit.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66621,7 +66618,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-e", topicId: "maths-1-6", conceptId: "p2-project-q7-e",
     section: "B", questionRef: "2010 HL Paper 2 Q7(e) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Part (d) asks for its slope.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below.",
     questionText: "Find the equation of the line of best fit in the form MHR = a − b × age.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66644,7 +66641,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-e.png",
           "srcHash": "3714c01c743d35e8305dd73603738f13",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. Part (d) asks for its slope. Find the equation of the line of best fit in the form MHR = a − b × age.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. Find the equation of the line of best fit in the form MHR = a − b × age.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66665,7 +66662,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-f", topicId: "maths-1-6", conceptId: "p2-project-q7-f",
     section: "B", questionRef: "2010 HL Paper 2 Q7(f) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. First find the best-fit equation in the form MHR = a − b × age.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The researchers compared their new rule for estimating maximum heart rate to an older rule. The older rule is: MHR = 220 − age. The two rules can give different estimates of a person’s maximum heart rate.",
     questionText: "Compare the new rule with MHR = 220 − age. Describe how their agreement varies with age, and illustrate your answer with two examples.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66688,7 +66685,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-f.png",
           "srcHash": "cbaff04af85311a025e869e3993a8782",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. First find the best-fit equation in the form MHR = a − b × age. Compare the new rule with MHR = 220 − age. Describe how their agreement varies with age, and illustrate your answer with two examples.",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. The researchers compared their new rule for estimating maximum heart rate to an older rule. The older rule is: MHR = 220 − age. The two rules can give different estimates of a person’s maximum heart rate. Compare the new rule with MHR = 220 − age. Describe how their agreement varies with age, and illustrate your answer with two examples.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66709,7 +66706,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q7-g", topicId: "maths-1-6", conceptId: "p2-project-q7-g",
     section: "B", questionRef: "2010 HL Paper 2 Q7(g) — Project Maths",
-    stem: "The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. The older rule is MHR = 220 − age; first obtain the new rule from the fitted line.",
+    stem: "A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. A particular exercise programme is based on the idea that a person will get most benefit by exercising at 75% of their estimated MHR. A 65-year-old man has been following this programme, using the old rule for estimating MHR.",
     questionText: "In the stated exercise programme, a 65-year-old uses 75% of estimated MHR. What change does replacing the old rule with the researchers’ new rule imply?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66732,7 +66729,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q7-g",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q7-g.png",
           "srcHash": "459d46a36ebb7ba41e348812c4fa8a1b",
-          "alt": "The question as printed on the paper — The scatter plot shows simulated data based on a 2001 study of the maximum heart rates of 514 adults, in beats per minute, compared with age. The original graph, best-fit line and source attribution are retained. The older rule is MHR = 220 − age; first obtain the new rule from the fitted line. In the stated exercise programme, a 65-year-old uses 75% of estimated MHR. What change does replacing the old rule with the researchers’ new rule imply?",
+          "alt": "The question as printed on the paper — A person’s maximum heart rate is the highest rate at which their heart beats during certain extreme kinds of exercise. It is measured in beats per minute (bpm). It can be measured under controlled conditions. As part of a study in 2001, researchers measured the maximum heart rate of 514 adults and compared it to each person’s age. The results were like those shown in the scatter plot below. A particular exercise programme is based on the idea that a person will get most benefit by exercising at 75% of their estimated MHR. A 65-year-old man has been following this programme, using the old rule for estimating MHR. In the stated exercise programme, a 65-year-old uses 75% of estimated MHR. What change does replacing the old rule with the researchers’ new rule imply?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66753,7 +66750,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q8-a", topicId: "maths-2-2", conceptId: "p2-project-q8-a",
     section: "B", questionRef: "2010 HL Paper 2 Q8(a) — Project Maths",
-    stem: "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+    stem: "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
     questionText: "Draw the coordinate axes with the lighthouse as origin, the east–west line as the x-axis and kilometres as units.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -66776,7 +66773,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q8-a.png",
           "srcHash": "27dde3d3cddb7333672fcd57d466e1b4",
-          "alt": "The question as printed on the paper — At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Draw the coordinate axes with the lighthouse as origin, the east–west line as the x-axis and kilometres as units.",
+          "alt": "The question as printed on the paper — A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3). Draw the coordinate axes with the lighthouse as origin, the east–west line as the x-axis and kilometres as units.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66797,7 +66794,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q8-b", topicId: "maths-2-2", conceptId: "p2-project-q8-b",
     section: "B", questionRef: "2010 HL Paper 2 Q8(b) — Project Maths",
-    stem: "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+    stem: "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
     questionText: "Find the equation of the line along which the ship is moving.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66819,7 +66816,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q8-b.png",
           "srcHash": "36442709ce6e5bf1e7fb4e9047446355",
-          "alt": "The question as printed on the paper — At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Find the equation of the line along which the ship is moving.",
+          "alt": "The question as printed on the paper — A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3). Find the equation of the line along which the ship is moving.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66840,7 +66837,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q8-c", topicId: "maths-2-2", conceptId: "p2-project-q8-c",
     section: "B", questionRef: "2010 HL Paper 2 Q8(c) — Project Maths",
-    stem: "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units.",
+    stem: "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
     questionText: "Find the shortest distance between the ship and the lighthouse during the journey.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66862,7 +66859,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q8-c.png",
           "srcHash": "9faad97b9b10a1b6633ed7d4a2c1e8e7",
-          "alt": "The question as printed on the paper — At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Find the shortest distance between the ship and the lighthouse during the journey.",
+          "alt": "The question as printed on the paper — A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3). Find the shortest distance between the ship and the lighthouse during the journey.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66883,7 +66880,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q8-d", topicId: "maths-2-3", conceptId: "p2-project-q8-d",
     section: "B", questionRef: "2010 HL Paper 2 Q8(d) — Project Maths",
-    stem: "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance.",
+    stem: "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
     questionText: "At what time is the ship closest to the lighthouse?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -66906,7 +66903,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q8-d.png",
           "srcHash": "946152882cf182f8c4647820a46140d1",
-          "alt": "The question as printed on the paper — At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance. At what time is the ship closest to the lighthouse?",
+          "alt": "The question as printed on the paper — A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3). At what time is the ship closest to the lighthouse?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -66927,7 +66924,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q8-e", topicId: "maths-2-3", conceptId: "p2-project-q8-e",
     section: "B", questionRef: "2010 HL Paper 2 Q8(e) — Project Maths",
-    stem: "At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance.",
+    stem: "A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3).",
     questionText: "Visibility is limited to 9 km. For how many minutes in total is the ship visible from the lighthouse?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -66950,7 +66947,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q8-e.png",
           "srcHash": "15942f239b567ac81fc7f0eb91b01c97",
-          "alt": "The question as printed on the paper — At noon a ship is 10 km due south of a lighthouse. It travels at 15 km/h on a bearing θ = tan⁻¹(4/3). Use the original diagram; the lighthouse is the coordinate origin and the east–west line is the x-axis, with kilometres as units. Part (c) asks for the shortest distance. Visibility is limited to 9 km. For how many minutes in total is the ship visible from the lighthouse?",
+          "alt": "The question as printed on the paper — A ship is 10 km due South of a lighthouse at noon. The ship is travelling at 15 km/h on a bearing of θ, as shown below, where θ = tan⁻¹(4/3). Visibility is limited to 9 km. For how many minutes in total is the ship visible from the lighthouse?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -67145,7 +67142,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q9b-b-i", topicId: "maths-2-3", conceptId: "p2-project-q9b-b-i",
     section: "B", questionRef: "2010 HL Paper 2 Q9B(b)(i) — Project Maths",
-    stem: "The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram.",
+    stem: "Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|.",
     questionText: "Calculate AB in metres, correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -67167,7 +67164,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q9B-b-i",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q9B-b-i.png",
           "srcHash": "b1c490d6917ead7bec4af806ab5bb70a",
-          "alt": "The question as printed on the paper — The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram. Calculate AB in metres, correct to two decimal places.",
+          "alt": "The question as printed on the paper — Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|. Calculate AB in metres, correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },
@@ -67188,7 +67185,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2010 Higher Level — © State Examinations Commission.",
     id: "maths-2010-hl-p2-project-q9b-b-ii", topicId: "maths-2-3", conceptId: "p2-project-q9b-b-ii",
     section: "B", questionRef: "2010 HL Paper 2 Q9B(b)(ii) — Project Maths",
-    stem: "The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram. Part (i) asks for AB to two decimal places.",
+    stem: "Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|.",
     questionText: "Calculate the total length of timber required to make the truss.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -67210,7 +67207,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2010-HL-ask-p2-project-q9B-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2010-HL-ask-p2-project-q9B-b-ii.png",
           "srcHash": "89713df0da1141b8298a9e4fcd97bf99",
-          "alt": "The question as printed on the paper — The roof truss has AC = 6 m and pitch 35°. AD = DE = EC and AF = FB = BG = GC. Use the original complete truss diagram. Part (i) asks for AB to two decimal places. Calculate the total length of timber required to make the truss.",
+          "alt": "The question as printed on the paper — Roofs of buildings are often supported by frameworks of timber called roof trusses. A quantity surveyor needs to find the total length of timber needed in order to make the triangular truss shown below. The length of [AC] is 6 metres, and the pitch of the roof is 35°, as shown. |AD| = |DE| = |EC| and |AF| = |FB| = |BG| = |GC|. Calculate the total length of timber required to make the truss.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2010 Higher Level Project Maths — © State Examinations Commission"
     },

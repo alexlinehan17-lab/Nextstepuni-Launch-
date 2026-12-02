@@ -408,7 +408,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: less heat loss, so the house is more energy efficient; lower energy bills.",
+            "contextNote": "• Insulation will reduce heat loss in the house making it more energy efficient.\n• To lower energy bills in the house",
             "permittedMarks": [
               0,
               1,
@@ -573,7 +573,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for sloped ceiling",
             "marks": 4,
-            "contextNote": "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.",
+            "contextNote": "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)",
             "permittedMarks": [
               0,
               1,
@@ -677,7 +677,7 @@
             "kind": "criterion",
             "verbatim": "Note",
             "marks": 7,
-            "contextNote": "Such as: a skylight, a dormer window, a ridge roof-light or a sun tunnel.",
+            "contextNote": "• Skylight\n• Dormer window\n• Ridge roof-light\n• Sun tunnel",
             "permittedMarks": [
               0,
               1,
@@ -787,7 +787,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 6,
-            "contextNote": "Such as: less heat loss, so the house is more energy efficient; lower energy bills.",
+            "contextNote": "• Insulation will reduce heat loss in the house making it more energy efficient.\n• To lower energy bills in the house",
             "permittedMarks": [
               0,
               1,
@@ -879,7 +879,7 @@
             "kind": "criterion",
             "verbatim": "Preferred insulation type for sloped ceiling",
             "marks": 4,
-            "contextNote": "Such as: expanded polystyrene (EPS), phenolic, polyisocyanurate (PIR) or extruded polystyrene (XPS); the method notes also name wood fibre and sheep’s wool.",
+            "contextNote": "• Expanded polystyrene EPS\n• Phenolic\n• Polyisocyanurate (PIR)\n• Extruded Polystyrene (XPS)",
             "permittedMarks": [
               0,
               1,
@@ -907,7 +907,7 @@
             "kind": "criterion",
             "verbatim": "Note",
             "marks": 7,
-            "contextNote": "Such as: a skylight, a dormer window, a ridge roof-light or a sun tunnel.",
+            "contextNote": "• Skylight\n• Dormer window\n• Ridge roof-light\n• Sun tunnel",
             "permittedMarks": [
               0,
               1,
@@ -1539,7 +1539,7 @@
             "kind": "criterion",
             "verbatim": "House position",
             "marks": 6,
-            "contextNote": "Such as: placed for a south-facing façade and solar gain, with room for front and rear gardens, existing trees as shelter, privacy, set back from the road.",
+            "contextNote": "• House positioned to allow south facing façade.\n• House position leaves room for a large front and rear garden\n• Existing trees utilised for shelter barrier\n• Positioned to allow maximum solar gain\n• House positioned for privacy\n• House set back from the road to minimise visual impact",
             "permittedMarks": [
               0,
               1,
@@ -1555,7 +1555,7 @@
             "kind": "criterion",
             "verbatim": "Entrance to the site",
             "marks": 6,
-            "contextNote": "Such as: off the secondary road for safe entry and exit, clear of existing trees, with a clear line of sight both ways and sidewalls splayed at 45°.",
+            "contextNote": "• Entrance off secondary road for safe entry and exit\n• Position entry to minimise disturbance to existing trees\n• Entrance positioned to give clear line of sight in both directions\n• Sidewalls splayed at 45° for clear vision when exiting",
             "permittedMarks": [
               0,
               1,
@@ -1571,7 +1571,7 @@
             "kind": "criterion",
             "verbatim": "Driveway to the house",
             "marks": 6,
-            "contextNote": "Such as: short to save materials and cost, gently curved to reduce visual impact, to the north of the house, allowing parking to the rear.",
+            "contextNote": "• Shorter driveways save on materials and cost\n• Driveway gently curved to minimise visual impact\n• Driveway positioned to the north of house to limit obstruction of views\n• Driveway positioned to allow parking to the rear.",
             "permittedMarks": [
               0,
               1,
@@ -1668,7 +1668,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: quieter, cleaner air, nature and views, more space and privacy for the money, more affordable sites.",
+            "contextNote": "• The countryside is generally much quieter than urban areas, with less noise pollution\n• Living in the countryside surrounded by nature can improve mental health\n• Sites in the countryside can be more affordable than in towns and cities\n• The countryside can provide beautiful views of the landscape\n• The air quality in rural areas is usually better due to less industrial activity and fewer vehicles\n• Rural areas often have lower housing costs compared to towns\n• You can get more space for your money, which may allow you to build a larger home or have a bigger garden.\n• The countryside is less densely populated allowing for greater privacy",
             "permittedMarks": [
               0,
               1,
@@ -1684,7 +1684,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 6,
-            "contextNote": "Such as: amenities and services far away; car dependence and a larger carbon footprint; limited public transport; weaker internet or phone connections; isolation.",
+            "contextNote": "• Amenities and services like healthcare, schools, and shopping may be far away\n• More dependence on a car in the countryside which increases your carbon footprint\n• The infrastructure in rural areas can be less developed, which means limited public transportation\n• Internet or phone connections can often be more restricted\n• For some, living in the countryside can be quite isolated compared to a town\nAny other suitable detail will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -1838,7 +1838,7 @@
             "kind": "criterion",
             "verbatim": "House position",
             "marks": 6,
-            "contextNote": "Such as: placed for a south-facing façade and solar gain, with room for front and rear gardens, existing trees as shelter, privacy, set back from the road.",
+            "contextNote": "• House positioned to allow south facing façade.\n• House position leaves room for a large front and rear garden\n• Existing trees utilised for shelter barrier\n• Positioned to allow maximum solar gain\n• House positioned for privacy\n• House set back from the road to minimise visual impact",
             "permittedMarks": [
               0,
               1,
@@ -1854,7 +1854,7 @@
             "kind": "criterion",
             "verbatim": "Entrance to the site",
             "marks": 6,
-            "contextNote": "Such as: off the secondary road for safe entry and exit, clear of existing trees, with a clear line of sight both ways and sidewalls splayed at 45°.",
+            "contextNote": "• Entrance off secondary road for safe entry and exit\n• Position entry to minimise disturbance to existing trees\n• Entrance positioned to give clear line of sight in both directions\n• Sidewalls splayed at 45° for clear vision when exiting",
             "permittedMarks": [
               0,
               1,
@@ -1870,7 +1870,7 @@
             "kind": "criterion",
             "verbatim": "Driveway to the house",
             "marks": 6,
-            "contextNote": "Such as: short to save materials and cost, gently curved to reduce visual impact, to the north of the house, allowing parking to the rear.",
+            "contextNote": "• Shorter driveways save on materials and cost\n• Driveway gently curved to minimise visual impact\n• Driveway positioned to the north of house to limit obstruction of views\n• Driveway positioned to allow parking to the rear.",
             "permittedMarks": [
               0,
               1,
@@ -1886,7 +1886,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: quieter, cleaner air, nature and views, more space and privacy for the money, more affordable sites.",
+            "contextNote": "• The countryside is generally much quieter than urban areas, with less noise pollution\n• Living in the countryside surrounded by nature can improve mental health\n• Sites in the countryside can be more affordable than in towns and cities\n• The countryside can provide beautiful views of the landscape\n• The air quality in rural areas is usually better due to less industrial activity and fewer vehicles\n• Rural areas often have lower housing costs compared to towns\n• You can get more space for your money, which may allow you to build a larger home or have a bigger garden.\n• The countryside is less densely populated allowing for greater privacy",
             "permittedMarks": [
               0,
               1,
@@ -1902,7 +1902,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 6,
-            "contextNote": "Such as: amenities and services far away; car dependence and a larger carbon footprint; limited public transport; weaker internet or phone connections; isolation.",
+            "contextNote": "• Amenities and services like healthcare, schools, and shopping may be far away\n• More dependence on a car in the countryside which increases your carbon footprint\n• The infrastructure in rural areas can be less developed, which means limited public transportation\n• Internet or phone connections can often be more restricted\n• For some, living in the countryside can be quite isolated compared to a town\nAny other suitable detail will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -2995,7 +2995,7 @@
             "kind": "criterion",
             "verbatim": "Risk 1",
             "marks": 6,
-            "contextNote": "Such as: slipping and falling from scaffolding or a roof; a ladder or platform giving way.",
+            "contextNote": "• Workers may slip and fall from a height when on scaffolding or rooftops\n• A ladder or platform could give way causing a worker to fall",
             "permittedMarks": [
               0,
               1,
@@ -3103,7 +3103,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 7,
-            "contextNote": "Such as: safe, stable scaffolding and ladders for access; guardrails around the roof perimeter; a safety harness attached to secure anchor points; ladders at the correct angle extending enough to give a secure handhold onto the roof; an inspection of the roof structure by a qualified worker; non-slip boots.",
+            "contextNote": "• Safe and stable scaffolding and ladders should be used to provide access to the roof\n• installing guardrails around the perimeter can prevent workers from accidentally falling off the roof\n• A safety harness which is attached to secure anchor points can be worn by workers\n• Ladders should be placed at the correct angle and extend adequately to provide a secure handhold when workers step onto the roof\n• A qualified construction worker should inspect the roof structure to ensure that it can safely support the weight of the workers and equipment\n• Proper non-slip boots should be worn to reduce the risk of slipping on the roof’s surface",
             "permittedMarks": [
               0,
               1,
@@ -3345,7 +3345,7 @@
             "kind": "criterion",
             "verbatim": "Risk 1",
             "marks": 6,
-            "contextNote": "Such as: slipping and falling from scaffolding or a roof; a ladder or platform giving way.",
+            "contextNote": "• Workers may slip and fall from a height when on scaffolding or rooftops\n• A ladder or platform could give way causing a worker to fall",
             "permittedMarks": [
               0,
               1,
@@ -3377,7 +3377,7 @@
             "kind": "criterion",
             "verbatim": "Notes",
             "marks": 7,
-            "contextNote": "Such as: safe, stable scaffolding and ladders for access; guardrails around the roof perimeter; a safety harness attached to secure anchor points; ladders at the correct angle extending enough to give a secure handhold onto the roof; an inspection of the roof structure by a qualified worker; non-slip boots.",
+            "contextNote": "• Safe and stable scaffolding and ladders should be used to provide access to the roof\n• installing guardrails around the perimeter can prevent workers from accidentally falling off the roof\n• A safety harness which is attached to secure anchor points can be worn by workers\n• Ladders should be placed at the correct angle and extend adequately to provide a secure handhold when workers step onto the roof\n• A qualified construction worker should inspect the roof structure to ensure that it can safely support the weight of the workers and equipment\n• Proper non-slip boots should be worn to reduce the risk of slipping on the roof’s surface",
             "permittedMarks": [
               0,
               1,
@@ -3517,7 +3517,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: quicker to construct than concrete block; can be prefabricated in a factory, with less time on site.",
+            "contextNote": "• Timber frame can be quicker to construct than traditional concrete block construction\n• The office can be prefabricated in a factory leading to less time on site",
             "permittedMarks": [
               0,
               1,
@@ -3871,7 +3871,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.",
+            "contextNote": "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house",
             "permittedMarks": [
               0,
               1,
@@ -3965,7 +3965,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 6,
-            "contextNote": "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.",
+            "contextNote": "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -4059,7 +4059,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.",
+            "contextNote": "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house",
             "permittedMarks": [
               0,
               1,
@@ -4075,7 +4075,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 6,
-            "contextNote": "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.",
+            "contextNote": "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -4187,7 +4187,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1",
             "marks": 5,
-            "contextNote": "Such as: quicker to construct than concrete block; can be prefabricated in a factory, with less time on site.",
+            "contextNote": "• Timber frame can be quicker to construct than traditional concrete block construction\n• The office can be prefabricated in a factory leading to less time on site",
             "permittedMarks": [
               0,
               1,
@@ -4382,7 +4382,7 @@
             "kind": "criterion",
             "verbatim": "Advantage",
             "marks": 6,
-            "contextNote": "Such as: a clear boundary between work and home life; fewer household interruptions; adds value to the home; frees space in the house.",
+            "contextNote": "• Creates a clear boundary between work and home life\n• Easier to concentrate when away from household noise and interruptions.\n• A garden office can increase the value of your home\n• Lessens the impact on the household\n• The office does not take up space within the house",
             "permittedMarks": [
               0,
               1,
@@ -4398,7 +4398,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage",
             "marks": 6,
-            "contextNote": "Such as: the cost of building it and providing electricity and internet; it may need planning permission; it can be cold if not built to a high standard; a smaller garden; ongoing maintenance.",
+            "contextNote": "• It can be expensive to create the separate office and provide required services such as electricity, internet\n• May also require planning permission depending on size and location\n• Can be cold and uncomfortable to work in if not constructed to a high standard\n• Reduces the size of your garden\n• Will require on-going maintenance to keep it in good condition\nAny other valid reason will be accepted.",
             "permittedMarks": [
               0,
               1,
@@ -4635,7 +4635,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 6,
-            "contextNote": "Such as: extra usable living space without much cost; a space for entertaining, dining and relaxing in good weather, BBQs and parties.",
+            "contextNote": "• Creates an additional usable living space without much cost\n• Provides a space for entertaining, dining, relaxing, especially in good weather\n• Creates a natural space for BBQs and parties\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -4924,7 +4924,7 @@
             "kind": "criterion",
             "verbatim": "Suggested use 1",
             "marks": 6,
-            "contextNote": "Such as: a safe play area for children, with slides or trampolines; growing plants and flowers.",
+            "contextNote": "• Provide a safe play area for kids\n• Space for slides, trampolines etc\n• A garden can allow you grow plants and flowers\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -5032,7 +5032,7 @@
             "kind": "criterion",
             "verbatim": "Reason 1",
             "marks": 6,
-            "contextNote": "Such as: extra usable living space without much cost; a space for entertaining, dining and relaxing in good weather, BBQs and parties.",
+            "contextNote": "• Creates an additional usable living space without much cost\n• Provides a space for entertaining, dining, relaxing, especially in good weather\n• Creates a natural space for BBQs and parties\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -5172,7 +5172,7 @@
             "kind": "criterion",
             "verbatim": "Suggested use 1",
             "marks": 6,
-            "contextNote": "Such as: a safe play area for children, with slides or trampolines; growing plants and flowers.",
+            "contextNote": "• Provide a safe play area for kids\n• Space for slides, trampolines etc\n• A garden can allow you grow plants and flowers\nAny other valid reason",
             "permittedMarks": [
               0,
               1,
@@ -6230,35 +6230,42 @@
     {
       "cardId": "cons-2025-ol-q2-a",
       "priorSha256": "ff9fb71c443a6789cf008781fe9ed8f003323fa48e1e1f0ba32b7121c6e3ef3f",
-      "correctedSha256": "6d5b7d51c718b94590a2ef3980c8ef972574ca9dd7befb194cad872a658f86d6",
+      "correctedSha256": "b6842a0b3b833191ebcfb7465b8b1f6627d422b2fe6f8ac70874834084b028ab",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-6-2",
       "correctedTopicId": "cons-6-2",
-      "reason": "Split into the two printed advantages (6 each); total unchanged (12)."
+      "reason": "Split into the two printed advantages (6 each); total unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "6d5b7d51c718b94590a2ef3980c8ef972574ca9dd7befb194cad872a658f86d6"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q2-b",
       "priorSha256": "f8b84429382d09e3181243a2d54a01b0f94ff0072c179961db926d462ffe2b14",
-      "correctedSha256": "e001f21e473ccea551f39aa7ed7d7be1b9d18ad81379b5c72ce8572211d674fe",
+      "correctedSha256": "6737e201257bcd2b116e7c30867e44f47a59969151e026a9f856fea44e9bef2d",
       "priorTotalMarks": 16,
       "correctedTotalMarks": 24,
       "priorTopicId": "cons-3-9",
       "correctedTopicId": "cons-3-9",
-      "reason": "Adds the printed insulation type (4) and thickness (4) rows: 16 → 24.",
+      "reason": "Adds the printed insulation type (4) and thickness (4) rows: 16 → 24. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
       "supersededSha256": [
-        "a186be007342b8bee695cbf8c02b8f4f678633da50ec3ba0be8b64b5ea8bd9fa"
+        "a186be007342b8bee695cbf8c02b8f4f678633da50ec3ba0be8b64b5ea8bd9fa",
+        "e001f21e473ccea551f39aa7ed7d7be1b9d18ad81379b5c72ce8572211d674fe"
       ]
     },
     {
       "cardId": "cons-2025-ol-q2-c",
       "priorSha256": "ff3c6c60262375baa66dae3a9c3073fa78133ecb9dc42541340ec80fd6dc12cc",
-      "correctedSha256": "fbe5d004c738a97a1b5105c2532430a17640407e9a3c008a13f49550f37b394f",
+      "correctedSha256": "73fa49d619e418d49267404e8e17513c55920e2007e3fc11210ddc7e5deab50a",
       "priorTotalMarks": 14,
       "correctedTotalMarks": 14,
       "priorTopicId": "cons-3-9",
       "correctedTopicId": "cons-3-5",
-      "reason": "Split into the printed note 7 and sketch 7; total unchanged (14)."
+      "reason": "Split into the printed note 7 and sketch 7; total unchanged (14). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "fbe5d004c738a97a1b5105c2532430a17640407e9a3c008a13f49550f37b394f"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q3-a",
@@ -6296,22 +6303,28 @@
     {
       "cardId": "cons-2025-ol-q4-b",
       "priorSha256": "bb3fd596acfaf596d24a40ef9a298c803352f9c9e5ca2f708d0c57a1e0e1bbf4",
-      "correctedSha256": "f0ad835288ac24c2aa769d5826cab52399bed3dc65fcc5ca7ae97dc209fcb503",
+      "correctedSha256": "f7c32d9836890e62b935da3385bbf204b0213612bd48531a63c826ef1479d666",
       "priorTotalMarks": 24,
       "correctedTotalMarks": 24,
       "priorTopicId": "cons-1-3",
       "correctedTopicId": "cons-1-3",
-      "reason": "Rows named by the scheme (site outline, house position, entrance, driveway); total unchanged (24)."
+      "reason": "Rows named by the scheme (site outline, house position, entrance, driveway); total unchanged (24). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "f0ad835288ac24c2aa769d5826cab52399bed3dc65fcc5ca7ae97dc209fcb503"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q4-c",
       "priorSha256": "1a88aa76a2a55e834145590fba2022a3bf104408b8de02727c18e94081d4b33c",
-      "correctedSha256": "7521887775345d619563bba15ba3e2f3fa373b5c733028b67e97efc526c1b769",
+      "correctedSha256": "90d1c372c6ede1064f8321d71f99f86907e3c306ca3b8d45127deb20575f21e2",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-3",
       "correctedTopicId": "cons-1-3",
-      "reason": "Rows named by the scheme (advantage, disadvantage); total unchanged (12)."
+      "reason": "Rows named by the scheme (advantage, disadvantage); total unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "7521887775345d619563bba15ba3e2f3fa373b5c733028b67e97efc526c1b769"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q5-a",
@@ -6352,32 +6365,41 @@
     {
       "cardId": "cons-2025-ol-q6-b",
       "priorSha256": "db39c16cdb761c3841e0d52636b756ef2425b01f39828fdfc58519b893d5e76c",
-      "correctedSha256": "7dc7a12c1f3cf88d56a1c71d484612febbf8055bd505266ea2f19764046d57a2",
+      "correctedSha256": "5d0d471fafee086e58e7f60ff313828b12228824ab3e706d3939012aec695ac0",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-8",
       "correctedTopicId": "cons-1-8",
-      "reason": "Split into the two printed risks (6 each); total unchanged (12)."
+      "reason": "Split into the two printed risks (6 each); total unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "7dc7a12c1f3cf88d56a1c71d484612febbf8055bd505266ea2f19764046d57a2"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q6-c",
       "priorSha256": "df9e3987699039ed8e9429db6ec2a9f874a1f4874f816d5904b2565744dde644",
-      "correctedSha256": "5cb6290c1e538995491abd5ca76bfb3dff593b6c65ac029bbcd93627ef63bd53",
+      "correctedSha256": "5564486ab1753f01b435dd8eda71ed1c37b78466ef1da9de89e6806c982a7a8f",
       "priorTotalMarks": 14,
       "correctedTotalMarks": 14,
       "priorTopicId": "cons-1-8",
       "correctedTopicId": "cons-1-8",
-      "reason": "Split into the printed notes 7 and sketch 7; total unchanged (14)."
+      "reason": "Split into the printed notes 7 and sketch 7; total unchanged (14). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "5cb6290c1e538995491abd5ca76bfb3dff593b6c65ac029bbcd93627ef63bd53"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q7-a",
       "priorSha256": "157d6112ef9bd6f40b9d5fe551c2aa00ca95e7051fd6a09f90dfe4933cf074e6",
-      "correctedSha256": "232db5c46f0fdce923f37961757db9b2b8a48c18534812710b4658f112907e45",
+      "correctedSha256": "2af6ebe89d68bdcadacceb07d0277c057a3f241e958f9c2a8478a7c6652e24e5",
       "priorTotalMarks": 10,
       "correctedTotalMarks": 10,
       "priorTopicId": "cons-3-3",
       "correctedTopicId": "cons-3-3",
-      "reason": "Split into the two printed advantages (5 each); total unchanged (10)."
+      "reason": "Split into the two printed advantages (5 each); total unchanged (10). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "232db5c46f0fdce923f37961757db9b2b8a48c18534812710b4658f112907e45"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q7-b",
@@ -6395,22 +6417,28 @@
     {
       "cardId": "cons-2025-ol-q7-c-advantage",
       "priorSha256": "0beb58967646034e06b2997fa48f6130fda62dd0e5c6e93cf6d55de36c6f3c44",
-      "correctedSha256": "7d1fe300916c64b89fe82324d3edc4b213bc771ac7f4fc323c60ce7babbdd9b0",
+      "correctedSha256": "58bba1ff8fea7d3cd1406c7aa8f51efe2a836a6fd4247d0df3182363f621cbe9",
       "priorTotalMarks": 6,
       "correctedTotalMarks": 6,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Reshaped to the printed advantage row; tariff unchanged (6). Its build-time override is retired."
+      "reason": "Reshaped to the printed advantage row; tariff unchanged (6). Its build-time override is retired. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "7d1fe300916c64b89fe82324d3edc4b213bc771ac7f4fc323c60ce7babbdd9b0"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q7-c-disadvantage",
       "priorSha256": "dfc868daf3b9cded17885e2ad299658fa48164ec0325ca9f3f6cd906ff85c706",
-      "correctedSha256": "998d3cac5ed2d2796ca4e1da8addb6eba810fad1db7a285e6ff0b682a092453b",
+      "correctedSha256": "c84a032237c36faa26225e01650dd9c8f13a92fbe21a4b4e9d65c1f7ed4442f1",
       "priorTotalMarks": 6,
       "correctedTotalMarks": 6,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Reshaped to the printed disadvantage row; tariff unchanged (6)."
+      "reason": "Reshaped to the printed disadvantage row; tariff unchanged (6). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "998d3cac5ed2d2796ca4e1da8addb6eba810fad1db7a285e6ff0b682a092453b"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q9-b",
@@ -6428,12 +6456,15 @@
     {
       "cardId": "cons-2025-ol-q9-c",
       "priorSha256": "afcc26b18628d77e453398bf6c095d942d3d554e4d75b121afa26f9ca11888e3",
-      "correctedSha256": "d001ef200e8d0fe18d485aa85e7910b95b94690e5802c7a9943528fff0816958",
+      "correctedSha256": "3b5808d306717429a856ddd2b38b2536560a24e65ea53283d9697fd62566e8eb",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Split into the two printed suggested uses (6 each); total unchanged (12)."
+      "reason": "Split into the two printed suggested uses (6 each); total unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "d001ef200e8d0fe18d485aa85e7910b95b94690e5802c7a9943528fff0816958"
+      ]
     }
   ],
   "selectionLedger": {
@@ -6679,14 +6710,20 @@
     {
       "cardId": "cons-2025-ol-q2-complete",
       "priorSha256": "693efb757f6800232dc92ff02fb4af2a5d5304fea0d2f42dc66b18b487f8f2e6",
-      "correctedSha256": "ad33ce1613283bbd480f13b97f717c69b2c43e975ec2a85dfe90f8220bad6319",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "794c2e04a57444370c4053839ce3d149707e4c6577f4344fc9d74319ba3309ab",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "ad33ce1613283bbd480f13b97f717c69b2c43e975ec2a85dfe90f8220bad6319"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q9-complete",
       "priorSha256": "6fa4a5ab1201fec07795ce513ce94e26793b554d08535b8e5a057b43d7b58ef6",
-      "correctedSha256": "9c5e549c5f3ab7704dce47745968f08b04f992dd53544f52afb258cd7bf31b73",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "de3869153a88c73d1c87e50b27c660623e2580dccb593d276714f9d8747a983f",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "9c5e549c5f3ab7704dce47745968f08b04f992dd53544f52afb258cd7bf31b73"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q6-a-high-visibility-vest",
@@ -6709,14 +6746,20 @@
     {
       "cardId": "cons-2025-ol-q6-complete",
       "priorSha256": "72eac55dbc27d12f7c345efed241a82f391308ce5e1578c43f0d95abfda99e07",
-      "correctedSha256": "e920a76fffdbebcd9ea890e4b93d73518c469734d8c3fea2833a89317bc6f857",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "b0e8185c987e4134e7a749c100f8d0f6100a66cd6bc6f83223e72fe741d680da",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "e920a76fffdbebcd9ea890e4b93d73518c469734d8c3fea2833a89317bc6f857"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q7-complete",
       "priorSha256": "b152a396c92aac115639d0eb72cb0effec8cf1719332cd8fb32cd47981be87cd",
-      "correctedSha256": "52103601c0a1d160e9b4b41ae8dfe337214320330b0b5c5a6632e31aa02d1f95",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "98aa4efd8cf3b170ecec4143766528028cd3f6fa530f26ca05faaf467b884bfc",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "52103601c0a1d160e9b4b41ae8dfe337214320330b0b5c5a6632e31aa02d1f95"
+      ]
     },
     {
       "cardId": "cons-2025-ol-q1-complete",
@@ -6735,6 +6778,24 @@
       "priorSha256": "cf8b0d84ce3d1ff5f0b13de988b0e8055a1cd2264d9cfb2adcdfdd421764d58f",
       "correctedSha256": "696b7c7233d9d937a260a9ae158920c66f7aed3c54db4415cb499df0a2e0b967",
       "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+    },
+    {
+      "cardId": "cons-2025-ol-q4-complete",
+      "priorSha256": "af17a7fa3c9f6ce55fd43c439fe78fe44708d8c0fb24282f0a61d76721f5fd5f",
+      "correctedSha256": "4546df0237c2eebf1753f347d8abb42f45e6fca8fc8f146bb7e7e46db54c0292",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2025-ol-q7-c",
+      "priorSha256": "079756d60a7c2fb10187a4b71637e3fbf603245eb0ce4d7996f8b849d36ced4f",
+      "correctedSha256": "888bcc5f9faea5eecf1ff4f9bd54c88235fb627eb73b851085cffbe79becfbfa",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2025-ol-q9-a",
+      "priorSha256": "3281e3bf5df914fbc59e6cd8b01f1f9368757a63843022637b4ca3a99dc70e5f",
+      "correctedSha256": "e73591106aca4d6876a3975f9aae14009928dcaf9403f5dfe5d76a08b643f377",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

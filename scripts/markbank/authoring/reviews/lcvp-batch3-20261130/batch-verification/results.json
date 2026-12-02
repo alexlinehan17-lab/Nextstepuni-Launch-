@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-30T10:55:26.136282+00:00",
+  "head": "b2f916b4e80e0ff37b157597c75fa3505c0dd80b",
+  "initialBatch": "tmp/lcvp-batch3/full-20261130T104803Z",
+  "results": [
+    {
+      "check": "subject-tests",
+      "exitCode": 0
+    },
+    {
+      "check": "lint",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck-test",
+      "exitCode": 0
+    },
+    {
+      "check": "build",
+      "exitCode": 0
+    }
+  ],
+  "testFiles": 34,
+  "reusedChecks": {
+    "typecheck": {
+      "source": "tmp/lcvp-batch3/full-20261130T104803Z/typecheck.log.txt",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+      "reason": "Only two integer expectations in subject tests changed; all application files, test structure, types, source cards, filings and generated data are unchanged."
+    },
+    "typecheck-test": {
+      "source": "tmp/lcvp-batch3/full-20261130T104803Z/typecheck-test.log.txt",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "reason": "Only two integer expectations in subject tests changed; all application files, test structure, types, source cards, filings and generated data are unchanged."
+    },
+    "build": {
+      "source": "tmp/lcvp-batch3/full-20261130T104803Z/build.log.txt",
+      "sha256": "90f8c5ef1cf1aea1d31c856849e4b41381c47d5487c706a8459ad0e919ad3232",
+      "reason": "Only two integer expectations in subject tests changed; all application files, test structure, types, source cards, filings and generated data are unchanged."
+    }
+  },
+  "distRemoved": true,
+  "onlyTwoTestIntegerExpectationsChanged": true
+}

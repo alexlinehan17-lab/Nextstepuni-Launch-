@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-01T22:09:45.692485+00:00",
+  "recordings": [
+    {
+      "year": 2010,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2010-cl-a1",
+        "lcvp-2010-cl-a2",
+        "lcvp-2010-cl-a3",
+        "lcvp-2010-cl-a4",
+        "lcvp-2010-cl-a5",
+        "lcvp-2010-cl-a6",
+        "lcvp-2010-cl-a7",
+        "lcvp-2010-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2010/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2011,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2011-cl-a1",
+        "lcvp-2011-cl-a2",
+        "lcvp-2011-cl-a3",
+        "lcvp-2011-cl-a4",
+        "lcvp-2011-cl-a5",
+        "lcvp-2011-cl-a6",
+        "lcvp-2011-cl-a7",
+        "lcvp-2011-cl-a7-2",
+        "lcvp-2011-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2012,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2012-cl-a1",
+        "lcvp-2012-cl-a2",
+        "lcvp-2012-cl-a3",
+        "lcvp-2012-cl-a4",
+        "lcvp-2012-cl-a5",
+        "lcvp-2012-cl-a6",
+        "lcvp-2012-cl-a7",
+        "lcvp-2012-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2012/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2013,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2013-cl-a1",
+        "lcvp-2013-cl-a2",
+        "lcvp-2013-cl-a3",
+        "lcvp-2013-cl-a4",
+        "lcvp-2013-cl-a5",
+        "lcvp-2013-cl-a6",
+        "lcvp-2013-cl-a7",
+        "lcvp-2013-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2013/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2014,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2014-cl-a1",
+        "lcvp-2014-cl-a2",
+        "lcvp-2014-cl-a3",
+        "lcvp-2014-cl-a4",
+        "lcvp-2014-cl-a5",
+        "lcvp-2014-cl-a6",
+        "lcvp-2014-cl-a7",
+        "lcvp-2014-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2014/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2015,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2015-cl-a1",
+        "lcvp-2015-cl-a2",
+        "lcvp-2015-cl-a3",
+        "lcvp-2015-cl-a3-2",
+        "lcvp-2015-cl-a4",
+        "lcvp-2015-cl-a5",
+        "lcvp-2015-cl-a6",
+        "lcvp-2015-cl-a7",
+        "lcvp-2015-cl-a7-2",
+        "lcvp-2015-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2015/LC462CLPO31EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2016,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2016-cl-a1",
+        "lcvp-2016-cl-a2",
+        "lcvp-2016-cl-a3",
+        "lcvp-2016-cl-a4",
+        "lcvp-2016-cl-a5",
+        "lcvp-2016-cl-a6",
+        "lcvp-2016-cl-a7",
+        "lcvp-2016-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2016/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2017,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2017-cl-a1",
+        "lcvp-2017-cl-a2",
+        "lcvp-2017-cl-a3",
+        "lcvp-2017-cl-a4",
+        "lcvp-2017-cl-a5",
+        "lcvp-2017-cl-a5-2",
+        "lcvp-2017-cl-a6",
+        "lcvp-2017-cl-a7",
+        "lcvp-2017-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2017/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2018,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2018-cl-a1",
+        "lcvp-2018-cl-a2",
+        "lcvp-2018-cl-a3",
+        "lcvp-2018-cl-a4",
+        "lcvp-2018-cl-a5",
+        "lcvp-2018-cl-a6",
+        "lcvp-2018-cl-a7",
+        "lcvp-2018-cl-a8",
+        "lcvp-2018-cl-a8-2"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2018/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2019,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2019-cl-a1",
+        "lcvp-2019-cl-a2",
+        "lcvp-2019-cl-a3",
+        "lcvp-2019-cl-a4",
+        "lcvp-2019-cl-a5i",
+        "lcvp-2019-cl-a5ii",
+        "lcvp-2019-cl-a6",
+        "lcvp-2019-cl-a7",
+        "lcvp-2019-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2019/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2020,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2020-cl-a1",
+        "lcvp-2020-cl-a2",
+        "lcvp-2020-cl-a3",
+        "lcvp-2020-cl-a4",
+        "lcvp-2020-cl-a5",
+        "lcvp-2020-cl-a6i",
+        "lcvp-2020-cl-a6ii",
+        "lcvp-2020-cl-a7i",
+        "lcvp-2020-cl-a7ii",
+        "lcvp-2020-cl-a8i",
+        "lcvp-2020-cl-a8ii"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2020/LC462CLP031EV.mp4"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2021,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2021-cl-a1",
+        "lcvp-2021-cl-a2",
+        "lcvp-2021-cl-a3",
+        "lcvp-2021-cl-a4",
+        "lcvp-2021-cl-a5",
+        "lcvp-2021-cl-a6i",
+        "lcvp-2021-cl-a6i-2",
+        "lcvp-2021-cl-a6ii",
+        "lcvp-2021-cl-a7",
+        "lcvp-2021-cl-a8i",
+        "lcvp-2021-cl-a8ii"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2021/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2022,
+      "sitting": "deferred",
+      "cardIds": [
+        "lcvp-2022-cl-deferred-a1",
+        "lcvp-2022-cl-deferred-a2",
+        "lcvp-2022-cl-deferred-a3",
+        "lcvp-2022-cl-deferred-a4",
+        "lcvp-2022-cl-deferred-a5",
+        "lcvp-2022-cl-deferred-a6",
+        "lcvp-2022-cl-deferred-a7",
+        "lcvp-2022-cl-deferred-a8"
+      ],
+      "recordingUrls": [],
+      "verificationNeeded": "Recording identity is unverified. Audio owner to locate exact deferred recording before attaching it; no unpublished claim."
+    },
+    {
+      "year": 2022,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2022-cl-a1",
+        "lcvp-2022-cl-a2",
+        "lcvp-2022-cl-a3",
+        "lcvp-2022-cl-a4",
+        "lcvp-2022-cl-a5",
+        "lcvp-2022-cl-a6",
+        "lcvp-2022-cl-a7",
+        "lcvp-2022-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2022/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2023,
+      "sitting": "deferred",
+      "cardIds": [
+        "lcvp-2023-cl-deferred-a1",
+        "lcvp-2023-cl-deferred-a2",
+        "lcvp-2023-cl-deferred-a3",
+        "lcvp-2023-cl-deferred-a4",
+        "lcvp-2023-cl-deferred-a5",
+        "lcvp-2023-cl-deferred-a6",
+        "lcvp-2023-cl-deferred-a7",
+        "lcvp-2023-cl-deferred-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/deferredexams/2023/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2023,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2023-cl-a1",
+        "lcvp-2023-cl-a2",
+        "lcvp-2023-cl-a3",
+        "lcvp-2023-cl-a4",
+        "lcvp-2023-cl-a5",
+        "lcvp-2023-cl-a6",
+        "lcvp-2023-cl-a7",
+        "lcvp-2023-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2024,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2024-cl-a1",
+        "lcvp-2024-cl-a2",
+        "lcvp-2024-cl-a3",
+        "lcvp-2024-cl-a4",
+        "lcvp-2024-cl-a5",
+        "lcvp-2024-cl-a6",
+        "lcvp-2024-cl-a7",
+        "lcvp-2024-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2024/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2025,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2025-cl-a1",
+        "lcvp-2025-cl-a2",
+        "lcvp-2025-cl-a3",
+        "lcvp-2025-cl-a4",
+        "lcvp-2025-cl-a5",
+        "lcvp-2025-cl-a6i",
+        "lcvp-2025-cl-a6ii",
+        "lcvp-2025-cl-a7",
+        "lcvp-2025-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2025/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Confirm hosted original recording and playback; no download performed by this work."
+    },
+    {
+      "year": 2026,
+      "sitting": "main",
+      "cardIds": [
+        "lcvp-2026-cl-a1",
+        "lcvp-2026-cl-a2",
+        "lcvp-2026-cl-a3",
+        "lcvp-2026-cl-a4",
+        "lcvp-2026-cl-a5",
+        "lcvp-2026-cl-a6",
+        "lcvp-2026-cl-a7",
+        "lcvp-2026-cl-a8"
+      ],
+      "recordingUrls": [
+        "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov"
+      ],
+      "verificationNeeded": "Verified original hosted; object and public byte-range checks pass. Browser playback pending."
+    }
+  ],
+  "verifiedHostedLCVP": [
+    {
+      "path": "video/2026/LC462CLP031EV.mov",
+      "bytes": 458947916,
+      "sha256": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+      "storage": {
+        "cacheControl": "public, max-age=86400",
+        "contentType": "video/quicktime",
+        "crc32c": "ahVDmQ==",
+        "generation": "1796162730214261",
+        "md5Hash": "b2++WQ0BlxDpY1riflH1qQ==",
+        "object": "gs://nextstepuni-app.firebasestorage.app/video/2026/LC462CLP031EV.mov",
+        "sha256Metadata": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+        "size": 458947916,
+        "uploadedAt": "2026-12-01T22:05:31+00:00"
+      },
+      "publicRange": {
+        "status": 206,
+        "range": "bytes 0-4095/458947916",
+        "cors": "*",
+        "prefixSha256": "47e33f289869e853a9a85157d286e2e5d2fd2a2ccb97a1e6e36873bb67054d7f"
+      },
+      "browserPlayback": "Pending approved-design CI playback test"
+    }
+  ],
+  "secArchiveAttempt": {
+    "url": "https://www.examinations.ie/exammaterialarchive/",
+    "outcome": "HTTP403 from web retrieval"
+  },
+  "representativeFileAttempt": {
+    "url": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+    "outcome": "HTTP403, cf-mitigated: challenge; no repeated scripted file downloads"
+  },
+  "officialFallbackSearches": [
+    "site.pdst.ie LCVP audio visual video 2023",
+    "site.oide.ie LCVP Audio video",
+    "site.languagesconnect.ie LCVP audiovisual",
+    "site.ppli.ie LCVP video"
+  ],
+  "fallbackOutcome": "Found programme and teaching materials, no verified examination video downloads. Oide resources points to Scoilnet.",
+  "browserState": "Browser host unavailable. Native Chrome currently used by the recovered-reader visual review; left its tab unchanged.",
+  "conclusion": "2026 original uploaded and read back with matching size/MD5/SHA256 metadata; public byte-range request succeeds. Browser playback still to verify. Other seventeen known recordings and the unverified 2022 deferred identity remain open; 403 does not establish unpublished.",
+  "verifiedExistingOriginal": {
+    "file": "2026 LC462CLP031EV.mov",
+    "sourceInventory": "scripts/markbank/authoring/lcvp/media-inventory-20261110.json",
+    "bytes": 458947916,
+    "sha256": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+    "audioDurationSeconds": 281.344,
+    "adoption": "PASS: existing full original matches independently recorded November9 source fingerprint. Original other-lane copy retained."
+  }
+}

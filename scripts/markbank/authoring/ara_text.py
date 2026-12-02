@@ -175,6 +175,20 @@ def _glyphs(span, hashes=None):
                          for h in gh.get(gid, ())}
                 named.discard(None)
                 ch = named.pop() if len(named) == 1 else '\ufffd'
+        elif ch == '\u00ad':
+            # A SOFT hyphen is never painted: it is a place a line MAY break,
+            # invisible everywhere else, and a browser hides it. A glyph that
+            # is drawn and tagged U+00AD is a visible mark Word mis-tagged —
+            # 2026 Higher's scheme prints "أ- السفر (تلفزيون- ك ...)" with a
+            # hyphen the page shows and the text layer calls soft (2019 and
+            # 2026 only). Its OUTLINE is named, as everywhere else, by the
+            # corpus map, which names that outline "-" from the 487 places
+            # the corpus tags it U+002D; with no single name it stays as read.
+            named = {table.get(f"{span['font']}|{h}")
+                     for h in gh.get(gid, ())}
+            named.discard(None)
+            if len(named) == 1:
+                ch = named.pop()
         elif len(ch) == 1 and ch.isascii() and not ch.isspace() \
                 and gid in blank:
             ch = ' '      # the junk form of a glyph that paints nothing
@@ -309,11 +323,18 @@ def span_text(span, hashes=None):
     return text
 
 
-def page_lines(page):
+def page_lines(page, clip=None):
     """Every line of a page, in logical order, with its display bbox.
 
     Returns dicts: {'text', 'bbox' (x0, y0, x1, y1 in display space), 'rtl',
     'size'}.
+
+    `clip`, an (x0, x1) pair in display space, keeps only the glyphs whose
+    centre falls inside it: one COLUMN of a ruled table. The scheme sets its
+    question label, its marks cell and its answer cell on one baseline, so a
+    whole-width line welds them ("Seven 35 marks تجدر الإشارة إلى:"); read a
+    column at a time, each cell is its own text. Without it, every glyph is
+    kept, exactly as before.
 
     A line is built from GLYPHS, not from spans. A texttrace span groups by
     style and not by position: on 2025 Higher page 4 one span holds both
@@ -348,6 +369,9 @@ def page_lines(page):
                 pending += text
                 continue
             r = pymupdf.Rect(bbox) * mat
+            if clip is not None and not (clip[0] <= (r.x0 + r.x1) / 2 < clip[1]):
+                pending = ''           # its marks belong to it, outside too
+                continue
             base = pymupdf.Point(origin) * mat
             placed.append({'text': text + pending, 'rect': r, 'size': size,
                            'space': space, 'base': base.y})

@@ -19,14 +19,14 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2017: complete original tasks, component tariffs and unchanged Atlas identities', () => {
-  it('covers all 38 independently reviewed tasks and emits the complete authored fields', () => {
+  it('preserves the original review and covers all 43 separately counted source asks', () => {
     expect(review.manualOriginalLeaves).toBe(38);
     expect(review.manualPricedTasks).toBe(38);
     expect(review.manualSectionTasks).toEqual({ A: 8, B: 6, C: 24 });
     expect(review.candidateWrittenMarks).toBe(160);
     expect(review.rawReaderAudit.capturedTariffSum).toBe(44);
     expect(review.originalMarkBankCards).toBe(0);
-    expect(all).toHaveLength(38);
+    expect(all).toHaveLength(43);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(210);
     const expected = authored.filter(c => c.year === 2017);
     expect(all.map(c => c.id).sort()).toEqual(expected.map(c => c.id).sort());
@@ -62,9 +62,10 @@ describe('LCVP 2017: complete original tasks, component tariffs and unchanged At
     expect(get('a3').questionText).toBe('Why does Emily like to take on work experience students?');
     expect(get('a3').rows[0].group).toMatchObject({ claimMax: 2, perOptionSteps: [2, 1] });
     expect(get('a3').rows[0].group?.options).toHaveLength(3);
-    expect(get('a5').rows.map(r => r.marks)).toEqual([1, 3]);
+    expect(['a5', 'a5-2'].map(s => get(s).totalMarks)).toEqual([1, 3]);
     expect(get('a5').rows[0].verbatim).toBe('YES/NO');
-    expect(get('a5').rows[1].group?.options).toHaveLength(5);
+    expect(get('a5-2').rows[0].group?.options).toHaveLength(5);
+    expect(get('a5-2').rows[1]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('a5').sourceMaterial?.pages).toEqual([4, 5]);
     expect(get('a6').rows[0].group?.options).toHaveLength(6);
     expect(get('a7').rows[0].group?.options).toHaveLength(7);
@@ -98,22 +99,28 @@ describe('LCVP 2017: complete original tasks, component tariffs and unchanged At
   });
 
   it('keeps binary two-mark components and the separately controlled 3,3,2 presentation responses', () => {
-    expect(get('c1a').rows.map(r => r.marks)).toEqual([2, 2]);
-    expect(get('c1b').rows.map(r => r.marks)).toEqual([2, 2]);
+    expect(['c1a', 'c1a-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
+    for (const suffix of ['c1a', 'c1a-2']) expect(get(suffix).rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 2, permittedMarks: [0, 2], unprinted: true });
+    expect(['c1b', 'c1b-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
+    for (const suffix of ['c1b', 'c1b-2']) {
+      expect(get(suffix).rows[0]).toMatchObject({ marks: 2, permittedMarks: [0, 1, 2] });
+      expect(get(suffix).rows[1]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
+    }
     expect(get('c1b').sourceMaterial?.pages).toEqual([14, 15]);
     for (const number of [1, 4]) {
       for (const letter of ['b', 'c', 'd']) expect(get(`c${number}${letter}`).stem).toContain(get(`c${number}a`).questionText);
     }
     for (const suffix of ['c1d', 'c2c', 'c5d']) {
-      const rows = get(suffix).rows;
+      const rows = get(suffix).rows.filter(row => !row.unprinted);
       expect(rows.map(r => r.marks)).toEqual([3, 3, 3]);
       for (const row of rows) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 2]]);
     }
     expect(get('c2d').rows.map(r => r.marks)).toEqual([3, 3, 2]);
     expect(get('c2d').rows.map(r => r.parts?.map(p => p.marks))).toEqual([[1, 2], [1, 2], [1, 1]]);
     expect(get('c2d').rows[0].contextNote).toContain('2@3m(1+2) and 1@2(1+1)');
-    expect(get('c3a').rows.map(r => r.marks)).toEqual([1, 2]);
-    expect(get('c3a').rows[1].permittedMarks).toBeUndefined();
+    expect(['c3a', 'c3a-2'].map(s => get(s).totalMarks)).toEqual([1, 2]);
+    expect(get('c3a-2').rows[0].permittedMarks).toEqual([0, 2]);
+    expect(get('c3a-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
     expect(get('c3b').rows[0].group).toMatchObject({ claimMax: 3, perOption: 2 });
     expect(get('c3b').rows[0].group?.options).toHaveLength(8);
     expect(get('c5a').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);

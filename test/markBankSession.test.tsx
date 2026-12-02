@@ -664,6 +664,7 @@ describe('the question comes first and stays', () => {
     const { onGrade, onFinish } = renderSession([...listening, next]);
 
     expect(document.querySelectorAll('audio')).toHaveLength(1);
+    fireEvent.canPlay(document.querySelector('audio')!);
     const questions = screen.getByTestId('mark-bank-listening-questions');
     expect(within(questions).getByRole('heading', { name: 'Questions for this recording' }))
       .toBeInTheDocument();

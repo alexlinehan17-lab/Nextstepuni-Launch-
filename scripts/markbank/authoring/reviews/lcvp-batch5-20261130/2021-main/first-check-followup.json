@@ -1,0 +1,8 @@
+{
+  "initialDirectory": "checks-20261130T112517Z",
+  "passedChecks": 4359,
+  "failedChecks": 1,
+  "failure": "The legacy test expected the old wording SAME named employer on the approved separate second ask.",
+  "fix": "Assert the exact approved sentence preserving both reasons tied to the employer selected in part (i).",
+  "applicationChanged": false
+}

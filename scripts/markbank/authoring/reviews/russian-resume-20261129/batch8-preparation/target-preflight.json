@@ -1,0 +1,84 @@
+{
+  "scope": "Read-only comparison of archived approved targets against current refreshed branch, before applying any batch-eight sitting. Generation and original-source checks still required.",
+  "sittings": [
+    {
+      "year": 2012,
+      "level": "hl",
+      "sourceAsks": 42,
+      "targetCards": 42,
+      "newIds": [
+        "ru-2012-hl-la1-ii",
+        "ru-2012-hl-la1-iii"
+      ],
+      "changedExistingIds": [
+        "ru-2012-hl-la1",
+        "ru-2012-hl-ca1",
+        "ru-2012-hl-la2-1",
+        "ru-2012-hl-se",
+        "ru-2012-hl-gw",
+        "ru-2012-hl-c1-2-ii"
+      ],
+      "approvedTotalMarkChanges": [
+        {
+          "id": "ru-2012-hl-la1",
+          "before": 6,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "sourceAsks": 42,
+      "targetCards": 42,
+      "newIds": [],
+      "changedExistingIds": [
+        "ru-2011-ol-ir1-i",
+        "ru-2011-ol-la2",
+        "ru-2011-ol-sa",
+        "ru-2011-ol-ew"
+      ],
+      "approvedTotalMarkChanges": []
+    },
+    {
+      "year": 2011,
+      "level": "hl",
+      "sourceAsks": 39,
+      "targetCards": 39,
+      "newIds": [
+        "ru-2011-hl-c2-2",
+        "ru-2011-hl-c2-3",
+        "ru-2011-hl-c2-4"
+      ],
+      "changedExistingIds": [
+        "ru-2011-hl-c2",
+        "ru-2011-hl-se"
+      ],
+      "approvedTotalMarkChanges": [
+        {
+          "id": "ru-2011-hl-c2",
+          "before": 45,
+          "after": 12
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "sourceAsks": 42,
+      "targetCards": 42,
+      "newIds": [],
+      "changedExistingIds": [
+        "ru-2010-ol-la1",
+        "ru-2010-ol-sa",
+        "ru-2010-ol-ew"
+      ],
+      "approvedTotalMarkChanges": []
+    }
+  ],
+  "sourceAsks": 165,
+  "newCards": 5,
+  "changedExistingCards": 15,
+  "proposalSha256": "9413a0398e73b0dd7cdad12eaa16f30137927a0775adc061ce139f874b15882c",
+  "applicationChanged": false
+}

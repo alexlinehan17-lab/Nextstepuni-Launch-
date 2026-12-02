@@ -591,7 +591,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 5,
-            "contextNote": "Such as: less heat loss; a warmer house and a better indoor environment.",
+            "contextNote": "• Reduces the heat loss\n• The house will be warmer\n• Better indoor environment",
             "permittedMarks": [
               0,
               1,
@@ -773,7 +773,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 5,
-            "contextNote": "Such as: less heat loss; a warmer house and a better indoor environment.",
+            "contextNote": "• Reduces the heat loss\n• The house will be warmer\n• Better indoor environment",
             "permittedMarks": [
               0,
               1,
@@ -1021,7 +1021,7 @@
             "kind": "criterion",
             "verbatim": "Primary communication of relevant information",
             "marks": 4,
-            "contextNote": "Such as: a spatula lever tap needing a quarter turn from off to full flow; a tall swivel-neck mixer for filling large containers.",
+            "contextNote": "• Taps should be spatula lever type, with the lever requiring a quarter turn between off and full flow\n• Taps should be tall, swivel-neck mixer type. This makes filling large containers easier and the person will not have to hold large items while filling with water",
             "permittedMarks": [
               0,
               1,
@@ -1035,7 +1035,7 @@
             "kind": "criterion",
             "verbatim": "Other communication of relevant information",
             "marks": 3,
-            "contextNote": "Such as: taps placed within easy reach, perhaps to the side; water pressure adjusted so it does not spray or splash.",
+            "contextNote": "• Taps should be positioned within easy reach. This may mean having the taps placed to the side rather than at the back of the unit\n• The water pressure should be adjusted so that the water does not spray or splash when using sinks or wash hand basins.",
             "permittedMarks": [
               0,
               1,
@@ -1162,7 +1162,7 @@
             "kind": "criterion",
             "verbatim": "Primary communication of relevant information",
             "marks": 4,
-            "contextNote": "Such as: a spatula lever tap needing a quarter turn from off to full flow; a tall swivel-neck mixer for filling large containers.",
+            "contextNote": "• Taps should be spatula lever type, with the lever requiring a quarter turn between off and full flow\n• Taps should be tall, swivel-neck mixer type. This makes filling large containers easier and the person will not have to hold large items while filling with water",
             "permittedMarks": [
               0,
               1,
@@ -1176,7 +1176,7 @@
             "kind": "criterion",
             "verbatim": "Other communication of relevant information",
             "marks": 3,
-            "contextNote": "Such as: taps placed within easy reach, perhaps to the side; water pressure adjusted so it does not spray or splash.",
+            "contextNote": "• Taps should be positioned within easy reach. This may mean having the taps placed to the side rather than at the back of the unit\n• The water pressure should be adjusted so that the water does not spray or splash when using sinks or wash hand basins.",
             "permittedMarks": [
               0,
               1,
@@ -2253,7 +2253,7 @@
             "kind": "criterion",
             "verbatim": "Eye protection",
             "marks": 6,
-            "contextNote": "Such as: drilling or cutting concrete or steel; chipping paint; using a hammer, angle grinder or nail gun; welding.",
+            "contextNote": "• Using equipment for the cutting of concrete or steel\n• Chipping loose paint work\n• Using hammer, angle grinder or nail gun etc.\n• Welding of steel materials etc.",
             "permittedMarks": [
               0,
               1,
@@ -2269,7 +2269,7 @@
             "kind": "criterion",
             "verbatim": "Ear protection",
             "marks": 6,
-            "contextNote": "Such as: using machinery, drills or pneumatic tools; cutting equipment; continuous noise of 85–90 decibels or more.",
+            "contextNote": "• Using equipment for the cutting of concrete or steel\n• Using machinery on site\n• Using pneumatic drills or machines\n• Use where noise is continuous at a level of 85-90 decibels or greater.",
             "permittedMarks": [
               0,
               1,
@@ -2285,7 +2285,7 @@
             "kind": "criterion",
             "verbatim": "Safety gloves",
             "marks": 6,
-            "contextNote": "Such as: handling sharp edges such as glass; hot bitumen on flat roofs; vibrating machinery; corrosive or toxic substances.",
+            "contextNote": "• Working with sharp edges e.g. glass\n• Working with hot bitumen on flat roofs\n• Working with pneumatic drills or vibrating machinery\n• Working with corrosive or toxic substances.",
             "permittedMarks": [
               0,
               1,
@@ -2383,7 +2383,7 @@
             "kind": "criterion",
             "verbatim": "Item of personal protection equipment",
             "marks": 6,
-            "contextNote": "Such as: a high visibility jacket; a safety helmet; steel cap boots.",
+            "contextNote": "High visibility jacket\nSafety helmet\nSteel cap boots",
             "permittedMarks": [
               0,
               1,
@@ -2548,7 +2548,7 @@
             "kind": "criterion",
             "verbatim": "Eye protection",
             "marks": 6,
-            "contextNote": "Such as: drilling or cutting concrete or steel; chipping paint; using a hammer, angle grinder or nail gun; welding.",
+            "contextNote": "• Using equipment for the cutting of concrete or steel\n• Chipping loose paint work\n• Using hammer, angle grinder or nail gun etc.\n• Welding of steel materials etc.",
             "permittedMarks": [
               0,
               1,
@@ -2564,7 +2564,7 @@
             "kind": "criterion",
             "verbatim": "Ear protection",
             "marks": 6,
-            "contextNote": "Such as: using machinery, drills or pneumatic tools; cutting equipment; continuous noise of 85–90 decibels or more.",
+            "contextNote": "• Using equipment for the cutting of concrete or steel\n• Using machinery on site\n• Using pneumatic drills or machines\n• Use where noise is continuous at a level of 85-90 decibels or greater.",
             "permittedMarks": [
               0,
               1,
@@ -2580,7 +2580,7 @@
             "kind": "criterion",
             "verbatim": "Safety gloves",
             "marks": 6,
-            "contextNote": "Such as: handling sharp edges such as glass; hot bitumen on flat roofs; vibrating machinery; corrosive or toxic substances.",
+            "contextNote": "• Working with sharp edges e.g. glass\n• Working with hot bitumen on flat roofs\n• Working with pneumatic drills or vibrating machinery\n• Working with corrosive or toxic substances.",
             "permittedMarks": [
               0,
               1,
@@ -2596,7 +2596,7 @@
             "kind": "criterion",
             "verbatim": "Item of personal protection equipment",
             "marks": 6,
-            "contextNote": "Such as: a high visibility jacket; a safety helmet; steel cap boots.",
+            "contextNote": "High visibility jacket\nSafety helmet\nSteel cap boots",
             "permittedMarks": [
               0,
               1,
@@ -2754,7 +2754,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 4,
-            "contextNote": "Such as: a 25–50 mm screed on a 100–150 mm slab, taped to the wall for airtightness.",
+            "contextNote": "• Floor screed 25 - 50 mm\n• Concrete slab 100 - 150 mm\n• Floor taped to wall for airtightness",
             "permittedMarks": [
               0,
               1,
@@ -2911,7 +2911,7 @@
             "kind": "criterion",
             "verbatim": "Shown on sketch",
             "marks": 5,
-            "contextNote": "Such as: vertical perimeter insulation between the slab and the inner leaf, overlapping the wall insulation by 150–225 mm; lightweight insulating blocks in the inner leaf from the floor insulation to floor level.",
+            "contextNote": "• Vertical perimeter insulation is fitted between the concrete slab and the inner leaf\n• There is an insulation overlap, minimum 150 mm - maximum 225 mm, from the bottom of wall insulation to the top of the vertical perimeter insulation\n• Lightweight insulation blocks are built on the inner leaf from the bottom of the floor insulation to ground floor level",
             "permittedMarks": [
               0,
               1,
@@ -3008,7 +3008,7 @@
             "kind": "criterion",
             "verbatim": "Type of floor covering",
             "marks": 5,
-            "contextNote": "Such as: ceramic tiles; vinyl; cork tiles; heavy-duty linoleum; marmoleum; natural stone.",
+            "contextNote": "Ceramic tiles\nVinyl\nCork tiling\nHeavy duty Linoleum\nMarmoleum\nNatural stone",
             "permittedMarks": [
               0,
               1,
@@ -3135,7 +3135,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 4,
-            "contextNote": "Such as: a 25–50 mm screed on a 100–150 mm slab, taped to the wall for airtightness.",
+            "contextNote": "• Floor screed 25 - 50 mm\n• Concrete slab 100 - 150 mm\n• Floor taped to wall for airtightness",
             "permittedMarks": [
               0,
               1,
@@ -3210,7 +3210,7 @@
             "kind": "criterion",
             "verbatim": "Shown on sketch",
             "marks": 5,
-            "contextNote": "Such as: vertical perimeter insulation between the slab and the inner leaf, overlapping the wall insulation by 150–225 mm; lightweight insulating blocks in the inner leaf from the floor insulation to floor level.",
+            "contextNote": "• Vertical perimeter insulation is fitted between the concrete slab and the inner leaf\n• There is an insulation overlap, minimum 150 mm - maximum 225 mm, from the bottom of wall insulation to the top of the vertical perimeter insulation\n• Lightweight insulation blocks are built on the inner leaf from the bottom of the floor insulation to ground floor level",
             "permittedMarks": [
               0,
               1,
@@ -3225,7 +3225,7 @@
             "kind": "criterion",
             "verbatim": "Type of floor covering",
             "marks": 5,
-            "contextNote": "Such as: ceramic tiles; vinyl; cork tiles; heavy-duty linoleum; marmoleum; natural stone.",
+            "contextNote": "Ceramic tiles\nVinyl\nCork tiling\nHeavy duty Linoleum\nMarmoleum\nNatural stone",
             "permittedMarks": [
               0,
               1,
@@ -3493,7 +3493,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail - one",
             "marks": 6,
-            "contextNote": "Such as: a haunched, rebated mortise and tenon — the traditional joint for good joinery; a mortise with a haunch in the upper stile.",
+            "contextNote": "Haunched Mortise and Tenon joint with rebate or Rebated mortise and tenon joint\n• This is the traditional method used\n• It is the method used on good quality joinery work\n• It is formed using a mortise with haunch on the upper part of the stile\n• To accept the glass a rebate is formed on the stile\n• A tenon with a haunch is formed on the top rail\n• To accept the glass a rebate is formed on the top rail\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nAny other suitable joint",
             "permittedMarks": [
               0,
               1,
@@ -3615,7 +3615,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 6,
-            "contextNote": "Such as: the panel size checked against the frame; help engaged; the door steadied with a wedge; the rebate cleaned.",
+            "contextNote": "• Check the length and width of the panel and compare with the space on the frame\n• For safety it may be necessary to engage some help\n• Keep the door steady by placing a wedge underneath\n• Check that the rebate is clean and free solid glue parts",
             "permittedMarks": [
               0,
               1,
@@ -3737,7 +3737,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 5,
-            "contextNote": "Such as: opened for extra space and people; the glass lets light through to both rooms.",
+            "contextNote": "• The doors may be opened to allow space for extra people\n• The glass panels allow light through to both rooms",
             "permittedMarks": [
               0,
               1,
@@ -3844,7 +3844,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail - one",
             "marks": 6,
-            "contextNote": "Such as: a haunched, rebated mortise and tenon — the traditional joint for good joinery; a mortise with a haunch in the upper stile.",
+            "contextNote": "Haunched Mortise and Tenon joint with rebate or Rebated mortise and tenon joint\n• This is the traditional method used\n• It is the method used on good quality joinery work\n• It is formed using a mortise with haunch on the upper part of the stile\n• To accept the glass a rebate is formed on the stile\n• A tenon with a haunch is formed on the top rail\n• To accept the glass a rebate is formed on the top rail\n• The joint is strong and sturdy\n• It has a high glue surface area\n• The joint resists twisting and remains stable.\nAny other suitable joint",
             "permittedMarks": [
               0,
               1,
@@ -3889,7 +3889,7 @@
             "kind": "criterion",
             "verbatim": "Valid detail one",
             "marks": 6,
-            "contextNote": "Such as: the panel size checked against the frame; help engaged; the door steadied with a wedge; the rebate cleaned.",
+            "contextNote": "• Check the length and width of the panel and compare with the space on the frame\n• For safety it may be necessary to engage some help\n• Keep the door steady by placing a wedge underneath\n• Check that the rebate is clean and free solid glue parts",
             "permittedMarks": [
               0,
               1,
@@ -3934,7 +3934,7 @@
             "kind": "criterion",
             "verbatim": "Advantage one",
             "marks": 5,
-            "contextNote": "Such as: opened for extra space and people; the glass lets light through to both rooms.",
+            "contextNote": "• The doors may be opened to allow space for extra people\n• The glass panels allow light through to both rooms",
             "permittedMarks": [
               0,
               1,
@@ -5188,14 +5188,101 @@
     {
       "cardId": "cons-2013-ol-q3-complete",
       "priorSha256": "cec28315a2578ce2f2ffd569e865ef7fcdac90ee07b529ae1fba1d311339544a",
-      "correctedSha256": "ec8f2d745f417d32cf7bb2381fa2a8565b1844cf4e0c0c5890a45c59fff8b13a",
-      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+      "correctedSha256": "07a7e7919f6366904987cdc4bfb26379688ecf5ea6be54b4d4bdce457caa5a61",
+      "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "ec8f2d745f417d32cf7bb2381fa2a8565b1844cf4e0c0c5890a45c59fff8b13a"
+      ]
     },
     {
       "cardId": "cons-2013-ol-q5-section",
       "priorSha256": "48285cccb5e84d0ee7f3ac069f71da9cff8532e090be2bd23693808751b21ee0",
       "correctedSha256": "66789934f18ab047d2417b0cf8d8f0c614060a8d2be5a4f1837294938457deac",
       "reason": "The details the scheme lists for the drawing, each at its printed price, are the options of the row's group; the row itself, its text and its marks are unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q2-b",
+      "priorSha256": "34c1d9437b2a98eeaff4efb58fa1a49db0efa44d808fb93583d0cee61444b885",
+      "correctedSha256": "9193f7d960e9bf1fa14f0d7ca751627257dcb8e913a478c1108db14a0926d03c",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q2-complete",
+      "priorSha256": "afe1f77030ee90be2a69ff45b98ca27d714815d3af2c558792adb683ceb31871",
+      "correctedSha256": "5acdf18b41b01314a42c2718ad6325f3caa2421eac20cb56de6f26cf91aa6566",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q3-b",
+      "priorSha256": "9b655524a1185250127304f099f1df757dc6590aac278858464d1dcab3509fb5",
+      "correctedSha256": "f8f38b4aed560aa693ecd6c21bfd1ff74bc4dfeb7cbecd6d99695f1b29664ec7",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q6-b",
+      "priorSha256": "f58b0c997f431f38fd1240c478758459d7a4ccce354aa57bc8bf62ec938874aa",
+      "correctedSha256": "70b6d5ffb601a58fd6cd80c681624fd1d18fed5ce7732fc8f44b489b6ea6a246",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q6-c",
+      "priorSha256": "e8985bf993a4964426da2171fe623728b25da31a2dfb4b3d20dba5b41c9ce910",
+      "correctedSha256": "e14d6011b9fdb785f669e839557befe78a67e51482b64e43950063441873e603",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q6-complete",
+      "priorSha256": "a02d323212f9f8f238210f6faa5aa995ceb006345c8e0a39941a1b5e76eb6908",
+      "correctedSha256": "4d968d4bb9162581b57d7e2d51b00957e0c67e691ed5dd0fc2e1ceef5e2b84ce",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q7-a",
+      "priorSha256": "8f47ce269554c6f0cf7cc649dd2258746ac080373e513b89db035e76925fde4d",
+      "correctedSha256": "eabd05abf33ee35c6580a1c7c1a6b6847e15c7802be86d52e27b4cb488f51515",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q7-b",
+      "priorSha256": "fbf3be35fe7f37134785d57e7baf3a9cc3f2ad3193926e6d0e07e2dc004933f4",
+      "correctedSha256": "5ee18009cfa614cf7a3af81929ed5a26b01921ffab0cdda0145964c73f7ea9a3",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q7-c",
+      "priorSha256": "b305acbbf655e2f60b420f6a59b64b9f1a5880e5971a361b3649a18a5a7775b6",
+      "correctedSha256": "37c5dffa94a2f5c5da3e9a5ba171f14add777c6621c174c275d145507eb40902",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q7-complete",
+      "priorSha256": "4ee2a8d618c9e9bf9fcf4ff191b9bf4bbbe4822a2927f193cf026bea009c341b",
+      "correctedSha256": "aa801bd4678c818df38557130171a973466c4f82ef4ccac58b788b9eb2fc75d1",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q9-a",
+      "priorSha256": "a5d1bcf8fe49295e67dd2a817c8246bb57a5e84204b96dfb245ac0556cc496fd",
+      "correctedSha256": "5ba89b5d7b9b3b9bfb836cadcdc13851ed832551a82d758066b1f5588433e619",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q9-b",
+      "priorSha256": "7d795e622a5ade426bca178f013d7dc8526bbb44990004d91a2598e14f98b3be",
+      "correctedSha256": "f6337b0f3a83ea20a63bb56ce72af1cc982f4de530c5687cd2b3cdd3debecfc9",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q9-c",
+      "priorSha256": "e5306ca9285f6f6703546cb3927382ba0030b1182aa74c11f20581ccb667941b",
+      "correctedSha256": "753dad5ce6e605c863dbeffe30eb99cde43aacdc31cc44970a5b2d105058b9b7",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2013-ol-q9-complete",
+      "priorSha256": "0717dd6174e94b021f998987b4b73bd3c45e87edad31ebda2b568cb03f936cbb",
+      "correctedSha256": "e7738ed48a6345e17d347688484a38e6ea5403515050e48b4df116e0cf34bdf6",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

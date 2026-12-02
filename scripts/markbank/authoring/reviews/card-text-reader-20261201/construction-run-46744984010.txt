@@ -1,0 +1,413 @@
+regenerate-and-check	Set up job	﻿2026-12-01T21:05:35.6144700Z Current runner version: '2.338.2'
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6172143Z ##[group]Runner Image Provisioner
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6173097Z Hosted Compute Agent
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6173755Z Version: 20261111.635
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6174402Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6175228Z Build Date: 2026-11-11T01:49:01Z
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6175949Z Worker ID: {548e24b5-02c2-4fc2-af98-1fdca811fb85}
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6176756Z Region: eastus2
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6177321Z Cloud: Azure
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6177857Z ##[endgroup]
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6179368Z ##[group]Operating System
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6180397Z Ubuntu
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6180928Z 26.04.1
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6181587Z LTS
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6182101Z ##[endgroup]
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6183174Z ##[group]Runner Image
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6183799Z Image: ubuntu-26.04
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6184395Z Version: 20261129.15.1
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6185571Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6187416Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6188474Z ##[endgroup]
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6190090Z ##[group]GITHUB_TOKEN Permissions
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6192710Z Contents: read
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6193371Z Metadata: read
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6194080Z ##[endgroup]
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6196574Z Secret source: Actions
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6198057Z Cache mode: write
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6199127Z Prepare workflow directory
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6555276Z Prepare all required actions
+regenerate-and-check	Set up job	2026-12-01T21:05:35.6631603Z Getting action download info
+regenerate-and-check	Set up job	2026-12-01T21:05:35.9885207Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+regenerate-and-check	Set up job	2026-12-01T21:05:36.0920761Z Download action repository 'actions/setup-node@820762786026740c76f36085b0efc47a31fe5020' (SHA:820762786026740c76f36085b0efc47a31fe5020)
+regenerate-and-check	Set up job	2026-12-01T21:05:36.1637137Z Download action repository 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' (SHA:043fb46d1a93c77aae656e7c1c64a875d1fc6a0a)
+regenerate-and-check	Set up job	2026-12-01T21:05:36.4723315Z Complete job name: regenerate-and-check
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-01T21:05:36.5833464Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5835028Z with:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5835715Z   repository: alexlinehan17-lab/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5844778Z   token: ***
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5845372Z   ssh-strict: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5845961Z   ssh-user: git
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5846570Z   persist-credentials: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5847263Z   clean: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5847875Z   sparse-checkout-cone-mode: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5848659Z   fetch-depth: 1
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5849223Z   fetch-tags: false
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5849975Z   show-progress: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5850611Z   lfs: false
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5851152Z   submodules: false
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5851757Z   set-safe-directory: true
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5852516Z   allow-unsafe-pr-checkout: false
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.5853616Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.8993991Z Syncing repository: alexlinehan17-lab/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.8996800Z ##[group]Getting Git version info
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.8998300Z Working directory is '/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-'
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9000958Z [command]/usr/bin/git version
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9012860Z git version 2.56.1
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9041063Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9055267Z Temporarily overriding HOME='/home/runner/work/_temp/ef089500-9cc7-48fe-a967-8aa15233930f' before making global git config changes
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9060403Z Adding repository directory to the temporary git global config as a safe directory
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9064641Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9202287Z Deleting the contents of '/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-'
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9205498Z ##[group]Determining repository object format
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9206951Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9208540Z ##[group]Initializing the repository
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9210181Z [command]/usr/bin/git init /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9280098Z hint: Using 'master' as the name for the initial branch. This default branch name
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9282903Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9285501Z hint: to use in all of your new repositories, which will suppress this warning,
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9287479Z hint: call:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9288267Z hint:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9289411Z hint: 	git config --global init.defaultBranch <name>
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9291056Z hint:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9292415Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9294998Z hint: 'development'. The just-created branch can be renamed via this command:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9297022Z hint:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9297842Z hint: 	git branch -m <name>
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9298882Z hint:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9300753Z hint: Disable this message with "git config set advice.defaultBranchName false"
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9304210Z Initialized empty Git repository in /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9309932Z [command]/usr/bin/git remote add origin https://github.com/alexlinehan17-lab/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9385433Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9387481Z ##[group]Disabling automatic garbage collection
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9390169Z [command]/usr/bin/git config --local gc.auto 0
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9438853Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9441390Z ##[group]Setting up auth
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9442914Z Removing SSH command configuration
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9445303Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:36.9489522Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0031147Z Removing HTTP extra header
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0040142Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0083996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0378693Z Removing includeIf entries pointing to credentials config files
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0384777Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0434254Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0739211Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0785230Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path /home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0822318Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0864365Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0904243Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0943219Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0944390Z ##[group]Fetching the repository
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:05:37.0952621Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +33775ef4ec87b9e6263e83d440d7e9be893fae28:refs/remotes/origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9487953Z From https://github.com/alexlinehan17-lab/Nextstepuni-Launch-
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9489464Z  * [new ref]           33775ef4ec87b9e6263e83d440d7e9be893fae28 -> origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9492335Z [command]/usr/bin/git branch --list --remote origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9522106Z   origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9532680Z [command]/usr/bin/git rev-parse refs/remotes/origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9561874Z 33775ef4ec87b9e6263e83d440d7e9be893fae28
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9572835Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9573737Z ##[group]Determining the checkout info
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9574568Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9577518Z [command]/usr/bin/git sparse-checkout disable
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9632419Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9679998Z ##[group]Checking out the ref
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:02.9687937Z [command]/usr/bin/git checkout --progress --force -B codex/construction-reader-corrections-20261201 refs/remotes/origin/codex/construction-reader-corrections-20261201
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:05.0344232Z Updating files:   5% (2167/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:06.0545223Z Updating files:   5% (2181/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:07.0205455Z Updating files:   5% (2194/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.0011547Z Updating files:   5% (2209/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.2009897Z Updating files:   5% (2236/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.5052387Z Updating files:   6% (2357/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.8407205Z Updating files:   7% (2750/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.9706691Z Updating files:   8% (3142/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:08.9990660Z Updating files:   9% (3535/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:09.1303287Z Updating files:   9% (3611/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:09.3705082Z Updating files:  10% (3928/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:09.5670822Z Updating files:  11% (4321/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:09.5846686Z Updating files:  12% (4713/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:09.8334727Z Updating files:  13% (5106/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:10.0021505Z Updating files:  14% (5499/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:10.6148120Z Updating files:  14% (5676/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:10.8007799Z Updating files:  15% (5891/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:10.9995884Z Updating files:  16% (6284/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.0018953Z Updating files:  16% (6672/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.1561696Z Updating files:  17% (6677/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.2513668Z Updating files:  18% (7070/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.3504738Z Updating files:  19% (7462/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.4724524Z Updating files:  20% (7855/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.5745459Z Updating files:  21% (8248/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:11.7397642Z Updating files:  22% (8641/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:12.0004101Z Updating files:  23% (9033/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:12.2475455Z Updating files:  23% (9248/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:12.7971892Z Updating files:  24% (9426/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:12.9994784Z Updating files:  25% (9819/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:13.2913501Z Updating files:  25% (9949/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:13.6212970Z Updating files:  26% (10211/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:13.7581835Z Updating files:  27% (10604/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:13.9315577Z Updating files:  28% (10997/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:13.9989776Z Updating files:  29% (11390/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.0476051Z Updating files:  29% (11617/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.2194716Z Updating files:  30% (11782/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.4615957Z Updating files:  31% (12175/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.6621523Z Updating files:  32% (12568/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.8071233Z Updating files:  33% (12961/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:14.9991918Z Updating files:  34% (13353/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.0156794Z Updating files:  34% (13713/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.1911030Z Updating files:  35% (13746/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.2884679Z Updating files:  36% (14139/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.4042025Z Updating files:  37% (14532/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.5888158Z Updating files:  38% (14924/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.7642961Z Updating files:  39% (15317/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.9339899Z Updating files:  40% (15710/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:15.9987911Z Updating files:  41% (16102/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.0446825Z Updating files:  41% (16329/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.1901916Z Updating files:  42% (16495/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.2906934Z Updating files:  43% (16888/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.3940454Z Updating files:  44% (17281/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.4945172Z Updating files:  45% (17673/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.5893373Z Updating files:  46% (18066/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.6976413Z Updating files:  47% (18459/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.7734970Z Updating files:  48% (18852/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.8426871Z Updating files:  49% (19244/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.9197271Z Updating files:  50% (19637/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:16.9989708Z Updating files:  51% (20030/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.0756967Z Updating files:  51% (20230/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.1618249Z Updating files:  52% (20422/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.2989075Z Updating files:  53% (20815/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.3954973Z Updating files:  54% (21208/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.5292339Z Updating files:  55% (21601/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.6365779Z Updating files:  56% (21993/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.7383837Z Updating files:  57% (22386/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.8041987Z Updating files:  58% (22779/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.8566780Z Updating files:  59% (23172/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.9293422Z Updating files:  60% (23564/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:17.9991004Z Updating files:  61% (23957/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.0839209Z Updating files:  61% (24167/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.1897306Z Updating files:  62% (24350/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.2772446Z Updating files:  63% (24742/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.4023463Z Updating files:  64% (25135/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.5689139Z Updating files:  65% (25528/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.6828184Z Updating files:  66% (25921/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.8985394Z Updating files:  67% (26313/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:18.9987459Z Updating files:  68% (26706/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.0031449Z Updating files:  68% (27080/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.0441594Z Updating files:  69% (27099/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.0604204Z Updating files:  70% (27492/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.0764090Z Updating files:  71% (27884/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.0916897Z Updating files:  72% (28277/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.1074438Z Updating files:  73% (28670/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.1230707Z Updating files:  74% (29063/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.1399458Z Updating files:  75% (29455/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.1596064Z Updating files:  76% (29848/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.2920916Z Updating files:  77% (30241/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.6146557Z Updating files:  78% (30633/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.6607432Z Updating files:  79% (31026/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.7017727Z Updating files:  80% (31419/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.7474520Z Updating files:  81% (31812/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.7941334Z Updating files:  82% (32204/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.8516808Z Updating files:  83% (32597/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:19.9700649Z Updating files:  84% (32990/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.0007808Z Updating files:  85% (33383/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.0620045Z Updating files:  85% (33563/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.2383345Z Updating files:  86% (33775/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.2899434Z Updating files:  87% (34168/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.3167077Z Updating files:  88% (34561/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.3340672Z Updating files:  89% (34953/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.3508986Z Updating files:  90% (35346/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.3673426Z Updating files:  91% (35739/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.3842076Z Updating files:  92% (36132/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.4012123Z Updating files:  93% (36524/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.4183526Z Updating files:  94% (36917/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.4347734Z Updating files:  95% (37310/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.4551465Z Updating files:  96% (37703/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.4860210Z Updating files:  97% (38095/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.5188553Z Updating files:  98% (38488/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.5718559Z Updating files:  99% (38881/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.5719262Z Updating files: 100% (39273/39273)
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.5720042Z Updating files: 100% (39273/39273), done.
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.6093431Z Switched to a new branch 'codex/construction-reader-corrections-20261201'
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.6095192Z branch 'codex/construction-reader-corrections-20261201' set up to track 'origin/codex/construction-reader-corrections-20261201'.
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.7065024Z ##[endgroup]
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.7126783Z [command]/usr/bin/git log -1 --format=%H
+regenerate-and-check	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:07:20.7162716Z 33775ef4ec87b9e6263e83d440d7e9be893fae28
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	﻿2026-12-01T21:07:20.7470462Z ##[group]Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7470900Z with:
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7471106Z   node-version: 22
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7471315Z   cache: npm
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7471521Z   check-latest: false
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7474014Z   token: ***
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7474243Z   package-manager-cache: true
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.7474506Z ##[endgroup]
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.8908176Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:20.8912975Z ##[group]Environment details
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.3533987Z node: v22.23.5
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.3534522Z npm: 10.9.9
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.3534866Z yarn: 1.22.22
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.3536569Z ##[endgroup]
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.3558265Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.6064210Z /home/runner/.npm
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:21.7181673Z Cache hit for: node-cache-Linux-x64-npm-abc92cd4f2002979f570893efa9508f19529b855fc6d654b3bf196db535b5504
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:22.7701269Z Received 225402152 of 229596456 (98.2%), 214.7 MBs/sec
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:22.8127373Z Received 229596456 of 229596456 (100.0%), 208.7 MBs/sec
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:22.8129374Z Cache Size: ~219 MB (229596456 B)
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:22.8163847Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ea27aca6-08b0-4b48-b689-55f3ef4e158a/cache.tzst -P -C /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch- --use-compress-program unzstd
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:23.4855949Z Cache restored successfully
+regenerate-and-check	Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:07:23.4963149Z Cache restored from key: node-cache-Linux-x64-npm-abc92cd4f2002979f570893efa9508f19529b855fc6d654b3bf196db535b5504
+regenerate-and-check	Run npm ci	﻿2026-12-01T21:07:23.5548791Z ##[group]Run npm ci
+regenerate-and-check	Run npm ci	2026-12-01T21:07:23.5549313Z ^[[36;1mnpm ci^[[0m
+regenerate-and-check	Run npm ci	2026-12-01T21:07:23.5606632Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Run npm ci	2026-12-01T21:07:23.5607126Z ##[endgroup]
+regenerate-and-check	Run npm ci	2026-12-01T21:07:34.9689098Z npm warn deprecated source-map@0.8.0-beta.0: The work that was done in this beta branch won't be included in future versions
+regenerate-and-check	Run npm ci	2026-12-01T21:07:35.5647451Z npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+regenerate-and-check	Run npm ci	2026-12-01T21:07:35.9251335Z npm warn deprecated json-ptr@3.1.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+regenerate-and-check	Run npm ci	2026-12-01T21:07:37.0388681Z npm warn deprecated glob@11.1.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+regenerate-and-check	Run npm ci	2026-12-01T21:07:37.0506803Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+regenerate-and-check	Run npm ci	2026-12-01T21:07:37.0513033Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+regenerate-and-check	Run npm ci	2026-12-01T21:07:37.0534526Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+regenerate-and-check	Run npm ci	2026-12-01T21:07:37.0546001Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.6417394Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.6426636Z added 1430 packages, and audited 1431 packages in 1m
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.6426961Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.6427150Z 251 packages are looking for funding
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.6427492Z   run `npm fund` for details
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8489005Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8490707Z 35 vulnerabilities (32 moderate, 1 high, 2 critical)
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8491279Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8491809Z To address issues that do not require attention, run:
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8492528Z   npm audit fix
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8492823Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8493324Z To address all issues (including breaking changes), run:
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8493900Z   npm audit fix --force
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8494151Z 
+regenerate-and-check	Run npm ci	2026-12-01T21:08:37.8494419Z Run `npm audit` for details.
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	﻿2026-12-01T21:08:38.0721630Z ##[group]Run python3 -m pip install PyMuPDF==1.26.5
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:38.0722115Z ^[[36;1mpython3 -m pip install PyMuPDF==1.26.5^[[0m
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:38.0808756Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:38.0809057Z ##[endgroup]
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:39.6222599Z Defaulting to user installation because normal site-packages is not writeable
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:40.2301514Z Collecting PyMuPDF==1.26.5
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:40.2865192Z   Downloading pymupdf-1.26.5-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (3.4 kB)
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:40.3050057Z Downloading pymupdf-1.26.5-cp39-abi3-manylinux_2_28_x86_64.whl (24.1 MB)
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:40.4456917Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.1/24.1 MB 217.5 MB/s eta 0:00:00
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:41.4313278Z Installing collected packages: PyMuPDF
+regenerate-and-check	Run python3 -m pip install PyMuPDF==1.26.5	2026-12-01T21:08:42.2376803Z Successfully installed PyMuPDF-1.26.5
+regenerate-and-check	Fetch the independently reviewed base	﻿2026-12-01T21:08:42.3449885Z ##[group]Run base=$(node -p "require('./scripts/markbank/authoring/reviews/construction-reader-corrections-20261201.json').base")
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:42.3450945Z ^[[36;1mbase=$(node -p "require('./scripts/markbank/authoring/reviews/construction-reader-corrections-20261201.json').base")^[[0m
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:42.3451592Z ^[[36;1mgit fetch --no-tags --depth=1 origin "$base"^[[0m
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:42.3484880Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:42.3485157Z ##[endgroup]
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:43.0843741Z From https://github.com/alexlinehan17-lab/Nextstepuni-Launch-
+regenerate-and-check	Fetch the independently reviewed base	2026-12-01T21:08:43.0844808Z  * branch              06f2726a8c8f41581a915e7494c3553d4aaed483 -> FETCH_HEAD
+regenerate-and-check	Regenerate and prove exact card preservation	﻿2026-12-01T21:08:43.0934169Z ##[group]Run mkdir -p "$RUNNER_TEMP/card-text-review"
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:43.0934927Z ^[[36;1mmkdir -p "$RUNNER_TEMP/card-text-review"^[[0m
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:43.0936142Z ^[[36;1mnode scripts/markbank/build-deck.mjs scripts/markbank/authored/construction-studies.json > "$RUNNER_TEMP/card-text-review/build.log" 2>&1^[[0m
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:43.0938038Z ^[[36;1mnode scripts/markbank/verify-reader-corrections-20261201.mjs construction-studies "$RUNNER_TEMP/card-text-review/preservation.json"^[[0m
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:43.0988025Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:43.0988325Z ##[endgroup]
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6882290Z {
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6882880Z   "subject": "construction-studies",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6883535Z   "base": "06f2726a8c8f41581a915e7494c3553d4aaed483",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6884081Z   "cards": 1310,
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6884559Z   "changedIds": [
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6884950Z     "cons-2013-hl-q4-c",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6885613Z     "cons-2013-hl-q4-complete",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6885915Z     "cons-2012-hl-q5-c",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6886258Z     "cons-2012-hl-q5-complete",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6886532Z     "cons-2018-ol-q2-c",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6886822Z     "cons-2018-ol-q2-complete"
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6887087Z   ],
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6887513Z   "beforeSha256": "ae002da80aca24720e9506efb598a44b08f34dadd11273b7e2c0bfd25503593c",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6888188Z   "afterSha256": "f1aa17dfde1e4e6ec9f93813d9023a4bed1c63d2738f9f1e6247e6279c7220f8",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6888883Z   "authoredBeforeSha256": "d594891dce02617940b7e61ba109e7c3cdaa18359c72783688209b23bc427e5a",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6889923Z   "authoredAfterSha256": "eef8142e83abcf2192c22abef8a6c2227403a264845c46c9f80542f8a77f0f13",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6890880Z   "idsOrderMarksAndAllOtherFieldsPreserved": true,
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6891601Z   "previousContentHash": "36667b02d521cea0",
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6892189Z   "contentHash": "95b8b94a8d2cbce3"
+regenerate-and-check	Regenerate and prove exact card preservation	2026-12-01T21:08:47.6892508Z }
+regenerate-and-check	Required preservation and source consistency checks	﻿2026-12-01T21:08:47.7266597Z ##[group]Run npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:47.7268099Z ^[[36;1mnpx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts^[[0m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:47.7301616Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:47.7301884Z env:
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:47.7302092Z   VITEST_MAX_WORKERS: 1
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:47.7302326Z ##[endgroup]
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:48.5123924Z 
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:48.5126939Z ^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.11 ^[[39m^[[90m/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:08:48.5127774Z 
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:09:52.0536232Z  ^[[32m✓^[[39m test/markBankCardPreservation.test.ts ^[[2m(^[[22m^[[2m135 tests^[[22m^[[2m)^[[22m^[[33m 1143^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:09:52.0538340Z      ^[[33m^[[2m✓^[[22m^[[39m adds the reviewed Geography parts on top of the frozen 754 without replacing any ^[[33m 307^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:10:35.8821362Z  ^[[32m✓^[[39m test/markBankDeck.test.ts ^[[2m(^[[22m^[[2m107 tests^[[22m^[[2m)^[[22m^[[33m 29883^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:10:35.8825636Z      ^[[33m^[[2m✓^[[22m^[[39m every marking point appears in its own scheme ^[[33m 28250^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:10:46.4157828Z  ^[[32m✓^[[39m test/markBankCoverage.test.ts ^[[2m(^[[22m^[[2m167 tests^[[22m^[[2m)^[[22m^[[33m 1633^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:27.3702477Z  ^[[32m✓^[[39m test/curriculumRegistry.test.ts ^[[2m(^[[22m^[[2m17 tests^[[22m^[[2m)^[[22m^[[33m 39953^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:27.3704588Z      ^[[33m^[[2m✓^[[22m^[[39m resolves every Mark Bank card into the correct canonical specification ^[[33m 39930^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5841328Z  ^[[32m✓^[[39m test/markBankConstructionReviewedPapers.test.ts ^[[2m(^[[22m^[[2m101 tests^[[22m^[[2m | ^[[22m^[[33m25 skipped^[[39m^[[2m)^[[22m^[[33m 2762^[[2mms^[[22m^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5875811Z 
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5882820Z ^[[2m Test Files ^[[22m ^[[1m^[[32m5 passed^[[39m^[[22m^[[90m (5)^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5887566Z ^[[2m      Tests ^[[22m ^[[1m^[[32m502 passed^[[39m^[[22m^[[2m | ^[[22m^[[33m25 skipped^[[39m^[[90m (527)^[[39m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5889308Z ^[[2m   Start at ^[[22m 21:08:48
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5891179Z ^[[2m   Duration ^[[22m 165.03s^[[2m (transform 50.53s, setup 429ms, import 84.76s, tests 75.37s, environment 3.64s)^[[22m
+regenerate-and-check	Required preservation and source consistency checks	2026-12-01T21:11:33.5891958Z 
+regenerate-and-check	Capture generated changes	﻿2026-12-01T21:11:33.8413179Z ##[group]Run mkdir -p "$RUNNER_TEMP/card-text-review"
+regenerate-and-check	Capture generated changes	2026-12-01T21:11:33.8413651Z ^[[36;1mmkdir -p "$RUNNER_TEMP/card-text-review"^[[0m
+regenerate-and-check	Capture generated changes	2026-12-01T21:11:33.8414127Z ^[[36;1mgit diff --binary > "$RUNNER_TEMP/card-text-review/generated.patch"^[[0m
+regenerate-and-check	Capture generated changes	2026-12-01T21:11:33.8466507Z shell: /usr/bin/bash -e {0}
+regenerate-and-check	Capture generated changes	2026-12-01T21:11:33.8466787Z ##[endgroup]
+regenerate-and-check	Upload verification evidence	﻿2026-12-01T21:11:34.8116141Z ##[group]Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8116589Z with:
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8117008Z   name: construction-card-text-review
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8117334Z   path: /home/runner/work/_temp/card-text-review
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8117672Z   if-no-files-found: error
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8117922Z   retention-days: 7
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8118154Z   compression-level: 6
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8118383Z   overwrite: false
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8118607Z   include-hidden-files: false
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8118857Z   archive: true
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.8119067Z ##[endgroup]
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.9731395Z With the provided path, there will be 3 files uploaded
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.9732459Z Artifact name is valid!
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:34.9733024Z Root directory input is valid!
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.1952839Z Uploading artifact: construction-card-text-review.zip
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.1993970Z Beginning upload of artifact content to blob storage
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.2910426Z Uploaded bytes 4976
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.3074941Z Finished uploading artifact content to blob storage!
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.3077050Z SHA256 digest of uploaded artifact is b937d375334582cad14215e1456fdded6535c5a4a92d9991b10a95ccbba166b5
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.3078883Z Finalizing artifact upload
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.7074198Z Artifact construction-card-text-review successfully finalized. Artifact ID 15538999838
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.7075294Z Artifact construction-card-text-review has been successfully uploaded! Final size is 4976 bytes. Artifact ID is 15538999838
+regenerate-and-check	Upload verification evidence	2026-12-01T21:11:35.7078397Z Artifact download URL: https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/46744984010/artifacts/15538999838
+regenerate-and-check	Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	﻿2026-12-01T21:11:35.7271739Z Post job cleanup.
+regenerate-and-check	Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020	2026-12-01T21:11:35.8486552Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-abc92cd4f2002979f570893efa9508f19529b855fc6d654b3bf196db535b5504, not saving cache.
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-01T21:11:35.8667582Z Post job cleanup.
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9687312Z [command]/usr/bin/git version
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9758361Z git version 2.56.1
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9843756Z Temporarily overriding HOME='/home/runner/work/_temp/7253ea02-e1a8-46a7-855d-fd9a0e2647e7' before making global git config changes
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9845851Z Adding repository directory to the temporary git global config as a safe directory
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9847699Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9891621Z Removing SSH command configuration
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9892742Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:35.9964400Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0425965Z Removing HTTP extra header
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0432600Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0487569Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0856463Z Removing includeIf entries pointing to credentials config files
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0863481Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0897336Z includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0898799Z includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0900270Z includeif.gitdir:/github/workspace/.git.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0901067Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0907236Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0935512Z /home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0946581Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-2eb7479a\-001c\-431f\-8c60\-6004a9d84a32\.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.0983678Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1010414Z /home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1023049Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-2eb7479a\-001c\-431f\-8c60\-6004a9d84a32\.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1062082Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1088664Z /github/runner_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1098055Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-2eb7479a\-001c\-431f\-8c60\-6004a9d84a32\.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1133639Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1158184Z /github/runner_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1166925Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-2eb7479a\-001c\-431f\-8c60\-6004a9d84a32\.config
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1204711Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+regenerate-and-check	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-01T21:11:36.1546745Z Removing credentials config '/home/runner/work/_temp/git-credentials-2eb7479a-001c-431f-8c60-6004a9d84a32.config'
+regenerate-and-check	Complete job	﻿2026-12-01T21:11:36.1710895Z Cleaning up orphan processes

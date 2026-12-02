@@ -1,0 +1,1308 @@
+{
+  "status": "Review-only source census; no live-card or filing completion claim",
+  "sitting": "2019-main",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2019/LC462CLP000EV.pdf",
+      "sha256": "187deb870b2768baa94a541da83c0d0447a167bc7f0d7ed94fe80659007cd752",
+      "pageCountFromReadingRecord": 36
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2019/LC462CLP000EV.pdf",
+      "sha256": "a342ee8e6a4394b8bb3e49e2809f165ebfb951dabe272783ee58129147037259",
+      "pageCountFromReadingRecord": 20
+    }
+  ],
+  "provenance": [
+    "Original frozen complete paper census; its reader/exposure statement is retained in the original input. Heading suggestions are not imported as final filings."
+  ],
+  "count": 49,
+  "offeredMarks": 210,
+  "rows": [
+    {
+      "readingRef": "A1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/0"
+        }
+      ],
+      "readingNote": "Recall who told Padraig about information evening",
+      "sourceAskId": "lcvp:2019:cl:main:A1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/1"
+        }
+      ],
+      "readingNote": "Recall why Anna thinks aircraft mechanics suits Padraig",
+      "sourceAskId": "lcvp:2019:cl:main:A2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A3",
+      "marks": 3,
+      "paperPhysicalPages": [
+        4
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/2"
+        }
+      ],
+      "readingNote": "Recall participants at information evening",
+      "sourceAskId": "lcvp:2019:cl:main:A3",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A4",
+      "marks": 4,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/3"
+        }
+      ],
+      "readingNote": "Recall Anna reasons for choosing apprenticeship",
+      "sourceAskId": "lcvp:2019:cl:main:A4",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5i",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/4"
+        }
+      ],
+      "readingNote": "Recall duration of courses",
+      "sourceAskId": "lcvp:2019:cl:main:A5i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A5ii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        5
+      ],
+      "schemePhysicalPages": [
+        4
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/5"
+        }
+      ],
+      "readingNote": "Recall Anna qualification",
+      "sourceAskId": "lcvp:2019:cl:main:A5ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A6",
+      "marks": 4,
+      "paperPhysicalPages": [
+        6
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/6"
+        }
+      ],
+      "readingNote": "General apprenticeship benefits to apprentice",
+      "sourceAskId": "lcvp:2019:cl:main:A6",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A7",
+      "marks": 6,
+      "paperPhysicalPages": [
+        7
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/7"
+        }
+      ],
+      "readingNote": "General appeal of apprenticeship route",
+      "sourceAskId": "lcvp:2019:cl:main:A7",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "A8",
+      "marks": 6,
+      "paperPhysicalPages": [
+        8
+      ],
+      "schemePhysicalPages": [
+        5
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/8"
+        }
+      ],
+      "readingNote": "Employer benefits of apprenticeship programme",
+      "sourceAskId": "lcvp:2019:cl:main:A8",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B1",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        10
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/9"
+        }
+      ],
+      "readingNote": "Recall advantages of the Ballytiernan area",
+      "sourceAskId": "lcvp:2019:cl:main:B1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2i",
+      "marks": 6,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/10"
+        }
+      ],
+      "readingNote": "Community benefits of development group; applied content",
+      "sourceAskId": "lcvp:2019:cl:main:B2i",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2ii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        6
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/11"
+        }
+      ],
+      "readingNote": "State-agency support for the co-op enterprises",
+      "sourceAskId": "lcvp:2019:cl:main:B2ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B2iii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        9,
+        11
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/12"
+        }
+      ],
+      "readingNote": "Reasons the co-op needs those supports; retain part ii",
+      "sourceAskId": "lcvp:2019:cl:main:B2iii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/13"
+        }
+      ],
+      "readingNote": "Name school-based enterprise for the land",
+      "sourceAskId": "lcvp:2019:cl:main:B3i.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3i.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/14"
+        }
+      ],
+      "readingNote": "Explain suitability of the same school enterprise",
+      "sourceAskId": "lcvp:2019:cl:main:B3i.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "B3ii",
+      "marks": 9,
+      "paperPhysicalPages": [
+        9,
+        12
+      ],
+      "schemePhysicalPages": [
+        7
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/15"
+        }
+      ],
+      "readingNote": "Outline enterprise proposal under three headings",
+      "sourceAskId": "lcvp:2019:cl:main:B3ii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/16"
+        }
+      ],
+      "readingNote": "CV use",
+      "sourceAskId": "lcvp:2019:cl:main:C1a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1a.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/17"
+        }
+      ],
+      "readingNote": "Three CV headings",
+      "sourceAskId": "lcvp:2019:cl:main:C1a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        16
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/18"
+        }
+      ],
+      "readingNote": "Three employability qualities explained",
+      "sourceAskId": "lcvp:2019:cl:main:C1b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        17
+      ],
+      "schemePhysicalPages": [
+        8
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/19"
+        }
+      ],
+      "readingNote": "Employer legal responsibilities for under-18s",
+      "sourceAskId": "lcvp:2019:cl:main:C1c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/20"
+        }
+      ],
+      "readingNote": "Upskilling definition",
+      "sourceAskId": "lcvp:2019:cl:main:C1di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C1dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        18
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/21"
+        }
+      ],
+      "readingNote": "Benefits of upskilling to participant",
+      "sourceAskId": "lcvp:2019:cl:main:C1dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2a",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        9
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/22"
+        }
+      ],
+      "readingNote": "Idea generation for class enterprise",
+      "sourceAskId": "lcvp:2019:cl:main:C2a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2bi",
+      "marks": 2,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/23"
+        }
+      ],
+      "readingNote": "Market research definition",
+      "sourceAskId": "lcvp:2019:cl:main:C2bi",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2bii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        19
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/24"
+        }
+      ],
+      "readingNote": "Why research is necessary for this enterprise",
+      "sourceAskId": "lcvp:2019:cl:main:C2bii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        20
+      ],
+      "schemePhysicalPages": [
+        10
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/25"
+        }
+      ],
+      "readingNote": "Whole market questionnaire; layout and questions within one artefact",
+      "sourceAskId": "lcvp:2019:cl:main:C2c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/26"
+        }
+      ],
+      "readingNote": "Why evaluate the class enterprise",
+      "sourceAskId": "lcvp:2019:cl:main:C2di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C2dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        21
+      ],
+      "schemePhysicalPages": [
+        11
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/27"
+        }
+      ],
+      "readingNote": "Three enterprise evaluation methods explained",
+      "sourceAskId": "lcvp:2019:cl:main:C2dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3ai",
+      "marks": 1,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/28"
+        }
+      ],
+      "readingNote": "Name LCVP team activity",
+      "sourceAskId": "lcvp:2019:cl:main:C3ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3aii",
+      "marks": 3,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/29"
+        }
+      ],
+      "readingNote": "Describe own role in same team activity",
+      "sourceAskId": "lcvp:2019:cl:main:C3aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        22
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/30"
+        }
+      ],
+      "readingNote": "Whole first-meeting agenda; heading and five items within one artefact",
+      "sourceAskId": "lcvp:2019:cl:main:C3b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3c",
+      "marks": 6,
+      "paperPhysicalPages": [
+        23
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/31"
+        }
+      ],
+      "readingNote": "Three team-member characteristics outlined",
+      "sourceAskId": "lcvp:2019:cl:main:C3c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3di",
+      "marks": 3,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        12
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/32"
+        }
+      ],
+      "readingNote": "Three teamwork challenges",
+      "sourceAskId": "lcvp:2019:cl:main:C3di",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C3dii",
+      "marks": 6,
+      "paperPhysicalPages": [
+        24
+      ],
+      "schemePhysicalPages": [
+        13
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/33"
+        }
+      ],
+      "readingNote": "Ways to overcome the same challenges",
+      "sourceAskId": "lcvp:2019:cl:main:C3dii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.1",
+      "marks": 1,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/34"
+        }
+      ],
+      "readingNote": "Name business visited",
+      "sourceAskId": "lcvp:2019:cl:main:C4a.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4a.2",
+      "marks": 2,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/35"
+        }
+      ],
+      "readingNote": "Two reasons for choosing the business",
+      "sourceAskId": "lcvp:2019:cl:main:C4a.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4b",
+      "marks": 8,
+      "paperPhysicalPages": [
+        25
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/36"
+        }
+      ],
+      "readingNote": "Preparation steps for business visit",
+      "sourceAskId": "lcvp:2019:cl:main:C4b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        26
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/37"
+        }
+      ],
+      "readingNote": "Information from visit described",
+      "sourceAskId": "lcvp:2019:cl:main:C4c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C4d",
+      "marks": 6,
+      "paperPhysicalPages": [
+        27
+      ],
+      "schemePhysicalPages": [
+        14
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/38"
+        }
+      ],
+      "readingNote": "Transferable skills for modern work; opinion has no separate mark",
+      "sourceAskId": "lcvp:2019:cl:main:C4d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5ai",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/39"
+        }
+      ],
+      "readingNote": "Purpose of voluntary organisations",
+      "sourceAskId": "lcvp:2019:cl:main:C5ai",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5aii",
+      "marks": 2,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/40"
+        }
+      ],
+      "readingNote": "Two local voluntary organisations",
+      "sourceAskId": "lcvp:2019:cl:main:C5aii",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5b",
+      "marks": 6,
+      "paperPhysicalPages": [
+        28
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/41"
+        }
+      ],
+      "readingNote": "Prepare for job interview with voluntary organisation",
+      "sourceAskId": "lcvp:2019:cl:main:C5b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5c",
+      "marks": 9,
+      "paperPhysicalPages": [
+        29
+      ],
+      "schemePhysicalPages": [
+        15
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/42"
+        }
+      ],
+      "readingNote": "Benefits of voluntary organisations to local community",
+      "sourceAskId": "lcvp:2019:cl:main:C5c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d.1",
+      "marks": 3,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/43"
+        }
+      ],
+      "readingNote": "Three voluntary-organisation challenges",
+      "sourceAskId": "lcvp:2019:cl:main:C5d.1",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C5d.2",
+      "marks": 3,
+      "paperPhysicalPages": [
+        30
+      ],
+      "schemePhysicalPages": [
+        16
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/44"
+        }
+      ],
+      "readingNote": "Ways to overcome those same challenges; retain full challenge pool as context",
+      "sourceAskId": "lcvp:2019:cl:main:C5d.2",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6a",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/45"
+        }
+      ],
+      "readingNote": "ICT skills used across LCVP",
+      "sourceAskId": "lcvp:2019:cl:main:C6a",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6b",
+      "marks": 4,
+      "paperPhysicalPages": [
+        31
+      ],
+      "schemePhysicalPages": [
+        17
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/46"
+        }
+      ],
+      "readingNote": "Employee uses of IT; retain printed Two relevant answers and 4 x 1 conflict without changing total",
+      "sourceAskId": "lcvp:2019:cl:main:C6b",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6c",
+      "marks": 8,
+      "paperPhysicalPages": [
+        32
+      ],
+      "schemePhysicalPages": [
+        17,
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/47"
+        }
+      ],
+      "readingNote": "Business uses of ICT",
+      "sourceAskId": "lcvp:2019:cl:main:C6c",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    },
+    {
+      "readingRef": "C6d",
+      "marks": 9,
+      "paperPhysicalPages": [
+        33
+      ],
+      "schemePhysicalPages": [
+        18
+      ],
+      "evidence": [
+        {
+          "copy": "inputs/15f983d2769669bc-census-root-frozen.json",
+          "sha256": "15f983d2769669bc21022ffd0b490132cbed3b905a577032ee783299d505b908",
+          "pointer": "/rows/48"
+        }
+      ],
+      "readingNote": "ICT challenges for organisations and businesses",
+      "sourceAskId": "lcvp:2019:cl:main:C6d",
+      "sourceIdentity": {
+        "subject": "lcvp",
+        "year": 2019,
+        "level": "cl",
+        "language": "ev",
+        "sitting": "main"
+      }
+    }
+  ],
+  "boundaryChanges": []
+}

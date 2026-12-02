@@ -1,0 +1,8 @@
+{
+  "initialDirectory": "checks-20261130T110415Z",
+  "passedChecks": 4361,
+  "failedChecks": 1,
+  "failure": "Test still looked for the second A8 question on the retained first card after the approved split.",
+  "fix": "Check the exact second paper question on a8-2, matching its independent source binding.",
+  "applicationDataChanged": false
+}

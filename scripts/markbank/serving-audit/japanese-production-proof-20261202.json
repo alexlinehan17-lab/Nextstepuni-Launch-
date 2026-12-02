@@ -1,0 +1,76 @@
+{
+  "verifiedAt": "2026-12-02T01:02:12.137579+00:00",
+  "deploymentRun": 46769305553,
+  "commit": "cf0939b2a7d5f0ec9f95201d90cc0ab5ecb5e270",
+  "productionCapture": {
+    "capturedAt": "2026-12-02T00:57:34.320Z",
+    "base": "https://nextstepuni-app.web.app/",
+    "main": "/assets/main-UCDano6a.js",
+    "curriculumAsset": "assets/curriculum-COckKURO.js",
+    "atlasAsset": "assets/atlasModel-R0iUR0zZ.js",
+    "method": "Executed public production deck loaders and Atlas model in an isolated JS context. DOM bootstrap stubbed; no account or UI interaction. Actual UI and Listening Studio placement still require separate checks.",
+    "subjectsWithoutDecks": [
+      {
+        "id": "physics-and-chemistry",
+        "title": "Physics and Chemistry"
+      }
+    ],
+    "failures": [],
+    "totals": {
+      "subjects": 55,
+      "decks": 95,
+      "cards": 80983,
+      "failures": 0
+    }
+  },
+  "retainedFullCardHashes": 80983,
+  "subjects": 55,
+  "decks": 95,
+  "japanese": [
+    {
+      "subjectId": "japanese",
+      "title": "Japanese",
+      "level": "higher",
+      "advertisedCount": 1053,
+      "loadedCount": 1053,
+      "writtenCount": 637,
+      "listeningCount": 416,
+      "modelGroups": [
+        {
+          "id": "japanese-common",
+          "label": "Topics",
+          "level": "common",
+          "topics": 14
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenu": []
+    },
+    {
+      "subjectId": "japanese",
+      "title": "Japanese",
+      "level": "ordinary",
+      "advertisedCount": 888,
+      "loadedCount": 888,
+      "writtenCount": 429,
+      "listeningCount": 459,
+      "modelGroups": [
+        {
+          "id": "japanese-common",
+          "label": "Topics",
+          "level": "common",
+          "topics": 14
+        }
+      ],
+      "fallbackMenu": false,
+      "unfiled": [],
+      "missingFromModelMenu": []
+    }
+  ],
+  "levelRule": "Shared Topics headings apply to both levels; examination decks and every card remain strictly Higher or Ordinary. There is no Common-level Japanese exam deck.",
+  "limitations": [
+    "Authenticated production UI check pending; public production loaders and model verified."
+  ],
+  "captureSha256": "576104d531db7b5f9fd249e0c096172fdd7f7b7176f7dff49b7a210c707aca83"
+}

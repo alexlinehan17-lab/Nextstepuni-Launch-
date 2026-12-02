@@ -1,0 +1,62 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+ ❯ test/markBankLcvpSourceLinks.test.tsx (6 tests | 1 failed) 179ms
+     × keeps every generated 2016 card attached to the whole question paper 3ms
+ ❯ test/linkModulesExamTopics.test.ts (8 tests | 1 failed) 14ms
+     × adds the anchored 2026 paper and keeps printed-question counts distinct 5ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/linkModulesExamTopics.test.ts > LCVP Link Modules exam-topic registry > adds the anchored 2026 paper and keeps printed-question counts distinct
+AssertionError: expected { questions: 331, topics: 10, …(4) } to match object { questions: 295, topics: 10, …(2) }
+(2 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+-   "questions": 295,
++   "questions": 331,
+    "topics": 10,
+    "yearMax": 2026,
+    "yearMin": 2010,
+  }
+
+ ❯ test/linkModulesExamTopics.test.ts:118:47
+    116|
+    117|   it('adds the anchored 2026 paper and keeps printed-question counts d…
+    118|     expect(subjectAtlasStats('link-modules')).toMatchObject({
+       |                                               ^
+    119|       questions: 295,
+    120|       topics: 10,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  test/markBankLcvpSourceLinks.test.tsx > LCVP question paper beside a separate case-study booklet > keeps every generated 2016 card attached to the whole question paper
+AssertionError: expected [ { source: 'sec', …(20) }, …(43) ] to have a length of 39 but got 44
+
+- Expected
++ Received
+
+- 39
++ 44
+
+ ❯ test/markBankLcvpSourceLinks.test.tsx:40:19
+     38|   it('keeps every generated 2016 card attached to the whole question p…
+     39|     const cards = CARDS.filter(card => card.year === 2016);
+     40|     expect(cards).toHaveLength(39);
+       |                   ^
+     41|     expect(new Set(cards.map(card => card.paperFileid))).toEqual(new S…
+     42|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 32 passed (34)
+      Tests  2 failed | 4501 passed (4503)
+   Start at  10:48:03
+   Duration  99.14s (transform 20.44s, setup 767ms, import 26.85s, tests 61.51s, environment 8.02s)
+

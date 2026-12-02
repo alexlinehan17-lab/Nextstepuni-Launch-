@@ -3786,7 +3786,7 @@
             "kind": "criterion",
             "verbatim": "Notes/discussion",
             "marks": 3,
-            "contextNote": "Such as: a breather membrane on the outer face that lets vapour escape but sheds external water, with taped joints; a vapour control layer on the warm (inner) side, continuous and sealed at every lap, so warm humid air cannot reach the frame and cause interstitial condensation and rot.",
+            "contextNote": "To protect a timber frame from moisture build-up, two essential layers are installed:\nThe Outer Layer: Breather Membrane\n• Function: Lets indoor vapor escape while repelling external water.\n• Installation Tip: Seal all joints with tape to stop accidental air leaks.\nThe Inner Layer: Vapor Control Layer\n• Function: Blocks warm, humid indoor air from penetrating the structure.\n• Purpose: Prevents interstitial condensation, which can cause dry rot in the timber frame.\n• Installation Tip: Ensure the VCL is entirely continuous and sealed at every lap.",
             "permittedMarks": [
               0,
               1,
@@ -4047,7 +4047,7 @@
             "kind": "criterion",
             "verbatim": "Notes/discussion",
             "marks": 3,
-            "contextNote": "Such as: a breather membrane on the outer face that lets vapour escape but sheds external water, with taped joints; a vapour control layer on the warm (inner) side, continuous and sealed at every lap, so warm humid air cannot reach the frame and cause interstitial condensation and rot.",
+            "contextNote": "To protect a timber frame from moisture build-up, two essential layers are installed:\nThe Outer Layer: Breather Membrane\n• Function: Lets indoor vapor escape while repelling external water.\n• Installation Tip: Seal all joints with tape to stop accidental air leaks.\nThe Inner Layer: Vapor Control Layer\n• Function: Blocks warm, humid indoor air from penetrating the structure.\n• Purpose: Prevents interstitial condensation, which can cause dry rot in the timber frame.\n• Installation Tip: Ensure the VCL is entirely continuous and sealed at every lap.",
             "permittedMarks": [
               0,
               1,
@@ -7410,7 +7410,7 @@
             "kind": "criterion",
             "verbatim": "Testing method to determine efficiency of the retrofit",
             "marks": 6,
-            "contextNote": "Such as the blower door test: a calibrated fan in a temporary door frame, with a manometer, depressurises or pressurises the house to 50 Pa with external openings closed, internal doors open and vents sealed; the airflow needed gives the leakage rate (EnerPHit target 1.0 air change per hour at 50 Pa); leaks are found with thermal imaging or smoke pencils.",
+            "contextNote": "Blower Door Test (Airtightness Testing):\nThe Blower Door Test measures the airtightness of a building by quantifying how much air leaks through the building envelope. For EnerPHit certification, the house must achieve a result of 1.0 air changes per hour (ACH) at a pressure of 50 Pascals\nTest Equipment and Setup\n• A temporary flexible fabric frame is fitted into an external door opening (usually the front door)\n• A calibrated variable-speed fan is mounted within this frame\n• A manometer (pressure gauge) is connected to the fan and a computer to measure the pressure difference between the inside and outside of the house\nTesting Procedure\n• All external windows and doors are closed. Internal doors are left open to treat the house as a single zone\n• All intentional ventilation (mechanical vents, MVHR) is temporarily sealed\n• The fan is used to either depressurise (suck air out) or pressurise (blow air in) the house to a constant pressure of 50 Pascal\n• The computer calculates the volume of air required to maintain that pressure, which identifies the total leakage rate of the dwelling\nIdentifying Leaks during the Test\nWhile the house is under pressure, the assessor can identify specific failure points in the retrofit (e.g., around window seals or service penetrations) using:\n• Thermal Imaging Cameras: Showing cold air entering through gaps\n• Smoke Pens/Smoke Pencils: Showing smoke being pulled through cracks in the building fabric\n• Anemometers: Measuring the velocity of air through specific leak\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -7802,7 +7802,7 @@
             "kind": "criterion",
             "verbatim": "Testing method to determine efficiency of the retrofit",
             "marks": 6,
-            "contextNote": "Such as the blower door test: a calibrated fan in a temporary door frame, with a manometer, depressurises or pressurises the house to 50 Pa with external openings closed, internal doors open and vents sealed; the airflow needed gives the leakage rate (EnerPHit target 1.0 air change per hour at 50 Pa); leaks are found with thermal imaging or smoke pencils.",
+            "contextNote": "Blower Door Test (Airtightness Testing):\nThe Blower Door Test measures the airtightness of a building by quantifying how much air leaks through the building envelope. For EnerPHit certification, the house must achieve a result of 1.0 air changes per hour (ACH) at a pressure of 50 Pascals\nTest Equipment and Setup\n• A temporary flexible fabric frame is fitted into an external door opening (usually the front door)\n• A calibrated variable-speed fan is mounted within this frame\n• A manometer (pressure gauge) is connected to the fan and a computer to measure the pressure difference between the inside and outside of the house\nTesting Procedure\n• All external windows and doors are closed. Internal doors are left open to treat the house as a single zone\n• All intentional ventilation (mechanical vents, MVHR) is temporarily sealed\n• The fan is used to either depressurise (suck air out) or pressurise (blow air in) the house to a constant pressure of 50 Pascal\n• The computer calculates the volume of air required to maintain that pressure, which identifies the total leakage rate of the dwelling\nIdentifying Leaks during the Test\nWhile the house is under pressure, the assessor can identify specific failure points in the retrofit (e.g., around window seals or service penetrations) using:\n• Thermal Imaging Cameras: Showing cold air entering through gaps\n• Smoke Pens/Smoke Pencils: Showing smoke being pulled through cracks in the building fabric\n• Anemometers: Measuring the velocity of air through specific leak\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -10502,8 +10502,11 @@
     {
       "cardId": "cons-2026-hl-q10-complete",
       "priorSha256": "db8a4a4ecbc847cbfe6718ed9d6d0f5eedbffd9ce757077ec835a5597f58d0b5",
-      "correctedSha256": "894f956177351abf032d75af74097270eb22d86f3f38922c57ff8dd9e90046cd",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "b25a7acffe5ab28ee136ba57df5d5d8170fcc182dd3c5907c0377490df79ebc4",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "894f956177351abf032d75af74097270eb22d86f3f38922c57ff8dd9e90046cd"
+      ]
     },
     {
       "cardId": "cons-2026-hl-q2-a-entrance-access",
@@ -10570,6 +10573,24 @@
       "priorSha256": "41d4493ea3fb14209378a67b70f71c1b604b0652ae2b0b07797495cd757292e1",
       "correctedSha256": "2f013e373bc05954e1168b4d0310a464fd9f438bbe75f67ca061f56be1a19309",
       "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+    },
+    {
+      "cardId": "cons-2026-hl-q5-c",
+      "priorSha256": "53d367405101f320f316720d2274a05b61f9db3210c89b8457964a39eb0beae2",
+      "correctedSha256": "ba6ac2007ab1fe78f0e3c92427e96bfc198373e17220279c6826bc2ff6931e41",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-hl-q5-complete",
+      "priorSha256": "966f64d3f83cb89df2105d55bb715a68b0ff75e67d1bbcafb556dac06a19df59",
+      "correctedSha256": "00e464ae78ab0d67adb43c9572ea00249c811ff70a61731f8cb8fb3c79cc035e",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2026-hl-q10-c",
+      "priorSha256": "145af1a1906a74f6301b4cf10a7cbe6c59f6bc6666ce031933cc4bda44ff4186",
+      "correctedSha256": "ea1c5e88bff9826a328d321ff5250986b76c9fc9396af795e03f35b35664328c",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

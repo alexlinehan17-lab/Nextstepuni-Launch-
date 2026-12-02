@@ -1,0 +1,2388 @@
+[
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A1",
+    "cardId": "lcvp-2023-cl-a1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "title-job-molly-interested",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2023 CL Section A Q1",
+    "questionText": "What is the title of the job that Molly is interested in?",
+    "questionTextSha256": "934ead081e98217ed5153f73f074ed7122fbc861816a48806f32842b9dc4a0c8",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/0"
+      }
+    ],
+    "originalReadingNote": "Recall Molly career job title"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A2",
+    "cardId": "lcvp-2023-cl-a2",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "methods-research-molly-used",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section A Q2",
+    "questionText": "List the methods of research that Molly used.",
+    "questionTextSha256": "0d683c671cc95cd91ff6d23ab49dd79488559355ce31821457c78d13d242cb3f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/1"
+      }
+    ],
+    "originalReadingNote": "Recall research methods Molly used"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A3",
+    "cardId": "lcvp-2023-cl-a3",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "did-molly-learn-about-career-while",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section A Q3",
+    "questionText": "What did Molly learn about the career while completing her career investigation?",
+    "questionTextSha256": "a256df5675af58f9d1a741b716a8d92f7d0141f94665f13165061531b9be0033",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/2"
+      }
+    ],
+    "originalReadingNote": "Career information learned in investigation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A4",
+    "cardId": "lcvp-2023-cl-a4",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "did-odhran-think-molly-s-email",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section A Q4",
+    "questionText": "Why did Odhran think that Molly’s email was well written?",
+    "questionTextSha256": "f856f23342be7c6a8287087afe94d62d8abe05827045f182165b8926ad6a6569",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/3"
+      }
+    ],
+    "originalReadingNote": "Features of well-written work-experience email"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A5",
+    "cardId": "lcvp-2023-cl-a5",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "does-odhran-believe-molly-suitable-candidate",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section A Q5",
+    "questionText": "Why does Odhran believe Molly is a suitable candidate for work experience at Meitheal Ltd?",
+    "questionTextSha256": "094ec8142b0c35b3087309c817f0cbf8912595e8a088259ac727734c6355dc67",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/4"
+      }
+    ],
+    "originalReadingNote": "Molly suitability evidenced from video"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A6",
+    "cardId": "lcvp-2023-cl-a6",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "will-odhran-ensure-molly-s-work",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q6",
+    "questionText": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+    "questionTextSha256": "f1b5d7eb938f339d6b5522fcd285898be702479c188c6b9fe9bb73a62e4bb50a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      6
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/5"
+      }
+    ],
+    "originalReadingNote": "Meaningful placement provision; retain six marks awarded to all due to incorrect question positioning and contradictory fallback wording; no separate reason allocation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A7",
+    "cardId": "lcvp-2023-cl-a7",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "reasons-interpersonal-skills-so-important-workplace",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q7",
+    "questionText": "Explain two reasons why interpersonal skills are so important in the workplace.",
+    "questionTextSha256": "a25f9aec20b30897616a2b7f2896d9d527d98c8a6556fec0298ff15140a95678",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      7
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/6"
+      }
+    ],
+    "originalReadingNote": "Two reasons for interpersonal skills in workplace"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:A8",
+    "cardId": "lcvp-2023-cl-a8",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "does-meitheal-ltd-benefit-having-diverse",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q8",
+    "questionText": "How does Meitheal Ltd benefit from having a diverse workforce?",
+    "questionTextSha256": "ca4e1b159c2112abfccb5fd934096526e7e522be70a1fa5d0563203cb55cac0a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      8
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/7"
+      }
+    ],
+    "originalReadingNote": "Three benefits of diverse workforce"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B1",
+    "cardId": "lcvp-2023-cl-b1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "benefits-refugees-may-bring-town-ballyfert",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q1",
+    "questionText": "Explain three benefits the refugees may bring to the town of Ballyfert.",
+    "questionTextSha256": "0429fcf69bf0edf070b7df439877c08f97ccc45aac12a1282c7cd939d462427f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      10
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/8"
+      }
+    ],
+    "originalReadingNote": "Three benefits refugees bring to local community"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B2i",
+    "cardId": "lcvp-2023-cl-b2i",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "ways-promote-volunteering-community",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q2(i)",
+    "questionText": "Identify three ways to promote volunteering in the community.",
+    "questionTextSha256": "5c2fe8592a465b5b3f2615826d6d4589ab47f25941bf49cf9d962a156bb56f1f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      11
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/9"
+      }
+    ],
+    "originalReadingNote": "Three ways to promote community volunteering"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B2ii",
+    "cardId": "lcvp-2023-cl-b2ii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "advantages-disadvantages-remote-working-employee",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q2(ii)",
+    "questionText": "Outline the advantages and the disadvantages of remote working for an employee.",
+    "questionTextSha256": "26f7033f1d965db241ac8e55c4206ad8be1f94538bd96f6d8784b14398e1726b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      11
+    ],
+    "schemePhysicalPages": [
+      6,
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/10"
+      }
+    ],
+    "originalReadingNote": "One advantage and one disadvantage of remote working plus one other response: shared choice remains one card"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B3ii",
+    "cardId": "lcvp-2023-cl-b3ii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "committee-had-lot-work-get-their",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q3(ii)",
+    "questionText": "The committee had a lot of work to do to get their plans up and running. Describe three key areas, other than those already mentioned in the case study, that the committee would have considered.",
+    "questionTextSha256": "6589f99e64f18a0827d9ab7eb53641c98fa3d26405dfd9d866ebb2e01d71df5a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      12
+    ],
+    "schemePhysicalPages": [
+      7,
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/14"
+      }
+    ],
+    "originalReadingNote": "Three planning areas not in case; no marks for headings"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B3iii",
+    "cardId": "lcvp-2023-cl-b3iii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "opinion-important-community-development-committee-hold",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q3(iii)",
+    "questionText": "Why in your opinion was it important for the Community Development Committee to hold a public meeting? Justify your answer.",
+    "questionTextSha256": "20953b9c86927dc498d6a7195a7d857bf2f0abb8bdf91610b8289f5b6bc9f3eb",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      12
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/15"
+      }
+    ],
+    "originalReadingNote": "Importance of community public meeting with justification; one3-mark answer, no separately labelled allocation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C1a",
+    "cardId": "lcvp-2023-cl-c1a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "characteristics-entrepreneur",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q1(a)",
+    "questionText": "Outline two characteristics of an entrepreneur.",
+    "questionTextSha256": "4ac3bb51e76f75dffac829af96a4267d54feafcbe3d2debda9121682767d6f0f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/16"
+      }
+    ],
+    "originalReadingNote": "Two entrepreneur characteristics; one Outline instruction"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C1b",
+    "cardId": "lcvp-2023-cl-c1b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "supports-available-start-up-businesses-local",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q1(b)",
+    "questionText": "Describe the supports available to start‐up businesses from a Local Enterprise Office (LEO).",
+    "questionTextSha256": "658240c7d5af95a424ba74b92ee5cb8ccb5e68dc9eb432121b0df9f609eaa1f5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/17"
+      }
+    ],
+    "originalReadingNote": "Three Local Enterprise Office supports"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C1c",
+    "cardId": "lcvp-2023-cl-c1c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "benefits-entrepreneurs-can-bring-local-economy",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q1(c)",
+    "questionText": "Outline the benefits that entrepreneurs can bring to the local economy.",
+    "questionTextSha256": "1c82ea645eb386cebdceef6e9abe4ab1d92369eab332b18154da235f80516c10",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      17
+    ],
+    "schemePhysicalPages": [
+      9,
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/18"
+      }
+    ],
+    "originalReadingNote": "Three local benefits of entrepreneurs; preserve all ten models"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C1d",
+    "cardId": "lcvp-2023-cl-c1d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "assess-implications-withdrawal-united-kingdom-european",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q1(d)",
+    "questionText": "Assess the implications the withdrawal of the United Kingdom from the European Union (Brexit) has for businesses and consumers in Ireland.",
+    "questionTextSha256": "66891aecffeebb84147818d374f0a7b5280a1067d043eddb9734bc37d9cd6be9",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/19"
+      }
+    ],
+    "originalReadingNote": "Brexit impacts: one business and one consumer plus one other; shared third choice prevents fixed split"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C2a",
+    "cardId": "lcvp-2023-cl-c2a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "committe-has-been-set-up-organise",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q2(a)",
+    "questionText": "A committe has been set up to organise the exhibition. Explain two duties of the secretary of a committee.",
+    "questionTextSha256": "053f4d346675c4a94bfe4a475e2ab35311accc0fe306cd171a29417cca6bca9c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/20"
+      }
+    ],
+    "originalReadingNote": "Two secretary duties; original independent heading recorded before separately applying settled coordinator Enterprise Skills heading"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C2b",
+    "cardId": "lcvp-2023-cl-c2b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "skills-good-secretary-explaining-these-skills",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q2(b)",
+    "questionText": "Identify the skills of a good secretary, explaining why these skills are important.",
+    "questionTextSha256": "e22228213512b9a5162b4d368050caa308169b06a1c8daf21f43e31696ebb715",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/21"
+      }
+    ],
+    "originalReadingNote": "Skills of good secretary with importance; generic3x2(1+1), no separately labelled skill/why allocation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C2c",
+    "cardId": "lcvp-2023-cl-c2c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "benefits-working-team-when-organising-exhibition",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q2(c)",
+    "questionText": "Discuss three benefits of working as a team when organising the exhibition.",
+    "questionTextSha256": "0db5ec678337adcb2a7bb5173fd4e2f9c7904cc35aeb6d5be965eacdfee6bfb6",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/22"
+      }
+    ],
+    "originalReadingNote": "Three team-working benefits when organising exhibition"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C2d",
+    "cardId": "lcvp-2023-cl-c2d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "forming-first-stage-process-creating-team",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q2(d)",
+    "questionText": "Forming is the first stage in the process of creating a team (group dynamics). Describe three other stages of team development.",
+    "questionTextSha256": "cfcdb76be99cebac558ef30e77fd97f048651fa0c88b52450297671caed4265a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      21
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/23"
+      }
+    ],
+    "originalReadingNote": "Describe three stages other than Forming; three named and explained models, one Describe instruction"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C3a",
+    "cardId": "lcvp-2023-cl-c3a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "areas-where-information-communication-technology-ict",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q3(a)",
+    "questionText": "State four areas where Information and Communication Technology (ICT) is used by a business.",
+    "questionTextSha256": "3b97ec56d40fe7e4c8bce81d9aa5e84ca4556aebccfd7da1b5baa931334e968c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/24"
+      }
+    ],
+    "originalReadingNote": "Four business uses of ICT"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C3b",
+    "cardId": "lcvp-2023-cl-c3b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "challenges-business-may-face-when-moving",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q3(b)",
+    "questionText": "Outline three challenges a business may face when moving into online sales.",
+    "questionTextSha256": "01236bae83749293a8f129aad0c7cbe51336d25fa0d66ac97caa1c4cb87ab968",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/25"
+      }
+    ],
+    "originalReadingNote": "Three online-sales challenges"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C3c",
+    "cardId": "lcvp-2023-cl-c3c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "benefits-business-having-social-media-presence",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q3(c)",
+    "questionText": "Identify and explain the benefits to a business of having a social media presence.",
+    "questionTextSha256": "707d9f8f53b60542229414cbce532f8cfae896d1e21a69abc70f9b5fe6992a95",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/26"
+      }
+    ],
+    "originalReadingNote": "Three social-media benefits; scheme extraction confirms3x2(1+1); generic components do not define separate naming allocation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C3d",
+    "cardId": "lcvp-2023-cl-c3d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "business-has-received-negative-reviews-online",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q3(d)",
+    "questionText": "A business has received negative reviews online. What can the business do to improve its online reputation?",
+    "questionTextSha256": "667508797aaf77f9d362d9c15216e194e68eef417a72742c5da500bc107ed430",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      24
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/27"
+      }
+    ],
+    "originalReadingNote": "Ways to improve online reputation; eight actual remedies retained"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4a",
+    "cardId": "lcvp-2023-cl-c4a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "important-business-plan-future",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q4(a)",
+    "questionText": "Why is it important for a business to plan for the future?",
+    "questionTextSha256": "b91541f888cafda9c787fea2b98a1842d3c566977c4608562ed0ae85b726e11f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/28"
+      }
+    ],
+    "originalReadingNote": "Two reasons business needs planning"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4b",
+    "cardId": "lcvp-2023-cl-c4b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "consider-location-business-local-area-reasons",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q4(b)",
+    "questionText": "Consider the location of a business in your local area. Outline two reasons why it is located there.",
+    "questionTextSha256": "59aef1d6e7089b32b3fa7a9623ec8ffe0b06c92b957b5df1053315cdf4e2a90c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/29"
+      }
+    ],
+    "originalReadingNote": "Two business location reasons"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5a",
+    "cardId": "lcvp-2023-cl-c5a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "differences-between-work-school",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q5(a)",
+    "questionText": "Identify two differences between work and school.",
+    "questionTextSha256": "ddeb8b60a8038d0d26377dd9b0491042b5b86b6c94c8330517d7bd155e48c3e2",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/33"
+      }
+    ],
+    "originalReadingNote": "Two work/school differences"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5b",
+    "cardId": "lcvp-2023-cl-c5b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "can-unemployed-people-help-themselves-return",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q5(b)",
+    "questionText": "What can unemployed people do to help themselves to return to the workplace?",
+    "questionTextSha256": "f607594d29527690da2ffaf1888e032c0a8a8a612437e59fae673a726a26f65f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/34"
+      }
+    ],
+    "originalReadingNote": "Three ways unemployed people return to workplace"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5ci",
+    "cardId": "lcvp-2023-cl-c5ci",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "contract-employment",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q5(c)(i)",
+    "questionText": "Describe what a contract of employment is.",
+    "questionTextSha256": "3f1abefa305f23ab5fe364f196094a7b421b1e82dd6ef9a0ae781ec2879afe67",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/35"
+      }
+    ],
+    "originalReadingNote": "Definition of employment contract; one definition with three components"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5cii",
+    "cardId": "lcvp-2023-cl-c5cii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "key-areas-included-contract-employment",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q5(c)(ii)",
+    "questionText": "List the key areas included in a contract of employment.",
+    "questionTextSha256": "d118fa7611685b7bc60ce3e78d99c1010dc9abcf9a60181d4cfba87919b8f981",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/36"
+      }
+    ],
+    "originalReadingNote": "Three areas included in employment contract"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C6b",
+    "cardId": "lcvp-2023-cl-c6b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "skills-learned-improved-result-planning-visit",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q6(b)",
+    "questionText": "Explain three skills you learned/improved as a result of planning your visit out/visit in.",
+    "questionTextSha256": "ea5140892b39e7696d0aa74af2af49303af109486889a3d64eccd23302f2fc9c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/40"
+      }
+    ],
+    "originalReadingNote": "Explain three skills learned through visit; one Explain instruction"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C6c",
+    "cardId": "lcvp-2023-cl-c6c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "organisations-businesses-encourage-visits-out-visits",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q6(c)",
+    "questionText": "Why do organisations/businesses encourage visits out/visits in from schools?",
+    "questionTextSha256": "5590debe5ca01428e2a8f4b9e76050b941f4e65d93c03418d94d1c4296c15a3c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      32
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/41"
+      }
+    ],
+    "originalReadingNote": "Reasons businesses encourage school visits; five actual reasons printed"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C6d",
+    "cardId": "lcvp-2023-cl-c6d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "reasons-class-should-evaluate-visit-out",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q6(d)",
+    "questionText": "State and explain reasons why your class should evaluate the visit out/visit in.",
+    "questionTextSha256": "ed92ff203100ce4de550c7b46e3ada6c29f3c2ecd2eac4fd529b090e5798db39",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      33
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/42"
+      }
+    ],
+    "originalReadingNote": "Reasons class should evaluate visit; one State and explain reasons instruction, no separate category allocation"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C7a",
+    "cardId": "lcvp-2023-cl-c7a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "term-corporate-social-responsibility-csr",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q7(a)",
+    "questionText": "Explain the term Corporate Social Responsibility (CSR).",
+    "questionTextSha256": "3226979afe55b2587fdf63d514dbc447aa1b3a05b3ac2d3a40ce1f696a0e8200",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      34
+    ],
+    "schemePhysicalPages": [
+      20
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/43"
+      }
+    ],
+    "originalReadingNote": "One CSR definition with four statement marks"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C7c",
+    "cardId": "lcvp-2023-cl-c7c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "benefits-employers-who-focus-employee-wellbeing",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q7(c)",
+    "questionText": "Describe the benefits to employers who focus on employee wellbeing.",
+    "questionTextSha256": "7cd34bc83882aba5e2b242a06e6636740d0016809bbf460893426e5b697b4512",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      35
+    ],
+    "schemePhysicalPages": [
+      20
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/46"
+      }
+    ],
+    "originalReadingNote": "Three employer benefits of employee wellbeing"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C7d",
+    "cardId": "lcvp-2023-cl-c7d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "modern-businesses-strive-be-inclusive-all",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q7(d)",
+    "questionText": "Modern businesses strive to be inclusive of all. Outline four examples of actions an employer can take to ensure an inclusive workplace for all.",
+    "questionTextSha256": "4919683278aa391eaa1ac2d828f8ed99efa029b8ef0ff88fcbd770e29ba3abc7",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      36
+    ],
+    "schemePhysicalPages": [
+      21
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/47"
+      }
+    ],
+    "originalReadingNote": "Four inclusive workplace actions; thirteen actual actions, no separately requested expansion task"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B3i.1",
+    "cardId": "lcvp-2023-cl-b3i",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Two research types",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main B3i",
+      "sourceRef": "B3i.1",
+      "cardSuffix": "b3i"
+    },
+    "conceptId": "different-types-research-may-have-been",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section B Q3(i) — Two research types",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "questionTextSha256": "8c8204269a33331a66f469399074d64d5a51a0e0709578567510d147d1f03e02",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/11"
+      }
+    ],
+    "originalReadingNote": "Identify two research types; explicit one mark per type"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B3i.2",
+    "cardId": "lcvp-2023-cl-b3i-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Example of each type",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main B3i",
+      "sourceRef": "B3i.2",
+      "cardSuffix": "b3i-2"
+    },
+    "conceptId": "different-types-research-may-have-been-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section B Q3(i) — Example of each type",
+    "questionText": "Identify two different types of research that may have been used by the Community Development Committee and give an example of each. Give an advantage of each method.",
+    "questionTextSha256": "8c8204269a33331a66f469399074d64d5a51a0e0709578567510d147d1f03e02",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/12"
+      }
+    ],
+    "originalReadingNote": "Example of each research type; explicit one mark per example; linked type context"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:B3i.3",
+    "cardId": "lcvp-2023-cl-b3i-3",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Advantage of each method",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main B3i",
+      "sourceRef": "B3i.3",
+      "cardSuffix": "b3i-3"
+    },
+    "conceptId": "different-types-research-may-have-been-r7-part-3",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section B Q3(i) — Advantage of each type",
+    "questionText": "Give an advantage of each method.",
+    "questionTextSha256": "5cf84f9a7bd1946be6a6636169f9c90c8ea9f7e280737c00cc35051e57976d16",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      9,
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/13"
+      }
+    ],
+    "originalReadingNote": "Advantage of each method; explicit one mark per advantage; retain no repetition and linked types"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4c.1",
+    "cardId": "lcvp-2023-cl-c4c",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Product/service",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4c",
+      "sourceRef": "C4c.1",
+      "cardSuffix": "c4c"
+    },
+    "conceptId": "apply-marketing-mix-product-price-promotion",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(c) — Product/service",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "questionTextSha256": "d50f1202a42a32831524cbe63d56deaef14730fb7cbabb7d5cc7be78355a512d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/30"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/0"
+      }
+    ],
+    "originalReadingNote": "Final named-item rule: the paper names all four fixed Ps and the scheme gives two marks for each P. This is not an answer-any choice."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4c.2",
+    "cardId": "lcvp-2023-cl-c4c-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Price",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4c",
+      "sourceRef": "C4c.2",
+      "cardSuffix": "c4c-2"
+    },
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(c) — Price",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "questionTextSha256": "d50f1202a42a32831524cbe63d56deaef14730fb7cbabb7d5cc7be78355a512d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/30"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/0"
+      }
+    ],
+    "originalReadingNote": "Final named-item rule: the paper names all four fixed Ps and the scheme gives two marks for each P. This is not an answer-any choice."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4c.3",
+    "cardId": "lcvp-2023-cl-c4c-3",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Promotion",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4c",
+      "sourceRef": "C4c.3",
+      "cardSuffix": "c4c-3"
+    },
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-3",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(c) — Promotion",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "questionTextSha256": "d50f1202a42a32831524cbe63d56deaef14730fb7cbabb7d5cc7be78355a512d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/30"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/0"
+      }
+    ],
+    "originalReadingNote": "Final named-item rule: the paper names all four fixed Ps and the scheme gives two marks for each P. This is not an answer-any choice."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4c.4",
+    "cardId": "lcvp-2023-cl-c4c-4",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Place",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4c",
+      "sourceRef": "C4c.4",
+      "cardSuffix": "c4c-4"
+    },
+    "conceptId": "apply-marketing-mix-product-price-promotion-r7-part-4",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(c) — Place",
+    "questionText": "Apply the marketing mix (Product, Price, Promotion, Place) to a business enterprise that you are familiar with.",
+    "questionTextSha256": "d50f1202a42a32831524cbe63d56deaef14730fb7cbabb7d5cc7be78355a512d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/30"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/0"
+      }
+    ],
+    "originalReadingNote": "Final named-item rule: the paper names all four fixed Ps and the scheme gives two marks for each P. This is not an answer-any choice."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4d.1",
+    "cardId": "lcvp-2023-cl-c4d",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Explain three evaluation methods",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4d",
+      "sourceRef": "C4d.1",
+      "cardSuffix": "c4d"
+    },
+    "conceptId": "methods-business-may-use-evaluate-its",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q4(d) — Explain three evaluation methods",
+    "questionText": "Explain three methods a business may use to evaluate its success.",
+    "questionTextSha256": "cc843791a01698e2ed30f16097ad69c40bd61431d550bbdb37547354ff06e3fb",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      27
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/31"
+      }
+    ],
+    "originalReadingNote": "Explain three evaluation methods; method1 plus explanation1 for each"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C4d.2",
+    "cardId": "lcvp-2023-cl-c4d-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Reasons for choosing them",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C4d",
+      "sourceRef": "C4d.2",
+      "cardSuffix": "c4d-2"
+    },
+    "conceptId": "methods-business-may-use-evaluate-its-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q4(d) — Reasons for those choices",
+    "questionText": "Give reasons why the business may have chosen these methods.",
+    "questionTextSha256": "4c3f835e072c72d5ae8c74aa9245e3acbb44c78067584c310ad449b81d85b5df",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      27
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/32"
+      }
+    ],
+    "originalReadingNote": "Reasons for choosing those methods; explicit reason1 each; retain linked methods and no repeated reasons"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5d.1",
+    "cardId": "lcvp-2023-cl-c5d",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Statements about attracting employees",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C5d",
+      "sourceRef": "C5d.1",
+      "cardSuffix": "c5d"
+    },
+    "conceptId": "many-employers-having-problems-recruiting-employees",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q5(d) — Statements",
+    "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    "questionTextSha256": "d6db7fe35c8f50accb9c10cca0e567b9676fea8e9ddbb3214c639b77020b0717",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      30
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/37"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/1"
+      }
+    ],
+    "originalReadingNote": "Separate action question and explanation instruction; scheme explicitly prints Statement & 2 expansions for each of three responses."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C5d.2",
+    "cardId": "lcvp-2023-cl-c5d-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Expansions explaining those statements",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C5d",
+      "sourceRef": "C5d.2",
+      "cardSuffix": "c5d-2"
+    },
+    "conceptId": "many-employers-having-problems-recruiting-employees-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q5(d) — Expansions",
+    "questionText": "Many employers are having problems recruiting employees. What can an employer do to attract potential employees to their organisation? Explain your answers.",
+    "questionTextSha256": "d6db7fe35c8f50accb9c10cca0e567b9676fea8e9ddbb3214c639b77020b0717",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      30
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/37"
+      },
+      {
+        "copy": "inputs/812cb68a96706b07-current-measurement.json",
+        "sha256": "812cb68a96706b07a34d90be33d9379a9e893bbc88bc9b179bf25d915bec0ee6",
+        "pointer": "/appliedRulings/1"
+      }
+    ],
+    "originalReadingNote": "Separate action question and explanation instruction; scheme explicitly prints Statement & 2 expansions for each of three responses."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C6a.1",
+    "cardId": "lcvp-2023-cl-c6a",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Name two Leaving Certificate subjects",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C6a",
+      "sourceRef": "C6a.1",
+      "cardSuffix": "c6a"
+    },
+    "conceptId": "c6a",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q6(a) — Name two Leaving Certificate subjects",
+    "questionText": "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
+    "questionTextSha256": "b679e8da0709669568c07c9ddf661addcaa3893a29cfa928b9d25c5999f7feb3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/38"
+      }
+    ],
+    "originalReadingNote": "Name two studied Leaving Certificate subjects; one mark per subject"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C6a.2",
+    "cardId": "lcvp-2023-cl-c6a-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Usefulness for understanding a business",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C6a",
+      "sourceRef": "C6a.2",
+      "cardSuffix": "c6a-2"
+    },
+    "conceptId": "c6a-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q6(a) — Outline their usefulness in business",
+    "questionText": "Name two Leaving Certificate subjects you are studying and outline how both would be useful in helping you to understand the operation of a business.",
+    "questionTextSha256": "b679e8da0709669568c07c9ddf661addcaa3893a29cfa928b9d25c5999f7feb3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/39"
+      }
+    ],
+    "originalReadingNote": "Outline usefulness of each subject to understanding business; one mark per application; linked subjects"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C7b.1",
+    "cardId": "lcvp-2023-cl-c7b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Identify an enterprise with active CSR",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C7b",
+      "sourceRef": "C7b.1",
+      "cardSuffix": "c7b"
+    },
+    "conceptId": "c7b",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2023 CL Section C Q7(b) — Identify one responsible enterprise",
+    "questionText": "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
+    "questionTextSha256": "09dceda5746ef4cf405c07122057156d89285afb2ef6022497fee41161922aff",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      34
+    ],
+    "schemePhysicalPages": [
+      20
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/44"
+      }
+    ],
+    "originalReadingNote": "Identify enterprise with CSR policy; printed fast-food-restaurant example"
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:main:C7b.2",
+    "cardId": "lcvp-2023-cl-c7b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Impacts on its stakeholders",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-main C7b",
+      "sourceRef": "C7b.2",
+      "cardSuffix": "c7b-2"
+    },
+    "conceptId": "c7b-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q7(b) — Outline stakeholder effects",
+    "questionText": "Identify an enterprise that has an active CSR policy and explain how this policy impacts on the stakeholders (e.g. employees, suppliers etc.) of this enterprise.",
+    "questionTextSha256": "09dceda5746ef4cf405c07122057156d89285afb2ef6022497fee41161922aff",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "pageCountFromReadingRecord": 24
+    },
+    "paperPhysicalPages": [
+      34
+    ],
+    "schemePhysicalPages": [
+      20
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/c60f0d0560eba22a-census-root-frozen.json",
+        "sha256": "c60f0d0560eba22a5ec86fbfacb1cc7ed30f22da2f57f649c9b7f48f6933258a",
+        "pointer": "/rows/45"
+      }
+    ],
+    "originalReadingNote": "Three stakeholder impacts; two marks each, linked chosen enterprise"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "base": "0ac7238cf28b0efe3ae74db58df554f7a349b912",
+  "reviewedCards": 1581,
+  "unchangedFullObjects": 1562,
+  "changed": [
+    "am-2011-ol-2-i",
+    "am-2012-ol-2-i",
+    "am-2013-ol-2-i",
+    "am-2014-ol-2-i",
+    "am-2015-ol-2-i-a",
+    "am-2015-ol-2-i-b",
+    "am-2015-ol-2-ii",
+    "am-2015-ol-2-iii",
+    "am-2015-ol-2-iv",
+    "am-2016-ol-2-i",
+    "am-2017-ol-2-i",
+    "am-2018-ol-2-i",
+    "am-2019-ol-2-i",
+    "am-2021-ol-2-a-i",
+    "am-2022-ol-2",
+    "am-2023-hl-1-a-i",
+    "am-2023-ol-1-a-i",
+    "am-2024-ol-1-i",
+    "am-2025-hl-1-a-i"
+  ],
+  "runtimeCardCounts": {
+    "higher": 811,
+    "ordinary": 770
+  },
+  "atlasRowsAndRuntimeFactoriesUnchanged": true,
+  "nativeIrishCoordinatesWordingAndScoringUnchanged": true,
+  "stepsResidue": 0,
+  "paperTrailMapChanges": [
+    {
+      "file": "public/paper-answers/2013/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/1",
+      "before": 0.372,
+      "after": 0.37178253
+    },
+    {
+      "file": "public/paper-answers/2014/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/1",
+      "before": 0.39424,
+      "after": 0.393149
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/paperRegion/0/r/0",
+      "before": 0.05,
+      "after": 0.11424348
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/paperRegion/0/r/1",
+      "before": 0.484,
+      "after": 0.48218527
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/paperRegion/0/r/2",
+      "before": 0.96,
+      "after": 0.92402814
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/paperRegion/0/r/3",
+      "before": 0.772,
+      "after": 0.77434679
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/0",
+      "before": 0.05,
+      "after": 0.08735444
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/1",
+      "before": 0.33815,
+      "after": 0.33733623
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/2",
+      "before": 0.96,
+      "after": 0.80634865
+    },
+    {
+      "file": "public/paper-answers/2015/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/3",
+      "before": 0.82,
+      "after": 0.80651865
+    },
+    {
+      "file": "public/paper-answers/2019/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/paperRegion/0/r/1",
+      "before": 0.399,
+      "after": 0.39548694
+    },
+    {
+      "file": "public/paper-answers/2021/LC020GLP000EV.pdf.json",
+      "pointer": "/q/1/schemeRegion/0/r/1",
+      "before": 0.278,
+      "after": 0.27912391
+    }
+  ]
+}

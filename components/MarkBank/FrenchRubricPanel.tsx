@@ -113,7 +113,7 @@ const GuideList: React.FC<{ lines: readonly string[] }> = ({ lines }) => (
 
 const CriterionMarks: React.FC<{
   criterion: FrenchCriterion;
-  selected: number;
+  selected: number | undefined;
   disabled: boolean;
   onSelect: (mark: number) => void;
 }> = ({ criterion, selected, disabled, onSelect }) => {
@@ -123,20 +123,22 @@ const CriterionMarks: React.FC<{
   return (
     <div className="mb-french-slider">
       <div>
-        <span>Mark selected</span>
-        <strong>{selected}</strong>
+        <span>{selected === undefined ? 'No mark selected' : 'Mark selected'}</span>
+        <strong>{selected ?? '—'}</strong>
       </div>
       <input
         type="range"
         min={0}
         max={criterion.maxMarks}
         step={1}
-        value={selected}
+        value={selected ?? 0}
         disabled={disabled}
         aria-label={`${criterion.label} mark`}
+        aria-valuetext={selected === undefined ? 'No mark selected' : `${selected} marks`}
         onChange={event => onSelect(Number(event.currentTarget.value))}
       />
       <div className="mb-french-slider-ends"><span>0</span><span>{criterion.maxMarks}</span></div>
+      <MarkStrip label={criterion.label} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
     </div>
   );
 };
@@ -148,19 +150,19 @@ const CriterionMarks: React.FC<{
  *  so it is scored like every other criterion. */
 const CountedMarks: React.FC<{
   criterion: FrenchCriterion;
-  selected: number;
+  selected: number | undefined;
   disabled: boolean;
   onSelect: (mark: number) => void;
 }> = ({ criterion, selected, disabled, onSelect }) => {
   const { rate, items } = criterion.counted!;
-  const count = Math.round(selected / rate);
+  const count = Math.round((selected ?? 0) / rate);
   const set = (next: number) => onSelect(Math.max(0, Math.min(items, next)) * rate);
   return (
     <div className="mb-french-count">
       <div className="mb-french-count-readout" aria-live="polite">
         <span>Items right</span>
-        <strong>{count} of {items}</strong>
-        <span>{count} x {rate} = {selected} {selected === 1 ? 'mark' : 'marks'}</span>
+        <strong>{selected === undefined ? 'Not selected' : `${count} of ${items}`}</strong>
+        {selected !== undefined && <span>{count} x {rate} = {selected} {selected === 1 ? 'mark' : 'marks'}</span>}
       </div>
       <div className="mb-french-count-controls">
         <button type="button" disabled={disabled || count <= 0} aria-label="One fewer item right" onClick={() => set(count - 1)}>−</button>
@@ -172,11 +174,13 @@ const CountedMarks: React.FC<{
           value={count}
           disabled={disabled}
           aria-label={`Number of items right, out of ${items}`}
+          aria-valuetext={selected === undefined ? 'No count selected' : `${count} of ${items}`}
           onChange={event => set(Number(event.currentTarget.value))}
         />
         <button type="button" disabled={disabled || count >= items} aria-label="One more item right" onClick={() => set(count + 1)}>+</button>
       </div>
       <div className="mb-french-slider-ends"><span>0</span><span>{items}</span></div>
+      <MarkStrip label={criterion.label} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
     </div>
   );
 };
@@ -219,8 +223,9 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
       const scale: FrenchCriterion = lower && lowered
         ? { ...criterion, maxMarks: lower.maxMarks, permittedMarks: lower.permittedMarks, bands: lower.bands }
         : criterion;
-      const placed = scores[id] ?? 0;
-      const selected = disabled ? 0 : lower ? (scale.permittedMarks.includes(placed) ? placed : 0) : placed;
+      const placed = scores[id];
+      const selected = !disabled && placed !== undefined && scale.permittedMarks.includes(placed)
+        ? placed : undefined;
       const content = lower ? lower.contentCriteria.reduce((sum, other) => {
         const named = rubric.criteria.find(k => k.id === other);
         return sum + (named ? frenchCriterionMark(rubric.criteria, named, scores) : 0);

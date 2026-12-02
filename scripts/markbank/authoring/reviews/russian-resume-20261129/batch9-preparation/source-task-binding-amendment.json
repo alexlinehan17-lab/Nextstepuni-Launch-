@@ -1,0 +1,42 @@
+{
+  "before": {
+    "id": "ru-2010-hl-gw",
+    "asks": 1,
+    "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json",
+    "readingSection": "GW",
+    "sharedAllocationEvidence": null,
+    "expected": {
+      "id": "ru-2010-hl-gw",
+      "subjectId": "russian",
+      "year": 2010,
+      "level": "higher",
+      "conceptId": "piece-continuous-prose-russian-140-words",
+      "questionRef": "2010 HL Section GW Q3",
+      "questionText": "Write a piece of continuous prose in Russian (140 words) in answer to ONE of the following. In your answer make sure to include ALL the points listed. 1. LETTER Write a letter to book a place in a summer school. In your letter supply the following details:  personal details  why you have selected that summer school  how you heard about the school  the dates that would suit you 2. NARRATIVE Write an account of a dream that came true.  what was your dream?  how long had you hoped it would come true?  when did it come true? OR Write your version of a famous fairy tale. ОR Write about an episode from your childhood when you went to visit a relative. Include:  how you got there  who was with you  some things you did (give 3 details)  how you felt when you got home 3. DISCUSSION Is English enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+      "totalMarks": 40,
+      "paperFileid": "LC099ALP000EV"
+    }
+  },
+  "after": {
+    "id": "ru-2010-hl-gw",
+    "asks": 1,
+    "readingRecord": "scripts/markbank/authoring/reviews/russian-resume-20261129/2010-hl-reading.json",
+    "readingSection": "GW",
+    "sharedAllocationEvidence": null,
+    "expected": {
+      "id": "ru-2010-hl-gw",
+      "subjectId": "russian",
+      "year": 2010,
+      "level": "higher",
+      "conceptId": "piece-continuous-prose-russian-140-words",
+      "questionRef": "2010 HL Section GW Q3",
+      "questionText": "Write a piece of continuous prose in Russian (140 words) in answer to ONE of the following. In your answer make sure to include ALL the points listed. 1. LETTER Write a letter to book a place in a summer school. In your letter supply the following details: ➢ personal details ➢ why you have selected that summer school ➢ how you heard about the school ➢ the dates that would suit you 2. NARRATIVE Write an account of a dream that came true. ➢ what was your dream? ➢ how long had you hoped it would come true? ➢ when did it come true? OR Write your version of a famous fairy tale. ОR Write about an episode from your childhood when you went to visit a relative. Include: ➢ how you got there ➢ who was with you ➢ some things you did (give 3 details) ➢ how you felt when you got home 3. DISCUSSION Is English enough? OR Should animals be kept in confinement for our amusement? OR School holidays are too long!",
+      "totalMarks": 40,
+      "paperFileid": "LC099ALP000EV"
+    }
+  },
+  "originalIndexSha256": "8b32b16f5085e9f18d4e3fe1f4e4e2965a923271e7b8427c1163b1323a25e71d",
+  "onlyChangedField": "expected.questionText",
+  "askCountUnchanged": 1,
+  "applyOnlyAlongsideSourceFontRepair": true
+}

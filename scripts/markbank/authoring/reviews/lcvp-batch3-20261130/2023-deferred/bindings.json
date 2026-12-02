@@ -1,0 +1,2446 @@
+[
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A1",
+    "cardId": "lcvp-2023-cl-deferred-a1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a1-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 1,
+    "questionRef": "2023 CL Section A Q1 — Deferred sitting",
+    "questionText": "What is the name of the company where Molly will do her work placement?",
+    "questionTextSha256": "3617f41d7250516a699d464af54540f8ca6435fb3e8057b182aa945100b6feef",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/0"
+      }
+    ],
+    "originalReadingNote": "Company name Meitheal Ltd; one mark."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A2",
+    "cardId": "lcvp-2023-cl-deferred-a2",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a2-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section A Q2 — Deferred sitting",
+    "questionText": "Why is it better for Molly to do a work placement rather than work shadowing?",
+    "questionTextSha256": "7165fc6efde9a878338d9bde85daa894183b7a0738369706cf2ce2c46ed99ba8",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/1"
+      }
+    ],
+    "originalReadingNote": "Original scheme4 confirms Ge to do the actual job as printed, alongside Work shadowing is observing and Work placement more interesting. Two of three one-mark points; no silent correction to source model."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A3",
+    "cardId": "lcvp-2023-cl-deferred-a3",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a3-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section A Q3 — Deferred sitting",
+    "questionText": "From your understanding of the audio visual explain what a social enterprise is.",
+    "questionTextSha256": "2fe856965f2b40a7fe0a89eca7988bcafae8568b64d7407c81273b0c4eaac93d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/2"
+      }
+    ],
+    "originalReadingNote": "Whole social-enterprise definition, 3 x 1m, complete model."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A4",
+    "cardId": "lcvp-2023-cl-deferred-a4",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a4-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section A Q4 — Deferred sitting",
+    "questionText": "Give three examples of how Odhran takes health and safety in the workplace seriously.",
+    "questionTextSha256": "df36538ffd77b5df4c826e8529ab1df3ec7ea834e0cd172105bd25683120713b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/3"
+      }
+    ],
+    "originalReadingNote": "Three of four one-mark health and safety examples."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A5",
+    "cardId": "lcvp-2023-cl-deferred-a5",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a5-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section A Q5 — Deferred sitting",
+    "questionText": "Explain how the company where Molly is doing her work experience finances its operations.",
+    "questionTextSha256": "d2c72efd92f3b803ab8695d4baca296e5ff5afc04f07123b961171f259c08301",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      4
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/4"
+      }
+    ],
+    "originalReadingNote": "Three of five one-mark financing examples."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A6",
+    "cardId": "lcvp-2023-cl-deferred-a6",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a6-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q6 — Deferred sitting",
+    "questionText": "How does Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+    "questionTextSha256": "0adb44d6f848f03c0d1f2a84867b8a8894f9624d8d2dff094f8b284dfbb03e5f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      6
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/5"
+      }
+    ],
+    "originalReadingNote": "Original paper6 has how and Give reasons sentences, but scheme5 gives3x2m(0/2) with five action-only models and no separate reason marks. Keep whole6; retain all actions and R4 line scoped to absent reason content. Do not invent a3+3 allocation."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A7",
+    "cardId": "lcvp-2023-cl-deferred-a7",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a7-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q7 — Deferred sitting",
+    "questionText": "In your opinion why is receiving feedback an important element of a work placement?",
+    "questionTextSha256": "682e3766fd5ead8c067a3a5504d22f188056281bddb80beca7f8946bb78718d8",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      7
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/6"
+      }
+    ],
+    "originalReadingNote": "Three feedback benefits at 2 (1+1); all five full models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:A8",
+    "cardId": "lcvp-2023-cl-deferred-a8",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-a8-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section A Q8 — Deferred sitting",
+    "questionText": "Other than providing feedback, explain why assigning a work place mentor to a student/new employee is important for work placement students/new employees.",
+    "questionTextSha256": "51174f0a0c9bb07d6406f0b1461077955f31899daef32836ec6aea763b47cbf5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      8
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/7"
+      }
+    ],
+    "originalReadingNote": "Three mentor benefits at 2 (1+1); seven full models, other than feedback."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B1",
+    "cardId": "lcvp-2023-cl-deferred-b1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-b1-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q1 — Deferred sitting",
+    "questionText": "Describe three advantages to Ballyfert of organising the family festival.",
+    "questionTextSha256": "ccf7033b03c1615ffae9bdb8b2c11c3cfc54e79de76d94857ae6f8357bad68ac",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      10
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/8"
+      }
+    ],
+    "originalReadingNote": "Three festival advantages at 2 (1+1); all seven models with full Ballyfert case."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B2i",
+    "cardId": "lcvp-2023-cl-deferred-b2i",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-b2i-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q2(i) — Deferred sitting",
+    "questionText": "What are the benefits to the local people in Ballyfert of volunteering to get involved with the Community Development Committee?",
+    "questionTextSha256": "234b23bf2a85fef08d7258756e2b6c4e14f3090e9c27e4a3ebe944dc4f484e6a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      11
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/9"
+      }
+    ],
+    "originalReadingNote": "Three volunteer benefits at 1; nine full models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B3i",
+    "cardId": "lcvp-2023-cl-deferred-b3i",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-b3i-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q3(i) — Deferred sitting",
+    "questionText": "The Community Development Committee carried out research. Give three benefits of the Community Development Committee conducting research.",
+    "questionTextSha256": "d65afae7fe470ee83e45d2b1a3cdea927596088c5b9be4f3f2a54758231a6a58",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/11"
+      }
+    ],
+    "originalReadingNote": "Three research benefits at 1; seven full models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B3ii",
+    "cardId": "lcvp-2023-cl-deferred-b3ii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-b3ii-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q3(ii) — Deferred sitting",
+    "questionText": "Outline two of the factors that might influence the Community Development Committee as they plan for the future.",
+    "questionTextSha256": "e105ccd636f662601ba42d61f55b07d7e1400dfd90c90e834d5a01d68dfd10a2",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      12
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/12"
+      }
+    ],
+    "originalReadingNote": "Paper12 has a distinct future-planning question between(i)and(iii) but no visible(ii) label. Scheme7 expressly labels it(ii),2x3m(1+1+1),six complete models. Count the distinct question once; retain the source numbering discrepancy."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B3iii",
+    "cardId": "lcvp-2023-cl-deferred-b3iii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-b3iii-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section B Q3(iii) — Deferred sitting",
+    "questionText": "Outline the advantages and disadvantages of remote working for the employer.",
+    "questionTextSha256": "988756471b0c32cffe3eef3de1f7e0a4ff8861709164288bbcd0a7839afa9480",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      12,
+      13
+    ],
+    "schemePhysicalPages": [
+      7,
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/13"
+      }
+    ],
+    "originalReadingNote": "One advantages/disadvantages question, 3 x 2m (1+1). Seven advantage and five disadvantage models; no separate pool totals or prescribed mix printed."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1b",
+    "cardId": "lcvp-2023-cl-deferred-c1b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c1b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 5,
+    "questionRef": "2023 CL Section C Q1(b) — Deferred sitting",
+    "questionText": "Draft five suitable questions that you might ask on this visit out.",
+    "questionTextSha256": "d5724c3463dee74296c76532594c7322ea90760b1f10ada39c291632da5e32f5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/15"
+      }
+    ],
+    "originalReadingNote": "Five suitable questions at 1; eight printed questions and Etc.; same chosen organisation."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1c",
+    "cardId": "lcvp-2023-cl-deferred-c1c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c1c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q1(c) — Deferred sitting",
+    "questionText": "How can the person giving the presentation to the students ensure it is successful?",
+    "questionTextSha256": "b5304cb8e871c517fb12b921687a3fafb265e6a9f8933b59b10b2b8b2140c5fd",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      17
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/16"
+      }
+    ],
+    "originalReadingNote": "Four presentation points at 2 (1+1); all six models. Lift actual paper wording, which differs from scheme restatement."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1di",
+    "cardId": "lcvp-2023-cl-deferred-c1di",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c1di-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q1(d)(i) — Deferred sitting",
+    "questionText": "Why is it important to evaluate the visit out?",
+    "questionTextSha256": "97e89dc2963f9f81d149764d9cdb5b9842371c56ef70bd582e4267b557e6749d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/17"
+      }
+    ],
+    "originalReadingNote": "Two one-mark evaluation reasons from three models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2c",
+    "cardId": "lcvp-2023-cl-deferred-c2c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c2c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 10,
+    "questionRef": "2023 CL Section C Q2(c) — Deferred sitting",
+    "questionText": "You have undertaken a career investigation on a job of your choice. Present your findings on one page. You should include at least five pieces of information.",
+    "questionTextSha256": "9fe8cb07b449f05466186f76937029824cb14caec8a3d5350fd95444741cc14d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/21"
+      }
+    ],
+    "originalReadingNote": "One investigation output, 5 x 2m (1+1); six heading criteria, no completed career-specific model. Keep whole with R4 and full criteria."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2d",
+    "cardId": "lcvp-2023-cl-deferred-c2d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c2d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q2(d) — Deferred sitting",
+    "questionText": "Explain three ways a strong work ethic could benefit an employee.",
+    "questionTextSha256": "61f00bc37097d4c3fd5ce44c425bfd3c70119ffd7e8c73a56511c2e3c330d257",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      21
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/22"
+      }
+    ],
+    "originalReadingNote": "Three work-ethic benefits at 2 (1+1); all five models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C3a",
+    "cardId": "lcvp-2023-cl-deferred-c3a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c3a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q3(a) — Deferred sitting",
+    "questionText": "Name four different community organisations in your local area.",
+    "questionTextSha256": "27f731748bc63f45fa6f9dde94117fb0429b534dd0fa2ca80a0f07c2fbf5ff00",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/23"
+      }
+    ],
+    "originalReadingNote": "Four names - 2m; no named organisations. Whole total with R4, no invented half-mark-per-name allocation."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C3c",
+    "cardId": "lcvp-2023-cl-deferred-c3c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c3c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q3(c) — Deferred sitting",
+    "questionText": "Prepare a SWOT/SCOT analysis of your local area.",
+    "questionTextSha256": "391435b6efc7167ef2c213df1dcc65fe789d0e3c5f2294ebe2740de3cb20b62b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      13,
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/25"
+      }
+    ],
+    "originalReadingNote": "One SWOT/SCOT output, two points per heading, no heading marks, no repetition; full pools 5/3/4/5."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C3d",
+    "cardId": "lcvp-2023-cl-deferred-c3d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c3d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q3(d) — Deferred sitting",
+    "questionText": "What advice would you give to an entrepreneur who is considering setting up a business in your local area? Give four points.",
+    "questionTextSha256": "3e4fe5ddadfeba09546c3dd9538d95221d1aceac52cdbbea883f2cd56e472370",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/26"
+      }
+    ],
+    "originalReadingNote": "Four responses: one at 3 (1+1+1), three at 2 (1+1). Ten models; no named model assigned the larger award."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4a",
+    "cardId": "lcvp-2023-cl-deferred-c4a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c4a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(a) — Deferred sitting",
+    "questionText": "A voluntary organisation in your community has asked your class to promote volunteering in your school. Suggest four ways your class would do this.",
+    "questionTextSha256": "d1333a60a57f634e268ecfdaab7ff2dfa7e25ea353def9ee479b1a5013a03fa4",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/27"
+      }
+    ],
+    "originalReadingNote": "Four ways - 2m; full promotional pool, whole total, no invented half-mark split."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4c",
+    "cardId": "lcvp-2023-cl-deferred-c4c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c4c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q4(c) — Deferred sitting",
+    "questionText": "Explain the obligations of volunteers when working for a voluntary organisation.",
+    "questionTextSha256": "b83717e85ae6278a7f1052256db0e56046294fd7df1f094604e71f0cc7923dd3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      15,
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/29"
+      }
+    ],
+    "originalReadingNote": "Four volunteer obligations at 2 (1+1); eight complete models across two pages."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4d",
+    "cardId": "lcvp-2023-cl-deferred-c4d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c4d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q4(d) — Deferred sitting",
+    "questionText": "Outline how a voluntary organisation could evaluate its success.",
+    "questionTextSha256": "b8a4132c373f58e7ad9b143109b3de03e6f69a6b5e59ee11c2c37476c906e9f9",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      27
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/30"
+      }
+    ],
+    "originalReadingNote": "Three evaluation responses at 3 (1+1+1); six models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C5a",
+    "cardId": "lcvp-2023-cl-deferred-c5a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c5a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q5(a) — Deferred sitting",
+    "questionText": "Explain the term diversification.",
+    "questionTextSha256": "0d7c1dc68bc85968fd3cefb2166341322da588a463391d0cca2a62631ea3f11b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/31"
+      }
+    ],
+    "originalReadingNote": "Whole diversification definition, 3 x 1m (1+1+1), full model."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C5b",
+    "cardId": "lcvp-2023-cl-deferred-c5b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c5b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q5(b) — Deferred sitting",
+    "questionText": "Outline three ways the owner of a business can ensure that customers remain loyal.",
+    "questionTextSha256": "6688a58348ee90aba7d840af36591bfae0126be2ba8b6d7eddb445caa882a176",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/32"
+      }
+    ],
+    "originalReadingNote": "Three requested ways, eight total marks, seven printed models, no per-response allocation. Keep whole eight-mark task and full indicative content; do not infer 3+3+2."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C5c",
+    "cardId": "lcvp-2023-cl-deferred-c5c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c5c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q5(c) — Deferred sitting",
+    "questionText": "Discuss the reasons why it is important for a business to diversify.",
+    "questionTextSha256": "97cd67647f4b91c4cb4109a0810260b0f288a70c61e29a59391aa16ddc376d8a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/33"
+      }
+    ],
+    "originalReadingNote": "Three diversification reasons at 2 (1+1); six complete models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C5d",
+    "cardId": "lcvp-2023-cl-deferred-c5d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c5d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q5(d) — Deferred sitting",
+    "questionText": "Information and communications technology (ICT) plays an important role in business. Outline how changes in ICT have impacted on the operations/running of a business.",
+    "questionTextSha256": "d8aaf21ae89b23f313974b47525ca4f25b097453a3531efb191c034a5a1463c2",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      30
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/34"
+      }
+    ],
+    "originalReadingNote": "Four ICT impacts at 2 (1+1); nine models and no repetition."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C6a",
+    "cardId": "lcvp-2023-cl-deferred-c6a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c6a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q6(a) — Deferred sitting",
+    "questionText": "Explain the term entrepreneur.",
+    "questionTextSha256": "7430054c75dc99ee1e1296d38d322139a59ce94f1e5c2c60a08450f22e52d68a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/35"
+      }
+    ],
+    "originalReadingNote": "Whole entrepreneur definition, 4 x 1m; full model."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C6c",
+    "cardId": "lcvp-2023-cl-deferred-c6c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c6c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q6(c) — Deferred sitting",
+    "questionText": "Discuss four benefits to an organisation of employees upskilling.",
+    "questionTextSha256": "dcd3c41eaf6fcc232fd7239935df1e964ca36361cc0698e853b99ce2b502b81a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      32
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/37"
+      }
+    ],
+    "originalReadingNote": "Four upskilling benefits at 2 (1+1); eight full models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C6d",
+    "cardId": "lcvp-2023-cl-deferred-c6d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c6d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q6(d) — Deferred sitting",
+    "questionText": "Teamwork is an essential element of the modern workplace. What are the benefits of teamwork to an individual team member?",
+    "questionTextSha256": "e8eca80b27af8f7337fe7b707ef229223bad1bbd8f7413775d8b61f3bd3f7992",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      33
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/38"
+      }
+    ],
+    "originalReadingNote": "Three teamwork benefits at 3 (1+1+1); seven models. Original paper33 prints9marks partly beyond its right edge; scheme18 confirms9."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C7a",
+    "cardId": "lcvp-2023-cl-deferred-c7a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c7a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q7(a) — Deferred sitting",
+    "questionText": "What does a recruitment agency do?",
+    "questionTextSha256": "a91970fff6d6cb0ca9421ea5a1158939ef7c219137ef22200a673d8848be267d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      34
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/39"
+      }
+    ],
+    "originalReadingNote": "Whole recruitment-agency definition, 2m (0/2)."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C7b",
+    "cardId": "lcvp-2023-cl-deferred-c7b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c7b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 6,
+    "questionRef": "2023 CL Section C Q7(b) — Deferred sitting",
+    "questionText": "Outline the benefits to an employer of using a recruitment agency.",
+    "questionTextSha256": "791f910abfc1477b64acaa32ba9d7d0fb3df71450e5779063fc3f7425e4d37ad",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      34
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/40"
+      }
+    ],
+    "originalReadingNote": "Three employer benefits at 2 (0/2); six models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C7c",
+    "cardId": "lcvp-2023-cl-deferred-c7c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c7c-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 9,
+    "questionRef": "2023 CL Section C Q7(c) — Deferred sitting",
+    "questionText": "Discuss three important features that employers look for in a potential employee.",
+    "questionTextSha256": "3272081ad749179a3671df1f0921ed65a7e5d01549cdaa44182c1bfc434445e4",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      35
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/41"
+      }
+    ],
+    "originalReadingNote": "Three employee features at 3 (1+1+1); seven complete models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C7d",
+    "cardId": "lcvp-2023-cl-deferred-c7d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "deferred-c7d-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 8,
+    "questionRef": "2023 CL Section C Q7(d) — Deferred sitting",
+    "questionText": "You have been called for an online job interview via Zoom. Describe in detail, four ways you would prepare for the Zoom interview.",
+    "questionTextSha256": "a666a6cfe71f2e30d73b5da0a1ceeb58a312ceaa18bdf678d141f96c0e80ae2d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      36
+    ],
+    "schemePhysicalPages": [
+      19
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/42"
+      }
+    ],
+    "originalReadingNote": "Four Zoom-interview preparation responses at 2 (1+1); all ten models."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B2ii.1",
+    "cardId": "lcvp-2023-cl-deferred-b2ii",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Three ways to integrate refugees",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred B2ii",
+      "sourceRef": "B2ii.1",
+      "cardSuffix": "b2ii"
+    },
+    "conceptId": "deferred-b2ii-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q2(ii) — ways — Deferred sitting",
+    "questionText": "Suggest three ways that Ballyfert could further integrate the refugees.",
+    "questionTextSha256": "376b43707c0d872117b0b1c8ff301913d71f7092761ea762f41da9d860fd9a40",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      11
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/10"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/0"
+      }
+    ],
+    "originalReadingNote": "Separate instructions for three ways and reasons; confirmed by final third reader."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:B2ii.2",
+    "cardId": "lcvp-2023-cl-deferred-b2ii-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Reasons for those ways",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred B2ii",
+      "sourceRef": "B2ii.2",
+      "cardSuffix": "b2ii-2"
+    },
+    "conceptId": "deferred-b2ii-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section B Q2(ii) — reasons — Deferred sitting",
+    "questionText": "Give reasons for your answers.",
+    "questionTextSha256": "b1960d1bf54c4aeba756b2840f888711f6ce1928743badfbb7207a68c82de29b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      11
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/10"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/0"
+      }
+    ],
+    "originalReadingNote": "Separate instructions for three ways and reasons; confirmed by final third reader."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1a.1",
+    "cardId": "lcvp-2023-cl-deferred-c1a",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Name the enterprise",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C1a",
+      "sourceRef": "C1a.1",
+      "cardSuffix": "c1a"
+    },
+    "conceptId": "deferred-c1a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 1,
+    "questionRef": "2023 CL Section C Q1(a) — name — Deferred sitting",
+    "questionText": "Name an enterprise you planned to visit",
+    "questionTextSha256": "3924054ff073b0ed28a2530969d851ed98a8d3f80ea994fa2a32cd5452f48e5a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/14"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/1"
+      }
+    ],
+    "originalReadingNote": "Named enterprise and outline of its services have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1a.2",
+    "cardId": "lcvp-2023-cl-deferred-c1a-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Outline its services",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C1a",
+      "sourceRef": "C1a.2",
+      "cardSuffix": "c1a-2"
+    },
+    "conceptId": "deferred-c1a-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q1(a) — services — Deferred sitting",
+    "questionText": "and give a brief outline of the services it offers.",
+    "questionTextSha256": "b7f997cd02f56efb35e5625d42019c52247a66a465a33487dcbc34c5c159a762",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/14"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/1"
+      }
+    ],
+    "originalReadingNote": "Named enterprise and outline of its services have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1dii.1",
+    "cardId": "lcvp-2023-cl-deferred-c1dii",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Three evaluation methods",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C1dii",
+      "sourceRef": "C1dii.1",
+      "cardSuffix": "c1dii"
+    },
+    "conceptId": "deferred-c1dii-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q1(d)(ii) — methods — Deferred sitting",
+    "questionText": "Describe three methods that could be used to evaluate the visit out.",
+    "questionTextSha256": "9f3a7f766d2b05ae093e27ba2a029590bb4530dbfa6daae2f259abea7940df27",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/18"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/2"
+      }
+    ],
+    "originalReadingNote": "Separate sentences for methods and reasons; scheme prints one mark for each component."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C1dii.2",
+    "cardId": "lcvp-2023-cl-deferred-c1dii-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Reason for each choice",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C1dii",
+      "sourceRef": "C1dii.2",
+      "cardSuffix": "c1dii-2"
+    },
+    "conceptId": "deferred-c1dii-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q1(d)(ii) — reasons — Deferred sitting",
+    "questionText": "Give a reason for choosing each method.",
+    "questionTextSha256": "4f5ef3c426845a9a184959dce431a43bc00c3ecdb71dd8e540aea909e6fe5a0e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/18"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/2"
+      }
+    ],
+    "originalReadingNote": "Separate sentences for methods and reasons; scheme prints one mark for each component."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2a.1",
+    "cardId": "lcvp-2023-cl-deferred-c2a",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Career name",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C2a",
+      "sourceRef": "C2a.1",
+      "cardSuffix": "c2a"
+    },
+    "conceptId": "deferred-c2a-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 1,
+    "questionRef": "2023 CL Section C Q2(a) — career — Deferred sitting",
+    "questionText": "Name a career you have investigated",
+    "questionTextSha256": "1a0a05939517c57ca54389efb3c93838f81b461c0af56f26c95de92768e3cfca",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/19"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/3"
+      }
+    ],
+    "originalReadingNote": "Career name and two relevant qualities have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2a.2",
+    "cardId": "lcvp-2023-cl-deferred-c2a-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Two qualities for that career",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C2a",
+      "sourceRef": "C2a.2",
+      "cardSuffix": "c2a-2"
+    },
+    "conceptId": "deferred-c2a-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q2(a) — qualities — Deferred sitting",
+    "questionText": "and outline two qualities needed for this career.",
+    "questionTextSha256": "eed8442a14f6f55755245eb3397c1329d2b6689780204ad3412514c489b2dcd0",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/19"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/3"
+      }
+    ],
+    "originalReadingNote": "Career name and two relevant qualities have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2b.1",
+    "cardId": "lcvp-2023-cl-deferred-c2b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Three information sources",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C2b",
+      "sourceRef": "C2b.1",
+      "cardSuffix": "c2b"
+    },
+    "conceptId": "deferred-c2b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q2(b) — sources — Deferred sitting",
+    "questionText": "Identify three sources of information you used to investigate this career.",
+    "questionTextSha256": "24e8cb9734bc1647561b501a826f2136328f324ab64e27926fdb07cf1f89764f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/20"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/4"
+      }
+    ],
+    "originalReadingNote": "Separate questions for sources and their relevance, each given one mark per source."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C2b.2",
+    "cardId": "lcvp-2023-cl-deferred-c2b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Relevance of each",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C2b",
+      "sourceRef": "C2b.2",
+      "cardSuffix": "c2b-2"
+    },
+    "conceptId": "deferred-c2b-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 3,
+    "questionRef": "2023 CL Section C Q2(b) — relevance — Deferred sitting",
+    "questionText": "How was each source relevant?",
+    "questionTextSha256": "370f71eb50b8c62f9b68ef76d69450d614f0dcdd9dc7b5c7aa69cc8b91170bec",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/20"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/4"
+      }
+    ],
+    "originalReadingNote": "Separate questions for sources and their relevance, each given one mark per source."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C3b.1",
+    "cardId": "lcvp-2023-cl-deferred-c3b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Unmet local need",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C3b",
+      "sourceRef": "C3b.1",
+      "cardSuffix": "c3b"
+    },
+    "conceptId": "deferred-c3b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q3(b) — need — Deferred sitting",
+    "questionText": "Identify a need that is currently not being met in your local community",
+    "questionTextSha256": "23be24431b6ab132d44616799c3ce20c2feb35bb6ecacb2e0089e1dfe23c3d15",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/24"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/5"
+      }
+    ],
+    "originalReadingNote": "A named need and ways to meet it have separately specified marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C3b.2",
+    "cardId": "lcvp-2023-cl-deferred-c3b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "How it could be met",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C3b",
+      "sourceRef": "C3b.2",
+      "cardSuffix": "c3b-2"
+    },
+    "conceptId": "deferred-c3b-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 4,
+    "questionRef": "2023 CL Section C Q3(b) — solutions — Deferred sitting",
+    "questionText": "and suggest how this need could be met.",
+    "questionTextSha256": "30a1a3efcc9a47b2f6778ba0f867d4c53dbd8258b57e93cd1c627c71704e62d5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/24"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/5"
+      }
+    ],
+    "originalReadingNote": "A named need and ways to meet it have separately specified marks."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4b.1",
+    "cardId": "lcvp-2023-cl-deferred-c4b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Services provided",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C4b",
+      "sourceRef": "C4b.1",
+      "cardSuffix": "c4b"
+    },
+    "conceptId": "deferred-c4b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(b) — Services provided — Deferred sitting",
+    "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+    "questionTextSha256": "467b970f77257ad72a0863aa669f1d56397ec000a2bcfb7493c37e209ab338c3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/28"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/6"
+      }
+    ],
+    "originalReadingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4b.2",
+    "cardId": "lcvp-2023-cl-deferred-c4b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Finance",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C4b",
+      "sourceRef": "C4b.2",
+      "cardSuffix": "c4b-2"
+    },
+    "conceptId": "deferred-c4b-source-r7-part-2",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(b) — Finance — Deferred sitting",
+    "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+    "questionTextSha256": "467b970f77257ad72a0863aa669f1d56397ec000a2bcfb7493c37e209ab338c3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/28"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/6"
+      }
+    ],
+    "originalReadingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C4b.3",
+    "cardId": "lcvp-2023-cl-deferred-c4b-3",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Staffing",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C4b",
+      "sourceRef": "C4b.3",
+      "cardSuffix": "c4b-3"
+    },
+    "conceptId": "deferred-c4b-source-r7-part-3",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q4(b) — Staffing — Deferred sitting",
+    "questionText": "Consider a voluntary organisation that you are familiar with, and write an account of the above body under the following three headings. Services provided Finance Staffing",
+    "questionTextSha256": "467b970f77257ad72a0863aa669f1d56397ec000a2bcfb7493c37e209ab338c3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/28"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/6"
+      }
+    ],
+    "originalReadingNote": "Three fixed content headings are named in the paper and each is assessed separately at two or zero marks. Applying the final named-item rule gives three asks; the saved candidate combines them into one account. Difference is recorded for coordinator review."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C6b.1",
+    "cardId": "lcvp-2023-cl-deferred-c6b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Two skills",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C6b",
+      "sourceRef": "C6b.1",
+      "cardSuffix": "c6b"
+    },
+    "conceptId": "deferred-c6b-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q6(b) — skills — Deferred sitting",
+    "questionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+    "questionTextSha256": "3e4548464bfe5ae62d531693ca9ad093a78151c79e32198f4e1b1798fbf6ee3c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/36"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/7"
+      }
+    ],
+    "originalReadingNote": "Two named skills and two qualities have their own lists and marks; confirmed by final third reader."
+  },
+  {
+    "sourceAskId": "lcvp:2023:cl:deferred:C6b.2",
+    "cardId": "lcvp-2023-cl-deferred-c6b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Two qualities",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2023-deferred C6b",
+      "sourceRef": "C6b.2",
+      "cardSuffix": "c6b-2"
+    },
+    "conceptId": "deferred-c6b-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2023,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "deferred"
+    },
+    "marks": 2,
+    "questionRef": "2023 CL Section C Q6(b) — qualities — Deferred sitting",
+    "questionText": "Outline two skills and two qualities of an entrepreneur that you are familiar with.",
+    "questionTextSha256": "3e4548464bfe5ae62d531693ca9ad093a78151c79e32198f4e1b1798fbf6ee3c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/deferredexams/2023/LC462CLP000EV.pdf",
+      "sha256": "43b5e8362f07019d03fa8e8de76e2a7a455d24f32db8b29332ac7139e8f7be12",
+      "pageCountFromReadingRecord": 40
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/deferredmarkingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "b64d9aff0039e06c09c21ca9218308263055547ea003d09fc1623e6afe2b6efa",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/944bfb81d07f6b40-first-reading-frozen.json",
+        "sha256": "944bfb81d07f6b4059abdbd2e4c5b6734286579903f7bfe7be8d28a98173cbb5",
+        "pointer": "/items/36"
+      },
+      {
+        "copy": "inputs/80aec95eed6c5375-2023-deferred-reading.json",
+        "sha256": "80aec95eed6c537509cee4282ff9ea2d6251965357cd395c8e43a05e29e03420",
+        "pointer": "/separateMarkedAsks/7"
+      }
+    ],
+    "originalReadingNote": "Two named skills and two qualities have their own lists and marks; confirmed by final third reader."
+  }
+]

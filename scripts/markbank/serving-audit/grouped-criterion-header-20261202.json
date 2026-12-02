@@ -1,0 +1,15 @@
+{
+  "sourceCommit": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f",
+  "owner": "Recovered reader #453, narrow shared state claim03:00",
+  "scope": [
+    "components/MarkBank/SessionScreen.tsx",
+    "test/constructionParts.test.tsx"
+  ],
+  "reason": "Untouched grouped criteria say available; only a valid explicit part award shows a numeric placement. Explicit zero remains a real score. No scoring/data/style change.",
+  "pending": [
+    "local focused checks",
+    "approved-frame two-card four-mode replay",
+    "latest-head CI",
+    "production verification"
+  ]
+}

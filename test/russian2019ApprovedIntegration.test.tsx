@@ -1,3 +1,4 @@
+import { signalRenderedMediaReady } from './fixtures/mediaReady';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen from '../components/MarkBank/SessionScreen';
@@ -40,6 +41,7 @@ describe('Russian 2019 approved source-scoring integration', () => {
       const onGrade = vi.fn();
       render(<SessionScreen paperLayout={paperLayout} cards={[card]} subjectLabel="Russian"
         onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    signalRenderedMediaReady();
 
       expect(screen.queryByText(/^Confidence review/)).not.toBeInTheDocument();
       fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));

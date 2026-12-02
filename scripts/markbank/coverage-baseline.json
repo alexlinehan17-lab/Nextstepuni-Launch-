@@ -46,7 +46,7 @@
   },
   "applied-maths": {
     "cards": 1581,
-    "contentHash": "d3c7ff2a4968e275",
+    "contentHash": "84e33dc5f51a4916",
     "coveragePct": 100.0,
     "covered": 1581,
     "excluded": 0,
@@ -63,19 +63,19 @@
     "sourceTaskLinks": 3067
   },
   "arabic": {
-    "cards": 250,
-    "contentHash": "73dfdfae9085941a",
-    "coveragePct": 100.0,
-    "covered": 250,
-    "excluded": 120,
-    "leaves": 370,
-    "open": 0,
+    "cards": 372,
+    "contentHash": "cb1d0df8299dd238",
+    "coveragePct": 38.5,
+    "covered": 372,
+    "excluded": 72,
+    "leaves": 1153,
+    "open": 709,
     "orphans": 0,
     "papers": {
-      "count": 10,
-      "hash": "bb185f784adfa4d5"
+      "count": 33,
+      "hash": "eb1fc9842013387a"
     },
-    "refsHash": "7a1ca0dfb9d8a129"
+    "refsHash": "6553ea397c074016"
   },
   "art": {
     "cards": 1870,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "4baf895f016eba4a",
+    "contentHash": "5d7825b237a0ffd9",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "c95a458ba7823962",
+    "contentHash": "d05bf5fe3bd76a68",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -513,19 +513,19 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lcvp": {
-    "cards": 563,
-    "contentHash": "ab71baa3ff028729",
-    "coveragePct": 78.1,
-    "covered": 570,
+    "cards": 905,
+    "contentHash": "5c88a0bb71db4b0e",
+    "coveragePct": 100.0,
+    "covered": 819,
     "excluded": 0,
-    "leaves": 730,
-    "open": 160,
+    "leaves": 819,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 25,
       "hash": "aec10355e05833e6"
     },
-    "refsHash": "1c562edeb4cd0c1d"
+    "refsHash": "2f1240d3b8a2ff02"
   },
   "lithuanian": {
     "cards": 775,
@@ -574,7 +574,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "ec48a83e371de256",
+    "contentHash": "54b5c022accfb137",
     "coveragePct": 99.4,
     "covered": 5601,
     "excluded": 0,
@@ -723,19 +723,19 @@
     "refsHash": "9fce2f7819b2c061"
   },
   "russian": {
-    "cards": 1485,
-    "contentHash": "f8a3b9398155649a",
+    "cards": 1495,
+    "contentHash": "cacbd07bd3c43cf6",
     "coveragePct": 100.0,
-    "covered": 1489,
+    "covered": 1496,
     "excluded": 0,
-    "leaves": 1489,
+    "leaves": 1496,
     "open": 0,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "ff06e1bdb6b5283e"
     },
-    "refsHash": "922dcd4bb5770390"
+    "refsHash": "164bb3c7cbd54760"
   },
   "slovakian": {
     "cards": 206,

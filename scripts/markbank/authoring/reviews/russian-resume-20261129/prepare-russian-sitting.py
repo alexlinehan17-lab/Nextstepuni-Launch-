@@ -28,7 +28,7 @@ assert (year, short) in [(2019, 'ol'), (2018, 'ol'), (2018, 'hl'),
     (2014, 'ol'), (2014, 'hl'), (2013, 'ol'), (2013, 'hl'), (2012, 'ol'),
     (2012, 'hl'), (2011, 'ol'), (2011, 'hl'), (2010, 'ol'), (2010, 'hl')]
 import re
-assert subprocess.check_output(['git', 'branch', '--show-current'], text=True).strip() == 'codex/russian-batch6-20261129'
+assert subprocess.check_output(['git', 'branch', '--show-current'], text=True).strip() == 'codex/russian-batch7-20261129'
 assert not subprocess.check_output(['git', 'diff', '--name-only'], text=True).strip()
 assert not subprocess.check_output(['git', 'diff', '--cached', '--name-only'], text=True).strip()
 # Coordinator operating update19Nov23:22: continue while awake above25%,

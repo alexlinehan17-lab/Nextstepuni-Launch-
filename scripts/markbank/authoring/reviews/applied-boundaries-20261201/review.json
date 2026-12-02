@@ -1,0 +1,4018 @@
+{
+  "rule": "CARD-STANDARD section11; retain exact own ask, required shared stem/diagram/matrix/graph and native general instructions.",
+  "scope": "Nineteen Applied Maths own-question readers and eight own-answer solution boundaries, including all 2015 Ordinary Q2 tasks.",
+  "sources": [
+    {
+      "path": "paper-trail-corpus/exampapers/2011/LC020GLP000EV.pdf",
+      "sha256": "9160823d1df54589ca11a2d2f4a9673e4c825828a1cd9bf36130dfe6769c690e"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2012/LC020GLP000EV.pdf",
+      "sha256": "56f46717e18a9a89e7f16207a659f629cb4edbad5f80018fb6d94764e392bcff"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2013/LC020GLP000EV.pdf",
+      "sha256": "6a1d05dd87779445954adad7e258a8b15332b85a7be380060f9bca5cd79fa946"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2014/LC020GLP000EV.pdf",
+      "sha256": "5db45f0837fc1b6ba1fc1115ac946bb6f4903d53d25a7fb19f26438cb0b95c62"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "sha256": "5ba1efd6ff4424153ea88995918d2117dde20180094507c530e40a33e8ce9a76"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2016/LC020GLP000EV.pdf",
+      "sha256": "ad4445a41cce623c0a8cfcb25909e0f99c7a58d2764a53af0c42e610d6c2a096"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2017/LC020GLP000EV.pdf",
+      "sha256": "8e7f9e5108e85afffabd0ae6dbb076c3c63ce1393f5933930b094b6a61c36e7b"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2018/LC020GLP000EV.pdf",
+      "sha256": "c03f5dd2237d95cf6769d6819ebc284d5e037129434e4e919c288cfa1ee42c49"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2019/LC020GLP000EV.pdf",
+      "sha256": "51a2550ac5d725bb2f50f0ef744fdfddba991171a3496d0b32729d1d2049b2ca"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2021/LC020GLP000EV.pdf",
+      "sha256": "c685e78f4cb785212820e91e885e36d4c0046a63d78c405d6aacb7af704dfa77"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2022/LC020GLP000EV.pdf",
+      "sha256": "2fec80199677e524554589df1faed303826a3f275db2e9f4f815f390cc7ad50f"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2023/LC020ALP000EV.pdf",
+      "sha256": "fc03f99e625b0d2f6aa21f6a4ccf855c16eae52b99b586b31c3198d82bd4a90d"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2023/LC020GLP000EV.pdf",
+      "sha256": "6d0dcc9a25b497370e9ab063c0e27c4c47a1aaebbfda8e8dbafd495a2a1e3a06"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2024/LC020GLP000EV.pdf",
+      "sha256": "aee7ec318f290818393f0a7adc4b7487682f41f631e6ec25ed565fa514724761"
+    },
+    {
+      "path": "paper-trail-corpus/exampapers/2025/LC020ALP000EV.pdf",
+      "sha256": "08264399581c2e7dcace1af017b632644e5fe590e8d2444a76460ac50d7be4bc"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2013/LC020GLP000EV.pdf",
+      "sha256": "6aa68735fb2e7f09a419449ab286afc4699d21b5a9b10987044aefbf2e3f36e3"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2014/LC020GLP000EV.pdf",
+      "sha256": "27fb7bb85f18ca5215a6bed3c7146350cf7796238626c8155054c72a0c25967e"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+      "sha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2021/LC020GLP000EV.pdf",
+      "sha256": "615fcbdf8c8f80077827f49e3c7698d04fb88db909be4043401b4d065aa06d59"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2011/LC020GLP000EV.pdf",
+      "sha256": "ad1d28834bb74edda4df3d6be70c68247b01db000583be33e2544c4e35daf1f0"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2012/LC020GLP000EV.pdf",
+      "sha256": "e48ebc08bf18a144cd5a4340c672e18b704c074eacce5ca172c6096b828c99ef"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2016/LC020GLP000EV.pdf",
+      "sha256": "ce11acacdaaf6c8addc0dd3ee382a90cdbec902df11d12cf8840a6536d15949b"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2017/LC020GLP000EV.pdf",
+      "sha256": "24a0ab1feda7fff1bde6ed609223abb2c7d787370c2fd35a99e6a8deadb5d706"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2018/LC020GLP000EV.pdf",
+      "sha256": "bae9af9e7616a0673fc616adc350586750a9f0d55bb6a7219be5b1583d94d8c5"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2019/LC020GLP000EV.pdf",
+      "sha256": "98dc3da1f1214bfabddd3c08f263eb364c2b00b46e98a48e03b5bccb09a9902f"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2022/LC020GLP000EV.pdf",
+      "sha256": "3960d7504e6139a0d95c98c1310a5a6319000d2c4f9e9d2a13810deec977642b"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2023/LC020ALP000EV.pdf",
+      "sha256": "1f8fd254afc9ca4517009dc68239e6d3bcbef2d3a3e77853f3a71cf9f1c6f56d"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2023/LC020GLP000EV.pdf",
+      "sha256": "e0cb0915e882dadc0aa8fb2ea2cbb3690e18ba0443b97c44c993707e30beb449"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2024/LC020GLP000EV.pdf",
+      "sha256": "b649b56b4ade9968d6675392db74a18e09a19a927be3417c3150355364092cd9"
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2025/LC020ALP000EV.pdf",
+      "sha256": "2466e2fe959b5d582611504d0937801d33c91c38fd50cc3ecaffb803e8efde3c"
+    }
+  ],
+  "records": [
+    {
+      "cardId": "am-2011-ol-2-i",
+      "year": 2011,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2011.json",
+      "source": "paper-trail-corpus/exampapers/2011/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          285,
+          550,
+          433
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.33847981,
+            0.92402814,
+            0.51425178
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.325,
+              0.96,
+              0.67
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.42,
+            0.96,
+            0.48
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.325,
+              0.96,
+              0.67
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.42,
+            0.96,
+            0.48
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "4ecb09e416da20c69eb931da179c96e8bb5d7fb9b97fa9f8261c556a05ee476d",
+          "dpi": 120,
+          "pixels": {
+            "width": 831,
+            "height": 247,
+            "channels": 3,
+            "sha256": "fbdd439570bbbf50ca03f77bfeac9d3ad382de69e96fafb36d7a16153fd60165"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2012-ol-2-i",
+      "year": 2012,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2012.json",
+      "source": "paper-trail-corpus/exampapers/2012/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          85,
+          351,
+          550,
+          489
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.14280435,
+            0.41686461,
+            0.92402814,
+            0.5807601
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.415,
+              0.96,
+              0.725
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.35,
+            0.96,
+            0.417
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.415,
+              0.96,
+              0.725
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.35,
+            0.96,
+            0.417
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "f17b3b26874b8932920e4472f1fa250849373050598ad7ebca9123106c50b379",
+          "dpi": 120,
+          "pixels": {
+            "width": 776,
+            "height": 230,
+            "channels": 3,
+            "sha256": "080787306f7f08e3fc4599834a543ca0f45d3a05fc8e1c78f4b5a9d903eb8b30"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2013-ol-2-i",
+      "year": 2013,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2013.json",
+      "source": "paper-trail-corpus/exampapers/2013/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          263,
+          550,
+          472
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.31235154,
+            0.92402814,
+            0.56057007
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of C in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.305,
+              0.96,
+              0.635
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.372,
+            0.96,
+            0.50175
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of C in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.305,
+              0.96,
+              0.635
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.372,
+            0.96,
+            0.50175
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "10adab8f50734d098a2a74af6a1880bfd5a4e371fc380a850e0c0ca5cfa978e2",
+          "dpi": 120,
+          "pixels": {
+            "width": 804,
+            "height": 349,
+            "channels": 3,
+            "sha256": "381dc865267030d5a11eea5beb7413eddf1d8b625adb41349e9818320dd5ee59"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2013/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          313,
+          450,
+          342
+        ],
+        "region": [
+          0.08735444,
+          0.37178253,
+          0.75595186,
+          0.40622884
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "461eff900c12eed3560ff0c944e863e631c706235ca50dad71225e64d9c63c55",
+          "pixels": {
+            "width": 664,
+            "height": 49,
+            "channels": 3,
+            "sha256": "99edff2576624573dc47c9db30f8fb510caf08f8b043c81a62f8f71b64608b17"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2014-ol-2-i",
+      "year": 2014,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2014.json",
+      "source": "paper-trail-corpus/exampapers/2014/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          66,
+          384,
+          550,
+          612
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11088338,
+            0.45605701,
+            0.92402814,
+            0.72684086
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.45,
+              0.96,
+              0.9
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.395,
+            0.96,
+            0.49027
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.45,
+              0.96,
+              0.9
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.395,
+            0.96,
+            0.49027
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "938101f97a803ec2d44e6b940616839222c4a40b20965cedfe23f517a481aec2",
+          "dpi": 120,
+          "pixels": {
+            "width": 807,
+            "height": 380,
+            "channels": 3,
+            "sha256": "6ea900c830280ce61da0f11bb8ec9ca5faf5aef578c803791ec9d53557462eb6"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          331,
+          450,
+          386
+        ],
+        "region": [
+          0.08734798,
+          0.393149,
+          0.75589598,
+          0.45847587
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "5910699484ca690baa64982586be9f47dbb1100828157920fa6abfd96b289d42",
+          "pixels": {
+            "width": 664,
+            "height": 93,
+            "channels": 3,
+            "sha256": "3e1e92deb0b43723700437225c9f0304e1aa59e100b50008d8f45558cd2f3335"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-i-a",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-i-a",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          565
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.67102138
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i) — Velocity of A",
+          "idSuffix": "2-i-a",
+          "questionText": "Express the velocity of A and the velocity of B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33815,
+            0.96,
+            0.43406
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "practiceFocus": "Velocity of A"
+        },
+        {
+          "ref": "Q2(i) — Velocity of A",
+          "idSuffix": "2-i-a",
+          "questionText": "Express the velocity of A and the velocity of B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33815,
+            0.96,
+            0.43406
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
+          "practiceFocus": "Velocity of A"
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "769dda3fe9633b12eb53bc7302015c0cb3d33c87b2ab8a9d91a08991f77bc82a",
+          "dpi": 120,
+          "pixels": {
+            "width": 804,
+            "height": 266,
+            "channels": 3,
+            "sha256": "f0033a26960b5d24af148b329a58d6da7f216464618842941ca8fddd021e20a6"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          284,
+          480,
+          338.7
+        ],
+        "region": [
+          0.08735444,
+          0.33733623,
+          0.80634865,
+          0.40230908
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "8b27c322d62ff271e16006c7b214872df4c00a5872ee25f97fed8a761cdfc7e9",
+          "pixels": {
+            "width": 714,
+            "height": 92,
+            "channels": 3,
+            "sha256": "b48fa1535477587c3e9aaded33855fc92abfd0ef2a1b213b68fe6df135e1e8af"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-i-b",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-i-b",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          565
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.67102138
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i) — Velocity of B",
+          "idSuffix": "2-i-b",
+          "questionText": "Express the velocity of A and the velocity of B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33815,
+            0.96,
+            0.439
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate.",
+          "practiceFocus": "Velocity of B"
+        },
+        {
+          "ref": "Q2(i) — Velocity of B",
+          "idSuffix": "2-i-b",
+          "questionText": "Express the velocity of A and the velocity of B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33815,
+            0.96,
+            0.439
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                3,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question.",
+          "practiceFocus": "Velocity of B"
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "769dda3fe9633b12eb53bc7302015c0cb3d33c87b2ab8a9d91a08991f77bc82a",
+          "dpi": 120,
+          "pixels": {
+            "width": 804,
+            "height": 266,
+            "channels": 3,
+            "sha256": "f0033a26960b5d24af148b329a58d6da7f216464618842941ca8fddd021e20a6"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          339,
+          480,
+          367
+        ],
+        "region": [
+          0.08735444,
+          0.40266542,
+          0.80634865,
+          0.43592393
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "2110bfb556bbbfd3e417a9bea3ab5cdf1e4feacdd85a63f937b1d6a2244a969e",
+          "pixels": {
+            "width": 714,
+            "height": 47,
+            "channels": 3,
+            "sha256": "e4f6bbf5641084c8f448f799385455e8c548ed7f7df0588aa0044a71e3712b31"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2016-ol-2-i",
+      "year": 2016,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2016.json",
+      "source": "paper-trail-corpus/exampapers/2016/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          417,
+          550,
+          606
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.49524941,
+            0.92402814,
+            0.71971496
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.493,
+              0.96,
+              0.876
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.36883,
+            0.96,
+            0.434
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.493,
+              0.96,
+              0.876
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.36883,
+            0.96,
+            0.434
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "9b4d42d26a6c7c04265aba9f2d869a2cc4847c0bf35a6b5282ec222061667deb",
+          "dpi": 120,
+          "pixels": {
+            "width": 804,
+            "height": 315,
+            "channels": 3,
+            "sha256": "1b02fd5dccdbdbdfe95adecfda269fe2e6078e52104ab3bcbb930f2905eb14be"
+          }
+        }
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2016/LC020GLP000EV.pdf",
+        "sourceSha256": "ce11acacdaaf6c8addc0dd3ee382a90cdbec902df11d12cf8840a6536d15949b",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.36883,
+                0.96,
+                0.4018
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.3998,
+                0.96,
+                0.434
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.36883,
+                0.96,
+                0.4018
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.40213777,
+                0.96,
+                0.434
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-2",
+            "page": 5,
+            "rect": [
+              29.76099853515625,
+              338.60000234,
+              571.4111718749999,
+              365.428
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.05,
+                0.40213777,
+                0.96,
+                0.434
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 46,
+                "channels": 3,
+                "sha256": "ddf2fa4a1952ee22f99ed760c36421604441958900649e1a7b0a75980590751a"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Remove the preceding velocity subscript fragment from the second5-mark line while retaining both vector arrows."
+      }
+    },
+    {
+      "cardId": "am-2017-ol-2-i",
+      "year": 2017,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2017.json",
+      "source": "paper-trail-corpus/exampapers/2017/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          423,
+          375,
+          543
+        ],
+        [
+          380,
+          433,
+          540,
+          554
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.5023753,
+            0.63001918,
+            0.64489311
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.63841944,
+            0.51425178,
+            0.90722762,
+            0.65795724
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.492,
+              0.96,
+              0.87
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33959,
+            0.96,
+            0.41
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.492,
+              0.96,
+              0.87
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.33959,
+            0.96,
+            0.41
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "8a416175819de52d60f63925a95022a668af9d57dec58e455c908007640c3963",
+          "dpi": 120,
+          "pixels": {
+            "width": 539,
+            "height": 200,
+            "channels": 3,
+            "sha256": "e05350024e3c67bae78a172f771392e0c6e89fd5d1d2643391c4c4a39674848b"
+          }
+        },
+        {
+          "sha256": "efbc3158751fa835302483d4652e82f46dcc8e4636a6197c737a17411f368f5a",
+          "dpi": 120,
+          "pixels": {
+            "width": 267,
+            "height": 203,
+            "channels": 3,
+            "sha256": "9b631d771c17452a4dd0bd9a6f460369e291218e5925abc1273309eb556db85a"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2018-ol-2-i",
+      "year": 2018,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2018.json",
+      "source": "paper-trail-corpus/exampapers/2018/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          435,
+          550,
+          579
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.51662708,
+            0.92402814,
+            0.68764846
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.502,
+              0.96,
+              0.879
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.299,
+            0.96,
+            0.38
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.502,
+              0.96,
+              0.879
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.299,
+            0.96,
+            0.38
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "a3a6e8829e6d584e6a4e1db4049587586f98e3e11691d21c105e2499797f2a13",
+          "dpi": 120,
+          "pixels": {
+            "width": 831,
+            "height": 240,
+            "channels": 3,
+            "sha256": "d94b07ca88bf4b80748411fee6ca9c49b6a651683b6f3c4f734527a421dbc3ec"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2019-ol-2-i",
+      "year": 2019,
+      "level": "ordinary",
+      "idSuffix": "2-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2019.json",
+      "source": "paper-trail-corpus/exampapers/2019/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          378,
+          314,
+          508
+        ],
+        [
+          316,
+          333,
+          550,
+          508
+        ],
+        [
+          80,
+          514,
+          550,
+          584.8
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.44893112,
+            0.52753606,
+            0.60332542
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.53089617,
+            0.39548694,
+            0.92402814,
+            0.60332542
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.13440409,
+            0.61045131,
+            0.92402814,
+            0.69453682
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.399,
+              0.96,
+              0.835
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.476,
+            0.96,
+            0.529
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2-i",
+          "questionText": "Find the velocity of ship A in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.399,
+              0.96,
+              0.835
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.476,
+            0.96,
+            0.529
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "b5a2a84f6dafb35322124807ddde359d3f2fc679c77197e2c5d7c9644611ca96",
+          "dpi": 120,
+          "pixels": {
+            "width": 438,
+            "height": 217,
+            "channels": 3,
+            "sha256": "c8347e528fad18ebb8872538e7deb994c08b59232fb8d67c823291cee0a5656b"
+          }
+        },
+        {
+          "sha256": "623829859ea51dd946f9275771bae3a06eae049b11dc9f1ef50ec8b9af64378e",
+          "dpi": 120,
+          "pixels": {
+            "width": 391,
+            "height": 292,
+            "channels": 3,
+            "sha256": "a226c32069054c014ac3895568b77a18350b9deddb9461aab9a355979e3f91d3"
+          }
+        },
+        {
+          "sha256": "595cb6fd4496cb4ec9c4f26877b00536b21db7a272229fc847de97b0a5ed94d5",
+          "dpi": 120,
+          "pixels": {
+            "width": 784,
+            "height": 119,
+            "channels": 3,
+            "sha256": "59ea43873a3d25bcd0b50a690dc8bf84a9efeaa594db81cdb23299f0952fcc5c"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2021-ol-2-a-i",
+      "year": 2021,
+      "level": "ordinary",
+      "idSuffix": "2-a-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2021.json",
+      "source": "paper-trail-corpus/exampapers/2021/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          360,
+          301,
+          473
+        ],
+        [
+          309,
+          358,
+          550,
+          515
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.42755344,
+            0.5056954,
+            0.56175772
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.51913581,
+            0.42517815,
+            0.92402814,
+            0.61163895
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(a)(i)",
+          "idSuffix": "2-a-i",
+          "questionText": "Calculate the time it takes B to reach the junction O.",
+          "topicId": "applied-mathematics-2-0",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-uniform-accelerated-motion"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.419,
+              0.96,
+              0.801
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.278,
+            0.96,
+            0.312
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(a)(i)",
+          "idSuffix": "2-a-i",
+          "questionText": "Calculate the time it takes B to reach the junction O.",
+          "topicId": "applied-mathematics-2-0",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-uniform-accelerated-motion"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.419,
+              0.96,
+              0.801
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.278,
+            0.96,
+            0.312
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "55099f950eea47acedc92d039ddc95ed1865895f7ab4b24ad088f323ae22040b",
+          "dpi": 120,
+          "pixels": {
+            "width": 416,
+            "height": 189,
+            "channels": 3,
+            "sha256": "9f947293f7274a7e796d1e96bd8374f3c57ec9d54161e2bd3ccfbe0df68a6db1"
+          }
+        },
+        {
+          "sha256": "554e0cd6dc6d481ee9d33d78d0d65986780452bdf93874ba1d66f3c96b100936",
+          "dpi": 120,
+          "pixels": {
+            "width": 402,
+            "height": 263,
+            "channels": 3,
+            "sha256": "c86b95cacfd693a382fe62bcd9960ec3b950dfe5638f948aa60a1cebc869b1e4"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2021/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          235,
+          445,
+          263
+        ],
+        "region": [
+          0.08734798,
+          0.27912391,
+          0.74749714,
+          0.31238123
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "17ce9ce5d4907bd6954387b9dfa0d2e81ae1050679271fbd83e3939a91832abd",
+          "pixels": {
+            "width": 656,
+            "height": 48,
+            "channels": 3,
+            "sha256": "3a6a015709a0af73d76c90d81e6f254f31f8d82df4cfbaea7d1690bfbf764699"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2022-ol-2",
+      "year": 2022,
+      "level": "ordinary",
+      "idSuffix": "2",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2022.json",
+      "source": "paper-trail-corpus/exampapers/2022/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          52,
+          356,
+          550,
+          414
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.42280285,
+            0.92402814,
+            0.49168646
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2",
+          "questionText": "Draw a diagram to show the positions and velocities of the two ships.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.413,
+              0.96,
+              0.63628
+            ]
+          ],
+          "schemePage": 7,
+          "schemeRegion": [
+            0.05,
+            0.305,
+            0.96,
+            0.398
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(i)",
+          "idSuffix": "2",
+          "questionText": "Draw a diagram to show the positions and velocities of the two ships.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.413,
+              0.96,
+              0.63628
+            ]
+          ],
+          "schemePage": 7,
+          "schemeRegion": [
+            0.05,
+            0.305,
+            0.96,
+            0.398
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                10
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "aa5c48d22d03a26fce7942de551fc734d151c34e5807929b1efee0fe713259aa",
+          "dpi": 120,
+          "pixels": {
+            "width": 831,
+            "height": 97,
+            "channels": 3,
+            "sha256": "a2f3393edbf5b223186c8ce1fedd5948f7f3210385ded39cffe767958e7f58d4"
+          }
+        }
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC020GLP000EV.pdf",
+        "sourceSha256": "3960d7504e6139a0d95c98c1310a5a6319000d2c4f9e9d2a13810deec977642b",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              10
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.3746
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              10
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.398
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 7,
+            "rect": [
+              29.76600036621094,
+              256.78559478759763,
+              571.50720703125,
+              335.0841531982422
+            ],
+            "region": {
+              "p": 7,
+              "r": [
+                0.05,
+                0.305,
+                0.96,
+                0.398
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 132,
+                "channels": 3,
+                "sha256": "24287fa8ee71221f9b05343250b0b492aade85831ab1ab94b4b818639f4b3558"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep both complete velocity labels below the diagram in the single10-mark step."
+      }
+    },
+    {
+      "cardId": "am-2023-hl-1-a-i",
+      "year": 2023,
+      "level": "higher",
+      "idSuffix": "1-a-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2023.json",
+      "source": "paper-trail-corpus/exampapers/2023/LC020ALP000EV.pdf",
+      "page": 3,
+      "rects": [
+        [
+          52,
+          58,
+          544,
+          476
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.06888361,
+            0.91394783,
+            0.56532067
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Use the nodes below to draw a graph represented by M.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-higher-networks-and-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.374
+          ],
+          "allocations": [
+            {
+              "label": "Published scale",
+              "credit": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i⃗ and j⃗ are perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Use the nodes below to draw a graph represented by M.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-higher-networks-and-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.374
+          ],
+          "allocations": [
+            {
+              "label": "Published scale",
+              "credit": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "55a19630279484848f2391af4461afbb50948cfbde8ba0a05ba642b7b1edc9aa",
+          "dpi": 120,
+          "pixels": {
+            "width": 821,
+            "height": 698,
+            "channels": 3,
+            "sha256": "2b85c8134d9765e62027b8b3822b92f0d49de67668adfb25dec8f572dd9e8ff5"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2023-ol-1-a-i",
+      "year": 2023,
+      "level": "ordinary",
+      "idSuffix": "1-a-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2023.json",
+      "source": "paper-trail-corpus/exampapers/2023/LC020GLP000EV.pdf",
+      "page": 3,
+      "rects": [
+        [
+          52,
+          58,
+          544,
+          267
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.06888361,
+            0.91394783,
+            0.31710214
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Write the adjacency matrix for this graph.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-networks-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.187
+          ],
+          "allocations": [
+            {
+              "label": "Published scale",
+              "credit": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i⃗ and j⃗ are perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Write the adjacency matrix for this graph.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-networks-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.187
+          ],
+          "allocations": [
+            {
+              "label": "Published scale",
+              "credit": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "c33bc233a577637f0beb30a63e9cb0ccff7720a63781bd03eeae2d3e1f359d35",
+          "dpi": 120,
+          "pixels": {
+            "width": 821,
+            "height": 349,
+            "channels": 3,
+            "sha256": "3b8947a099199dbf4e4febe8190fc1d206891734490aff40e50df94520ea0af9"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2024-ol-1-i",
+      "year": 2024,
+      "level": "ordinary",
+      "idSuffix": "1-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2024.json",
+      "source": "paper-trail-corpus/exampapers/2024/LC020GLP000EV.pdf",
+      "page": 3,
+      "rects": [
+        [
+          52,
+          58,
+          544,
+          208
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.06888361,
+            0.91394783,
+            0.24703088
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q1(i)",
+          "idSuffix": "1-i",
+          "questionText": "Calculate the deceleration of the car.",
+          "topicId": "applied-mathematics-2-0",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-uniform-accelerated-motion"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.16
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q1(i)",
+          "idSuffix": "1-i",
+          "questionText": "Calculate the deceleration of the car.",
+          "topicId": "applied-mathematics-2-0",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-uniform-accelerated-motion"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.16
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "9abf26f1263460dd9cf54b4cc43a853ec240c5e51b815133f991b0d3f4562064",
+          "dpi": 120,
+          "pixels": {
+            "width": 821,
+            "height": 251,
+            "channels": 3,
+            "sha256": "1256f2721d2d59e9e9844196137b87538e2dbb6d8bfbb6f1f5dddde01dab7f34"
+          }
+        }
+      ]
+    },
+    {
+      "cardId": "am-2025-hl-1-a-i",
+      "year": 2025,
+      "level": "higher",
+      "idSuffix": "1-a-i",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2025.json",
+      "source": "paper-trail-corpus/exampapers/2025/LC020ALP000EV.pdf",
+      "page": 3,
+      "rects": [
+        [
+          52,
+          58,
+          544,
+          290
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 3,
+          "r": [
+            0.08736266,
+            0.06888361,
+            0.91394783,
+            0.34441805
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Write the adjacency matrix, M, for this graph.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-higher-networks-and-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.14
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                5
+              ]
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². i and j denote perpendicular unit vectors in the horizontal and vertical directions, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q1(a)(i)",
+          "idSuffix": "1-a-i",
+          "questionText": "Write the adjacency matrix, M, for this graph.",
+          "topicId": "applied-mathematics-1-1",
+          "examTopicIds": [
+            "applied-mathematics-higher-networks-and-graphs"
+          ],
+          "paperPages": [
+            3
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.06,
+              0.97,
+              0.915
+            ]
+          ],
+          "schemePage": 6,
+          "schemeRegion": [
+            0.05,
+            0.06,
+            0.96,
+            0.14
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                5
+              ]
+            }
+          ],
+          "stem": "Unless otherwise indicated, take g = 9.8 m s⁻². Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "sha256": "0d1e01dcbecb35118a8c98e7235291549b8cc88b33566cc1b558ba744df203d9",
+          "dpi": 120,
+          "pixels": {
+            "width": 821,
+            "height": 388,
+            "channels": 3,
+            "sha256": "b1da23490904a4ae917fd537c8ecfddfcad7c0552b0eb8593c45070d6a87ec98"
+          }
+        }
+      ],
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2025/LC020ALP000EV.pdf",
+        "sourceSha256": "2466e2fe959b5d582611504d0937801d33c91c38fd50cc3ecaffb803e8efde3c",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              5
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.1235
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              5
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.14
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 6,
+            "rect": [
+              29.76099853515625,
+              50.519999999999996,
+              571.4111718749999,
+              117.88000000000001
+            ],
+            "region": {
+              "p": 6,
+              "r": [
+                0.05,
+                0.06,
+                0.96,
+                0.14
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 904,
+                "height": 113,
+                "channels": 3,
+                "sha256": "2f7154444afca63e04eb0a2ece32667fe8ab03407fb0763dc8d8596071fd9760"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep all three matrix rows in the single5-mark step."
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-ii",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-ii",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          564,
+          550,
+          590
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.66983373,
+            0.92402814,
+            0.70071259
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(ii)",
+          "idSuffix": "2-ii",
+          "questionText": "Find the velocity of A relative to B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.46,
+            0.96,
+            0.526
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(ii)",
+          "idSuffix": "2-ii",
+          "questionText": "Find the velocity of A relative to B in terms of i⃗ and j⃗.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.46,
+            0.96,
+            0.526
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "a6b5794ea64d051de4b2f19e9b1842af1976940aa02c950793b8d539e7e0c69a",
+          "pixels": {
+            "width": 751,
+            "height": 44,
+            "channels": 3,
+            "sha256": "63061c6126afad8ccc031fb362d39919c580125cc977f0fcb00babf0e3d04de9"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          387,
+          475,
+          445
+        ],
+        "region": [
+          0.08735444,
+          0.45968,
+          0.79794919,
+          0.52857261
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "6e08da7a8a9bca2e3ecd1a93e2f90993b0a79a31c10b25dda504b39dec1198fd",
+          "pixels": {
+            "width": 706,
+            "height": 97,
+            "channels": 3,
+            "sha256": "a81df20eae8fcda532f464b3527352a829bb102e50b042b13a5c6412fcb46f69"
+          }
+        },
+        "visuallyInspected": true
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-iii",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-iii",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          594,
+          550,
+          613
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.70546318,
+            0.92402814,
+            0.7280285
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(iii)",
+          "idSuffix": "2-iii",
+          "questionText": "Calculate the shortest distance between the ships in their subsequent motion.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.553,
+            0.96,
+            0.64
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(iii)",
+          "idSuffix": "2-iii",
+          "questionText": "Calculate the shortest distance between the ships in their subsequent motion.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.553,
+            0.96,
+            0.64
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "9dd17e619e616862a69f1ef8079c32300e74e12cf76b100d7f05e5be28dd93a9",
+          "pixels": {
+            "width": 751,
+            "height": 32,
+            "channels": 3,
+            "sha256": "486bb3cf63530cb6daa21e9fc7077d108ba4b560d3955c7de407a3fe258076df"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          465,
+          475,
+          537
+        ],
+        "region": [
+          0.08735444,
+          0.55232868,
+          0.79794919,
+          0.63785054
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "212d9cb1883dae8062e88abcd6b65aece59bfe9002f71b3e8d70ac8e28b18a14",
+          "pixels": {
+            "width": 706,
+            "height": 120,
+            "channels": 3,
+            "sha256": "85a35d0ef342a01a37f800bdc2a6e4b1d502ea3c40ae506bfb22a3f69ecdb2e2"
+          }
+        },
+        "visuallyInspected": true
+      },
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "sourceSha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.5917
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.5897,
+                0.79794919,
+                0.6355
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.60577984
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.60815545,
+                0.79794919,
+                0.6355
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              465.0000004959522,
+              475.00000280568725,
+              509.9999983713281
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.55232868,
+                0.79794919,
+                0.60577984
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 75,
+                "channels": 3,
+                "sha256": "1ffa8a26eff815e0464eb7e190a5c2e1c419fefc2876c1e013ec2eb8926988a1"
+              }
+            }
+          },
+          {
+            "id": "allocation-2",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              512.0000007090272,
+              475.00000280568725,
+              535.021104309082
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.60815545,
+                0.79794919,
+                0.6355
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 39,
+                "channels": 3,
+                "sha256": "7a0de8507b26a1cfd77d11d02bf7034528f371a5a618398ca713ce72c7e0e774"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "Keep the complete tangent fraction and its5-mark award together; next5-mark distance line excludes the prior denominator."
+      }
+    },
+    {
+      "cardId": "am-2015-ol-2-iv",
+      "year": 2015,
+      "level": "ordinary",
+      "idSuffix": "2-iv",
+      "reviewFile": "scripts/markbank/authoring/reviewed/applied-maths/2015.json",
+      "source": "paper-trail-corpus/exampapers/2015/LC020GLP000EV.pdf",
+      "page": 2,
+      "rects": [
+        [
+          68,
+          406,
+          550,
+          523
+        ],
+        [
+          100,
+          616,
+          550,
+          652
+        ]
+      ],
+      "paperRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.11424348,
+            0.48218527,
+            0.92402814,
+            0.62114014
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.16800512,
+            0.73159145,
+            0.92402814,
+            0.77434679
+          ]
+        }
+      ],
+      "accepted": [
+        {
+          "ref": "Q2(iv)",
+          "idSuffix": "2-iv",
+          "questionText": "Find the distance between the ships one hour after the instant that they were closest together.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.666,
+            0.96,
+            0.82
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are perpendicular unit vectors: horizontal and vertical, or east and north, as appropriate."
+        },
+        {
+          "ref": "Q2(iv)",
+          "idSuffix": "2-iv",
+          "questionText": "Find the distance between the ships one hour after the instant that they were closest together.",
+          "topicId": "applied-mathematics-2-9",
+          "examTopicIds": [
+            "applied-mathematics-ordinary-relative-velocity"
+          ],
+          "paperPages": [
+            2
+          ],
+          "paperRegions": [
+            [
+              0.05,
+              0.484,
+              0.96,
+              0.772
+            ]
+          ],
+          "schemePage": 5,
+          "schemeRegion": [
+            0.05,
+            0.666,
+            0.96,
+            0.82
+          ],
+          "allocations": [
+            {
+              "label": "Published step 1",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "label": "Published step 2",
+              "credit": [
+                0,
+                2,
+                5
+              ]
+            }
+          ],
+          "stem": "Take the value of g to be 10 m s⁻². i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+        }
+      ],
+      "visuallyInspected": true,
+      "inspectedPanels": [
+        {
+          "dpi": 120,
+          "sha256": "d1aabfa1dc92754252d165023a095c3bf05e5f5af295aaccb5445b038c36d625",
+          "pixels": {
+            "width": 804,
+            "height": 196,
+            "channels": 3,
+            "sha256": "15dde055d12a68a621b01334127ba492f6e9bde43eb0f4a5855ce728e798d334"
+          }
+        },
+        {
+          "dpi": 120,
+          "sha256": "f73366a9effbdec5283357e495d3de2f7d926ef50727dcc35490344b4e204066",
+          "pixels": {
+            "width": 751,
+            "height": 61,
+            "channels": 3,
+            "sha256": "70dbe323dcb06b8ca8868df691583f8c8bd177d03522fcef3370f6e97f0e2a5a"
+          }
+        }
+      ],
+      "solutionBoundary": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "page": 5,
+        "rect": [
+          52,
+          559,
+          475,
+          679
+        ],
+        "region": [
+          0.08735444,
+          0.66398222,
+          0.79794919,
+          0.80651865
+        ],
+        "inspectedPanel": {
+          "dpi": 120,
+          "sha256": "bf7d88dafe3125c3b494072dbdab52a8e29bf9f3b67b45348d0c8e8f0329a64c",
+          "pixels": {
+            "width": 706,
+            "height": 201,
+            "channels": 3,
+            "sha256": "dda6c025c9f8fc57a39189fbd407fa71b3c77011c5fed734efbf75c159531c36"
+          }
+        },
+        "visuallyInspected": true
+      },
+      "allocationReview": {
+        "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+        "sourceSha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e",
+        "before": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7283
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.7263,
+                0.79794919,
+                0.8032
+              ]
+            }
+          }
+        ],
+        "after": [
+          {
+            "id": "allocation-1",
+            "label": "Published step 1",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7245602
+              ]
+            }
+          },
+          {
+            "id": "allocation-2",
+            "label": "Published step 2",
+            "credit": [
+              0,
+              2,
+              5
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.7263,
+                0.79794919,
+                0.8032
+              ]
+            }
+          }
+        ],
+        "panels": [
+          {
+            "id": "allocation-1",
+            "page": 5,
+            "rect": [
+              52.00000171074707,
+              559.0149697265625,
+              475.00000280568725,
+              609.9999973916748
+            ],
+            "region": {
+              "p": 5,
+              "r": [
+                0.08735444,
+                0.664,
+                0.79794919,
+                0.7245602
+              ]
+            },
+            "inspected": {
+              "dpi": 120,
+              "pixels": {
+                "width": 706,
+                "height": 86,
+                "channels": 3,
+                "sha256": "e1267e7216b3fbd50a8f3e3a023ce73688b5a777ab796ffdcc8d97f133775b70"
+              }
+            }
+          }
+        ],
+        "visuallyInspected": true,
+        "reason": "The first5-mark speed step ends after its full17.776km/h result and5-mark award; exclude the neighbouring diagram’s10 label. The second5-mark diagram/result region is unchanged and independently inspected complete."
+      }
+    }
+  ],
+  "controls": [
+    "am-2024-hl-1-a",
+    "am-2025-ol-1-a"
+  ],
+  "sourceReview": "All17 full original pages and19 final task/context panels inspected.2014top widened for complete speed exponent;2017diagram separated to retain L without(ii);2019diagram clipped separately above the question heading;2021shared diagram separated from its own ask to exclude(ii)/(iii) and unrelated airport(b).",
+  "pending": [
+    "Final restored-reader integration",
+    "Approved-design/main/live acceptance"
+  ],
+  "sourceSolutionReview": [
+    {
+      "cardId": "am-2011-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2011/LC020GLP000EV.pdf",
+      "sourceSha256": "ad1d28834bb74edda4df3d6be70c68247b01db000583be33e2544c4e35daf1f0",
+      "page": 5,
+      "region": [
+        0.05,
+        0.42,
+        0.96,
+        0.48
+      ],
+      "rect": [
+        29.76099853515625,
+        353.64,
+        571.4111718749999,
+        404.15999999999997
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2011-ol-2-i-solution-0.png",
+      "sha256": "88cbd9745b992a2518cec479f0cd3e2410aa54b0636cdcc83846e234c57c1948",
+      "full": "/tmp/markbank-applied-boundaries/2011-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2012-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2012/LC020GLP000EV.pdf",
+      "sourceSha256": "e48ebc08bf18a144cd5a4340c672e18b704c074eacce5ca172c6096b828c99ef",
+      "page": 5,
+      "region": [
+        0.05,
+        0.35,
+        0.96,
+        0.417
+      ],
+      "rect": [
+        29.763800048828127,
+        294.6615051269531,
+        571.4649609375,
+        351.06813610839845
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2012-ol-2-i-solution-0.png",
+      "sha256": "9784ff4fb35c8748fbdf6202ae6ab318aa9bb1fe45b23e38687861554584cfa7",
+      "full": "/tmp/markbank-applied-boundaries/2012-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            3,
+            10
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2013-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2013/LC020GLP000EV.pdf",
+      "sourceSha256": "6aa68735fb2e7f09a419449ab286afc4699d21b5a9b10987044aefbf2e3f36e3",
+      "page": 5,
+      "region": [
+        0.05,
+        0.372,
+        0.96,
+        0.50175
+      ],
+      "rect": [
+        29.763800048828127,
+        313.18308544921877,
+        571.4649609375,
+        422.4183148498535
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2013-ol-2-i-solution-0.png",
+      "sha256": "ca937f7f008a5cda3d064bf41d4d7a385d038f804dfa3790b92694165987401f",
+      "full": "/tmp/markbank-applied-boundaries/2013-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            3,
+            10
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "replaced by exact inspected own-solution region"
+    },
+    {
+      "cardId": "am-2014-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2014/LC020GLP000EV.pdf",
+      "sourceSha256": "27fb7bb85f18ca5215a6bed3c7146350cf7796238626c8155054c72a0c25967e",
+      "page": 5,
+      "region": [
+        0.05,
+        0.395,
+        0.96,
+        0.49027
+      ],
+      "rect": [
+        29.76600036621094,
+        332.5583932495117,
+        571.50720703125,
+        412.7681100213623
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2014-ol-2-i-solution-0.png",
+      "sha256": "9246dcf3774a2f114be3ec22c43342f416660ffa604c88e36ddd6f04e5856891",
+      "full": "/tmp/markbank-applied-boundaries/2014-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "replaced by exact inspected own-solution region"
+    },
+    {
+      "cardId": "am-2015-ol-2-i-a",
+      "source": "paper-trail-corpus/markingschemes/2015/LC020GLP000EV.pdf",
+      "sourceSha256": "a33ddf8b0ee63084f8b83c7ad357870ec04357cb0d1027d11f2f48a42b86b90e",
+      "page": 5,
+      "region": [
+        0.05,
+        0.33815,
+        0.96,
+        0.43406
+      ],
+      "rect": [
+        29.763800048828127,
+        284.68510845336914,
+        571.4649609375,
+        365.4307797583008
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2015-ol-2-i-a-solution-0.png",
+      "sha256": "47d58508d9aafab478260a4efbde79ca67618ac4c048a1cb6f57a2400b05489d",
+      "full": "/tmp/markbank-applied-boundaries/2015-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            3,
+            10
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "replaced by exact inspected own-solution region"
+    },
+    {
+      "cardId": "am-2016-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2016/LC020GLP000EV.pdf",
+      "sourceSha256": "ce11acacdaaf6c8addc0dd3ee382a90cdbec902df11d12cf8840a6536d15949b",
+      "page": 5,
+      "region": [
+        0.05,
+        0.36883,
+        0.96,
+        0.434
+      ],
+      "rect": [
+        29.76099853515625,
+        310.55486,
+        571.4111718749999,
+        365.428
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2016-ol-2-i-solution-0.png",
+      "sha256": "a135b2f388688c4faf15db8f7e9b22ba60738644bf3bf946ffe3b02b11a3a16a",
+      "full": "/tmp/markbank-applied-boundaries/2016-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2017-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2017/LC020GLP000EV.pdf",
+      "sourceSha256": "24a0ab1feda7fff1bde6ed609223abb2c7d787370c2fd35a99e6a8deadb5d706",
+      "page": 5,
+      "region": [
+        0.05,
+        0.33959,
+        0.96,
+        0.41
+      ],
+      "rect": [
+        29.76099853515625,
+        285.93478,
+        571.4111718749999,
+        345.21999999999997
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2017-ol-2-i-solution-0.png",
+      "sha256": "424442c5707e41d3c5cff397e7b66357edcff77f8cacb69d5b2a3e13a5b1c29b",
+      "full": "/tmp/markbank-applied-boundaries/2017-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2018-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2018/LC020GLP000EV.pdf",
+      "sourceSha256": "bae9af9e7616a0673fc616adc350586750a9f0d55bb6a7219be5b1583d94d8c5",
+      "page": 5,
+      "region": [
+        0.05,
+        0.299,
+        0.96,
+        0.38
+      ],
+      "rect": [
+        29.76099853515625,
+        251.75799999999998,
+        571.4111718749999,
+        319.96
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2018-ol-2-i-solution-0.png",
+      "sha256": "4ed7186c5193aeaf0bef218dd37a110fe22496068dfc486a7200126e60bd0146",
+      "full": "/tmp/markbank-applied-boundaries/2018-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2019-ol-2-i",
+      "source": "paper-trail-corpus/markingschemes/2019/LC020GLP000EV.pdf",
+      "sourceSha256": "98dc3da1f1214bfabddd3c08f263eb364c2b00b46e98a48e03b5bccb09a9902f",
+      "page": 5,
+      "region": [
+        0.05,
+        0.476,
+        0.96,
+        0.529
+      ],
+      "rect": [
+        29.76099853515625,
+        400.792,
+        571.4111718749999,
+        445.418
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2019-ol-2-i-solution-0.png",
+      "sha256": "f6f2dd641815858d76f94d0946c86cb7144d80b2c05fb6d717baa96a5541cafe",
+      "full": "/tmp/markbank-applied-boundaries/2019-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "label": "Published step 2",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2021-ol-2-a-i",
+      "source": "paper-trail-corpus/markingschemes/2021/LC020GLP000EV.pdf",
+      "sourceSha256": "615fcbdf8c8f80077827f49e3c7698d04fb88db909be4043401b4d065aa06d59",
+      "page": 5,
+      "region": [
+        0.05,
+        0.278,
+        0.96,
+        0.312
+      ],
+      "rect": [
+        29.76600036621094,
+        234.05375524902345,
+        571.50720703125,
+        262.6790346679687
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2021-ol-2-a-i-solution-0.png",
+      "sha256": "2274896c6086d415fe9a6a1c035be9f2cef7c84a55ba87f5f47fd43bf0e8b043",
+      "full": "/tmp/markbank-applied-boundaries/2021-ol-scheme-5.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "replaced by exact inspected own-solution region"
+    },
+    {
+      "cardId": "am-2022-ol-2",
+      "source": "paper-trail-corpus/markingschemes/2022/LC020GLP000EV.pdf",
+      "sourceSha256": "3960d7504e6139a0d95c98c1310a5a6319000d2c4f9e9d2a13810deec977642b",
+      "page": 7,
+      "region": [
+        0.05,
+        0.305,
+        0.96,
+        0.398
+      ],
+      "rect": [
+        29.76600036621094,
+        256.78559478759763,
+        571.50720703125,
+        335.0841531982422
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2022-ol-2-solution-0.png",
+      "sha256": "8860a2e99eea9f7d47a323fe6d08b1974cc2b63c6d5a94ecb87b8520770e7401",
+      "full": "/tmp/markbank-applied-boundaries/2022-ol-scheme-7.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            10
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2023-hl-1-a-i",
+      "source": "paper-trail-corpus/markingschemes/2023/LC020ALP000EV.pdf",
+      "sourceSha256": "1f8fd254afc9ca4517009dc68239e6d3bcbef2d3a3e77853f3a71cf9f1c6f56d",
+      "page": 6,
+      "region": [
+        0.05,
+        0.06,
+        0.96,
+        0.374
+      ],
+      "rect": [
+        29.76600036621094,
+        50.515198974609376,
+        571.50720703125,
+        314.87807360839844
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2023-hl-1-a-i-solution-0.png",
+      "sha256": "c51c9cacf26b38bc75bdbd437859ce1a1655a2c3876aefb9c61701df89ef9f9b",
+      "full": "/tmp/markbank-applied-boundaries/2023-hl-scheme-6.png",
+      "allocations": [
+        {
+          "label": "Published scale",
+          "credit": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2023-ol-1-a-i",
+      "source": "paper-trail-corpus/markingschemes/2023/LC020GLP000EV.pdf",
+      "sourceSha256": "e0cb0915e882dadc0aa8fb2ea2cbb3690e18ba0443b97c44c993707e30beb449",
+      "page": 6,
+      "region": [
+        0.05,
+        0.06,
+        0.96,
+        0.187
+      ],
+      "rect": [
+        29.76600036621094,
+        50.515198974609376,
+        571.50720703125,
+        157.43903680419922
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2023-ol-1-a-i-solution-0.png",
+      "sha256": "b8ab90776732f378f7252bfc3d1c33da65e4eec8d695c72e6f302a2d50601f37",
+      "full": "/tmp/markbank-applied-boundaries/2023-ol-scheme-6.png",
+      "allocations": [
+        {
+          "label": "Published scale",
+          "credit": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "guidance": "10: correct; 7: one systemic error; 4: two systemic errors or a valid attempt; 0: no credit."
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2024-ol-1-i",
+      "source": "paper-trail-corpus/markingschemes/2024/LC020GLP000EV.pdf",
+      "sourceSha256": "b649b56b4ade9968d6675392db74a18e09a19a927be3417c3150355364092cd9",
+      "page": 6,
+      "region": [
+        0.05,
+        0.06,
+        0.96,
+        0.16
+      ],
+      "rect": [
+        29.76600036621094,
+        50.515198974609376,
+        571.50720703125,
+        134.707197265625
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2024-ol-1-i-solution-0.png",
+      "sha256": "735a53971864e8c71cf8d9b67a87b0fe497b188c4ec5c640a24596bbf8381c1e",
+      "full": "/tmp/markbank-applied-boundaries/2024-ol-scheme-6.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    },
+    {
+      "cardId": "am-2025-hl-1-a-i",
+      "source": "paper-trail-corpus/markingschemes/2025/LC020ALP000EV.pdf",
+      "sourceSha256": "2466e2fe959b5d582611504d0937801d33c91c38fd50cc3ecaffb803e8efde3c",
+      "page": 6,
+      "region": [
+        0.05,
+        0.06,
+        0.96,
+        0.14
+      ],
+      "rect": [
+        29.76099853515625,
+        50.519999999999996,
+        571.4111718749999,
+        117.88000000000001
+      ],
+      "image": "/tmp/markbank-applied-boundaries/am-2025-hl-1-a-i-solution-0.png",
+      "sha256": "107862d5e7e331252e85c1ebaf5767c8017e807e5a4773f346a37d3116b55078",
+      "full": "/tmp/markbank-applied-boundaries/2025-hl-scheme-6.png",
+      "allocations": [
+        {
+          "label": "Published step 1",
+          "credit": [
+            0,
+            5
+          ]
+        }
+      ],
+      "fullPageAndOriginalCropVisuallyInspected": true,
+      "disposition": "own solution retained"
+    }
+  ],
+  "generatorPrerequisites": [
+    "Recovered-reader9a76a7d3e: five source-block spelling hashes and separate June/deferred order/matching",
+    "Recovered-reader3d0389025: published Atlas order retained"
+  ],
+  "validation": {
+    "canonicalBuild": "1581 reviewed tasks; 1525 step crops, 56 scale-only, zero residue",
+    "tests": "368 tests/eight files pass after existing dual-hash proof refresh",
+    "testTypes": "pass",
+    "eslint": "pass",
+    "originalSourceAndPixelReplay": "pass",
+    "preservation": "1581 IDs/order, 1565 full objects unchanged; exact 16 boundary changes only",
+    "followup": "Three additional 2015 Q2(ii/iii/iv) source/solution bindings pass canonical1581/zero-residue and357tests/sevenfiles. Reconciliation1581/1581,zeroopen/orphan/unparsed/flags."
+  }
+}

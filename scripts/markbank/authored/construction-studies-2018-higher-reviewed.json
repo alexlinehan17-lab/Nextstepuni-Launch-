@@ -572,7 +572,7 @@
             "kind": "criterion",
             "verbatim": "Excavating for underground electrical cables",
             "marks": 4,
-            "contextNote": "Such as: electric shock or electrocution from a live cable; burns, explosion or fire if a cable is pierced; loss of power to emergency services.",
+            "contextNote": "• risk of exposing live electrical cables\n• safety risk of damaging cables\n• safety risk of electric shock or electrocution\n• safety risk of coming into contact with live cables of any voltage - including low voltage\n• contact with cables of any voltage, even low voltage, can cause fatal injuries and heart damage\n• risk of explosion, fire or flames if a cable is pierced or crushed causing the outer cable sheath and the inner conductors of the cable to connect\n• risk of severe, potentially fatal burns to hands, face and body\n• safety risk of electrical fires due to oil-filled high-voltage cables igniting\n• safety risk of spread of fire to other nearby services such as gas pipes\n• damage to cables can cause loss of power supply - risking serious consequences for emergency services such as hospitals",
             "permittedMarks": [
               0,
               1,
@@ -586,7 +586,7 @@
             "kind": "criterion",
             "verbatim": "Working in a deep trench",
             "marks": 4,
-            "contextNote": "Such as: the sides collapsing and burying workers; neighbouring structures undermined; materials, plant or people falling in.",
+            "contextNote": "• sides of trench collapsing leading to risk of workers being crushed or buried or fatally injured due to instability of trench\n• risk of neighbouring structures being undermined leading to collapse of structures\n• risk of injury or death resulting from workers or others falling into unguarded trench\n• risks from materials falling into trench and injuring or killing workers\n• plant or machinery falling into unguarded deep trench\n• materials stored too near trench, leading to collapse of walls of trench and injury or death of workers",
             "permittedMarks": [
               0,
               1,
@@ -600,7 +600,7 @@
             "kind": "criterion",
             "verbatim": "Working at height when slating a roof",
             "marks": 4,
-            "contextNote": "Such as: falling from the roof, scaffold or ladder; slipping on the slates; materials or tools falling on people below.",
+            "contextNote": "• risk of workers falling from roof\n• risk of workers falling from scaffold/ladders\n• risk of workers slipping when working on the slated surface\n• risk of workers falling when working near the verge of the roof\n• risk to workers below due to falling materials or tools from above",
             "permittedMarks": [
               0,
               1,
@@ -861,7 +861,7 @@
             "kind": "criterion",
             "verbatim": "Strategy 1",
             "marks": 4,
-            "contextNote": "Such as: a buddy system pairing new and experienced workers; Safe Pass and manual handling courses for all.",
+            "contextNote": "• buddy system, a new employee be paired with a more experienced worker\n• safe pass course mandatory for all workers\n• manual handling course mandatory for all workers",
             "permittedMarks": [
               0,
               1,
@@ -992,7 +992,7 @@
             "kind": "criterion",
             "verbatim": "Excavating for underground electrical cables",
             "marks": 4,
-            "contextNote": "Such as: electric shock or electrocution from a live cable; burns, explosion or fire if a cable is pierced; loss of power to emergency services.",
+            "contextNote": "• risk of exposing live electrical cables\n• safety risk of damaging cables\n• safety risk of electric shock or electrocution\n• safety risk of coming into contact with live cables of any voltage - including low voltage\n• contact with cables of any voltage, even low voltage, can cause fatal injuries and heart damage\n• risk of explosion, fire or flames if a cable is pierced or crushed causing the outer cable sheath and the inner conductors of the cable to connect\n• risk of severe, potentially fatal burns to hands, face and body\n• safety risk of electrical fires due to oil-filled high-voltage cables igniting\n• safety risk of spread of fire to other nearby services such as gas pipes\n• damage to cables can cause loss of power supply - risking serious consequences for emergency services such as hospitals",
             "permittedMarks": [
               0,
               1,
@@ -1006,7 +1006,7 @@
             "kind": "criterion",
             "verbatim": "Working in a deep trench",
             "marks": 4,
-            "contextNote": "Such as: the sides collapsing and burying workers; neighbouring structures undermined; materials, plant or people falling in.",
+            "contextNote": "• sides of trench collapsing leading to risk of workers being crushed or buried or fatally injured due to instability of trench\n• risk of neighbouring structures being undermined leading to collapse of structures\n• risk of injury or death resulting from workers or others falling into unguarded trench\n• risks from materials falling into trench and injuring or killing workers\n• plant or machinery falling into unguarded deep trench\n• materials stored too near trench, leading to collapse of walls of trench and injury or death of workers",
             "permittedMarks": [
               0,
               1,
@@ -1020,7 +1020,7 @@
             "kind": "criterion",
             "verbatim": "Working at height when slating a roof",
             "marks": 4,
-            "contextNote": "Such as: falling from the roof, scaffold or ladder; slipping on the slates; materials or tools falling on people below.",
+            "contextNote": "• risk of workers falling from roof\n• risk of workers falling from scaffold/ladders\n• risk of workers slipping when working on the slated surface\n• risk of workers falling when working near the verge of the roof\n• risk to workers below due to falling materials or tools from above",
             "permittedMarks": [
               0,
               1,
@@ -1100,7 +1100,7 @@
             "kind": "criterion",
             "verbatim": "Strategy 1",
             "marks": 4,
-            "contextNote": "Such as: a buddy system pairing new and experienced workers; Safe Pass and manual handling courses for all.",
+            "contextNote": "• buddy system, a new employee be paired with a more experienced worker\n• safe pass course mandatory for all workers\n• manual handling course mandatory for all workers",
             "permittedMarks": [
               0,
               1,
@@ -1266,7 +1266,7 @@
             "kind": "criterion",
             "verbatim": "Consideration 1",
             "marks": 6,
-            "contextNote": "Such as: biophilic design — a connection with nature, seeing plants, hearing birds; daylight central to the design.",
+            "contextNote": "• putting the health and well-being of the occupants at the centre of the design process - biophilic design\n• people have phototropic tendencies, move to the light, sit in light-filled spaces, enjoy sitting and working in a naturally lighted space – enhances health and well-being, so consideration of daylight central to design\n• purposeful design – to connect with nature - being able to see plants, hear birds, observe change of seasons etc. reduces stress, improves mental health - a positive impact on health and well-being\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -1401,7 +1401,7 @@
             "kind": "criterion",
             "verbatim": "Note for extension",
             "marks": 6,
-            "contextNote": "Such as: glazed openings to the garden with sliding or bi-fold doors; glazing to floor level; open plan for daylight; roof lights; overhangs or brise-soleil against summer glare.",
+            "contextNote": "• access to the garden through opening / sliding doors, bi-fold doors, floor to ceiling glazing and provide external decking\n• glazing to the floor so that the nature can be seen from seated level\n• open-plan layouts so the daylight and sunlight can penetrate into the house\n• overhangs/brise soleil to the south to reduce glare and overheating during summer\n• varying intensities of light and shadow change over time to create conditions that occur in nature and increase well-being of occupants, roof lights to increase natural light and provide natural ventilation",
             "permittedMarks": [
               0,
               1,
@@ -1433,7 +1433,7 @@
             "kind": "criterion",
             "verbatim": "Note for modification",
             "marks": 6,
-            "contextNote": "Such as: openings through to the existing rooms; bright colours and mirrors to spread light; glass panels in doors.",
+            "contextNote": "• glass panels to the side of or in the door itself to brighten hallways or main living areas\n• bright colours to internal walls and window frames to increase natural light and thus well-being\n• strategically placed mirrors can reflect light further into the house",
             "permittedMarks": [
               0,
               1,
@@ -1687,7 +1687,7 @@
             "kind": "criterion",
             "verbatim": "Consideration 1",
             "marks": 6,
-            "contextNote": "Such as: biophilic design — a connection with nature, seeing plants, hearing birds; daylight central to the design.",
+            "contextNote": "• putting the health and well-being of the occupants at the centre of the design process - biophilic design\n• people have phototropic tendencies, move to the light, sit in light-filled spaces, enjoy sitting and working in a naturally lighted space – enhances health and well-being, so consideration of daylight central to design\n• purposeful design – to connect with nature - being able to see plants, hear birds, observe change of seasons etc. reduces stress, improves mental health - a positive impact on health and well-being\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -1735,7 +1735,7 @@
             "kind": "criterion",
             "verbatim": "Note for extension",
             "marks": 6,
-            "contextNote": "Such as: glazed openings to the garden with sliding or bi-fold doors; glazing to floor level; open plan for daylight; roof lights; overhangs or brise-soleil against summer glare.",
+            "contextNote": "• access to the garden through opening / sliding doors, bi-fold doors, floor to ceiling glazing and provide external decking\n• glazing to the floor so that the nature can be seen from seated level\n• open-plan layouts so the daylight and sunlight can penetrate into the house\n• overhangs/brise soleil to the south to reduce glare and overheating during summer\n• varying intensities of light and shadow change over time to create conditions that occur in nature and increase well-being of occupants, roof lights to increase natural light and provide natural ventilation",
             "permittedMarks": [
               0,
               1,
@@ -1767,7 +1767,7 @@
             "kind": "criterion",
             "verbatim": "Note for modification",
             "marks": 6,
-            "contextNote": "Such as: openings through to the existing rooms; bright colours and mirrors to spread light; glass panels in doors.",
+            "contextNote": "• glass panels to the side of or in the door itself to brighten hallways or main living areas\n• bright colours to internal walls and window frames to increase natural light and thus well-being\n• strategically placed mirrors can reflect light further into the house",
             "permittedMarks": [
               0,
               1,
@@ -3454,7 +3454,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1 of self-build",
             "marks": 3,
-            "contextNote": "Such as: reduced costs with help from family, friends and neighbours; a smaller mortgage.",
+            "contextNote": "• reduced costs – help from family, friends and neighbours\n• avoids need to acquire a large mortgage",
             "permittedMarks": [
               0,
               1,
@@ -3480,7 +3480,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 of self-build",
             "marks": 3,
-            "contextNote": "Such as: a skills deficit through inexperience; demanding building contract management.",
+            "contextNote": "• possible skills deficit through inexperience\n• building control management required, compliance may be challenging\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -3961,7 +3961,7 @@
             "kind": "criterion",
             "verbatim": "Advantage 1 of self-build",
             "marks": 3,
-            "contextNote": "Such as: reduced costs with help from family, friends and neighbours; a smaller mortgage.",
+            "contextNote": "• reduced costs – help from family, friends and neighbours\n• avoids need to acquire a large mortgage",
             "permittedMarks": [
               0,
               1,
@@ -3987,7 +3987,7 @@
             "kind": "criterion",
             "verbatim": "Disadvantage 1 of self-build",
             "marks": 3,
-            "contextNote": "Such as: a skills deficit through inexperience; demanding building contract management.",
+            "contextNote": "• possible skills deficit through inexperience\n• building control management required, compliance may be challenging\nAny other relevant points",
             "permittedMarks": [
               0,
               1,
@@ -5767,7 +5767,7 @@
             "kind": "criterion",
             "verbatim": "Structural stability - pitched roof Notes & sketches",
             "marks": 6,
-            "contextNote": "Such as: purlins strutted from mounted wallplates; collar ties at 2400 mm forming a triangle; doubled rafters at roof lights; struts, runners and joists of sufficient size for the span.",
+            "contextNote": "• floor joists of sufficient size for the full span\n• purlins need to be strutted from a suitably mounted wall plates\n• ceiling joists/collar ties to be fitted at a height of 2400 mm above the finished floor level – triangulation of roof structure\n• doubling of rafters to provide sufficient support for roof lights\n• vertical struts 200 × 40 mm\n• runner at foot of strut - 150 × 70 mm\n• struts 150 × 50 mm perpendicular to slope of roof",
             "permittedMarks": [
               0,
               1,
@@ -5783,7 +5783,7 @@
             "kind": "criterion",
             "verbatim": "Stud side wall and insulation Notes & sketches",
             "marks": 6,
-            "contextNote": "Such as: vertical studs 200 × 40 mm; insulation between and under the rafters with a vapour barrier; a service cavity at the ceiling.",
+            "contextNote": "• vertical struts 200 × 40 mm\n• service cavity at ceiling\n• insulation 200 mm min at slope of roof\n• 2 × 12.5 mm gypsum plasterboard to ceiling with vapour barrier on warm side of insulation",
             "permittedMarks": [
               0,
               1,
@@ -5902,7 +5902,7 @@
             "kind": "criterion",
             "verbatim": "Air leakage design detail",
             "marks": 6,
-            "contextNote": "Such as: the continuous airtight membrane overlapped at the junction and sealed with proprietary adhesive tape, kept clear of the angle between stud wall and sloping ceiling.",
+            "contextNote": "• the continuous airtight membrane is overlapped and then sealed by taping at the joint with proprietary adhesive tape\n• the joining is kept clear of the angle formed by the studded wall and the sloping ceiling to make an airtight seal achievable.",
             "permittedMarks": [
               0,
               1,
@@ -6101,7 +6101,7 @@
             "kind": "criterion",
             "verbatim": "Structural stability - pitched roof Notes & sketches",
             "marks": 6,
-            "contextNote": "Such as: purlins strutted from mounted wallplates; collar ties at 2400 mm forming a triangle; doubled rafters at roof lights; struts, runners and joists of sufficient size for the span.",
+            "contextNote": "• floor joists of sufficient size for the full span\n• purlins need to be strutted from a suitably mounted wall plates\n• ceiling joists/collar ties to be fitted at a height of 2400 mm above the finished floor level – triangulation of roof structure\n• doubling of rafters to provide sufficient support for roof lights\n• vertical struts 200 × 40 mm\n• runner at foot of strut - 150 × 70 mm\n• struts 150 × 50 mm perpendicular to slope of roof",
             "permittedMarks": [
               0,
               1,
@@ -6117,7 +6117,7 @@
             "kind": "criterion",
             "verbatim": "Stud side wall and insulation Notes & sketches",
             "marks": 6,
-            "contextNote": "Such as: vertical studs 200 × 40 mm; insulation between and under the rafters with a vapour barrier; a service cavity at the ceiling.",
+            "contextNote": "• vertical struts 200 × 40 mm\n• service cavity at ceiling\n• insulation 200 mm min at slope of roof\n• 2 × 12.5 mm gypsum plasterboard to ceiling with vapour barrier on warm side of insulation",
             "permittedMarks": [
               0,
               1,
@@ -6149,7 +6149,7 @@
             "kind": "criterion",
             "verbatim": "Air leakage design detail",
             "marks": 6,
-            "contextNote": "Such as: the continuous airtight membrane overlapped at the junction and sealed with proprietary adhesive tape, kept clear of the angle between stud wall and sloping ceiling.",
+            "contextNote": "• the continuous airtight membrane is overlapped and then sealed by taping at the joint with proprietary adhesive tape\n• the joining is kept clear of the angle formed by the studded wall and the sloping ceiling to make an airtight seal achievable.",
             "permittedMarks": [
               0,
               1,
@@ -9101,12 +9101,15 @@
     {
       "cardId": "cons-2018-hl-q2-a",
       "priorSha256": "f8f3279bde73b01ba1e54df84a063cf2ed651ea120401f70bb02901c935ec1c1",
-      "correctedSha256": "7f7b2b416d5086829eab1860a8435d7c2b0077ff97b8bc21927c3dfd2280e3d5",
+      "correctedSha256": "c9803e5d6a4c1cc61a71cd18b4eb310c2fa83736950beb6949be23d67e020f43",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-8",
       "correctedTopicId": "cons-1-8",
-      "reason": "Question wording lifted from the paper. Split into one row per printed task (4 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into one row per printed task (4 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "7f7b2b416d5086829eab1860a8435d7c2b0077ff97b8bc21927c3dfd2280e3d5"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q2-b",
@@ -9121,32 +9124,41 @@
     {
       "cardId": "cons-2018-hl-q2-c",
       "priorSha256": "2c5ff7437321d34d3f5e78b2b18560427a4f736591d44fac0024448e363087f3",
-      "correctedSha256": "8e2a8c1f91c33c3077da2a7f4236d3e8dfb29d91caface8ca1fb27060fd83d4e",
+      "correctedSha256": "8b4de1135837fa40452c58a5cedb8b66126b0e15882838ce57ccbd9cecbb5da6",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-8",
       "correctedTopicId": "cons-1-8",
-      "reason": "Question wording lifted from the paper. Split into the three printed strategies (4 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the three printed strategies (4 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "8e2a8c1f91c33c3077da2a7f4236d3e8dfb29d91caface8ca1fb27060fd83d4e"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q3-a",
       "priorSha256": "efb7de11f303a52c94f6ea1ec92cf54f438c083cf47bb0db01b08b80d453d775",
-      "correctedSha256": "17fd8a0cbb12d391fba57ac28c86c5975109095a0a0b119fb1159493d342ef8f",
+      "correctedSha256": "116ed961a2603921652c89062dc64e6ee635b8d64dc6cd3e707022c4c80d6591",
       "priorTotalMarks": 18,
       "correctedTotalMarks": 18,
       "priorTopicId": "cons-6-5",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the three printed considerations (6 each); tariff unchanged (18)."
+      "reason": "Question wording lifted from the paper. Split into the three printed considerations (6 each); tariff unchanged (18). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "17fd8a0cbb12d391fba57ac28c86c5975109095a0a0b119fb1159493d342ef8f"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q3-b",
       "priorSha256": "5c72d20671510bbb0e45178a962f0569218b8a68b3d014a1b27fa7e23e714966",
-      "correctedSha256": "860eef09b4f40369f54ef9e867a21e9594a8c5b071ce9dc422b61e94f3a74d47",
+      "correctedSha256": "5e4cfe2dd5e113bd6c80e41a45f6d2bce93041ba6d74bd8ce025b8a5d892b022",
       "priorTotalMarks": 24,
       "correctedTotalMarks": 24,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the printed extension and modification notes and sketches (6 each); tariff unchanged (24)."
+      "reason": "Question wording lifted from the paper. Split into the printed extension and modification notes and sketches (6 each); tariff unchanged (24). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "860eef09b4f40369f54ef9e867a21e9594a8c5b071ce9dc422b61e94f3a74d47"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q3-c",
@@ -9224,12 +9236,15 @@
     {
       "cardId": "cons-2018-hl-q6-a",
       "priorSha256": "702ad1b99f07dde1da453b722eb080290f23d43d2c566a72a9029c1f1465ffc6",
-      "correctedSha256": "aca34658287e791a3c118c139e61af6991c7841acacd756a6e4fa4d81f57dc43",
+      "correctedSha256": "06b675ffd84f9829615ef10ad85a3cb42eaec0705e45f9b10cc11ff8ec0412b0",
       "priorTotalMarks": 12,
       "correctedTotalMarks": 12,
       "priorTopicId": "cons-1-1",
       "correctedTopicId": "cons-1-2",
-      "reason": "Question wording lifted from the paper. Split into the two printed advantages and two disadvantages (3 each); tariff unchanged (12)."
+      "reason": "Question wording lifted from the paper. Split into the two printed advantages and two disadvantages (3 each); tariff unchanged (12). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "aca34658287e791a3c118c139e61af6991c7841acacd756a6e4fa4d81f57dc43"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q6-b",
@@ -9329,22 +9344,28 @@
     {
       "cardId": "cons-2018-hl-q9-b",
       "priorSha256": "566e3255876e03c2539874d6080c7e698f9622a376450b14bd2e13adfabca4e7",
-      "correctedSha256": "2a6978db785edbc67115173c9a0b8732637f54c62ea6e3e5c4ec122752f7f86d",
+      "correctedSha256": "0deb5664b2269d873787729c7b286bfc271317bbc81ca239a56b211fcfd5aec1",
       "priorTotalMarks": 24,
       "correctedTotalMarks": 18,
       "priorTopicId": "cons-3-9",
       "correctedTopicId": "cons-3-8",
-      "reason": "Question wording lifted from the paper. Rebuilt to the printed rows — structural stability 6, stud side wall and insulation 6, labelled components and dimensions 3 × 2: 24 → 18 (the printed table totals 18; 24 overran the question’s 60)."
+      "reason": "Question wording lifted from the paper. Rebuilt to the printed rows — structural stability 6, stud side wall and insulation 6, labelled components and dimensions 3 × 2: 24 → 18 (the printed table totals 18; 24 overran the question’s 60). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "2a6978db785edbc67115173c9a0b8732637f54c62ea6e3e5c4ec122752f7f86d"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q9-c",
       "priorSha256": "210f03d12f0b3c5c831a88dc6bb6cf46f9ebbb58063712b9016da6898ef4f0e4",
-      "correctedSha256": "0c099562b576081007b2349fa1b9e1716b4d94c807b50124d9c19cac42bd80e6",
+      "correctedSha256": "a11c0be6684dc259bb83e6267eb879c9b14c4fe4217011cadfa233fe47cbf246",
       "priorTotalMarks": 6,
       "correctedTotalMarks": 6,
       "priorTopicId": "cons-6-2",
       "correctedTopicId": "cons-6-5",
-      "reason": "Question wording lifted from the paper. Reshaped to the printed air-leakage detail row; tariff unchanged (6)."
+      "reason": "Question wording lifted from the paper. Reshaped to the printed air-leakage detail row; tariff unchanged (6). 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "0c099562b576081007b2349fa1b9e1716b4d94c807b50124d9c19cac42bd80e6"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q10-a",
@@ -9667,8 +9688,11 @@
     {
       "cardId": "cons-2018-hl-q6-complete",
       "priorSha256": "ce2a63d55b9daad0c2e6d733c475399c3679660e80b9352c85437203a6b9d227",
-      "correctedSha256": "91000dbb6a66f3a884ee4e7b04ed6d3e4ab2609d88ea7e4acb2fbf042c2aee2a",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "53d3ec983aa9d2ca4e3addf792742a1088b9dc6d17286f9378e3ed703c2e8b93",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "91000dbb6a66f3a884ee4e7b04ed6d3e4ab2609d88ea7e4acb2fbf042c2aee2a"
+      ]
     },
     {
       "cardId": "cons-2018-hl-q8-complete",
@@ -9679,8 +9703,23 @@
     {
       "cardId": "cons-2018-hl-q9-complete",
       "priorSha256": "4e589f5875f38c00c2ac660802b402431ec5a9b5dc17feda33e3c550219eea62",
-      "correctedSha256": "3b2a6829ce36ddeb5bf219c6fcae0938040cb7aeee4a82e855ba5b2f32e27477",
-      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged."
+      "correctedSha256": "7bcf641e32c17bd400d49e76e2b414aaa293d7d3d9d01c21ebc5a66f2f9c42a4",
+      "reason": "Components the row prices by name (\"2 for point, 4 for discussion\") are parts of the row, each placed on its own marks; the row itself, its marks and its steps are unchanged. 29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged.",
+      "supersededSha256": [
+        "3b2a6829ce36ddeb5bf219c6fcae0938040cb7aeee4a82e855ba5b2f32e27477"
+      ]
+    },
+    {
+      "cardId": "cons-2018-hl-q2-complete",
+      "priorSha256": "19a4733acc7a6b70bcbba17ab09d406c97a1fa8fde1f13853cc9543b5a68054f",
+      "correctedSha256": "f156c98d91d6c585f01723fe1e38150224f7134879db4ca4d9308882b4f8b50f",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
+    },
+    {
+      "cardId": "cons-2018-hl-q3-complete",
+      "priorSha256": "85c18bb4e30c0622b1429d7b9d964e4f9668d65396f5ae309fc8880126a76583",
+      "correctedSha256": "d85c4d110d3b486cc5b9dd20fe24ef8cc433edac6c180af19534b9ffaae96c66",
+      "reason": "29 Nov 2026: answer rows that began \"Such as\" carried the app's summary of the scheme; each now carries the scheme's own printed lines for that part, one point a line (lift_construction_rows_20261129.py; reviews/construction-rows-20261129.json). Ids, marks, steps and parts unchanged."
     }
   ]
 }

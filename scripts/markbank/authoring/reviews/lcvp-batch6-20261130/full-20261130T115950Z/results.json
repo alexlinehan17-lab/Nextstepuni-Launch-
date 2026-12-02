@@ -1,0 +1,59 @@
+{
+  "at": "2026-11-30T12:05:49.224772+00:00",
+  "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+  "results": [
+    {
+      "check": "subject-tests",
+      "exitCode": 1
+    },
+    {
+      "check": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "check": "typecheck-test",
+      "exitCode": 0
+    },
+    {
+      "check": "build",
+      "exitCode": 0
+    }
+  ],
+  "distRemoved": true,
+  "tests": [
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/lcvp2015ConfidenceIntegration.test.tsx",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/lcvp2016ConfidenceIntegration.test.tsx",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/linkModulesExamTopics.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2014.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2015.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2016.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2017.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2018.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2019.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2020.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2021.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2022.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2023.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2024.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2025.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvp2026.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvpBatch6Reviewed.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvpDeferredSources.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvpIdentity.test.ts",
+    "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/test/markBankLcvpSourceLinks.test.tsx",
+    "test/markBankVideoMaterial.test.tsx",
+    "test/markBankHostedAudio.test.tsx",
+    "test/atlasModelChecks.test.ts",
+    "test/atlasModelLink.test.ts",
+    "test/studyclixQuestionParity.test.ts",
+    "test/markBankCardPreservation.test.ts",
+    "test/markBankDeck.test.ts",
+    "test/markBankCoverage.test.ts",
+    "test/curriculumRegistry.test.ts",
+    "test/paperTrailAnswers.test.ts",
+    "test/paperTrailTopics.test.ts",
+    "test/paperTrailSyllabus.test.ts",
+    "test/subjectShowcase.test.ts",
+    "test/askThePapers.test.tsx"
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "at": "2026-11-30T10:36:47.240170+00:00",
+  "source": "components/PaperTrail/atlasModel.ts",
+  "sourceSha256": "86979412435fbcc25b439e5a0544e7d2458f56b26b51b808228a826209db3ff9",
+  "urlConstruction": "const p = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: ask.atlasSubjectId, topic: heading.id, year: String(ask.year), level: ask.level, q: ask.n });",
+  "scope": "Source-level check of the current URL fields and generated model; no browser execution or successful navigation claim.",
+  "collisionCount": 23,
+  "collisions": [
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "1",
+        "topic": "link-modules-common-audio-visual"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a1",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-a1",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "5",
+        "topic": "link-modules-common-audio-visual"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a5",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-a5",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "6",
+        "topic": "link-modules-common-1-work-placement"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-a6",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-a6",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "9",
+        "topic": "link-modules-common-2-local-voluntarycommunity-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b1",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-b1",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "10",
+        "topic": "link-modules-common-2-local-voluntarycommunity-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2i",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2ii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-b2ii-2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-b2i",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "11",
+        "topic": "link-modules-common-2-local-voluntarycommunity-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-b3ii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-b3ii",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-b3iii",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "12",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1a",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1a-2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1b",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1di",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1dii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1dii-2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c1b",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c1c",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c1d",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "12",
+        "topic": "link-modules-common-2-enterprise-skills"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c1c",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c1a",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "14",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c3d",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c3a",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c3b",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c3c",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c3d",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2023,
+        "level": "common",
+        "q": "17",
+        "topic": "link-modules-common-2-enterprise-skills"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6a",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6b",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6b-2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-deferred-c6d",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2023-cl-c6b",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "1",
+        "topic": "link-modules-common-2-enterprise-skills"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a1",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a1",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "2",
+        "topic": "link-modules-common-audio-visual"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a2",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "3",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a3",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a3",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "4",
+        "topic": "link-modules-common-audio-visual"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a4",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a4",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "5",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a5",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a5",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "6",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a6",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a6",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "7",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a7",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a7",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "8",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-a8",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-a8",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "9",
+        "topic": "link-modules-common-2-enterprise-skills"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b1",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-b1",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "10",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2i",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2ii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b2iii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-b2i",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "11",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3i",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3i-2",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-b3ii",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-b3ii",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "14",
+        "topic": "link-modules-common-2-enterprise-skills"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3b",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c3c",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-c3a",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-c3b",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-c3c",
+          "fileid": "LC462CLP000EV.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-c3d",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    },
+    {
+      "URLFields": {
+        "subject": "link-modules",
+        "year": 2022,
+        "level": "common",
+        "q": "16",
+        "topic": "link-modules-common-2-local-business-enterprises"
+      },
+      "booklets": [
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5a",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5b",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-deferred-c5c",
+          "fileid": "LC462CLP000EV-deferred.pdf"
+        },
+        {
+          "cardId": "lcvp-2022-cl-c5b",
+          "fileid": "LC462CLP000EV.pdf"
+        }
+      ]
+    }
+  ],
+  "sharedCodeChanged": false
+}

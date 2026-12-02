@@ -1,0 +1,1942 @@
+[
+  {
+    "year": 2010,
+    "beforeParts": 42,
+    "afterParts": 40,
+    "beforeLeaves": 41,
+    "afterLeaves": 40,
+    "removed": [
+      [
+        "C",
+        6,
+        "d",
+        "i"
+      ],
+      [
+        "C",
+        6,
+        "d",
+        "ii"
+      ]
+    ],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "Explain three personal characteristics of a successful entrepreneur in your locality.",
+        "after": "Explain three personal characteristics of a successful entrepreneur in your locality. 1 2"
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "How does the role of the entrepreneur differ from that of the manager in a business?",
+        "after": "How does the role of the entrepreneur differ from that of the manager in a business? 1 2"
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "What makes a person a good team member?",
+        "after": "What makes a person a good team member? 1 2"
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Describe three ways a team can evaluate its group performance.",
+        "after": "Describe three ways a team can evaluate its group performance. 1 2"
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Why do you think Gourmet Café want a customer-focused person for this job?",
+        "after": "Why do you think Gourmet Café want a customer-focused person for this job? 1 2"
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "How can an organisation benefit from effective leadership?",
+        "after": "How can an organisation benefit from effective leadership? 1 2"
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          "ii"
+        ],
+        "before": "Outline three ways of improving your communication skills.",
+        "after": "Outline three ways of improving your communication skills? 1 2"
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "Explain the importance of financial planning for this activity.",
+        "after": "Explain the importance of financial planning for this activity. 1 2"
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "Outline two advantages of doing work placement/shadowing. State the product/service provided by this business/enterprise. Identify one teamwork activity in which you have been involved. Indicate clearly your role in this activity. Explain the three underlined words. Name the activity. Was the activity successful? Explain. Draw up the agenda for the first class meeting in relation to this activity. Outline two advantages of doing work placement/shadowing.",
+        "after": "Outline two advantages of doing work placement/shadowing."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Explain two obligations an employer has regarding health and safety at work Carry out a SWOT analysis for that business/enterprise. Outline three benefits of teamwork in this activity. Why do you think Gourmet Café want a customer-focused person for this job? 1 2 What makes for a successful/effective leader in any organisation? Outline three benefits to students of participation in this activity. Explain two obligations an employer has regarding health and safety at work.",
+        "after": "Explain two obligations an employer has regarding health and safety at work."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Outline how you planned for and organised your work placement/shadowing. Write a brief evaluation of your work placement/shadowing experience. Explain three personal characteristics of a successful entrepreneur in your locality. 1 2 What makes a person a good team member? 1 2 What advice would you give when completing an application form? How can an organisation benefit from effective leadership? 1 2 Explain the importance of financial planning for this activity. 1 2 Outline how you planned for and organised your work placement/shadowing. Write a brief evaluation of your work placement/shadowing experience. 1 2",
+        "after": "Outline how you planned for and organised your work placement/shadowing. Write a brief evaluation of your work placement/shadowing experience. 1 2"
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          "i"
+        ],
+        "before": "Explain what is meant by the term “good communicator”.",
+        "after": null
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          "ii"
+        ],
+        "before": "Outline three ways of improving your communication skills? 1 2",
+        "after": null
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Describe four difficulties that a student may experience during his/her work shadowing or work experience. How does the role of the entrepreneur differ from that of the manager in a business? 1 2 Describe three ways a team can evaluate its group performance. 1 2 Outline four pieces of information which should be included in a contract of employment. A disagreement has arisen within the class about responsibilities. Describe three steps that could be taken to resolve this disagreement. Describe four difficulties that a student may experience during his/her work shadowing or work experience. 1 2",
+        "after": "Describe four difficulties that a student may experience during his/her work shadowing or work experience. 1 2"
+      }
+    ]
+  },
+  {
+    "year": 2011,
+    "beforeParts": 40,
+    "afterParts": 40,
+    "beforeLeaves": 39,
+    "afterLeaves": 39,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          null
+        ],
+        "before": "Name the career you investigated as part of your LCVP Link Modules. Name the career you investigated as part of your LCVP Link Modules.",
+        "after": "Name the career you investigated as part of your LCVP Link Modules."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          null
+        ],
+        "before": "State and explain three qualities/skills relevant to this career. State and explain three qualities/skills relevant to this career.",
+        "after": "State and explain three qualities/skills relevant to this career."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "As part of your investigation you were involved in an ‘out of school’ activity. What were the benefits of participating in this activity? As part of your investigation you were involved in an ‘out of school’ activity. What were the benefits of participating in this activity?",
+        "after": "As part of your investigation you were involved in an ‘out of school’ activity. What were the benefits of participating in this activity?"
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area? What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?",
+        "after": "What advice would you give to a recently qualified person who is finding it difficult to get a job in their chosen career area?"
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          null
+        ],
+        "before": "Name the business enterprise your class visited. Name the business enterprise your class visited.",
+        "after": "Name the business enterprise your class visited."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "State two goals you had for the visit-out to this business. State two goals you had for the visit-out to this business.",
+        "after": "State two goals you had for the visit-out to this business."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Outline the main factors which contributed to the success or failure of the visit-out. Outline the main factors which contributed to the success or failure of the activity.",
+        "after": "Outline the main factors which contributed to the success or failure of the activity."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          "i"
+        ],
+        "before": "Explain what is meant by evaluation. Explain what is meant by evaluation.",
+        "after": "Explain what is meant by evaluation."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          "ii"
+        ],
+        "before": "How would your class evaluate the visit-out? Give reasons why they would do so. How would your class evaluate the visit-out? Give reasons why they would do so.",
+        "after": "How would your class evaluate the visit-out? Give reasons why they would do so."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Evaluation is an important element in assessing an LCVP activity. Evaluation is an important element in assessing an LCVP activity.",
+        "after": "Evaluation is an important element in assessing an LCVP activity."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "Give one reason why you think your school is located where it is. Give one reason why you think your school is located where it is.",
+        "after": "Give one reason why you think your school is located where it is."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Name two types of enterprises/organisations in the area. Explain one advantage of each to the area. Name two types of enterprises/organisations in the area. Explain one advantage of each to the area.",
+        "after": "Name two types of enterprises/organisations in the area. Explain one advantage of each to the area."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "Identify two challenges faced by enterprises/organisations in the area. Explain two ways each challenge can be overcome. Identify two challenges faced by enterprises/organisations in the area. Explain two ways each challenge can be overcome.",
+        "after": "Identify two challenges faced by enterprises/organisations in the area. Explain two ways each challenge can be overcome."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          null
+        ],
+        "before": "What advice would you give to an entrepreneur who is researching the possibility of setting up a business in the area? (Four points required). What advice would you give to an entrepreneur who is researching the possibility of setting up a business in the area? (Four points required)",
+        "after": "What advice would you give to an entrepreneur who is researching the possibility of setting up a business in the area? (Four points required)"
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          null
+        ],
+        "before": "Name two types of work other than employment. Name two types of work other than employment.",
+        "after": "Name two types of work other than employment."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "Describe three non-financial benefits of employment. Describe three non-financial benefits of employment.",
+        "after": "Describe three non-financial benefits of employment."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "What is a Trade Union? Explain three reasons why employees join Trade Unions. What is a Trade Union? Explain three reasons why employees join Trade Unions.",
+        "after": "What is a Trade Union? Explain three reasons why employees join Trade Unions."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Discuss three benefits for workers who engage in further education and training throughout their working life. Discuss three benefits for workers who engage in further education and training throughout their working life.",
+        "after": "Discuss three benefits for workers who engage in further education and training throughout their working life."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "Outline two methods of generating ideas for enterprise activities. Outline two methods of generating ideas for enterprise activities.",
+        "after": "Outline two methods of generating ideas for enterprise activities."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          null
+        ],
+        "before": "Explain why it is important to carry out market research before undertaking this activity. Explain why it is important to carry out market research before undertaking this activity.",
+        "after": "Explain why it is important to carry out market research before undertaking this activity."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "Draft a questionnaire to carry out market research for this activity. It should contain at least five questions. Draft a questionnaire to carry out market research for this activity. It should contain at least five questions.",
+        "after": "Draft a questionnaire to carry out market research for this activity. It should contain at least five questions."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          null
+        ],
+        "before": "Set out the marketing section of the Business Plan which would have been drawn up. Include all elements of the marketing mix which would have been considered. Set out the marketing section of the Business Plan which would have been drawn up. Include all elements of the marketing mix which would have been considered.",
+        "after": "Set out the marketing section of the Business Plan which would have been drawn up. Include all elements of the marketing mix which would have been considered."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "Write an email you might send when seeking a suitable work placement. Write an email you might send when seeking a suitable work placement.",
+        "after": "Write an email you might send when seeking a suitable work placement."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Outline three responsibilities you have as an employee to your work placement employer. Outline three responsibilities you have as an employee to your work placement employer.",
+        "after": "Outline three responsibilities you have as an employee to your work placement employer."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Describe three ways your LCVP work placement has influenced your career choice. Describe three ways your LCVP work placement has influenced your career choice.",
+        "after": "Describe three ways your LCVP work placement has influenced your career choice."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Employers value certain characteristics in their employees. Name three of these characteristics. Explain why each is important to an employer. Employers value certain characteristics in their employees. Name three of these characteristics. Explain why each is important to an employer.",
+        "after": "Employers value certain characteristics in their employees. Name three of these characteristics. Explain why each is important to an employer."
+      }
+    ]
+  },
+  {
+    "year": 2012,
+    "beforeParts": 43,
+    "afterParts": 43,
+    "beforeLeaves": 42,
+    "afterLeaves": 42,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          null
+        ],
+        "before": "Name four other ways jobs can be advertised. Name four other ways jobs can be advertised.",
+        "after": "Name four other ways jobs can be advertised."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          "i"
+        ],
+        "before": "Explain why Newsradio Ltd is seeking an employee with good interpersonal skills. Explain why Newsradio Ltd is seeking an employee with good interpersonal skills.",
+        "after": "Explain why Newsradio Ltd is seeking an employee with good interpersonal skills."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          "ii"
+        ],
+        "before": "Explain why applicants are asked to submit references or name referees on their CV. Explain why applicants are asked to submit references or name referees on their CV.",
+        "after": "Explain why applicants are asked to submit references or name referees on their CV."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "Write the letter of application for the position advertised. Write the letter of application for the position advertised.",
+        "after": "Write the letter of application for the position advertised."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "Describe how to leave a lasting impression at an interview in order to improve your chances of success. Describe how to leave a lasting impression at an interview in order to improve your chances of success.",
+        "after": "Describe how to leave a lasting impression at an interview in order to improve your chances of success."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          null
+        ],
+        "before": "Outline the reasons why people volunteer for community/charity organisations. Outline the reasons why people volunteer for community/charity organisations.",
+        "after": "Outline the reasons why people volunteer for community/charity organisations."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "State and explain the responsibilities a volunteer has towards community/charity organisations. State and explain the responsibilities a volunteer has towards community/charity organisations.",
+        "after": "State and explain the responsibilities a volunteer has towards community/charity organisations."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Describe the issues a community/charity organisation must consider before recruiting volunteers. Describe the issues a community/charity organisation must consider before recruiting volunteers.",
+        "after": "Describe the issues a community/charity organisation must consider before recruiting volunteers."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Describe how a community/charity organisation can evaluate the success of its use of volunteers. Describe how a community/charity organisation can evaluate the success of its use of volunteers.",
+        "after": "Describe how a community/charity organisation can evaluate the success of its use of volunteers."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "Name one LCVP team activity in which you were involved. Name one LCVP team activity in which you were involved.",
+        "after": "Name one LCVP team activity in which you were involved."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Outline three benefits of teamwork in this LCVP activity. Outline three benefits of teamwork in this LCVP activity.",
+        "after": "Outline three benefits of teamwork in this LCVP activity."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "Describe the characteristics of a successful team. Describe the characteristics of a successful team.",
+        "after": "Describe the characteristics of a successful team."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          "i"
+        ],
+        "before": "State and explain the difficulties/challenges associated with teamwork. State and explain the difficulties/challenges associated with teamwork.",
+        "after": "State and explain the difficulties/challenges associated with teamwork."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          "ii"
+        ],
+        "before": "Outline how these difficulties/challenges may be overcome. Outline how these difficulties/challenges may be overcome.",
+        "after": "Outline how these difficulties/challenges may be overcome."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          null
+        ],
+        "before": "Outline why planning is so important in setting up and running an enterprise activity. Outline why planning is so important in setting up and running an enterprise activity.",
+        "after": "Outline why planning is so important in setting up and running an enterprise activity."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "State two research methods used when planning an enterprise activity. Analyse the usefulness of each research method used. State two research methods used when planning an enterprise activity. Analyse the usefulness of each research method used.",
+        "after": "State two research methods used when planning an enterprise activity. Analyse the usefulness of each research method used."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "Name two Leaving Certificate subjects that helped you in completing your part in the class enterprise activity. Give a reason for each subject choice. Name two Leaving Certificate subjects that helped you in completing your part in the class enterprise activity. Give a reason for each subject choice.",
+        "after": "Name two Leaving Certificate subjects that helped you in completing your part in the class enterprise activity. Give a reason for each subject choice."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          "i"
+        ],
+        "before": "Describe the different areas of the enterprise activity that need to be evaluated. Describe the different areas of the enterprise activity that need to be evaluated.",
+        "after": "Describe the different areas of the enterprise activity that need to be evaluated."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          "ii"
+        ],
+        "before": "Explain why each of these different areas should be evaluated. Explain why each of these different areas should be evaluated.",
+        "after": "Explain why each of these different areas should be evaluated."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Review and evaluation is important at the end of an enterprise activity. Review and evaluation is important at the end of an enterprise activity.",
+        "after": "Review and evaluation is important at the end of an enterprise activity."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "Name a local commercial business enterprise and identify the product/service it produces. Name a local commercial business enterprise and identify the product/service it produces.",
+        "after": "Name a local commercial business enterprise and identify the product/service it produces."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          null
+        ],
+        "before": "Identify two agencies which provide support for business start-ups. Outline the type of support offered by each of these agencies. Identify two agencies which provide support for business start-ups. Outline the type of support offered by each of these agencies.",
+        "after": "Identify two agencies which provide support for business start-ups. Outline the type of support offered by each of these agencies."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "Your class has decided to invite a business owner to speak to the LCVP class. Draft the agenda for the first meeting to organise the visit-in. Your class has decided to invite a business owner to speak to the LCVP class. Draft the agenda for the first meeting to organise the visit-in.",
+        "after": "Your class has decided to invite a business owner to speak to the LCVP class. Draft the agenda for the first meeting to organise the visit-in."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "i"
+        ],
+        "before": "What steps should be taken to ensure the success of the visit-in? What steps should be taken to ensure the success of the visit-in?",
+        "after": "What steps should be taken to ensure the success of the visit-in?"
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "ii"
+        ],
+        "before": "Outline the most important factors for the successful running of a business. Outline the most important factors for the successful running of a business.",
+        "after": "Outline the most important factors for the successful running of a business."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "‘Diversity in the workplace is encouraged in the modern working environment.’ Explain what is meant by diversity in the workplace. ‘Diversity in the workplace is encouraged in the modern working environment.’ Explain what is meant by diversity in the workplace.",
+        "after": "‘Diversity in the workplace is encouraged in the modern working environment.’ Explain what is meant by diversity in the workplace."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Outline the benefits that diversity in the workplace might bring to an organisation. Outline the benefits that diversity in the workplace might bring to an organisation.",
+        "after": "Outline the benefits that diversity in the workplace might bring to an organisation."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Employers have very clear legal responsibilities in relation to employing young workers (under 18 years of age). Outline four of these responsibilities. Employers have very clear legal responsibilities in relation to employing young workers (under 18 years of age). Outline four of these responsibilities.",
+        "after": "Employers have very clear legal responsibilities in relation to employing young workers (under 18 years of age). Outline four of these responsibilities."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "State and explain the responsibilities of workers with regard to Health and Safety in the workplace. State and explain the responsibilities of workers with regard to Health and Safety in the workplace.",
+        "after": "State and explain the responsibilities of workers with regard to Health and Safety in the workplace."
+      }
+    ]
+  },
+  {
+    "year": 2013,
+    "beforeParts": 38,
+    "afterParts": 38,
+    "beforeLeaves": 38,
+    "afterLeaves": 38,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          null
+        ],
+        "before": "Explain the term ‘Entrepreneur’. Explain the term ‘Entrepreneur’.",
+        "after": "Explain the term ‘Entrepreneur’."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          null
+        ],
+        "before": "Describe two benefits and two challenges for an entrepreneur. Describe two benefits and two challenges for an entrepreneur.",
+        "after": "Describe two benefits and two challenges for an entrepreneur."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "As part of the Leaving Certificate Vocational Programme you have investigated an entrepreneur in your local area. Outline the steps taken to prepare for the interview with this entrepreneur. As part of the Leaving Certificate Vocational Programme you have investigated an entrepreneur in your local area. Outline the steps taken to prepare for the interview with this entrepreneur.",
+        "after": "As part of the Leaving Certificate Vocational Programme you have investigated an entrepreneur in your local area. Outline the steps taken to prepare for the interview with this entrepreneur."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "State three essential personal characteristics of an entrepreneur. Explain the importance of each characteristic. State three essential personal characteristics of an entrepreneur. Explain the importance of each characteristic.",
+        "after": "State three essential personal characteristics of an entrepreneur. Explain the importance of each characteristic."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          null
+        ],
+        "before": "Outline how you prepared for your work experience placement. Outline how you prepared for your work experience placement.",
+        "after": "Outline how you prepared for your work experience placement."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "Interpersonal skills are very important in the workplace. Describe two different situations where you demonstrated interpersonal skills during your work experience placement. Interpersonal skills are very important in the workplace. Describe two different situations where you demonstrated interpersonal skills during your work experience placement.",
+        "after": "Interpersonal skills are very important in the workplace. Describe two different situations where you demonstrated interpersonal skills during your work experience placement."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Explain how an employer can ensure that students have a meaningful and useful work experience. Explain how an employer can ensure that students have a meaningful and useful work experience.",
+        "after": "Explain how an employer can ensure that students have a meaningful and useful work experience."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Explain the importance of evaluating work experience. Explain the importance of evaluating work experience.",
+        "after": "Explain the importance of evaluating work experience."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas. Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+        "after": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "The accompanying graph shows the results of part of a survey of teenagers about their preferred choice of recreational facilities in a small town. Explain the steps involved in the successful completion of a survey. The accompanying graph shows the results of part of a survey of teenagers about their preferred choice of recreational facilities in a small town.",
+        "after": "The accompanying graph shows the results of part of a survey of teenagers about their preferred choice of recreational facilities in a small town."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "Name a voluntary organisation or a community enterprise in your local area. Write a detailed account of the above body under four relevant headings. Name a voluntary organisation or a community enterprise in your local area. Write a detailed account of the above body under four relevant headings.",
+        "after": "Name a voluntary organisation or a community enterprise in your local area. Write a detailed account of the above body under four relevant headings."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          null
+        ],
+        "before": "Community organisations depend on local people to volunteer their time and efforts. Describe how they could encourage more involvement by young people. Community organisations depend on local people to volunteer their time and efforts. Describe how they could encourage more involvement by young people.",
+        "after": "Community organisations depend on local people to volunteer their time and efforts. Describe how they could encourage more involvement by young people."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          null
+        ],
+        "before": "Name a business you have visited as part of your Leaving Certificate Vocational Programme. Name a business you have visited as part of your Leaving Certificate Vocational Programme.",
+        "after": "Name a business you have visited as part of your Leaving Certificate Vocational Programme."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "Many local businesses actively help and support schools. Explain how a business can help secondary schools in its local area. Many local businesses actively help and support schools. Explain how a business can help secondary schools in its local area.",
+        "after": "Many local businesses actively help and support schools. Explain how a business can help secondary schools in its local area."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "Outline four ways the manager/owner of a business can ensure that the business targets are met. Outline four ways the manager/owner of a business can ensure that the business targets are met.",
+        "after": "Outline four ways the manager/owner of a business can ensure that the business targets are met."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Many businesses have been affected by the current economic recession. Describe some of the strategies businesses could use to overcome the effects of this recession. Many businesses have been affected by the current economic recession. Describe some of the strategies businesses could use to overcome the effects of this recession.",
+        "after": "Many businesses have been affected by the current economic recession. Describe some of the strategies businesses could use to overcome the effects of this recession."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "List two methods of generating ideas for a class enterprise. List two methods of generating ideas for a class enterprise.",
+        "after": "List two methods of generating ideas for a class enterprise."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          null
+        ],
+        "before": "Outline three reasons for carrying out market research. Outline three reasons for carrying out market research.",
+        "after": "Outline three reasons for carrying out market research."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "Draft the Resources and Costs (financial) section of an Action Plan using the information provided. Draft the Resources and Costs (financial) section of an Action Plan using the information provided.",
+        "after": "Draft the Resources and Costs (financial) section of an Action Plan using the information provided."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          null
+        ],
+        "before": "Identify a product/service you might like to promote. State and explain three types of advertising that could be used to promote this product/service. Identify a product/service you might like to promote. State and explain three types of advertising that could be used to promote this product/service.",
+        "after": "Identify a product/service you might like to promote. State and explain three types of advertising that could be used to promote this product/service."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "Outline the benefits of inviting a guest speaker into school to address the LCVP Link Modules class. Outline the benefits of inviting a guest speaker into school to address the LCVP Link Modules class.",
+        "after": "Outline the benefits of inviting a guest speaker into school to address the LCVP Link Modules class."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Outline the steps that should be taken on the day of the visit in to ensure that the event is successful. Outline the steps that should be taken on the day of the visit in to ensure that the event is successful.",
+        "after": "Outline the steps that should be taken on the day of the visit in to ensure that the event is successful."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Draft an email to the manager of a local business/community organisation inviting him/her to speak to the LCVP class. Draft an email to the manager of a local business/community organisation inviting him/her to speak to the LCVP class.",
+        "after": "Draft an email to the manager of a local business/community organisation inviting him/her to speak to the LCVP class."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Describe how your class would evaluate the success of the visit in from the guest speaker. Describe how your class would evaluate the success of the visit in from the guest speaker.",
+        "after": "Describe how your class would evaluate the success of the visit in from the guest speaker."
+      }
+    ]
+  },
+  {
+    "year": 2014,
+    "beforeParts": 39,
+    "afterParts": 39,
+    "beforeLeaves": 39,
+    "afterLeaves": 39,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          null
+        ],
+        "before": "Name the career you investigated as part of your LCVP Link Modules. Name the career you investigated as part of your LCVP Link Modules.",
+        "after": "Name the career you investigated as part of your LCVP Link Modules."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          null
+        ],
+        "before": "As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview. As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview.",
+        "after": "As part of your Career Investigation you interviewed a person working in this career area. Explain how you prepared for this interview."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "State three qualities/skills relevant to this career. Explain the reasons why these qualities/skills are relevant to this career. State three qualities/skills relevant to this career. Explain the reasons why these qualities/skills are relevant to this career.",
+        "after": "State three qualities/skills relevant to this career. Explain the reasons why these qualities/skills are relevant to this career."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "Evaluate the different methods of research used in your Career Investigation. Evaluate the different methods of research used in your Career Investigation.",
+        "after": "Evaluate the different methods of research used in your Career Investigation."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          null
+        ],
+        "before": "Name the business your LCVP class visited. Outline the type of work carried out by this business. Name the business your LCVP class visited. Outline the type of work carried out by this business.",
+        "after": "Name the business your LCVP class visited. Outline the type of work carried out by this business."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "Outline the benefits to an LCVP class of visiting a local business. Outline the benefits to an LCVP class of visiting a local business.",
+        "after": "Outline the benefits to an LCVP class of visiting a local business."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Name three Leaving Certificate subjects, other than the Link Modules, which you are studying. Explain how each subject was useful in the organisation/planning of this visit. Name three Leaving Certificate subjects, other than the Link Modules, which you are studying. Explain how each subject was useful in the organisation/planning of this visit.",
+        "after": "Name three Leaving Certificate subjects, other than the Link Modules, which you are studying. Explain how each subject was useful in the organisation/planning of this visit."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success. Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success.",
+        "after": "Describe the steps the business owner/manager can take to ensure the LCVP student visit is a success."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "Explain what is meant by the term ‘Upskilling’. Explain what is meant by the term ‘Upskilling’.",
+        "after": "Explain what is meant by the term ‘Upskilling’."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Outline the reasons why it is important for a worker to engage in upskilling. Outline the reasons why it is important for a worker to engage in upskilling.",
+        "after": "Outline the reasons why it is important for a worker to engage in upskilling."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme. ‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme.",
+        "after": "‘JobBridge, the National Internship Scheme, provides work experience opportunities for unemployed people’. Explain the benefits for a job seeker of participating in the ‘JobBridge’ scheme."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          null
+        ],
+        "before": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation. Describe the ways in which an employer can ensure effective teamwork in his/her organisation.",
+        "after": "Describe the ways in which an employer can ensure effective teamwork in his/her organisation."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          null
+        ],
+        "before": "Draft the agenda for the first meeting held to plan this activity. Draft the agenda for the first meeting held to plan this activity.",
+        "after": "Draft the agenda for the first meeting held to plan this activity."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity. An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity.",
+        "after": "An Action Plan will help ensure the success of this activity. Outline the benefits of having an Action Plan for this activity."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "Identify the resources needed to run this activity and outline why each resource is needed. Identify the resources needed to run this activity and outline why each resource is needed.",
+        "after": "Identify the resources needed to run this activity and outline why each resource is needed."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Explain the term ‘feedback’. In relation to an enterprise activity explain the type of feedback you could expect to receive. Explain the term ‘feedback’. In relation to an enterprise activity explain the type of feedback you could expect to receive.",
+        "after": "Explain the term ‘feedback’. In relation to an enterprise activity explain the type of feedback you could expect to receive."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation. Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation.",
+        "after": "Name a voluntary group/organisation that operates in your locality. Outline the type of work carried out by this voluntary group/organisation."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          null
+        ],
+        "before": "A young person wishes to engage in volunteering. Outline the factors that must be considered when choosing an organisation to volunteer with. A young person wishes to engage in volunteering. Outline the factors must be considered when choosing an organisation to volunteer with.",
+        "after": "A young person wishes to engage in volunteering. Outline the factors must be considered when choosing an organisation to volunteer with."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          "i"
+        ],
+        "before": "Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation. Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation.",
+        "after": "Voluntary groups/organisations should carry out a SWOT analysis. Explain why a SWOT analysis is beneficial to a voluntary group/organisation."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          "ii"
+        ],
+        "before": "Complete a SWOT analysis of the voluntary group/organisation referred to in part (a). Complete a SWOT analysis of the voluntary group/organisation referred to in part (a).",
+        "after": "Complete a SWOT analysis of the voluntary group/organisation referred to in part (a)."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "i"
+        ],
+        "before": "Describe two ways a local business can support a voluntary group/organisation in its community. Describe two ways a local business can support a voluntary group/organisation in its community.",
+        "after": "Describe two ways a local business can support a voluntary group/organisation in its community."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "ii"
+        ],
+        "before": "Analyse the reasons why a business might support a local voluntary group/organisation. Analyse the reasons why a business might support a local voluntary group/organisation.",
+        "after": "Analyse the reasons why a business might support a local voluntary group/organisation."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "State and explain four personal characteristics of an entrepreneur. State and explain four personal characteristics of an entrepreneur.",
+        "after": "State and explain four personal characteristics of an entrepreneur."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Discuss three benefits entrepreneurs bring to society. Discuss three benefits entrepreneurs bring to society.",
+        "after": "Discuss three benefits entrepreneurs bring to society."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Describe three possible problems that an entrepreneur may face when starting a business for the first time. Describe three possible problems that an entrepreneur may face when starting a business for the first time.",
+        "after": "Describe three possible problems that an entrepreneur may face when starting a business for the first time."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Explain how the role of an entrepreneur differs from that of a manager in a business. Explain how the role of an entrepreneur differs from that of a manager in a business.",
+        "after": "Explain how the role of an entrepreneur differs from that of a manager in a business."
+      }
+    ]
+  },
+  {
+    "year": 2015,
+    "beforeParts": 44,
+    "afterParts": 44,
+    "beforeLeaves": 43,
+    "afterLeaves": 43,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          null
+        ],
+        "before": "Name and give a brief outline of an LCVP activity that involved planning. Name and give a brief outline of an LCVP activity that involved planning.",
+        "after": "Name and give a brief outline of an LCVP activity that involved planning."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          null
+        ],
+        "before": "Explain three benefits of planning for this activity. Explain three benefits of planning for this activity.",
+        "after": "Explain three benefits of planning for this activity."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "Outline three different research methods used to obtain the necessary information for this activity. Outline three different research methods used to obtain the necessary information for this activity.",
+        "after": "Outline three different research methods used to obtain the necessary information for this activity."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "Discuss three methods used to evaluate this activity. Discuss three methods used to evaluate this activity.",
+        "after": "Discuss three methods used to evaluate this activity."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          "i"
+        ],
+        "before": "Name a local voluntary body in your area. Name a local voluntary body in your area.",
+        "after": "Name a local voluntary body in your area."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          "ii"
+        ],
+        "before": "Explain the term ‘volunteer’. Explain the term ‘volunteer’.",
+        "after": "Explain the term ‘volunteer’."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "Explain how a local voluntary body differs from a commercial business. Explain how a local voluntary body differs from a commercial business.",
+        "after": "Explain how a local voluntary body differs from a commercial business."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Outline four ways a local community benefits from the presence of a voluntary body in the area. Outline four ways a local community benefits from the presence of a voluntary body in the area.",
+        "after": "Outline four ways a local community benefits from the presence of a voluntary body in the area."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Explain the ethical obligations of volunteers when working for a voluntary body. Explain the ethical obligations of volunteers when working for a voluntary body.",
+        "after": "Explain the ethical obligations of volunteers when working for a voluntary body."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "State three methods of finding a work placement. State three methods of finding a work placement.",
+        "after": "State three methods of finding a work placement."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Write a letter to an employer of your choice requesting a three day work placement. Write a letter to an employer of your choice requesting a three day work placement.",
+        "after": "Write a letter to an employer of your choice requesting a three day work placement."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "Explain three characteristics that make a person more employable. Explain three characteristics that make a person more employable.",
+        "after": "Explain three characteristics that make a person more employable."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          null
+        ],
+        "before": "Describe three ways your participation in work experience has prepared you for the working world. Describe three ways your participation in work experience has prepared you for the working world.",
+        "after": "Describe three ways your participation in work experience has prepared you for the working world."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          "i"
+        ],
+        "before": "What is a trade union? What is a trade union?",
+        "after": "What is a trade union?"
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          "ii"
+        ],
+        "before": "Name two trade unions. Name two trade unions.",
+        "after": "Name two trade unions."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "Outline four benefits of being a member of a trade union. Outline four benefits of being a member of a trade union.",
+        "after": "Outline four benefits of being a member of a trade union."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          "i"
+        ],
+        "before": "Explain a contract of employment. Explain a contract of employment.",
+        "after": "Explain a contract of employment."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          "ii"
+        ],
+        "before": "Identify four items which should be included in a contract of employment. Identify four items which should be included in a contract of employment.",
+        "after": "Identify four items which should be included in a contract of employment."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Describe three responsibilities of an employer in relation to health and safety regulations. Describe three responsibilities of an employer in relation to health and safety regulations.",
+        "after": "Describe three responsibilities of an employer in relation to health and safety regulations."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "What is a career investigation? What is a career investigation?",
+        "after": "What is a career investigation?"
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          "i"
+        ],
+        "before": "Name a career you investigated. Name a career you investigated.",
+        "after": "Name a career you investigated."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          "ii"
+        ],
+        "before": "List the steps that could be used to investigate this career. List the steps that could be used to investigate this career.",
+        "after": "List the steps that could be used to investigate this career."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice. State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice.",
+        "after": "State two Leaving Certificate subjects required for this career. Explain the relevance of these subjects to your career choice."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          null
+        ],
+        "before": "Describe two pathways into your chosen career using suitable headings. Describe two pathways into your chosen career, using suitable headings.",
+        "after": "Describe two pathways into your chosen career, using suitable headings."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "List four methods of idea generation. List four methods of idea generation.",
+        "after": "List four methods of idea generation."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          "i"
+        ],
+        "before": "What is market research? What is market research?",
+        "after": "What is market research?"
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          "ii"
+        ],
+        "before": "Identify three methods, other than a questionnaire, used as market research tools. Identify three methods, other than questionnaires, used as market research tools.",
+        "after": "Identify three methods, other than questionnaires, used as market research tools."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Questionnaires will be used as part of the market research for this product. Questionnaires will be used as part of the market research for this product.",
+        "after": "Questionnaires will be used as part of the market research for this product."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Explain four disadvantages of using a questionnaire as a market research tool. Explain four disadvantages of using a questionnaire as a market research tool.",
+        "after": "Explain four disadvantages of using a questionnaire as a market research tool."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise. Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise.",
+        "after": "Describe how Information and Communications Technology (ICT) could be used effectively in this enterprise."
+      }
+    ]
+  },
+  {
+    "year": 2016,
+    "beforeParts": 41,
+    "afterParts": 41,
+    "beforeLeaves": 40,
+    "afterLeaves": 40,
+    "removed": [],
+    "added": [],
+    "changedTexts": [
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          "i"
+        ],
+        "before": "Name an entrepreneur known to you. Name an entrepreneur known to you.",
+        "after": "Name an entrepreneur known to you."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "a",
+          "ii"
+        ],
+        "before": "Explain the term “enterprising”. Explain the term “enterprising”.",
+        "after": "Explain the term “enterprising”."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "b",
+          null
+        ],
+        "before": "Outline three characteristics of an entrepreneur. Outline three characteristics of an entrepreneur.",
+        "after": "Outline three characteristics of an entrepreneur."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "c",
+          null
+        ],
+        "before": "Discuss three reasons why an entrepreneur would start his/her own business. Discuss three reasons why an entrepreneur would start his/her own business.",
+        "after": "Discuss three reasons why an entrepreneur would start his/her own business."
+      },
+      {
+        "key": [
+          "C",
+          1,
+          "d",
+          null
+        ],
+        "before": "Describe four challenges an entrepreneur might encounter when setting up his/her own business. Describe four challenges an entrepreneur might encounter when setting up his/her own business.",
+        "after": "Describe four challenges an entrepreneur might encounter when setting up his/her own business."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "a",
+          null
+        ],
+        "before": "List four methods you will use to advertise your fundraising activity. List four methods you will use to advertise your fundraising activity.",
+        "after": "List four methods you will use to advertise your fundraising activity."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "b",
+          null
+        ],
+        "before": "Other than the purchased materials outline three other aspects of the enterprise you should plan for. Other than the purchased materials outline three other aspects of the enterprise you should plan for.",
+        "after": "Other than the purchased materials outline three other aspects of the enterprise you should plan for."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "c",
+          null
+        ],
+        "before": "Explain three benefits to you and the students who have participated in this activity. Explain three benefits to you and the students who have participated in this activity.",
+        "after": "Explain three benefits to you and the students who have participated in this activity."
+      },
+      {
+        "key": [
+          "C",
+          2,
+          "d",
+          null
+        ],
+        "before": "Discuss three methods you will use to evaluate the success of this activity. Discuss three methods you will use to evaluate the success of this activity.",
+        "after": "Discuss three methods you will use to evaluate the success of this activity."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "a",
+          null
+        ],
+        "before": "Outline two ways work experience/work shadowing differs from school work. Outline two ways work experience/work shadowing differs from school work.",
+        "after": "Outline two ways work experience/work shadowing differs from school work."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "b",
+          null
+        ],
+        "before": "Identify three outcomes for you from participating in work experience/work shadowing placement. Identify three outcomes for you from participating in work experience/work shadowing placement.",
+        "after": "Identify three outcomes for you from participating in work experience/work shadowing placement."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "c",
+          null
+        ],
+        "before": "Discuss three benefits to employees and employers when a business complies with the Safety, Health & Welfare at Work Act. Discuss three benefits to employees and employers when a business complies with the Safety, Health & Welfare at Work Act.",
+        "after": "Discuss three benefits to employees and employers when a business complies with the Safety, Health & Welfare at Work Act."
+      },
+      {
+        "key": [
+          "C",
+          3,
+          "d",
+          null
+        ],
+        "before": "Write out the evaluation you completed for your work experience/work shadowing placement. Write out the evaluation you completed for your work experience/work shadowing placement.",
+        "after": "Write out the evaluation you completed for your work experience/work shadowing placement."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "a",
+          null
+        ],
+        "before": "State four ways Choco Ltd could advertise the position. State four ways Choco Ltd could advertise this position.",
+        "after": "State four ways Choco Ltd could advertise this position."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "b",
+          null
+        ],
+        "before": "Explain two of the words underlined in the advertisement. Explain two of the words underlined in the advertisement.",
+        "after": "Explain two of the words underlined in the advertisement."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "c",
+          null
+        ],
+        "before": "Choco Ltd. has received 400 applications for this position. Explain how applicants could ensure that their application form, CV and covering letter would stand-out. Choco Ltd has received 400 applications for this position. Explain how applicants could ensure that their application form, CV and covering letter would stand-out.",
+        "after": "Choco Ltd has received 400 applications for this position. Explain how applicants could ensure that their application form, CV and covering letter would stand-out."
+      },
+      {
+        "key": [
+          "C",
+          4,
+          "d",
+          null
+        ],
+        "before": "Discuss how shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself. Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself.",
+        "after": "Discuss how the shortlisted applicants can prepare themselves before the interview, on the day of the interview and be prepared for the interview itself."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "a",
+          null
+        ],
+        "before": "List three steps you should take to organise this meeting. List three steps you should take to organise this meeting.",
+        "after": "List three steps you should take to organise this meeting."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "b",
+          null
+        ],
+        "before": "Draw up an agenda for the first meeting of your class group. Draw up an agenda for the first meeting of your class group.",
+        "after": "Draw up an agenda for the first meeting of your class group."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "c",
+          null
+        ],
+        "before": "Explain three reasons why planning in advance for your visit-in is so important. Explain three reasons why planning in advance for your visit-in is so important.",
+        "after": "Explain three reasons why planning in advance for your visit-in is so important."
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "i"
+        ],
+        "before": "Why is it important for the speaker to have good presentation skills? Why is it important for the speaker to have good presentation skills?",
+        "after": "Why is it important for the speaker to have good presentation skills?"
+      },
+      {
+        "key": [
+          "C",
+          5,
+          "d",
+          "ii"
+        ],
+        "before": "How can he/she ensure the presentation is effective? How can he/she ensure the presentation is effective?",
+        "after": "How can he/she ensure the presentation is effective?"
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "a",
+          null
+        ],
+        "before": "Name a business enterprise in your local area and give a brief outline of the product/service they provide. Name a business enterprise in your local area and give a brief outline of the product/service they provide.",
+        "after": "Name a business enterprise in your local area and give a brief outline of the product/service they provide."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "b",
+          null
+        ],
+        "before": "Why do you think this enterprise has located itself in your locality? Why do you think this enterprise has located itself in your locality?",
+        "after": "Why do you think this enterprise has located itself in your locality?"
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "c",
+          null
+        ],
+        "before": "Explain three ways the success of this business enterprise could be measured. Explain three ways the success of this business enterprise could be measured.",
+        "after": "Explain three ways the success of this business enterprise could be measured."
+      },
+      {
+        "key": [
+          "C",
+          6,
+          "d",
+          null
+        ],
+        "before": "Discuss three reasons why education and training are important to business enterprises. Discuss three reasons why education and training are important to business enterprises.",
+        "after": "Discuss three reasons why education and training are important to business enterprises."
+      }
+    ]
+  },
+  {
+    "year": 2017,
+    "beforeParts": 38,
+    "afterParts": 38,
+    "beforeLeaves": 38,
+    "afterLeaves": 38,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2018,
+    "beforeParts": 44,
+    "afterParts": 44,
+    "beforeLeaves": 43,
+    "afterLeaves": 43,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2019,
+    "beforeParts": 47,
+    "afterParts": 47,
+    "beforeLeaves": 45,
+    "afterLeaves": 45,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2020,
+    "beforeParts": 47,
+    "afterParts": 47,
+    "beforeLeaves": 46,
+    "afterLeaves": 46,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2021,
+    "beforeParts": 49,
+    "afterParts": 49,
+    "beforeLeaves": 49,
+    "afterLeaves": 49,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2022,
+    "beforeParts": 46,
+    "afterParts": 46,
+    "beforeLeaves": 46,
+    "afterLeaves": 46,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2023,
+    "beforeParts": 43,
+    "afterParts": 43,
+    "beforeLeaves": 43,
+    "afterLeaves": 43,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2024,
+    "beforeParts": 49,
+    "afterParts": 49,
+    "beforeLeaves": 47,
+    "afterLeaves": 47,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2025,
+    "beforeParts": 46,
+    "afterParts": 46,
+    "beforeLeaves": 46,
+    "afterLeaves": 46,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  },
+  {
+    "year": 2026,
+    "beforeParts": 45,
+    "afterParts": 45,
+    "beforeLeaves": 45,
+    "afterLeaves": 45,
+    "removed": [],
+    "added": [],
+    "changedTexts": []
+  }
+]

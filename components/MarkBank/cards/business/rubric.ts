@@ -1,7 +1,8 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
-import type { BusinessRubric, SecRubricCard } from '../../../../types/markBank';
+import type { BusinessRubric, CardSourceMaterial, SecRubricCard } from '../../../../types/markBank';
 import { resolveCurriculumSpecification } from '../../../../curriculumRegistry';
 import data from './rubric-authored.json';
+import imageAnswers from './image-answers.json';
 import routePools from './route-pools.json';
 // The SEC's deferred sittings, carded as papers of their own (scripts/markbank/authoring/business/
 // add-<year>-<level>-deferred.py): each card's id, reference and booklet name the sitting.
@@ -35,6 +36,27 @@ export function businessRubricCards(level: 'higher' | 'ordinary'): SecRubricCard
       !specification?.groups.some(group => group.topics.some(topic => topic.id === id)))) {
       throw new Error(`Business card ${card.id} has no canonical topic for ${card.year}`);
     }
+    const imageAnswer = (imageAnswers.cards as Record<string, {
+      page: number; region: number[]; schemeFileid: string;
+      supportRegions: Array<{ p: number; r: number[] }>;
+      paper: { fileid: string; pages: number[]; regions: Array<{ p: number; r: number[] }> };
+    }>)[card.id];
+    if (imageAnswer && (imageAnswer.schemeFileid !== card.rubric.schemeFileid
+      || imageAnswer.paper.fileid !== card.paperFileid
+      || JSON.stringify(imageAnswer.paper.pages) !== JSON.stringify(card.paperPages)
+      || !card.rubric.schemePages.includes(imageAnswer.page)
+      || imageAnswer.supportRegions.length !== card.rubric.schemePages.length - 1
+      || imageAnswer.supportRegions.some(region => region.p === imageAnswer.page
+        || !card.rubric.schemePages.includes(region.p)))) {
+      throw new Error(`Business image answer ${card.id} no longer matches its reviewed source`);
+    }
+    const rubric: BusinessRubric = imageAnswer ? {
+      ...card.rubric,
+      schemePages: [imageAnswer.page, ...card.rubric.schemePages.filter(page => page !== imageAnswer.page)],
+      schemeRegions: [
+        { p: imageAnswer.page, r: imageAnswer.region }, ...imageAnswer.supportRegions,
+      ] as CardSourceMaterial['regions'],
+    } : card.rubric;
     // A deferred card's booklet is "<SEC file id>-deferred", as Paper Trail files it; its citations say so.
     const sitting = card.paperFileid.endsWith('-deferred') ? ', deferred examination' : '';
     return {
@@ -46,6 +68,7 @@ export function businessRubricCards(level: 'higher' | 'ordinary'): SecRubricCard
       sourceMaterial: {
         kind: 'source-text', label: card.sourceLabel ?? 'CASE STUDY', title: card.sourceTitle,
         pages: card.paperPages,
+        ...(imageAnswer ? { regions: imageAnswer.paper.regions as CardSourceMaterial['regions'] } : {}),
         attribution: `SEC Business ${card.year} examination paper${sitting} — © State Examinations Commission.`,
         presentationNote: card.sourceLabel === 'QUESTION PAPER'
           ? 'Read the original question and return when you are ready to answer.'
@@ -58,7 +81,7 @@ export function businessRubricCards(level: 'higher' | 'ordinary'): SecRubricCard
           card.sourceLabel === 'QUESTION PAPER' ? 'question-paper-source' : 'case-study-source', 'scheme-page-review'],
         humanReviewedBy: 'agent-paper-and-scheme-review', humanReviewedAt: sitting ? '2026-11-19' : '2026-10-07',
       },
-      rubric: card.rubric,
+      rubric,
     };
   });
 }

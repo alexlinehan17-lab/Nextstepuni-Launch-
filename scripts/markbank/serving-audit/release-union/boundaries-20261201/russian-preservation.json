@@ -1,0 +1,3102 @@
+{
+  "baseline": "62e424122",
+  "cardCount": 1495,
+  "allowedFields": [
+    "sourceMaterial"
+  ],
+  "changes": {
+    "ru-2013-ol-ir1-iii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — IR1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.198337,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.021378,
+                0.969759,
+                0.250594
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.344418,
+                0.969759,
+                0.730404
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 8,
+      "immutableHash": "bd53a9a0a713510558bfbf937e09592e06819d3fead15c7f3af0fc501af949c2",
+      "afterHash": "06650b0cbe5bb8c4d330e2c45c459814c3cd0c6e8279d2e80c49bd51bdf386fa"
+    },
+    "ru-2013-ol-la1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.198337,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.021378,
+                0.969759,
+                0.250594
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.049881,
+                0.969759,
+                0.406176
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 6,
+      "immutableHash": "6530245bf8e93ec78c2ab89d9010c63c4f7a79dfb1b16f6ee910137854a4a111",
+      "afterHash": "ebd334fd0aef19cc0d3f356f7c160470d40cebb8feeab2bd2e125e4f01132844"
+    },
+    "ru-2012-ol-ir1-iv-a": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.180523,
+                0.969759,
+                0.950119
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.951306
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.457245,
+                0.969759,
+                0.528504
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.539192,
+                0.969759,
+                0.824228
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 13,
+      "immutableHash": "fb6f0bf89307f155937df184e3c048cebfc87441650d9830779e6825e926781a",
+      "afterHash": "aeba543b5d024dd6c44cbfa232c0a2297bce2193d949e98f6195f6f86a3cad0d"
+    },
+    "ru-2012-ol-ir1-iv-b": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.180523,
+                0.969759,
+                0.950119
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.951306
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.457245,
+                0.969759,
+                0.528504
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.315914
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 8,
+      "immutableHash": "f0d9db04f4dc5443cb0c5ad2d147294deab94e4702e5b051df4ddb3c3005c9d9",
+      "afterHash": "31dcdf130a3c37fae1762c935dd9c8f2583f2cbc32cb6fda5685b047f282a542"
+    },
+    "ru-2012-ol-ir1-iv-c": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.180523,
+                0.969759,
+                0.950119
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.951306
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.457245,
+                0.969759,
+                0.528504
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.325416,
+                0.969759,
+                0.578385
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 4,
+      "immutableHash": "d133aaba80b7d48a53f4a15a226581f3d1552d88075a026f81e7b4b242b9c54b",
+      "afterHash": "3c547935329ea86d343692fb49ca01ed21951adf29d455b4e7d8f15e93bfbcf7"
+    },
+    "ru-2012-ol-ir1-iv-d": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.180523,
+                0.969759,
+                0.950119
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.951306
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.457245,
+                0.969759,
+                0.528504
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.587886,
+                0.969759,
+                0.710214
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "a7294037f98b74c39b4d9a2f84f16ddd14a36a62838cf67a87176fd1c0a4add8",
+      "afterHash": "724133aef9b44631e2140a25fad2c3eb01e3e941b64814bc560b424a33b9493f"
+    },
+    "ru-2012-ol-la2": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.097387,
+                0.969759,
+                0.907363
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.033601,
+                0.688836,
+                0.969759,
+                0.935867
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 5,
+      "immutableHash": "6b70d16134e20e61b4fc7df4e16b6338c80f402e036a8e9622447560acaa62cb",
+      "afterHash": "bee8a767435a9e8d958afd9d2f1d36e220f4bed023a1147a6ebf012852c1c412"
+    },
+    "ru-2011-ol-ir1-i": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Ordinary Russian — IR1",
+          "pages": [
+            2,
+            3
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.174584,
+                0.969759,
+                0.958432
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.032067,
+                0.969759,
+                0.124703
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 6,
+      "immutableHash": "99bb04303bd243dbe514b81e4521a2cf722a5bad9930066e159a229138c13030",
+      "afterHash": "8fb790a829b2650db9d8f5fb640a428e392ddaa4a228df147eb8e085257e755c"
+    },
+    "ru-2011-ol-la2": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Ordinary Russian — LA2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.129454,
+                0.969759,
+                0.948931
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.033601,
+                0.682898,
+                0.969759,
+                0.87886
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 8,
+      "immutableHash": "f348760b828317c01aaac0f10526e4b22d72fd503ccdfd064cb1c348abd866da",
+      "afterHash": "b15b4b624613e06b79b645f6807ed46011d32608532713fb4bf276e82ec2d031"
+    },
+    "ru-2010-ol-la1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Ordinary Russian — LA1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.194774,
+                0.969759,
+                0.947743
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.519002
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.69715,
+                0.969759,
+                0.884798
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 4,
+      "immutableHash": "cd8d574916a4221ea87fc4766f8a58fa39d65c4aad572a9a30bc0f06f2b0babf",
+      "afterHash": "5d9756e38a935bcadc631fec7430073df06846b56a9fe72b71ba85b009a27c17"
+    },
+    "ru-2014-hl-ca1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2014 Higher Russian — CA1",
+          "pages": [
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2014 Higher Russian — CA1",
+          "pages": [
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.37886,
+                0.969759,
+                0.9038
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 6,
+      "immutableHash": "df0d539d77310ca23b37bea694fed3927b64ef373df9fad08c2759c6a960d90e",
+      "afterHash": "b4e07fb21ff97daed0884698fa27e59dc550e540e0ba6375dcb87eaa28365d63"
+    },
+    "ru-2012-hl-la1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.434679,
+                0.969759,
+                0.686461
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.69715,
+                0.969759,
+                0.744656
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "e307b15360377e89271fbee11a1eda60de2dbacf7376b6501fe8fae826d713ba",
+      "afterHash": "f034ec50ae89d1e7fab58604df938dfc5c87d410a1a7813403148321d4961adc"
+    },
+    "ru-2012-hl-la2-1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA2",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA2",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.290974
+              ]
+            },
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.513064,
+                0.969759,
+                0.764846
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.21734
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.033601,
+                0.529691,
+                0.715702,
+                0.634204
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.719062,
+                0.515439,
+                0.934108,
+                0.69715
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0.033601,
+                0.049881,
+                0.969759,
+                0.311164
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 5,
+      "immutableHash": "85407e15cad08013333cac654187f283a7b9d541e567357b5b704222a0c93fd7",
+      "afterHash": "44cc0872ff7650f36856b4451bcfe2a3156de88dd9b06f0bade8f572729e0c92"
+    },
+    "ru-2011-hl-c2": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            6
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            6
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.931116
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 12,
+      "immutableHash": "0ef5dcc605db30c02cbd586cd56ac5a4cadf8a5c591ca94974a1bde0f97b9339",
+      "afterHash": "b154dd8d793855f75c21316b2b2cc3db74092c971e9b37d59bb3d89542fc621e"
+    },
+    "ru-2013-hl-ca1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Higher Russian — CA1",
+          "pages": [
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2013 Higher Russian — CA1",
+          "pages": [
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.460808,
+                0.969759,
+                0.605701
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 8,
+      "immutableHash": "0a96f97190dc1f580db2bd565c8ab185c94c365abdf8a82a572d44bddb4910f2",
+      "afterHash": "b389fe4593cfc995b0b5a5e8eb642f3d19034c2ea92767c768759e6ca3ee2a6d"
+    },
+    "ru-2010-hl-la1": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.473872,
+                0.969759,
+                0.535629
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "8df0b817f6e5b02b324bc26eaa40a251d9c4b922d6ad410b12050e69de732fb1",
+      "afterHash": "e65894f3da77553837f6b74489e0b3b421e4fe589e6c58f756724935b3f03836"
+    },
+    "ru-2010-hl-l1-1-i": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — L1",
+          "pages": [
+            2
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — L1",
+          "pages": [
+            2
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Listen to the official recording and answer the printed question. The transcript is not shown before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.299287
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 4,
+      "immutableHash": "90cf1523167df3c3bda6ac4884159b5393a268196858efb688245f3a4f526aa0",
+      "afterHash": "e9953d5a03126b0f33983487842bd19f550a5c5ad1d95c3482268b97f9c14f77"
+    },
+    "ru-2012-hl-c1-2-ii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — C1",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — C1",
+          "pages": [
+            2,
+            3
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.162708,
+                0.969759,
+                0.946556
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.070071
+              ]
+            },
+            {
+              "p": 3,
+              "r": [
+                0.033601,
+                0.505938,
+                0.969759,
+                0.608076
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 6,
+      "immutableHash": "cc0443606ca63756d7af11d303add146d985c2bf76c343e51d38c18e0c2d8348",
+      "afterHash": "0da156b902438277f925ebffe9dfbc46b01c8bccc0f60609701250636ea8f8f8"
+    },
+    "ru-2012-hl-la1-ii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.434679,
+                0.969759,
+                0.686461
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.745843,
+                0.969759,
+                0.793349
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "b2fa8441bad04e8494252a567d0f8d388dee48b9a121309c8a7e1740839ed242",
+      "afterHash": "229f33bfefb64003d4fa3f8637f75a31c63d4fbf438f4ee21d439aa69411075e"
+    },
+    "ru-2012-hl-la1-iii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2012 Higher Russian — LA1",
+          "pages": [
+            4
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.434679,
+                0.969759,
+                0.686461
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0.033601,
+                0.795724,
+                0.969759,
+                0.84323
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "8ac53184881d834ffa55d03f91942ad7559e24a49b2ed67bfcebeda74128c491",
+      "afterHash": "d1a60bdce56f9c8066a71f0f48b5ddec8ba3f74b6a58a84e4d45b4b699e8a8c6"
+    },
+    "ru-2011-hl-c2-2": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            6,
+            7
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.119952,
+                0.969759,
+                0.25772
+              ]
+            },
+            {
+              "p": 7,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.93943
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 12,
+      "immutableHash": "9738366b82c48ad1c48e0c6f4a0f51d09d41b4a5fc3ecf975647d153fbd16788",
+      "afterHash": "8fd494d04b24a2676d92b60e9a9eb87875ed059b17a08fb174715f2f517d50dd"
+    },
+    "ru-2011-hl-c2-3": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            8
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            6,
+            8
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.119952,
+                0.969759,
+                0.25772
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0.033601,
+                0.030879,
+                0.969759,
+                0.679335
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 12,
+      "immutableHash": "463dac1c9b15bd587e9465ab69825121fbd5040d6d59413c840f8577bb8da5ed",
+      "afterHash": "8f0418f3f0bfb58c25faff230fa02b4b34e1bbd2ac636302e3d543f8fb7e7f62"
+    },
+    "ru-2011-hl-c2-4": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            9
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2011 Higher Russian — C2",
+          "pages": [
+            6,
+            8,
+            9
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 6,
+              "r": [
+                0.033601,
+                0.119952,
+                0.969759,
+                0.25772
+              ]
+            },
+            {
+              "p": 8,
+              "r": [
+                0.033601,
+                0.688836,
+                0.969759,
+                0.934679
+              ]
+            },
+            {
+              "p": 9,
+              "r": [
+                0.033601,
+                0.046318,
+                0.969759,
+                0.350356
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 12,
+      "immutableHash": "0a16b8bec0bc319b22a6de79ac29dd756e776ed2d6bf28b240175f0819e9c55b",
+      "afterHash": "43f424851106e20597f0dd25b74e18f45bd686657b917e63fa0902c2cca53643"
+    },
+    "ru-2010-hl-la1-1-ii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.473872,
+                0.969759,
+                0.495249
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.546318,
+                0.969759,
+                0.584323
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "0b9bc9b68b94482365c0b1eecfe0578d2044174b6ad9a2fc64c7a8b42dbcbbd7",
+      "afterHash": "9d631632f1d6cae61721c9de927ba6206dd9b0e6f732b92cc6327f08eb18eafe"
+    },
+    "ru-2010-hl-la1-2-i": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.611639,
+                0.969759,
+                0.673397
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "88e193a6f798ef97e8c3469aacde5bdaad731248950740204e6f8b8c9feaa566",
+      "afterHash": "e4f8b75ad616fba908f481abc1d261bb190631405abd5413e47f6640230779e9"
+    },
+    "ru-2010-hl-la1-2-ii": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.611639,
+                0.969759,
+                0.634204
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.700713,
+                0.969759,
+                0.738717
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "2462b743075fc0ce92243863e1b91aac3bd73f4b0fbed4706acdb61ba9aa9915",
+      "afterHash": "6c4fc9fa89713b4d42fb72be04208984ebc0405f8c8451e67fd9ad64fee527d7"
+    },
+    "ru-2010-hl-la1-3": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.766033,
+                0.969759,
+                0.828979
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "77b5c0e4d407a22818a78ebb64dc2ae576a5e13b36cfd85c14290a503c1477fe",
+      "afterHash": "c16fe0371daea02db40fb1d52561e3dfd4cc0da3d0c69462b678162d69bfd5c6"
+    },
+    "ru-2010-hl-la1-4": {
+      "before": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering."
+        }
+      },
+      "after": {
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "Official question and source",
+          "title": "2010 Higher Russian — LA1",
+          "pages": [
+            2,
+            5
+          ],
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Read the complete printed source and instructions before answering.",
+          "regions": [
+            {
+              "p": 2,
+              "r": [
+                0.033601,
+                0.150831,
+                0.969759,
+                0.944181
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.440618,
+                0.969759,
+                0.463183
+              ]
+            },
+            {
+              "p": 5,
+              "r": [
+                0.033601,
+                0.855107,
+                0.969759,
+                0.918052
+              ]
+            }
+          ]
+        }
+      },
+      "marks": 2,
+      "immutableHash": "5a8e9161d542a724edafb02e0a313b0eee0112c8e813ba15cd94d39fd5c12743",
+      "afterHash": "028737a30402e5f47290d7fe6bf698b5233808383b06d7760ae50ce40acdee71"
+    }
+  },
+  "unchangedHashes": {
+    "ru-2026-hl-c1-1-i": "bd7d426d4021a561e540750e8c89fee89349ebde92478c56b84af5517001a240",
+    "ru-2026-hl-c1-1-ii": "f8311b4c7822efde751b1335dd1b9a9a1426ae3bb46045b422f1947ac94ccccc",
+    "ru-2026-hl-c1-1-iii": "a4f203cf5ff9e044cb8d73f7cc6fa2f53827555f5798239a3787618592f749b2",
+    "ru-2026-hl-c1-2-i": "b7a80c1a3e16764048a88896f50203f15998e2d6df5738dc6b68804cea0bbffc",
+    "ru-2026-hl-c1-2-ii": "d923627c41bf6f8a88152c0acd1245b6752542008f5e5560784a52fc4a65ac17",
+    "ru-2026-hl-c1-3-i": "5529d56158e696d3a45f4c644908effcae8a6103f810264d2de14023b736932a",
+    "ru-2026-hl-c1-3-ii": "9558f1a2ad9e4e74694c26b8983dd81fc36b290dafc740fbcb30e45d1a2e2e21",
+    "ru-2026-hl-c1-4-i": "79b209b0b272273bd9e067ecc1c431b3d90fec0d07f2fef4f2c34550132e9461",
+    "ru-2026-hl-c1-4-ii": "a928fdc4799e4c957561fb5124b4f13a34a5f86d93dc570e2c023753b5ea651c",
+    "ru-2026-hl-c1-4-iii": "581d4d5e363793d967e150dbf995d02c49027815599df53a86d0096fc4b87d4c",
+    "ru-2026-hl-la1-i": "002f185445082b95c6c995def6e18f68498ab79ee1dcdfbd9165cc49d0d248db",
+    "ru-2026-hl-la1-ii": "705fbc35c974825dbe6c8d29e5802a437e2a5f54bb097fbbaaf4f0e73194a09a",
+    "ru-2026-hl-la2-i": "db08944230660a31ed8de39215d21036fc3b0fab7b734a8b3021675ec3521df8",
+    "ru-2026-hl-la2-ii": "dcb598cb2cda616f668b053d27410ff1578f6811961b587c811fce978a462a8d",
+    "ru-2026-hl-c2-1": "21f87a540526c0001e3ee56032c301a68ac00efce644bff713d4c448ccc71bd3",
+    "ru-2026-hl-c2-2": "179e930a4ba74c326cc7c1567b3f9ed2ea63b7e7b9cd3bb50f8e45c99b3a2181",
+    "ru-2026-hl-c2-3": "dbffc377ab917a2311581251b4fe4a0d269e819f234821b57c06072344d92ad3",
+    "ru-2026-hl-c2-4": "986c2250308f45e6439157ad7e999f372ac7f8943ee7f2dd35b3fbdf959dc47b",
+    "ru-2026-hl-sd": "c97d586d7cb4aafb6b241140688700d6a0cf1144b3b048683d95c3a3b1bf4ad4",
+    "ru-2026-hl-gr": "53ef6fffe564c0606155142ee532a0bdea587bd71c8fb202c76a5d248dda297b",
+    "ru-2026-hl-se": "5c05dafcb0a01cf08de345aad03cd72e1dcd1637c4a5a0f6cde85a4e1b8b8b62",
+    "ru-2026-hl-gw": "f429b4138c9c4438cd9aa73707970e83833a44a64d25a6a5cbae355dc9686fb4",
+    "ru-2026-hl-l1-1-i": "eda173818e7493654f9c6b128cf9f9117191f458dd05cc8a689e924726163c8b",
+    "ru-2026-hl-l1-1-ii": "858d0e9f582ff5268a5f5cb5eb2a0640686f5381e87ce323167d8084ff6a77ff",
+    "ru-2026-hl-l1-2-i": "9109f1b057b09b46d80d79435c7dc745b5505d2c1d10b77807b4625e10f93b6a",
+    "ru-2026-hl-l1-2-ii": "adb20004846fb28fa2646d1b8705c155a1108cdbcc270564bcfc04425669b479",
+    "ru-2026-hl-l1-3-i": "15c1866b503903a4fc9cb4909838dedce767001b7f74085d499bada074a9b2af",
+    "ru-2026-hl-l1-3-ii": "47b8fa9210a91033148689281e98135f4ce5123eca6a45936cf93ae8260a6170",
+    "ru-2026-hl-l2-1-i": "d13d9bac83339854d1f8b76df19947cebcee6b47a62103275cb10ba86aea712f",
+    "ru-2026-hl-l2-1-ii": "26b5190e9c2235ac6780e645537f85744b5e477e13d2b922bf5ac3b6f8bae89c",
+    "ru-2026-hl-l2-2-i": "941bb3cdeedc8463da1baee7f74cfb7bcb2b2407448905d9542130a21ccc7b7d",
+    "ru-2026-hl-l2-2-ii": "247b38d45e55f8857722b1f0e132799ca70ecfa15a19b9283bf1a4021bb9e9d3",
+    "ru-2026-hl-l2-2-iii": "fc68e4169ff9f222367553e7ed01c20f6344012b03bfcde0d70f57df3bd99a90",
+    "ru-2026-hl-l2-3": "83661c13989901c0c8c5f6767ac9a888b7007bd1bc44878eb6b92a8acee4855d",
+    "ru-2026-hl-l3-1-i": "52b2a9ad447937c5ff5b190a183c21932ec7f47d76f2524449fb5f94f4eedd26",
+    "ru-2026-hl-l3-1-ii": "7cca2ca3142818b11128bfbfeb78c37694a239e5fcc937d5ba623d3ebc8824df",
+    "ru-2026-hl-l3-2-i": "e47f06e030a4beaca3e38643400112d41768d300c9572c3ca98825e07bda52e5",
+    "ru-2026-hl-l3-2-ii": "f30075ac8c344e93cc3889b3936b58a21da25cc5418e207d4bdeccf003ea0e59",
+    "ru-2026-hl-l3-3-i": "39fe768ea25821297cb7e8a18b75c2acbbae9aa6d42e80bd5ef7da24e53f47e5",
+    "ru-2026-hl-l3-3-ii": "7efef245f5c18b8ca648e4d54dc0704beceb2b30d8c4fcd6a9ef1aaabf887d11",
+    "ru-2026-hl-l4-1-i": "ca12655d373e53d2dccbd4008dcfe31082a26d86e7f57ce7eb3b1099b6942f90",
+    "ru-2026-hl-l4-1-ii": "5c205dab7705239324348eff81d153a42745e8a0d4aba1f4a0a90c8f14b5d0db",
+    "ru-2026-hl-l4-2-i": "314fc6cd276aefbb74acb08d903f5ec0e9f9264c8f2c6ae6ba9aefbbca66600e",
+    "ru-2026-hl-l4-2-ii": "0adb0e61e9e2343eb07fd4aeed4319b312a2fae1830f005bc397c3662dc12f19",
+    "ru-2026-hl-l4-3-i": "5067a7da1f671d9f99113ceefdf61a0e11d806d0151d347f12df3041d4934001",
+    "ru-2026-hl-l4-3-ii": "c1bb2c3f0e4654ea82874075b27ed1ff46a72e17acfccba652543d1101aee50f",
+    "ru-2026-ol-ir1-1-i": "cbb92086b14d25a897df8873e5e328366199dbf9682aa6adbac85cd0c0411938",
+    "ru-2026-ol-ir1-1-ii": "cdce8e8673e8fe43a0fa88e223ed4920699336feb78ea897a0b675d80a5ac109",
+    "ru-2026-ol-ir1-2-i": "9250d31e7f3ebae4fee1f9961e0e5913b140532fbe41f7fd87df82efc6214dd1",
+    "ru-2026-ol-ir1-2-ii": "fe90c85931154aeb57a4d8b44cb5ca33a2a07949f2fac37567d80d84849a8b54",
+    "ru-2026-ol-ir1-3-i": "663caa83a3f98b812b22301f7c0cd8c926b5349a32a095a91fd7a3e927ab8dba",
+    "ru-2026-ol-ir1-3-ii": "a788ae4ee26542c800727b09109ccd5fd6cb22a3d086602e5ba3dc619ed4de72",
+    "ru-2026-ol-ir1-4-i": "4ddd99a2eb67be362ac8ddf273d6d751672f8ed1f8aa9439bf0f5383525ab6b8",
+    "ru-2026-ol-ir1-4-ii": "70ad04921c7ea3cfa31dfa07ae694802af5d8246050e2c922732801647828a44",
+    "ru-2026-ol-ir2-1": "cd23eeb3f8215a90bdc8e35ff1758056c75a8cd50780ef2a0ebf062b14a9c0b3",
+    "ru-2026-ol-ir2-2": "7c116d98dbe1204c58fed055a44e446ef224a20441e65f513fc8510f7c5ddb4e",
+    "ru-2026-ol-ir2-3": "6f4ef0a21ad44be61b56cfa3a80c7a2e5ea27419a2a6275e2bf6e85e50532deb",
+    "ru-2026-ol-ir2-4": "7c6e0d083f104aec643a99a7ab6304c020cc6f216f51d523306d51e26194db52",
+    "ru-2026-ol-ir2-5": "fb5ae1d6d228d2ac2ded559e9e0627c3df60fe52336fd98336ae4dc67b3b2f5d",
+    "ru-2026-ol-ir2-6": "5cc4978bb7969443d3a2b7a9359570679adf8703730b0e86919e02bfae2af588",
+    "ru-2026-ol-ir2-7": "2caede607c132d72d4aff4d217a32c304596fd7cd1651b2dcfc9007d0d5fc638",
+    "ru-2026-ol-cd-1-i": "d439b82444edb135e630f1e8626375f947995bab399678b218eeb56ed1bc8a6c",
+    "ru-2026-ol-cd-1-ii": "ac39c2a1a52fa2347d84fdd92162d8ea917bb137dfc051b1ed9f6c77ebc78723",
+    "ru-2026-ol-cd-2-i": "bdd670c9a6e1aa0ae1060c30793077bb9ec76e8e61c0929af63c735cd0fd789e",
+    "ru-2026-ol-cd-2-ii": "03599728ee51ad2a458c59990b4ba10445dc7842b760f35ea23cd1d7bb215ebb",
+    "ru-2026-ol-cd-3-i": "c4f18d1e09a3ad9e3d0233097aa93927cf1cf77d40d47db9f88e8f2a00e9d9fe",
+    "ru-2026-ol-cd-3-ii": "730c0f30ad6b81c9b10771104e27404e45f14d648ac8e9e7e8ae980420b704dd",
+    "ru-2026-ol-cd-3-iii": "0f63c4528dde97aaad61365b8c1347e3e6a70a29df8bb29e2e8384cc08ab86db",
+    "ru-2026-ol-cd-4-i": "bc1500cd41f6387654e663d7a214fdc4d7d02aac979c6458a96c97b530446587",
+    "ru-2026-ol-cd-4-ii": "cc800985e1c01b1e52ba6d90f04285daafa065e1e87ec45ee5e6ec33baf61ef7",
+    "ru-2026-ol-cd-4-iii": "91466c5fff6f8c4f6d2533b41d313fc88ccdb9becf796d7e0da2a4d1cc909f52",
+    "ru-2026-ol-la1": "cc6f3bc749f8cb7d0bda009fd58f9c894acbf7829ba9d08f43fba45eda36ace7",
+    "ru-2026-ol-la2": "4299f200e49010b968b0cedc92d71dcccf5a2bc19d1b3bd13697b39ba3c5e2f0",
+    "ru-2026-ol-mm": "de18a6ce21db3c6e9163f76c351201c64329c389b7929ff0a48ed89972d48599",
+    "ru-2026-ol-sd": "b05ab8a06f0e81537ed94916fc8c6d3084a57d0f6d6b426d288a48344320e00c",
+    "ru-2026-ol-sa": "932a1a7a969d0c72da7947ae2170327008626623ac31081746a405c9cc947068",
+    "ru-2026-ol-ew": "5a8a86702ed8d304da4bfd9e3c58f5578e66edae66baabf16ebd1e1a2053cc36",
+    "ru-2026-ol-l1-1-i": "31317afe54de8c58340df04a3d9a649d8dd953e33ee28bd3c60179c7a277685c",
+    "ru-2026-ol-l1-1-ii": "699fb2aecd54951e9ce5bb016adc67bf4b795c478aabcf311bf72189ab0a04e5",
+    "ru-2026-ol-l1-1-iii": "55039eca825b9dd3d9be9417abafbf2c730a85253f9a43d45fcabd7a60b847a2",
+    "ru-2026-ol-l1-2-i": "5e07de1cb68dcbf43698af319301d67c86de4ae9781bbe798496280d470fd2a1",
+    "ru-2026-ol-l1-2-ii": "4abf73378fe2c10da76402bfbfece277ceb858d419c6fb4dd614db86481fb894",
+    "ru-2026-ol-l1-3-i": "936b3350a642ae7a0bbe3553c35fee35c013c4dbec0deb1413a73b71f2277f4e",
+    "ru-2026-ol-l1-3-ii": "e651d1256f6f0908e7ff99affb495ad089a72602ed1544fc51a0a8a6ded59f8c",
+    "ru-2026-ol-l2-1-i": "5ecefdfb2282f7f9d20ae5436d01561693524977711fb2efa308b8348f9d7339",
+    "ru-2026-ol-l2-1-ii": "ba90d961e0eb260bc326dd25d9dedc13a8ff4dade51eca3fb5d2bca05954b0df",
+    "ru-2026-ol-l2-2-i": "17d5f45e65b9423dc4b693fdaa041a6e003e67c2d3824911fba009f8388f080d",
+    "ru-2026-ol-l2-2-ii": "9816f5c9f17188f8d6671b54c54d932b7ba9fc8faa6b8bb647c5a8e4f4a4ff9f",
+    "ru-2026-ol-l2-3": "daf19326d7fdca08208a99827e5e38b9d014109e55d830c820345bb085c782b7",
+    "ru-2026-ol-l3-1-i": "d675d67ef424954b8aa1a78a94284833e00bc577ec420999ca445c5bb4c0f940",
+    "ru-2026-ol-l3-1-ii": "0413ffadd45cabedf0f69da013fc46b3c0de8ac0edc0841e894cdadeb73d18f0",
+    "ru-2026-ol-l3-2-i": "1fa2a1e41163bec51e02ed186e6aabe45008b6a00c330ba12449c3cb31b182ff",
+    "ru-2026-ol-l3-2-ii": "39ddc031eb4424727be81d6259388b22355172fe065fee6758ba43708cdec758",
+    "ru-2026-ol-l3-2-iii": "71b9969d722ca2eba094d4a8b65ae0e7a73bd637caa8784b42d7c2b8027371d1",
+    "ru-2026-ol-l3-3-i": "551757de292baeb1fed617ce3340b678da790ca12af334eed050bf056069c550",
+    "ru-2026-ol-l3-3-ii": "f29f43b8a2ee5c00a86121a33463c2696540ee6bc954af313cf3cef11c51b955",
+    "ru-2026-ol-l4-1-i": "3b45cc00dbd1bd1c32b4daffe5131c5397fe74afb210a1d9f753586d854bab54",
+    "ru-2026-ol-l4-1-ii": "4da1e056ad811ac8f3d7712c46bcde4fe18e1839ef57b13cf2634e6f732f8f19",
+    "ru-2026-ol-l4-2-i": "a3fcb83ca0a62d35bf4665d7b936d6d663da7c9fc8eb81ad18d99a7eee887009",
+    "ru-2026-ol-l4-2-ii": "7a29d5d53d769b1da2cc24ab70c16ad81c1983e0df33e31b82f60e549715e339",
+    "ru-2026-ol-l4-3-i": "60c0669865dddf990b223582a31c06344643b53f59876cb7cdfe4c15f3023d1b",
+    "ru-2026-ol-l4-3-ii": "6fbbe5852ed2c5eca496fa3188fdb55bb43498cd96d7d0b849209dbc37654867",
+    "ru-2025-hl-c1-1-i": "0fd7139d5fb4d674b24c5bb91bc3c8dde66a6d1a5593ea2b461c3674373f4577",
+    "ru-2025-hl-c1-1-ii": "d162fbdcfa98aed0a41f95325b7a3ed3b138a2166605b817e3c02e76f934035d",
+    "ru-2025-hl-c1-1-iii": "37f90eced68726989ec0c197388ce29b637bc65bc01037471a2ae16ac24d96dd",
+    "ru-2025-hl-c1-2-i": "bbb4eb80ec6584cd211139056faad179127841280762b1513d80a8dae03a74d9",
+    "ru-2025-hl-c1-2-ii": "811c81250879f9159a53429a251a2824dc1429b384398321bcbb389235c0a7a0",
+    "ru-2025-hl-c1-3-i": "ee20309f080322c668e44daee7bc923cd89d3ab8990c87c36127a616d2cc89ac",
+    "ru-2025-hl-c1-3-ii": "a27113aa2b2134bdd79240c4b44408e305265114dca2b9c42f5aba031379133a",
+    "ru-2025-hl-c1-3-iii": "43452229b3d7f35ba7a8ccfd10b46b7770b38f0dd1a5862cb6136d51690ca623",
+    "ru-2025-hl-c1-4": "4c765babdb6149448f7a23b3d56850b33cc45bea12b60fe58fa4ef5281163da7",
+    "ru-2025-hl-c2-1": "316a290484ebbd669e1e083d99685474a626c6cb490cac65ee02421ec3ec9313",
+    "ru-2025-hl-c2-2": "9656d101bd75d26184194157e0bbeee27e7244f89a922d55d072444f14db957e",
+    "ru-2025-hl-c2-3": "86e9c51ada26be3c1b32bfa64e979c1b960fcfaab383bd6966ffce3dcce14083",
+    "ru-2025-hl-c2-4": "d55a98b7939b580be03726a7f5e8b8c066542cc704994e6f4b23179a481f3376",
+    "ru-2025-hl-la1-i": "464068cd8455126d983080312fbf5abc248dd6a05df4f80ce8786c96801fc8de",
+    "ru-2025-hl-la1-ii": "9693fe11f227ee6e74e62b8459570176e4317b8d01e08ea7538bb6ea1207946e",
+    "ru-2025-hl-la2-i": "ad535ce1785d323dc65da923ed088459f0f63cbbfd649cd0cc214dfe7f37dc63",
+    "ru-2025-hl-la2-ii": "0a84ceb1c26cfa56d4b9a351a0226a571a5a7bed724da27dd787c13dc738737d",
+    "ru-2025-hl-sd": "8350f64950474776395181579fbc40b5a8623cb143aeaf0f77e722f4d0cb11e9",
+    "ru-2025-hl-gr": "ac0f1d7eb086eacd809409c34ca9418fe92c6c1367a9bd4c7eb48edecf06e424",
+    "ru-2025-hl-se": "de45a5651fe3104240c98938221979bdaa62138bfd913067733225ae519f016e",
+    "ru-2025-hl-gw": "b066e36dba3d9c79b8ad792576ade8c445dd55da9a7a1dfdac42a6655be7f2a9",
+    "ru-2025-hl-l1-1-i": "a23415e97a5cee29df2ec6d188ad040bf7cf35012cbff741eb5c6bbb5e640cc5",
+    "ru-2025-hl-l1-1-ii": "74baaf649db264394e862200ca62f91c76bd037358a2a2a3284b34ff53157192",
+    "ru-2025-hl-l1-2-i": "f90acf47ea794914c67b8cf4f62c574fb6e8edae4e529bd8ca301aaa35a503a3",
+    "ru-2025-hl-l1-2-ii": "41c387d60f8d4a630cc48f54f214a4426fc7858f509d0cb09afddd9acbdee0e6",
+    "ru-2025-hl-l1-3-i": "4c1655de9a800a38cadbaf5f26e1fd679b96f784961a124b101a58054a37b411",
+    "ru-2025-hl-l1-3-ii": "0184ff27d7915021e302cde620a86cc5023c3ffd3667870c9e2f4e1581aaddcc",
+    "ru-2025-hl-l2-1": "d2d4c6bd13a16f5c12d0dfb4c957ef9da33fd0e36d2651e073e62d1b4e4928a1",
+    "ru-2025-hl-l2-2-i": "052ac02d194c35ae32dca062ace350c81d493539234f3c43c1066e35045929a9",
+    "ru-2025-hl-l2-2-ii": "7d6131c58304deb9cea8d811993c432c019b903bac40bf480e1103b39f077461",
+    "ru-2025-hl-l2-3-i": "dffca13c9169d4632f04186312cc62ba2a2a1463e3fdb02e7dc8142bfdd2b9dd",
+    "ru-2025-hl-l2-3-ii": "c659af915ef034f3467814272ab2f12dd16d7677966f6f0c877c998f0d7592fe",
+    "ru-2025-hl-l3-1-i": "104a1eee463768d4f340fe267526acd24cdd2766f3be591f0618fe4be9530f76",
+    "ru-2025-hl-l3-1-ii": "34fe28a33794c856e1da445d6810f560e83a56e42b58836248f301bf03bf22a1",
+    "ru-2025-hl-l3-2-i": "15911efb2a2f9fe0d9bbd35a7756e01ce6898991f8deb211f05e5912cda0699d",
+    "ru-2025-hl-l3-2-ii": "7068abbdd4c25f9205f9c6bb5a9fa093e96677e202b71dfba938370ed06ee36d",
+    "ru-2025-hl-l3-3-i": "4694f69a86ddf68c2d5fb689cf39c38107f5e795d7c031fd25d80fb367971063",
+    "ru-2025-hl-l3-3-ii": "5cc47155908177e13e80145595f14e743d3f0b70d0c1438c46e62cb221b8893d",
+    "ru-2025-hl-l4-1-i": "6491c1b5b45a6c34ad3e40470599d323d21cbd06473016e3abd7c0c0cf466c42",
+    "ru-2025-hl-l4-1-ii": "924f888933a519909bb06ffb20640e339deddd0a04e8d7c20da7c613b2ce73b6",
+    "ru-2025-hl-l4-2-i": "509fe43b9243ef289ace0d39cc14e297de3443b155cb4e5da3891431d0397e2d",
+    "ru-2025-hl-l4-2-ii": "a2832d4b7ecefe0d5862f41549aecde653502450ac11daf31be948ea9a679f1d",
+    "ru-2025-hl-l4-3": "c61f381be16bf2b2d6a93cf0b2b1e190448e24d49491921521f8bef447ae6a3f",
+    "ru-2025-ol-ir1-1-i": "77b8fbfcff50833e73d45ac342903a4ea502f2bf7e2aaa951ca13eb143aae866",
+    "ru-2025-ol-ir1-1-ii": "2394573d2ebfe34e359842ca92c4ed520140ed66b26349c1fa50ab17273656b3",
+    "ru-2025-ol-ir1-2-i": "2b061d60e27bbd5c50f9eb4c72dd07e3b0dcb5b968656436e3550e5d26a50d09",
+    "ru-2025-ol-ir1-2-ii": "adb6ff56e52fd9526587eafd25b9dcb5c6866bd4fafbbc330fd8dfb99504044b",
+    "ru-2025-ol-ir1-3-i": "5de19a1eb506330a6e86318233d7ca8b8a642444012e7a09bf4cd1e360038a09",
+    "ru-2025-ol-ir1-3-ii": "5d883508daa44f37a3bc61b3bacfa291bbe761cf73ec3cf49dccdaf7cf8837bd",
+    "ru-2025-ol-ir1-4-i": "a5324eafdb5ec3829d057f1379fe8ec62dbdc3f11ac6d2bc445ea89b3ae9828a",
+    "ru-2025-ol-ir1-4-ii": "4def0c022fdd72c0749d885620547e6d4d129255a1744775dccee9b0044f2fd8",
+    "ru-2025-ol-ir2-1-i": "6ce6b24a09d6d5cb3f1068c0774e362325971e5607ac2d33760571b1b222caa4",
+    "ru-2025-ol-ir2-1-ii": "e7a096d907931a43dc944ec52e9a9c5bec325c3b6c451d17825419fd969a86f8",
+    "ru-2025-ol-ir2-2": "6f4d947f09ea25508db2fc6c118cbcf77ff89749e9d87ed5a7d758fba276550e",
+    "ru-2025-ol-ir2-3": "735afe36fee7581e5beb6e833c33cd5d94470c24fe65a5d5a707fa74a1a3027f",
+    "ru-2025-ol-ir2-4": "cb26842c7f18c09aabdb63173314afc4f31ba209f7f2cd5eb29c86d40f38f9bd",
+    "ru-2025-ol-ir2-5": "db7c52def62212b23b514c40b3da4b66afd3b44676cbf4b31e5e87e5f247ddba",
+    "ru-2025-ol-cd-1-i": "85b88e9b3c83740cc651fc437d2034cd97dc13e8f96d4fd5138ce2d030e6fcee",
+    "ru-2025-ol-cd-1-ii": "d32617d394682afceb0c6f206ae315917d82682de80f0060c521c2074e55d6cd",
+    "ru-2025-ol-cd-1-iii": "1a7080719acf799fc9e4ef262e04641ec0cdda3435185e0552518b7b7eb1f690",
+    "ru-2025-ol-cd-2-i": "3ea7b1006262f5b1174bf463227e0f2c8b5f01d7b96128bcbab46fe83584e649",
+    "ru-2025-ol-cd-2-ii": "50cc86f6f23c5d868d9edda7754bbf92f41fc1f7032c81302a6b0b9bfc98443c",
+    "ru-2025-ol-cd-2-iii": "1387567dff4b19be7d08e9c6610040144738f9bb176136168cc03775015a959f",
+    "ru-2025-ol-cd-3-i": "e8c13853d1f8aa58e670d4441222bdfd7c271a327df4281df94c6e9173cb56a4",
+    "ru-2025-ol-cd-3-ii": "67bf96e8645a49752041a87313d5b16f799fb3cda3726c9ed9d4fa3275b82073",
+    "ru-2025-ol-cd-4-i": "b83e06d963feca42dc039053f39dddc89609551d53c2f894478da5d8c66705df",
+    "ru-2025-ol-cd-4-ii": "76092ab46e22869bf8134d6d9b0d10b4d2c8b13956bb1221bb8a85a436ec9b4b",
+    "ru-2025-ol-cd-4-iii": "db591b2419d1a60026a3908b4bdc8210de00266b934c25fceaa76ac5a74de818",
+    "ru-2025-ol-cd-4-iv": "a124825bf69b51a9f5dea5e538dbd8b3e0c5c8f4276060ebf96af7dd4e40fd09",
+    "ru-2025-ol-la1": "320bf3b1f3c6e0b24bd0f45bd28ca83ab42ba3f07f6f7fd4ae086cc01db9acab",
+    "ru-2025-ol-la2": "a4cac9ec4574a4dd555767d09335aa7bc0f383dee1ee1f7e8c31641ceefa8a7a",
+    "ru-2025-ol-mm": "bd369762689d09b3547fce784bb568eb997f7f39b3f7da120a9be91271ddcec7",
+    "ru-2025-ol-sd": "a48ae59fedb792c86282c18481a0b77b4e765ca5352c91c01a4d9470f5f3377f",
+    "ru-2025-ol-sa": "e33049f3b061a386f84fab6e80fa709243408852789f5735a2efe91130319fe0",
+    "ru-2025-ol-ew": "a93e9848a7f1e6cfc1d5331e03e5078857574a90d2a294dc29bf25fdac2966d0",
+    "ru-2025-ol-l1-1-i": "f4a011aa19e70344e883b170b66d67dab7af8aacd2a1493cde573ea50392f364",
+    "ru-2025-ol-l1-1-ii": "4691e80853aa210c85449e608b025275498de3f4d68d5bdb56341e42aad9bb19",
+    "ru-2025-ol-l1-2-i": "9763522bd034b07df4390161907a9d2d7354af9e450042b1572bcf50944ea45d",
+    "ru-2025-ol-l1-2-ii": "9823f947899dfb737cc2971a22aa0081e7d1bc293ff5c60e4e0938d26b9190f0",
+    "ru-2025-ol-l1-3-i": "d4384e8565f44eebcfaf9e805f8af872f5785f664e137b96cf285faccbacac71",
+    "ru-2025-ol-l1-3-ii": "c638eac0996b4f2129d4c95893b6416a1f18a3b2714a660db9d0c6a1e849a2ff",
+    "ru-2025-ol-l2-1-i": "802f6a28a9834d7291e56fe98fbba87bd4acb8b778bb8367e7325825ddf8f01a",
+    "ru-2025-ol-l2-1-ii": "52e32732a32cd4ae965a865f64f347ef34ed56bcd1a5529626d384d2efc46665",
+    "ru-2025-ol-l2-2-i": "e7a94d599a3e9329c506450923a5b803d7e8aed38aaa079550fc5340e077e8fe",
+    "ru-2025-ol-l2-2-ii": "307c709a936f752e6ec00d82b2927fa7e3e19b3969247856c45227aec6f987a0",
+    "ru-2025-ol-l2-3-i": "9bd88841973979894f118210c364b80ba135e54cee282a0dedbab551f615b732",
+    "ru-2025-ol-l2-3-ii": "a6fde81701ef91322ea7e66ff1bc6d7e37ec369d75d5ace7d62b49a845893368",
+    "ru-2025-ol-l3-1-i": "e3361474e6d8e88b98a920fc7920b76b34dff2beebabb21dc6f4c7c90e22f2ce",
+    "ru-2025-ol-l3-1-ii": "b90c625a7b7dedf70055a7475711100b0b62ecf5e659ff84a43fc034a18b44b5",
+    "ru-2025-ol-l3-2-i": "04326e4493f7ab2311792c277b324058572edb48999150e488895e2f20af69d3",
+    "ru-2025-ol-l3-2-ii": "441cf3f89ed412372630aea603905682fc8616db487d21be11932983626f3ee0",
+    "ru-2025-ol-l3-3-i": "d88b0dcbad64fdb7319fcad88ec2f57b8c157664d616d46bcd77cde488ac5fb0",
+    "ru-2025-ol-l3-3-ii": "8ffc0983fdfc83c14aaaa5e3ac04f6064201c3a976d4fdbdf038dedd1e450c92",
+    "ru-2025-ol-l4-1-i": "b3f0c17b9ca67c952d33b87007adb3419e3e939fa12c7128b3bf8e270f007314",
+    "ru-2025-ol-l4-1-ii": "66c166bbed4c7653da856b6b92cab08d0808c68957051e9a67fe2de439483a51",
+    "ru-2025-ol-l4-2-i": "83c77c2caa03186db4f2a70ca881df785df0fdfee69619a697f9c2bc7449ec4a",
+    "ru-2025-ol-l4-2-ii": "18186d252a2c252ab2d26df44deab3a358be3a2184d3b3b207c6151466a6a662",
+    "ru-2025-ol-l4-3-i": "3dc1a523d81ae4647c48786664b13ba0e45f2b92f493c94176461bde5cf08cd4",
+    "ru-2025-ol-l4-3-ii": "6d67c617af862ed93646cffc21bc87c63aa911b2ba2c604031dadcee4164daf7",
+    "ru-2024-hl-c1-1-i": "82f7a5f3f16488967a4faab7357b57b1fd829100460417783eff0d5c75d34768",
+    "ru-2024-hl-c1-1-ii": "6938975da5e0c62e8f803ba27368fc4ea0dd0e50219e0cdda3f3cef82585dd76",
+    "ru-2024-hl-c1-2-i": "449a55feec19a8b96ecb2db9b764b705308f1d6d1b8ce85f1a79c4845985b892",
+    "ru-2024-hl-c1-2-ii": "f76e251c5f4da5fec58fd15670ab7a64fc845517d546ee14868692a1d2baf2be",
+    "ru-2024-hl-c1-2-iii": "da97bb5dcd7a71c74ca865cff9b8cfb48b25f481bccdfd21f6b36b8002e08705",
+    "ru-2024-hl-c1-2-iv": "c4d6c000ebd5d5e30185ebae3b1526d326c6b44bd19c56860fe95872adb3e543",
+    "ru-2024-hl-c1-3-i": "3d2203831a2645d44a36d2cd1e26c150ffda2847d52ad4781ffb5678cf39dd63",
+    "ru-2024-hl-c1-3-ii": "4fe5f8c7107a88abbd063716cb26183c989967c4fb61019a1b478612dc19ead2",
+    "ru-2024-hl-c1-3-iii": "41e711f7b287e78b98cbe9e0c979a4c16b69d7cc114b0df3a5d86601342bab15",
+    "ru-2024-hl-c1-3-iv": "98d059660dd6d019cb98270c586817e09137d90856589db0541857a8899a12cd",
+    "ru-2024-hl-c1-4-i": "94e03a527ad3d1fa73795cd1c25994e7ba4e009fec75a967e40fda6923074ebe",
+    "ru-2024-hl-c1-4-ii": "fdb7b91d1669d22c6e80511b1d9c61c34ae769cae962ecb88dc8a639cf2db5bf",
+    "ru-2024-hl-c2-1": "f71734f539188014167cccc881f17056ff0ac09818fd488cb6f61504820d97fc",
+    "ru-2024-hl-c2-2": "36e302eb40c8b5d78bfb8570675bc3f5681fb09e11aa912eec2fafb0a5ce485e",
+    "ru-2024-hl-c2-3": "3748d13db71817d8dc4de7e239960a0e9821f0bae76847b43476ed5a06916d7e",
+    "ru-2024-hl-c2-4": "9032f578320c3b9e666bcf7193d61b9e3f9eed18c68e56552ffb2beadfe93402",
+    "ru-2024-hl-la1-i": "f9d23201e40b2d8fe8b058187d572c9d9497ffec8d22957375102473c3cd88ba",
+    "ru-2024-hl-la1-ii": "1de90e2da57d673a57775df579767a23fe89f32110c471ca1d3fd59ec63dd69d",
+    "ru-2024-hl-la2-i": "2b2119f8363d2254e81b2e574942893cea84c3b472819a5458bc8eb078786fdc",
+    "ru-2024-hl-la2-ii": "7fd9c0f4dbe35495ddab39958c667aa5f1c8166154563ebc33585d72188e8f81",
+    "ru-2024-hl-sd": "331411a5d44bdfccf3c3a8a4dcf8be5c6393c2c9c71ffd6ca15b1c5367cbf1e8",
+    "ru-2024-hl-gr": "9d00bc3a3b3e02d139dfa54b8bd0e7a2d035202103db8a8dfedb29dcedcd890e",
+    "ru-2024-hl-se": "ee340b9e2405cef046356349a1b17af2df9c1bacca72cb158b1dcc1beae05c01",
+    "ru-2024-hl-gw": "d74845080484ec33b6facae613936655089c70352170b723cbadb8a9f9919b1e",
+    "ru-2024-hl-l1-1-i": "8827eb0ffbc90f7a7ddbe4e395ef651ff4e3955a893679c56f25c7873efee891",
+    "ru-2024-hl-l1-1-ii": "61a05995bb725be68bd6591fcd08d6754c56f43b0e0528aae2c84536a77ff6b7",
+    "ru-2024-hl-l1-2-i": "b7f22b155f7f6de97538cad1fbec07edbeb4aa41658c4df612767eb8b646bf3e",
+    "ru-2024-hl-l1-2-ii": "cd049706288d6e9391a4e20699f32ca0770de8c171898a2043fcaaa6afbb032b",
+    "ru-2024-hl-l1-3-i": "aea6e63978b0f75eca0e3847854f1dab8b5f8e05c81f89e90436ee1417188060",
+    "ru-2024-hl-l1-3-ii": "4296ef3ae316d9d2e138beb03f558b7eab1a2d54e2a4cc0a7eade99d4048db86",
+    "ru-2024-hl-l2-1-i": "c3231aa9d02b98a34afd619ae73f05da278f20794e87942967c35488465b9860",
+    "ru-2024-hl-l2-1-ii": "c2259de1fc7659d6b6312f25ac331acc485a76b7a3f8ce47b90178276173ea31",
+    "ru-2024-hl-l2-2-i": "a15716ea3263d5afc30db85f4e8bacb78c4bf1b9caa03911c9e3faf99782a20f",
+    "ru-2024-hl-l2-2-ii": "a53a38ca630eefb261d1b4f04586c5c9eb4311d6f5c2e2504dd0055413a50912",
+    "ru-2024-hl-l2-3-i": "f7d428985a30f54d5f455fbe2ace3a12bfc65908431fdc8d8924278286f56f52",
+    "ru-2024-hl-l2-3-ii": "6233700bc57f883c8b4a988c60640058274c97a373f00b1bea21e6011c4d642f",
+    "ru-2024-hl-l3-1-i": "7d5c391f30b9622154ee2b9ce13b786205146be46fe1eb2fc62efa13e376a92e",
+    "ru-2024-hl-l3-1-ii": "8fdefb0ebe0e9d61d281ba986ca49007cad977f1ed41241e055cafce6d304b18",
+    "ru-2024-hl-l3-2-i": "ed14995fd8bafd45b491037ac984c8d33484c2bd1772a35dae065d548166a412",
+    "ru-2024-hl-l3-2-ii": "b3bf4d6db2c24611927b1d18d942c45b2d7d1a8567bf5fc3a4dfbf22c53aac0e",
+    "ru-2024-hl-l3-3-i": "574273113d0e46148d9876e3c3b547d0f575bc7f637aadc7185d7f207be9be69",
+    "ru-2024-hl-l3-3-ii": "d8fdf7973e9fa4601245ebad4d30d59510ad53155f60ec67064ac625aecf0083",
+    "ru-2024-hl-l4-1-i": "a24f12fe4a8d3fbd8d355d92625de59ef6f54770876c2e68eab3221a6dfb37c9",
+    "ru-2024-hl-l4-1-ii": "10c06c77493ff8d83f588ec66d61fd45ddec82255dab72babe71d46f622a6b47",
+    "ru-2024-hl-l4-2-i": "7808891393f0b67d2774c9dec4fc8ce779afca0925b4031c3c58e2dd6410746a",
+    "ru-2024-hl-l4-2-ii": "a8b236066bdbbeb8d06e2eb51ff22d7372fbb006879a90901db5981e17167e3b",
+    "ru-2024-hl-l4-3-i": "6558b5a5a3f5541d247e868c57202fd9f06789783237c0501527bb8e7007d0f7",
+    "ru-2024-hl-l4-3-ii": "395210c6deb5d3380b453f9abb9d8366d9aa8a088fcc2b5efcca841de22be6c5",
+    "ru-2024-ol-ir1-1-i": "bb8baf697e7ed2a4ed994b565d4a5b08c098c9a1793796821a3603929ba0e030",
+    "ru-2024-ol-ir1-1-ii": "fefcbb65b58b39babb5df793d9d2229b519a1e424bfb69a05cbd3d42a3656154",
+    "ru-2024-ol-ir1-2-i": "2b01c6348ec9c779647a8bcac8aac6767d6d317e137a817220554ef63787e225",
+    "ru-2024-ol-ir1-2-ii": "f313e3e9dcd8cffc0c7f1f1c249e884076e2dc6ddc599c8090bc8cadbff69a7b",
+    "ru-2024-ol-ir1-3-i": "a9f9557667fcde455be39e602477c95eb9072cbb263b3ebcb5daf16f651788fd",
+    "ru-2024-ol-ir1-3-ii": "41c4183a8c48e860900e9cac8cb045dae1ed34639ba848be40483a163453aa3b",
+    "ru-2024-ol-ir1-3-iii": "de7be2207d70ebf0baefc312815004416c0b54cad914477e9bc6c206890324b7",
+    "ru-2024-ol-ir1-4": "8447a4ff1fe00e5ce5e81cd08e13b925e8257e2819b674f6ade6cd6776b2ba9f",
+    "ru-2024-ol-ir2-1": "0a8f27d64cf5a5c7ff62a9f8b5787768a0f3e791bef43b67b91ad4dcccd36e90",
+    "ru-2024-ol-ir2-2": "217e00ee7fb58303382c015497213898ef7d6d3ea125311a6592d3e5a1542370",
+    "ru-2024-ol-ir2-3": "bf9028850c4cd3720f7a7f70cb5bf9763c033358020a38acf75313b9e4be5c85",
+    "ru-2024-ol-ir2-4": "ee446f0c2ab5d94341092713002188229ee491a0863b795bc179b46146724dd1",
+    "ru-2024-ol-ir2-5": "249f0bb0c83a7454b29b87f47b16f51faca58af0f01a0ef9adfd903d365925f6",
+    "ru-2024-ol-ir2-6": "1f21f3c4de0bd3cee60544873e13ad298de95e0b18280b948acefed8cdcd6ec6",
+    "ru-2024-ol-ir2-7": "d43eb5b737f26c2e22c6bb62460e225db8f08048cfb4480260063d061052bde3",
+    "ru-2024-ol-cd-1-i": "7ec53d7c06cfdbcb302d5a49a022635a7a855f195c318e93b6666add6e069e91",
+    "ru-2024-ol-cd-1-ii": "da910912964e362e9eae806f81ac153876449665d09ae1f823fc353e3ca87996",
+    "ru-2024-ol-cd-2-i": "03d4f26282f2377248ac166f2d42022e84437b82b9d0c84cd0f1ff6dc3304c04",
+    "ru-2024-ol-cd-2-ii": "733b98b0d2d3dddcea0ec598f7dc9e8a1b3129bef941ff1b77adcbca8fa0c503",
+    "ru-2024-ol-cd-2-iii": "99bed787716615d998f10b2a713b37867e66d670a71030b97429cadca18a2e02",
+    "ru-2024-ol-cd-3-i": "67c0e95f939f3848fbfc2f973e7e19c6e5431072e7fa46309cd920f814c47f59",
+    "ru-2024-ol-cd-3-ii": "5b94f4dac9f6b24f6dd858df979d467a905df7f3cb868c7d2c77c5c22f3e12aa",
+    "ru-2024-ol-cd-3-iii": "0dc218e5325536db533d8fe6832d512aa6d656f993e2a529757fdc4f508a39a0",
+    "ru-2024-ol-cd-3-iv": "95848fdf17671e5dc97e637981c9fa89be7780af65f4687c5397af2f36650edc",
+    "ru-2024-ol-la1": "05a3415b84ccfcad34a35a2c136ae06488513c56ad0d2619158430288f78d9e2",
+    "ru-2024-ol-la2": "eda6a1ece843e14ef79bacb2f2cd234a5b1f8d8fb6831b154bc66cdf0adcd796",
+    "ru-2024-ol-mm": "71ef74d15b0a45326a1e024d18df10a98ecf1f159db4bef135d46f2f41979928",
+    "ru-2024-ol-sd": "d5362556c3d2a5fc44062ab6cf1fae9ca5b984a656ddc50e21c3ab160e8269bb",
+    "ru-2024-ol-sa": "548b09a1c2c766c674e49c1301519f3c1ee848390cb8870715761ef0fbd65762",
+    "ru-2024-ol-ew": "95939ff33a321c7ff361e8ac42d79c3d8588e7bef3d11bd2de183b33e00281a7",
+    "ru-2024-ol-l1-1-i": "dd034a59bade78aa0610002b7385582dd8fd1218ff34bff84e0bcdede7f1ecfa",
+    "ru-2024-ol-l1-1-ii": "462720da9bbec846febf78d3d45b8ab531aaa9ab854156651d072c9695d3361e",
+    "ru-2024-ol-l1-2": "9f5968904f2277ccf47f90bf2b1cc294768913f7b9769288be3d941d20db7690",
+    "ru-2024-ol-l1-3-i": "e124a45f2e97c058d393646d3d0f1cdaf5cbdb85a6e365af344f3c376e5d6fb3",
+    "ru-2024-ol-l1-3-ii": "5eb31ed598d3ed0208df81754810b50f1dd164310ebf442054d8a8f5e9b06b7f",
+    "ru-2024-ol-l2-1-i": "0b96ec149661fedd9bf3dc21ee2da806b752c3ebd27917b9436d50d48a09c87a",
+    "ru-2024-ol-l2-1-ii": "009ca0efe5e75af32008fd723d2712e02876006e8802fd14810ea58288450a33",
+    "ru-2024-ol-l2-2": "240f896456e931a05af6174ec06129d7585b52d2682d00baa47fcadfdb89de9c",
+    "ru-2024-ol-l2-3-i": "92a6d756e7419e2cef6fa105fa0aba5e411e8b666e1bd5059d3e11c80f5deb01",
+    "ru-2024-ol-l2-3-ii": "c7dd048f2a7235ee4d4b8eea9409a099656c98004058749e6cb70aedd9d132da",
+    "ru-2024-ol-l3-1-i": "e085cbe0b6025b92014d0e9beea5e8529f4ca851aacbf943cd52071a36d2710b",
+    "ru-2024-ol-l3-1-ii": "38a2a030e2a479287de7a69bc019de4f3d54768f39c00ede4a68f6ed8415e056",
+    "ru-2024-ol-l3-2": "0c0f825bddbe29e072cc434af809c6cde820e9d49d71a36ee916dbcaf46d9e3c",
+    "ru-2024-ol-l3-3-i": "3a5d1c07852e532532699e4ceb39968bc77e17b0410c9c7f6406b3dedd5f945d",
+    "ru-2024-ol-l3-3-ii": "f443907728d9c7f7910666dfba4d3d1d9f58eb32eb19fd087d2a4d8d758a1568",
+    "ru-2024-ol-l4-1": "cfda0195c0b149b7404036138239ca9ea53bb8226db5484785c910cb6c26c2e3",
+    "ru-2024-ol-l4-2-i": "94bb22f51afc630820144eae74a1d8156b533ccf9b4350b3e9c293f50ee2aada",
+    "ru-2024-ol-l4-2-ii": "4e545e1b5033e423b0a72fef83b87185586a8c04266de43e13e8376b67e472ae",
+    "ru-2024-ol-l4-3-i": "ec6f5e577ec4aa9f7deedc797ee2219735e4c52877fcd1917f4d7785dffb5ef3",
+    "ru-2024-ol-l4-3-ii": "77bcbdd1ea0053af43bed38a929d1b7cbdc2cc01fb6757603baccccf73a9d56e",
+    "ru-2023-ol-ir1-1": "1d67b3cc8fb2e1c544f9b7c9f44fc2da0ce7b6d9aa8f6b60ecd5abd50a4d3e8a",
+    "ru-2023-ol-ir1-2": "fd8d5a884a1aadce4e251e25b05229d9398ee448335c4b81f1f6b4ba228bf995",
+    "ru-2023-ol-ir1-3": "fb074544437a6f14603dcc518640e9086c16ab0263fe58442a7c94ff2dbd3814",
+    "ru-2023-ol-ir1-4": "606dd500253e4353177dfaee242ca59dced323b55f41ef7019183a1808d7c790",
+    "ru-2023-ol-ir1-5": "ab62ea0df16a285916a70107e6f3b9828208802aa23a81397307923e5eac89d2",
+    "ru-2023-ol-ir1-6": "183d29a646a67b5524737f7a8841297fcf69bd7860650b1a2ebb05a104fca131",
+    "ru-2023-ol-ir1-7": "8a66ea6ef277d1a7a2b2948fe2569340d7e49c995b8fd2977dbd6020b384758d",
+    "ru-2023-ol-ir2-1": "0e023cead90352d34242477d3cd316bd5173f302332d8608ead6d5537569ab5d",
+    "ru-2023-ol-ir2-2": "12bc53ad3dd4657c2c2ad7dca2f52506eb15f9e3f1f7c77e76e029fd39bea337",
+    "ru-2023-ol-ir2-3": "ebf82b3f450e9dd438c0ed45f555dcb1be6dc15795c04542d70556a771428a04",
+    "ru-2023-ol-ir2-4": "238793a265b6a70ff59842407225ff2212edbdd9ecf96590d0bc2115dd51d69d",
+    "ru-2023-ol-ir2-5": "6c26cb451c35514d461b9a27c5d49f0b2293fc5fa949f7e5bbc75ae367892fe9",
+    "ru-2023-ol-ir2-6": "3d4a5211b07fd0ef4dff65a0a9d0e7ebf77a92861e3f827c0e1b2f6757cb0607",
+    "ru-2023-ol-ir2-7": "79cf232433b20ac455dce72edf2f9aa9ca217532fafd4126b8622cf29fc7a08f",
+    "ru-2023-ol-cd-1-i": "415ad20b80d24c86cd84778d4a21d442d563e00fce92890614119e84fa6f58f6",
+    "ru-2023-ol-cd-1-ii": "51a6093b1449efc1a4df8c2e4ea5f9dd0a3c710712983d0f505b3aa714d5e18f",
+    "ru-2023-ol-cd-2-i": "e98da8bb66c1bf6374ce5b07f3a372abf5b48a6310ddb697d279ede96a7fb207",
+    "ru-2023-ol-cd-2-ii": "5cfa32aa7257f9cfaf08806b7ad5d6cf6bfaa74588ce643eea1185d27fa16435",
+    "ru-2023-ol-cd-3-i": "1022ad5cba79c5fe5d7387df6ba3be48e3079d459b3f5984471f0f8ec07d4bf2",
+    "ru-2023-ol-cd-3-ii": "b4821b83a6b8f51bbb90cc1bb0feaaa2dd4bcb4877232214176b6bff4ff03bb0",
+    "ru-2023-ol-cd-3-iii": "9360cc3436ace5e4b925d198ffbe5539c111b4557acb10cc1cac8afe1f3b432a",
+    "ru-2023-ol-cd-4-i": "79ee3485b1bd2d22ba769ff97da59960a2d691103a67a6fe7ffb6a033293cc23",
+    "ru-2023-ol-cd-4-ii": "352d1fcf4ec4ae8a9575a017881b5cf30161e3ea53c4bc2ccd97ea7a1baafc2d",
+    "ru-2023-ol-la1": "eb9c44c349e1674e24c6da7202d9aecc76c618d13e4fdb135ff1a2ea4fb29caf",
+    "ru-2023-ol-la2": "d00e0e2ad1d33bcc6b122db4a8ff3ae3cba804a7687ab0ff8f7c0c68c7c8c8b7",
+    "ru-2023-ol-mm": "4016e24156fa1c860769b2579f83c3ceb3473e30b603b6779db33d3989448d48",
+    "ru-2023-ol-sd": "f8c9d4576dea5e0e784d41310ee9d4070e13405327e33387103e55cd78b4063d",
+    "ru-2023-ol-sa": "c17a4411ee046ceffda6dd0bbfb0ef618091398978c49f0fa3bcac1e7638d1cf",
+    "ru-2023-ol-ew": "c0385b2b775bf1d62f7e5bc0d07da40b3e4885a5991484dd4fd7666eae3030d9",
+    "ru-2023-ol-l1-1-i": "e8b5d8c7f9e682253252c975e13615c72330ceaebf5ce4764ae8fd192ab42f49",
+    "ru-2023-ol-l1-1-ii": "68afb20b65a6ee055c8014604c7ce9b2479dec6efa8addb9fa8b53e99d9b14e9",
+    "ru-2023-ol-l1-2": "72ccd544d40497a4369ad99352b4dda41dca41c1919705e3dd41887dd377ab88",
+    "ru-2023-ol-l1-3-i": "afca49ab0ed9f41b24d640b500173ae7f1a45c64a52e5c5f89e3b8ef9b1fa32a",
+    "ru-2023-ol-l1-3-ii": "c30f33e0b0e50aa47191f9e517d4cea1a35f14da7ffaa76a33c217a67697c43a",
+    "ru-2023-ol-l2-1-i": "50085eb23de6188b373cb62e35205e6de5528fd0d2a65107cbe85fb0a55c3999",
+    "ru-2023-ol-l2-1-ii": "6cd42785e31602c476869f47fc5f8c79cb9cc2247ac061fcb400f16fca400167",
+    "ru-2023-ol-l2-2": "e7379b393891c31e758519fb0b793ce44d2af04aebbbb9ce27864e61fea1a644",
+    "ru-2023-ol-l2-3-i": "69ec191bda9c2fd41ec31d2170a48bc9ce1f60f828e9d3cffbd84670add357d9",
+    "ru-2023-ol-l2-3-ii": "ec664d032b289dd331e1c03c76a0fc16362a786f5961fc55faa169042154752f",
+    "ru-2023-ol-l3-1": "50836a5ab9899604b6d5e02075b233e8550615616a8766581e6c6b5d9091d2d4",
+    "ru-2023-ol-l3-2-i": "87cfeefec61c443c7dc2f8fef0148e7a6c948ce4b0cd3c6fd151094567557459",
+    "ru-2023-ol-l3-2-ii": "ef44b286e75cd58a56033a0653342a913e1f3d625442983071bbd7ca999961b3",
+    "ru-2023-ol-l3-3": "eab80fc5e882dbe55a8811f8253216728a6607ec0ceeb42f8bf87cace1d6b236",
+    "ru-2023-ol-l4-1": "0b13f0bb746010f49d5daf8502feca95dc71690d3122801cab9b2faf4b254da1",
+    "ru-2023-ol-l4-2": "6626e22a74939d5f656b7e098733274445c612857637bdaa1e6dc6c394da21ec",
+    "ru-2023-ol-l4-3": "2a48ac9f8e6d714418f7add65d60333f290e7be00a13dc4300dd2b497fc35e1c",
+    "ru-2023-ol-l4-4": "0ceaf34f210e2c2af1216adc36413e40b2e14a8e04b1bf1e8d94f24a9c5b79fd",
+    "ru-2022-hl-c1-1-i": "7eda613435aab4f0ee22ffc0c43e3e00278060395faaab24577cbdf723071a40",
+    "ru-2022-hl-c1-1-ii": "522ecb1ef03324e5349eec2e87b3252b88e6709d8483e22fb6630b3f691fd532",
+    "ru-2022-hl-c1-1-iii": "01b97f28d462ab6d702c5d07c5ea3229f89579aee86288e84c76f043be61bed0",
+    "ru-2022-hl-c1-2-i": "b1130eda340f841834c6d036b878afca4c958d9a4f4306af1caead7af5718ef8",
+    "ru-2022-hl-c1-2-ii": "fa3f281551f17639cabe7ed3991683c6f0dbb041352fd5c5e25a2a6289c33177",
+    "ru-2022-hl-c1-3-i": "77a3484943b6e04952c3ebc912ee407be747930e3b313bf21d8b761980143d58",
+    "ru-2022-hl-c1-3-ii": "344facef6cd5450e4496c07c9eceaa3045f07f64c53b3dd2dbf091ade91fb932",
+    "ru-2022-hl-c1-3-iii": "1fedf4bad931a2f6635502f27b98e8e62c9d25b139353156f1965a56eb5585b9",
+    "ru-2022-hl-c1-4": "e228da2c0d1372e6a99f9ca058b9e8ecbf3eee9f1d8d95a21a15e0f7f8157158",
+    "ru-2022-hl-c2-1": "fed4f946f659c6f3790aceb62ba403f31a49f5588b5f2ea06dca7dc8871ce885",
+    "ru-2022-hl-c2-2": "2be3e4e513e51e1a7a70b2c8312c7de8ace814693a67e3175efd2f5e5f7ac31d",
+    "ru-2022-hl-c2-3": "6ddc31c234d760aecf99d95270e0f07bc8a622352370ff1f4537bb048384a926",
+    "ru-2022-hl-c2-4": "b284f13db6b52aed5b729c5bd7742b041897f5b5822e9597e2c7a500cf0d73e2",
+    "ru-2022-hl-la1-i": "66431e53749efec9254b503cdf6483769d0d9058166dfc68f6001f238a62f6c5",
+    "ru-2022-hl-la1-ii": "9a55481685b98d8f65c5aceded98d8f3c57e3debae886d23cb73da512ab484af",
+    "ru-2022-hl-la2-i": "b5bcba97bf420c6790e4be29fab5808e00ab31f565fbc394b4fd404799bcf688",
+    "ru-2022-hl-la2-ii": "425902094008bcde62dc4ac522a2fc1b254f1dcbaf41a801a63518c6f414474a",
+    "ru-2022-hl-sd": "f87ec2a52c9db45bb83ab40c9526d892932ef2300165a3f2a9f7b4fdde46163b",
+    "ru-2022-hl-gr": "1fadbacd17be96da6a8de5e7a279c5874a0cbd60b69a1e82734a958f42304ecb",
+    "ru-2022-hl-se": "22d329c535199bbbc7291d4e7d34bb809610fb085a6e8c7a5bc1b929fc599527",
+    "ru-2022-hl-gw": "7073d7452ede978d28de6c8a146fe5208a47532ff3bef28d2a12bc48a4074ed7",
+    "ru-2022-hl-l1-1-i": "94945f3e1309cd0b8ec1bcc15a70809d99662213d0d8d2dbbee2cab25f95c8b3",
+    "ru-2022-hl-l1-1-ii": "3b18aa81280640516cdcde6558b2f9627058df6d3acb58cbafc752a4d0652b91",
+    "ru-2022-hl-l1-2-i": "20dc808f66428bdc776e9dfc90dda553970916685a63c04ee1b180e258547b96",
+    "ru-2022-hl-l1-2-ii": "f9d8a19954015e1db97ea77e37390d57896fa27ccd0e38644af5cffdc3e63962",
+    "ru-2022-hl-l1-3": "71c3fa94c6783427fe20d9d80b4a4aad271c73cdb715a7beffc268585ee1a911",
+    "ru-2022-hl-l1-4": "2a36adc61393271c2641978c4a5c44463b8f525dd8e1869dd6b4938bab53a664",
+    "ru-2022-hl-l2-1-i": "46410394963ee2991938d072be5a282e6d286f1d6c21e38965fe975c1470a544",
+    "ru-2022-hl-l2-1-ii": "9b8b760ffd8c47e182d3dcc5cd9e1bdd031e7626c8ea56a7163b0a36a9bef696",
+    "ru-2022-hl-l2-2-i": "0cbc886db7cbe31fee4280479f92c7329e0639d89da2b6bb32d8c711e75459d7",
+    "ru-2022-hl-l2-2-ii": "6d5391f063a4d7fe88e2fa3f7d2faeb59163aa2317d623c34e783a76e65e461e",
+    "ru-2022-hl-l2-3": "47b9b96137050624d10bc6d88b7ccfe41567a7bb5d5c5ad2d0dd71c0d2998a43",
+    "ru-2022-hl-l2-4": "3274d37f49a5d901bcafcc46801dc7a3e565d6132d4b9b606be74e27ecd0b143",
+    "ru-2022-hl-l3-1": "9ebd2af6ec2a6633f5c443023e4007a7e018667c9a54e06f738ee2ca06ad4f14",
+    "ru-2022-hl-l3-2": "b79c290f6f6457b55098c6e5c099cf025db49518e16ae9dedb0935ce0cde456b",
+    "ru-2022-hl-l3-3": "eecd51bea8a069620a3e17625d260fe7cdaa3969f3f38cb253b2e2fcbf767a36",
+    "ru-2022-hl-l3-4-i": "9b4832722a89aeef5f937ef7cc35a6749a12117ae5a704857a4c2e2e26093c49",
+    "ru-2022-hl-l3-4-ii": "07e5ee9610ea38e961fc78854a6570a89df8845e1324b1bb779004878e8b5b77",
+    "ru-2022-hl-l4-1-i": "f091ba158d2196a4c07900ceb95ba39bbc51a9a16186077aea4ae2c5ced34d7b",
+    "ru-2022-hl-l4-1-ii": "2b90b7dd94797019901d49b9c87bea641e3127b4ac2ebc11abc1ca549a35c3b9",
+    "ru-2022-hl-l4-2-i": "633a888f96b6f442db36ff232ec27b4ad04740b6b1996673a88981d4c5e42fdc",
+    "ru-2022-hl-l4-2-ii": "b6fe25871237201841c6f379e2f68b63a66b175a12b70f937dee7178efc8a088",
+    "ru-2022-hl-l4-3-i": "ae6b001f7c8ac1152bcac02be0129896865684aff5ca9d1d5c1426facb20cea1",
+    "ru-2022-hl-l4-3-ii": "cfc8a8470ac817b6a72fdfbbffc2e22859e9f151ab8d29b9e09d743d460d2721",
+    "ru-2022-ol-ir1-1": "5bbe879e2e9c239fbc4f190bc23822e49a1d6affa4c64d8701a688abce4de69d",
+    "ru-2022-ol-ir1-2": "7f074b7e8f702ce74f28482e3f00d54015287bdfb5c6757650c307f3b4613ba8",
+    "ru-2022-ol-ir1-3": "9b6579f17bd3dc3c582811458d5770437fcf6745bb146db8e6a06488737574ab",
+    "ru-2022-ol-ir1-4": "097404612b73d224efe7a547a1c6dd9689557cee41dd38309115036740c480c1",
+    "ru-2022-ol-ir1-5": "f57a58b308d2a49b7436e2706b05c7ac9b202b85164e416bab2ccfec8f3fd15e",
+    "ru-2022-ol-ir1-6": "8236adef30e73184fdc341a8932d09fc1f27f07c02ab3641c4087dcbf044fcd6",
+    "ru-2022-ol-ir2-1-i": "b19e312d817c7fa9325edf7317fe4ba766340627ef91293259dc34d4ea94088a",
+    "ru-2022-ol-ir2-1-ii": "ae4ebc6e49d6ac1dd8e0762d7dda9065aa6a447ab0cf55a1ea622f86f8d96ccc",
+    "ru-2022-ol-ir2-1-iii": "b47a2ca776860326daaea31434b2489a86760a5480bcd9a5844694f9aec00b20",
+    "ru-2022-ol-ir2-1-iv": "2c3eb59b96571b78b894fc177bcf2c49347014acb4c0154fe6b684ad68056185",
+    "ru-2022-ol-cd-1": "d15af3c7cb70ce9d91849a4a0b73c8d2026bfd1d6f174bfc95b1a230b9cc7f74",
+    "ru-2022-ol-cd-2-i": "48883ec799441dd6355c6cd4e24e367c9e911ab311d87808d2fd7f1eb1144507",
+    "ru-2022-ol-cd-2-ii": "0881bb9c7c56b9bbacbab56a1fe31cf3a643250b0db3d788800d6b01f2fb1ef7",
+    "ru-2022-ol-cd-3": "57bfe8d111559a2c39ace099b6ee36761a41f938da7403d304399665c280b6aa",
+    "ru-2022-ol-cd-4-i": "49bc365d1e45d415446e0f5c86faf08cf242331eb5d373f5c3babcba6cc0ee26",
+    "ru-2022-ol-cd-4-ii": "b456d0805c2012fb70e69b0f4bb15a7409eaa73f60e7c721dedcbd26bdedee0a",
+    "ru-2022-ol-cd-5": "7e29666f9af338b4155cfd5eb17e89392fe53e419b977ca1fc85415caf23d247",
+    "ru-2022-ol-cd-6": "c32fcaa56d6c1c64178148be66279df1a8cf41bdd8b19c4af6d997cb206607b4",
+    "ru-2022-ol-la1": "913583781adf31c0d4d8313a58c8dae3dbe5b613d0dc57b81338b5dccd05e73e",
+    "ru-2022-ol-la2": "cac755bc4f259ade177d9ffafbc40f66176f7aa370296f22a5ad0c4490716252",
+    "ru-2022-ol-mm": "530e6adf91ca0defc50ce8efbf6601bbdbc3e96d1b28164502bad6c3227b51f7",
+    "ru-2022-ol-sd": "d0890bb5797ae040e6c449c19232bb797d4f5d3790622c74b0e53a3f256a7b8b",
+    "ru-2022-ol-sa": "c945f624aefcc83d59ea8cef7f0a8dcaf65144167c838f0d009593c378c7fc12",
+    "ru-2022-ol-ew": "daa96ceef9671be38717e30c00db0a3c7d4738c0e16d49906a7f6fa825b41936",
+    "ru-2022-ol-l1-1": "2d292cc59a6ec49e8a3ad67fe9c4fcb524037e264755797c421d99eaf1db6ef4",
+    "ru-2022-ol-l1-2": "bdd53032b074ee7ecb3ac7785fdd2bf53b3d7193efbba4d252e7ed4815f50895",
+    "ru-2022-ol-l1-3-i": "4e1f7bebb34c1caf5f2c41c82166a8530788fab51a56a6903dd6e4b309f7b14a",
+    "ru-2022-ol-l1-3-ii": "a2577992c59911af2a66393dcf5ff7836b88367d53616604667be2b583a79c2b",
+    "ru-2022-ol-l1-4": "d0f392af732427cc6b9385bf9589981957d4c3900e5bac181ff59214689a52bf",
+    "ru-2022-ol-l2-1": "3083c0fe73b6b547909767dc699681c744bcdbbd314ac51cac6350c5941c7b80",
+    "ru-2022-ol-l2-2": "b343657fc596229b01d675e0ff6790ce9ff2bda73297029442188a351952f26d",
+    "ru-2022-ol-l2-3-i": "734fafd4b0993b91e90cae2ea94dc1f6af3456076a34fc5b74d48272cc095cc7",
+    "ru-2022-ol-l2-3-ii": "a80cba087b4b4ccafd9fb18ce9eb2b0d960f00cc487dd1b10c673fac6c48ad29",
+    "ru-2022-ol-l2-4": "e1db70f5563038d2230324b017461c3779ba8f5449508ed8a64b5607f2de046f",
+    "ru-2022-ol-l3-1": "f8fa86dc935928b3e7dfe3ba214280a71c83200fb696fb538105b4c3417f0793",
+    "ru-2022-ol-l3-2": "16a0c38457425b8e8f2c757886b096fb51ad1af5574ba3b0f80a1a93807401af",
+    "ru-2022-ol-l3-3": "025bcc5ede44aded76bd990ce59b9227052ff5232b57aa2eae79874a91ade3be",
+    "ru-2022-ol-l3-4": "eb49e99ef93eed32368a2da4f0fc53b1b2ff676d1daca7788eed2211ba334e5f",
+    "ru-2022-ol-l4-1": "de37c66f813a41c335c13438e93852d62631aec59487a9d5d87240018b2caf6d",
+    "ru-2022-ol-l4-2-i": "4ef5a78fd1328492c7b44bac05b800c0356567258141976256d0fac6956185f2",
+    "ru-2022-ol-l4-2-ii": "3776a2baf58249848e35381c505aa05dbb73adac4449c50364ac1fc8925b1ac9",
+    "ru-2022-ol-l4-3": "bdd92a65a7ee9acf49c8d9ead3df56334de2c796c5f40acd8766f480635b3191",
+    "ru-2021-ol-ir1-i": "c2b945779e745f8e19be4949ef1b1f6af70386cda760f331731e2764efea1ad9",
+    "ru-2021-ol-ir1-ii": "9feed06ae1cc162ec0cb1b1e40e9b1aa8421570057876a538df7d9739586bb98",
+    "ru-2021-ol-ir1-iii": "c39a63a3eaaa3e1d1f5297604eeccbc509fbe45d63456f9de141cb4c0546903a",
+    "ru-2021-ol-ir1-iv": "b5681bfebd19644abc5dd04b52117ced9bedab9c5eeacfaeed7ac6d9b06a1ea7",
+    "ru-2021-ol-ir1-v": "0d5698d6783832f24e1c923f79cfba7befc312007ae1258c5a39dcab0e515837",
+    "ru-2021-ol-ir1-vi": "9b839689e5d73bd311a62b121b435beef42bcc6b37b00120540fd1ed8eceb467",
+    "ru-2021-ol-ir1-vii": "3449a181141283db2d372565640086a05c96b8eb1e5398941864ab016456684a",
+    "ru-2021-ol-ir1-viii": "79f24dcfecde89a81bad7d1c7886a928d8ca4103c9b8d78b1dae13ad1ccf7949",
+    "ru-2021-ol-ir2-i": "142c06578ebe0a3a5d69e4e8e4d89f9cd180a263a9ceb85cf1c2171761453809",
+    "ru-2021-ol-ir2-ii": "0a20b3758d50e38d361918afb676b590b35543d80f8fb812f53fc59c38c4d889",
+    "ru-2021-ol-ir2-iii": "003eedecae5fb279605a5e37f977fe2dfbd3d4fdd4b7d657ddcecdad6a716eaa",
+    "ru-2021-ol-ir2-iv": "3f36cbf6665123d9398a4303e38d1ef64eb28557158d8aeb6bd85bf47cb42e6c",
+    "ru-2021-ol-cd-1-i": "568b1f061f5d551037a88209f0dd2c8f2127db8cdbb996c05f49c21a871db976",
+    "ru-2021-ol-cd-1-ii": "d4a3bd36f10278544a42fc4283e778fe1991f2a8fd0d57ac9ddaeebcbdb76522",
+    "ru-2021-ol-cd-1-iii": "e7b3563efc0fc09069fa88646165dab1733e6229073f0181a210649d59514cab",
+    "ru-2021-ol-cd-2-i": "e89972cbd80e7af1536e11f4329b28e27b42eba24e2b663b2f500dd90db9fc78",
+    "ru-2021-ol-cd-2-ii": "f277f077c95fc70e46452f70ab2b4f83e404bb21369f3dc98940b0902d4f28c2",
+    "ru-2021-ol-cd-2-iii": "5dc3a9868e6ec017623ad3a7f327a949467fe6511c0cfdc7d19252cb7533f5ee",
+    "ru-2021-ol-cd-2-iv": "6bc3055d13edffcbf339c06f340604f53d401c1cfbc206166d21e8318b42187d",
+    "ru-2021-ol-cd-3-i": "f003c9fd1a1cc96777941cf76ac6e4d8e919a89ccb5fd0e5539c5fb42f070a5b",
+    "ru-2021-ol-cd-3-ii": "71cbb9a9327c68a069c6660697d80104f1a6b3db234bcf0945726553ee02b5b2",
+    "ru-2021-ol-cd-4-i": "f9379fafb0c04f48710a9aa37c007e949ba11f3dee03f229dd722987e8df39d9",
+    "ru-2021-ol-cd-4-ii": "59304c7f4432ba9316f79730f836baf22d4da4dc6e4f71f146c18b47a5f85aac",
+    "ru-2021-ol-la1": "dd98e27c8bf4cb3bb03563718eb9fad68dcfabaf613a25a431368b26c381360a",
+    "ru-2021-ol-la2": "304e69d4492dc9854777dd7c687f90d616d32e33ed75de70016080632086a4be",
+    "ru-2021-ol-mm": "d8dd2adc9e736f93f8a5afff3e3e3b1de8e7aa7a4e9b26141449a152e00f9d15",
+    "ru-2021-ol-sd": "c219b8f79e925ea8a56f8476c90347cb157ac9ea891c51fa23411f0d99d5fec9",
+    "ru-2021-ol-sa": "182d153cad96da272703e31c85836e1b35836c5f67e6b30ee5fbcbbb42daddc1",
+    "ru-2021-ol-ew": "f1d7f33a1e14201cb705c853ecfc5f9ea68d4db5e65674d820ad124926bdd220",
+    "ru-2021-ol-l1-1": "230312a1f6ca2c1234796504deffe9da69bd16fe80aea38e72c75e892a65672f",
+    "ru-2021-ol-l1-2": "0e7a72f4599821313154e2711a1b09a7f9e38457fd745b6a105deea6c2189c9a",
+    "ru-2021-ol-l1-3": "90ae59f73a5581c1161883bd4d08c688c8c0e17540d871565b51f3ed6ac6b72e",
+    "ru-2021-ol-l1-4": "1f902a2b380d2fd441743b358f442afe8afa517e2f5d8116fad228a98dbf5483",
+    "ru-2021-ol-l2-1-i": "f5309f7dee0e6eb1549b36b182f7fc5fc3bf86bdfd26e766240d4bf281707bb1",
+    "ru-2021-ol-l2-1-ii": "073892bbf427a33780510ad86a9a1299de504f4ccf33edfd2e7cceacd8f762f6",
+    "ru-2021-ol-l2-2": "72a0d03e5f305a8565212e4bd9c1a8e1384c297d3716276d85f1306780abc04f",
+    "ru-2021-ol-l2-3": "fa001815628730a40790c91d8995faa86a1a0e1798a5951c28c02d47853f78c8",
+    "ru-2021-ol-l2-4": "5b90036dfe77a879573e38b6d325210cb2762598397be0d6aa89e636205fa2eb",
+    "ru-2021-ol-l3-1": "88f277a0ba4529f12e254663f09d90742fa3bf2ac18f97a3c872d361c23ff3a8",
+    "ru-2021-ol-l3-2-i": "65ff1288ece6dd774c20dd7f293d67afaa3247ecae75a554b27919171823de47",
+    "ru-2021-ol-l3-2-ii": "de04af25034028dce4d4299bc99012485a8ce9cbaa2dd4a60a0e496ae0e4349e",
+    "ru-2021-ol-l3-3": "acbe05eba20d08e372012bedab67d37d3c3871f7cb0d35e297b7c99710f425a9",
+    "ru-2021-ol-l3-4": "8bbd48e482a2a2eeb46221f3d04574d9ff59f9c4e38c223d85bc5f5d8c24e24a",
+    "ru-2021-ol-l4-1-i": "3bd8a1bdb5b5762f433207fecdb2e99a66947e9564a81a7a1a0b5926b1c42547",
+    "ru-2021-ol-l4-1-ii": "dd4c3865a370eeea7d6d6ae5ffbb48588c9d7fed85693e1b6ace5423782307b3",
+    "ru-2021-ol-l4-2": "790dde0c5a62c71f08fc894a02ca7e1b57d0112e59addd384cda8e72aafd84ab",
+    "ru-2021-ol-l4-3": "9fe753c5279dcbfe700adc9d5142434870cb808255e5ab0faf2b897d2c0e3915",
+    "ru-2019-ol-ir1-1": "88d78ab9874117bc10d0a153ed1b535bbb2571639cd11502fb29a5a7e80a0994",
+    "ru-2019-ol-ir1-2": "ae61f33b3c703d1bfe7e25ec8cd057156848054ae4d8f2fb56526614f53a6525",
+    "ru-2019-ol-ir1-3": "7464a202726af93d14d3c003e2649ad64be7267ba9d13f81b0112631067bd6eb",
+    "ru-2019-ol-ir1-4": "db4cf11584a5d30e37a23e964202ea43e61a95639faddda2134e68f864e5abae",
+    "ru-2019-ol-ir1-5": "8f529ffebe85bf16180febad035afc27c5dd0d27efd935f483da49e1fc8b0195",
+    "ru-2019-ol-ir1-6": "df51969188aa84dc3030fbad39f85cac39cdee6046ed9f8b715dd10ae5309302",
+    "ru-2019-ol-ir1-7": "1c0558b3cc96b8aafa1a09f773067788c1c977fe3e768eff73fe3106f1bfa577",
+    "ru-2019-ol-ir2-1": "2b2e858360ab87d28af6f71297b6c37a20e4a9eedd6d60d3dc1e956d7ae25b24",
+    "ru-2019-ol-ir2-2": "1469007fc6d9e5ab3d6f401af2d1beb459c84fc3719d7edc919888cf7c6526ae",
+    "ru-2019-ol-ir2-3": "a257b513a81c83bc3bf2e735df7dbf38a670c331c83c5e779aa65e01045bdccb",
+    "ru-2019-ol-ir2-4": "4ad1772d4ae9bc12821d692b4eb2cabe9c198561515d13b8b6506f8b147370ba",
+    "ru-2019-ol-ir2-5": "72b152edfd7de3e8df5ddc91d43ad9e60afd843f649090f57c7ac81314694e44",
+    "ru-2019-ol-cd-1-i": "79f5322b8fb8eefc1aac09d5961c770913759a786c55b70780820394ef5628a2",
+    "ru-2019-ol-cd-1-ii": "66d8d895db19b9680982aed65c2cd4250471cd497de3c8751563ee1cf60e7bb9",
+    "ru-2019-ol-cd-1-iii": "cccf5af945d4969198f742cea1a0c2b4652f2c40aef089010194b3e3c630f5f6",
+    "ru-2019-ol-cd-1-iv": "58e9411ab3ed878b493fd7d752f36ce320f3aec68708dcab98f1f95683951ba3",
+    "ru-2019-ol-cd-2-i": "6b8913b86da065f10323bf3c0887cfef2224016568e7178b60f968e85345c614",
+    "ru-2019-ol-cd-2-ii": "6d805095f65b5d33e214eb26afc3ab750532f041d8811d9fb93839afaf361f1f",
+    "ru-2019-ol-cd-2-iii": "83472e40443c5edd21bd7b06025c75172213658a499fe463a1c5b126026bb30f",
+    "ru-2019-ol-cd-3-i": "3be770078e794b757c2e0bdb22a8ef52e0d06776ad590ac6aa8cb79da479e071",
+    "ru-2019-ol-cd-3-ii": "ab32e81572025231b625ed9eb8b1535e0e27e18930172ea28a81568b8d2f29ed",
+    "ru-2019-ol-la1": "478de0ed7a5bffb60b8616bf759c7de7bcedea4de7425d70f649700a832b718e",
+    "ru-2019-ol-la2": "25998b27b82b2715d6116d8b87ff00177dbc4ebe3e1ed39dbc1143c98a3b8194",
+    "ru-2019-ol-mm": "c5e0ab2ecd79b640b310017c486a8556b9d7148b025888fc909e94e0bf327ca1",
+    "ru-2019-ol-sd": "4ec8ffa1f2c8aaa4ccb827e80fd05e12d8d984b6f1388a697707e0f1f5316110",
+    "ru-2019-ol-sa": "4ed57f811f49294452ea0613a2831e69aa1ff185cd3cc1ba035f31a2d4c8fba6",
+    "ru-2019-ol-ew": "1a4d7aade025735f6b744aa40f432046087d6ac96d398d58c3c4f25327fe1679",
+    "ru-2019-ol-l1-1": "3b6745cd0c4dcae1516faf326e5f0d8ff196b4ebc060cdeaf68629130bb65669",
+    "ru-2019-ol-l1-2": "5c325206001b00804bb122f86ea70bb06280cd1a7d65e24da582baa0337be0c7",
+    "ru-2019-ol-l1-3": "b772f40c8f32e6ff4289ab5daa5b9bc44bb6315bc1b0a64ea426c41914618d05",
+    "ru-2019-ol-l1-4": "3ef93099edeee89939fad2efbfb131f6897cfc89b2f8bbca298ad6e5578081b0",
+    "ru-2019-ol-l1-5": "ffeb597a1a992efc587715a81d074562e8bdf1ed25aae79fde514dc9ce72a368",
+    "ru-2019-ol-l2-1": "ecf53e54f8133ddc4a54b29ab8207472376d4dcd73e7cc7a6e3ce1cb1c013f4e",
+    "ru-2019-ol-l2-2": "0908b76f6995fd0e4d9b43d5980f625c166feab75bcca655c6519725b2ec04fe",
+    "ru-2019-ol-l2-3": "1e09adb0b2583adbf69acd1d1e5d6558d3ee3ee4de358fc247cb65e892350a75",
+    "ru-2019-ol-l2-4": "2ea4a1821038fb0a4534bd6d2bc8092ed82ac4942b72affa59199974d21badb3",
+    "ru-2019-ol-l3-1": "53b0d06d43c804721954f130ca11ab8f2f73eb4d33c4aa6cdec82fe0e7fdde39",
+    "ru-2019-ol-l3-2-i": "9a19bb1bc7e86333cae4ba4108d5fdb9ae7715bbed2d078ea692312a08cd28d4",
+    "ru-2019-ol-l3-2-ii": "64301ef8392c14e797617d1f92cdb07872b8bc0d1f2b47c75371ee142ce51772",
+    "ru-2019-ol-l3-3": "089ada0294edcb6ad468aaf2d298fb2fc6c08f99fb04ade3ae449ce3f0834499",
+    "ru-2019-ol-l4-1-i": "8eeca545393672644aa2f840b5e0bf9434c76bfa98f21880d96e6717f6e755dc",
+    "ru-2019-ol-l4-1-ii": "bafccbd6102cef1b9afc3c02775de3677c3d4a1dd100e9cff7caf409ec43ab35",
+    "ru-2019-ol-l4-2": "7b84d481a2754d23dacd1281fc34e126d68d259ce58d40dad4adb0f707e259bc",
+    "ru-2019-ol-l4-3": "72291bb44452247fb965a4116a4015cd8b7a0d4dd7f38fe63cd8fbff56e18683",
+    "ru-2018-ol-ir1-i": "1a942eefd73e6368402cf0066da9f9513e8b30dddee76facfb07a9ab832f00d5",
+    "ru-2018-ol-ir1-ii": "6f4755862554a9b7fb431274620058a342b1b6a1fddf583741e5c2b7a8d1e145",
+    "ru-2018-ol-ir1-iii": "0849dff014ee3fd232abf89a8cf1d888f9007529dd8721974efcc48d8ed4947d",
+    "ru-2018-ol-ir1-iv": "b5f25791db4250b1f7dba14c5232c9df6b591960bdf2f394ba799b23d6d64890",
+    "ru-2018-ol-ir1-v": "43c06bce047624d50df1f130fbf7dc8b7636bab077266d15268287a27b0d91e2",
+    "ru-2018-ol-ir1-vi": "d4e70deb460dcbb0c847892c6e456f05f572963ba4b986305b6136dd6b959129",
+    "ru-2018-ol-ir1-vii": "7b973ab2b133b1d58d63d8ada27f9d1094706a72e90d3f5e33a78b261f5d63fa",
+    "ru-2018-ol-ir2-1": "f6070d080e36e7f991e44bac3ba30d88d89646ee4e824a469c12cd0973feb88c",
+    "ru-2018-ol-ir2-2": "d45b522e643d37b405c14ab71c9dfe82354d2a8dd3d3f0d863bf1b07cd0af482",
+    "ru-2018-ol-ir2-3": "90dd92267a9df1e1b9dcdad017f2e3f79067eb53204243abdc18d8dced7bbcbd",
+    "ru-2018-ol-ir2-4": "3f1bb3f3a04e27af6a46a36aac7f352288fef4c017a8bae387691c7ef0f829a7",
+    "ru-2018-ol-cd-1-i": "ea257e6da7e5442888122a5e244b7f4c6e12632be57a2f4ee1508a7ec464b82e",
+    "ru-2018-ol-cd-1-ii": "266417c8a707138776970976b7c6a4d74debfea7fc2a110389840ac16c9f96fb",
+    "ru-2018-ol-cd-1-iii": "666f7c32fdb58f2b22d52bc99a95ca3891d06d0842fba12f4b0e9fe18771d288",
+    "ru-2018-ol-cd-1-iv": "19b86a970db8c907941b7e9c6363f1f7c7802ac987eb8b1bc2f5dd8944881fdd",
+    "ru-2018-ol-cd-2-i": "d84617f5f4a33e0e53d06dec6ea803a1f29c2d5af9058469c7ce2a5254e388de",
+    "ru-2018-ol-cd-2-ii": "9f652439367702421d2e090068f55c834b66bbe2aff44ce5719c16336785876b",
+    "ru-2018-ol-cd-3": "50d15e08a70119cc2c45b0ed017e8bbc117a46eee41a20a1113d8cb27a63f966",
+    "ru-2018-ol-cd-4-i": "7d7c12c06ed98a6c001d69d340821fd6954f8fae37037eefd1e8e9ca925fc3f4",
+    "ru-2018-ol-cd-4-ii": "5f73afd8db7f1183b79241c029725a7bb1ccb521a3b84fe09ac504a38bd94b7b",
+    "ru-2018-ol-la1": "ec4def2d81528c8f22833aa45662e1a3e36f21c377d14a4214634ca8c02c39e4",
+    "ru-2018-ol-la2": "61fb76acbc746612c8cb5105784dc5e872cc58debc532361cefa65c569ec8449",
+    "ru-2018-ol-mm": "bfc7025b4d84ddf6fa3f41003fdaed581e13cb6516494a7e35725a9428ef48e3",
+    "ru-2018-ol-sd": "7685794a2408bbb79c0db738c6254445c946e461f47b85fceddf9c74893541e3",
+    "ru-2018-ol-sa": "8f15e92a4374fc226ec13c3cf5aa25caf081ffb4f230796aac4d0e97e6727b3a",
+    "ru-2018-ol-ew": "491ae3194bae25279627566b129f2f19fda25e4fcb6bcf44dcf5112c97d4941f",
+    "ru-2018-ol-l1-1": "dea505a6e99586385e0298f79d9eb324784eab7c351e9480f0d3b2f66420e0b7",
+    "ru-2018-ol-l1-2": "417cc3da5b0b12c81018e2c1fdc137f25d6acbebac6a1c03eaa84594667ca559",
+    "ru-2018-ol-l1-3": "9b1709fbb6455c8ef9c3ae129cd0cfc2be8dd28c9183f258f9c7150cc48afbfd",
+    "ru-2018-ol-l1-4": "5372c9622ddd988ed3d7a15e178b1fbecc882c23025dfef4b3c273148b2909ad",
+    "ru-2018-ol-l1-5": "2a88bf78bbe6ba7a106ffe77b491d39275ad4d635d0cb9264a6333542d38d58a",
+    "ru-2018-ol-l2-1": "9c1d30d898af71b1b43e8db3efddae068cd9cf925a592217eb3dc4f64acf5ed6",
+    "ru-2018-ol-l2-2": "5bed5c3faa62b55a61cab13204cdcc0f98eb78e355f00146fa6a7a8c384ea081",
+    "ru-2018-ol-l2-3": "938e561e8ed0b898ea6938cd3cded5929738f5c761ebdc35860273edb053174c",
+    "ru-2018-ol-l2-4": "fdcfa4e73c49112bc9a3f1365e16ab74ea49d9636e41bf838c6c03b5fdd28f6c",
+    "ru-2018-ol-l3-1-i": "96603898c2efeeda4711a7cba46ee1d8b7c6d867ced6048cc016ca2fbd413055",
+    "ru-2018-ol-l3-1-ii": "2271a585c2ec471d97ca49c4381e02102d5a450a9edde264441973c19ff0f3b4",
+    "ru-2018-ol-l3-2": "dfdee3ef8736f8c1407da3df6169f8a893da2ebe44555a688cefb69546af531d",
+    "ru-2018-ol-l3-3": "6a5fb8d48c9a024ed748722ca6e0f46056de77ad0eaeadebe49ff434126cf775",
+    "ru-2018-ol-l4-1": "2ce0f5d0a6763ced12a1db216d4c7845b69a0794890e4009713a6d4a63f54f1e",
+    "ru-2018-ol-l4-2": "f3a75fc362b405c4c7423e9de5cf350c4b7d3ef89f0c321c40be94cf5089ca03",
+    "ru-2018-ol-l4-3-i": "87227aa5de33cfa3a3093c25dd931dd712427ed3fff379c618c15251e48cf4af",
+    "ru-2018-ol-l4-3-ii": "e6802e7777f8eed06d4185df9e613c6501799726028a6bc29a5d8d70af306c62",
+    "ru-2015-ol-ir1-i": "16e88803a0fe4b398de4fd8017d7ddd6589d7159b6251cc16f496b62d984f07d",
+    "ru-2015-ol-ir1-ii": "3c12dfc0fe761d118961f650eddf7a7dfe196b1fb69477f7c35bad0acb1c015b",
+    "ru-2015-ol-ir1-iii": "02595272583170c03b9b05ec7740d2a9325a86575295fe0b8903ac5ecfaf0926",
+    "ru-2015-ol-ir1-iv": "963ae00a0977d0135561de67f0a2330a2a18ff95597a21b90b12e52f6b9981d7",
+    "ru-2015-ol-ir1-v": "ea207fccc8c15a99a9f0b75a6cc788700ebaad064d4d82663f84865b2909e67b",
+    "ru-2015-ol-ir1-vi": "7b69c188e6d58aa521083e89ae869cd2ebf5101abe4baa7c71832b273390e54d",
+    "ru-2015-ol-ir1-vii": "c887cb21e5513415302bca6c47e519e57ff813d155e7469fb25833801036dddb",
+    "ru-2015-ol-ir1-viii": "e3761c16c0986b9889023b1cc49535d1657a11fea8d2e0d851e4c46f237cedeb",
+    "ru-2015-ol-ir1-ix": "c79ac3a723e8fd06643f6a7934d8bff1bdd30b39a6ad875c6027ff02e7479391",
+    "ru-2015-ol-ir2-i": "08bc600da0a535b4e6da74d03c0c6c1a8f97f0c8b421ec46b05b872ce7cffbf6",
+    "ru-2015-ol-ir2-ii": "e1e65f68ba0581d1521ba5b34f5b1d2ac98f0bde5a8a1dabf55a10270217bc0c",
+    "ru-2015-ol-ir2-iii": "21a747ea5ccafe86d368f977888e6a1c942f5e36758661e0eb51852e4f07c320",
+    "ru-2015-ol-ir2-iv": "89b832b71ad076bdf264561eeee96aab4398a4301e5e6d8c55c64f930057e01a",
+    "ru-2015-ol-ir2-v": "173958935f4bcfd13be7ee440601dbda533dba6239011b8670a44802ee43aebd",
+    "ru-2015-ol-ir2-vi": "345d9656b29eb16fb337b2ab2caeff493052a1e5a49c216aa26c88ff1acf4b42",
+    "ru-2015-ol-ir2-vii": "095c64abc3698ec4d22a31a2eb49298f7666827afad57d2936546f4f4602ad7b",
+    "ru-2015-ol-ir2-viii": "5b82162ef33bb83e158cc5d56981cb9e245ecf259f983a6d78e5e245e6aab76c",
+    "ru-2015-ol-cd-1-i": "37486b22fda80432c4910ceaa63184a2e17537ea51be95d9c9bff05e3729cd23",
+    "ru-2015-ol-cd-1-ii": "831562578b6f5d00e595f519c62d7442b8d2f4b7176d21406188aa63b16487a4",
+    "ru-2015-ol-cd-1-iii": "e67910f441cb527dd3cf7b59a8ceb91dee8667c57a0241b9c64b56590b0f77c4",
+    "ru-2015-ol-cd-2-i": "7f89f7a16f734c03aec86233419235f0d7fd081c22124eed676de9550ba43bef",
+    "ru-2015-ol-cd-2-ii": "404f5f3611f3a5fb1a7161d356c24cd85bc47834d48d42842e2d87a83560e06a",
+    "ru-2015-ol-cd-3-i": "d839e434f85d393dfd9c5e96f80f266223cc8461ccdf309944d1e22004112cca",
+    "ru-2015-ol-cd-3-ii": "dfe2c10c2777d0515448ec72ab7eea30f16a2e0270ca636f6b597477f3b03a2d",
+    "ru-2015-ol-cd-3-iii": "c27b558a2f97b3f31099e45533dc9c3031c967d2492eb2f1bbb480ad80a690e3",
+    "ru-2015-ol-cd-4-i": "da19ecced102d7bba9f64c037fc12b1bcf8704c79d66e1b846625e431d00f509",
+    "ru-2015-ol-cd-4-ii": "b9f6b6a25addf9b95de3bb6cdaf41d204ae49a712184eadee0496ed6deb2efb0",
+    "ru-2015-ol-la1": "94ac353afe3ac435da22130adace3dd28299b30b5b33f2b058c00decbd88de74",
+    "ru-2015-ol-la2": "9e037801a27a7f30778eb3c631f1eb3be97cf96a8e1308137fe16c6b2a4ea490",
+    "ru-2015-ol-mm-i": "2bf84ede18a3fce2a9c178096f9291616fbaf74466534d32e6432fe0e3c6d001",
+    "ru-2015-ol-mm-ii": "3402a2e22fb80c96a92720e7b7a060af9b43a5a8dbd3ec3c50cc5a54821b0022",
+    "ru-2015-ol-mm-iii": "819a325232442fe1c76b8fdfde196b1f9efae253dc285e04592c4a80a452f129",
+    "ru-2015-ol-sd": "bcc8dc6c07dcb5243f3b5fe4e9ab489720b57b814a3663555a179fabd75be14a",
+    "ru-2015-ol-sa": "53ee838aec45a08b2fa4ae3c29e1738a5c1285b1381bcf834eeb77ec271bdea1",
+    "ru-2015-ol-ew": "36229204f09c932756f2dc5eb9a4cd73ddb499e4c111f6e821b257ce90e32d35",
+    "ru-2015-ol-l1-1": "2e64f42526ee93c8fdd0a46802d14d637c5f92265f503a949ab2088fee09219f",
+    "ru-2015-ol-l1-2": "e0fc0ca582fa2a2f9a81ac039534b1fa0b1c1cf52a544f1f5de299027bcd561a",
+    "ru-2015-ol-l1-3": "b63b3ef12193b61477540fbd6ef548088c31d4cfa7814b1afa10bf01066b76f0",
+    "ru-2015-ol-l1-4": "1ff5e71c2edbef2c69d1f4ffebc06772215b4f464ce7bcf80c652fe373a6ef75",
+    "ru-2015-ol-l1-5": "adc71a1265a6de5a49f1b5e0bf1659cbb6632d3f7796ac5afd1fcf71e4da2edf",
+    "ru-2015-ol-l2-1-i": "325939514be03c9bc04df74f8fdc5bdb2d3a585a63da9e35835c1d8d4878c751",
+    "ru-2015-ol-l2-1-ii": "8db977733d9955240f7535209a332a51050efd99c3c7425665135459ee47bcb8",
+    "ru-2015-ol-l2-2": "d67cc9064cc38ecb4bd637834a9e6245d48f6d1980d12cc2034c14ff4f26d43a",
+    "ru-2015-ol-l2-3-i": "eb0a99435d3baeab4807bce039d28163eb3ce043d7f502361e9684b0bfc18aab",
+    "ru-2015-ol-l2-3-ii": "96b0fa8e18c6a84434d5b87b58480dfaddb527ea3d70e1acef2d2ad1b4a6648b",
+    "ru-2015-ol-l3-1-i": "f24f89008221511f1902b35835e8d168b8dc826b4c630a75d6a99104a77e6a07",
+    "ru-2015-ol-l3-1-ii": "1c1773324a849586684a398100a51853bbfe816d5663a9aa36d2a9b93e3bf2a9",
+    "ru-2015-ol-l3-2": "659eb8e7cb34fac909f8228aec91b5b53ee50b0b401f9782e487a095c560eb8a",
+    "ru-2015-ol-l3-3": "9cc789d4faba7ca3fbc7f392b62763b8141c0799bb55f02afddbae6ca2fc23e8",
+    "ru-2015-ol-l3-4": "65b1c6c416a5cbb7babd2fe7d67d05654367776447bb3dac54abc67a2349cb34",
+    "ru-2015-ol-l4-1": "1d42b264cf2671246d6e937edd8d1ca05f021eb9a75695ac156b18f08dd3026c",
+    "ru-2015-ol-l4-2": "f4be337fd49deebf12d74d0ab536d8afc45126fc17032821cd116188deb4185a",
+    "ru-2015-ol-l4-3": "90edb1f5fac2bde8e901359611343d13442c42cce21e3f276112df7b1c8df3f0",
+    "ru-2015-ol-l4-4": "be723033cc1c95354481f8a5f3a2d7e64c36ea32c9b534458921dcaefb2c969e",
+    "ru-2014-ol-ir1-i": "730452e4986b368ab638dd3326eba6e5309c1371c053901a77ce084bf706c95a",
+    "ru-2014-ol-ir1-ii": "e810c634d5b549fef7dbf7d390af469cde7014a18c8a985837010b0720732873",
+    "ru-2014-ol-ir1-iii": "952787ce88d13a1cb37a851da1ea8a8b255c1c6dba10925bce27bf733f137866",
+    "ru-2014-ol-ir1-iv": "10d9fc872da559abad53997dedff58313e6228a0243da349a806754b0a9d17db",
+    "ru-2014-ol-ir1-v": "f2e2f4cf42e8044f3e3dbfe4c4fc51629294e02d96055898a40ba1c17781e33e",
+    "ru-2014-ol-ir1-vi": "38f8ac53d882059b10725338775094c0167dc931289b1e725909237e3ba11873",
+    "ru-2014-ol-ir2-i": "7a3ac9ed011e642aeeb754a008500dba35916e7d0f5feeb03a4bdd7c9318a84b",
+    "ru-2014-ol-ir2-ii": "c2b01147f43b5cbe947317b621fd4e7e278aee3113ab68ef60dcf0894dae0f8c",
+    "ru-2014-ol-ir2-iii": "874ae19c24c38a3408d10c1adf270e49a7dc84f2f0b4b1c9e94c08bb5ee147a2",
+    "ru-2014-ol-ir2-iv": "129868cddd92eb1f32b13fc97fc57bc201e3c9934213b0916a256ee41813f71b",
+    "ru-2014-ol-ir2-v": "83e8e6a97569e554b79792780e98d897f1c54df4fdeae15ce0e31a62f4cddb7d",
+    "ru-2014-ol-ir2-vi": "522b702e9d6fcce32926b96da12b9325d0458e62c79724e0306c9df6e59c1040",
+    "ru-2014-ol-cd-1-i": "d71dca7d7ef8812a347aa925e70194f9cd883cf340664523ec70aa071f4f274d",
+    "ru-2014-ol-cd-1-ii": "20507b581e34942c90f620dc9bc4fa710e92b6744320b3164704e2680c22bde8",
+    "ru-2014-ol-cd-1-iii": "04222d3d45a6063a1c1e84acd839898f2dd3750624587bdb2fa548528234bb86",
+    "ru-2014-ol-cd-2-i": "a58e4910932460ad6b65eeac3cec4ecc9859b6de956887a26724bd621fa617dd",
+    "ru-2014-ol-cd-2-ii": "d3fd67fb35a28aab03f2b0d025e36cba530c92024981271935d595a00975064a",
+    "ru-2014-ol-cd-2-iii": "2e2f6d7b477142ee0c650aa81647d22426a70391a67e50ee2da7a2eb6d361fa3",
+    "ru-2014-ol-cd-3-i": "eb1eef56c0cc89c5362f5c497d2527db7aefb17a5aec4521d52b019cf83410c6",
+    "ru-2014-ol-cd-3-ii": "933889262587ebd3399720db79dcfdb93fd29d3519634ad67dae8b9b531ab226",
+    "ru-2014-ol-cd-3-iii": "8db17393f7407f3e9bb4c8835b399b4638b5aad33029c8096070ff0ed487d3f3",
+    "ru-2014-ol-cd-4-i": "09b3cd66ee86124ba1ed9e6f16279ba549977cf1a36ce34d20292ba5d3b7fa3b",
+    "ru-2014-ol-cd-4-ii": "68c66678fde5a59dcba765e4fcd4fdbbee4cbe5fce9793b48a1c644aae9a828c",
+    "ru-2014-ol-cd-4-iii": "4fc20635380a09bc17c599b036c52261e3dcc20e7808361331d30bf2ac3540fe",
+    "ru-2014-ol-la1": "a307b2704ab9aeab94feb9043ded5f9e27717d1d1c05e794ea173b730c23c231",
+    "ru-2014-ol-la2": "2baa90ec371eb25fa25ee9980763d9b7d7b92013a982af88cf0eb535332e72ba",
+    "ru-2014-ol-mm": "22b0c5e1a1129fa3e61f3e982f6f5e2a359741c57deaa933336b85485c09a1f9",
+    "ru-2014-ol-sd": "4114ddff1cdaaf11097d60518d245c8af2a4e0662473fd1f44bffa2486db74bd",
+    "ru-2014-ol-sa": "aa8ac20c8e6fae68ec4abb4c1b71cd8b82cc06e6c352fac9db3306a23f68e9c6",
+    "ru-2014-ol-ew": "e45b6338b14c2a7f729d5375b21fc98a3b5fdc805a4b6a1263f51edfca8d619a",
+    "ru-2014-ol-l1-1": "fdcb1965a56436e286e710c872a4b6f42d9cb2f4a62d33b69a6a947532af43b1",
+    "ru-2014-ol-l1-2-i": "4a23b4c60ba762306f6c90b38595028a592c12ce74343c899f304d300de86138",
+    "ru-2014-ol-l1-2-ii": "49353a57504aa875e7f935bcb91eedfcbbdf8477b2ba64dd9ddb9034f03b9aab",
+    "ru-2014-ol-l1-3": "32ebfe04913225b17078db281a5ea20c60f968e8a22dfea31f6a06e335855468",
+    "ru-2014-ol-l1-4": "29565329a70b1918b439776a55cbc63fcaabc6e7ec35a2047222744a1b336e60",
+    "ru-2014-ol-l2-1": "aaa98b5f2ff5a1fccccff428483dc44c0adfd30e2ed9e51848a54094524429d7",
+    "ru-2014-ol-l2-2-i": "17cfe593875ead580ef52fcf7e1f37b6a080ae558216edc2ffc96043effc9852",
+    "ru-2014-ol-l2-2-ii": "1091c57b69eb46628ddc90809e379773d647c1d83fb81f358676aa6a364822f3",
+    "ru-2014-ol-l2-3-i": "7411301a64fd72c807292ee141f1c5721b1431bb84d6cfcc8b615c3a5a85d35c",
+    "ru-2014-ol-l2-3-ii": "5c1ff45e4475462e178c3252988c8dd0156100e8d255c750144db66e7779846e",
+    "ru-2014-ol-l3-1": "08255df4099da70d4c5377e2fa5154f018b7b5617e0c58dc577649e5c52c8c18",
+    "ru-2014-ol-l3-2": "a449871440d374595ce61f42b94f00a7aac5176c04f5cb06ff7c2c9c55180dbf",
+    "ru-2014-ol-l3-3-i": "613b8badcc571f9da657612dd18bc25a9d03329bf34199c3ee2d017f89330ec1",
+    "ru-2014-ol-l3-3-ii": "6ab1d8452ac1b2d0b36e22a4ba08123288cc9a208543ba98599f4f094f0a8f9f",
+    "ru-2014-ol-l3-4": "6fe95fb642176eb559c6bdee5867ef26f9b4447a064a57e8a9d3991a7db7f6a4",
+    "ru-2014-ol-l4-1": "22d87016de3a84cdf1a915146add3a15ec9099ba5f5e647d06813405faa8ed25",
+    "ru-2014-ol-l4-2-i": "4c705aa3f6e2a19fd75724a3aaaaa3c634377600c4e7a540521a42e5f7925f23",
+    "ru-2014-ol-l4-2-ii": "5a2b039d9e2af44bf02e2bfffdc0d91d09eb77f332286956dda191961341779f",
+    "ru-2014-ol-l4-3-i": "e014a51f81dc2e8712b79ff9468779156d2e89cda8859a1ace24359c6974f4d0",
+    "ru-2014-ol-l4-3-ii": "e482ef375ec4828bba001fa789c18f61e13567a6e23902423b37f39625ae8bc6",
+    "ru-2013-ol-ir1-i": "d88921248e96c8d9853f9e117251198e50492ee37c7b199d5067d68e02f4be1f",
+    "ru-2013-ol-ir1-ii-a": "384a334517f7d60693a7c94f76f4591f4ff30bab6bc760c54a3c84323ec1a0f1",
+    "ru-2013-ol-ir1-ii-b": "8937e38a63fdfeda9e457bf4bbc62b7a948dc44c1b0c94c1622268b440c18ef9",
+    "ru-2013-ol-ir2-i": "a146d6d7d8eff2b8c1a136691710f2c51c4d8300fc43305f603cca563345549a",
+    "ru-2013-ol-ir2-ii": "318b1ef1a78e79561dc3e8c9d3d26cf51711bf486d2d0da2b124c5c1a2f30285",
+    "ru-2013-ol-cd-1-i": "8a78b14828c11a2ecce6ee8225f77a500810810cff4df4cf8a75bc9bcb72c903",
+    "ru-2013-ol-cd-1-ii": "35d7bf4d4449ddc3fb3a979b619e88d01fa8d8121a4644621587769dc93c8c27",
+    "ru-2013-ol-cd-1-iii": "eb112d60c10861cd1709daf72b28354d21044e069ce72f2f00e4b5f8fe4e4d37",
+    "ru-2013-ol-cd-1-iv": "b08b686bb38c068fd138313334149dd30a74112dd76edc0c323c20a7cd62e06c",
+    "ru-2013-ol-cd-2-i": "b02a0274aebabb4abaa661d7a4ff91451f0a934012d75e254c9c0595e071b008",
+    "ru-2013-ol-cd-2-ii": "5d2d5b3ab9d1657d7e551fb021dce714b0e67580ca89e41f6260ffd342af1d9e",
+    "ru-2013-ol-cd-3-i": "1d6653ce525123f233f2608874d245ae432739e695a56cbd711f7a3c705e86e7",
+    "ru-2013-ol-cd-3-ii": "35e339909dc75ac5d5d4d41cef0dd84a1e3907aededa7184fef708a068e72ab2",
+    "ru-2013-ol-cd-4-i": "641a86b70c30683f8f3917deb01dc24c134108a79d1791d50f93b76ddf806317",
+    "ru-2013-ol-cd-4-ii": "b534127e8952e6fb46e4e7b78d78551b79781fb930c15beb5c87e8b45651eaf6",
+    "ru-2013-ol-cd-4-iii": "135be0ab68d8848eaab7d903d9f5a7792af2ce8403be74b41847419f802a6b5b",
+    "ru-2013-ol-cd-4-iv": "077fadc2db703df7db43f71c5a8f2eca760e3f2c8c61277bfc7fcb47ee361fd8",
+    "ru-2013-ol-la2": "f7356f2434002f18d6762345c5a9a05086f14c219bdab2b9ed2ef5e88666c4f2",
+    "ru-2013-ol-mm": "3e53d07d273df25c016fc42760d48161ad809d5bc0ee47bbf169deb6a98a0dd0",
+    "ru-2013-ol-sd": "db6a21f7a44b9aae9c68a84873d9e35d18a68bfe4fa2a9557b8a26c48a67d515",
+    "ru-2013-ol-sa": "d4084caf3899c448763591cf4197eb58bf8d417c5f25e086a7b383601fec393b",
+    "ru-2013-ol-ew": "9fb163cf4506d268f64dccee4b3f392e6cb03bbd2143860c58f1d6653512564a",
+    "ru-2013-ol-l1-1-i": "68dbeb81e984d1c685745f03338f140eb0a93f0892d2171c44174a2f653f7699",
+    "ru-2013-ol-l1-1-ii": "3e59e356d7df6f90ef8afaba23be8ba3da15eeffbc301e8789c8f60987fcc21c",
+    "ru-2013-ol-l1-2": "c3818cce51fd9b14fd1a5db450030743e6fb4e93940cb5624ba6101bceabe01e",
+    "ru-2013-ol-l1-3": "74cad0b0435023f1e3bd76805e4b9b10edf12166c580a19f1bf51401784315c1",
+    "ru-2013-ol-l1-4": "421f5617bc8d7e228eef39b103c623c9a98ac2a8f64cf2716173e0d00ff1243b",
+    "ru-2013-ol-l2-1": "c3e9d1cff0ca5ee8481a904b295a544a58d2b7bf5b9157db2036f3959df0dec7",
+    "ru-2013-ol-l2-2-i": "a7eb5cdd18bbd3243749333bca23b230a81dfbdf9eac2eb910f0c7b051835ecf",
+    "ru-2013-ol-l2-2-ii": "1d913b48b471bf8872048c7d93f83c0932e0b604421564182d3332e5023746af",
+    "ru-2013-ol-l2-3": "a2c5bc53c8ec474bf24a44fa227c5870f73010afbc99e67409f1c6a74a2a2d83",
+    "ru-2013-ol-l3-1": "d69b4417d85b0c8ce19d74ae9215a38345f8e29903b555645991028aab4b3c18",
+    "ru-2013-ol-l3-2": "88123e422a9574e25223e644727672eed54f429a52c40a97a94bd1ec725ba100",
+    "ru-2013-ol-l3-3": "005d14a091453663daf812cf7d3d95888f2beae697531994b59562f11c21bdce",
+    "ru-2013-ol-l3-4": "beb54211ea1b7ab0f2c57193cb65ce030681c18cfc1d50a051d4026ab6b8c439",
+    "ru-2013-ol-l4-1-i": "ebad12116feaccb676f9186d45ca164f1ccfe00b07f3f5b413844e27834b789c",
+    "ru-2013-ol-l4-1-ii": "e31f63bc47065987dc906a3e82dee3a00bd8d1fdab796f42118721f97f2361bf",
+    "ru-2013-ol-l4-2": "44b1fe4788069a5f9f9f4af720147d75f0a9236435f1d57eb0cbd2cad19154be",
+    "ru-2013-ol-l4-3": "90b7a244964e3493297a78f07212e88a3f243b2d1f4ff9b3bf1c156c36cac8bb",
+    "ru-2013-ol-l4-4": "dce4f74ec13f1afffd3720d0684b6a624553ea1cf0485e395928aca19bc33b75",
+    "ru-2012-ol-ir1-i": "6b048bfb083772821af937f0cbf97e44cde1ea625e4f3709db9ab056eb578b02",
+    "ru-2012-ol-ir1-ii": "04112d9d18dc57626d8c918b9d8c3b49af458c61250052f3310756ef419d7b79",
+    "ru-2012-ol-ir1-iii": "8e30d952b719f7ffcfbc2064eb53d2dee67ac0f9090fbb004d7dcfe228fef3bf",
+    "ru-2012-ol-ir2-i": "dc1d61f4cbbe10ddcecc1e6f431609eea943c7a7ec874139df6ffaec97968673",
+    "ru-2012-ol-ir2-ii": "671a2a4035ee3a585d102aca4022c9614237c9c0f825508defbb42ebf26fd343",
+    "ru-2012-ol-ir2-iii": "419ccf9cd7ca411dca0004710dfd8cef0ea293fd568e7104129a24f5a0f018b5",
+    "ru-2012-ol-cd-1-i": "fcfe9a0d42a0d61e4569686e73c5c72d7697969192cf57359275f04a190caf14",
+    "ru-2012-ol-cd-1-ii": "c3c4b4827c8a5d6407aee82e61c4e6b9462c6ecb15409749c45639f752cb6ac4",
+    "ru-2012-ol-cd-1-iii": "9e733295f97c67d3728e84cf0e0f7ca726a50a2e18efe7141197e1cd0a9fb56a",
+    "ru-2012-ol-cd-2-i": "92812fc6947a11e927a6bf8a785adf134f4a078f426dc9192dacadc7aff1291a",
+    "ru-2012-ol-cd-2-ii": "d73043dc08ad659f5ee7045439bf7c27d816764bb4c46d17a821b6654bf0c62f",
+    "ru-2012-ol-cd-2-iii": "f887e6c9e7ae6aa5a021e0671a0272df8e61ce57828f4a188cf1ee1bc80c0246",
+    "ru-2012-ol-cd-3": "83333c92d3d4f318fbaf0809951b9e4a611372b3830b3d8bfaf05fa482be031a",
+    "ru-2012-ol-cd-4": "15b3cc558b4f58babea8840bfc7dbcd8ab40bf33165a5c6f46a02ea87c798831",
+    "ru-2012-ol-mm": "716614802d68a35d594d990e530bf99d7e462752e1a6f8820acdd0888bbbc107",
+    "ru-2012-ol-sd": "fac87806decd6f19222a72fae41f3448e4fb1730d9bc41da6592e7237b527930",
+    "ru-2012-ol-sa": "b791a136be87ad7eede37e5456763fa6118cdddcbdff094367a6859309ff885e",
+    "ru-2012-ol-ew": "1e14d5ddeb6799fd4cab799aaf81c06a55a476ca196fd3627643dcd065d76d39",
+    "ru-2012-ol-l1-1": "307cf138f4048be4b1b0894091fc4be51fc73ed813c138c797bff22b15183258",
+    "ru-2012-ol-l1-2": "1504c153475a59ff657f50dca040876698c50da6b6025324294b1b920028c0b8",
+    "ru-2012-ol-l1-3-i": "740dc4d9f2cb4475dca22d55e30c01bb68f50e2b8a3939a98be400c4f2681a44",
+    "ru-2012-ol-l1-3-ii": "77791887c4751036747a6efed2c829c681b89ebbc7d2f17f3bb49870c4b72047",
+    "ru-2012-ol-l1-4": "9fdd516c7c6c30c15ec0169f7a734f84cb727db119a13f98197a3246945a2a5d",
+    "ru-2012-ol-l2-1": "8d1cd06f76c0f65a762bb331032cae8d8d3ceddca84a51872c29fa8f41f838c7",
+    "ru-2012-ol-l2-2-i": "2f19ee226c1ac803a20e3af63ed03305b8e45a6cb988722bfd78416d4190912b",
+    "ru-2012-ol-l2-2-ii": "6554fd0f89f0efed11262ca8bf3f4469a36ddeb30a4f9a5623b27dbcee52a2c9",
+    "ru-2012-ol-l2-3": "448739d38cf0cc27750bd10d741736777b2d03188aa9ea5ea1a188b02165c049",
+    "ru-2012-ol-l3-1-i": "3b8c69e034b27efd9b7c9a88a2f52feebad554b02034751c16454547f3021049",
+    "ru-2012-ol-l3-1-ii": "c0ad15e2c05e6c6f17b7bb0cc0771ac072fa47f62f48ae347ead0263d41c72f0",
+    "ru-2012-ol-l3-2-i": "7bfcec4b8f74947b9d17e0e392f35cd7d59850850b6ed9e4584e3b90e4cfa823",
+    "ru-2012-ol-l3-2-ii": "6f38466cf32d2f880ed83900c13dc92389ad3d16c4970d05442e4be042059eaf",
+    "ru-2012-ol-l3-3": "11286f233c7f6793a2f4446e81a388b48a53e5142846c7639ed724ff79c7a5f9",
+    "ru-2012-ol-l4-1": "d92ba0bf3e870d93d39911a7bd4a758e56e7c9f5251b3eb8b5834ce8ff64f510",
+    "ru-2012-ol-l4-2-i": "2700ea080965ad0abf85564757f26f7cdcd9e5a22e23820d7311d13549e06a13",
+    "ru-2012-ol-l4-2-ii": "0ffcbc4f16c00f3d2f137d59c83e706fd91e75064c43920c53003ce9c3f5f6a5",
+    "ru-2012-ol-l4-3": "8e427243663a8e9f8b9359af37cfe2dd0e54891a848f91913eea98ec962f4397",
+    "ru-2012-ol-l4-4": "ff2e58482d843abe8744d4bd0afb94bb7535ba343e144c5d82fa52753b6e1acb",
+    "ru-2011-ol-ir1-ii": "936084bc094d6c2eafc3386cbcab2f3747df1386284daeae1789edf072aa66b5",
+    "ru-2011-ol-ir1-iii": "10f9d463fb2a9a638ff7c6b82c6f300f30f55d0d721753d3a41faeaf313d562e",
+    "ru-2011-ol-ir1-iv": "fb4086a86089d5281c9886252f39df829e52f92b2846701eea784e8ed4fd7c83",
+    "ru-2011-ol-ir1-v": "77e07c63eee757d122cec25d37fc8a477c5c52c99900ce17d86acc3007fcee46",
+    "ru-2011-ol-ir1-vi": "4f5a9354b03efa2d86f9d1834e23b855c2e945a4639caf3c21e9000ef2cc123d",
+    "ru-2011-ol-ir1-vii": "cb9fc20985d74f4c836f955e5c1cd2f46e931ef9a4ecc1267fc41d2dd094dd2f",
+    "ru-2011-ol-ir1-viii": "12ee17c9b9dbf0a5c221f70ef685d04aba218aeb790f3a64c13c7ae90611af40",
+    "ru-2011-ol-ir1-ix": "137380e80f172963ca33b18da97f18e4b76a475bf1417cf67a020959f6e59b5f",
+    "ru-2011-ol-ir2-i": "848bc282f4610bad625437225a189f3df2d27baeb5da98b015cc2d1fcdd799f8",
+    "ru-2011-ol-ir2-ii": "77278941adbd1025b7dd10fb03b059518edde6c84673bf935c71086a94627846",
+    "ru-2011-ol-ir2-iii": "dc49e443361f3c32675b93a53d0f59873a2efbd1571550d4a91ead8bc3f0cf38",
+    "ru-2011-ol-ir2-iv": "2cd1cf960370d3631a7776fb2a6086abdccbbdef9d56433ec897aa040e497a62",
+    "ru-2011-ol-cd-1-i": "4b4c7e022a655a43ac81e84bdfc2fa4d9a1b4330ad3848f1126c992f55169241",
+    "ru-2011-ol-cd-1-ii": "7a984b7ba42f670b0cec441b7ef88d5aad76f312f0cd78819b7d425cdaf7b9ee",
+    "ru-2011-ol-cd-2": "12b8f2dbc4378d3de0cd15837bd53bcb9ee8d76a5115a09cc1a43af91559628f",
+    "ru-2011-ol-cd-3": "ae0d885d6a95c74bc76ee1e06e3c34d8e998d4ab53cb3b13c80f93476a8ab3cd",
+    "ru-2011-ol-cd-4-i": "d54058a1ab1acee756fa679f07346639176647c6e3d80d01bfd1ae691024fd78",
+    "ru-2011-ol-cd-4-ii": "9577b8c2395062a9c63c47fe99b7c4ae9123d27f85b0e4769891ccfd9bf9a454",
+    "ru-2011-ol-cd-5-i": "dec502ef8ec7777aac56425875fa98ca7668fc88943a8d7a89908aba70695c55",
+    "ru-2011-ol-cd-5-ii": "05c5ced02c1e2d0c17367ff57a0fcd064275ad006a749e8fd7ef1c76bdce49db",
+    "ru-2011-ol-mm": "d29b77bb7caa71376140118014b5890d2181fc1721f2da200a33868eda9878d1",
+    "ru-2011-ol-sd": "788929cdf10c55643951509178f13adedb26890a33f8b7d4a65479d77f6a0095",
+    "ru-2011-ol-sa": "286f1170d8bb2a0268814f19c8f6eda1bd6f324604f9b5088129c663aa4ae15c",
+    "ru-2011-ol-ew": "d420d677b39b644c10899e9c1f1971a693a18d57e1c804aa9602742a37442f62",
+    "ru-2011-ol-l1-1": "aa874c32bf440cef2129fd70446098ae6cb6f6d43c2df2c5d514c403639feaf2",
+    "ru-2011-ol-l1-2": "74fab241c4f0c6f98efaaa0089045cfcaf4d58a1f7df0568abcd216389147896",
+    "ru-2011-ol-l1-3": "339c31df0ef89e7eb23a1f746e1a480d3d37dab550ca99031ce651ed4675e84d",
+    "ru-2011-ol-l1-4": "ce34a4ae17f37a31d2051aa1cad5c7c5e0e219a505dc0f63996ff668d3c3c5d0",
+    "ru-2011-ol-l2-1": "a25ef62b4585831c48e07e8c2e230b6150012d26beb4b2d138557b805c556b61",
+    "ru-2011-ol-l2-2-i": "5985253cc3a2c565ce9d2ee9aa3522f673879ad2336a5e5120e50585be4a7f36",
+    "ru-2011-ol-l2-2-ii": "2ba31ee54b587b4cfae4d9c4754fc6902003818f8faeb874552ecee92de87aef",
+    "ru-2011-ol-l2-3-i": "4a72e2e6fb5ca1e96b1c67ba017f03d65416f7bab5c6eb6c6f35f5905b80d79d",
+    "ru-2011-ol-l2-3-ii": "51fba0e5b1f6db3ca2ef12d91d7dc0a9e1dfb403cadad9d22c097b857ee32b8b",
+    "ru-2011-ol-l3-1": "83c443393d8055484ce097c99d5eafd0be69d067df50297b431a1cddd0f4f660",
+    "ru-2011-ol-l3-2": "5b5279e7a0bd67765ccd2e48e8839b4d528da540cdb1a885331337758ef388e9",
+    "ru-2011-ol-l3-3": "27ec99f3ae4f5c7e2533e48a20567e665dcdae0d505e567e6eaca7c20ed6e575",
+    "ru-2011-ol-l4-1": "3cdafc480407a524a454c5b54f4e45f2c3e34f93bde20df3c6ef21d25b320aaa",
+    "ru-2011-ol-l4-2": "8eb606120986596f48272ee38e836978b149904ecf6d4a6df1b875695aee0b71",
+    "ru-2011-ol-l4-3": "d5e2fbec677658bdb09323a9da9a5b82852775cfd888e31b8fd3c6a6629f00b8",
+    "ru-2011-ol-l4-4": "13a47df7705e42eb8253b18f637089fbc1cd2a4f0cb63ed4a43c8cffca60dab4",
+    "ru-2010-ol-ir1-i": "a249f2a071f117749408933dd7e03cd29970d05f549b215c7c89abafb9171f5d",
+    "ru-2010-ol-ir1-ii": "d06e106cf695983ea3aebf7407590b5679a14b719b99deb76bbcdcc6ae79279d",
+    "ru-2010-ol-ir1-iii": "57954ba901eca230f9a31ea59f6d491db911823d7f2df6a6586a056dfd2abda5",
+    "ru-2010-ol-ir1-iv": "8f4cd675f10b6a72635523f440df11d814602a3eff698f16a774783580ff654c",
+    "ru-2010-ol-ir1-v": "f43315f4e2cc7c83f29a1aa36d894226d4a1f0a3f02cc1ed8917b41bfb4809e0",
+    "ru-2010-ol-ir1-vi": "fae6987f4d9b695e077787c3af17f259d89d25b0d98a5d40396d0d92cf26ae2f",
+    "ru-2010-ol-ir1-vii": "207e2f4be252b49461da2e1e88c49571faddba1d875e311d3c15cd6b6942fac2",
+    "ru-2010-ol-ir2-i": "3bcf987c054d4638043ad4c1a70b3185323a449e41cb288d21daf7a2776378b4",
+    "ru-2010-ol-ir2-ii-a": "c7d0c27cc1f57a2630dee9299680bcf2e11622e1a24e1d9f1a11226678fd6eb6",
+    "ru-2010-ol-ir2-ii-b": "0af31895929cc7235ee724abc9a6c3c6ecf5dbb741e1d683cb9da30b942fa783",
+    "ru-2010-ol-ir2-ii-c": "9023d0bbe773e82e8b9b4ed6f395112f7689bacdc132c7fd6713b2ce4f5541e1",
+    "ru-2010-ol-ir2-iii": "a9b73f1a5e53f86d4e3e965f4237b4006bafb33f186303a93416d00fc2220eca",
+    "ru-2010-ol-ir2-iv": "442e94c147615097bdf5c92df79a325752b14fda8cb8205a4f3af17e4fb04a2b",
+    "ru-2010-ol-cd-1-i": "74d28f2a960fd9942ecabc7c9404d2827c4913077af3006f7ea78ea9d61ef7c6",
+    "ru-2010-ol-cd-1-ii": "67d04fec8967ecc60b9aa6e189597123b24dacf7e83907645edd63475c45a920",
+    "ru-2010-ol-cd-2-i": "0575c167402c127136ef004dc9621920dbfe01b7e232012fbf24487786947d1b",
+    "ru-2010-ol-cd-3": "edf9a01e34ca63485ce2e226ffb2e9c74c2d88aa9d5a4f13f13e72338a1ad63b",
+    "ru-2010-ol-cd-4": "9d8cd8cca903f18b0d30bfc9b1123f65be795df2629c0e227d4c58018f0c0e96",
+    "ru-2010-ol-la2": "792a1ad70f32e41a6fbc93534fcef24eb1f653296831e6aa8954d2b66039c328",
+    "ru-2010-ol-mm": "a9e8a5a628e0296023fd1adf3ebd59c5916777d42d2f1c0211d677f635ed136a",
+    "ru-2010-ol-sd": "e1be94b78e1a0c652ec752bb43aa3da1a0238a79b6826f29d0f6b29f30359d0f",
+    "ru-2010-ol-sa": "0b7ac660e971c28780cd456e03062783e2e7c240a0f80d782e728e3a7c23be34",
+    "ru-2010-ol-ew": "822dc47d4ae6a9ced0ec56cc785399fd03a2d4f5c9484f599abf902b42a7214c",
+    "ru-2010-ol-l1-1-i": "185e9a28a570ed14f2c333de56284a9c8e1fd69a84c878490fc8f90e72a0da7d",
+    "ru-2010-ol-l1-1-ii": "d42d718b545c8aa4c7ff8a3841e5a57c7d71f1635c1071692cd259d9cdb881fd",
+    "ru-2010-ol-l1-2": "1b74f84782e5bf811dc1633949f4d5f71dd845341374af4383fab6a07091d254",
+    "ru-2010-ol-l1-3": "3a3d90d91d42994edab89bc87a90c947e3878c471c4513fb462a54ced581c129",
+    "ru-2010-ol-l1-4": "2e8f3eef5cf83fa08ab98e5ff25d302a37e1bd8903762db070d0879b57c6d2ff",
+    "ru-2010-ol-l2-1": "01c21aa6a4e8baa0cb6edc9198a5ba3c09b3188199b39521660106600888bb2e",
+    "ru-2010-ol-l2-2": "34df07d8375d15331b4c5869f95a78d258f443cc2cd2c40592416667e48b878f",
+    "ru-2010-ol-l2-3-i": "f884c90c722dbbc64ac5e0cf278b4956af2269cd393e5877f43b65c0bdfc7e4c",
+    "ru-2010-ol-l2-3-ii": "6a5dd25d136b27728db5e667026c914eb158bce2d7f4d4e85c4d67e9a2f947b9",
+    "ru-2010-ol-l2-4": "c2592da8f41f8f46426732f7f2b537d83b9897ddcdeb24b5052630278a779e41",
+    "ru-2010-ol-l3-1": "2ce9b4909c78d5420d91c6aca613c5d62e8855ad4d77ab58920823bc6dcb036c",
+    "ru-2010-ol-l3-2": "8e27ea0fbedff78bda30eb6d5768e3904fb6f06cbfa26321ff6682d15e33ff04",
+    "ru-2010-ol-l3-3-i": "5a33b0c0f851917a485523120ee3b66c3cb5622cccf8e58cdd3d894ffe54e74d",
+    "ru-2010-ol-l3-3-ii": "ae31740f87a83329059b67d9ab113eaa7f8cd98ac7a3fa61e9bdc06688e093cc",
+    "ru-2010-ol-l4-1-i": "b8a3806ff057df3d09e178341e529a6ca94d03190326b9987970e96df26c009c",
+    "ru-2010-ol-l4-2-i": "f29953748f88a1d0a6fa7802d017cbb616220a537059a1a243631c5386862254",
+    "ru-2010-ol-l4-2-ii": "5e66867a4d8d32e4f53e39f8b59f0fcd59a411f0d6ed3ae77c8dae61dd8af89f",
+    "ru-2010-ol-l4-3": "0811a6900ef94669b38f9ddabd765bc403a378820f60e6e97667a4a1cc2af2ac",
+    "ru-2023-hl-c1-1-i": "f31bef8a939722c2dac0861df69038652760c3738020ec8facc552fbe294d88d",
+    "ru-2023-hl-c1-1-ii": "3189e3f3999e2de5eeebf9b4dc4eb1507168cfaf01f2b4cb849bc70864773d10",
+    "ru-2023-hl-c1-1-iii": "bf68dde9e282cb24df8fadffc678be1bfd2eb6ab9f2da4c4818f9f0de41ac695",
+    "ru-2023-hl-c1-2-i": "83bb0be3fa04ab52497ff11a040b325bbd875a459a41b8da10b0f7a0b73e89b3",
+    "ru-2023-hl-c1-2-ii": "ec8909ba63d82b01cccb3a532d556ad842e5ac9a1e8c302e52894e77f3d6bb2e",
+    "ru-2023-hl-c1-3-i": "2dd7c4fc944114145b144d0daf49945bda5ad185fc3c1786c3c9741150daf5c4",
+    "ru-2023-hl-c1-3-ii": "8f0a0bdeffb795d03bb9f99b68255804421627b3d5d8bfc0a67d21867e6c3cd0",
+    "ru-2023-hl-c1-4-i": "7f6118ce0780a78c9576cef81629d6c7f517f39b83dc618814e66d72c9f89604",
+    "ru-2023-hl-c1-4-ii": "6cf31372409e198abf3191313c4473fc4ad26e5f584c64b90b719bb9379360fb",
+    "ru-2023-hl-c2-1": "618bc4ba6fcf6c1afa1fa69e988aa74574e89572157445827d1fc934076c36e9",
+    "ru-2023-hl-c2-2": "d3cf8d66acf7cb3e519214dc4ad9aff0a5c79a3b5a7bcf008fb1c8bad537c5f0",
+    "ru-2023-hl-c2-3": "0405fa36a479891df020447b803fbf8e81a617d8e7ead3dcf2fb7e6e0b229cf1",
+    "ru-2023-hl-c2-4": "9956b0df88006221f97d25a8f08acf5a9eb0cadcdaef8df55ad6c2bd04a68aff",
+    "ru-2023-hl-la1-i": "03c825c6d7e54bf69a575aca2a6a6d7feb90a6fcc4e90893cea67cc5c66bafbc",
+    "ru-2023-hl-la1-ii": "364e71b5430a4fe360548234045b376f20611aac3b075066aedb9455c74c4339",
+    "ru-2023-hl-la2-i": "c7660a71a909f41245302ccb52cb85e88fb975338acf26ab34051adcc5f43c4c",
+    "ru-2023-hl-la2-ii": "4bc7a109378adf657847009c89d86f03859853c9a6e5b40b52c951340d6508d4",
+    "ru-2023-hl-sd": "b16fc30b674499efb72668cf897a953daddce1025474ef6a0f85e828494c2267",
+    "ru-2023-hl-gr": "7550a7ec7a3a4b0424451390c7ad42ce1a1b85351e9ecf5632737220dd464398",
+    "ru-2023-hl-se": "46734165cb4a1308c34af04f58d2cf34b38079660fa79b975a859c03a3d55b31",
+    "ru-2023-hl-gw": "9df23a897ac597d2eed5a3e9de1157bf2a17ecfa4bfde461f0dcee33fe7080bc",
+    "ru-2023-hl-l1-1-i": "3cc5dd1d804e27985362bb7710db37026f3a73cfae5559a323d4c917e5363b6a",
+    "ru-2023-hl-l1-1-ii": "df38420cf9912c0488cd0ef5acc2a5bbe2fcc958302707be4e674e9e04997eaa",
+    "ru-2023-hl-l1-2": "600c27872a978b0cd80948c1756e3007ea05fd0d6d22bed05ecc1fface201499",
+    "ru-2023-hl-l1-3-i": "d7e8368c7c1ec4d55cfb6ae66f51ffb497981eea0a51d59a55227c584512f1f0",
+    "ru-2023-hl-l1-3-ii": "602a751fb539b7f75b590f19e4bd4741d5b69026a5799c22e048d71ed3bfc6b4",
+    "ru-2023-hl-l2-1-i": "a26dcde6b11b48edbbd44eacaff1250c75fd6da3ee33fbcdd6f4a1612c45b2de",
+    "ru-2023-hl-l2-1-ii": "748f3a3628a9a7322d85401e415762c6e5077b2ed722db4599950387500bb454",
+    "ru-2023-hl-l2-2-i": "6222ebb9be3ff92e9aa84cb29244d472e6beba08d1e7cb15a2807d11a260e175",
+    "ru-2023-hl-l2-2-ii": "1fff3a679a807f1ba1759ad88618b6b933d1c652fd0433d561648dd329469221",
+    "ru-2023-hl-l2-3-i": "99648bd902f9e63fcc44e68fa9d3613d5866dd7a6eacf51c7df7da78392bd72d",
+    "ru-2023-hl-l2-3-ii": "9bf90953515cb6e31546b53604151c1539b00876b6183ccbf6307e11c45296d9",
+    "ru-2023-hl-l3-1-i": "e2fce01e7237a7ffcb22b2d02ad6514ac88feda3c3224a41f59c9222271fc2ad",
+    "ru-2023-hl-l3-1-ii": "764b376ea88c4348600824163e403c8846d8c66b19d2105c6d5c365b8e73ed19",
+    "ru-2023-hl-l3-2": "62dd37ab50c53e9e3c6f80c259b28fec59647541e3e492aab9d902cafec40cb0",
+    "ru-2023-hl-l3-3": "1ab0f94c2360ce7a17c8797bd31d86c061910f57b48c2f63f2f4cc4826855342",
+    "ru-2023-hl-l4-1": "f809baf514b3b479c43b1d07d0ea7e17bc22228c94c561d638c5236bd7f793e9",
+    "ru-2023-hl-l4-2-i": "449992c1790f2b65035f497d6bc37ca57c3363ff400e9efcf00d35104badecc1",
+    "ru-2023-hl-l4-2-ii": "5d528343b0c19248abb6ffa9f5eeadc07371a25eda933f18719ec4ff6a452cf1",
+    "ru-2023-hl-l4-3": "69b799e84e889435290873b3b5d68dc6b67dadeb5560661e58a086035715cd11",
+    "ru-2023-hl-l4-4": "9ec93f162adb7614e025d905884f3d579664baf6a89ebfa2685e9d75e94ec895",
+    "ru-2017-hl-c1-1": "c5141105f95c59c1f08e003c55160a94f8096780f60ee86c51449b9d4692c595",
+    "ru-2017-hl-c1-2-i": "265b639706b3b946eefbfb3aa4727989fe32ed2ee207f5a6ae0b406c9a3ad3e1",
+    "ru-2017-hl-c1-2-ii": "032151ed842a7ed4787c0d30fd9e1b604644daeff8dcec89cf6799d694b9bcec",
+    "ru-2017-hl-c1-2-iii": "922bb87b2aa4abe0416a23980646ad74f181ea57d8ed8cc91603c830f1b526f6",
+    "ru-2017-hl-c1-3-i": "253afec817a7d6c70a2dd2f2d54849f3ea2772bed330be9225db40bd4c6120ff",
+    "ru-2017-hl-c1-3-ii": "91722fc43afd9043680e7dd295828d525a1334f7f091efbfbe7762f0fd1b0a8f",
+    "ru-2017-hl-c1-4-i": "31ab4854964b4ad94cb3c75c08aaa3a562aaf38ba44654b01a19477aa278f55a",
+    "ru-2017-hl-c1-4-ii": "4806b9ac414757d104faff4d47f634f3e17f5114ecaed7916fb5d9ebc6b25b22",
+    "ru-2017-hl-c1-4-iii": "10c2d31612e179c39a81b13eafdc88c99de998c25c889a32bed7f2dc184a6666",
+    "ru-2017-hl-c1-4-iv": "0577fbb74036e64cab746e1f59b7d0c27740fe45503bc0f34e2e2d6b95b3ee27",
+    "ru-2017-hl-c2-1": "558650e6772ed10fab6a009bb9ded89123bc0f36d9aff28371641f069727149a",
+    "ru-2017-hl-c2-2": "32e76c3165d11d8322ae63d15e09c32bd3208a10417e327e0097ce359c30668f",
+    "ru-2017-hl-c2-3": "e8d60ddc68c5d8b7a9b5c7b61e11f9c6897ebe38f64ffd10dc692452e30075d7",
+    "ru-2017-hl-c2-4": "bab98387cded03f9c89bdc7b394f2e2628cbaf8da26139f49510a8eb609c46a2",
+    "ru-2017-hl-la1": "5b4426d626f3d7e5a265db2b8c29ec0915092743e16a335ba780ca53fa675820",
+    "ru-2017-hl-la2": "bec6e9a8d18813a16785b566d28fa5fc5eef52d29acd645e584d47dbc9324752",
+    "ru-2017-hl-sd": "bf2d484be09b2410b99102fca506ab483b68535d2a1b7ea186e3ba7803e35c10",
+    "ru-2017-hl-gr": "0bb94364062e800dabace33e66ded0f9a294c6ed6cffb974f4b28925a739d8cb",
+    "ru-2017-hl-se": "2380e07cb146e41b617dfba787aea969a28e95199913b8aa7b00d7f95cc0fd71",
+    "ru-2017-hl-gw": "82863754cff04e1b60f6ed450ecd69723b7cb14ebc3725f3db5d5f3a9fca2e60",
+    "ru-2017-hl-l1-1": "347f6421db96dd40bd16fe7111dc88a6763777f04d8f496b3a1bf4631f098af9",
+    "ru-2017-hl-l1-2": "228417f880bfccc682dda65a2999fb268aacea780d2e80e654a35250f087fe11",
+    "ru-2017-hl-l1-3": "6e486484013a46a07ce0d82b2b0c45dffcf9c7d48e7fc2efb0deafee527d6502",
+    "ru-2017-hl-l1-4": "6ddab1f7f376a3150b4bcc6bba6b0bdbec62a6693f4dee98f1a396ca504a385a",
+    "ru-2017-hl-l2-1": "325823a1d8dee7334bc47e120e835fc9a66f49296ca3644dbc0bb0324092cbf6",
+    "ru-2017-hl-l2-2-i": "b76aeebfd9dab71f6d5a4ab0a04614d2294d9032a58cbabf60620d1c7e8333ce",
+    "ru-2017-hl-l2-2-ii": "5ed309496ee00b1763ee2251a3314308efe515b9217dc1fb4a290001073fc63d",
+    "ru-2017-hl-l2-3-i": "7c2e3d907d5fe8459cf5701a79f10744840d8d2dcca9e6c561cf885a11f0b250",
+    "ru-2017-hl-l2-3-ii": "7fe8989361432bdcc29bcc8766d8f144dae121c151573e5448134c8de504a868",
+    "ru-2017-hl-l3-1-i": "3a2f0dd63587204907a7b2b2197bfcbc9ef5925341bac9f856149e9ff37ef5e4",
+    "ru-2017-hl-l3-1-ii": "272003747c6b0f0cb9e338a8d99df51ad2e28eb645f2ad408a871e7df874fbeb",
+    "ru-2017-hl-l3-2": "c478d4ee65b48e58670730a825633cfcb005957f4d767b05a3da71863c469762",
+    "ru-2017-hl-l3-3-i": "2d5cfc041d54db993330477c4593d320e0639ffe2a186461604fa10362a9953a",
+    "ru-2017-hl-l3-3-ii": "8251267dff1b300d9166f7d6cd959a84359113ddccae0d0fa9c00b2ddf582f7a",
+    "ru-2017-hl-l4-1-i": "22b4f59db700a66530a2841a9d1e3f75356ecd566ae15033b0fac23ab0fcaf18",
+    "ru-2017-hl-l4-1-ii": "d508d3f29758b6f6d03af2f1c6494bad07fec2ade2f587f90577a27058f25831",
+    "ru-2017-hl-l4-2": "61786c1ebd2e2051633f869378f445a62bfba266e554642130c475680f430388",
+    "ru-2017-hl-l4-3": "3521a63788e1c47e236587122b40d17e55ff26487040ed9dfdff75dd5c861d8e",
+    "ru-2017-hl-l4-4": "1e984e2722eed8eb0f90e118e9ed701b0e4b2c68c207b1e5a9ef594145314c79",
+    "ru-2016-hl-c1-1-i": "03e979b8e6ac13511d8200d10aa8d3807e114a0529b476016e42773899192175",
+    "ru-2016-hl-c1-1-ii": "8cd87edbee79cb40d78fbcd4988710526cd144eea8b602a42365923088452e66",
+    "ru-2016-hl-c1-1-iii": "8e8400745adf85b3d4bce094b6dce3288b3afc461c9114fc6a36024a92a06e1e",
+    "ru-2016-hl-c1-2-i": "3275b51122071e6f8ee25b6d02a9d6cb9fdfec77336926d395ae2a69b71ed1c7",
+    "ru-2016-hl-c1-2-ii": "8f7c6304b886062224203fa16da6e4cb7affb64e6b8f454f582f7d029b2eee22",
+    "ru-2016-hl-c1-3-i": "815530cef4fc89efcb32266b4005f2d1e192f7930055737ba23199c3522bdb1c",
+    "ru-2016-hl-c1-3-ii": "d950b7388ed5090a6a4e7c3ccce5d9181e05c41890601f3fc37b422b1acc8759",
+    "ru-2016-hl-c1-4-i": "3c2b011df4131615483b3082d46e872261cfea6bcb9c37973afe0dfcd9a3dfb8",
+    "ru-2016-hl-c1-4-ii": "4a7aec4ebdb29d1a382bdd07833ae2ccbbf4b7bb7248e17bf3ff4007f8cbd838",
+    "ru-2016-hl-c2-1": "b8d95f28af15241f4af75882b56c4bd39f7436387c719d1c6a8289a6b46d9610",
+    "ru-2016-hl-c2-2": "ce6e3ee3753c0999716b4eb56dfec8c2f642d0163d6b5e0acd3354994bebc2af",
+    "ru-2016-hl-c2-3": "7831b2df8db4a4a909ac9ad173fba7e2b8fb4eb25792ebe38070d1e40518a0fc",
+    "ru-2016-hl-c2-4": "a3eede0e8b3396d6131c034cf150715837f62418c53fdb2cbe50bf637a8a5d72",
+    "ru-2016-hl-la1": "884fe8c09ee9bff2cd091fd71e56e977ed906711d09bd3c613ecefb0ab30a2db",
+    "ru-2016-hl-la2-i": "274f9912d4a23c5dff4c45af0411840a37a26b2fe488741ee662cf680826778b",
+    "ru-2016-hl-la2-ii": "99e5bbfba888cf3f8b050f76b76e2f4e5bd692f7492c0562145bd641ce6dab6c",
+    "ru-2016-hl-sd": "ba3b775d1e515ba5cdf7750f9fc2fb7b95e5d5381d34b5066ad821e04fef48cd",
+    "ru-2016-hl-gr": "413b5c2bfc28e03615e6a72a4f03274edecc8344ca622fc8e8dc2e4caa7b654d",
+    "ru-2016-hl-se": "51d8dfc62604c7ef06b18d33ac1f81716078e7a8c74bbf8339e6999b66835550",
+    "ru-2016-hl-gw": "6a178d6ca40a5d353a0ca57337b6c20f91713d81f43a82d27aebcbfaf40aeb95",
+    "ru-2016-hl-l1-1": "4fed1128807d2eeb6522871dfe43207960d279bc8d459ea4a8d1defac215b25c",
+    "ru-2016-hl-l1-2": "28320753932e4656677635c77339176a843c39a0c9b1fee5a88c8c3b9d0fbcd6",
+    "ru-2016-hl-l1-3": "867167f6775b56e623cbada5d08c22d25158380d158d08a4925ddfe9a87e873a",
+    "ru-2016-hl-l1-4-i": "1c1e28806aa423505f4c17211ac932a3de2468008dad065f11c33abf698592f6",
+    "ru-2016-hl-l1-4-ii": "17fc5f02683e918fc4bcacb93f796548af296108d48a04a1958c555918354158",
+    "ru-2016-hl-l2-1-i": "2e2930d1e765b9cdc481f0507a999664ba31d9a540f853a359b3586dfe6231e7",
+    "ru-2016-hl-l2-1-ii": "d9dc6ffeb37afb9cc2cdfd933529e2a56db3ed00c667d244c723768d192f69b9",
+    "ru-2016-hl-l2-2": "4ca0cc95ea5a5ac1910803a739e22d0878f67dc240857d29ebec908ecf5c4b7a",
+    "ru-2016-hl-l2-3": "b43beadbc1dccbebbf7b2e1bac17df1e673f3cb9cb11b52e82791bd099133f7e",
+    "ru-2016-hl-l3-1-i": "76d26919b505e2c4ae7b7fd752d3d74771ff3e20b513264aad2ba5f4a230f0db",
+    "ru-2016-hl-l3-1-ii": "8d2d201ed94ef77e18909fd33c1f66c6e5d365ee546d4f84bc2c3bf916681d19",
+    "ru-2016-hl-l3-2-i": "7e9e64ef588b386a74a8496d17a933cdcb016aa97354d0f27236ac40933fb1eb",
+    "ru-2016-hl-l3-2-ii": "7d994b3e52425d20ae9d9a64cb1bfc55a73c2ebabcb04595d288ac46e877a3ea",
+    "ru-2016-hl-l3-3-i": "494f9eded536e557c0189d6f1965ca421fd068dd360cc914c494eca6d410cb70",
+    "ru-2016-hl-l3-3-ii": "b3b8f4ca7172506f7688a4942d6c36276442749972d268f4a49e26bb80094423",
+    "ru-2016-hl-l4-1": "18c89f0dda662fd4b4461504d8fb93df53603369a4352d86e0d2ee44ae9e264b",
+    "ru-2016-hl-l4-2-i": "4b928dc2a7c24de03f9d21fb1d5c98b7144f1eae65887fc16738891933a86127",
+    "ru-2016-hl-l4-2-ii": "c63641ef240f3a28629667a1e38c7d6dc74f47d9507ce4905de036b3383b7102",
+    "ru-2016-hl-l4-3": "a05b9acb4535b98a7eb89cef41abec515a085c83fb34265040fb702e23f2a27f",
+    "ru-2016-hl-l4-4": "cc7b2c935f660085c0d7b4288db3d840e1276dc05c9a7085847295507123c5b6",
+    "ru-2015-hl-c1-1-i": "a4da9f31c69fe1087079e6bcc4e3e2e5c7c75008d827bfef5a933b1dcd030e8e",
+    "ru-2015-hl-c1-1-ii": "76662e1683a7256b27e320d5b6310ce38dc1ba7f7546d2056f4855ad91de21f6",
+    "ru-2015-hl-c1-1-iii": "f0c97b065b6ee1204668b41036184f88da23317d59830b731024a3c2fba8ee10",
+    "ru-2015-hl-c1-2-i": "59c97d17986ed08348279c4ce3167a31dc4a4ab1448920bf4861351d602f89d6",
+    "ru-2015-hl-c1-2-ii": "cd6879a37d5a388e3b956b0db734071d7d2ae99546b4046a54359cee32b258c1",
+    "ru-2015-hl-c1-2-iii": "d9b0e852c404575828a3c4865bbe9d279027ba747499c59d823f18ee2251c842",
+    "ru-2015-hl-c1-3-i": "b2c840a6865c93992092144d927104659bc04eee8f422c82dbc48a84e382c710",
+    "ru-2015-hl-c1-3-ii": "06858c144e33d8fb4205a0c5d7bd67bc74a3e7bedd46ad6076df3edc46973723",
+    "ru-2015-hl-c1-3-iii": "e4f75dfb067bf555f14bc7bd73b819babb20cf1b7afd5e37d581163758cd668e",
+    "ru-2015-hl-c1-4-i": "a57e5be8f68bf0f0042641f35f30e7eb83606aa2ab24a1d7db8dd3d5c3388858",
+    "ru-2015-hl-c1-4-ii": "c40e302481f38e39eb6d01e5162ec3c9c6a10c54a6d49a6174b228cb6fe96e8c",
+    "ru-2015-hl-c1-4-iii": "fe8e86a2a6076d691dc468fe71c5a07970a1da863fc27a41ce92943f6e5d555c",
+    "ru-2015-hl-c1-4-iv": "714a2617b4b8c5e3593e3600af1103b2c82101cf6b265a89dbb792e382398f68",
+    "ru-2015-hl-c2-1": "211b4654fd55cfc9a9913faa52aa1ab3ef395a679d1c14f5f974adb97885568d",
+    "ru-2015-hl-c2-2": "c5895a69e4829371c2d411e057603223819b9d20537ae6534752763f4ee183d1",
+    "ru-2015-hl-c2-3": "d08fe3d67cf1d5edaca6968d6bea7bd73ddf0adf4e67d962265d94dcc3563780",
+    "ru-2015-hl-c2-4": "549f23235a9b29a841afac3d8d1206a1b7a3cd3d9f1d3206f34397af52a010f8",
+    "ru-2015-hl-la1": "77b96bfe406d07dfc16fc2b66a597f124d59ad9f58ca31a4d3355548fe06a293",
+    "ru-2015-hl-la2-i": "2db451d16f487f5ae20c85624003bcc7ccb6729505312eb8940caec5f4cfc597",
+    "ru-2015-hl-la2-ii": "7ed6a1b8d55fa75f15baf3eafbfa5d39af5f189511952de10166fd90d6a62bf3",
+    "ru-2015-hl-sd": "5b0767068cd3b1ed1c1b5d534ae48467450c874658ce6da2625a44cdfe4ab8b0",
+    "ru-2015-hl-gr": "88bd66e90d1edad34fedbbcc4e03aa6f2d92a4cd40432af80c8250ad10288d7a",
+    "ru-2015-hl-se": "14ad7f52b4ac08ba4922a461853cf20ecaf02657414f15b85ab4d16749d9ed38",
+    "ru-2015-hl-gw": "b35de3ccef53309645f28d7ffaa510b00ab7575a335f38928bc0eab09804b6c0",
+    "ru-2015-hl-l1-1": "0ff2a12b5e08a47587b5da27f93e047e20e41061fcac2afcff83490804339b2c",
+    "ru-2015-hl-l1-2": "164d4d5d350fa351c73513cb3059a24466e41f9ce79e7cb2e73cd025bf3bd99f",
+    "ru-2015-hl-l1-3": "107fd9a5a6e7435aa9907658e7d93161ffc12fb8453bd58fa592016c11b80ee6",
+    "ru-2015-hl-l1-4": "33325f22faa450535558c2da389f9dd79999accb2b90e369e9b0fad0469a16c4",
+    "ru-2015-hl-l1-5": "0fc35b6815b55f502590e29a67017bbe1ec74a810464998187890919d4ca5a07",
+    "ru-2015-hl-l2-1": "9657d6c8c88189483adabd231d262ae9fadb2c67cfbc59b4df9ce77a5c157cef",
+    "ru-2015-hl-l2-2": "868c26b0dfa787cb89332a29d0ebb8ea16d86d8ca57a2593085f94f00a07aed7",
+    "ru-2015-hl-l2-3-i": "df4494aa66235a1e3e7c8f4acc4af7713677e77f27160874bd274735d9f9dc7d",
+    "ru-2015-hl-l2-3-ii": "fb67d6b6c69631bd44114fb34d64a06f12f5a2bef3cf0495149bc4c8f16010d7",
+    "ru-2015-hl-l3-1": "ce25e7a309fc557cf3ce350a1fad8a195001fab15075332d9a3370403ba3e52b",
+    "ru-2015-hl-l3-2": "d6ddf4f6434d0ab5e60cddc4114477ea06eb39142a6165b0a06e7c11f1e476c4",
+    "ru-2015-hl-l3-3": "205aa9a75e57d0c2a7df115de1e0a301f904322613bd15a317dbd9a72e37749c",
+    "ru-2015-hl-l3-4": "51dac3e601755d25bcd0a6b0257a860838985de1ad78f69ddddc3ac35f035c21",
+    "ru-2015-hl-l4-1": "493e4498e1315e1de829900b0f28c9882a1fe402d0a055debbbfcf7189390cbf",
+    "ru-2015-hl-l4-2-i": "831696aa97d9d6c2369691febd3612b701a1d4657d8709b342c2631e7f7ca368",
+    "ru-2015-hl-l4-2-ii": "202fc5739da8bf3128bebb88cd0a92ca4e713f67db6aa9fecdc71c4c4a5ad608",
+    "ru-2015-hl-l4-3-i": "ea80d8e3d5a8de556074f7bc68cdf4abcd2e697b23a11866d4c702ec9ceefff0",
+    "ru-2015-hl-l4-3-ii": "26f55dffe872488d5ee165ba9ec7dff425cd9941f12626a84fb92c56986ddc71",
+    "ru-2015-hl-l4-4": "cb53d008b39a432d9417a9474be57ab7fddc5b284a479cb0b421847accc6d196",
+    "ru-2016-ol-ir1-ii": "a1e34d3a43376e329825073cdc5e609f59e33a6ac44d6f41dfa349616f522021",
+    "ru-2016-ol-ir1-iii": "30c0a68d04a4e00488bf97203c830028d5ed942cb6ff6dc5f38f6e97ca9d73fa",
+    "ru-2016-ol-ir1-iv": "d3eebde0c5bb75df8001e3ffe788e7a774eacaa74a3ccb359ae2c50579cb2919",
+    "ru-2016-ol-ir1-v": "b8e545b8999328b3542ddd5e7e4a9a0e9da626ae46810eebb166f9fe06a89635",
+    "ru-2016-ol-ir1-vi": "a4694ef8111be1eb597ce5213ce3ee4c2405f10fac43585bf45ac6621164db65",
+    "ru-2016-ol-ir1-vii": "b4ff1ba83008ae348795c522b4a2327650811af7eeed567f4384adabfdab2f27",
+    "ru-2016-ol-ir1-viii": "5ba06e774f2cc7d95a14c6d5c87a324e09d4172baaf94cee914dfc43060832ef",
+    "ru-2016-ol-ir1-ix": "9a63e18bbefa97b30f68ac93b016691e22887002115cb1af512aa33d9ee5eae8",
+    "ru-2016-ol-ir2-i": "c4bb8eb4047d9ef410e8d548b2473da3e8846f3d01e72de9ed3e2b384e863bd0",
+    "ru-2016-ol-ir2-ii": "3d04a26b3c34f6626435553f324d3d324aa7a6c3563c00d0fa77d67e3571522a",
+    "ru-2016-ol-ir2-iii": "7d17199a3d3a5e9ac1edae187632eaaa8957b22079077cca2c54c92a236ccfec",
+    "ru-2016-ol-ir2-iv": "8dd5ab170bdff31bb69e291a3ba9a90272329126c33f2f64eb6cfbb8253d721e",
+    "ru-2016-ol-ir2-v": "4364e382fb8e98d146b7cd6f5f6a883c48f806823589ad05c04cae5016677cda",
+    "ru-2016-ol-ir2-vi": "755bd4d5aa5ab9eb41c2bb5d79cc243ef4549884ffc635b6026121b73d888b3f",
+    "ru-2016-ol-ir2-vii": "4f966329e3f4577a15ca361b96052a72a2e3c2fd7b452fc30bc636fd385f7321",
+    "ru-2016-ol-cd-1-i": "3319070875edbfe74faa77ac3349b95f3a1bbd77e1a4bd2e9d8959e7a61b25de",
+    "ru-2016-ol-cd-1-ii": "5b1c3cd43a0a79b5e367fa99a41547833a56efe10b35a75bf9008e902fe45cd9",
+    "ru-2016-ol-cd-1-iii": "36fca2d4746a28d46de6f20fbcf2113ae46f730874ab2474776e88e97aa3f631",
+    "ru-2016-ol-cd-2-i": "d19c9088adca66143e0997a655f8cdd5b7d11ebe596e8b4c7763eff0ff74ee6e",
+    "ru-2016-ol-cd-2-ii": "3f2c1a9c1c8443ff67c777a0b82722f6238f68d5a1e0377032467dd88bd13793",
+    "ru-2016-ol-cd-2-iii": "a5164972e5c09a930d23c778a5e52e69820aa4dcc09b896d93c89ed32f1fcd4b",
+    "ru-2016-ol-cd-3-i": "e5fd64b2cf999bd14da1f934498f1f52dda9dade286ba649372c6c0083135e93",
+    "ru-2016-ol-cd-3-ii": "fa64f13a36037ccc2e04ad4364454e5a67bc0aefa6e9cb90c6efd3e554440a1d",
+    "ru-2016-ol-cd-3-iii": "65a81602ab1a4b31ab36715a7351f855f60342ee75740e09d205c1d0cd1d0644",
+    "ru-2016-ol-cd-4-i": "8e032915d54a5d27690272d28c357c40ee60aed166cf72d1cc407b76c5e8ea02",
+    "ru-2016-ol-cd-4-ii": "6af660b18b248fbbb75274fbc8bb15a777a15696cb58ebed70049a97a1ee82b3",
+    "ru-2016-ol-cd-4-iii": "2498b51d41370e72bcc46821292bb86503f186d4488741200d7ea93bc6c7d932",
+    "ru-2016-ol-cd-4-iv": "b075baa431ef347239a2355647c5d7c928ac2126e535e0d849ffb7088519d2f2",
+    "ru-2016-ol-la1": "876756e6ddf5ca9fa48d3e697b50b095a93fb2af9bdbc8a73072c27cdca0c2e8",
+    "ru-2016-ol-la2": "13363e8d4bbb52466f856b16c5fcabdbd88ac82f03da21ef2902d26c69c39ba6",
+    "ru-2016-ol-mm": "b7178f40d8a58cb76aab3dc898b2fbf7b21ac2bb4a485c83a124d35b22b96d89",
+    "ru-2016-ol-sd": "a6c960ca8342aeddaf6b5c0478d5a19d57db3c4ff5ef836d60c97a5e9eeb4f2d",
+    "ru-2016-ol-sa": "5718271a83d40c21499c01de6d1055e4af66728a760dc82a07e1d8b53a5fe04a",
+    "ru-2016-ol-ew": "54d56bb5625a435feb99ead64aedc6b43997f34c76e95663038a32f2a7b4bb65",
+    "ru-2016-ol-l1-1-i": "b70bed615adf723e40f47e1f821585b516ef0642eb054e6934d78b909557e742",
+    "ru-2016-ol-l1-1-ii": "a2c2ceaf52ee27f8f12150fb4a2b6408d1e735c433c0fa8a7e162a49ddc58bd5",
+    "ru-2016-ol-l1-1-iii": "004cf63b611c8bdd3748ea1df5e8262ba32eed3cb3e1c02d3123548f8df2f18b",
+    "ru-2016-ol-l1-2-i": "659e547fbcdb5561a264032c4ed66b5a91243637ef10f947f27f630591a14814",
+    "ru-2016-ol-l1-2-ii": "a65247675148db6f6b7cbae3d703a0b252087c64e041687d29bf8c737ea5238f",
+    "ru-2016-ol-l1-2-iii": "526580cb441125943df0ef8b1073d27b7dc27d944372dd8db194bbba49bce8bb",
+    "ru-2016-ol-l1-3-i": "da5b02663a81ae54ad42eb6eac5331dbf50c9ec070f1b027ff9b778af1e1aabf",
+    "ru-2016-ol-l1-3-ii": "41619e7a33347ee73ed7aa2cb3102677c045a878ae6cd1d8e8daf205eff6acf4",
+    "ru-2016-ol-l1-3-iii": "377ab343e4eef4f2e757148569c81bad5fdf7dc0d76770c989c1a63c8c776fe3",
+    "ru-2016-ol-l1-4-i": "9c8248cf731101373ee5265c8bbcd06ca1a85841d6723c6d8a3b6780c4da4e21",
+    "ru-2016-ol-l1-4-ii": "4039c2dc0256666bb9b685674e63001211d46d6df86ab778a33cefe9d969c94b",
+    "ru-2016-ol-l2-1-i": "bb084724b87109de87beb544c1a2c9a018a226a31f31b97967ab399b3f2aceb1",
+    "ru-2016-ol-l2-1-ii": "488fe098feea5a73b42a38139ecab6e9b9d9335c73f758ea3541cb7bae0e56ea",
+    "ru-2016-ol-l2-2": "995112298195f6458dfc789f5715bc12363d1c8f2b29b1ad5a46c82b1ae11ee9",
+    "ru-2016-ol-l2-3-i": "b73ca582bb805b0dcbdcc8f706bb9e1606c1db4f9cac9fe967645d4a978d3424",
+    "ru-2016-ol-l2-3-ii": "0c5651b033ef54ab1a58bf22a2d34580c775ed9dfc05eef0bb3aa39a7bf0abd5",
+    "ru-2016-ol-l2-3-iii": "0a013fd7304ea86dc1a6e6af5329ab0ac28f36ebd562b47d152a5adcdfbe5252",
+    "ru-2016-ol-l2-3-iv": "f1296b89545f507a00976a3df35fe09bc3aaa13739c2dea0c9fecc39a2301769",
+    "ru-2016-ol-l3-1-i": "9cf9654dc1e884acd854ee7b2d62d751523ae687e222d90b4f95f7797883ceb3",
+    "ru-2016-ol-l3-1-ii": "1786a23d2d10f700ae40ead82ef3b598a11cc33b0f4d31e6044eea0ee56527c7",
+    "ru-2016-ol-l3-1-iii": "080a4b2c708de50dc466fa4c96f7a09e57d15f9cd61ed273cb3bfc63e2aa2e80",
+    "ru-2016-ol-l3-1-iv": "c0ef51253d1da5cc123cff532875d2aa709c4377575cb9b5dbc3b9db7fd43556",
+    "ru-2016-ol-l3-2-i": "f0d2cb3f699e9446f8ad7843fcf79f3afdb23b1bb3c879f3123104281a4fa130",
+    "ru-2016-ol-l3-2-ii": "6d3b41a2c4f59d1cf9e91f79111f3551e0e29c1d786b1ca8a4392a5ca71cdd61",
+    "ru-2016-ol-l3-2-iii": "9f94908bf277636102c5d21aca345490b360670b69124e38534192ae6250a3d0",
+    "ru-2016-ol-l3-3-i": "cbf7f7b380930ce717c076445827e325c2a980ca2b3f048e6e066ddad8c4757a",
+    "ru-2016-ol-l3-3-ii": "9c1119ae7bb93c8f83b7899ff45af2aa1e16328c1c7d424e21b2a6fe406f96e9",
+    "ru-2016-ol-l4-1-i": "f15cc76f52e1e748bb452f849c2e34830b5693fc27a5715c55827bc4c7924f93",
+    "ru-2016-ol-l4-1-ii": "1cc8ee025d70fbe013cb9183f9ef0b67edc09b0265a434f5649a4436406bd9a8",
+    "ru-2016-ol-l4-1-iii": "a7379513150b5da07e65be6ca29f8f6782e1652857adeddbe8b84d93472270ff",
+    "ru-2016-ol-l4-1-iv": "f78409b75cd217ab3db66a616faec5f4316fcc9cf9d5983f6d93ea128aeac66c",
+    "ru-2016-ol-l4-2-i": "863b93f49e25779cc489d6fcb9bc9376066297f20ad97a9826fa21e6275d7f85",
+    "ru-2016-ol-l4-2-ii": "bfc01b539a8eed59418e52f3563dd63cd2ed4e8e828c526dc74eb367aaae7680",
+    "ru-2016-ol-l4-2-iii": "72800276619dd37448a8b6f7e7918b12a0248bde36dfd7a0b3a68650bfb4962b",
+    "ru-2016-ol-l4-3-i": "a774b221d85d03bde06985deeaf4ca5cc376fa24c4c3ef902d3495f0cc38adf1",
+    "ru-2016-ol-l4-3-ii": "cc199931aff847f2373176ca07956d18cb10515fafb8f5fbc0c49b34cf9d18b7",
+    "ru-2016-ol-l4-4-i": "8bca10f68fde9de4b601c01f25142766afc87077da1d55f7f746ffc21a9b8b3d",
+    "ru-2016-ol-l4-4-ii": "31c6f3abcee61d26a32220294b4d1a4a41753b22972264b9d82b36bf70645e62",
+    "ru-2016-ol-l4-4-iii": "9864d516785d729ce5d524df063e6a51d4ee2574e317bd7f2e26a09c68e2709a",
+    "ru-2014-hl-c1-1-i": "56dc7059efcb389d2039faca3fb23199236ca8288924e5e19fda29b0736fca2d",
+    "ru-2014-hl-c1-1-ii": "10b270cd4701e99b59e1ee7ed1c5732b7257a8598ea520286df02409aceb2b2b",
+    "ru-2014-hl-c1-2-i": "84cea0a06ccfc002e05044c3086c912fa5964dee3209202283acadac8eb91344",
+    "ru-2014-hl-c1-2-ii": "54760d61f8a297642cfdcc8b6393e9c8e4cb88432f152366d65f6184f32a2f89",
+    "ru-2014-hl-c1-2-iii": "9b74b00d163799a968be27cdb8fd46ecaa15eddb1861e785c22e2a6a40ff7b2a",
+    "ru-2014-hl-c1-3-i": "4792eb11c2ed4c495bc588c9500a42da5bf6de6898ab8eae4e144e2168b78dc4",
+    "ru-2014-hl-c1-3-ii": "5d01c811a69b7fc730092a3ede12e003b9225079610f8e40f80f3e660deb480f",
+    "ru-2014-hl-c1-4": "2b22e2a23e92c5c5f61a9ac74f28ddb5ca67a2fb2e6fa57c1c26c2e46b0d389c",
+    "ru-2014-hl-c2-1": "9b2e20bbce9fd838beafc98e54f22b777922300c5a67b2a401d2aa6e30607002",
+    "ru-2014-hl-c2-2": "6c457227e20de49eb25e3d616a3f01e1b63633bb4e7d3c8452f3e90b2c98db1a",
+    "ru-2014-hl-c2-3": "ebf1a6863e67d802f278576457a8362914222fe3e64c091e43eb571bf135d68a",
+    "ru-2014-hl-c2-4": "0f08ed86b8b37ea3e2c93904daff783bc7f0fe39a8857b659f988bfdd54a1b13",
+    "ru-2014-hl-la1": "8f5ef1351eec749e497485b78c8604af4b8b6a6cdb504b929f18106e2584a053",
+    "ru-2014-hl-la2-i": "579a131bf0a4c455592ad7b427d20733eb43723984151b697b5a9212cf67c4b5",
+    "ru-2014-hl-la2-ii": "107976fd4f4f3b28a5c9e43f01640ceb3c368ed3904f54b2853825ab434cd8f0",
+    "ru-2014-hl-sd": "84a9af6a5f6bf91ee3448de2c2b8a136c01b06501bb77977de889ec450889a75",
+    "ru-2014-hl-gr": "987a591f3aed54dd1bb8e11afa84a390aaf08795d1a678e56fce5f35461641dd",
+    "ru-2014-hl-se": "a36c39de2d32acd275b4b8deed275a7ad4d311599ba147d70b9d0c1ac98dee0e",
+    "ru-2014-hl-gw": "14b4f6175f6537754e68a6a2263892c005db6dedd50184aad46d4a387ff21863",
+    "ru-2014-hl-l1-1": "2ca856e32182b92d1b4a5f78b9010cb95203b45b2a5dd58de2c32755986107fc",
+    "ru-2014-hl-l1-2": "80e6412bd8f3fe4e5cd7ed370d1fbc186e39edfd5417a655bf6d7921f8590e0a",
+    "ru-2014-hl-l1-3-i": "349ff830df5fd59ba71b54e3f4f98006071d8f893decc39d04da26a0269e73ad",
+    "ru-2014-hl-l1-3-ii": "9cac529b917532c3d60da322c848e322dd8c3f34ff0a2676a6a35e03e961d703",
+    "ru-2014-hl-l1-4": "85f7f4db3358852947fddd7469fdb0238b0ae615fd166700b2225d5810bfdab5",
+    "ru-2014-hl-l2-1": "8b617e939460edd9d08167975371b42ac6b2613006675cf6fd93d36d7631b933",
+    "ru-2014-hl-l2-2": "c692986e46f1335a583be833b57749664152a651a7de8b128506eb913e516241",
+    "ru-2014-hl-l2-3-i": "a2190449dc4015faf4710123aedce1ec1292603aa33011e51bce2cfd7723d44b",
+    "ru-2014-hl-l2-3-ii": "c3db14875a949781434137c5fa2bba1aa6e17e920f2743984cc94fc106caafaa",
+    "ru-2014-hl-l3-1-i": "658dce75dba988897623fe32626a9d18f3ad43a8c2571c8b8ec2e38d616921ad",
+    "ru-2014-hl-l3-1-ii": "d561e9e1a60e49fc24d59f4cd5005e378075e86d14ee9d9b20ed6794e7f28e84",
+    "ru-2014-hl-l3-2-i": "0156000cfe2b5fdff930e4e79291db76d34a6371978c468804f3ad8bbbc87fe7",
+    "ru-2014-hl-l3-2-ii": "11551e6c063f542ed6844395a31f4cfaa5822c8cd858931acb3a4157c5e5ecf3",
+    "ru-2014-hl-l3-3": "21e0db8f00a2de82ab85abca3b0563a955b73e2ea10f81a3097de0b425fedaba",
+    "ru-2014-hl-l3-4": "6db5cc725966cd66b92b28914c8aee1dfa9bde56b442cf17b6be9cd2e3d31a14",
+    "ru-2014-hl-l4-1": "9ebb77f8a449d9f835a461714647c9f771480a98889c95231f15bcc32630193c",
+    "ru-2014-hl-l4-2-i": "efce09c0ffd411e26a17896e92649ff80a3c90cb4b1c92c5de3d7054551cc95f",
+    "ru-2014-hl-l4-2-ii": "e0358a794128ea177f7f735e74615fe7f4bba1f53ddb00d66db90b45236ac89e",
+    "ru-2014-hl-l4-3-i": "1de328f6ce30938bd4e95973fd6f44f4f13657692b78091083fd801517eafb44",
+    "ru-2014-hl-l4-3-ii": "71c6765e14cf7263f0e4755c3c326cdf81147330eb7c440cf32c73d6a0b4e73f",
+    "ru-2013-hl-c1-1-i": "29f60a6e5177451ff76892afe0053655b2727dec54fc67da720c6ac1e575e1e3",
+    "ru-2013-hl-c1-1-ii": "29bdb8217ed25f82aeeaa8d65e2ba832d2af714b1616c88068ad0cd2e90fe050",
+    "ru-2013-hl-c1-1-iii": "e1af322023271aaed8130e4dbe2f9909598ee3cabd2e6a9419aac6c36e11d428",
+    "ru-2013-hl-c1-2-i": "a3ab69892bfa7b1893283f0ce35e1df9fc19df8f139e50f9136489fc3c57d773",
+    "ru-2013-hl-c1-2-ii": "33fae14bb4a44c3006d90d2fe4b4252b8f1f00cf3936df179889ad2c8c038936",
+    "ru-2013-hl-c1-3-i": "c879a5dcb14200e4143377fb7d3e17436639651991432d615078c9f840e87b22",
+    "ru-2013-hl-c1-3-ii": "e63139a4eaecfd1867a5d22349bf4f70e9b0dc06a9fc6b07294c93e7a968d34d",
+    "ru-2013-hl-c1-3-iii": "6f3a6e67bd31d91ea505e5fd1fd9dbc899f79e05c863f4e282e52238d56aeea3",
+    "ru-2013-hl-c1-4-i": "3586da65219da32eac592046af2f3536f22f5cdd58c2b03810a28acdfe69b088",
+    "ru-2013-hl-c1-4-ii": "ac992ce3382cc09209bd5d1283480ccefc0f23155e35598f185ce95415cebe29",
+    "ru-2013-hl-c2-1": "40bf7c9afb506a9e9afefedafc79ec8bdf2b6bb7af2edd99f3504d99f763405a",
+    "ru-2013-hl-c2-2": "4f6c2462fb2608078ebfe7a20653b68f55df3c4d1b75877d51d257aa227f5a82",
+    "ru-2013-hl-c2-3": "0684454343b5669a83fa3bfbac6bbb60ba59b87b09574f22467266ea660ac26d",
+    "ru-2013-hl-c2-4": "832296aa83a7790a6c5a5c8d474dab655edd30d986d5b7c49fcb84d401603a94",
+    "ru-2013-hl-la1": "3984c6151d26cba6b85fe078e39ad7ed365d7908a68b688547e13b521abb540e",
+    "ru-2013-hl-la2": "980ed5188f80924020edf0e75dc8cd715bcd5df2991d2c9c2e18367768683174",
+    "ru-2013-hl-sd": "0bcecc500a4d3caf5ec59578bd0c7197f34962fefbb25f0074fe83419ad80d1c",
+    "ru-2013-hl-gr": "c75a5cacb60a44bc4af681a203387793ea8237188fd2d9e430667df876842d84",
+    "ru-2013-hl-se": "b0044387d840349fb364b887ba7408985a3e51322765aef3814ac890c65b75e5",
+    "ru-2013-hl-gw": "dfc082301786929d0cbe67c33322dde14229a047111b2e89b5cdd118db23e3c4",
+    "ru-2013-hl-l1-1": "092e46d90040428bd6ad5c2489f1f4f6d31bcafa3bcd58019702d4f54e929ffb",
+    "ru-2013-hl-l1-2": "99e0efcc618e020b2347a1fadf0ab20fdab1a9f986bd623ad807f9d56ff97dc9",
+    "ru-2013-hl-l1-3-i": "003926764f46d855cdb1e9ee5a708f5c4187ba9fe190801ffc02f6991ad7c01c",
+    "ru-2013-hl-l1-3-ii": "b1f004f9a69478a72e9da7340feb9c22966d28470f56832eac451d91ce2298a4",
+    "ru-2013-hl-l1-4-i": "0ca09d9cc25b056a64839255803f2b540ba4550fcf76c1dc598336290bb89aa5",
+    "ru-2013-hl-l1-4-ii": "855e7d075370dee96800985bbf0b9e073c5188c6bf233b8872e2779942299f79",
+    "ru-2013-hl-l2-1": "9c852932274d602e90f61a8fe91b61e766eea8f395997bea2f73c28aa38a2c91",
+    "ru-2013-hl-l2-2": "f0d69a6e3a4b93a9c4723b8de0a0f0188691757ccd670df723af3f15c677b071",
+    "ru-2013-hl-l2-3": "63f3e061e42a9852e2cec87670a9d160bdcc1810c99dc8de9288e6648d1fb4bc",
+    "ru-2013-hl-l3-1": "45b3d8a1a00e8856b8abafa6fa45a2ccddb40b45c9d94ad09864cf448f504c95",
+    "ru-2013-hl-l3-2": "6b4ea819e6fe6ae917b71f3efc4d3307a4ea0524dfbfe1fd00be7cfe18f0b02d",
+    "ru-2013-hl-l3-3": "97d98946156bf5140e7a56bf171d8719eb3d4df9600ba44409cc1d30a82f72cb",
+    "ru-2013-hl-l3-4": "80e9cdfccba6fc24eacdcccc053850116bb732691038ed7bb9d96fbf00c79e0e",
+    "ru-2013-hl-l4-1-i": "5466c948076e22b5b7698460f034222131e08a8f0454d319a5c34b34a0de2a95",
+    "ru-2013-hl-l4-1-ii": "173d0b4dcd227b6a958b352cd4837537ad67145d90d78e5ec591b37757fded27",
+    "ru-2013-hl-l4-2": "97980626238a418d5b1c2260138bffcfb1f189b52f2ce4f501d0d8b58ce03308",
+    "ru-2013-hl-l4-3": "0176633abe57cbc4fa79bf1d341b2a9a7ba5d53620b839436fdb77005ceb3743",
+    "ru-2013-hl-l4-4-i": "a3fb17f683ce28a49f00696efd4aee2cd41e5182f021c3554e32b017cd999181",
+    "ru-2013-hl-l4-4-ii": "4fd231ba6b17cf5e87de8f19a343cb676ec78381ad21357c9973e529b28d07e2",
+    "ru-2012-hl-c1-1-i": "2dc7a513a0b12ddc1149faa9879b35eedc982c31822428b649cdb708dc57b003",
+    "ru-2012-hl-c1-1-ii": "6ce9b976d9c35bf8ffa823c633fbc43ebe9767a16247f0bc9b272f81b70ca4d9",
+    "ru-2012-hl-c1-2-i": "91f76479e9701bfb82858b3a0f0ada375ae99448cfd398a24f377fb2409666df",
+    "ru-2012-hl-c1-2-iii": "f661a731ed01d4b8d2266a21d25632408a17638b93dfa05d3b3ea550d1dc78ff",
+    "ru-2012-hl-c1-3-i": "fa1011fe8e47952d9ab48c39762f6cad5a33b2664a5171d2db7210b97ff0c0e4",
+    "ru-2012-hl-c1-3-ii": "381536e069aec75ff9810049fe0e492fff30b9c078085a47e0ffb3eedabe63b8",
+    "ru-2012-hl-c1-4": "a43b77c66970f51b94f5f41d97656bb9c26bc22ceeedcf8e06efa1983be7e79c",
+    "ru-2012-hl-c2-1": "6ffc1483b4f5b99cd3454acc619f71a6b86c35cd49a7f5ed2b25e123eb3a7afb",
+    "ru-2012-hl-c2-2": "c8cf9bde65f361bf8edc72efeb690460aa74d9123d1c537ca854f36b6ea3fb3f",
+    "ru-2012-hl-c2-3": "a5d813d2000a4cd6c9df0e44b3f49d71b1aa4d46eb19eaa7308af6c368aa35c6",
+    "ru-2012-hl-c2-4": "701a2c22fd87c95a0498691890b88f0cfc6da6337efa381d9a3ebe61927c8983",
+    "ru-2012-hl-ca1": "beea0d39978bd6b8da1f60b003b540a00f2b9ef869afa3b7d465acedd2ee3743",
+    "ru-2012-hl-la2-2": "944c750fb6fde333fe4dfee9e57b3414d6d7003c054b77f879af0953dd853ee5",
+    "ru-2012-hl-sd": "3dbdd9a1c5373ca9effabd68420bac9bd384efd312d095e06c36a30313ee0203",
+    "ru-2012-hl-gr": "23a719cdee2a0a92ce1efb93f3bfe5e85895b05bda6efc467f0b37d0ba330762",
+    "ru-2012-hl-se": "3b932b710f9e14daa3bcb003a62874a16fee782752a0e9f92f107d75bfc05f9c",
+    "ru-2012-hl-gw": "4d4bbb85196bd5cc30356ed91a98aa8da2865bb6f831175288b14c19f902fe77",
+    "ru-2012-hl-l1-1": "9ca1e9cdffe6f1c4f6ca91c665593d661da7f6d57c5db73dca402a9a092b7822",
+    "ru-2012-hl-l1-2": "a559a888e0baef8b849f9326c235ea24183b8bd0fd704e721365cb52572e98e4",
+    "ru-2012-hl-l1-3-i": "bd47161203e502a93c898b931a6337059d0dd20c2b420b15dc22d4388e4b2337",
+    "ru-2012-hl-l1-3-ii": "c4187b8083972d52900afb697b03560add1b5fd0caeb00ae77befc5914f2467c",
+    "ru-2012-hl-l1-4": "de8eef868ad6709ebffa3440b1af8c044848c9091b8f54d6d1bcc90066dc0ffd",
+    "ru-2012-hl-l2-1": "2a3982acad26a6c2150672d633d432e22c787a9cce0f8619ae564ba7357e99ec",
+    "ru-2012-hl-l2-2": "6c35cb79b3aa66daa65c3450aa091aff3eb48802d98ec914f48f7a3bbb7e02d5",
+    "ru-2012-hl-l2-3": "29b0b34d2a9f241997d1e2283ce9dec2d9424735967f474f1135da3c997f3b66",
+    "ru-2012-hl-l2-4": "be36d1d9cf3457c1e9df171b1e228edc89733f37e2832f8f53bf2bdb6c81a13a",
+    "ru-2012-hl-l3-1-i": "42ded03da59bd324ca6142ebde0cf80b6e23d6b2ed46a8d9ecbce2796e3c84f2",
+    "ru-2012-hl-l3-1-ii": "1022aff37856a8a86811fe78986e3332f0670fec891d166e6f7be7064deb2c56",
+    "ru-2012-hl-l3-2-i": "8eaa7f479aa55b07513eabc31b437d2541b432c587a268181a3296a046c5d356",
+    "ru-2012-hl-l3-2-ii": "c92dff3a569cebe202bc2029370cebbb5e16ed0a11a611cfc14306dd42694bc2",
+    "ru-2012-hl-l3-3-i": "e8729f53c5ddb41b04a6918e7f4dffc2619bbd377d2fbe5f697b5b2182468567",
+    "ru-2012-hl-l3-3-ii": "9f3c8506548d186f61be458c0cf5bb7ad88c266a18026c465170bf3e68826dbc",
+    "ru-2012-hl-l4-1": "78f391b8b9f05f75c4ffcdd4a00eab3e094b26d82c8ba5a16dc924f6c778f81a",
+    "ru-2012-hl-l4-2-i": "61450feaeb7ecbde2305b337803af7888f65303fb6cdf218bf3c09879347405b",
+    "ru-2012-hl-l4-2-ii": "c229082103e647b3668b602fc345fac30a95b32b0808bca25c2b0ed1dccaa0b9",
+    "ru-2012-hl-l4-3": "8c1a8fea08ffca4655c8ffebffdd3cb25176d15854e5706929623fb682662e66",
+    "ru-2012-hl-l4-4": "15f6b8b30b517195ec165bcb1098a7027cdbdce6dc9337849c07088f35f9ebed",
+    "ru-2011-hl-c1-1-i": "de0d9f9b60e4c9813f24d03c5caab73a4d07c104fcf5e200a1284fe7a9613972",
+    "ru-2011-hl-c1-1-ii": "8890e9918659232a18b102b0b36a7109e40320ebcee9167d555410ee9a043b57",
+    "ru-2011-hl-c1-2-i": "63b2a02d9035790590aa24f4c6bc7bcca5fea15567e04cbd9c3c7c0dc5fa3f9b",
+    "ru-2011-hl-c1-2-ii": "278c6e989bca5eaa711e4d259fa0c87a8d05cfcee089f1e3d7cb1d7882ed51d6",
+    "ru-2011-hl-c1-3-i": "5a198a5db9ad20f2e03f92cf636b9529783210eeb8f34e45bc4642b1b2be325f",
+    "ru-2011-hl-c1-3-ii": "d6d3721f3e2e295fe01657ab6538590f1ffba1943aaae52bcf240238cd627b4f",
+    "ru-2011-hl-c1-4-i": "df5a6ca67ac34c563c1ae1cbb923ee13060f62da96b4fda0d9823870bc5978f7",
+    "ru-2011-hl-c1-4-ii": "32af37bd458ef9e7a48f49fd0a39f64668ca458e836ddc397ee5b053683804c2",
+    "ru-2011-hl-la1": "c9733bae42143e8cca41b9fc7600aa7b977d6c938a445b128cba23e517b4ac20",
+    "ru-2011-hl-ca1": "9e6ca2e321a51826d7e939c67e9a3fe2d7335308d8785056cc78e9f75ce235a4",
+    "ru-2011-hl-la2": "f7fa9885bf634c72b7bb6892636b8d0e17d59d365fd4138e905611492b582528",
+    "ru-2011-hl-sd": "d7aac25121a767f90751c02a6ccff19c25a51512059005fb0f9e6e3c1c16311f",
+    "ru-2011-hl-gr": "0e708a34e3e46be1b113f312d8790f900314804974f463a302021393e5c9f993",
+    "ru-2011-hl-se": "9268b957bc573feae446c16228da7d9b4ebacf5a707c5e75e2f4a7eedccde31b",
+    "ru-2011-hl-gw": "43bba229505f908ee7dec6e31602455384866e234b43e0f237001647fa2324be",
+    "ru-2011-hl-l1-1": "ca2d9848755f760e9dc7afff97234de430829e935186aa0c012fa6ce454e70aa",
+    "ru-2011-hl-l1-2": "46aaae05b38db51396ba1398cc37beb49c840dc2016f5536f767873d2e665027",
+    "ru-2011-hl-l1-3": "62b5df1d169534b0351fea7dadae96fb03fe475e82c90699e82dd9428a3f846f",
+    "ru-2011-hl-l1-4-i": "6fdcdcca4a01c5a9e4a45c3f91162ed9ced4296fbee36c76c0dd9cfed886fa05",
+    "ru-2011-hl-l1-4-ii": "a8cd63ecac1feab64a7b7c97baa6dae32999cd3bd8f96ac99a8afac896b03661",
+    "ru-2011-hl-l2-1": "6cca7cd43f9558233ad80b05258d168e07900cf4c9487706202624f7a548aa4a",
+    "ru-2011-hl-l2-2": "f6dd83a838049665dd701f61b01d4ba8b54faa4aec91c4cd37d0d56fc05355b5",
+    "ru-2011-hl-l2-3-i": "cffceb8438b572e36bc22c1e560d4119d856ec5667d85f4126ed432397dbf82e",
+    "ru-2011-hl-l2-3-ii": "8488684c96bfed6551e2f7e352f40b9c76bd9aaa1300b8020b40ac599088bbb5",
+    "ru-2011-hl-l2-3-iii": "42ba4c23cb48e1ec38430f8c78c4696d39d4aa7f76624ec0f566f0167414ba09",
+    "ru-2011-hl-l3-1": "d20c2f97c0e8d3d77648eb293fe0875d446d304dc754e17c0fa2a68240ebf0a5",
+    "ru-2011-hl-l3-2-i": "d6760475f2382d1a261cab731a5545f829c1aeda37feb11a53696f8c702924d4",
+    "ru-2011-hl-l3-2-ii": "171c8bf55e14a029d7c0fa1fbb3263593679284fe7383af72835a4a3f89cfc5c",
+    "ru-2011-hl-l3-3": "b84b8a3ac70b430a03d1d250dea8e73c8d7cd8ad1bec2cdfc52d207344663d1f",
+    "ru-2011-hl-l4-1-i": "f572189c4ebb32e17f0266ea31e205b1aef6afd7e76d90878411010c39b266f3",
+    "ru-2011-hl-l4-1-ii": "ae925f9980ccff52565bece46936a2aaad2d058c17384972f56f69027b00cacd",
+    "ru-2011-hl-l4-2": "2ff6e8b27eeb41e90bb46b8afa8acf8ec593902d95b4f719f032ff1cc7ee1431",
+    "ru-2011-hl-l4-3": "d2aaf233aa4fc740752332095056515e2684fa8140395521737ebfa62ef6b44a",
+    "ru-2011-hl-l4-4-i": "8cd0663c0c7feb591ea249a5d56876ce117ebf49b80d9e4f028292db3cc64a33",
+    "ru-2011-hl-l4-4-ii": "b84f3626044a76fc784a4e5c1829abb28fa99e346f4e19b88afb748905a74a10",
+    "ru-2010-hl-c1-1": "09f1bf31d2d9ecd6f80db1d3882ec95e774128e79db410dd43c8d5315278cc07",
+    "ru-2010-hl-c1-2-i": "6b976e762c69a171932f9760e3b0c9e740654571f9219e3a4bbb88b656dbb4d0",
+    "ru-2010-hl-c1-2-ii": "b3e1d9a47a1efd0f67c1c3959a868a362ee1cf4f1546c82173bfbb1475b6bf23",
+    "ru-2010-hl-c1-2-iii": "d20f130802d378f596aa196e53a62da54cc0842c4e65200ad4231356395b4d2b",
+    "ru-2010-hl-c1-3-i": "2ce42fe2ec0d879dda7c4a26815770486e0a5c8c397058429e5a73d9fb613b41",
+    "ru-2010-hl-c1-3-ii": "ce4b93449cc212ab0dc38ab8359ca312746deed94a870401faab96970aa3b619",
+    "ru-2010-hl-c1-4": "abbb6a2acee09f1873fdd48029802fbce13dfbad845534f191ea2fb981cc84df",
+    "ru-2010-hl-c1-5": "e489bb980c729a3164c9588cab291c229f6edb0ea6d19ed71cfbd42952f264fa",
+    "ru-2010-hl-c2-1": "5d8ef3d736150f0bd3fea5cf6b7e7889b50837de7c3e9408fea50bda1a22bc6b",
+    "ru-2010-hl-c2-2": "52777b6152d31e726bd1d7a24a88287eb7430058e28ccce65f3372b175a88f42",
+    "ru-2010-hl-c2-3": "889d398a12373176afd000fcefb0e6522bf757148128d77ab5f485ee7b16d23b",
+    "ru-2010-hl-c2-4": "628fbc05cb7b7cf3287db803c23ea41b2ce19618d1b157db9a10c02a1dc33cd7",
+    "ru-2010-hl-c2-5": "68509d141b3d09cc5b47583bb040bf2f2e2d715a115c3790d85c27e897c0bad1",
+    "ru-2010-hl-la2-1": "24ba69a3bde53d7680e947c08dcd21fbb1099c618f0bc4b0ebb21391d1a147d2",
+    "ru-2010-hl-la2-2": "926a14241047b5d00c78392c094b874e01b16320893c88e4d90e8f29128cd02e",
+    "ru-2010-hl-sd": "e03c7811031a30b45ab0afab32e3b0c77ec5b12060bcf4b651d0274ad56f27fd",
+    "ru-2010-hl-gr": "bd064def44a8a6227e55e7de45ea550553fffd15d475e247ab50197257fb2550",
+    "ru-2010-hl-se": "29f6b3b05fa91dedd06a76e6439122504805cf6110f2855315deec43531ec3dd",
+    "ru-2010-hl-gw": "0bd4525c7c3379bfdedece29215c589c39b2079b9c4288a272e416224aa1495c",
+    "ru-2010-hl-l1-1-ii": "6103575e3d4baa88fb4e682c9e90955f1716c0fab3c4d9e13a32177d01ed5b3a",
+    "ru-2010-hl-l1-2": "314e386031fd9b8430f0193fa12c528dde73d4338624ae9f77d54a6d6d7a6c4a",
+    "ru-2010-hl-l1-3": "6f9950f38ae93a25c2625f328c2bf9de86d3d0fc1b751b9d2855d92cf371dce1",
+    "ru-2010-hl-l1-4": "440f6a301d5239eb7250a5afcbb162b2c7cc58e73872e7ca15b088ce93ffc42f",
+    "ru-2010-hl-l2-1": "1bf5f4da28153bc050a8053e078bcbe51de560314150a92ac544d177ae8e1042",
+    "ru-2010-hl-l2-2": "cf3addd6cada78a0fd31546e75d91f34a52195b4ede0b0698cced7c5d1f532cb",
+    "ru-2010-hl-l2-3": "f19ce6c09863fd5ddf5570b0b4a1f717f4be3ec56cae4738bc736bf34d90cc45",
+    "ru-2010-hl-l2-4-i": "9503fedc7160a34b02b1615f6a1fba0e897c00090e64e22f705ed35bc87fbec2",
+    "ru-2010-hl-l2-4-ii": "81414715a27cd43e9a8d5164045fbbe32553c88ae5d15f5c0181b69da253ff4d",
+    "ru-2010-hl-l3-1-i": "d2ebb57a86c0a845eb1da186d070dfe71980a71c96542156b156ad19ee159671",
+    "ru-2010-hl-l3-1-ii": "a825606e05b5beb9c7bf3dadaccac0ca51ecbac776e00e0774ea56721cddb9a4",
+    "ru-2010-hl-l3-2": "428214abfe83375e5a48bbfb99819cd9b101478fb253a4e004c3b313ce5508aa",
+    "ru-2010-hl-l3-3-i": "1b876871780a13a2a63e77c9508b2140f7f9735173bd2043685d87ef0063f6d4",
+    "ru-2010-hl-l3-3-ii": "d7b445eeed7a3a14b19447ce451763aaa71284c188b96ee7b0cd99cdaff920b3",
+    "ru-2010-hl-l4-1": "806682af65f5b23a9d0d8faf013092ac82b210e7d82e44d9d719ce61bb9773a4",
+    "ru-2010-hl-l4-2": "2fb82c5b72a0220e8a4f548a08eb412c7b79406850ac0a584b83c6f32b563215",
+    "ru-2010-hl-l4-3": "2846acdf8dc61aa7c1d0f3a8a8103a15570eb5b3c1a58571c2e512de4b0f2308",
+    "ru-2018-hl-c1-1-i": "fff6b55c1d046d6a18cb3c21feb6651bcf0cafa253c8500c35f4c92955c8dffb",
+    "ru-2018-hl-c1-1-ii": "fb4e76fc9451d7e0280a29ba484b2b22b2728a4463497ca4e8b82efd054a20fa",
+    "ru-2018-hl-c1-1-iii": "c3f05de20e38d3ba82e35a05d1a3a1e9d6c6e958f9b821cc95057d83b0072ce7",
+    "ru-2018-hl-c1-2-i": "f8f7286f32a93e612be8e89545f23282d8bc0c488d6d1069750b54bd2734d769",
+    "ru-2018-hl-c1-2-ii": "15fba0334c66693890728c80b3db2fc4db56d1018adcaa2482f0c028539cfa00",
+    "ru-2018-hl-c1-3-i": "43008586ea615c0d7523ca5028141c8f9860acc4d7a28a9d5f0b4c2b679e2f85",
+    "ru-2018-hl-c1-3-ii": "e6eeb0128ad1c67f35ca7828bfeb60f236d164e65b1fa0d22e04d1c4feeffc9f",
+    "ru-2018-hl-c1-4-i": "8d39ebdeed27736031cb3333704c41323b047cdb58f0c0755897c1fa2aa4c31d",
+    "ru-2018-hl-c1-4-ii": "83904e8c87ab3ec94fc00be34957c05d235733b21725bd9670caa9799ae40d44",
+    "ru-2018-hl-c2-1": "0a7ba53daea318477cf8ca32b1691d8f802efaa064d87f7e877c391e5c5832f4",
+    "ru-2018-hl-c2-2": "769f98b101c1faf3f9c7e7665c33ea995a8ea96978bda2dac4eb629fdfd56b14",
+    "ru-2018-hl-c2-3": "9361c16de6aa470ac7382ee4aacccefd9a9ae13e8c24a001af456e1d652873d2",
+    "ru-2018-hl-c2-4": "36106165481c88f17b8a89348743bd86290d5607be0c8e268f71b6feea81d35f",
+    "ru-2018-hl-la1": "2632c2f9e709916c45fa97769e4b960d9aafef4eadbf787f27a2fbbee2e3ad81",
+    "ru-2018-hl-la2": "e0f3a63217eb51be23fe1638a807f2a347a07f6d3576fa5f7c80dd5063be5fae",
+    "ru-2018-hl-sd": "ec3120dc101268689c6356c40ccd7131297bcace790f0fdf9d600450c95c4f35",
+    "ru-2018-hl-gr": "f5d2c515f25ac929ca81ed86413627efddfc609a80b0f84f8d81b53433f4fa5e",
+    "ru-2018-hl-gw": "0d6d13663e3c3804be5482682fcfdab007c166e3d3334a5ad2c6f425b4c75913",
+    "ru-2018-hl-se": "16d8147c586b31907f5f98e94e8e778c64b62569b2adde98edfbbad80b5808ad",
+    "ru-2018-hl-l1-1-i": "8703b81a46447740701ea4a5d3afe5dde60ce96815fc0a36ff41a60fd04c7e38",
+    "ru-2018-hl-l1-1-ii": "f6ca30a93796192c41e0e3a312eff818ef920f1ab1247d85527d69f77a9117a3",
+    "ru-2018-hl-l1-2": "7d7163cb0834b6fede1b765dc0085cf66312367186b5843339a6ba6d0e0335c8",
+    "ru-2018-hl-l1-3": "a72e8bdee26f60291dde5d660786031e7a45423e43959989867b3f41519b92db",
+    "ru-2018-hl-l1-4": "418d276437c96fd511d6af81347ee20c07c6d2b8a1f8dc5971663e7183eabc19",
+    "ru-2018-hl-l1-5": "43b3c758a9d787637debbbf2a1fbf8114b260473e7a2d8be8000ac6c4b5f3918",
+    "ru-2018-hl-l2-1": "7ab34b905f082216f1888d52104642cd3865bdc509a9555bf49d48d65f008054",
+    "ru-2018-hl-l2-2-i": "cb9b67d5b7eae9688355ad140c40bbb22b7308f349bf452e8ba3753e7faf7b9f",
+    "ru-2018-hl-l2-2-ii": "b6d09a689c3440ff7c8f44b9d8d2a1100831188aacce4bb51b9b7a2f66185189",
+    "ru-2018-hl-l2-3": "2dc14776058efa38ea5272687a8d7ae4ce52f894c4de2c44343e9b3c27ba98fa",
+    "ru-2018-hl-l2-4": "85d77e92f28ee9dd887b82154b0aab306385e8545e80d4ad014b35eb02b8f8f3",
+    "ru-2018-hl-l3-1-i": "c973db11555f8a8d0939317a5798fac5d2866032ce5ca784fa2aafb8b30251a2",
+    "ru-2018-hl-l3-1-ii": "2566a6ab2f22a5af3d1faddc4b29d04b2d9a3f7da09271631d72995007b2e111",
+    "ru-2018-hl-l3-2": "d8e17bfc8d158972e06e3f488f6a0d5198135ccb9fb59a8f236dda83161bdf33",
+    "ru-2018-hl-l3-3-i": "683eba6bf8c0e0a0cbdbadb848c61180294aa86d133b6c79de90da6b78dd439d",
+    "ru-2018-hl-l3-3-ii": "23b9977e65cb5ea61511a4e9bfd787dc0a127ee5e8edc61d3a4f739cf75eb24d",
+    "ru-2018-hl-l4-1-i": "ad032e06fa053774f6d0af8a9ec607c892dc74724ec635c9771a9352b854026a",
+    "ru-2018-hl-l4-1-ii": "0de3a8292662edeb29e620d6c72b5c7dfc0e9a3e9d776d44dbf2f07410824db4",
+    "ru-2018-hl-l4-2": "583d6cfe92b984870f26095982014b2bb967698ac83d2e56ea6921d1fa3a0dd0",
+    "ru-2018-hl-l4-3": "21c08607bcac478b3a9dbfcf7d12ab2bb2845bf30cbd6ed63feae908db4ea0ea",
+    "ru-2019-hl-c1-1": "8e358a9a0c054fe41d665edeb4352311228cc14612236466cd5b4461f26481ea",
+    "ru-2019-hl-c1-2-i": "f016509996ea834f9552880f70ce861fbebb55978dafdba275268a7bfcdde754",
+    "ru-2019-hl-c1-2-ii": "c6643c126e0f59212e5cb2136c149871e33464381933f007a4e0436a0b9ad4bb",
+    "ru-2019-hl-c1-3-i": "b2c6ebd5b7006d02386ae5126d4417545dae7a60eb6eaba245090f496d10cc70",
+    "ru-2019-hl-c1-3-ii": "c1c687df80ee2b09fa6d4df6ae6b772b6f9a6ce2fef915d72c77ccd6a37ed50b",
+    "ru-2019-hl-c1-3-iii": "7700aca2a80cee98a91cfbd377a5e209f340c6479c8855541a6bc64cbec8aa67",
+    "ru-2019-hl-c1-3-iv": "bfdc6a9c4884642a1c92bf9c653aa1b67b7c6b330d33dbd8b16e91fa2e0cce42",
+    "ru-2019-hl-c1-4": "a1fe889a70d940d0ee50e0af5b408fb17638533b77b44d78954c31844045b050",
+    "ru-2019-hl-c2-1": "d606f6df4053a22306f7dfba2d9abd8b68211b22745bbf4b93a11ef786afa8de",
+    "ru-2019-hl-c2-2": "5efbb3774ac81e79389aeaf77efaf45df8dd2210b9d1f3d185127fcab761e1af",
+    "ru-2019-hl-c2-3": "e6889e8c6e1c79515764fb0c32edc439682f08f7fc49538ab9f9aa1632fc4aa4",
+    "ru-2019-hl-c2-4": "933dc4e48ca9f5d2a0c37cba2b26df4d476eb3c59e86e887841e0f0c33ca982c",
+    "ru-2019-hl-la1": "859a23530ba93f85c28ff354316f8732549459e9b2c9eb8620eef5e1e72cdfb4",
+    "ru-2019-hl-ca1": "31031af17d40f18e5b35b4fa85ae8c886ef0ae532bab3754b73daec6dc027861",
+    "ru-2019-hl-la2-1": "0ebc464b873e4e3e08f0b4b93759c05aa7f9154974721a1de4abf7da0d3c5d03",
+    "ru-2019-hl-la2-2": "6cf3a4d7956c9d643fc475532d2279e76a802079b03af6e02a476694e4a083e3",
+    "ru-2019-hl-sd": "c6482ed3bb340f324086b6d364456f176d9f192f50800c68768b641e206a05be",
+    "ru-2019-hl-gr": "e862641eb0d3e5f808a8254fc94ad2ce040d1955fed6acad47621a8186bbad59",
+    "ru-2019-hl-gw": "c7647d7755ac5fdae09d8b53eb5e8dc3382fdda3477ea0c8a1546b91e8b65e05",
+    "ru-2019-hl-se": "2ea8111fbbd80af482685de31d0bcb3757f6bf2b03a499fb36bf018e0f3fccb5",
+    "ru-2019-hl-l1": "5deb4625a6cf88caafe84f8b4a9eae269b3a99b06aa6d6384271389fdcb01b1b",
+    "ru-2019-hl-l2": "0a1cf8c312e06954e9813ec50890de982f96cb64105ab13cf846091586ce7e69",
+    "ru-2019-hl-l3": "d271aac2398425a641c00f37cfac3cf3ca13cba18c17b17a18c4e56ee3e3286b",
+    "ru-2019-hl-l4": "6339d2322275ed09c3e5c38c183172e286d64abffd882b849b5636fb02d73219",
+    "ru-2020-hl-c1-1-i": "7d5cfc662f48cbe2e6f97210e3281d74a805cb566c0d2dc2c69f20bdf912d453",
+    "ru-2020-hl-c1-1-ii": "d034f6be2b481aabc7efcd09423767def9a1219ad20a82737582031fe41757a3",
+    "ru-2020-hl-c1-2-i": "d2e3e60d9852f72660278683351e095c391a75d7ccfa1215428322a862a3fbf8",
+    "ru-2020-hl-c1-2-ii": "1ce324c1866fcac7d68d6a5ead25d42a81995f7f992db006754c54af4c70baa9",
+    "ru-2020-hl-c1-2-iii": "567d29a4092aa14da8a234f350ae0b99916df2f3f6db7ad312b8c82005552b83",
+    "ru-2020-hl-c1-3-i": "7b50a5ebf71f5cd948ddfb7b473a4939fb655f261f3859bdc5e8ade55d7bd5ca",
+    "ru-2020-hl-c1-3-ii": "7467c16734863fde71abe98dc956c0fba335a3a0a77c4eae9b958819fabae609",
+    "ru-2020-hl-c1-4-i": "5eecadc383f5b53ed8f18a6ed9ae375bc75a1e08c2a0d86280a18e121b4fa8e1",
+    "ru-2020-hl-c1-4-ii": "231cac121dc8889069852b916c22d09f3694d819b8606288f292d4ee611bc885",
+    "ru-2020-hl-c2-1": "9df9c2ad3b3bc8bf1aafffceb39eb2cad48c77b8841f4a2b891d5b4274efcfce",
+    "ru-2020-hl-c2-2": "5e4f4049dc0ee4ad01567bd575403c8fec0bbe0093e00bcbee6863165eb63699",
+    "ru-2020-hl-c2-3": "c6c11c04c18f26f5832964696042eca7109a6312ea305d0cfcad400ddbbeb243",
+    "ru-2020-hl-c2-4": "28ba226d0848e280522c48a8835ce23ad2032b04c76e262b9ed20ff947856e1b",
+    "ru-2020-hl-la1-1": "994e6965285e5d3c3b9373e5a59281c629421efc0b23d777234410f653158d6e",
+    "ru-2020-hl-la1-2": "bb0a269021e66a76ab11773e785c035b3fde9ccd38164a96dd5b8607cb7855b6",
+    "ru-2020-hl-la2": "3227c2a4b08276772763ecae206cad73f368b81a5d8d9034119b1a1fe5c7e16a",
+    "ru-2020-hl-sd": "f977e9114b8d67e7ac56604c76e58c42e6472adadadc9ea825f69a1bc51ea115",
+    "ru-2020-hl-gr": "1f603a3ffe3df9e630a70feeb302d148c836f30379830b86b99f1b97bd1b22e0",
+    "ru-2020-hl-gw": "6f74f323503fbcd076e83d701dec0acca1877ef223d3a0413466d854d9170c18",
+    "ru-2020-hl-se": "ba8282aa4273746a5253d60b57964acbc24991f67a0f146eeeaeb07d9ceac00e",
+    "ru-2020-hl-l1": "b1ae288a38f8574b63cb7b515844681fc2b39a664afeeba82541ca9b4ea8b4bd",
+    "ru-2020-hl-l2": "c27bafa1e4c52433abc67ccdeed045276605fab7bdec0c36afbbffd8280d7292",
+    "ru-2020-hl-l3": "2a826e77dd26bf52fec3216d188d9478522aab87110ed2fe2a1d52450eac1b4e",
+    "ru-2020-hl-l4": "6c8a492b41c8c8b1c1a50318231c0c5f5b079e8a6202920ecdf3701bc13d61cd",
+    "ru-2021-hl-c1-1-i": "ce2eb2a108c09417dd03a037cf0ac017f693a6ed2b0965c54bfb6c20d7ea6e0d",
+    "ru-2021-hl-c1-1-ii": "436fe33304fe14137e267bfaccfc9b9573cf53541634328fb222b28938f8f576",
+    "ru-2021-hl-c1-2-i": "12882f33328329945c195b0a77f49138151c2f702db69dd1924791173f72e0fc",
+    "ru-2021-hl-c1-2-ii": "e8018c4208331ee9e40eb45faba80677626b97fd6e1a73e4a05d45d91f66b073",
+    "ru-2021-hl-c1-3-i": "17075ef9ac6cb79417b2c0e5cb327568f8915dd1fb5a91da32fdfb929aa5cd93",
+    "ru-2021-hl-c1-3-ii": "61faebe179065cce427e44b36cd416aba49f6f5ecc70210736fb0e853524b503",
+    "ru-2021-hl-c1-3-iii": "0a64176fa8ed0a25bf41088ffd75d2cbea843465ddee31714d3c3092ff3adeb2",
+    "ru-2021-hl-c1-4-i": "2d0c3846e31cc25468367895cba64dce0830986fba75d560dc4dc2668e4a5706",
+    "ru-2021-hl-c1-4-ii": "1f618a6698cef9433881b0be0039bbb2ef1aa16cf6d5ebe7c759aad5d16807fc",
+    "ru-2021-hl-c2-1": "6ed99bdcb2af5ecf1d2a2e48db5ff581e92d4b03bb1eee74720f55ef0a820e1d",
+    "ru-2021-hl-c2-2": "29d213c6d90680a2ea01b53298c3bc838f15be4858b0b225b7526cdf6fc8d77a",
+    "ru-2021-hl-c2-3": "ff9c321d9bc7eb36b662f3b0aaf29106ec67ffd5782cd74e3a80c50e711d8d0c",
+    "ru-2021-hl-c2-4": "6c5267ffad63c0092ec1d420c63145f1731242d173ac4e780eadeed7fa7947f8",
+    "ru-2021-hl-la1": "541cc7d1931669b9b116a0ab0038e8dd5265eab3e12005d3a97f1ae9b451bf4e",
+    "ru-2021-hl-ca1": "ee7d691ae73324c4ba201e7d441be7e42027a6df4822bd9004586c69c84c9e23",
+    "ru-2021-hl-la2-i": "a50c800920e8f4a0dc95d777e67fe3465f5510ff3efdf9fb78802eb5980a66fd",
+    "ru-2021-hl-la2-ii": "62c696583eaf87bae02f4044c266d79fc2e49f02450c977bbbd0e694db00e4da",
+    "ru-2021-hl-sd": "9cb4653eca9b6fd8e0d8f2ed9c81e752df804191fb1e4ec9c783265b962c6574",
+    "ru-2021-hl-gr": "7637313bb1596d0c30b9f5e9d60788f69cd0cec5cdfbf68228c7c4b1456bb757",
+    "ru-2021-hl-gw": "97c35141493a67674a2ffbedada722b5fce66fb59b2665731fee91a90a7f349e",
+    "ru-2021-hl-se": "c572a7b8daa4b56c5206dcb4760ed7f20cf3f6680c101f9690619d313b35af67",
+    "ru-2021-hl-l1-1": "5c70b44bc4120d2150451eb4461a3fac70a8f03781d4a4bc28670ad3bfa5cef5",
+    "ru-2021-hl-l1-2": "07f96afb54f25a85b36173f0401ba15debeea008237f167403584e1ba7caef70",
+    "ru-2021-hl-l1-3": "30f0f1e942b736b702a93717d9f1a875f4ca183ab73323cc759c33ed3deff779",
+    "ru-2021-hl-l1-4": "c1a4b52357b9361ebca49e0a0b38bf3542f0985d9950d60ca7098ee9fb0684dd",
+    "ru-2021-hl-l2-1-i": "c448320f4292c93bdcfa70737072f2a22fff1d56a570a84cc24330077b997e1b",
+    "ru-2021-hl-l2-1-ii": "018e37cd4113f209bd3039c4bd98a3d71a8f66bdf32b7fc022a2c25eb5314d50",
+    "ru-2021-hl-l2-2-i": "c42ec15f520a30cfa677d2ba386b154cc6fb965bb53dff31a4713408d2fcd10a",
+    "ru-2021-hl-l2-2-ii": "24ed4fa9598b1ad10eb7599d2da5b13ed4de7b66d17dcd5865137494558db36e",
+    "ru-2021-hl-l2-3": "d920ee3d784511b1e2b582e4865db5d954d15bb17858efd9a5fef91793ac32f7",
+    "ru-2021-hl-l2-4": "776976d23e9fbb8b191137bb226a8b94af8741830a62c892b147a8029f08c4d7",
+    "ru-2021-hl-l3-1-i": "add30ac4a3e724d554b1c6731f6a57612ce50de7e0a3b911e694165e50bbebf3",
+    "ru-2021-hl-l3-1-ii": "ba00887cf65117080ec40ac5e450f60240a33eb27a2b18d2a9a86681da57835e",
+    "ru-2021-hl-l3-2": "67e9d12653bbcb2455fab6e167db8b0fe2ce2e083d908c959a00cf33fefdc773",
+    "ru-2021-hl-l3-3-i": "6bbe5c3a4d616eaa67271fdbfc00adc648707f919dfbf5a2e4ed638f43a1fe4b",
+    "ru-2021-hl-l3-3-ii": "9cc7ecd0860561f76395e0c91a0c484827004ce188b27b74bba1b2ccd1906977",
+    "ru-2021-hl-l3-4": "852cdaf30e95ebf7a8d02047e7582a765d39cf9cd224312b2a8184ac3ccb24c3",
+    "ru-2021-hl-l4-1-i": "e75834cbd443c3990676962f3bfae7456782c78e84071bca5c90202d12a2b6f8",
+    "ru-2021-hl-l4-1-ii": "8f0e784dc523986d67c2c0ba5ad725b7344c10aa36702565dda64d5216d9658d",
+    "ru-2021-hl-l4-2": "a4667cf235b47000819ba3cf5e3b5b665f624588b5d34eeeacd19f0bdca2b0f4",
+    "ru-2021-hl-l4-3": "2f10ea450e50c32a1a6da900d09fa0fc31d59b5e11c3cb2f056d4e4dea79dfce",
+    "ru-2017-ol-ir1-i": "774792f524161ec53c2890d7d004372c80a472b259f2cd2a33fa9364b07ac20f",
+    "ru-2017-ol-ir1-ii": "3d798b97721bec70ed4e533c512cea0608cfb950feffd7cb257d9e4ec4fc4a01",
+    "ru-2017-ol-ir1-iii": "d10e5020354b67ba7738b1d1f2a08c43cb21f9a36129ea840bd25be63a9fc867",
+    "ru-2017-ol-ir1-iv": "529aed8d08b33e0e21b72d1c52d0afdf953a545309ad70c3f78a2fe5955747e1",
+    "ru-2017-ol-ir1-v": "f190500c881be271de456c134bb6979bb8e05bc34ce5852297991d64bffae84a",
+    "ru-2017-ol-ir1-vi": "481b806333fc671a5497bdcad9801a5309664a38ea253660a9b26145bb6db527",
+    "ru-2017-ol-ir1-vii": "a067cbeb85e65944bc88bfea8a88082ec8c9e0c0e8093f843dbb775955aa0453",
+    "ru-2017-ol-ir1-viii": "f4e05f5d76162094f9c85259a666a8286a724190453b9cbd6a5ac693b1ce1dd6",
+    "ru-2017-ol-ir2-i": "b895d33aa5957f70e5af6bfc6263f8b1363bd9772b3cf4919b44be74d1c13dac",
+    "ru-2017-ol-ir2-ii": "c03f138601945d43a8bac386d77ca2ecf5d9c44f50bb58b119192fed13e79c80",
+    "ru-2017-ol-ir2-iii": "da8472f75bb04e0ef363e0de311bc235d1236ffe88601f90995d91b93acf0a01",
+    "ru-2017-ol-ir2-iv": "a1fe3bae66ef7dac74f1019b651ea7b532e359846beb302434a09c605e0198fa",
+    "ru-2017-ol-ir2-v": "d5df2674540d36fcaa10130a1e8d5c283fc426b1d276fd580f0f1d4d7a82fb9a",
+    "ru-2017-ol-ir2-vi": "07bad2870c53a855ddddea62132e80ad7d1fd9bd938cfb6a57d58922732a0399",
+    "ru-2017-ol-ir2-vii": "c4b6ae65996c5ac0feadaeef1e1f4600e9cd547c4bfbea591708f20f878d5477",
+    "ru-2017-ol-cd-1-i": "d2cf300f5e07a938522779c44b0428b5ac8a57c08298c3f01b092b420d77dd1e",
+    "ru-2017-ol-cd-1-ii": "63162ad2a7bb614cd55a3ac92f65dd29b0cf8da62233a4a63786818642f788ae",
+    "ru-2017-ol-cd-1-iii": "971430cecd1b16519f4689e80f28658f15af7e88bfa52bde8e43bb9bf8175093",
+    "ru-2017-ol-cd-2": "46e806a0140f1f8efd5ab6bdadbc709b60d50c524e853996bd56ec9a8dbfc9cf",
+    "ru-2017-ol-cd-3-i": "5d8397af3ca4f712279ba4336c84668f6db6c7ae604c3470fe9bd76ab4abb2d1",
+    "ru-2017-ol-cd-3-ii": "88d0a30d03332256baae0884477f692e0e97d6a6b2abb1877e9233bdd29751a3",
+    "ru-2017-ol-cd-3-iii": "57c023b1f2b759ef9a3dd8fd9312e780045746bc26fbe5674ccbed86b582b2b6",
+    "ru-2017-ol-cd-3-iv": "99a41c24521f9f8c94ddc6aa6012b40b2a4ff782c7f5fea3c9b7254af139f72b",
+    "ru-2017-ol-cd-4-i": "c1ac720385d2dbe0b560e949e42763812fa1d524598ad88974a40e35e87f1b6d",
+    "ru-2017-ol-cd-4-ii": "8c8c1edc71aed5b7e022a6a49e1b0bf7cf1117661f35eb0ec740defa2e4379c0",
+    "ru-2017-ol-cd-4-iii": "2da9e62c66bf5a8257e796d54f8e4ff2fe89c282f49a604c1990add54ad5370f",
+    "ru-2017-ol-cd-4-iv": "9bb24ed1486d1944a7c4152f02c41629fb2e089dc760b06bb4395ce6fb4a4bbe",
+    "ru-2017-ol-la1": "d40a9d32d1730168ea6381b59de53f4002a5e90571274601f006c4a7fec9d69c",
+    "ru-2017-ol-la2": "1203eae538b4e8ef5f3d0ce6e99c248878c85457e5c23268447a2a17bc9ad85b",
+    "ru-2017-ol-mm-1": "36b5b69bee9aad52710c19ebe0e89b1db7dc6b21bd18b53023d8d330aacb7835",
+    "ru-2017-ol-sd": "902147252d2bbd058d1ac28bb5607e29d7d8cf789c2cd7e3bc41b69d93353e9f",
+    "ru-2017-ol-sa": "bdb2d5b83232c4985980c761f8dafe5cdbd65b8ea5b74af5f3cb4d8aa69e9667",
+    "ru-2017-ol-ew": "5cf9932cd9108d22189fd8beb1c7ea3ada10412c9472bb473b8fb37a42307cbe",
+    "ru-2017-ol-l1-1": "6981d6972a8ec8edd6f99d3a8aa72ef26895cca9e8cdb78faf9892d97909a7b9",
+    "ru-2017-ol-l1-2": "d06e67e484ab9444d379a49608147fb45f55298e5d0a6062892cf4616b51bafa",
+    "ru-2017-ol-l1-3-i": "1162595360000a7797959da1a91236b2886de0cafc10eaa5b65d65366685f6a5",
+    "ru-2017-ol-l1-3-ii": "0b4e64a03c3d77861d6842a0d840a2728fdbc2648163a3e7675dcaed8a08fe35",
+    "ru-2017-ol-l1-4": "0bd32ec329941414817a5a66270ece778bfce3298e72a04a49d5391219c0c9c2",
+    "ru-2017-ol-l2-1": "02405f88866ef777dd63785544a3be60f2ccacaf10fa7595083c8b1377056661",
+    "ru-2017-ol-l2-2": "28a8787663247906cda1c64febea0cd3f35d127eab3621ecf6aa3f4fe417f604",
+    "ru-2017-ol-l2-3-i": "50961b462558571890c10dedd314c5347b45e051ca395ae528c2067b1bee3316",
+    "ru-2017-ol-l2-3-ii": "b452a0790ff24959bd7b5186ac865f1cbb3d49176fa826fd4571039a43e7ad75",
+    "ru-2017-ol-l3-1-i": "065e514eb1fa2aba22bb728839292eaf5cd7b62a3cf48e83a47f824e0eafa9d4",
+    "ru-2017-ol-l3-1-ii": "7d2a055c718e670bd8afc4c5260d947ca719a98feb8ea428a44fd31d212de4ba",
+    "ru-2017-ol-l3-2": "2046d232d5f66c0b7491bfcf1467c4cb18f6bb90f3e00c59a2148f4d288a2073",
+    "ru-2017-ol-l3-3": "cbd0c8b38be2d33f4b865b2e40609e79b710d02f6fb5dbbdd73c032cb72acc19",
+    "ru-2017-ol-l4-1-i": "195e90d1d48e42ea6e247c4323397f4b9c4107bf251bd1c3bfb9d3877dfa94bc",
+    "ru-2017-ol-l4-1-ii": "66c4b873274f7d59df51ff219da9ecf6be1c85f70bb1f84eb092efabfe734d22",
+    "ru-2017-ol-l4-2": "30c55a027407f1078477135a9ba60a00be9c9a6b576ed2cec492678e2670bb89",
+    "ru-2017-ol-l4-3": "3b9a4293bb0fbbed43837878a30680e9f24e5b21cadd45ee50b7740db8b19d70",
+    "ru-2017-ol-l4-4": "c3048473a10284ec690e7bea65f9c6928911ee6920de461faa292db9c301dc22",
+    "ru-2019-hl-l1-2-i": "d6fda91de3d94c83a94cda09b6dab13e2e6f6fc9b1a2d3441e171aeaa2edde1c",
+    "ru-2019-hl-l1-2-ii": "93a42dedfaa1d473be5a6f48097130668e328991798dbbdcd7b22ee167f4c141",
+    "ru-2019-hl-l1-3": "029e66f30a1e2c2182b91738c2e2564ff6f503f0ffee69c0a7b6d7c006553f33",
+    "ru-2019-hl-l1-4": "8c9a633024a6d5032fbaffa221d2707af2b63a85fb6a3e5e8057e3f9bd8739a8",
+    "ru-2019-hl-l1-5-i": "951a46deab7dcafb5156f11624f5acb76aea15d19fb2d26c0dab1f36800ee1d8",
+    "ru-2019-hl-l1-5-ii": "4648b32079617f9ba7f21b9ac3cf4e962f62e6e2026d18261a215f10e72d6541",
+    "ru-2019-hl-l2-2-i": "a7229e8aec6b5f60ccda414dd52ffc140bf5aaf2117bb3758ab536e8c36c4097",
+    "ru-2019-hl-l2-2-ii": "2744e17fa0ab3f11a77b1aeb4006507194a5e6d92c825ce6a7360dd5f81418ba",
+    "ru-2019-hl-l2-3-i": "5fdfabba88e1c476fb90293f143ba1e516efd6061357a764e52b789089b1ec1a",
+    "ru-2019-hl-l2-3-ii": "46b4a67c0407f46559910885ae64d6c7cda1147c710cf78fec3eedbf51bc1ac0",
+    "ru-2019-hl-l2-4": "16a8aae9ecd4ece92648233aca273a2f439ce4c533f0c2d176affeebd9345dcd",
+    "ru-2019-hl-l3-1-ii": "7b0d9ab712a2e4e997371ca73a40db200fd9aeb7c8e3fce81b2351bac554a19b",
+    "ru-2019-hl-l3-2-i": "7a7bf9d497a0bf7afd23b87d788406fa8f6f830e8ffcb19612f310d07f806fab",
+    "ru-2019-hl-l3-2-ii": "69f28fa3f04c5e4be81955891591f8210c961eff301815cc6ee6a03b426fc892",
+    "ru-2019-hl-l3-3": "be5bae999877edbeb40b969f6ed8c63eb499e239efefc835760130a6d44a0b8b",
+    "ru-2019-hl-l4-1-ii": "fec373b41daa321d93312147016b711d1ca7d985808c124113a87d8450013e52",
+    "ru-2019-hl-l4-2-i": "3ff4529e64e16d2e5f03abb2069cc18b77eeba9d34cf3c83b7e55d7142c8812e",
+    "ru-2019-hl-l4-2-ii": "b2eea3b16bed8f01f28b363fab0bf0ccbd3667999aa780605c10726a9d85090a",
+    "ru-2019-hl-l4-3-i": "3570e6071b22f0b6b114a0a578620cc584cb1ee4a072ce51d67fa993c012cfb0",
+    "ru-2019-hl-l4-3-ii": "a73c303db924738a3c52132e76f5e8acd63d476c4997e5b4be0b7956a90699be",
+    "ru-2020-hl-l1-2": "b5ab7eceed1633e713baa8afdc59bb68de221e95cc2b438662932a0d91337de7",
+    "ru-2020-hl-l1-3": "10f65f40b24eaecaeedcd2447b911497d6288ab257c0a6b0a0f33c096c1daa73",
+    "ru-2020-hl-l1-4": "5765380c4cf2053ce0def429121660d93db9c39e4a8d98b6426aace10200617d",
+    "ru-2020-hl-l1-5-i": "fa26ffd378cfe53960e2864ddec969b4575d642809214028170fa5409b95f3ff",
+    "ru-2020-hl-l1-5-ii": "03489728e06bbe8d0d8d2778f2790a0b701fe7e521aa52a1ee787cfcec59e35f",
+    "ru-2020-hl-l2-2-i": "5aebf4ff6e58770ca8b6920058cee7dddc886664c6d97fc7cce1e6b26b12ee7a",
+    "ru-2020-hl-l2-2-ii": "3b01d1c4e0681ce6aa0071275299dccc3632a48b97e49da7adb598f042e9c949",
+    "ru-2020-hl-l2-3": "2aa93cd317230da29b633952e97f96711d95c053bb69f5edfa3c1686249d8901",
+    "ru-2020-hl-l2-4": "c6227c3f973743f42e1e2c93ce76bd516d634c19a4f4cb9d1109973b2929e1aa",
+    "ru-2020-hl-l2-5": "d7b996c744a1e4565d198c7679c1c89c7288fa23813a55c75eab89322ee68bb6",
+    "ru-2020-hl-l3-2-i": "da14d066133019dadc7e18d85306308b1df0fedfae58b89cfd725802b8e14214",
+    "ru-2020-hl-l3-2-ii": "1618b7007abbd36f6ea686a2d9daa0caeeeb7d701c2e134ac77cc27c48546551",
+    "ru-2020-hl-l3-3-i": "3bd8d29f64fa6167eef71d4f991c265bd7e020ba2fd4fcadce24936a3f2de811",
+    "ru-2020-hl-l3-3-ii": "1986a7d40d5772868fc3f0bd1ac47dfe929ee4498b508f727617e34debfcba67",
+    "ru-2020-hl-l4-1-ii": "7ec45ddf467858d5c36e6c83ee8167ade48957eb03293dee960fd81887d659fc",
+    "ru-2020-hl-l4-2": "3cf0a13bb2ae6888f5e3cf12ab69e53a92220305a4097919c4e84ee80ab11aa6",
+    "ru-2020-hl-l4-3-i": "ae7ec8c8ffc3ce14647e4fea7318716a74067d9192329546d0a8b7a0914c757e",
+    "ru-2020-hl-l4-3-ii": "71838f034cff259e9084b60f3914f2d253bccdb3e3dfccaf00a33c29a7460fad"
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "newCount": 0,
+  "resolvedCount": 2,
+  "newDifferences": [],
+  "resolvedDifferences": [
+    {
+      "key": "link-modules|link-modules-common-2-enterprise-skills|2025 - Section C - Question 1 - Part (c),(d)|LC462CLP000EV.pdf|Q12",
+      "referenceTopic": "link-modules-common-2-enterprise-skills",
+      "matchingCardIds": [
+        "lcvp-2025-cl-c1c",
+        "lcvp-2025-cl-c1d"
+      ],
+      "asks": [
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1a",
+            "cardId": "lcvp-2025-cl-c1a",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "reasons-think-school-located-where",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2025 CL Section C Q1(a)",
+            "questionText": "State two reasons why you think your school is located where it is.",
+            "questionTextSha256": "1ba89e814f993547de8e86686684e756f1fd7cf8df76d0faa287edd266451844",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              16
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/20"
+              }
+            ],
+            "originalReadingNote": "Two school-location reasons; preserve0/2"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1b",
+            "cardId": "lcvp-2025-cl-c1b",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "benefits-recreational-facilities-organised-activities-teenagers",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2025 CL Section C Q1(b)",
+            "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+            "questionTextSha256": "34144ab35bab94d793f4687643483886d432d44d967cdb8d1d135d00826920bc",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              16
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/21"
+              }
+            ],
+            "originalReadingNote": "Two benefits of local teenage facilities"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "approved-inputs/effective-approved-filings.json"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1c",
+            "cardId": "lcvp-2025-cl-c1c",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "group-local-area-wants-improve-facilities",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 8,
+            "questionRef": "2025 CL Section C Q1(c)",
+            "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+            "questionTextSha256": "5d9432a32e5e8e8639b1d83e5cdd6161f3bb5fc3df88e055a52f38f9ce0e3fd2",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              17
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/22"
+              }
+            ],
+            "originalReadingNote": "One questionnaire with five questions; layout3 plus questions5 are components of whole document"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "approved-inputs/effective-approved-filings.json",
+            "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1d",
+            "cardId": "lcvp-2025-cl-c1d",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "factors-group-part-c-need-consider",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 9,
+            "questionRef": "2025 CL Section C Q1(d)",
+            "questionText": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+            "questionTextSha256": "d5d63501551711c55921b8a1bf3b1eab92e8359fb536afe36e300e229be7d9e4",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              18
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/23"
+              }
+            ],
+            "originalReadingNote": "Three factors for successful local research"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+          ]
+        }
+      ],
+      "filingOnlyEvidence": [
+        {
+          "cardId": "lcvp-2025-cl-c1d",
+          "before": [
+            [
+              "link-modules-common-1-work-placement"
+            ],
+            "xa"
+          ],
+          "after": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "authority": "Coordinator 2026-11-29 19:17 FINDINGS (1): two independent readings then re-file; list for coordinator.",
+          "case": {
+            "cardId": "lcvp-2025-cl-c1d",
+            "questionText": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+            "sourceBinding": {
+              "sourceAskId": "lcvp:2025:cl:main:C1d",
+              "cardId": "lcvp-2025-cl-c1d",
+              "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+              "conceptId": "factors-group-part-c-need-consider",
+              "sourceIdentity": {
+                "subject": "lcvp",
+                "year": 2025,
+                "level": "cl",
+                "language": "ev",
+                "sitting": "main"
+              },
+              "marks": 9,
+              "questionRef": "2025 CL Section C Q1(d)",
+              "questionText": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+              "questionTextSha256": "d5d63501551711c55921b8a1bf3b1eab92e8359fb536afe36e300e229be7d9e4",
+              "paper": {
+                "role": "paper",
+                "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+                "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+                "pageCountFromReadingRecord": 40
+              },
+              "scheme": {
+                "role": "scheme",
+                "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+                "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+                "pageCountFromReadingRecord": 20
+              },
+              "paperPhysicalPages": [
+                18
+              ],
+              "schemePhysicalPages": [
+                9
+              ],
+              "originalReadingEvidence": [
+                {
+                  "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                  "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                  "pointer": "/rows/23"
+                }
+              ],
+              "originalReadingNote": "Three factors for successful local research"
+            },
+            "first": {
+              "ref": "C1d",
+              "marks": 9,
+              "paperPhysicalPages": [
+                18
+              ],
+              "schemePhysicalPages": [
+                9
+              ],
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "scope": "Three factors for successful local research",
+              "r4": "none"
+            },
+            "second": {
+              "sourceAddress": "C1(d)",
+              "marks": 9,
+              "headingCodes": [
+                "skills"
+              ],
+              "headingReason": "Plan successful research.",
+              "literalQuestionSpan": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+              "id": "lcvp-2025-cl-c1d",
+              "conceptId": "factors-group-part-c-need-consider",
+              "headingIds": [
+                "link-modules-common-2-enterprise-skills"
+              ],
+              "identityStatus": "existing live identity preserved",
+              "fullQuestionContext": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+              "precedingSourcePages": [
+                16,
+                17
+              ],
+              "paperPages": [
+                18
+              ],
+              "schemePages": [
+                9
+              ]
+            },
+            "firstExposure": {
+              "at": "2026-11-20T00:37:31.722923+00:00",
+              "reader": "root",
+              "secondCensusSeen": false,
+              "earlierExposure": "Earlier selected-source 2025 readings already known; previous approved split rules retained. No second full-census results read before freeze."
+            },
+            "secondExposure": {
+              "frozenAt": "2026-11-20T00:45:08.782931+00:00",
+              "stage": "Original-source units/marks/headings/R4 frozen before opening baseline cards.",
+              "exposure": "Earlier selected2025/2026 and linked-parts reviews known, including2025B1 pending whole-question treatment and2025C2(a) split. Not pristine blindness to earlier cards. No root2025 results, current baseline or own prior decision files opened before this source freeze. Root has said its2025 freeze already exists, without giving its decisions.",
+              "priorPacketPreservation": {
+                "pathsAndHashes": {
+                  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-r7-2025-2026/second-reader.json": "10b0beb96930c2ef8bb42adfb07285aad8dc18357c929cd588cc1dfa5c9f94e2",
+                  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-frozen.json": "1c21c5e762aa17ed19288b95ddbe36fa5dc0b52d7756a2c52792e6babb564ffe",
+                  "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/2026-11-19-lcvp-live-linked-parts/second-reader-filings.json": "922e91d012af6ff5279ff61ace414cf63685516c663a7e985205f8f261fbb531"
+                },
+                "selectedBoundaryIdentityMarksUnchanged": [
+                  "lcvp-2025-cl-b1",
+                  "lcvp-2025-cl-b2iii",
+                  "lcvp-2025-cl-b3ii",
+                  "lcvp-2025-cl-c1c",
+                  "lcvp-2025-cl-c2b",
+                  "lcvp-2025-cl-c2d",
+                  "lcvp-2025-cl-c4d",
+                  "lcvp-2025-cl-c6c"
+                ],
+                "laterBoundaryDifferences": [],
+                "linkedRomanBoundariesMarksR4AndExistingIdentityAssignmentsUnchanged": [
+                  "lcvp-2025-cl-c2a"
+                ],
+                "laterHeadingDifferences": [
+                  {
+                    "askId": "lcvp-2025-cl-c2a",
+                    "earlierHeadingIds": [
+                      "link-modules-common-1-career-investigation"
+                    ],
+                    "fullCensusHeadingIds": [
+                      "link-modules-common-1-work-placement"
+                    ],
+                    "earlierReason": "Identifies the student’s subject profile within their career investigation.",
+                    "fullCensusReason": "Identify school subjects relevant to work experience.",
+                    "status": "Earlier approved/pending filing unchanged; fresh independent difference for comparison only."
+                  }
+                ],
+                "r4SideBySide": [
+                  {
+                    "liveId": "lcvp-2025-cl-b3ii",
+                    "earlierR4": [
+                      {
+                        "status": "models printed",
+                        "noticeRequired": false
+                      },
+                      {
+                        "status": "whole missing model",
+                        "noticeRequired": true,
+                        "notice": "The scheme prints no answer for this part.",
+                        "scope": "The completed action plan",
+                        "reason": "Only scaffold headings and marking instructions are printed; there is no completed example plan.",
+                        "treatment": "Retain every printed criterion, example and instruction. Put the fixed notice last, scoped to the missing model; no invented answer."
+                      }
+                    ],
+                    "freshR4": [
+                      {
+                        "part": 2,
+                        "scope": "whole",
+                        "finding": "The seven action-plan categories are headings only, expressly earning NO MARKS FOR HEADINGS; no developed plan for any suggestion is printed. Preserve every criterion and the fixed no-answer line without inventing a plan.",
+                        "askId": "lcvp-2025-cl-b3ii-2",
+                        "fixedLine": "The scheme prints no answer for this part.",
+                        "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                        "existingFixedNotice": false,
+                        "proposedTreatment": "Printed marks and criterion/fixed line."
+                      }
+                    ]
+                  },
+                  {
+                    "liveId": "lcvp-2025-cl-c1c",
+                    "earlierR4": [
+                      {
+                        "status": "whole missing model",
+                        "noticeRequired": true,
+                        "notice": "The scheme prints no answer for this part.",
+                        "scope": "The questionnaire model",
+                        "reason": "The complete block prints layout requirements and a required question count, but no model heading, instructions or five research questions.",
+                        "treatment": "Retain every printed criterion, example and instruction. Put the fixed notice last, scoped to the missing model; no invented answer."
+                      }
+                    ],
+                    "freshR4": [
+                      {
+                        "part": 1,
+                        "scope": "whole",
+                        "finding": "Only layout criteria and five-question requirement are printed; no heading, instructions or model questionnaire questions are supplied. All eight printed marks remain with the fixed no-answer line.",
+                        "askId": "lcvp-2025-cl-c1c",
+                        "fixedLine": "The scheme prints no answer for this part.",
+                        "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                        "existingFixedNotice": false,
+                        "proposedTreatment": "Printed marks and criterion/fixed line."
+                      }
+                    ]
+                  },
+                  {
+                    "liveId": "lcvp-2025-cl-c2b",
+                    "earlierR4": [
+                      {
+                        "status": "partial missing model",
+                        "noticeRequired": true,
+                        "notice": "The scheme prints no answer for this part.",
+                        "scope": "The explanations for source options 4 and 5",
+                        "reason": "The scheme prints only Adaptability and Reliable/punctual for these two options, with no explanation of their importance. Other printed wording, including option 7’s short phrase about handling challenges, remains unchanged.",
+                        "treatment": "Retain every printed criterion, example and instruction. Put the fixed notice last, scoped to the missing model; no invented answer."
+                      }
+                    ],
+                    "freshR4": [
+                      {
+                        "part": 1,
+                        "scope": "partial",
+                        "finding": "Options4 Adaptability and5 Reliable/punctual are names without explaining their importance. Option7 Problem solving abilities/how they handle challenges describes a skill but gives no importance reason. Preserve all printed text and actual reasons in1/2/3/6/8; scope the notice to the unprinted importance explanations.",
+                        "askId": "lcvp-2025-cl-c2b",
+                        "fixedLine": "The scheme prints no answer for this part.",
+                        "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                        "existingFixedNotice": false,
+                        "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                      }
+                    ]
+                  },
+                  {
+                    "liveId": "lcvp-2025-cl-c2d",
+                    "earlierR4": [
+                      {
+                        "status": "partial missing model",
+                        "noticeRequired": true,
+                        "notice": "The scheme prints no answer for this part.",
+                        "scope": "Descriptions for source options 2 and 6",
+                        "reason": "Internet/websites with site examples, and prospectus/brochures/newspaper/pamphlets/library, are supplied as names only; no description of using those sources is printed.",
+                        "treatment": "Retain every printed criterion, example and instruction. Put the fixed notice last, scoped to the missing model; no invented answer."
+                      },
+                      {
+                        "status": "partial missing model",
+                        "noticeRequired": true,
+                        "notice": "The scheme prints no answer for this part.",
+                        "scope": "Reasons for choosing source options 2 and 6",
+                        "reason": "These two entries supply only source names. Retain the functional information printed for the other five entries, which can support a reason (for example direct experience of day-to-day duties); do not invent extra reasons.",
+                        "treatment": "Retain every printed criterion, example and instruction. Put the fixed notice last, scoped to the missing model; no invented answer."
+                      }
+                    ],
+                    "freshR4": [
+                      {
+                        "part": 1,
+                        "scope": "partial",
+                        "finding": "Options2 Internet/websites and6 College prospectus/brochures/newspaper articles/pamphlets/library list sources/examples without describing their use. Keep those labels and actual descriptions in1/3/4/5/7, with scoped notice for missing descriptions.",
+                        "askId": "lcvp-2025-cl-c2d",
+                        "fixedLine": "The scheme prints no answer for this part.",
+                        "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                        "existingFixedNotice": false,
+                        "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                      },
+                      {
+                        "part": 2,
+                        "scope": "partial",
+                        "finding": "Options2 and6 supply no reason for choosing those sources. Retain purposes/information benefits actually printed for1/3/4/5/7; do not invent reasons for2/6.",
+                        "askId": "lcvp-2025-cl-c2d-2",
+                        "fixedLine": "The scheme prints no answer for this part.",
+                        "archiveRecheck": "Outstanding while SEC archive blocked; cached-source finding only.",
+                        "existingFixedNotice": false,
+                        "proposedTreatment": "Retain every printed model; scoped fixed-line last notice with zero extra marks."
+                      }
+                    ]
+                  }
+                ],
+                "laterR4Differences": [
+                  {
+                    "liveId": "lcvp-2025-cl-c2b",
+                    "change": "Fresh reading adds option7 Problem solving abilities/how they handle challenges to missing importance-explanation scope; earlier scope was only4/5. Both readings preserve option7 text. This is a proposed scope difference, not an amendment to the earlier packet."
+                  }
+                ],
+                "allPriorFrozenFilesUntouched": true,
+                "pendingThirdReaderCasesNotResolvedOrOverwritten": true,
+                "earlierExactApprovalsNotAmended": true
+              }
+            },
+            "firstEvidence": "evidence/2025-full-root.json",
+            "secondEvidence": "evidence/2025-full-second.json",
+            "fullReadingsAgree": true,
+            "existingPreparedFiling": [
+              [
+                "link-modules-common-1-work-placement"
+              ],
+              "xa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "link-modules|link-modules-common-2-local-voluntarycommunity-enterprises|2025 - Section C - Question 1|LC462CLP000EV.pdf|Q12",
+      "referenceTopic": "link-modules-common-2-local-voluntarycommunity-enterprises",
+      "matchingCardIds": [
+        "lcvp-2025-cl-c1b"
+      ],
+      "asks": [
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1a",
+            "cardId": "lcvp-2025-cl-c1a",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "reasons-think-school-located-where",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2025 CL Section C Q1(a)",
+            "questionText": "State two reasons why you think your school is located where it is.",
+            "questionTextSha256": "1ba89e814f993547de8e86686684e756f1fd7cf8df76d0faa287edd266451844",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              16
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/20"
+              }
+            ],
+            "originalReadingNote": "Two school-location reasons; preserve0/2"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-business-enterprises"
+            ],
+            "r3"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1b",
+            "cardId": "lcvp-2025-cl-c1b",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "benefits-recreational-facilities-organised-activities-teenagers",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 4,
+            "questionRef": "2025 CL Section C Q1(b)",
+            "questionText": "Outline the benefits of recreational facilities and organised activities for teenagers in local areas.",
+            "questionTextSha256": "34144ab35bab94d793f4687643483886d432d44d967cdb8d1d135d00826920bc",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              16
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/21"
+              }
+            ],
+            "originalReadingNote": "Two benefits of local teenage facilities"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-local-voluntarycommunity-enterprises"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "approved-inputs/effective-approved-filings.json"
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1c",
+            "cardId": "lcvp-2025-cl-c1c",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "group-local-area-wants-improve-facilities",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 8,
+            "questionRef": "2025 CL Section C Q1(c)",
+            "questionText": "A group in your local area wants to improve facilities for young people. Design a questionnaire, with five questions, this group would use to carry out the research.",
+            "questionTextSha256": "5d9432a32e5e8e8639b1d83e5cdd6161f3bb5fc3df88e055a52f38f9ce0e3fd2",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              17
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/22"
+              }
+            ],
+            "originalReadingNote": "One questionnaire with five questions; layout3 plus questions5 are components of whole document"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "approved-inputs/effective-approved-filings.json",
+            "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+          ]
+        },
+        {
+          "binding": {
+            "sourceAskId": "lcvp:2025:cl:main:C1d",
+            "cardId": "lcvp-2025-cl-c1d",
+            "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+            "conceptId": "factors-group-part-c-need-consider",
+            "sourceIdentity": {
+              "subject": "lcvp",
+              "year": 2025,
+              "level": "cl",
+              "language": "ev",
+              "sitting": "main"
+            },
+            "marks": 9,
+            "questionRef": "2025 CL Section C Q1(d)",
+            "questionText": "What factors would the group in part (c) need to consider to ensure the success of the research?",
+            "questionTextSha256": "d5d63501551711c55921b8a1bf3b1eab92e8359fb536afe36e300e229be7d9e4",
+            "paper": {
+              "role": "paper",
+              "path": "paper-trail-corpus/exampapers/2025/LC462CLP000EV.pdf",
+              "sha256": "070e0bc008f187ce2fdb833997be0d9a640ded62a5c92282bf33de6fefa6c0ce",
+              "pageCountFromReadingRecord": 40
+            },
+            "scheme": {
+              "role": "scheme",
+              "path": "paper-trail-corpus/markingschemes/2025/LC462CLP000EV.pdf",
+              "sha256": "c1d5ecb2fae99f3b47d8c21e0ae5af69291efeb1b925203f2418a117642f29af",
+              "pageCountFromReadingRecord": 20
+            },
+            "paperPhysicalPages": [
+              18
+            ],
+            "schemePhysicalPages": [
+              9
+            ],
+            "originalReadingEvidence": [
+              {
+                "copy": "inputs/a0b9cd10d15457af-census-root-frozen.json",
+                "sha256": "a0b9cd10d15457af9e052b3e3c1128469cf660c06238d98a2c2aee48390b0e7d",
+                "pointer": "/rows/23"
+              }
+            ],
+            "originalReadingNote": "Three factors for successful local research"
+          },
+          "filing": [
+            [
+              "link-modules-common-2-enterprise-skills"
+            ],
+            "r2"
+          ],
+          "provenance": [
+            "Submitted branch bf227d71c9e3f48ee0011f460a6ddee9fe717fdb",
+            "Saved independent full-paper readings agree; original dates/exposure retained in my-own-place-review.json."
+          ]
+        }
+      ],
+      "filingOnlyEvidence": []
+    }
+  ],
+  "sourceFilingsSha256": "0ba6b96c93fcae913efbb71a775661671312d27568fe6356d683ef7f5242786b",
+  "reason": "The source-reviewed 2025 C1 asks now include the agreed Enterprise Skills and Local Voluntary/Community Enterprises headings. These two differences have resolved and must leave the shrink-only comparison list.",
+  "noCardOrFilingChangedForComparison": true
+}

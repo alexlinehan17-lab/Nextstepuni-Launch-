@@ -1,0 +1,42 @@
+{
+  "countedAsks": 164,
+  "coveredAsks": 164,
+  "openAsks": 0,
+  "expectedCards": 164,
+  "coveredCards": 164,
+  "gapCards": 0,
+  "gaps": [],
+  "orphans": [],
+  "duplicates": [],
+  "sittings": [
+    {
+      "year": 2014,
+      "level": "hl",
+      "countedAsks": 40,
+      "coveredAsks": 40,
+      "openAsks": 0
+    },
+    {
+      "year": 2013,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    },
+    {
+      "year": 2013,
+      "level": "hl",
+      "countedAsks": 40,
+      "coveredAsks": 40,
+      "openAsks": 0
+    },
+    {
+      "year": 2012,
+      "level": "ol",
+      "countedAsks": 42,
+      "coveredAsks": 42,
+      "openAsks": 0
+    }
+  ],
+  "scope": "The four batch seven sittings only; no answer, heading or recording completion claim."
+}
