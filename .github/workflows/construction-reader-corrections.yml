@@ -37,6 +37,9 @@ jobs:
         env:
           VITEST_MAX_WORKERS: 1
         run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts test/constructionQuestionBoundaries.test.tsx test/sourceBindingRegions.test.ts
+      - name: Retain exact historical figure replay diagnostics
+        if: failure()
+        run: python3 scripts/markbank/diagnose-construction-figures-20261202.py "$RUNNER_TEMP/card-text-review/historical-replay"
       - name: Capture generated changes
         if: always()
         run: |
