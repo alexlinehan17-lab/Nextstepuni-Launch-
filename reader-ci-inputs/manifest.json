@@ -4,7 +4,7 @@
   "batches": {
     "construction": {
       "head": "537c37e40797ef83f4e5df38c1633fceebb03a2b",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -143,8 +143,8 @@
       ]
     },
     "applied": {
-      "head": "6d559f77594bf27a4ed63f184d80fa03e2256ed1",
-      "ready": false,
+      "head": "ea3079223af18b203922cc61372be47899b4b627",
+      "ready": true,
       "cases": [
         {
           "id": "am-2011-ol-2-i",
@@ -366,7 +366,11 @@
           }
         }
       ],
-      "stateDisplayCommit": "6d559f77594bf27a4ed63f184d80fa03e2256ed1"
+      "stateDisplayCommit": "6d559f77594bf27a4ed63f184d80fa03e2256ed1",
+      "reviewSubset": [
+        "am-2015-ol-2-iv"
+      ],
+      "targetedFollowup": false
     }
   },
   "designEquivalentTo": "edcab801fd28376e9bdd2ebc20434619559b0238"
