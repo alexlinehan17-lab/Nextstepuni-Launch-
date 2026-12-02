@@ -1,0 +1,50 @@
+import React from 'react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
+import Viewer from '../components/PaperTrail/Viewer';
+import { PAPER_TOPIC_TAGS } from '../data/paperTrail/topicTags';
+import type * as PdfjsLoader from '../components/PaperTrail/pdfjsLoader';
+
+vi.mock('../components/PaperTrail/pdfjsLoader', async importOriginal => {
+  const real = await importOriginal<typeof PdfjsLoader>();
+  const page = {
+    getViewport: ({ scale }: { scale: number }) => ({ width: 1000 * scale, height: 1414 * scale }),
+    render: () => ({ promise: Promise.resolve(), cancel: () => {} }),
+    cleanup: () => {},
+  };
+  const doc = { numPages: 1, getPage: () => Promise.resolve(page), destroy: () => Promise.resolve() };
+  return { ...real, loadPdfjs: () => Promise.resolve({
+    version: 'test', getDocument: () => ({ promise: Promise.resolve(doc), destroy: () => Promise.resolve() }),
+  }) };
+});
+vi.mock('../components/PaperTrail/pdfCache', () => ({ fetchPdfCached: () => Promise.resolve(new ArrayBuffer(8)) }));
+
+const scrollToDescriptor = Object.getOwnPropertyDescriptor(Element.prototype, 'scrollTo');
+beforeAll(() => Object.defineProperty(Element.prototype, 'scrollTo', { configurable: true, value: () => {} }));
+afterAll(() => {
+  if (scrollToDescriptor) Object.defineProperty(Element.prototype, 'scrollTo', scrollToDescriptor);
+  else delete (Element.prototype as unknown as Record<string, unknown>).scrollTo;
+});
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); vi.restoreAllMocks(); localStorage.clear(); });
+
+describe('full-paper reading parts retain their containing Atlas question', () => {
+  it.each([
+    { n: '3', topicN: '1', expected: '1' },
+    { n: '22', topicN: '3', expected: '3' },
+    { n: '3', topicN: undefined, expected: '3' },
+  ])('links full-paper $n to Atlas $expected, including its current-row marker', async ({ n, topicN, expected }) => {
+    vi.spyOn(HTMLCanvasElement.prototype, 'getContext').mockReturnValue(null);
+    vi.stubGlobal('fetch', vi.fn(() => Promise.resolve({ ok: true, json: () => Promise.resolve({ v: 1, q: [
+      { n, topicN, label: 'Selected task', pP: 1, pY: [0.2, 0.6], sP: 1, sY: [0.2, 0.6], mode: 'crop' },
+    ] }) })));
+    const topics = PAPER_TOPIC_TAGS.find(t => t.subjectId === 'lithuanian' && t.year === 2025 && t.fileid === 'LC550ALP000IV.pdf')!;
+    render(<Viewer title="Lithuanian" paper={{ url: '/paper.pdf', label: 'Paper', bytes: 8 }}
+      topics={topics} answersUrl="/answers.json" focusQuestion={n} onClose={() => {}} />);
+    const explore = await screen.findByRole('button', { name: /^Explore .* across years$/ });
+    fireEvent.click(explore);
+    const sheet = await screen.findByRole('dialog', { name: /across the years$/ });
+    const current = within(sheet).getByRole('button', { name: new RegExp(`2025\\s*HL · Gaeilge · Question ${expected}\\s*you’re here`) });
+    expect(current).toBeDisabled();
+    expect(within(sheet).getAllByText('you’re here')).toHaveLength(1);
+  });
+});
