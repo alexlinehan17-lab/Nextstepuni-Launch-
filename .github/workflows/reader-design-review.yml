@@ -1,0 +1,55 @@
+name: Recovered reader approved-design review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/card-reader-design-qa-20261201]
+jobs:
+  inputs:
+    runs-on: ubuntu-latest
+    outputs:
+      batches: ${{ steps.select.outputs.batches }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: reader-ci-inputs
+      - id: select
+        run: node -e "const fs=require('fs');const m=require('./reader-ci-inputs/manifest.json');fs.appendFileSync(process.env.GITHUB_OUTPUT,'batches='+JSON.stringify(Object.entries(m.batches).filter(([,v])=>v.ready).map(([k])=>k))+'\n')"
+  reader-review:
+    needs: inputs
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: ${{ fromJSON(needs.inputs.outputs.batches) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Restore exact release inputs
+        run: node reader-ci-inputs/prepare.mjs
+        env:
+          READER_BATCH: ${{ matrix.batch }}
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/reader-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/reader-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Capture actual question, every reader page and scheme
+        run: node reader-ci-inputs/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/reader-browser/node_modules/playwright/index.mjs
+          READER_BROWSER_OUTPUT: ${{ runner.temp }}/reader-review
+          READER_BATCH: ${{ matrix.batch }}
+      - name: Upload screenshots and findings
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: reader-approved-design-${{ matrix.batch }}
+          path: |
+            ${{ runner.temp }}/reader-review
+            reader-ci-inputs/prepared.json
+          retention-days: 7
