@@ -1,0 +1,759 @@
+{
+  "cards": [
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "lc-agricultural-science-2019",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2021-hl-q8b",
+      "topicId": "agsci-4-3-1",
+      "conceptId": "carcase-value-calculation",
+      "section": "A",
+      "questionRef": "2021 HL Q8(b)",
+      "questionText": "As part of the Bord Bia quality assurance scheme John gets a 20c bonus per kg for each animal in addition to the factory base price. Calculate the total amount John obtained for tag number 215038714153.",
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "2 + 2"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "395 + 20 = 415c/kg / (395 x 367 ) + (20 x 367)",
+          "marks": 2,
+          "route": "working"
+        },
+        {
+          "id": "r-2",
+          "kind": "point",
+          "verbatim": "367 x 415 = €1523.05",
+          "marks": 2,
+          "contextNote": "The scheme adds: (If candidate just gives €1523.05 then award full marks (4m)) — the correct final answer alone takes all 4 marks, so working is not required.",
+          "route": "working"
+        },
+        {
+          "id": "final-answer",
+          "kind": "point",
+          "verbatim": "€1523.05",
+          "marks": 4,
+          "contextNote": "(If candidate just gives €1523.05 then award full marks (4m))",
+          "route": "final-answer"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          13
+        ],
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram.",
+        "displayInline": true,
+        "regions": [
+          {
+            "p": 13,
+            "r": [
+              0.08400256,
+              0.09144893,
+              0.92402814,
+              0.25534442
+            ]
+          },
+          {
+            "p": 13,
+            "r": [
+              0.08400256,
+              0.34916865,
+              0.92402814,
+              0.47743468
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "lc-agricultural-science-2019",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2021-hl-q14ci",
+      "topicId": "agsci-4-3-3",
+      "conceptId": "liver-fluke-score-interpretation",
+      "section": "B",
+      "questionRef": "2021 HL Q14(c)(i)",
+      "questionText": "Determine the liver score for the farmer’s 22 month old steer and state one conclusion you can make about the liver health of the steer based on the liver score.",
+      "tariffModel": {
+        "kind": "orderedSplit",
+        "notation": "3"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Liver score: 3 / 5",
+          "marks": null,
+          "contextNote": "Read off the report in the stem: tag IE 1234567-8-0002 is the 22 month old steer (C = steer) and carries liver score 3 / 5."
+        },
+        {
+          "id": "r-2",
+          "kind": "alt",
+          "verbatim": "Conclusion: animal has liver damage due to fluke being present in the past or live fluke present and; Not treated (misdiagnosed) ‐ the animal was not given an anthelmintic (dose / drench) to treat the parasitic load",
+          "marks": null,
+          "accepts": [
+            "Re‐infected after treatment ‐ animals were treated but were re‐infected again from the pasture after treatment",
+            "Treated with product that only kills adult fluke leaving the immature fluke to survive and mature causing liver damage",
+            "Fluke resistant to product ‐ with continued use of the same product or under dosing of animals ‐ fluke can becomes resistant to a product (need to rotate products regularly and ensure animals are weighed to give accurate amounts of dose for their weight",
+            "liver abscess present",
+            "Liver damage from animals being fed a high concentrate diet (e.g. 16 month bull beef) causing a decrease in animal performance",
+            "Infection (e.g. TB or navel ill) ‐ which leads to a reduced animal performance"
+          ],
+          "contextNote": "ONE conclusion is asked for. The scheme's opening clause — liver damage due to fluke in the past or live fluke present — is common to every route; the accepts list carries the other endings the scheme allows after it."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          28,
+          29
+        ],
+        "regions": [
+          {
+            "p": 28,
+            "r": [
+              0.08400256,
+              0.06175772,
+              0.92066803,
+              0.77434679
+            ]
+          },
+          {
+            "p": 29,
+            "r": [
+              0.13440409,
+              0.06175772,
+              0.92066803,
+              0.10095012
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "lc-agricultural-science-2019",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2021-hl-q14civ",
+      "topicId": "agsci-4-3-3",
+      "conceptId": "fluke-and-pneumonia-herd-health-plan",
+      "section": "B",
+      "questionRef": "2021 HL Q14(c)(iv)",
+      "questionText": "Using evidence from this report construct an animal health plan for the farm in relation to future dosing, vaccinations and prevention of these diseases. Provide three recommendations for the farmer.",
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "3(2)"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "recommendations-count",
+          "kind": "criterion",
+          "verbatim": "Provide health plan with three recommendations",
+          "marks": 6,
+          "contextNote": "Award 2 marks for each distinct recommendation supported by the report, up to three recommendations (6 marks). Use the complete guidance above. Liming, draining, ducks or geese, and fencing off water require reference to the liver fluke life cycle. Count each recommendation once.",
+          "permittedMarks": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          28,
+          30
+        ],
+        "regions": [
+          {
+            "p": 28,
+            "r": [
+              0.08400256,
+              0.06175772,
+              0.92066803,
+              0.77434679
+            ]
+          },
+          {
+            "p": 30,
+            "r": [
+              0.13440409,
+              0.06175772,
+              0.91562788,
+              0.12232779
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": true,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Health-plan recommendations and conditions",
+          "pages": [
+            27
+          ],
+          "regions": [
+            {
+              "p": 27,
+              "r": [
+                0.18816573,
+                0.23634204,
+                0.89882737,
+                0.63539192
+              ]
+            }
+          ],
+          "sourceFileid": "LC024ALP000EV",
+          "attribution": "SEC Agricultural Science 2021 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "Complete published recommendation pool, supporting explanations and life-cycle condition for this part."
+        }
+      ]
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "lc-agricultural-science-2019",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2025,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2025 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2025-hl-q1a",
+      "topicId": "agsci-4-2",
+      "conceptId": "identifying-cattle-breeds",
+      "section": "A",
+      "questionRef": "2025 HL Q1(a)",
+      "questionText": "Identify both cattle breeds in A and B.",
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "5+1"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "breeds-5-plus-1",
+          "kind": "anyN",
+          "verbatim": "A: Aberdeen Angus / B: Hereford",
+          "marks": 6,
+          "contextNote": "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions.",
+          "group": {
+            "claimMax": 2,
+            "perOption": 5,
+            "perOptionSteps": [
+              5,
+              1
+            ],
+            "options": [
+              "A: Aberdeen Angus",
+              "B: Hereford"
+            ]
+          }
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "p": 3,
+            "r": [
+              0.08736266,
+              0.1567696,
+              0.92402814,
+              0.44893112
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Agricultural Science 2025 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Cattle breeds — published 5+1 award",
+          "pages": [
+            12
+          ],
+          "regions": [
+            {
+              "p": 12,
+              "r": [
+                0.11760358,
+                0.13776722,
+                0.89882737,
+                0.21377672
+              ]
+            }
+          ],
+          "sourceFileid": "LC024ALP000EV",
+          "attribution": "SEC Agricultural Science 2025 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "Original answers and shared tariff; the general first-correct-answer direction is on scheme pages 3–4."
+        }
+      ]
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "agricultural-science:2021",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure",
+          "source-crop"
+        ],
+        "humanReviewedBy": "agent-source-reviewed",
+        "humanReviewedAt": "2026-10-11"
+      },
+      "specificationId": "agricultural-science:2021",
+      "curriculumNodeIds": [
+        "agsci-3-3-2"
+      ],
+      "kind": "question",
+      "year": 2026,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2026 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2026-hl-q16av",
+      "topicId": "agsci-3-3-2",
+      "conceptId": "spring-grazing-before-silage",
+      "section": "B",
+      "questionRef": "2026 HL Q16(a)(v)",
+      "stem": "Silage is a key winter feed for dairy cows in Ireland. High-quality silage depends on grass variety, growth stage at cutting, and proper storage.",
+      "questionText": "State with reason if farmers should graze grass in spring to 4cm prior to closing grass for silage.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "No",
+          "marks": 3
+        },
+        {
+          "id": "reason",
+          "kind": "anyN",
+          "verbatim": "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+          "marks": 3,
+          "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
+              "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
+              "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
+            ]
+          }
+        }
+      ],
+      "answerVariants": [
+        {
+          "id": "no",
+          "label": "No",
+          "rows": [
+            {
+              "id": "r-1",
+              "kind": "point",
+              "verbatim": "No",
+              "marks": 3
+            },
+            {
+              "id": "reason",
+              "kind": "anyN",
+              "verbatim": "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis / slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth / increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface",
+              "marks": 3,
+              "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+              "group": {
+                "claimMax": 1,
+                "perOption": 3,
+                "options": [
+                  "Yield reduction - grazing too tightly (e.g., to 4cm) removes a large portion of the active leaf area required for photosynthesis",
+                  "slow recovery - the growth of the grass is severely hindered by hard grazing or plant needs adequate energy reserves to initiate strong regrowth",
+                  "increased contamination risk - hard grazing can expose the base of the plant and potentially disturb the soil surface"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "Yes",
+          "rows": [
+            {
+              "id": "r-1",
+              "kind": "point",
+              "verbatim": "Yes",
+              "marks": 3
+            },
+            {
+              "id": "reason",
+              "kind": "anyN",
+              "verbatim": "To remove dead (winter damaged) vegetation / increase light penetration / increased tillering / promotes rapid leafy (uniform) growth",
+              "marks": 3,
+              "contextNote": "The position and one matching reason, 2(3). The scheme credits either position when the reason matches it.",
+              "group": {
+                "claimMax": 1,
+                "perOption": 3,
+                "options": [
+                  "To remove dead (winter damaged) vegetation",
+                  "increase light penetration",
+                  "increased tillering",
+                  "promotes rapid leafy (uniform) growth"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "displayInline": true,
+        "label": "2026 HL Q16(a)(v)",
+        "title": "Question and required context",
+        "pages": [
+          32
+        ],
+        "regions": [
+          {
+            "p": 32,
+            "r": [
+              0.1344040924996134,
+              0.2980997624703088,
+              0.8988273685911647,
+              0.33847980997624705
+            ]
+          }
+        ],
+        "sourceFileid": "LC024ALP000EV.pdf",
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "agricultural-science:2021",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure",
+          "source-crop"
+        ],
+        "humanReviewedBy": "agent-source-reviewed",
+        "humanReviewedAt": "2026-10-13"
+      },
+      "specificationId": "agricultural-science:2021",
+      "curriculumNodeIds": [
+        "agsci-4-3-3"
+      ],
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2021-hl-q14cii",
+      "topicId": "agsci-4-3-3",
+      "conceptId": "lung-score-interpretation",
+      "section": "B",
+      "questionRef": "2021 HL Q14(c)(ii)",
+      "questionText": "Determine the lung score for the 20 month old heifer and state one conclusion you can make about the lung health of the heifer based on the lung score.",
+      "tariffModel": {
+        "kind": "orderedSplit",
+        "notation": "3"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "Lung score ‐ 3",
+          "marks": null,
+          "contextNote": "Read off the report in the stem: tag IE 1234567-8-0001 is the 20 month old heifer (E = heifer) and carries lung score 3. The other 20 month animal, IE 1234567-8-0006, is a steer — that is the trap in this part."
+        },
+        {
+          "id": "r-2",
+          "kind": "point",
+          "verbatim": "Conclusion: heifer has extensive lung damage as a result of pneumonia (viral / bacterial infection) ‐ lung lesions result in reduced performance of the animal",
+          "marks": null,
+          "contextNote": "The scheme prints this as one continuous sentence: 'Conclusion: heifer has extensive lung damage as a result of pneumonia (viral / bacterial infection) ‐ lung lesions result in reduced performance of the animal'. The long dash marks where the typeset 3-mark cell falls inside that sentence in the extraction. No words have been added or removed."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          28,
+          29
+        ],
+        "regions": [
+          {
+            "p": 28,
+            "r": [
+              0.08400256,
+              0.06175772,
+              0.92066803,
+              0.77434679
+            ]
+          },
+          {
+            "p": 29,
+            "r": [
+              0.13440409,
+              0.20665083,
+              0.92066803,
+              0.24584323
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "agricultural-science:2021",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure",
+          "source-crop"
+        ],
+        "humanReviewedBy": "agent-source-reviewed",
+        "humanReviewedAt": "2026-10-13"
+      },
+      "specificationId": "agricultural-science:2021",
+      "curriculumNodeIds": [
+        "agsci-4-3-3"
+      ],
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2021-hl-q14ciii",
+      "topicId": "agsci-4-3-3",
+      "conceptId": "herd-level-health-interpretation",
+      "section": "B",
+      "questionRef": "2021 HL Q14(c)(iii)",
+      "questionText": "Comment briefly on the overall health of the seven animals based on the report.",
+      "tariffModel": {
+        "kind": "fixed",
+        "notation": "4"
+      },
+      "totalMarks": 4,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "There is a lot of liver damage across the age of cattle on the farm and the lung health is better for the majority of cattle",
+          "marks": 4,
+          "contextNote": "One comment, 4 marks, and it must cover BOTH organs: widespread liver damage regardless of age, set against generally better lungs. The evidence is in the report — six of the seven animals score 2 or worse on liver, while five of seven score 1 on lung. The long dash marks where the typeset 4-mark cell falls inside the scheme's single continuous sentence; no words have been added or removed."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          28,
+          29
+        ],
+        "regions": [
+          {
+            "p": 28,
+            "r": [
+              0.08400256,
+              0.06175772,
+              0.92066803,
+              0.77434679
+            ]
+          },
+          {
+            "p": 29,
+            "r": [
+              0.13440409,
+              0.34679335,
+              0.92066803,
+              0.36579572
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "agricultural-science",
+      "specVersion": "agricultural-science:legacy-current",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure",
+          "source-crop"
+        ],
+        "humanReviewedBy": "agent-source-reviewed",
+        "humanReviewedAt": "2026-10-13"
+      },
+      "specificationId": "agricultural-science:legacy-current",
+      "curriculumNodeIds": [
+        "agricultural-science-3-4"
+      ],
+      "kind": "question",
+      "year": 2020,
+      "level": "higher",
+      "paperFileid": "LC024ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Agricultural Science 2020 Higher Level — © State Examinations Commission.",
+      "id": "agsci-2020-hl-q5ai",
+      "topicId": "agsci-4-3-2",
+      "conceptId": "dry-period-importance",
+      "section": "B",
+      "questionRef": "2020 HL Q5(a)(i)",
+      "stem": "The dry period is of great importance to the overall performance of the dairy cow.",
+      "questionText": "Outline two reasons for the importance of the dry period.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 8,
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "Allows repair of udder tissue / allows development of unborn calf / allows production of colostrum / avoids calving difficulty or cow regains body condition / allows milk reserves to be built up or increased milk yield after calving / allows minerals (or named mineral) to be replenished",
+          "marks": 8,
+          "contextNote": "Any two, 4 marks each (2(4)).",
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "Allows repair of udder tissue",
+              "allows development of unborn calf",
+              "allows production of colostrum",
+              "avoids calving difficulty or cow regains body condition",
+              "allows milk reserves to be built up or increased milk yield after calving",
+              "allows minerals (or named mineral) to be replenished"
+            ]
+          }
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-text",
+        "label": "OFFICIAL SOURCE",
+        "title": "Source and question",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.32304038,
+              0.92402814,
+              0.38004751
+            ]
+          }
+        ],
+        "attribution": "SEC Agricultural Science 2020 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+      }
+    }
+  ],
+  "qaSourceHead": "0ce550035e133b821e6f3bc3faf09517fb4f9a81",
+  "scope": "Eight Agricultural Science repairs against main ca06, with both Q8(b) and grazing assessment routes. Q8(b) whole-page binding replaced by its inspected own-question crops. Screenshot capture is not visual acceptance.",
+  "sources": {
+    "components/MarkBank/cards/agricultural-science/higher.ts": "ae0135b499eb5b4476835479dfb2feff19fe0e6e6c36555abe399e1e6431f97a"
+  }
+}

@@ -18,19 +18,19 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm ci --prefix functions
-      - name: Verify unchanged reviewed application and source fixtures
+      - name: Verify unchanged approved application and pinned Agricultural Science fixtures
         run: |
-          git diff --exit-code HEAD^ HEAD -- components types design index.css .audit-markbank.tsx package.json package-lock.json functions/package.json functions/package-lock.json
-          node --check scripts/markbank/audit-20261130/verify-biology-release-design.mjs
+          git diff --exit-code HEAD^ HEAD -- components types design index.css .audit-markbank.tsx package.json package-lock.json functions/package.json functions/package-lock.json ':!components/MarkBank/cards/agricultural-science/higher.ts'
+          node --check scripts/markbank/audit-20261130/verify-agricultural-release-design.mjs
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Check 72 Biology card and assessment cases
-        run: node scripts/markbank/audit-20261130/verify-biology-release-design.mjs
+      - name: Check 40 Agricultural Science source and assessment cases
+        run: node scripts/markbank/audit-20261130/verify-agricultural-release-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/biology-release
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/agricultural-release
       - name: Upload source, layout and screenshot evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a

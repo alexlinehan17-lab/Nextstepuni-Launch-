@@ -405,7 +405,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Agricultural Science 2021 Higher Level — © State Examinations Commission.",
     id: "agsci-2021-hl-q8b", topicId: "agsci-4-3-1", conceptId: "carcase-value-calculation",
     section: "A", questionRef: "2021 HL Q8(b)",
-    stem: "Kill out sheet (lairage docket) — Tag number / Breed / Conformation / Fat / Carcase Weight (kg): 217981261073, AA, O+, 3+, 308 | 235207471646, AA, R‐, 4‐, 321 | 215038714153, LM, R+, 3+, 367 | 214346622696, LM, U‐, 3+, 385. Factory Base Price (cent / kg): U‐ 3+ = 395, R+ 3+ = 395, R‐ 4‐ = 380, O+ 3+ = 375. Total amount / heifer (€): 1597.75, ?, 1284.00, 1216.60.",
     questionText: "As part of the Bord Bia quality assurance scheme John gets a 20c bonus per kg for each animal in addition to the factory base price. Calculate the total amount John obtained for tag number 215038714153.",
     tariffModel: {"kind":"fixed","notation":"2 + 2"}, totalMarks: 4,
     rows: [
@@ -414,12 +413,33 @@ export const CARDS: SecCard[] = [
     { id: "final-answer", kind: "point", verbatim: "€1523.05", marks: 4, contextNote: "(If candidate just gives €1523.05 then award full marks (4m))", route: "final-answer" },
     ],
     sourceMaterial: {
-          "kind": "source-illustration",
+          "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGE",
           "title": "Official question page",
           "pages": [
                 13
           ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.08400256,
+                            0.09144893,
+                            0.92402814,
+                            0.25534442
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.08400256,
+                            0.34916865,
+                            0.92402814,
+                            0.47743468
+                      ]
+                }
+          ],
+          "displayInline": true,
           "attribution": "SEC Agricultural Science 2021 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
