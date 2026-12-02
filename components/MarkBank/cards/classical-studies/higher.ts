@@ -7780,4 +7780,630 @@ export const CARDS: SecCard[] = [
           "includesPrompt": false
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9ia", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9ia",
+    section: "Topic 9(i)", questionRef: "2010 HL Topic 9(i) Q(a)",
+    questionText: "Outline Socrates’ views on wealth and poverty in Plato’s Republic.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "35 marks. Socrates will not allow his Rulers (Guardians) to have any private property “beyond the barest essentials.” Housing will be in common, food will be provided by others. They must be told that they have no need of gold or silver because they have the real gold in their hearts. Even touching these precious metals is forbidden. Owning things will make them men of business rather than Guardians “and harsh tyrants” instead of partners. To the objection that these rules will not make them happy he replied that their happiness is not the point.\n\nSocrates does allow the Third Class to possess property but says that extremes of wealth and poverty are to be avoided. Wealth in excess will make people unwilling to work whereas poverty will make the quality of the work deteriorate. Guardians too would sink into idleness with too much luxury and into revolution with poverty.", marks: null },
+    { id: "overlap-guidance", kind: "point", verbatim: "Examiners will accept some overlap between (a) and (b) in candidates’ answers.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.1061,
+                            0.97,
+                            0.1267
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.13,
+                                  0.5175,
+                                  0.9,
+                                  0.7685
+                            ]
+                      },
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.18,
+                                  0.8478,
+                                  0.9,
+                                  0.866
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9ib", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9ib",
+    section: "Topic 9(i)", questionRef: "2010 HL Topic 9(i) Q(b)",
+    stem: "Plato’s Republic.",
+    questionText: "Why does Socrates insist that the Guardians should own no private property?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "15 marks. The ownership of property, in Plato’s view, is the major factor in drawing men away from devoting themselves to the public service. It makes them more interested in private gain. Examiners will accept some overlap between (a) and (b) in candidates’ answers.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5782585974444027,
+                            0.10823439986349001,
+                            0.7063971233225637,
+                            0.12467010229840131
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.1361,
+                            0.97,
+                            0.1567
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.13,
+                                  0.7797,
+                                  0.9,
+                                  0.8669
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iia", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iia",
+    section: "Topic 9(ii)", questionRef: "2010 HL Topic 9(ii) Q(a)",
+    questionText: "Outline the Simile of the Cave in Plato’s Republic.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "20 marks. A clear account of the Simile of the Cave with all the important features is what is required for high marks. Candidates should include the return of the philosopher to the cave.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.1663,
+                            0.97,
+                            0.1867
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.0914,
+                                  0.9,
+                                  0.1786
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iib", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iib",
+    section: "Topic 9(ii)", questionRef: "2010 HL Topic 9(ii) Q(b)",
+    stem: "Simile of the Cave in Plato’s Republic.",
+    questionText: "Explain the meaning of the simile.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "20 marks. A clear understanding of what Plato is using the simile to illustrate and what the main elements mean will gain high marks.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.29592232962718534,
+                            0.16830481826890958,
+                            0.5857336835900921,
+                            0.18474050258174363
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.1963,
+                            0.97,
+                            0.2167
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.1897,
+                                  0.9,
+                                  0.2442
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iic", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iic",
+    section: "Topic 9(ii)", questionRef: "2010 HL Topic 9(ii) Q(c)",
+    stem: "Simile of the Cave in Plato’s Republic.",
+    questionText: "Do you agree that the simile is effective in conveying Plato’s point? Give a reason for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "10 marks. Candidates may find the simile effective or ineffective but must base their answer on a knowledge of what Plato says.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.29592232962718534,
+                            0.16830481826890958,
+                            0.5857336835900921,
+                            0.18474050258174363
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.22619999999999998,
+                            0.97,
+                            0.2618
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.2552,
+                                  0.9,
+                                  0.3096
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iiia", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iiia",
+    section: "Topic 9(iii)", questionRef: "2010 HL Topic 9(iii) Q(a)",
+    questionText: "Outline Socrates’ views on the role of women in his ideal state in Plato’s Republic.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "25 marks. In essence, Plato states that the only important difference between women and men is that one begets children and the other bears them. That taken into account, he claims that both sexes can and should do the same jobs and perform the same functions. Women should get the same education and make a full contribution to the state. However, he does maintain that men will perform duties better than women.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.2715,
+                            0.97,
+                            0.2919
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.3208,
+                                  0.9,
+                                  0.4571
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iiib", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iiib",
+    section: "Topic 9(iii)", questionRef: "2010 HL Topic 9(iii) Q(b)",
+    stem: "the role of women in his ideal state in Plato’s Republic.",
+    questionText: "How does Socrates justify his views on the role of women?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "25 marks. Plato bases his arguments first on a comparison with watchdogs where the females perform the same duties as the males. Difference of sex is not of itself grounds for differentiation in any other area. Female watchdogs are trained in the same way as males. He also asks whether bald and long-haired men are sufficiently different to warrant different treatment. Similarly, the difference between men and women is not relevant to the functions they perform.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.41279117017449807,
+                            0.2734818028248404,
+                            0.8237308132292543,
+                            0.28991748713767446
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.3015,
+                            0.97,
+                            0.3219
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.4683,
+                                  0.9,
+                                  0.6047
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t9iv", topicId: "classical-studies-legacy-9", conceptId: "2010-higher-plato-t9iv",
+    section: "Topic 9(iv)", questionRef: "2010 HL Topic 9(iv)",
+    questionText: "Would you like to live in the ideal society depicted in Plato’s Republic? Support your answer by reference to the text.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "50 marks. Impression. High marks will be gained by candidates who engage with this question while drawing on their knowledge of Plato’s Republic. They should be aware of the pluses and minuses. In Plato’s state, the good of the whole society takes precedence over individual freedom. Citizens are put into a class and have to stay in it. There is no such thing as family life. There is strict censorship. Citizens have no say in the choice of their leaders nor in any of the decisions that affect their lives. For the Guardians, life is hard as they have long years of study with nothing but the most frugal of lifestyles and then must spend more years guiding the state.\n\nOn the other hand, if Plato’s ideal state were possible it would be one in which men and women would be in many ways equal and in which each citizen would do the work for which he or she was fitted. There would be no internal strife.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.3314,
+                            0.97,
+                            0.367
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      18,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.13,
+                                  0.6158,
+                                  0.9,
+                                  0.8505
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance and general instruction for this question."
+          }
+    ],
+  } as SecCard,
 ];

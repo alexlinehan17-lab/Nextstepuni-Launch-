@@ -1,4 +1,4 @@
-/* global document, window, location, localStorage, getComputedStyle, process, fetch, setTimeout, URL, URLSearchParams, console */
+/* global document, window, location, localStorage, getComputedStyle, process, fetch, setTimeout, requestAnimationFrame, URL, URLSearchParams, console */
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { spawn } from 'node:child_process';
