@@ -63,6 +63,7 @@ describe('independently scored language listening sessions', () => {
     expect(screen.queryByText('Second listening prompt')).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
     fireEvent.click(screen.getByRole('button', { name: /Fixture answer one/ }));
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenNthCalledWith(1, expect.objectContaining({ cardId: cards[0].id, marksClaimed: 2, marksAvailable: 2 }));
     expect(screen.getByText('Second listening prompt')).toBeInTheDocument();
@@ -71,6 +72,7 @@ describe('independently scored language listening sessions', () => {
     expect(answer).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(screen.getByRole('button', { name: 'Second response' }));
     fireEvent.click(answer);
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledTimes(2);
     expect(onGrade).toHaveBeenNthCalledWith(2, expect.objectContaining({ cardId: cards[1].id, marksClaimed: 2, marksAvailable: 2 }));

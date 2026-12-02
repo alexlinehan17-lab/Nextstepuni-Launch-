@@ -125,6 +125,7 @@ describe('Listening Studio', () => {
     const sitting = await screen.findByRole('dialog', { name: 'Listening Studio: Music 2025 Higher, Question 5' });
     fireEvent.click(within(sitting).getByRole('button', { name: 'Next: Excerpt 2' }));
     fireEvent.click(within(sitting).getByRole('button', { name: 'Next: Excerpt 3' }));
+    fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(within(sitting).getByRole('button', { name: 'Mark my answers' }));
     fireEvent.click(within(sitting).getByText('Sean-nós'));
     fireEvent.click(await within(sitting).findByRole('button', { name: 'Save 1 of 15 to Mark Bank' }));
