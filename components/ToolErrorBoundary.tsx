@@ -4,7 +4,6 @@
  */
 
 import React from 'react';
-import { COLORS } from '../design/tokens';
 
 interface ToolErrorBoundaryProps {
   children: React.ReactNode;
@@ -43,7 +42,7 @@ class ToolErrorBoundary extends React.Component<ToolErrorBoundaryProps, ToolErro
                 <line x1="12" y1="16" x2="12.01" y2="16" />
               </svg>
             </div>
-            <h2 className="font-serif text-xl font-semibold text-zinc-800 dark:text-white mb-2">
+            <h2 className="mb-2 text-xl font-normal tracking-[-0.02em] text-[var(--ink-primary)]">
               Something went wrong with {this.props.toolName}
             </h2>
             <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-6">
@@ -56,8 +55,7 @@ class ToolErrorBoundary extends React.Component<ToolErrorBoundaryProps, ToolErro
             )}
             <button
               onClick={this.props.onBack}
-              className="px-6 py-2.5 rounded-xl text-sm font-semibold text-white transition-colors"
-              style={{ backgroundColor: COLORS.accent }}
+              className="ui-part ui-btn ui-btn--main"
             >
               Back to the Launchpad
             </button>
