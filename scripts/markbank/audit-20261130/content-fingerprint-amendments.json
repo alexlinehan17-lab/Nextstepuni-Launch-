@@ -32,7 +32,13 @@
       "cardsUnchanged": 6597,
       "refsHashUnchanged": "9c52a9738a3c0ca4",
       "before": "4d960d74f6563f0f",
-      "after": "d24704aebc5d2fc8"
+      "after": "31d6edc863583571",
+      "transcriptFollowup": {
+        "before": "78119b868f0014ae",
+        "after": "31d6edc863583571",
+        "evidence": "biology-transcript-preservation.json",
+        "reason": "Only seven reviewed crop transcripts; all6597IDs/order/originalprint/scoring retained,6590fullobjects unchanged"
+      }
     },
     {
       "subject": "business",
@@ -49,7 +55,13 @@
       "cardsUnchanged": 3655,
       "refsHashUnchanged": "d5b9f16a1e1b4af7",
       "before": "4568d7443ae4904f",
-      "after": "95feecba8da23790"
+      "after": "7cabc9980143d556",
+      "followup": {
+        "before": "95feecba8da23790",
+        "after": "7cabc9980143d556",
+        "reason": "One original-source alternative-route correction;3655IDs/order/totalmarks/refs unchanged;3654fullobjects unchanged.",
+        "evidence": "chemistry-preservation.json"
+      }
     },
     {
       "subject": "computer-science",

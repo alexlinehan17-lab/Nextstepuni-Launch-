@@ -600,17 +600,21 @@
         "S8",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "chem-2024-ol-q9-a-i",
           "snapshotFingerprint": "57e1a825962dfe77115b7558a2868320f8fa0cd403e4424a6a75696e0ef3c2f2",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "chemistry-strong-base.json",
+        "chemistry-preservation.json",
+        "test/chemistryAuditSources.test.tsx"
+      ],
+      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification. Other Chemistry issues remain separate."
     },
     {
       "id": "chemistry-issue-3",

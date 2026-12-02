@@ -94,7 +94,7 @@
   },
   "biology": {
     "cards": 6597,
-    "contentHash": "78119b868f0014ae",
+    "contentHash": "31d6edc863583571",
     "coveragePct": 100.0,
     "covered": 5876,
     "excluded": 0,
@@ -139,7 +139,7 @@
   },
   "chemistry": {
     "cards": 3655,
-    "contentHash": "95feecba8da23790",
+    "contentHash": "7cabc9980143d556",
     "coveragePct": 100.0,
     "covered": 3800,
     "excluded": 0,

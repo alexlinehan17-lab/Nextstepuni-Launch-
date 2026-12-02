@@ -2,6 +2,10 @@
 export function sourceBindingRegions(binding, cardId) {
   const fail = () => { throw new Error(`${cardId}: invalid inspected source-binding regions`); };
   if (binding.displayInline !== undefined && (typeof binding.displayInline !== 'boolean' || binding.regions === undefined)) fail();
+  if (binding.transcripts !== undefined && (binding.regions === undefined
+      || !binding.transcripts || typeof binding.transcripts !== 'object' || Array.isArray(binding.transcripts)
+      || Object.entries(binding.transcripts).some(([page, text]) =>
+        !binding.pages?.includes(Number(page)) || typeof text !== 'string' || !text.trim()))) fail();
   if (binding.regions === undefined) return {};
   if (!Array.isArray(binding.pages) || !binding.pages.length
       || binding.pages.some(page => !Number.isInteger(page) || page < 1)
@@ -16,5 +20,6 @@ export function sourceBindingRegions(binding, cardId) {
   }
   if (binding.pages.some(page => !binding.regions.some(region => region.p === page))) fail();
   return { regions: structuredClone(binding.regions),
+    ...(binding.transcripts !== undefined ? { transcripts: structuredClone(binding.transcripts) } : {}),
     ...(binding.displayInline !== undefined ? { displayInline: binding.displayInline } : {}) };
 }

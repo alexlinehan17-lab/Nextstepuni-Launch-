@@ -3907,7 +3907,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+      }
     },
     "bio-2012-ol-q1": {
       "pages": [
@@ -3963,7 +3966,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+      }
     },
     "bio-2020-ol-q5-b": {
       "pages": [
@@ -4000,7 +4006,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+      }
     },
     "bio-2020-ol-q5-c": {
       "pages": [
@@ -4037,7 +4046,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+      }
     },
     "bio-2020-ol-q5-e": {
       "pages": [
@@ -4074,7 +4086,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+      }
     },
     "bio-2020-ol-q5-f": {
       "pages": [
@@ -4111,7 +4126,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+      }
     },
     "bio-2020-ol-q5-g": {
       "pages": [
@@ -4148,7 +4166,10 @@
       ],
       "displayInline": true,
       "stripStem": true,
-      "kind": "question"
+      "kind": "question",
+      "transcripts": {
+        "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+      }
     }
   },
   "business": {
@@ -4478,6 +4499,23 @@
         12
       ],
       "stripStem": true
+    },
+    "chem-2024-ol-q9-a-i": {
+      "kind": "text",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.04032123,
+            0.06413302,
+            0.91562788,
+            0.08669834
+          ]
+        }
+      ]
     }
   },
   "construction-studies": {

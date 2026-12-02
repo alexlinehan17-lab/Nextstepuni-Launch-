@@ -15,7 +15,7 @@ afterEach(cleanup);
 
 const cases = [
   { id: 'bus-2010-ol-s2-q3ai', level: 'ordinary' as const, year: 2010, page: 7, file: 'LC033GLP000EV',
-    region: [0.0756023, 0.53444181, 0.94082865, 0.70546318], inline: true, marks: [2, 2, 2, 2, 2], schemes: [5, 14] },
+    region: [0.08, 0.54, 0.94, 0.704], inline: true, marks: [2, 2, 2, 2, 2], schemes: [14, 5] },
   { id: 'bus-2012-hl-s1-q10ii', level: 'higher' as const, year: 2012, page: 4, file: 'LC033ALP000EV',
     region: [0.04200128, 0.43705463, 0.97106957, 0.85629454], inline: true, marks: [2], schemes: [5, 16] },
   { id: 'bus-2015-hl-s1-q7a', level: 'higher' as const, year: 2015, page: 3, file: 'LC033ALP000EV',

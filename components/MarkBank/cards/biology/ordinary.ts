@@ -19894,6 +19894,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -19949,6 +19952,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -20004,6 +20010,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -20059,6 +20068,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -20114,6 +20126,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -20169,6 +20184,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -20224,6 +20242,9 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
+          "transcripts": {
+                "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+          },
           "displayInline": true,
           "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."

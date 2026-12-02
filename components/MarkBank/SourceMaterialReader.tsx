@@ -202,11 +202,12 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setPageTexts([]);
     if (!pdf || !embedded) return;
     let cancelled = false;
-    Promise.all(regions.map(async region =>
-      (await extractQuestionText(pdf, region, { fullyContained: true })).text,
+    Promise.all(regions.map(async (region, index) =>
+      source.transcripts?.[source.pages[index]]
+        ?? (await extractQuestionText(pdf, region, { fullyContained: true })).text,
     )).then(texts => { if (!cancelled) setPageTexts(texts); }).catch(() => {});
     return () => { cancelled = true; };
-  }, [pdf, embedded, regions]);
+  }, [pdf, embedded, regions, source.pages, source.transcripts]);
 
   useEffect(() => {
     if (!open) return;

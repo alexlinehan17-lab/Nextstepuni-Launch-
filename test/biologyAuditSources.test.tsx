@@ -18,6 +18,9 @@ describe('Biology original-source repairs', () => {
     expect(c.questionFigure).toBeUndefined();
     expect(c.sourceMaterial?.regions).toEqual(record.bindingAfter.regions);
     expect(c.sourceMaterial?.regions).toHaveLength(3);
+    expect(c.sourceMaterial?.transcripts?.[5]).toContain('Root hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron');
+    expect(c.sourceMaterial?.transcripts?.[5]).toContain(`(${part})`);
+    for (const other of 'abcdefg') if (other !== part) expect(c.sourceMaterial?.transcripts?.[5]).not.toContain(`(${other})`);
     const onGrade = vi.fn(); show(c, onGrade);
     expect(await screen.findByTestId('original-region')).toHaveTextContent(JSON.stringify(record.bindingAfter.regions));
     expect(screen.queryByTestId('mark-bank-question-text')).not.toBeInTheDocument();

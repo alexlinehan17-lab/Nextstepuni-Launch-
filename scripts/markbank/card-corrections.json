@@ -1,5 +1,71 @@
 {
  "chemistry": {
+  "chem-2024-ol-q9-a-i": {
+   "reason": "2024 Ordinary scheme PDF14 prints two mutually exclusive6mark definitions, each with two3mark units; general rule3 on PDF3 forbids combining opposite sides of //. Retire both conflated row IDs so old mixed selections cannot award marks. Question, total, tariff, topic and identity unchanged. Original own-task paper/scheme regions inspected.",
+   "set": {
+    "rows": [
+     {
+      "id": "proton-tendency",
+      "kind": "point",
+      "verbatim": "good tendency to",
+      "marks": 3,
+      "route": "a",
+      "openList": true,
+      "contextNote": "Use one definition. Do not combine parts from the two routes."
+     },
+     {
+      "id": "proton-acceptance",
+      "kind": "point",
+      "verbatim": "accept H⁺",
+      "marks": 3,
+      "route": "a",
+      "openList": true
+     },
+     {
+      "id": "hydroxide-dissociation",
+      "kind": "point",
+      "verbatim": "fully dissociates (in water)",
+      "marks": 3,
+      "route": "b",
+      "openList": true
+     },
+     {
+      "id": "hydroxide-production",
+      "kind": "point",
+      "verbatim": "to produce OH⁻",
+      "marks": 3,
+      "route": "b",
+      "openList": true
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q9(a)(i) — strong base",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.04031445,
+         0.06413911,
+         0.91547402,
+         0.12946599
+        ]
+       }
+      ],
+      "sourceFileid": "LC022GLP000EV",
+      "attribution": "SEC Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The two definitions are alternative routes to the same six marks."
+     }
+    ]
+   }
+  },
   "chem-2023-ol-q6-b": {
    "reason": "Keeps the older stable identity for the one printed Q6(b)(i)-(iv) task; the later card is an exact duplicate.",
    "set": {

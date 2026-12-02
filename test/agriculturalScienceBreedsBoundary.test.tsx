@@ -25,7 +25,7 @@ describe('Q1(a) release boundary and shared 5+1 tariff', () => {
     expect(c.sourceMaterial?.pages).toEqual([3]);
     expect(c.sourceMaterial?.regions).toEqual(review.bindingAfter.regions);
     render(<SessionScreen cards={[c]} subjectLabel="Agricultural Science" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
-    fireEvent.click(screen.getByRole('button', { name: /Read OFFICIAL QUESTION PAGE/i }));
+    fireEvent.click(screen.getByRole('button', { name: 'Enlarge printed pages' }));
     const dialog = screen.getByRole('dialog');
     expect(await within(dialog).findByTestId('original-region')).toHaveTextContent(JSON.stringify(review.bindingAfter.regions));
     expect(within(dialog).getByRole('button', { name: 'Previous source page' })).toBeDisabled();

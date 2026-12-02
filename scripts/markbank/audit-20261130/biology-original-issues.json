@@ -306,7 +306,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -416,7 +419,12 @@
             5
           ]
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2012-ol-q1",
@@ -780,7 +788,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -881,7 +892,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-b",
@@ -954,7 +970,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1055,7 +1074,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-c",
@@ -1128,7 +1152,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1229,7 +1256,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-e",
@@ -1302,7 +1334,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1403,7 +1438,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-f",
@@ -1476,7 +1516,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1577,7 +1620,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     },
     {
       "cardId": "bio-2020-ol-q5-g",
@@ -1650,7 +1698,10 @@
         ],
         "displayInline": true,
         "stripStem": true,
-        "kind": "question"
+        "kind": "question",
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+        }
       },
       "correctionBefore": null,
       "correctionAfter": {
@@ -1751,7 +1802,12 @@
           },
           "visuallyInspected": true
         }
-      ]
+      ],
+      "transcriptReview": {
+        "source": "2020-context, 2020-example and own cell crops in this record",
+        "finding": "PDF row-order extraction interleaves eight multi-line word-bank cells. Text below retains each complete printed name in left-to-right cell order, then the completed example and only the own task letter. All original images and crop boundaries remain unchanged.",
+        "status": "Exact context and example print visually re-read; own labels pinned by source regions. Approved-frame replay pending."
+      }
     }
   ],
   "sourceReview": [

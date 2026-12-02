@@ -3897,8 +3897,57 @@ export const CARDS: SecCard[] = [
     questionText: "What is a strong base?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "good tendency to // fully dissociates (in water)", marks: 3, openList: true },
-    { id: "r-2", kind: "point", verbatim: "accept H⁺ // to produce OH⁻", marks: 3, openList: true },
+    { id: "proton-tendency", kind: "point", verbatim: "good tendency to", marks: 3, contextNote: "Use one definition. Do not combine parts from the two routes.", openList: true, route: "a" },
+    { id: "proton-acceptance", kind: "point", verbatim: "accept H⁺", marks: 3, openList: true, route: "a" },
+    { id: "hydroxide-dissociation", kind: "point", verbatim: "fully dissociates (in water)", marks: 3, openList: true, route: "b" },
+    { id: "hydroxide-production", kind: "point", verbatim: "to produce OH⁻", marks: 3, openList: true, route: "b" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.04032123,
+                            0.06413302,
+                            0.91562788,
+                            0.08669834
+                      ]
+                }
+          ],
+          "attribution": "SEC Chemistry 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q9(a)(i) — strong base",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.04031445,
+                                  0.06413911,
+                                  0.91547402,
+                                  0.12946599
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022GLP000EV",
+                "attribution": "SEC Chemistry 2024 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The two definitions are alternative routes to the same six marks."
+          }
     ],
   } as SecCard,
   {

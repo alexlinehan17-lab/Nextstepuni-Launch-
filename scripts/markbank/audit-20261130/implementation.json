@@ -756,6 +756,19 @@
       "standingBoundaryRule": "All six cards checked under section11: own question only, required report context retained, no neighbouring asks or response boxes in source crops.",
       "validationRecovery": "Initial test assumptions corrected for unscored siblings, two-page reader and accessible original-print region name; all532 distinct tests pass across main run and final18-test rerun.",
       "visualReview": "Current approved-frame CI review prepared; native capture remains unreliable. No visual or live acceptance claim."
+    },
+    "integration20261202": {
+      "sourceHead": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
+      "localEvidence": "main-integration-20261202.json",
+      "remoteRun": 46842301377,
+      "remoteResult": "12904passed,6failed,139skipped; four suites had old reader/label/boundary expectations after current-main integration. Corrections prepared; rerun pending. No failures waived.",
+      "followup": "All6failed cases now PASS among188tests; initial coverage-only failure saw the old Biology fingerprint before the independently proved amendment. Final167coverage testsPASS.295source/preservation/curriculum/deck testsPASS;4ChemistrytestsPASS; configuredtesttypesPASS; scopedTS lintPASS. Source-region helper is intentionally ESLint-ignored and is validated by node --check and region tests. Counts overlap; not summed."
+    },
+    "biologyTranscript": {
+      "source": "biology-original-issues.json",
+      "preservation": "biology-transcript-preservation.json",
+      "approvedFrameRun": 46849285408,
+      "approvedFrameStatus": "running; no visual acceptance yet"
     }
   },
   "contentFingerprints": "content-fingerprint-amendments.json",
@@ -804,5 +817,21 @@
       "Construction stack #453/#466 before #461"
     ],
     "designRule": "PR #432 still merges only with separate authorization from Alex; card fixes use the approved design."
-  }
+  },
+  "chemistryStrongBase": {
+    "evidence": "chemistry-strong-base.json",
+    "preservation": "chemistry-preservation.json",
+    "cardId": "chem-2024-ol-q9-a-i",
+    "sourceAndComponent": "verified",
+    "browserAndRelease": "pending"
+  },
+  "externalSourceFindings": [
+    {
+      "cardId": "lt-2025-hl-b-3-c",
+      "finding": "Existing sourceMaterial.pages=[10] omits required passages onPDF4/7. Reported by Serving after actual EV/IV source inspection.",
+      "owner": "Codex serving review, STATUS2026-12-02T09:18UTC",
+      "evidence": "serving-review/lithuanian-source-20261202/2025-{EV,IV}-writing3-context.png and pinned eight originals",
+      "status": "Owner retains repair after map release; audit records without concurrent edit or counting as fixed."
+    }
+  ]
 }

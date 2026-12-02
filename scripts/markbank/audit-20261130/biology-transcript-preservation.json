@@ -1,0 +1,45 @@
+{
+  "base": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
+  "cards": 6597,
+  "changed": 7,
+  "fullObjectsUnchanged": 6590,
+  "cardIdsOrderOriginalPrintAndAssessment": "unchanged; only inspected optional transcripts added",
+  "differences": [
+    {
+      "cardId": "bio-2020-ol-q5-a",
+      "beforeSha256": "fdc7d2194d4bcb3ec9aa9fd5f37ed3cb6bead7c36bf787142809b1da4ff7f065",
+      "afterSha256": "56af281a75e941f0a04cb17f1b74efb6cf7000441a7049e4a6a864e3d0da28c8"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-b",
+      "beforeSha256": "511806e6453170b9b28d110ba9a102af70e331b51bdd8b76180be56bf7535395",
+      "afterSha256": "865ab70c1ece319768ed881cf14b07ec8f0270be7455316e1c8edcf576a49f4d"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-c",
+      "beforeSha256": "312ab625fba65ed4da0621a57002f104195aebafe04ca476fdcffd754ed31e34",
+      "afterSha256": "95099baff8fed53804da87a1bfcc780d2be8d26f3ec233ade8637fc48f9eb750"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-d",
+      "beforeSha256": "7f4d77c17558ed7f8e4cdc6495b72741072f7b0b75fb237c247dae6d3f102c91",
+      "afterSha256": "defeae87045600f5b41771b6af262a123c3c3ac49a761ebe20f369066b7d8c79"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-e",
+      "beforeSha256": "39beb576811e8d60e48bf214db15d7685ae24824e0799c9f32bc5cbbca954a19",
+      "afterSha256": "297529edfb7b9fded24ce20ca9cf323b09056356aa34d89d19c5a8f06a178922"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-f",
+      "beforeSha256": "0a7db2df38a6f1ea489a4c737d1e5b1c96b145b487d94af3eb29a05230aa2c4d",
+      "afterSha256": "de12a9d2ba3cae2e7221e3b0e666c75d33899bb29ca82fe0568867b78ce93d91"
+    },
+    {
+      "cardId": "bio-2020-ol-q5-g",
+      "beforeSha256": "7569ee84d761a4299114cf4074e94538084f82e74173e08e008e7fc16bfe5779",
+      "afterSha256": "136f1f13b9b2411cb0c995cd206c339f0283fce870cbb1d7d60602c962c6b7fb"
+    }
+  ],
+  "approvedFrameAndLive": "pending"
+}
