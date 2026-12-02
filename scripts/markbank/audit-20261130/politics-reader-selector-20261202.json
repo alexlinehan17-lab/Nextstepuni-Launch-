@@ -25,5 +25,14 @@
     "finding": "Actual approved non-stepped claim control has the exact accessible name Both non-Irish nationalities must be named \u00b7 1m. Harness incorrectly used the stepped-band Claim label. Own Census data, guidance and unplaced state are present.",
     "fix": "Use exact existing non-stepped accessible name scoped to Complete response and assert false/true aria-pressed around the click. No application, source, visual style or tariff change.",
     "at": "2026-12-02T21:44:44.474778+00:00"
+  },
+  "thirdFailure": {
+    "run": 46977683064,
+    "artifact": 15658239637,
+    "sha256": "29ed96eee09632bf5c5357f73e568cb627d94f5e20afe3ba185e6d79d15ec514",
+    "actuallyViewed": "REVIEW/audit-politics-d6c-20261202/politics-own/failure.png",
+    "finding": "Three cases passed before the harness called normal(undefined) on the 2024 published bands, which have labels without optional descriptors. Actual own-question/source image inspected; no application failure inferred.",
+    "fix": "Require exactly one original labelled band row and exact label. Assert descriptor count equals source presence and exact complete descriptor text when present. No invented guidance, relaxed label assertion, source or app change.",
+    "at": "2026-12-02T21:56:56.794600+00:00"
   }
 }

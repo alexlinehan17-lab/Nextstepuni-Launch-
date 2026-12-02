@@ -147,7 +147,12 @@ try {
           const section = page.getByRole('region', { name: part.label, exact: true });
           const band = part.bands.find(band => band.marks.includes(part.max));
           for (const guidance of part.bands) {
-            assert.ok(normal(await section.innerText()).includes(normal(guidance.descriptor)), `${name}: complete original band descriptor`);
+            const row = section.locator('.mb-claim-row').filter({ has: page.getByText(guidance.label, { exact: true }) });
+            assert.equal(await row.count(), 1, `${name}: exact original band row`);
+            assert.equal(normal(await row.locator('.mb-claim-text span[dir]').innerText()), normal(guidance.label), `${name}: complete original band label`);
+            const note = row.locator('.mb-claim-text small');
+            assert.equal(await note.count(), guidance.descriptor ? 1 : 0, `${name}: only published band descriptors`);
+            if (guidance.descriptor) assert.equal(normal(await note.innerText()), normal(guidance.descriptor), `${name}: complete original band descriptor`);
           }
           await section.getByRole('button', { name: `Claim ${part.max} marks for ${band.label}`, exact: true }).click();
           if (part === first && allocation.parts.length > 1) {
