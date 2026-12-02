@@ -9071,18 +9071,61 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "object / mirror / screen", marks: null, contextNote: "[–1 if no label present on diagram] The scheme prints these items under one sum, [6 + 3 + 3], and names no order: a response earns the marks step by step.", group: {"claimMax":3,"perOption":6,"options":["object","mirror","screen"],"perOptionSteps":[6,3,3]} },
+    { id: "apparatus-diagram", kind: "criterion", verbatim: "object, mirror, screen", marks: 12, contextNote: "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0.", permittedMarks: [0,5,6,8,9,11,12] },
     ],
     sourceMaterial: {
-          "kind": "source-illustration",
+          "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGE",
           "title": "Official question page",
           "pages": [
                 2
           ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.09072276,
+                            0.51781473,
+                            0.91562788,
+                            0.58788599
+                      ]
+                }
+          ],
+          "transcripts": {
+                "2": "A student carried out an experiment to measure the focal length f of a concave mirror. She measured the object distance u to be 20 cm and the image distance v to be 61 cm.\n\n(i) Draw a labelled diagram of the apparatus used in this experiment."
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true,
+          "sourceFileid": "2023-ol-paper",
           "attribution": "SEC Physics 2023 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2023 OL Q2(i)",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.13942081,
+                                  0.10333524,
+                                  0.91547402,
+                                  0.16628659
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021GLP000EV",
+                "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -10731,15 +10774,77 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "criterion", verbatim: "points plotted", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks." },
     { id: "r3", kind: "criterion", verbatim: "line of best fit", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
     ],
-    figure: {
-          "candId": "physics-2026-ol-q1-scheme-tables",
-          "src": "/exam-figures/physics/markbank/physics-2026-ol-q1-scheme-tables.png",
-          "srcHash": "5f244d82b1fe0ad1758acaa22788f4a7",
-          "alt": "The scheme's completed tables: 2s (m) 1.3, 1.4, 1.5, 1.6, 1.7, 1.8 for s (cm) 65 to 90, and t² (s²) 0.1296, 0.1444, 0.1521, 0.16, 0.168, 0.185 for t (s) 0.36 to 0.43.",
-          "attribution": "SEC Leaving Certificate Physics 2026 Ordinary Level marking scheme — © State Examinations Commission",
-          "solution": true,
-          "lettersVisible": []
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.04368133,
+                            0.17577197,
+                            0.96098926,
+                            0.38836105
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.09072276,
+                            0.47980998,
+                            0.91226778,
+                            0.5736342
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.09072276,
+                            0.8087886,
+                            0.91226778,
+                            0.83372922
+                      ]
+                }
+          ],
+          "transcripts": {
+                "2": "A student carried out an experiment to measure the value for the acceleration due to gravity g.\nShe drew the following diagram to show the apparatus that she used.\n\nThe following data were recorded.\ns (cm)    65     70     75     80     85     90\nt (s)     0.36   0.38   0.39   0.40   0.41   0.43\n\n(vi) Use the data to draw a graph of 2s (y–axis) against t² (x–axis)."
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true,
+          "sourceFileid": "2026-ol-paper",
+          "attribution": "SEC Physics 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2026 OL Q1(vi)",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.11760358,
+                                  0.71615202,
+                                  0.9425087,
+                                  0.80522565
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021GLP000EV",
+                "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -19826,11 +19931,69 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics 2017 Ordinary Level — © State Examinations Commission.",
     id: "phys-2017-ol-q11-h", topicId: "phys-3-3", conceptId: "11h",
     section: "B", questionRef: "2017 OL Q11(h)",
-    stem: "The Electricity Connection to your Home The electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly. Making the Connection – Plugs and Cable Colours Almost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them. (Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+    stem: "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
     questionText: "What is the maximum power that an appliance with a 13 A plug can use when connected to a 220 V supply?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(P=IV= 13 × 220= ) 2860 W", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(P=IV= 13 × 220= ) 2860 W", marks: 7, contextNote: "7 or 4: partial answer (4).", permittedMarks: [0,4,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.09072276,
+                            0.06532067,
+                            0.91562788,
+                            0.62470309
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.13944425,
+                            0.81947743,
+                            0.91562788,
+                            0.86579572
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "2017-ol-paper",
+          "attribution": "SEC Physics 2017 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2017 OL Q11(h)",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.11592742,
+                                  0.83155145,
+                                  0.79973117,
+                                  0.90163936
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021GLP000EV",
+                "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",

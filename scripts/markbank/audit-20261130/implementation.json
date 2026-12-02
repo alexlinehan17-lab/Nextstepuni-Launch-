@@ -851,28 +851,46 @@
       "chemistry-kc.json",
       "chemistry-readable-preservation.json",
       "chemistry-primary-scoring-preservation.json",
-      "chemistry-readable-visual-20261202.json"
+      "chemistry-readable-visual-20261202.json",
+      "chemistry-scoring-fit-visual-20261202.json"
     ],
     "sourceAndComponent": "Verified readable original question/context and Kc placement; actual visual review caught the preserved unpriced primary-standard rows, now separately corrected to the printed two-group3+2 tariff. Published totals remain unchanged.",
-    "browserAndRelease": "All32 contact sheets/128captures actually inspected for e32/run46859280694: source/question readers accepted; primary scoring follow-up and four initial Kc fit frames require fresh run46865500060. No blanket acceptance or live claim.",
+    "browserAndRelease": "Primary3+2 award and Kc fitted-image follow-ups accepted in all four modes. See chemistry-scoring-fit-visual-20261202.json; release/live remain.",
     "assessmentFollowup": {
       "cardId": "chem-2012-hl-q1-a",
       "publishedAllocation": "ANY TWO: (3 + 2)",
       "assessment": "One selection per printed group; slash alternatives stay within each group. First correct group3, both5; retired r-1/r-2 claims cannot score.",
       "validation": "437tests plus nine focused rerun, configured types/scopedlint/source replay/preservation PASS",
-      "remaining": "Fresh approved-frame score review and release"
+      "remaining": "Release/live verification"
     }
   },
   "arabicOriginalIssues": {
     "evidence": [
       "arabic-original-issues.json",
-      "arabic-preservation.json"
+      "arabic-preservation.json",
+      "arabic-visual-20261202.json"
     ],
     "cards": [
       "ara-2021-ol-q10-d",
       "ara-2023-ol-q12-b"
     ],
     "sourceAndComponent": "verified; question/answer vowel marks restored, exact own-task readers added, original underlining retained",
-    "browserAndRelease": "Fresh eight-mode review is included in QA8c874147/run46865500060; not yet accepted or released."
-  }
+    "browserAndRelease": "Four-mode visual scope PASS:26sheets/88unique captures actually read,42byte-identicalduplicates mapped,4fullsize desktopcaptures additionally inspected; release/live remain."
+  },
+  "physicsOriginalIssues": {
+    "evidence": [
+      "physics-original-issues.json",
+      "physics-preservation.json"
+    ],
+    "cards": [
+      "phys-2026-hl-q1-iv",
+      "phys-2026-hl-q4-vi-b",
+      "phys-2026-ol-q1-vi",
+      "phys-2023-ol-q2-i",
+      "phys-2017-ol-q11-h"
+    ],
+    "sourceAndComponent": "verified; all four original Physics issues have source/context repairs plus source-explicit partial/deduction awards",
+    "browserAndRelease": "Pending132-caseQA7a22d7d1 and actual four-mode inspection; release/live remain"
+  },
+  "numericGuidanceLive": "../numeric-guidance-live-20261202.json"
 }

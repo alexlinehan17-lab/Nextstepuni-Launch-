@@ -1,0 +1,53 @@
+{
+  "scope": "Numeric guidance #482 production readback and authenticated native Chrome functional review",
+  "verifiedAt": "2026-12-02T11:24:38.152330+00:00",
+  "pr": 482,
+  "checkedHead": "f08f224e2ad68da11d2b65d4be1811b8055575fe",
+  "mergedMain": "809a31e063b3a1290edac3d853408610e9dcdea5",
+  "productionWorkflow": 46864099549,
+  "workflowConclusion": "success",
+  "publicReadback": {
+    "entry": "/assets/main-CAcgXoZF.js",
+    "entrySha256": "9ec848a582ddc2f53ac0d27db8eee8b7830434d923ed5055ddbe4bea52742470",
+    "runtime": "https://nextstepuni.com/assets/study-quiz-DW6-n_hR.js",
+    "runtimeSha256": "d27222eff5e6766b3688a2a32b7dcb3533f61929af7f57163122fd14ca25c458",
+    "checks": {
+      "Choose your marks.": true,
+      "Select full marks": true,
+      "No marks selected yet.": true,
+      "Mark your answer.": true,
+      "No marks selected": true
+    }
+  },
+  "nativeChrome": {
+    "authenticated": true,
+    "method": "Duplicated an existing signed-in production tab; opened each card via its normal practice link and revealed the scheme. Both screenshots and accessibility states actually inspected. Closed the owned review tab.",
+    "cards": [
+      {
+        "id": "ara-2024-hl-q7-c",
+        "observed": [
+          "All placement controls untouched",
+          "Your placement — / 35",
+          "No marks selected",
+          "No Arabic marking grid placement selected yet"
+        ]
+      },
+      {
+        "id": "clas-2023-hl-q8b",
+        "observed": [
+          "Choose your marks.",
+          "Select full marks",
+          "Compare your answer with the published guidance, then choose the marks for each part.",
+          "0, 2, 4, 6, 8 all unselected",
+          "No marks selected yet."
+        ]
+      }
+    ],
+    "gradeButtonsPressed": false,
+    "answersEntered": false,
+    "markSelectionsChanged": false,
+    "limitation": "Functional production review only. The existing production frame is not approval of the separately gated design branch #432; four-mode approved-frame visual evidence is in numeric-guidance-visual-20261202.json.",
+    "initialAttempt": "A fresh window did not inherit the signed-in tab state and Google sign-in returned an error. Closed that owned window; duplicated the existing signed-in production tab successfully without accessing credentials."
+  },
+  "result": "PASS in recorded scope; broader 203-issue audit remains active"
+}

@@ -935,6 +935,197 @@
    "reason": "Bundled Q14(d)(iv) and (v), which the scheme prices apart and which are carded on their own (phys-2021-ol-q14d-iv-fig, phys-2021-ol-q14d-v-fig).",
    "drop": true,
    "replacementId": "phys-2021-ol-q14d-iv-fig"
+  },
+  "phys-2026-hl-q1-iv": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original p/V table and the graph setup explicitly referenced by “your graph”; the preceding graph is context only, not a second assessment.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q1(iv)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.63182898,
+         0.93746855,
+         0.67339667
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "notes": "The graph setup in part (iii) is necessary context for “your graph” in part (iv). This card assesses only part (iv), worth 5 marks."
+   }
+  },
+  "phys-2026-hl-q4-vi-b": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the five measurement/value associations and common calculation directive, excluding (a), (c) and all other questions.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 HL Q4(vi)(b)",
+      "pages": [
+       9
+      ],
+      "regions": [
+       {
+        "p": 9,
+        "r": [
+         0.16464501,
+         0.7280285,
+         0.9425087,
+         0.77553444
+        ]
+       }
+      ],
+      "sourceFileid": "LC021ALP000EV",
+      "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ]
+   }
+  },
+  "phys-2026-ol-q1-vi": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the original apparatus and s/t table; remove the answer image containing the separately marked (iv)/(v) tables. Keep the published (vi) 3+6+3 criteria unchanged.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2026 OL Q1(vi)",
+      "pages": [
+       6
+      ],
+      "regions": [
+       {
+        "p": 6,
+        "r": [
+         0.11760358,
+         0.71615202,
+         0.9425087,
+         0.80522565
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2026 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "figureKey": null
+   }
+  },
+  "phys-2023-ol-q2-i": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. The previous whole-page reader opened at unrelated Q1. Use only Q2 context and (i). Replace binary apparatus ticks with the exact totals prescribed by 6+3+3 and the printed minus-one rule; retire the previous claim key.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2023 OL Q2(i)",
+      "pages": [
+       7
+      ],
+      "regions": [
+       {
+        "p": 7,
+        "r": [
+         0.13942081,
+         0.10333524,
+         0.91547402,
+         0.16628659
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "rows": [
+     {
+      "id": "apparatus-diagram",
+      "kind": "criterion",
+      "verbatim": "object, mirror, screen",
+      "marks": 12,
+      "permittedMarks": [
+       0,
+       5,
+       6,
+       8,
+       9,
+       11,
+       12
+      ],
+      "contextNote": "[6 + 3 + 3]\n[–1 if no label present on diagram]\nOne correct item earns 6 marks, two earn 9, and all three earn 12. If no label is present, subtract 1: the corresponding awards are 5, 8 and 11. No correct item earns 0."
+     }
+    ],
+    "notes": "Place the complete diagram using the original 6 + 3 + 3 award and the one-mark deduction when no label is present. The old apparatus ticks are retired because they could not record the deduction."
+   }
+  },
+  "phys-2017-ol-q11-h": {
+   "reason": "Retain only this task and the shared context needed to answer it, with its own original scheme region. Restore the two original headings and passage paragraphs without changing any words; retain the shared plug image. Make the explicitly printed 4-mark partial answer selectable alongside 0 and 7.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2017 OL Q11(h)",
+      "pages": [
+       14
+      ],
+      "regions": [
+       {
+        "p": 14,
+        "r": [
+         0.11592742,
+         0.83155145,
+         0.79973117,
+         0.90163936
+        ]
+       }
+      ],
+      "sourceFileid": "LC021GLP000EV",
+      "attribution": "SEC Physics 2017 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original marking guidance for this part only."
+     }
+    ],
+    "stem": "The Electricity Connection to your Home\n\nThe electricity connection to your home is an a.c. supply and comes through ESB Networks’ main fuse and meter. The ordinary fuses or miniature circuit breakers in the distribution board respond to overloaded circuits by ‘blowing’ and switching off the flow of electricity in the circuit. Additional protection against electric shock or fire is provided by a Residual Current Device, RCD. In simple terms, an RCD detects an abnormal flow of electricity out of a circuit when, for instance, a cable is damaged or a fault develops in an appliance allowing electricity to ‘leak’ out. The RCD responds instantaneously to such ‘leakage’ and disconnects the supply from the circuit. All RCDs have a test button to check that the mechanism is working properly.\n\nMaking the Connection – Plugs and Cable Colours\n\nAlmost all new electric appliances now come complete with a fitted 13 A 3-pin plug. The first thing to know is the colour code for connecting the cables to the appropriate pin/terminal in the plug. When you connect each wire to the appropriate terminal, it is most important that no loose strands of wire are exposed and that all the screw connections are fully tightened. You should also leave a little extra slack on the green/yellow wire within the plug in order to avoid strain on this vital connection. The ordinary 13 A plug suits most of the commonly used ‘non-fixed’ appliances in the home – heaters, washing machines, dryers, microwave ovens, tools, entertainment equipment, etc. Appliances with a higher loading should be permanently connected to their own circuit through a switch. The most vulnerable parts of many appliances are the connecting flex and the plug. Most electrical accidents associated with electric appliances are caused either by damaged flexes or wrongly-wired plugs. For your own safety, keep electric appliances well maintained and don’t abuse them.\n\n(Adapted from The Safe Use of Electricity in the Home, ESB Networks)",
+    "rows": [
+     {
+      "id": "r1",
+      "kind": "criterion",
+      "verbatim": "(P=IV= 13 × 220= ) 2860 W",
+      "marks": 7,
+      "contextNote": "7 or 4: partial answer (4).",
+      "permittedMarks": [
+       0,
+       4,
+       7
+      ]
+     }
+    ]
+   }
   }
  },
  "business": {

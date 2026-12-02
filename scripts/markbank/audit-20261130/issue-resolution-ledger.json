@@ -595,9 +595,10 @@
         "test/chemistryAuditSources.test.tsx",
         "test/markBankSourceMaterialReader.test.tsx",
         "chemistry-readable-visual-20261202.json",
-        "chemistry-primary-scoring-preservation.json"
+        "chemistry-primary-scoring-preservation.json",
+        "chemistry-scoring-fit-visual-20261202.json"
       ],
-      "remaining": "Exact question/context and source readers accepted from128actual captures across four modes. Fresh primary3+2 scoring states or Kc visible initial fit remain in run46865500060, then current-main checks, own merge and authenticated live verification."
+      "remaining": "Current-main integration, required final-head checks, release and live verification."
     },
     {
       "id": "chemistry-issue-2",
@@ -683,9 +684,10 @@
         "chemistry-readable-preservation.json",
         "test/chemistryAuditSources.test.tsx",
         "test/markBankSourceMaterialReader.test.tsx",
-        "chemistry-readable-visual-20261202.json"
+        "chemistry-readable-visual-20261202.json",
+        "chemistry-scoring-fit-visual-20261202.json"
       ],
-      "remaining": "Exact question/context and source readers accepted from128actual captures across four modes. Fresh primary3+2 scoring states or Kc visible initial fit remain in run46865500060, then current-main checks, own merge and authenticated live verification."
+      "remaining": "Current-main integration, required final-head checks, release and live verification."
     },
     {
       "id": "agricultural-science-issue-1",
@@ -3256,9 +3258,10 @@
       "evidence": [
         "arabic-original-issues.json",
         "arabic-preservation.json",
-        "test/arabicAuditSources.test.tsx"
+        "test/arabicAuditSources.test.tsx",
+        "arabic-visual-20261202.json"
       ],
-      "remaining": "Exact original crops and372-card preservation pass; actual phone/laptop light/dark review and live verification remain."
+      "remaining": "Current-main integration, required final-head checks, release and live verification."
     },
     {
       "id": "arabic-issue-2",
@@ -3279,9 +3282,10 @@
       "evidence": [
         "arabic-original-issues.json",
         "arabic-preservation.json",
-        "test/arabicAuditSources.test.tsx"
+        "test/arabicAuditSources.test.tsx",
+        "arabic-visual-20261202.json"
       ],
-      "remaining": "Exact original crops and372-card preservation pass; actual phone/laptop light/dark review and live verification remain."
+      "remaining": "Current-main integration, required final-head checks, release and live verification."
     },
     {
       "id": "bulgarian-issue-1",
@@ -3671,7 +3675,7 @@
       "categories": [
         "S7"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "phys-2026-hl-q4-vi-b",
@@ -3686,8 +3690,13 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "physics-original-issues.json",
+        "physics-preservation.json",
+        "../../authoring/physics_audit_20261202.py",
+        "../../../test/physicsAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
     },
     {
       "id": "small-physics-2",
@@ -3696,7 +3705,7 @@
       "categories": [
         "S2"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "phys-2023-ol-q2-i",
@@ -3718,8 +3727,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "physics-original-issues.json",
+        "physics-preservation.json",
+        "../../authoring/physics_audit_20261202.py",
+        "../../../test/physicsAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
     },
     {
       "id": "small-physics-3",
@@ -3729,7 +3743,7 @@
         "S5",
         "S16"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "phys-2017-ol-q11-h",
@@ -3753,8 +3767,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "physics-original-issues.json",
+        "physics-preservation.json",
+        "../../authoring/physics_audit_20261202.py",
+        "../../../test/physicsAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
     },
     {
       "id": "small-physics-4",
@@ -3763,7 +3782,7 @@
       "categories": [
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "phys-2026-hl-q1-iv",
@@ -3778,8 +3797,13 @@
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "physics-original-issues.json",
+        "physics-preservation.json",
+        "../../authoring/physics_audit_20261202.py",
+        "../../../test/physicsAuditSources.test.tsx"
+      ],
+      "remaining": "Actual approved-frame phone/laptop light/dark review and release/live verification. All original categories in this issue retain their exact-source/preservation evidence."
     },
     {
       "id": "small-biology-1",

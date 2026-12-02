@@ -11369,6 +11369,77 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "alt", verbatim: "straight line through origin or p ∝ 1/V", marks: 5 },
     ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.04368133,
+                            0.18646081,
+                            0.91394783,
+                            0.33610451
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.09072276,
+                            0.46793349,
+                            0.91226778,
+                            0.51306413
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.09072276,
+                            0.51543943,
+                            0.91226778,
+                            0.5391924
+                      ]
+                }
+          ],
+          "transcripts": {
+                "2": "In an experiment to verify Boyle’s law, a student measured the volume V of a fixed mass of gas at different values of the pressure p. The temperature was kept constant.\n\nThe following data were recorded.\np (kPa)     100   120   140   160   180   220\nV (cm³)      52    43    36    32    29    23\n\n(iii) Draw a suitable graph to show the relationship between the pressure and the volume of the gas.\n\n(iv) Explain how your graph verifies Boyle’s law."
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true,
+          "sourceFileid": "2026-hl-paper",
+          "attribution": "SEC Physics 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2026 HL Q1(iv)",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.11760358,
+                                  0.63182898,
+                                  0.93746855,
+                                  0.67339667
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021ALP000EV",
+                "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -11735,6 +11806,77 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "0.0011 (kg)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.04368133,
+                            0.06413302,
+                            0.91562788,
+                            0.32897862
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.09072276,
+                            0.49049881,
+                            0.91226778,
+                            0.51425178
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.13944425,
+                            0.54513064,
+                            0.91226778,
+                            0.56888361
+                      ]
+                }
+          ],
+          "transcripts": {
+                "5": "In an experiment to measure the specific latent heat of vaporisation of water, a student used a copper calorimeter containing water. Before introducing dry steam to the water in the calorimeter, the water was cooled to a temperature below room temperature.\n\nThe following data were recorded.\nmass of copper calorimeter (g)  64.6\ninitial mass of calorimeter + water (g)  144.7\nfinal mass of calorimeter + water + condensed steam (g)  145.8\ninitial temperature of calorimeter and cooled water (°C)  13\nfinal temperature of calorimeter and water (°C)  21\n\n(vi) Use the data given to calculate\n(b) the mass of steam used,"
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true,
+          "sourceFileid": "2026-hl-paper",
+          "attribution": "SEC Physics 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2026 HL Q4(vi)(b)",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.16464501,
+                                  0.7280285,
+                                  0.9425087,
+                                  0.77553444
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC021ALP000EV",
+                "attribution": "SEC Physics 2026 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for this part only."
+          }
     ],
   } as SecCard,
   {
