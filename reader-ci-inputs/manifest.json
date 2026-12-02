@@ -3,8 +3,8 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f",
-      "ready": false,
+      "head": "537c37e40797ef83f4e5df38c1633fceebb03a2b",
+      "ready": true,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -75,14 +75,26 @@
             "exactText": "\u2022 Improves the BER rating",
             "kind": "Restored complete-card mirror"
           }
+        },
+        {
+          "id": "cons-2013-hl-q4-a",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "kind": "Own part(a) source, complete solar photograph and nine published sketch3/annotation1 partial totals"
+          }
         }
       ],
-      "targetedFollowup": true,
+      "targetedFollowup": false,
       "sharedStatePatch": {
         "auditCommit": "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
         "scope": "Exact criterion/parts selected-state logic only; approved frame classes retained.",
         "headerCommit": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f"
-      }
+      },
+      "reviewSubset": [
+        "cons-2013-hl-q4-a",
+        "cons-2013-hl-q4-complete"
+      ]
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
@@ -132,7 +144,7 @@
     },
     "applied": {
       "head": "6d559f77594bf27a4ed63f184d80fa03e2256ed1",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "am-2011-ol-2-i",

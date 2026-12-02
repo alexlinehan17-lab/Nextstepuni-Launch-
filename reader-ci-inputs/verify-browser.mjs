@@ -198,6 +198,20 @@ try {
       await frame.getByText(`You claimed 0 of ${total} marks`, { exact: false }).waitFor();
       await groups.first().evaluate(element => element.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }));
       await shot(`${name}-selected-zero`);
+      if (['cons-2013-hl-q4-a', 'cons-2013-hl-q4-complete'].includes(card.id)) {
+        const mixed = groups.filter({ has: frame.getByRole('button', { name: 'Award 35 marks for 9 × 4 marks (Sketch 3 Annotation 1)', exact: true }) });
+        assert.equal(await mixed.count(), 1, `${name}: source-priced mixed criterion`);
+        assert.deepEqual((await mixed.getByRole('button').allTextContents()).map(text => Number(text.replace('✓', '').trim())), Array.from({ length: 37 }, (_, i) => i));
+        for (const value of [1, 3, 7, 35]) {
+          const button = mixed.getByRole('button', { name: `Award ${value} marks for 9 × 4 marks (Sketch 3 Annotation 1)`, exact: true });
+          await button.click();
+          assert.equal(await button.getAttribute('aria-pressed'), 'true');
+          await frame.getByText(`You claimed ${value} of ${total} marks`, { exact: false }).waitFor();
+          await button.evaluate(element => element.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }));
+          await shot(`${name}-selected-partial-${value}`);
+        }
+        reviewedTargets.push({ kind: 'source-priced-mixed-credit', sketch: 3, annotation: 1, items: 9, checkedAwards: [1, 3, 7, 35] });
+      }
       await scheme.getByRole('button', { name: 'Select all — I had them all', exact: true }).click();
       await frame.getByText(`You claimed ${total} of ${total} marks`, { exact: false }).waitFor();
       for (let i = 0; i < await groups.count(); i++) {
@@ -272,7 +286,7 @@ try {
       await shot(`${name}-restored-bullet-visible`);
       reviewedTargets.push({ kind: 'restored-bullet', text: card.check.exactText, box });
     }
-    if (card.id === 'cons-2011-hl-q3-b' || card.id === 'cons-2011-hl-q3-complete') {
+    if (['cons-2011-hl-q3-b', 'cons-2011-hl-q3-complete', 'cons-2013-hl-q4-a'].includes(card.id)) {
       const figures = pane.locator('.mb-figzoom-open');
       assert.equal(await figures.count(), 2, `${name}: question and complete scheme guide attached`);
       await figures.last().click();
