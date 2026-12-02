@@ -21365,21 +21365,79 @@ export const CARDS: SecCard[] = [
     questionText: "Write the equilibrium constant (Kc) expression for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "The scheme answers this with the expression set as a fraction, which its text cannot carry; its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "point", verbatim: "Write the equilibrium constant (Kc) expression for this reaction.", marks: 6, contextNote: "Compare your complete expression with the original fraction above.", openList: true, ask: true },
     ],
-    questionFigure: {
-          "candId": "chemistry-2015-OL-paper-q11b-kc-print",
-          "src": "/exam-figures/chemistry/markbank/chemistry-2015-OL-paper-q11b-kc-print.png",
-          "srcHash": "2052c1bff30a128cdb04704e92b25968",
-          "alt": "The paper's own print of 2015 OL Q11(b): \"(b) A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.\" with \"chemical equilibrium\" underlined, then the equation N₂ + 3H₂ ⇌ 2NH₃, then \"Write the equilibrium constant (Kc) expression for this reaction.\", the K in bold italic and its c printed as a subscript.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Chemistry 2015 Ordinary Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.11088338,
+                            0.28503563,
+                            0.92738824,
+                            0.35154394
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.16800512,
+                            0.37410926,
+                            0.88706701,
+                            0.39548694
+                      ]
+                }
+          ],
+          "transcripts": {
+                "7": "(b) A chemical equilibrium between nitrogen gas, hydrogen gas and ammonia gas is set up at a certain temperature and pressure according to the following balanced equation.\n\nN₂ + 3H₂ ⇌ 2NH₃\n\nWrite the equilibrium constant (Kc) expression for this reaction."
+          },
+          "transcriptInitiallyOpen": true,
+          "transcriptUnderlines": {
+                "7": [
+                      "chemical equilibrium"
+                ]
+          },
+          "displayInline": true,
+          "attribution": "SEC Chemistry 2015 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "pages": [
+                      15
+                ],
+                "sourceFileid": "LC022GLP000EV",
+                "attribution": "SEC Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission.",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q11(b) — the six-mark expression",
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.08735444,
+                                  0.29219969,
+                                  0.92058138,
+                                  0.34208744
+                            ]
+                      }
+                ],
+                "presentationNote": "The source gives six marks for the complete expression."
+          }
+    ],
     figure: {
-          "candId": "chemistry-2015-OL-scheme-q11b-kc",
-          "src": "/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc.png",
-          "srcHash": "47600a0b9e712fb4de93c35c039fca08",
-          "alt": "The marking scheme's own print of its answer to 2015 OL Q11(b), as the State Examinations Commission set it: WRITE: Kc = [NH₃]² over [N₂][H₂]³, the fraction set on a grey ground (6).",
+          "candId": "chemistry-2015-OL-scheme-q11b-kc-fraction",
+          "src": "/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png",
+          "srcHash": "3ec3070b3afe2236f5c4d2e440f92bcb",
+          "alt": "The original marking-scheme fraction for 2015 Ordinary Q11(b): Kc = [NH₃]² / ([N₂][H₂]³), with the numerator above the fraction bar and both denominator factors below. Every concentration bracket, subscript and exponent is retained.",
           "attribution": "SEC Leaving Certificate Chemistry 2015 Ordinary Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []

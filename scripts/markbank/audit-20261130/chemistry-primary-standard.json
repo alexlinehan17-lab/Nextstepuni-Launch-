@@ -1,0 +1,156 @@
+{
+  "scope": "Readable default question, original print/emphasis and own-task readers; assessment unchanged.",
+  "base": "a08a20eff7ed1a9223c62092da9ea8c181998a86",
+  "cardId": "chem-2012-hl-q1-a",
+  "authoredBefore": {
+    "id": "chem-2012-hl-q1-a",
+    "topicId": "chem-4-1",
+    "conceptId": "a-primary-standard",
+    "level": "higher",
+    "year": 2012,
+    "subjectId": "chemistry",
+    "section": "A",
+    "questionRef": "2012 HL Q1(a)",
+    "questionText": "Explain the underlined term.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.",
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "[3 + 2]"
+    },
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)",
+        "marks": null,
+        "openList": true,
+        "contextNote": "The scheme prices its two points \"ANY TWO: (3 + 2)\"."
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)",
+        "marks": null,
+        "openList": true,
+        "contextNote": ""
+      }
+    ],
+    "notes": "The scheme prices these points together as [3 + 2] without saying which point earns which part, so no per-point value is shown.",
+    "questionFigureKey": "chemistry-2012-HL-paper-q1a-print"
+  },
+  "correction": {
+    "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content.",
+    "set": {
+      "questionFigureKey": null,
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": false,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q1(a) — primary standard",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.10079358,
+                0.07601943,
+                0.88698352,
+                0.16272909
+              ]
+            }
+          ],
+          "sourceFileid": "LC022ALP000EV",
+          "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+          "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+        }
+      ]
+    }
+  },
+  "binding": {
+    "kind": "question",
+    "displayInline": true,
+    "pages": [
+      2
+    ],
+    "regions": [
+      {
+        "p": 2,
+        "r": [
+          0.10080307,
+          0.12589074,
+          0.88706701,
+          0.28503563
+        ]
+      }
+    ],
+    "transcripts": {
+      "2": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\n\nThe balanced equation for the titration reaction was:\n2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\n\n(a) Explain the underlined term. (5)"
+    },
+    "transcriptInitiallyOpen": true,
+    "transcriptUnderlines": {
+      "2": [
+        "primary standard"
+      ]
+    }
+  },
+  "regions": [
+    {
+      "name": "primary-standard-question",
+      "source": "paper-trail-corpus/exampapers/2012/LC022ALP000EV.pdf",
+      "sha256": "8e64a09c55af066450eb1a831c836e93571ae63de65e227af6b0ae13871143df",
+      "page": 2,
+      "rect": [
+        60,
+        106,
+        528,
+        240
+      ],
+      "region": {
+        "p": 2,
+        "r": [
+          0.10080307,
+          0.12589074,
+          0.88706701,
+          0.28503563
+        ]
+      },
+      "text": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm3 \nportions of a 0.05 M primary standard solution of anhydrous sodium carbonate.  The portions of \nsodium carbonate solution were measured into a conical flask using a 25 cm3 pipette.  The \nhydrochloric acid solution was added from a burette.  The mean titre was 20.8 cm3. \n \nThe balanced equation for the titration reaction was: \n 2HCl        +       Na2CO3                       2NaCl       +     H2O       +       CO2\n \n \n(a) Explain the underlined term. \n(5) \n",
+      "dpi": 140,
+      "imageSha256": "261378cf27fa1c3b8c8583ebe1a8de625a145b8e53aedb7ad3ee5c06bdd971f8",
+      "visuallyInspected": true
+    },
+    {
+      "name": "primary-standard-guidance",
+      "source": "paper-trail-corpus/markingschemes/2012/LC022ALP000EV.pdf",
+      "sha256": "4869ea14305c14a9e5ac4d432ea08df0138fcdd87c8898e39d7178a0c9329185",
+      "page": 5,
+      "rect": [
+        60,
+        64,
+        528,
+        137
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.10079358,
+          0.07601943,
+          0.88698352,
+          0.16272909
+        ]
+      },
+      "text": " \n \n \n \n \n(a) EXPLAIN: can be dissolved (used) to make up a solution of exact (known) concentration /  \n \n \nno need to standardise by titration (can be made up directly)  // \n \n \npure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent \n \n \n(not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr) \n \n \n \n \nANY TWO:  (3 + 2) \n",
+      "dpi": 140,
+      "imageSha256": "604c7ec5e7b03da183b66cf2c87693fabb9b6e034d3f56cd2640bc898815b0d4",
+      "visuallyInspected": true
+    }
+  ],
+  "sourceInspection": "Both complete original pages and final crops actually read. The paper underlines only primary standard; original equation arrows/subscripts restored in the reviewed reading copy. Q1(b), its answer, other tasks and page furniture excluded.",
+  "transcriptionNote": "Paper glyphs cm3 and equation subscripts represented as Unicode superscripts/subscripts; the printed arrow is included even though PDF extraction omits it. All words match original crop.",
+  "validation": "Canonical3655/drop0; all IDs/order/totals and3653 other full objects preserved; both cards retain question/stem/tariff/scoring rows. Required preservation/curriculum/deck, source-reader/binding and all8Chemistry tests pass across final recorded runs (298 unique tests);167coverage checks, configured test types, scoped TypeScript lint and exact-source replay pass. One ignored-MJS lint warning; MJS syntax and behavior checked. Approved-frame replay and actual inspection remain pending."
+}

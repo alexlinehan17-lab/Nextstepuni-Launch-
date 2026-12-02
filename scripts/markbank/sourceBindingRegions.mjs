@@ -6,6 +6,20 @@ export function sourceBindingRegions(binding, cardId) {
       || !binding.transcripts || typeof binding.transcripts !== 'object' || Array.isArray(binding.transcripts)
       || Object.entries(binding.transcripts).some(([page, text]) =>
         !binding.pages?.includes(Number(page)) || typeof text !== 'string' || !text.trim()))) fail();
+  if (binding.transcriptInitiallyOpen !== undefined && (typeof binding.transcriptInitiallyOpen !== 'boolean'
+      || binding.displayInline !== true || !binding.transcripts)) fail();
+  if (binding.transcriptUnderlines !== undefined) {
+    if (!binding.transcriptUnderlines || typeof binding.transcriptUnderlines !== 'object'
+        || Array.isArray(binding.transcriptUnderlines) || !binding.transcripts) fail();
+    for (const [page, phrases] of Object.entries(binding.transcriptUnderlines)) {
+      const text = binding.transcripts[page];
+      if (!text || !Array.isArray(phrases) || !phrases.length || phrases.some(phrase =>
+        typeof phrase !== 'string' || !phrase.trim() || text.indexOf(phrase) < 0
+        || text.indexOf(phrase, text.indexOf(phrase) + 1) >= 0)) fail();
+      const spans = phrases.map(phrase => [text.indexOf(phrase), text.indexOf(phrase) + phrase.length]).sort((a, b) => a[0] - b[0]);
+      if (spans.some((span, i) => i > 0 && span[0] < spans[i - 1][1])) fail();
+    }
+  }
   if (binding.regions === undefined) return {};
   if (!Array.isArray(binding.pages) || !binding.pages.length
       || binding.pages.some(page => !Number.isInteger(page) || page < 1)
@@ -21,5 +35,7 @@ export function sourceBindingRegions(binding, cardId) {
   if (binding.pages.some(page => !binding.regions.some(region => region.p === page))) fail();
   return { regions: structuredClone(binding.regions),
     ...(binding.transcripts !== undefined ? { transcripts: structuredClone(binding.transcripts) } : {}),
+    ...(binding.transcriptInitiallyOpen !== undefined ? { transcriptInitiallyOpen: binding.transcriptInitiallyOpen } : {}),
+    ...(binding.transcriptUnderlines !== undefined ? { transcriptUnderlines: structuredClone(binding.transcriptUnderlines) } : {}),
     ...(binding.displayInline !== undefined ? { displayInline: binding.displayInline } : {}) };
 }

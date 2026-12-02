@@ -440,6 +440,82 @@
      }
     ]
    }
+  },
+  "chem-2012-hl-q1-a": {
+   "reason": "Original2012 paper PDF2 has full titration context, equation and underlined primary standard. Default phone print is too small. Replace only the redundant thumbnail binding with the exact own-question PDF crop and immediately visible source-reviewed reading copy retaining the original underline/equation. All original stem/question/rows/3+2tariff/total/IDs remain. No Q1(b) content.",
+   "set": {
+    "questionFigureKey": null,
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q1(a) — primary standard",
+      "pages": [
+       5
+      ],
+      "regions": [
+       {
+        "p": 5,
+        "r": [
+         0.10079358,
+         0.07601943,
+         0.88698352,
+         0.16272909
+        ]
+       }
+      ],
+      "sourceFileid": "LC022ALP000EV",
+      "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+     }
+    ]
+   }
+  },
+  "chem-2015-ol-q11-b-kc": {
+   "reason": "Original2015 paper PDF7 and scheme PDF15 inspected. Default phone fraction was reduced to a tiny full-width scheme strip and an authoring note. Show a focussed original fraction behind reveal, plus its complete6mark scheme row in the reader; retain original six-mark row identity and scoring. Own paper reader preserves required equation and only the Kc ask, with a readable reviewed copy.",
+   "set": {
+    "questionFigureKey": null,
+    "figureKey": "chemistry-2015-OL-scheme-q11b-kc-fraction",
+    "rows": [
+     {
+      "id": "r-1",
+      "kind": "point",
+      "verbatim": "Write the equilibrium constant (Kc) expression for this reaction.",
+      "marks": 6,
+      "openList": true,
+      "contextNote": "Compare your complete expression with the original fraction above.",
+      "ask": true
+     }
+    ],
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "pages": [
+       15
+      ],
+      "sourceFileid": "LC022GLP000EV",
+      "attribution": "SEC Chemistry 2015 Ordinary Level marking scheme — © State Examinations Commission.",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Q11(b) — the six-mark expression",
+      "regions": [
+       {
+        "p": 15,
+        "r": [
+         0.08735444,
+         0.29219969,
+         0.92058138,
+         0.34208744
+        ]
+       }
+      ],
+      "presentationNote": "The source gives six marks for the complete expression."
+     }
+    ]
+   }
   }
  },
  "biology": {

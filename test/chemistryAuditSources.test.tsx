@@ -7,11 +7,67 @@ import { CARDS as HIGHER } from '../components/MarkBank/cards/chemistry/higher';
 import type { SecQuestionCard } from '../types/markBank';
 import evidence from '../scripts/markbank/audit-20261130/chemistry-strong-base.json';
 import soapEvidence from '../scripts/markbank/audit-20261130/chemistry-soap.json';
+import primaryEvidence from '../scripts/markbank/audit-20261130/chemistry-primary-standard.json';
+import kcEvidence from '../scripts/markbank/audit-20261130/chemistry-kc.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
 vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="original-region">{JSON.stringify(region)}</div> }));
 afterEach(cleanup);
 const card = CARDS.find(c => c.id === evidence.cardId) as SecQuestionCard;
+
+describe('Chemistry equilibrium expression stays with the revealed answer', () => {
+  it('keeps the complete equation and own ask before reveal, with a focussed original fraction afterwards', async () => {
+    const kc = CARDS.find(c => c.id === kcEvidence.cardId) as SecQuestionCard;
+    expect(kc.questionText).toBe(kcEvidence.authoredBefore.questionText);
+    expect(kc.stem).toBe(kcEvidence.authoredBefore.stem);
+    expect(kc.rows.map(row => [row.id, row.verbatim, row.marks])).toEqual(kcEvidence.authoredBefore.rows.map(row => [row.id, row.verbatim, row.marks]));
+    expect(kc.totalMarks).toBe(6);
+    expect(kc.figure?.solution).toBe(true);
+    expect(kc.figure?.src).toBe('/exam-figures/chemistry/markbank/chemistry-2015-OL-scheme-q11b-kc-fraction.png');
+    expect(kc.sourceMaterial?.regions).toEqual(kcEvidence.regions.slice(0, 2).map(region => region.region));
+    const onGrade = vi.fn();
+    render(<SessionScreen cards={[kc]} subjectLabel="Chemistry" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+    const summary = await screen.findByText('Read this printed content as text');
+    expect(summary.closest('details')).toHaveAttribute('open');
+    expect(summary.closest('details')?.textContent).toContain('N₂ + 3H₂ ⇌ 2NH₃');
+    expect(summary.closest('details')?.textContent).not.toContain('What effect would an increase in pressure');
+    expect(screen.queryByRole('img', { name: kc.figure!.alt })).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    await waitFor(() => expect(screen.getByRole('img', { name: kc.figure!.alt })).toBeVisible());
+    fireEvent.click(screen.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/ }));
+    await waitFor(() => expect(screen.getAllByTestId('original-region').some(el => el.textContent === JSON.stringify([kcEvidence.regions[3].region]))).toBe(true));
+    fireEvent.click(screen.getByRole('button', { name: 'Close marking scheme' }));
+    expect(screen.queryByText(/which its text cannot carry/)).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Write the equilibrium constant/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: kc.id, grade: 'got', marksClaimed: 6, marksAvailable: 6 });
+  });
+});
+
+describe('Chemistry primary-standard question remains readable with original emphasis', () => {
+  const primary = HIGHER.find(c => c.id === primaryEvidence.cardId) as SecQuestionCard;
+  it('preserves the original task and assessment while replacing the small thumbnail with its exact reader', async () => {
+    expect(primary.questionText).toBe(primaryEvidence.authoredBefore.questionText);
+    expect(primary.stem).toBe(primaryEvidence.authoredBefore.stem);
+    expect(primary.totalMarks).toBe(5);
+    expect(primary.tariffModel).toEqual(primaryEvidence.authoredBefore.tariffModel);
+    expect(primary.rows.map(row => [row.id, row.verbatim, row.marks])).toEqual(primaryEvidence.authoredBefore.rows.map(row => [row.id, row.verbatim, row.marks]));
+    expect(primary.questionFigure).toBeUndefined();
+    expect(primary.sourceMaterial?.regions).toEqual([primaryEvidence.regions[0].region]);
+    render(<SessionScreen cards={[primary]} subjectLabel="Chemistry" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    const summary = await screen.findByText('Read this printed content as text');
+    expect(summary.closest('details')).toHaveAttribute('open');
+    const reading = summary.closest('details')!;
+    expect(within(reading).getByText('primary standard').tagName).toBe('U');
+    expect(reading.textContent).toContain('2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂');
+    expect(reading.textContent).toContain('(a) Explain the underlined term. (5)');
+    expect(reading.textContent).not.toContain('Describe how the student');
+    // The existing orderedSplit card has no per-row prices; this readability
+    // repair must not introduce calculated marks through old saved claims.
+    expect(marksClaimed(primary, { 'r-1': 'yes' })).toBe(0);
+    expect(marksClaimed(primary, { 'r-1': 'yes', 'r-2': 'yes' })).toBe(0);
+  });
+});
 
 describe('Chemistry 2024 strong-base definitions are alternative complete routes', () => {
   it('preserves the published task and two three-mark units in each definition', () => {

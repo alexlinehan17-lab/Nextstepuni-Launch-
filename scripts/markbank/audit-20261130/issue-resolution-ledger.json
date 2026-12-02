@@ -567,12 +567,12 @@
         "S3",
         "S4"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "chem-2012-hl-q1-a",
           "snapshotFingerprint": "902ea9af838b735611a3633292a48a12df610452fb03fc2bb619750aaaaa8f4b",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -589,8 +589,13 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "chemistry-primary-standard.json",
+        "chemistry-readable-preservation.json",
+        "test/chemistryAuditSources.test.tsx",
+        "test/markBankSourceMaterialReader.test.tsx"
+      ],
+      "remaining": "Approved-frame actual phone/laptop/light/dark question, answer and reader review; current-main checks, own merge and live verification. Required original print/context and published assessment preserved."
     },
     {
       "id": "chemistry-issue-2",
@@ -612,9 +617,10 @@
       "evidence": [
         "chemistry-strong-base.json",
         "chemistry-preservation.json",
-        "test/chemistryAuditSources.test.tsx"
+        "test/chemistryAuditSources.test.tsx",
+        "chemistry-strong-base-visual-20261202.json"
       ],
-      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification. Other Chemistry issues remain separate."
+      "remaining": "Scoped actual phone/laptop/light/dark acceptance recorded. Final-main checks, own merge and authenticated live verification remain. No whole-Chemistry or whole-category acceptance inferred."
     },
     {
       "id": "chemistry-issue-3",
@@ -649,9 +655,10 @@
       "evidence": [
         "chemistry-soap.json",
         "chemistry-soap-preservation.json",
-        "test/chemistryAuditSources.test.tsx"
+        "test/chemistryAuditSources.test.tsx",
+        "chemistry-soap-visual-20261202.json"
       ],
-      "remaining": "Original scheme allocation conflict is disclosed; no invented score. Approved phone/laptop light/dark review and live release remain."
+      "remaining": "Scoped actual phone/laptop/light/dark acceptance recorded. Final-main checks, own merge and authenticated live verification remain. No whole-Chemistry or whole-category acceptance inferred."
     },
     {
       "id": "chemistry-issue-4",
@@ -660,17 +667,22 @@
       "categories": [
         "S12"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "chem-2015-ol-q11-b-kc",
           "snapshotFingerprint": "19d59ba4911e827fd093483ca66dd7ae3e2281be7848ca74176d5a6fbdace862",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": []
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "chemistry-kc.json",
+        "chemistry-readable-preservation.json",
+        "test/chemistryAuditSources.test.tsx",
+        "test/markBankSourceMaterialReader.test.tsx"
+      ],
+      "remaining": "Approved-frame actual phone/laptop/light/dark question, answer and reader review; current-main checks, own merge and live verification. Required original print/context and published assessment preserved."
     },
     {
       "id": "agricultural-science-issue-1",

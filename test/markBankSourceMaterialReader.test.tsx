@@ -14,6 +14,21 @@ vi.mock('../components/PaperTrail/CropView', () => ({ default: () => <div>Offici
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
 describe('Mark Bank source reader provenance', () => {
+  it('shows a reviewed reading copy immediately and retains only original underlining', async () => {
+    const source: CardSourceMaterial = { kind: 'source-question', label: 'Q1(a)', title: 'Titration', pages: [2],
+      regions: [{ p: 2, r: [0.1, 0.1, 0.9, 0.4] }], displayInline: true,
+      transcripts: { 2: 'A primary standard solution.\nExplain the underlined term.' },
+      transcriptInitiallyOpen: true, transcriptUnderlines: { 2: ['primary standard'] },
+      attribution: 'SEC', presentationNote: 'Original question.' };
+    render(<SourceMaterialReader embedded source={source} subjectId="chemistry" year={2012} paperFileid="LC022ALP000EV" />);
+    const summary = await screen.findByText('Read this printed content as text');
+    expect(summary.closest('details')).toHaveAttribute('open');
+    expect(screen.getByText('primary standard').tagName).toBe('U');
+    expect(summary.closest('details')?.querySelectorAll('u')).toHaveLength(1);
+    expect(screen.getByText('Official PDF page')).toBeInTheDocument();
+    expect(summary.closest('details')?.textContent).toContain('Explain the underlined term.');
+  });
+
   it('uses the inspected crop transcript when PDF columns would scramble complete terms', async () => {
     const getPage = vi.fn();
     vi.mocked(vaultPdf).mockResolvedValueOnce({ getPage } as unknown as PDFDocumentProxy);

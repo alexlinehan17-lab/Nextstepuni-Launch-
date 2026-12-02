@@ -823,7 +823,7 @@
     "preservation": "chemistry-preservation.json",
     "cardId": "chem-2024-ol-q9-a-i",
     "sourceAndComponent": "verified",
-    "browserAndRelease": "pending"
+    "browserAndRelease": "Four-mode visual acceptance: chemistry-strong-base-visual-20261202.json; release pending"
   },
   "externalSourceFindings": [
     {
@@ -839,6 +839,19 @@
     "preservation": "chemistry-soap-preservation.json",
     "cardId": "chem-2026-hl-q2-b-i-iv",
     "sourceAndComponent": "verified; original allocation conflict preserved explicitly, no calculated mark",
+    "browserAndRelease": "Four-mode visual acceptance: chemistry-soap-visual-20261202.json; release pending"
+  },
+  "chemistryReadability": {
+    "cards": [
+      "chem-2012-hl-q1-a",
+      "chem-2015-ol-q11-b-kc"
+    ],
+    "evidence": [
+      "chemistry-primary-standard.json",
+      "chemistry-kc.json",
+      "chemistry-readable-preservation.json"
+    ],
+    "sourceAndComponent": "verified; all published assessment unchanged, original print/context retained",
     "browserAndRelease": "pending"
   }
 }
