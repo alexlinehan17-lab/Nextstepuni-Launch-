@@ -1,0 +1,519 @@
+{
+  "scope": "Twelve already-authored2024Ordinary drafts recovered from the closed Arabic lane; no new task authoring.",
+  "ids": [
+    "ara-2024-ol-q15",
+    "ara-2024-ol-q5",
+    "ara-2024-ol-q6",
+    "ara-2024-ol-q7-a",
+    "ara-2024-ol-q7-b",
+    "ara-2024-ol-q7-c",
+    "ara-2024-ol-q8-a",
+    "ara-2024-ol-q8-b",
+    "ara-2024-ol-q8-c",
+    "ara-2024-ol-q9-a",
+    "ara-2024-ol-q9-b",
+    "ara-2024-ol-q9-c"
+  ],
+  "sourceReview": "Original full paper1,3–9,12–13 and scheme2,4–13,16 inspected; final12source bindings included in118-region/29-sheet Arabic review. Source-only exact Q7(c)/Q8(c) section boundaries and Q7(a) glyph restoration already recorded in the release evidence. No new Arabic task authored.",
+  "section11": "Own task plus all necessary shared context; no neighbouring ask.",
+  "regionCount": 18,
+  "regions": [
+    {
+      "index": 19,
+      "cardIds": [
+        "ara-2024-ol-q5",
+        "ara-2024-ol-q6"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 3,
+      "region": [
+        0,
+        0.084388,
+        1,
+        0.875275
+      ],
+      "image": "region-019.png",
+      "sha256": "d6b1915e960d2e39a35f2569897c0168757bcddd50e0fd97098dac4a3e1709f8"
+    },
+    {
+      "index": 20,
+      "cardIds": [
+        "ara-2024-ol-q5",
+        "ara-2024-ol-q6"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 4,
+      "region": [
+        0,
+        0.083761,
+        1,
+        0.282443
+      ],
+      "image": "region-020.png",
+      "sha256": "8757f5075cada60dab1cce1f2cad13b18d3a7451563e5099d9b410169f0a395c"
+    },
+    {
+      "index": 21,
+      "cardIds": [
+        "ara-2024-ol-q5"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 5,
+      "region": [
+        0,
+        0.578504,
+        1,
+        0.65726
+      ],
+      "image": "region-021.png",
+      "sha256": "27bcf34d0b80c5700213875d6cb162b76068ae8c4f7043fa1ee5b4127a8b2514"
+    },
+    {
+      "index": 22,
+      "cardIds": [
+        "ara-2024-ol-q6"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 5,
+      "region": [
+        0,
+        0.665098,
+        1,
+        0.730778
+      ],
+      "image": "region-022.png",
+      "sha256": "1f02adefe8e004b902e2c754e9d351a2e6e8161701fd75188124cb6d6dd5e630"
+    },
+    {
+      "index": 23,
+      "cardIds": [
+        "ara-2024-ol-q7-a",
+        "ara-2024-ol-q7-b",
+        "ara-2024-ol-q7-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 6,
+      "region": [
+        0,
+        0.125447,
+        1,
+        0.86829
+      ],
+      "image": "region-023.png",
+      "sha256": "2916c6d7f907bd38ca71e083ca05c3f5b327d395b361150d00fbfad0f0ddc353"
+    },
+    {
+      "index": 24,
+      "cardIds": [
+        "ara-2024-ol-q7-a"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 7,
+      "region": [
+        0,
+        0.08397,
+        1,
+        0.14965
+      ],
+      "image": "region-024.png",
+      "sha256": "1f2b6dba7f95811c21f163cccacb973258dbfb311d4ffd88d76f971dc38287ff"
+    },
+    {
+      "index": 25,
+      "cardIds": [
+        "ara-2024-ol-q7-b"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 7,
+      "region": [
+        0,
+        0.198986,
+        1,
+        0.274238
+      ],
+      "image": "region-025.png",
+      "sha256": "67319720cbca39eff9dbbcaccdfd8be417a0c44c9eaaecefa05f3191b67a7849"
+    },
+    {
+      "index": 26,
+      "cardIds": [
+        "ara-2024-ol-q7-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 7,
+      "region": [
+        0,
+        0.281998,
+        1,
+        0.347679
+      ],
+      "image": "region-026.png",
+      "sha256": "e508ff902dad18b82b27b0447bd7b1d2daf1838b45fcf8761951ce47ec8610b8"
+    },
+    {
+      "index": 27,
+      "cardIds": [
+        "ara-2024-ol-q8-a",
+        "ara-2024-ol-q8-b",
+        "ara-2024-ol-q8-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 8,
+      "region": [
+        0,
+        0.08397,
+        1,
+        0.615782
+      ],
+      "image": "region-027.png",
+      "sha256": "ae1eae75d27b0945ea6935f670e7ad5c573d75aa03f5d036d666729f2f326fc3"
+    },
+    {
+      "index": 28,
+      "cardIds": [
+        "ara-2024-ol-q8-a"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 8,
+      "region": [
+        0,
+        0.664909,
+        1,
+        0.698841
+      ],
+      "image": "region-028.png",
+      "sha256": "39a9748fa118543f78564c5f512dd0d416a24c54c7668cc984098eb602fba7e3"
+    },
+    {
+      "index": 29,
+      "cardIds": [
+        "ara-2024-ol-q8-b"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 8,
+      "region": [
+        0,
+        0.706354,
+        1,
+        0.740286
+      ],
+      "image": "region-029.png",
+      "sha256": "a68ece6ef1be92098ec2f541a285f874b0a2aa3dc95bef1d144cf21866a943c0"
+    },
+    {
+      "index": 30,
+      "cardIds": [
+        "ara-2024-ol-q8-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 8,
+      "region": [
+        0,
+        0.747936,
+        1,
+        0.813904
+      ],
+      "image": "region-030.png",
+      "sha256": "c83ba83d9a9eb5fad4c6315da1a70bb95710e9361c592945a0b0ccc15fd7da57"
+    },
+    {
+      "index": 31,
+      "cardIds": [
+        "ara-2024-ol-q9-a",
+        "ara-2024-ol-q9-b",
+        "ara-2024-ol-q9-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 9,
+      "region": [
+        0,
+        0.08397,
+        1,
+        0.419959
+      ],
+      "image": "region-031.png",
+      "sha256": "c353350a3808fbabd826f61e97274393c774920f27f066f459fbf8dde7f42d4e"
+    },
+    {
+      "index": 32,
+      "cardIds": [
+        "ara-2024-ol-q9-a"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 9,
+      "region": [
+        0,
+        0.426013,
+        1,
+        0.501264
+      ],
+      "image": "region-032.png",
+      "sha256": "00b9c294d1fb4c0d5ed542f61efc3895345271a6ac68784c99b4fc92b0bd2de2"
+    },
+    {
+      "index": 33,
+      "cardIds": [
+        "ara-2024-ol-q9-b"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 9,
+      "region": [
+        0,
+        0.509045,
+        1,
+        0.542742
+      ],
+      "image": "region-033.png",
+      "sha256": "6c58773ff4a1fcd651e1b60d811612cf31b2f133a25013ebd3a1cffbdf5e3a9f"
+    },
+    {
+      "index": 34,
+      "cardIds": [
+        "ara-2024-ol-q9-c"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 9,
+      "region": [
+        0,
+        0.550573,
+        1,
+        0.625747
+      ],
+      "image": "region-034.png",
+      "sha256": "62da96d1385920357487257db9c1e75fb10bec1f8e6620cc21bb0dd17797a7af"
+    },
+    {
+      "index": 35,
+      "cardIds": [
+        "ara-2024-ol-q15"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 12,
+      "region": [
+        0,
+        0.125865,
+        1,
+        0.568282
+      ],
+      "image": "region-035.png",
+      "sha256": "06d7f60077f586314822a155c4cc7a9f154d3df1a9e1d975648d16b7fd9c61cd"
+    },
+    {
+      "index": 36,
+      "cardIds": [
+        "ara-2024-ol-q15"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-ol-paper.pdf",
+      "page": 13,
+      "region": [
+        0,
+        0.123278,
+        1,
+        0.511832
+      ],
+      "image": "region-036.png",
+      "sha256": "a4f0f9b3b7ca1a06b98a3b767a40d4cc48274cee8ebf69198d64a9bdef0f7b40"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "sheet-06.png",
+      "regions": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "sha256": "6498dcc6167107df7f3ab2bee3973446261fcfc32542d0c3bec8345ddbd1a2a9",
+      "visuallyReviewed": true
+    },
+    {
+      "file": "sheet-07.png",
+      "regions": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "sha256": "d1e5a5ea03b7f8f9fef6d64040dfaa414c3f5699ed1da3c1a97da439ee04188f",
+      "visuallyReviewed": true
+    },
+    {
+      "file": "sheet-08.png",
+      "regions": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "sha256": "92b425bbafca40583ad2186df271cac1053d6ad2ae8a120b3c9d0dd0da09e0a8",
+      "visuallyReviewed": true
+    },
+    {
+      "file": "sheet-09.png",
+      "regions": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "sha256": "eda3e16298a0b40938bf3d14af88f2a74e2cb2e838e3a0a1ea08add640348a1d",
+      "visuallyReviewed": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "status": "source-pass; browser-pending",
+      "finding": "Original 2024 Ordinary paper/scheme identities and hashes fixed in preservation.json; twelve in-card paper sources, no audio/video requirements."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "status": "source-pass; browser-pending",
+      "finding": "Eighteen distinct cropped regions retain each own task and complete dependencies. Every source starts at its necessary passage; no sibling task included. Q15 retains both its six titles and its picture."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "status": "source-pass; browser-pending",
+      "finding": "Original Arabic print and diacritics remain in enlargeable PDF regions. Full original pages and final four sheets inspected, including complete poem and Quran passage."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "status": "source-pass",
+      "finding": "Q5/Q6 full friendship text across pages3–4; Q7 full passage and shared selection instruction; Q8 complete poem; Q9 complete prose; Q15 all titles and picture."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "status": "source-pass; browser-pending",
+      "finding": "Printed word counts, choice instructions and part labels preserved. Q7–9 shared choose-four-of-nine instruction is not converted into nine compulsory tasks. Q15 remains one six-title composition choice."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "status": "not-applicable",
+      "finding": "None of these twelve extended responses is a gap-fill; no blanks or answer banks replaced."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "status": "source-pass; browser-pending",
+      "finding": "All three official criterion names and allocations retained per task:20/6/4,24/6/5,60/30/10. The question context remains before reveal; assessment guidance follows reveal."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "status": "source-pass",
+      "finding": "Indicative scheme bullets remain non-additive guidance. No synonyms or complete alternative responses are split into point awards."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "status": "source-pass; browser-pending",
+      "finding": "Each response keeps its own three-row criterion scope and complete source guidance. Similar wording across different asks is not merged into pooled marks."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "status": "source-pass; browser-pending",
+      "finding": "No authoring maintenance text added. Source elaboration requirements and Accept4 qualifications preserved; a separate practice note explains that examples earn no individual marks."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "status": "source-pass",
+      "finding": "Exact source scope and task totals30/35/100 match printed grids. Criterion maxima are printed independent dimensions, not inferred per-bullet allocations or borrowed percentage bands."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "status": "not-applicable",
+      "finding": "No worked scheme drawing occurs in these twelve guides. Q15 picture is question context, retained before reveal."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "status": "shared-fix-pending",
+      "finding": "Published task-specific examples plus all three source criterion labels/maxima retained. Existing FrenchRubricPanel visually selects untouched zero; reported to audit owner00:36 on2December. Numeric placement must stay blank until explicitly chosen. No invented qualitative bands."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "status": "source-pass; browser-pending",
+      "finding": "Scheme examples remain reading guidance, not an exhaustive model or independently scored sentences. All printed non-exhaustive/elaboration qualifications remain."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "status": "source-pass",
+      "finding": "Compared complete2024Ordinary scheme pages4–13 and16, including Q9 Accept4 and students bullet. Exact source-only glyph/section repairs from the existing draft packet retained; no truncation."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "status": "source-pass; browser-pending",
+      "finding": "Complete long passages, poem and composition choices remain in the card reader. All source pages and final18regions checked; four-mode reader/reveal/scroll review still pending."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "status": "not-applicable",
+      "finding": "Arabic extended-response tasks; no Maths task or retold mathematical print."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "status": "source-pass; browser-pending",
+      "finding": "Original-script PDF regions preserve diacritics/verse symbols. Existing source-exact Q7(a) glyph restoration is included; no guessed glyph substitution."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "status": "not-applicable",
+      "finding": "No Accounting UI or escaped apostrophe copy changed."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "status": "browser-pending",
+      "finding": "Full guidance is present in source data; check readable revealed text in both themes and no redundant answer-reading gate."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "status": "source-pass; browser-pending",
+      "finding": "No decorative underlining added. Source-printed emphasis and scripture signs remain untouched in original regions; shared rendering remains the audit/design owners scope."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "status": "source-pass",
+      "finding": "Twelve complete assessed units with printed three-criterion maxima. No pooled sub-answer allocation invented. Q15 six options remain one100-mark response."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "status": "not-applicable",
+      "finding": "No position-plus-matching-reason pair in this batch."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "status": "source-pass",
+      "finding": "All criterion maxima and totals are printed in the exact task grid. No mark assigned to an indicative idea. Manual numeric placement is bounded by the published criterion maximum, with no claimed qualitative band."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "status": "source-pass; browser-pending",
+      "finding": "Exhaustive current scoring checks cover every allowed three-criterion combination and total cap; zero/partial/full UI checks pending. Untouched zero remains the separate S13 dependency."
+    }
+  ],
+  "releaseStatus": "Not released; current approved-frame review and shared untouched-grid state correction remain open."
+}
