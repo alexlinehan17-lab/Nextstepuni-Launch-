@@ -194,6 +194,20 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
   const attempted = scores[FRENCH_ATTEMPT_ID] === 1;
   const guided = !!rubric.answerGuide?.length;
   const allocation = rubric.allocation;
+  const selectedCriterionMark = (criterion: FrenchCriterion): number | undefined => {
+    if (criterion.requiresAttempt && !attempted) return undefined;
+    if (criterion.zeroWhenZero && (scores[frenchScoreId(criterion.zeroWhenZero)] ?? 0) === 0) return undefined;
+    const placed = scores[frenchScoreId(criterion.id)];
+    const permitted = criterion.lowerScale && lowerScaleActive(rubric.criteria, criterion, scores)
+      ? criterion.lowerScale.permittedMarks : criterion.permittedMarks;
+    return placed !== undefined && permitted.includes(placed) ? placed : undefined;
+  };
+  const hasPlacement = allocation
+    ? allocation.rows.some(row => {
+      const placed = scores[frenchRowScoreId(row.id)];
+      return placed !== undefined && (row.steps ?? [0, 1]).includes(placed);
+    })
+    : rubric.criteria.some(criterion => selectedCriterionMark(criterion) !== undefined);
   return <div className="mb-french-rubric">
     <p className="mb-french-eyebrow">SEC {rubricLanguage(card.subjectId)} marking scheme</p>
     <h3>{allocation ? 'Claim each answer you gave, as the scheme prices it.' : 'Assess your response'}</h3>
@@ -223,9 +237,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
       const scale: FrenchCriterion = lower && lowered
         ? { ...criterion, maxMarks: lower.maxMarks, permittedMarks: lower.permittedMarks, bands: lower.bands }
         : criterion;
-      const placed = scores[id];
-      const selected = !disabled && placed !== undefined && scale.permittedMarks.includes(placed)
-        ? placed : undefined;
+      const selected = selectedCriterionMark(criterion);
       const content = lower ? lower.contentCriteria.reduce((sum, other) => {
         const named = rubric.criteria.find(k => k.id === other);
         return sum + (named ? frenchCriterionMark(rubric.criteria, named, scores) : 0);
@@ -275,7 +287,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
       <summary>Scheme rules for this section</summary>
       <ul>{rubric.taskRequirements.map((text, index) => <li key={index} dir="auto">{text}</li>)}</ul>
     </details>}
-    <div className="mb-french-total"><span>Your placement</span><strong>{frenchMarks(card, scores)} / {card.totalMarks}</strong></div>
+    <div className="mb-french-total" aria-live="polite"><span>Your placement</span><strong aria-label={hasPlacement ? undefined : 'No marks selected'}>{hasPlacement ? frenchMarks(card, scores) : '—'} / {card.totalMarks}</strong></div>
     {rubric.markingGuideNote && <p className="mb-french-note">{rubric.markingGuideNote}</p>}
     {rubric.practiceNotes && rubric.practiceNotes.length > 0 &&
       <section className="mb-french-practice" aria-label="NextStepUni practice notes">

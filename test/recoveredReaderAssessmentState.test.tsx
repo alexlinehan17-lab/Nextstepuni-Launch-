@@ -31,7 +31,7 @@ describe('recovered Construction readers retain explicit assessment', () => {
     const zero = within(groups[0]).getByRole('button', { name: /^Award 0 marks for / });
     fireEvent.click(zero);
     expect(zero).toHaveAttribute('aria-pressed', 'true');
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     expect(screen.queryAllByText(/^\d+m available$/)).toHaveLength(0);
     expect(zero).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
