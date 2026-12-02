@@ -32,7 +32,16 @@ reviewWindow.auditGrades = []; reviewWindow.auditFinishes = [];
 const onGrade = (result: unknown) => { reviewWindow.auditGrades.push(result); };
 const onFinish = (result: unknown) => { reviewWindow.auditFinishes.push(result); };
 // Explicitly synthetic media fixture: checks browser states, not an exam source.
-if (id.startsWith('fixture-media-')) {
+if (id === 'fixture-open-answers') {
+  const card: SecQuestionCard = { id, source: 'sec', kind: 'question', subjectId: 'classical-studies', year: 2026,
+    level: 'higher', section: 'A', paperFileid: null, topicId: 'fixture', conceptId: 'fixture', specVersion: 'fixture',
+    questionRef: 'Synthetic response check', stem: 'Read the two extracts.\n\nText A\n\nFirst paragraph.\n\nText B\n\nSecond paragraph.',
+    questionText: 'Give three different valid answers.', schemeCitation: 'Browser test fixture', totalMarks: 10,
+    tariffModel: { kind: 'fixed' }, rows: [{ id: 'examples', kind: 'anyN', verbatim: 'Illustrative answers', marks: 10, openList: true,
+      group: { claimMax: 3, perOption: 4, perOptionSteps: [4, 3, 3], options: ['Example A', 'Example B', 'Example C', 'Example D'] } }],
+    qa: { gates: [], humanReviewedBy: 'fixture', humanReviewedAt: '2026-12-02' } };
+  root.render(<SessionScreen paperLayout cards={[card]} subjectLabel="Browser test fixture" onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
+} else if (id.startsWith('fixture-media-')) {
   const kind = id.endsWith('video') ? 'video' : 'audio';
   const source = { kind: `source-${kind}`, label: 'Synthetic recording check', title: 'Synthetic recording check',
     playbackUrl: `/__audit_media__/${kind}.wav`, canonicalUrl: `/__audit_media__/${kind}.wav`,

@@ -113,7 +113,7 @@ try {
       await page.getByText('The required recording is unavailable.', { exact: false }).waitFor();
       await captureScrolls(name, 'unavailable');
       await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
-      await page.getByRole('button', { name: 'Synthetic answer', exact: true }).click();
+      await page.getByRole('button', { name: /Synthetic answer/ }).click();
       assert.equal(await page.getByRole('button', { name: 'Got it', exact: true }).count(), 0);
       assert.equal(await page.evaluate(() => window.auditGrades.length), 0);
       await captureScrolls(name, 'guidance-no-attempt');
@@ -125,6 +125,31 @@ try {
       await page.getByRole('button', { name: 'Got it', exact: true }).click();
       assert.deepEqual(await page.evaluate(() => window.auditGrades), [{ cardId: `fixture-media-${kind}`, grade: 'got', marksClaimed: 2, marksAvailable: 2 }]);
       results.push({ fixture: true, kind, viewport, theme, nativeMediaRecovery: true, examSourceAcceptance: false });
+    }
+  }
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) {
+      const name = `fixture-open-answers-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=fixture-open-answers${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      assert.equal(await page.getByText('Read the two extracts.', { exact: false }).textContent(), 'Read the two extracts.\n\nText A\n\nFirst paragraph.\n\nText B\n\nSecond paragraph.');
+      await captureScrolls(name, 'question');
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      await page.getByRole('button', { name: 'Other valid answer 1', exact: true }).click();
+      await page.getByText(/You claimed 4 of 10 marks/).waitFor();
+      await page.getByRole('button', { name: 'Example A', exact: true }).click();
+      await page.getByText(/You claimed 7 of 10 marks/).waitFor();
+      await page.getByRole('button', { name: 'Other valid answer 2', exact: true }).click();
+      await page.getByText(/You claimed 10 of 10 marks/).waitFor();
+      assert.equal(await page.getByRole('button', { name: 'Other valid answer 3', exact: true }).isDisabled(), true);
+      await captureScrolls(name, 'mixed');
+      await page.getByRole('button', { name: 'Example A', exact: true }).click();
+      await page.getByRole('button', { name: 'Other valid answer 3', exact: true }).click();
+      await captureScrolls(name, 'unlisted');
+      await page.getByRole('button', { name: 'Got it', exact: true }).click();
+      assert.deepEqual(await page.evaluate(() => window.auditGrades), [{ cardId: 'fixture-open-answers', grade: 'got', marksClaimed: 10, marksAvailable: 10 }]);
+      results.push({ fixture: true, kind: 'open-answers', viewport, theme, exactBoundedAward: true, examSourceAcceptance: false });
     }
   }
   assert.deepEqual(errors, [], 'No uncaught application errors');

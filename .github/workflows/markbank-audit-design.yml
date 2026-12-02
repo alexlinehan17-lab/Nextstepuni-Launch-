@@ -16,7 +16,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify source-reader and scoring interactions in the approved frame
-        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx test/markBankOpenAnswers.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
