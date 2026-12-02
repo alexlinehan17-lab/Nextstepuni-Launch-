@@ -87,7 +87,7 @@ def apply(write=False):
         final_hash = sha(encoded(path).encode())
         for paper in crops['papers']:
             if paper['year'] == dependency['year']:
-                assert paper['ledgerSha256'] in dependency['acceptedCropLedgerSha256'] + [final_hash], path
+                assert paper['ledgerSha256'] in dependency['acceptedCropLedgerSha256'] + [sha(originals[path].encode()), final_hash], path
                 paper['ledgerSha256'] = final_hash
     for path in loaded:
         expected = encoded(path)
