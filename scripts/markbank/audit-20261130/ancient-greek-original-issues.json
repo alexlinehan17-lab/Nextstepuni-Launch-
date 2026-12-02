@@ -591,7 +591,7 @@
                   "p": 5,
                   "r": [
                     0.08736266,
-                    0.58432304,
+                    0.58788599,
                     0.29736905,
                     0.64251781
                   ]
@@ -764,7 +764,7 @@
         ],
         "sourceFileid": "LC007ALP000EV",
         "transcripts": {
-          "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA",
+          "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA",
           "10": "B",
           "11": "C"
         },
@@ -859,7 +859,7 @@
           "page": 5,
           "rect": [
             52,
-            492,
+            495,
             177,
             541
           ],
@@ -867,14 +867,14 @@
             "p": 5,
             "r": [
               0.08736266,
-              0.58432304,
+              0.58788599,
               0.29736905,
               0.64251781
             ]
           },
-          "text": "(\n)\n (viii) \n(a) 5 + (5 + 5) \n \n \n(b) 5 + (5 + 5) \n \n \n(c) 5 + (5 + 5) \n",
+          "text": " (viii) \n(a) 5 + (5 + 5) \n \n \n(b) 5 + (5 + 5) \n \n \n(c) 5 + (5 + 5) \n",
           "image": "/tmp/markbank-ancient-greek-originals/2023-viii-allocation.png",
-          "imageSha256": "9015c96304c9dc9ec2c5ea8806c8ef50b25aede2d0b37a78ac3047194ec4a010",
+          "imageSha256": "972112f1c521b35ccdf18986194895a27a7091da5b0d84ef7564c1fb749fe403",
           "dpi": 180,
           "visuallyInspected": true,
           "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
@@ -923,7 +923,67 @@
           "matchesInspectedOriginal": true
         }
       ],
-      "scoringStatus": "Source-verified any TWO groups, each identification5 plus response5+5, total30. Original examples remain unpriced guidance; component/visual acceptance pending."
+      "scoringStatus": "Source-verified any TWO groups, each identification5 plus response5+5, total30. Original examples remain unpriced guidance; component/visual acceptance pending.",
+      "finalBoundaryReview": {
+        "finding": "Settled 200-percent phone review exposed the bottom pixels of preceding (vii) at y492 and a duplicate extracted photograph A label.",
+        "previousAllocationRegion": {
+          "name": "2023-viii-allocation",
+          "source": "paper-trail-corpus/markingschemes/2023/LC007ALP000EV.pdf",
+          "sha256": "ebd8b06248880202e99e72f327040054645d189df650102c1657744807a49f34",
+          "page": 5,
+          "rect": [
+            52,
+            492,
+            177,
+            541
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.58432304,
+              0.29736905,
+              0.64251781
+            ]
+          },
+          "text": "(\n)\n (viii) \n(a) 5 + (5 + 5) \n \n \n(b) 5 + (5 + 5) \n \n \n(c) 5 + (5 + 5) \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-viii-allocation.png",
+          "imageSha256": "9015c96304c9dc9ec2c5ea8806c8ef50b25aede2d0b37a78ac3047194ec4a010",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        "finalAllocationRegion": {
+          "name": "2023-viii-allocation",
+          "source": "paper-trail-corpus/markingschemes/2023/LC007ALP000EV.pdf",
+          "sha256": "ebd8b06248880202e99e72f327040054645d189df650102c1657744807a49f34",
+          "page": 5,
+          "rect": [
+            52,
+            495,
+            177,
+            541
+          ],
+          "region": {
+            "p": 5,
+            "r": [
+              0.08736266,
+              0.58788599,
+              0.29736905,
+              0.64251781
+            ]
+          },
+          "text": " (viii) \n(a) 5 + (5 + 5) \n \n \n(b) 5 + (5 + 5) \n \n \n(c) 5 + (5 + 5) \n",
+          "image": "/tmp/markbank-ancient-greek-originals/2023-viii-allocation.png",
+          "imageSha256": "972112f1c521b35ccdf18986194895a27a7091da5b0d84ef7564c1fb749fe403",
+          "dpi": 180,
+          "visuallyInspected": true,
+          "finding": "Complete own task/shared necessary source or own scheme only; no adjacent task. Photograph kept complete."
+        },
+        "finalCropActuallyInspected": "/tmp/markbank-greek-allocation-own-final.png",
+        "transcriptChange": "Remove second extracted A; all question words and one original photograph label retained.",
+        "finalBrowserReview": "pending"
+      }
     }
   ],
   "split": {
