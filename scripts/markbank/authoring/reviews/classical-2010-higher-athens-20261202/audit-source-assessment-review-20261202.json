@@ -1,0 +1,101 @@
+{
+  "at": "2026-12-02T18:12:18.044047+00:00",
+  "reviewer": "Codex audit independent source/assessment review",
+  "packetSha256": "defb000df7edc1f94f210749754c454a36787c9609f7e1e89ff594cfe6e3915d",
+  "contractsSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7",
+  "ownCropsSha256": "079220fc118e5c37c4dee662330033745121ed613b75979898415964ee5e83e2",
+  "pdfHashesReplayed": 2,
+  "cropHashesAndExactPdfRegionTextsReplayed": 17,
+  "completeQuestionAndGuidanceMatches": 6,
+  "prospectiveReaderBindings": 23,
+  "actuallyViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1i-review.png",
+      "sha256": "3fa0c4e515f5dd2052a397b0280002e5e3f76d2ce931c63abbfbc3ad2ed56b69"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iia-review.png",
+      "sha256": "3f9e6f4939f211875838a127c16894ccb94ab1edf3ad6f348339db69baf0968a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iib-review.png",
+      "sha256": "1472263c735a5a4a8a622c0f583098a09d60b822cd90e8253471e63d0071b2aa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiia-review.png",
+      "sha256": "b7e93130f3a2fd8e4b05b8cda1690a6b08ad56984f7128c4a8be44c7861631a9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiib-review.png",
+      "sha256": "ba7afce11b5849b723eea5c9a24af28166e2b0f07fb0e04f9646ad264b1cc399"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iv-review.png",
+      "sha256": "0d5dbe621c22eed272b23640dc970eecbcb30004eb677b146cb04447ffb0b02f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/general-valid-points.png",
+      "sha256": "871c5aeb28a9191f853c321e92d10062628fe3d8aabdf1b977d9921b9cb7c84c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/paper-02.png",
+      "sha256": "60745d6a772fe61cf23dfda6ef83897a715623b3d049f8bc85c0581e37cd2c45"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-03.png",
+      "sha256": "9d6635ecea0ab13f32135b67a82a8b624566221a0a622aaeca3e4b0669ddf9cc"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-04.png",
+      "sha256": "67d80c67872c0582b2f2976cdacea1ac955ef82ada657bf6426715528c47b95c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-05.png",
+      "sha256": "9e029af3123a58a324e0df079d5acdb961d4fc8404ff17f626dac6ce27c20b04"
+    }
+  ],
+  "sourceDecision": "ACCEPTED own boundaries and complete necessary context, all paragraphs/lists/qualifiers, both continuation pages, full named-context trailing comma. No neighbouring question or answer.",
+  "assessment": {
+    "wholeReferences": {
+      "ids": [
+        "t1i",
+        "t1iiia",
+        "t1iiib",
+        "t1iv"
+      ],
+      "totals": [
+        50,
+        35,
+        15,
+        50
+      ],
+      "conditions": "Keep all original prose/paragraphs and general valid-other instruction; unpriced reference0/0 only under reviewed495 contract. Preserve i democracy premise and freedom of balance; iii battle name/positions/movements/both deaths; iv complete two-page historiography guidance."
+    },
+    "t1iib": {
+      "publishedAllocation": [
+        8,
+        7
+      ],
+      "decision": "New prose-guided responseSlotsOnly contract is appropriate for two distinct supported reasons, after checked shared handoff and concrete-object review. Keep both stance paragraphs and original either-side/evidence condition; no forced stance or balance, no separately priced compound phrases."
+    },
+    "t1iia": {
+      "publishedAllocation": [
+        12,
+        12,
+        11
+      ],
+      "decision": "Not accepted for the current three-valid-point responseSlotsOnly shape. The scheme explicitly requires all five listed events, allows unequal treatment and combined2/3/4, and supplies no per-event prices. Three generic point ticks can still permit any-three-of-five to earn35. A concrete complete-account assessment preserving all five and ordered12,12,11 remains required; no checkbox-to-event assignment, invented omission cap, or whole-total fallback."
+    }
+  },
+  "filing": {
+    "readerBFrozenBeforeA": true,
+    "readerBSha256": "2b9627defeabcfceb7456ce4ea205bccdaecf3c2d4b0e1dcc4ce27c143372d3d",
+    "readerASha256": "1f40a95e9e32691e267e0f6655b3729dbb7c45302614d811bd55d4ffb5daf643",
+    "blindAgreement": "6/6",
+    "powerAndIdentity": 5,
+    "canonicalGap": "t1iv historiography/source method, retained open rather than filed by book subject"
+  },
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

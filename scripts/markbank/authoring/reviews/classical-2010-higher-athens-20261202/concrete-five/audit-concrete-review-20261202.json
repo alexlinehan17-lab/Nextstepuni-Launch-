@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-02T19:00:01.849736+00:00",
+  "status": "SOURCE_CONCRETE_CONTRACTS_ACCEPTED",
+  "draftSha256": "fd0aef39b83f4849b11fdd484f7591ba091bcabd6c804be42f7b7eedb29737ab",
+  "sourceProofSha256": "8386868daf89d29e572d68fb6d20694cce0bd32fab77099406108960b24bedb0",
+  "cards": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "questionAndCompleteGuidanceWordsExact": true,
+      "originalParagraphsPreserved": 7,
+      "readerBindings": 3,
+      "totalMarks": 50
+    },
+    {
+      "id": "clas-2010-hl-t1iib",
+      "questionAndCompleteGuidanceWordsExact": true,
+      "originalParagraphsPreserved": 2,
+      "readerBindings": 4,
+      "totalMarks": 15
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "questionAndCompleteGuidanceWordsExact": true,
+      "originalParagraphsPreserved": 3,
+      "readerBindings": 4,
+      "totalMarks": 35
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "questionAndCompleteGuidanceWordsExact": true,
+      "originalParagraphsPreserved": 1,
+      "readerBindings": 4,
+      "totalMarks": 15
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "questionAndCompleteGuidanceWordsExact": true,
+      "originalParagraphsPreserved": 6,
+      "readerBindings": 4,
+      "totalMarks": 50
+    }
+  ],
+  "originalPdfHashesReplayed": 2,
+  "unchangedOwnCropHashesReplayed": 14,
+  "ownReaderBindings": 19,
+  "priorVisualReceipt": "../audit-source-assessment-review-20261202.json",
+  "newImagesViewedInThisReplay": 0,
+  "democracyBullets": 6,
+  "filing": "Four previously frozen per-ask Power and Identity decisions plus explicit primary-source historiography adjudication for t1iv. No broad Topic1 inference.",
+  "referenceContract": "Four complete unpriced references; original50/35/15/50 totals remain metadata, practice0/0.",
+  "responseContract": "Complete either-stance15mark guidance with two neutral supported-response slots8/7. No event or sentence prices. Builder must retain first perOption step8.",
+  "heldSeparate": "t1iia35 complete-account contract is distinct; source-approved proposal now under shared implementation.",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

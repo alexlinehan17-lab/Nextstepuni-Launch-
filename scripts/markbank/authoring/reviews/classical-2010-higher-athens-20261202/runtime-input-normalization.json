@@ -1,0 +1,12 @@
+{
+  "sourceDraftSha256": "b7e41ab8b7bb3837ec9a405d2f00c4edb1c4886e70e4694b88d9a6ddf62f62e4",
+  "runtimeInputSha256": "593a83402bb6612c2e9bd82cd9cde963a55c60b2481e17732e9383284042b20a",
+  "changes": [
+    {
+      "id": "clas-2010-hl-t1iib",
+      "rowId": "supported-reasons",
+      "addedPerOption": 8
+    }
+  ],
+  "reason": "Canonical anyN data requires the first ordered perOption step as its scalar fallback; all original wording, steps and assessment shape remain exact."
+}

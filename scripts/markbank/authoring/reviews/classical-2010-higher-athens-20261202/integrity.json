@@ -1,0 +1,31 @@
+{
+  "base": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "cards": 686,
+  "priorFullObjectsAndOrderExact": 680,
+  "additions": [
+    "clas-2010-hl-t1i",
+    "clas-2010-hl-t1iia",
+    "clas-2010-hl-t1iib",
+    "clas-2010-hl-t1iiia",
+    "clas-2010-hl-t1iiib",
+    "clas-2010-hl-t1iv"
+  ],
+  "sourceClaims": 12,
+  "sourceBindings": 23,
+  "originalPDFs": 2,
+  "newFigures": [],
+  "priorHeadingMeaningAndJoinsExact": 680,
+  "allSubjectHeadingMetadataExact": true,
+  "explicitPowerIdentityFilings": 6,
+  "completeAccountAllocations": [
+    12,
+    12,
+    11
+  ],
+  "supportedResponseSlots": [
+    8,
+    7
+  ],
+  "visualAccepted": false,
+  "released": false
+}

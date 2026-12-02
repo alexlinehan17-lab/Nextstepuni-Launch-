@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-02T18:35:36.875133+00:00",
+  "status": "CONCRETE_PROPOSAL_FOR_INDEPENDENT_REVIEW_NOT_IMPLEMENTED",
+  "cardId": "clas-2010-hl-t1iia",
+  "sourceContractsSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7",
+  "question": "Give an account of the part played by Alcibiades, the Athenian statesman and general, in the Peloponnesian War.",
+  "completeOwnPrintedGuidance": "35 marks.  (12,12,11) \n \n \nThe events in which Alcibiades played an important role are: \n \n His determined support for the Sicilian expedition and for his own \nleadership of it.  This brought him into conflict with Nicias \n The mutilation of the Hermae and the suspicion that fell upon him \n\n His defection to Sparta after a short spell in command in Sicily \n The help he gave the Spartans \n His role in the events leading up to and during the Oligarchic Coup \n \nCandidates should cover all of these though not necessarily at equal length or in \nequal detail.  Nor need they be given completely separate treatment as the second, \nthird and fourth items flow one from the other.  Only a general knowledge of the \nOligarchic Coup is required. \n \n",
+  "publishedAllocation": [
+    12,
+    12,
+    11
+  ],
+  "requiredEvents": "All five printed events remain visible as unpriced guidance; full qualification about unequal detail and combined treatment remains verbatim. No event checkbox or event-to-allocation mapping.",
+  "proposedInteraction": {
+    "guidance": "Complete original five-event guidance and qualification above the assessment controls. No model sentence selectable.",
+    "controls": [
+      {
+        "label": "First published allocation",
+        "maximum": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "label": "Second published allocation",
+        "maximum": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "label": "Third published allocation",
+        "maximum": 11,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "practiceNote": "Assess the complete account against the guidance above. The scheme prints 12 + 12 + 11; it does not assign those marks to individual events. Cover all five events, allowing the combined treatment the scheme describes.",
+    "scoring": "Sum the three explicitly assessed allocations; maximum35. Untouched controls are unassessed. Zero is deliberate. No all-five gate, omission cap, named-event price, any3of5 choice, generic Valid point slots or questionTotal conversion.",
+    "implementationCandidate": "A narrowly validated published-allocation row with three independently assessed components using existing mark controls, and a distinct complete-account instruction. Only implement after both reviewers accept that the printed split supports this representation.",
+    "examples": [
+      {
+        "allocations": [
+          0,
+          0,
+          0
+        ],
+        "total": 0
+      },
+      {
+        "allocations": [
+          12,
+          12,
+          11
+        ],
+        "total": 35
+      },
+      {
+        "allocations": [
+          6,
+          8,
+          7
+        ],
+        "total": 21
+      }
+    ],
+    "validation": [
+      "Allfiveevents and fullqualification visible; no priced model/eventbuttons",
+      "Printed12/12/11 retained; invalid/stale/outofrange/duplicatevalues cannot addmarks",
+      "Unassessed vsdeliberatezero preserved",
+      "OriginalIDs/questions/owncrops/headings retained; allothercards exact",
+      "Actualphone/laptop light/dark plus live readback"
+    ]
+  },
+  "reviewQuestions": [
+    "Does the published split support three neutral assessment allocations without mapping them to named events?",
+    "Does its point-marking convention permit partial allocation values, or must the controls use only0/max? Please ground any restriction in the original scheme/generalinstructions.",
+    "If this representation still implies an unsupported mapping, identify the exact source-supported scored interaction; do not silently substitute whole-total or a confidence hold."
+  ],
+  "runtimeAuthored": false
+}

@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-02T18:05:52.104171+00:00",
+  "frozenBeforeIndependentReader": true,
+  "basis": "Own source questions and current canonical heading semantics; no independent reader decision accessed. Null is a current-heading gap, not exclusion.",
+  "filings": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Evaluates democratic government and political leadership during the Peloponnesian War."
+    },
+    {
+      "id": "clas-2010-hl-t1iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Assesses the role of the named Athenian statesman/general Alcibiades in the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Evaluates Alcibiades as a political/military leader with textual evidence."
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Account of the engagement involving Cleon and Brasidas, their forces and deaths, within the historical power struggle."
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Assesses political/military consequences for the peace between Athens and Sparta."
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "heading": null,
+      "legacyTopic": "1",
+      "reason": "Own ask evaluates historiographical method and literary qualities, not the historical leadership/events described; none of the eight current headings faithfully fits without independent canonical review."
+    }
+  ]
+}
