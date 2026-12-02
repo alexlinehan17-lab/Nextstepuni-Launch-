@@ -33,6 +33,7 @@
  */
 
 import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
+import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
 import { Bookmark, LogOut, Maximize2, Minimize2 } from 'lucide-react';
@@ -896,6 +897,7 @@ const MarkRowView: React.FC<{
   if (row.permittedMarks && row.parts) {
     // "Design feature 1 (2 for point, 4 for discussion)": each named component
     // is placed on its own marks and the row scores their sum.
+    const allocations = isPublishedAllocationRow(row);
     const placed = row.parts.reduce((sum, part) => sum + partMarksClaimed(part, partClaims?.[part.id] ?? 'no'), 0);
     const hasPlacement = row.parts.some(part => {
       const raw = partClaims?.[part.id];
@@ -904,28 +906,32 @@ const MarkRowView: React.FC<{
     return (
       <section aria-label={`Marking criterion ${index + 1}`} className="mb-criterion">
         <div className="mb-scheme-group-head">
-          <strong className="mb-criterion-name" style={{ whiteSpace: keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
+          <strong className="mb-criterion-name" style={{ whiteSpace: allocations || keepLines ? 'pre-line' : printedLines(row.verbatim) }}>{row.verbatim}</strong>
           <span className="mb-claim-count" data-on={placed > 0}>{hasPlacement ? `${placed}m of ${row.marks}m` : `${row.marks}m available`}</span>
         </div>
         {row.contextNote ? <p className="mb-scheme-sub" style={{ whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
+        {allocations ? <p className="mb-scheme-sub">
+          Assess the complete account against the guidance above. The scheme prints {row.parts.map(part => part.marks).join(' + ')}; it does not assign those marks to individual events. Cover all required events and follow the guidance on combined treatment.
+        </p> : null}
         <div className="mb-step-rows">
-          {row.parts.map(part => {
+          {row.parts.map((part, partIndex) => {
+            const label = allocations ? publishedAllocationLabel(partIndex) : part.verbatim;
             const raw = partClaims?.[part.id];
             const selected = raw === 'yes' ? part.marks
               : typeof raw === 'number' && part.permittedMarks.includes(raw) ? raw : undefined;
             return (
               <div key={part.id} className="mb-step-row">
-                <span className="mb-step-part" data-on={(selected ?? 0) > 0}>{part.verbatim}</span>
-                <div role="group" aria-label={`Marks for ${part.verbatim} · ${row.verbatim}`} className="mb-mark-buttons">
+                <span className="mb-step-part" data-on={(selected ?? 0) > 0}>{label}</span>
+                <div role="group" aria-label={`Marks for ${label} · ${row.verbatim}`} className="mb-mark-buttons">
                   {part.permittedMarks.map(mark => (
                     <button key={mark} type="button" className="mb-step mb-mark-btn" disabled={blocked} aria-pressed={selected === mark}
-                      aria-label={`Award ${mark} marks for ${part.verbatim} · ${row.verbatim}`}
+                      aria-label={`Award ${mark} marks for ${label} · ${row.verbatim}`}
                       onClick={() => onClaim(partClaimId(id, part.id), mark)}>
                       {selected === mark && <MarkTick />}{mark}
                     </button>
                   ))}
                 </div>
-                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${part.verbatim} · ${row.verbatim}`, !selected)}
+                {languageControl(answerLanguageClaimId(partClaimId(id, part.id)), `${label} · ${row.verbatim}`, !selected)}
               </div>
             );
           })}
@@ -2715,21 +2721,26 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'
       : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)
     : 'shaky';
+  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)
+    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {
+      const value = claims[partClaimId(row.id, part.id)];
+      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
+    })));
   const reportAssessment = embedded?.onAssessment;
   useEffect(() => {
     if (!reportAssessment || !card) return;
     reportAssessment({
-      cardId: card.id, grade: suggested, marksClaimed: got,
-      marksAvailable: reportableTotal(card), touched: schemeInteracted,
+      cardId: card.id, grade: suggested, marksClaimed: allocationPlacementPending ? 0 : got,
+      marksAvailable: allocationPlacementPending ? 0 : reportableTotal(card), touched: schemeInteracted && !allocationPlacementPending,
     });
-  }, [reportAssessment, card, suggested, got, schemeInteracted]);
+  }, [reportAssessment, card, suggested, got, schemeInteracted, allocationPlacementPending]);
   /* A History essay is placed in two halves, paragraph by paragraph and then
      as a whole. Until the whole answer is placed on an OE band its marks are a
      running total, and a grade suggested from them preselected "Missed it"
      after two paragraphs. Every other rubric is placed in one go. */
   /* A translation is marked unit by unit: a grade suggested before every unit
      is marked would read the unmarked units as wrong. */
-  const placementPending = Boolean(assessmentCard && isRubricCard(assessmentCard)
+  const placementPending = allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
     || (assessmentCard.rubric.system === 'translation'
@@ -2867,7 +2878,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card || mediaBlocked) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: referenceAnswer ? 0 : total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: allocationPlacementPending ? 0 : got, marksAvailable: referenceAnswer || allocationPlacementPending ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -2880,8 +2891,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       return {
         cardId: member.id,
         grade,
-        marksClaimed: memberGot,
-        marksAvailable: reportableTotal(member),
+        marksClaimed: allocationPlacementPending ? 0 : memberGot,
+        marksAvailable: allocationPlacementPending ? 0 : reportableTotal(member),
       } satisfies SessionCardResult;
     });
     let words: string | void;
@@ -2930,7 +2941,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (position + 1 >= nextQueue.length) onFinish(nextResults);
     else setPosition(position + 1);
   }, [
-    card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
+    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, allocationPlacementPending,
     rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
@@ -3825,10 +3836,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? referenceAnswer ? 'Compare your answer with the published guidance. Marks are not calculated for this task.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? referenceAnswer ? 'Compare your answer with the published guidance. Marks are not calculated for this task.' : allocationPlacementPending ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <UiButton size="lg" onClick={() => advanceStudy()}>Skip question</UiButton>}
-          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(allocationPlacementPending ? 'shaky' : suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </UiButton>}
         </div>
@@ -3910,6 +3921,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             ? <>Your unit-by-unit marking is not finished. Mark every unit for a mark-based suggestion, or choose your own grade now.</>
                             : <>Your {rubricLabel} placement is not finished. Place the whole answer on an OE band for a mark-based suggestion, or choose your own grade now.</>
                           : <>Your {rubricLabel} placement is {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
+                        : allocationPlacementPending
+                          ? <>Your complete-account assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
                         : showsRowMarks(assessmentCard)
                         ? <>You claimed {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : <>That looks like {GRADE_COPY[suggested]}.</>}

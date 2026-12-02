@@ -1,0 +1,112 @@
+{
+  "at": "2026-12-02T21:39:01.333529+00:00",
+  "sourceHead": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
+  "approvedQAParent": "40ca2e526810b57abed7a6944d4fe34f808dbba6",
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "batch": "higherAthens2010",
+  "cards": 6,
+  "modes": 24,
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "fc2401b8758360525d3497d00c31a6b501ac6bb67d47eb6ae81c85b1221e3ce9",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "974f1b75e420596159ba15e206d62c77fd04c953554c5d1d95f1e16acc9b3e5a",
+    "components/MarkBank/cards/sizes.json": "f7c76d690c8e2b0955f6ced978f2f0ac76f42e3ec6fed49f14287d85bda321e9",
+    "data/atlasModel/classical-studies.json": "8668d6560d4f1084160213f7cc55e61f535e09e3c0fe2e0b0eb183f2d57d9f2a",
+    "data/atlasModel/headings.json": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+    "components/MarkBank/figures-classical-studies.json": "216b7e96c9ef4ae62d2d104bf578f3cbfbc9646f4bdd39093f11a661fc375e63",
+    "test/classical2010HigherAthens.test.tsx": "14580e7936d6aa3c0e9c318bf2e9d0a295970f3805a30306ef25f965d931c359",
+    "test/markBankPublishedAllocations.test.tsx": "915e1731a79d16d99f2351a967879df0f0dc48d12d21ab5995cc6defe0e28364",
+    "types/markBank.ts": "d3ecd4267708f0df7eb0909b44372638d0ab5cd8c56e7ecf5af94ddd6376b65a",
+    "utils/markBankPublishedAllocations.mjs": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+    "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/inputs.json": "ca6af12266d66b0a02b9d9a2ac2309422c5b4f0c7a12cb69a2078ce18dc52755"
+  },
+  "exactFrameReaderStyleRouteFiles": {
+    "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+    "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+    "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+    "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+    "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+    "components/MarkBank/stemText.ts": "39c49255d103f26c350327fa4816231f1cb87d90c5b5d076df5e7475b7726db0",
+    "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+    "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+    "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+    "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+    "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+    "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+    "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+    "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+    "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+    "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+    "components/MarkBank/MarkBank.tsx": "8f71f5d05aeb2af3ad897075306bed7779e8ca4009646d77f0b9e9ff1eda188f",
+    "components/MarkBank/markBankDeepLink.ts": "6414e97abd81067683a1b9bbf3c377bf12e897b0aef36861c489e5e18776467a"
+  },
+  "functionalReplay": {
+    "owners": [
+      "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+      "8c86381c8c1d8d6617b21915fbb077521734815d"
+    ],
+    "SessionScreenBeforeSha256": "be94f6d945f5c5c86d7ca5ca72334ac6f420a6e75085796e65c5a52c0173fe5f",
+    "SessionScreenAfterSha256": "83f3218d5a2e633556d99c3001782a7881d587bb5798af25adab4dd677901d27",
+    "scope": "Equivalent complete-account controls and callback guard only; all approved markup/classes/UiButtons retained, explanatory instruction uses the existing mb-scheme-sub. No unrelated Politics replay.",
+    "previousFocusReplay": "atlas-focus-replay-20261202.json",
+    "readerFrame": "Unchanged; source-reader-7.css and approved top-left close retained."
+  },
+  "localValidation": {
+    "tests": {
+      "count": 127,
+      "suites": 9,
+      "log": "athens-qa-tests.log",
+      "status": "PASS"
+    },
+    "applicationTypes": {
+      "log": "athens-qa-types.log",
+      "status": "PASS"
+    },
+    "testTypes": {
+      "log": "athens-qa-testtypes.log",
+      "status": "PASS"
+    },
+    "scopedLint": {
+      "log": "athens-qa-lint.log",
+      "status": "PASS"
+    },
+    "browserHarnessSyntax": "PASS",
+    "guidanceHarnessSyntax": "PASS",
+    "logsRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201",
+    "diskGuard": "Remaining checks resumed separately only above 8 GiB; completed checks not repeated"
+  },
+  "visualAccepted": false,
+  "neverMergeQA": true,
+  "romanGuidanceSupplement": {
+    "reason": "Initial Palmyra full-answer/answer-bottom captures do not expose final F row above fixed footer. Capture every own row wording and context in unobscured viewport chunks.",
+    "sourceHead": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+    "baselineQaHead": "40ca2e526810b57abed7a6944d4fe34f808dbba6",
+    "baselineRun": 46958497339,
+    "cards": 14,
+    "cases": 56,
+    "allFullObjectsExact": true,
+    "fullObjectSha256": {
+      "clas-2010-hl-t10ia": "ff8c61b0004471863c9fd0641ee70effc268cc7c3c14e3f55786841a560295f7",
+      "clas-2010-hl-t10ib": "587cc4b05caf32d8ccf4e771bc88d6290e195915cc01255557e779b2bc531ebe",
+      "clas-2010-hl-t10ic": "4528c2c1096eb6c58211770af09cc2c1fe98b07a1e8bc71cf5dd14617d0839f9",
+      "clas-2010-hl-t10iia": "5659c14fea14c55ffea8496c6d5bd6d9f2b1f104f40a7ed9257d5f9d0c675160",
+      "clas-2010-hl-t10iib": "7ae695234f1a5fd7d80f20735a998ff9d567a14bcd26612760d8d10b6cab13f6",
+      "clas-2010-hl-t10iic": "0c5252b30da0e576775d2f09bdf88203d574b885bddbb54aba9d67029f671041",
+      "clas-2010-hl-t10iiia": "189ff7913ccf1df3e1510818db99e10f55368f02ae12d1e20b2ec75df5d3b224",
+      "clas-2010-hl-t10iiib": "b60a4801cc68072c18a7cae1c5104c40df5e205f6f50e6f928ba3196d158d297",
+      "clas-2010-hl-t10iiic": "c2f6c80594e451c32d23cdf482a0e542907e5a8dc9a535a410ab17602006f819",
+      "clas-2010-hl-t10iiid": "05f509551e3153d072361ba4beb58d8370ffdda472a999504824c9f9568b8ecf",
+      "clas-2010-hl-t10iva": "645575d999369151dd8d081a6c0f53bfec4489e4c089bade354e39f56bc35d49",
+      "clas-2010-hl-t10ivb": "4c08ce31dadbb64f35dc8d4e8fdd5af0883f4877ab210484c66bf16dbcd70ac2",
+      "clas-2010-hl-t10ivc": "9dd713c66133871f3cf13a3f6e33554d432ccc4bd68a6c7363660a9f82c8f6a2",
+      "clas-2010-hl-t10ivd": "d49b84bef924293cc4fe3e33cb520937676f7b6a90b8a787623c6b0188b94bc0"
+    },
+    "scope": "Guidance reachability only; retain prior own-source/figure/Atlas evidence, no grade submission. Actual visual inspection still required."
+  }
+}

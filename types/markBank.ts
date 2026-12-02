@@ -57,6 +57,8 @@
  *
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
+import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+
 export type TariffModel =
   | { kind: 'fixed' }
   | { kind: 'bestNofParts'; answer: number; ofParts: number; perPart: number }
@@ -142,6 +144,11 @@ export interface MarkRow {
    * (cards/construction-studies: construction_rows.py).
    */
   parts?: MarkRowPart[];
+  /** Reviewed complete-account split, without a price for each event in its
+   * guidance. Parts quote the three printed maxima; their integer choices are
+   * user self-assessments, not invented source-published bands. The complete
+   * guidance stays in verbatim, unpriced and above all three controls. */
+  publishedAllocations?: true;
   /** Alternatives the scheme prints explicitly. */
   accepts?: string[];
   /**
@@ -2228,6 +2235,7 @@ export function groupMarks(g: { claimMax: number; perOption: number; perOptionSt
 
 /** A criterion row's parts add up to its marks, with ids of their own and steps from 0 to each part's marks. */
 export function rowPartsReconcile(row: MarkRow): boolean {
+  if (row.publishedAllocations && !isPublishedAllocationRow(row)) return false;
   const parts = row.parts;
   if (!parts || !row.permittedMarks || row.kind !== 'criterion' || row.marks === null) return false;
   if (parts.length < 2 || new Set(parts.map(part => part.id)).size !== parts.length) return false;
@@ -2725,7 +2733,7 @@ export function tariffReconciles(card: SecCard): boolean {
       || mark < 0 || (index > 0 && mark <= steps[index - 1]))
   ))) return false;
   // Parts are a criterion row's own split: they add up to it, each on printed steps.
-  if (rows.some(row => row.parts && !rowPartsReconcile(row))) return false;
+  if (rows.some(row => (row.parts || row.publishedAllocations) && !rowPartsReconcile(row))) return false;
   if (card.mathematicsScale) {
     const scale = card.mathematicsScale;
     const validBand = (band: { code: string; marks: number[] }, maximum: number) =>

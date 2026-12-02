@@ -388,13 +388,44 @@ try {
       await page.screenshot({ path: resolve(output, `${name}-answer-bottom.png`), animations: 'disabled' });
     }
     const assessmentChecks = [];
+    if (batch === 'higherAthens2010' && card.answerPresentation !== 'reference') {
+      const chunks = [];
+      for (const [rowIndex, row] of card.rows.entries()) {
+        assert.ok(normal(await scheme.innerText()).includes(normal(row.verbatim)), `${name}: entire own guidance`);
+        for (let start = 0, chunk = 1; start < row.verbatim.length; chunk++) {
+          let end = Math.min(start + 180, row.verbatim.length);
+          if (end < row.verbatim.length) { const split = row.verbatim.lastIndexOf(' ', end); if (split > start + 80) end = split; }
+          const placement = await scheme.evaluate((element, { expected, start, end }) => {
+            const note = [...element.querySelectorAll('p, strong, span')].find(el => el.textContent === expected && el.childNodes.length === 1 && el.firstChild.nodeType === 3);
+            if (!note) return null;
+            const range = document.createRange(); range.setStart(note.firstChild, start); range.setEnd(note.firstChild, end);
+            let scroller = note.parentElement;
+            while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
+            scroller ??= document.scrollingElement;
+            const top = range.getBoundingClientRect().top;
+            let clipTop = 0;
+            for (let ancestor = note.parentElement; ancestor; ancestor = ancestor.parentElement) if (/auto|scroll|hidden|clip/.test(getComputedStyle(ancestor).overflowY)) clipTop = Math.max(clipTop, ancestor.getBoundingClientRect().top);
+            const target = Math.max(scroller.getBoundingClientRect().top + 20, clipTop + 24, 160);
+            scroller.scrollTo({ top: scroller.scrollTop + top - target, behavior: 'instant' });
+            const box = range.getBoundingClientRect();
+            const hit = document.elementFromPoint(box.left + Math.min(box.width / 2, 80), box.top + box.height / 2);
+            return { top: box.top, bottom: box.bottom, height: window.innerHeight, whitespace: getComputedStyle(note).whiteSpace, unobscured: Boolean(hit && note.contains(hit)) };
+          }, { expected: row.verbatim, start, end });
+          assert.ok(placement && placement.top >= 0 && placement.bottom <= placement.height && placement.unobscured, `${name}: own guidance ${row.id} chunk${chunk} reachable and unobscured`);
+          if (row.verbatim.includes('\n')) assert.equal(placement.whitespace, 'pre-line', `${name}: original paragraph/list shape`);
+          await page.screenshot({ path: resolve(output, `${name}-own-guidance-row-${rowIndex + 1}-chunk-${chunk}.png`), animations: 'disabled' });
+          chunks.push({ row: row.id, start, end, ...placement }); start = end;
+        }
+      }
+      assessmentChecks.push({ completeOwnGuidanceChunks: chunks });
+    }
     const criteria = card.rows.flatMap(row => row.parts
-      ? row.parts.map(part => ({ ...part, groupLabel: `Marks for ${part.verbatim} · ${row.verbatim}` }))
+      ? row.parts.map((part, index) => ({ ...part, publishedAllocation: row.publishedAllocations === true, groupLabel: `Marks for ${row.publishedAllocations ? ['First', 'Second', 'Third'][index] + ' published allocation' : part.verbatim} · ${row.verbatim}` }))
       : row.permittedMarks ? [{ ...row, groupLabel: `Marks for ${row.verbatim}` }] : []);
     if (criteria.length) {
       let total = 0;
       const occurrences = new Map();
-      for (const criterion of criteria) {
+      for (const [criterionIndex, criterion] of criteria.entries()) {
         const matches = scheme.getByRole('group', { name: criterion.groupLabel, exact: true });
         const expectedMatches = criteria.filter(other => other.groupLabel === criterion.groupLabel).length;
         assert.equal(await matches.count(), expectedMatches, `${name}: independently priced repeated components`);
@@ -410,11 +441,38 @@ try {
           assert.equal(await button.getAttribute('aria-pressed'), 'true');
           assert.equal(await group.locator('button[aria-pressed="true"]').count(), 1);
           const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
-          assert.ok(guidance.includes(`You claimed ${total + mark} of ${card.totalMarks} marks`), guidance);
+          if (criterion.publishedAllocation && criterionIndex < criteria.length - 1) {
+            assert.ok(guidance.includes('Your complete-account assessment is not finished.'), guidance);
+            assert.ok(!guidance.includes('You claimed '), `${name}: incomplete assessment has no numeric result`);
+            assert.equal(await frame.locator('button[data-suggested="true"]').count(), 0);
+            if (criterionIndex === 0 && (mark === 0 || mark === 6)) {
+              await page.screenshot({ path: resolve(output, `${name}-incomplete-first-allocation-${mark}.png`), animations: 'disabled' });
+            }
+          } else assert.ok(guidance.includes(`You claimed ${total + mark} of ${card.totalMarks} marks`), guidance);
           selected.push(mark);
         }
         total += criterion.marks;
         assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
+      }
+      if (criteria.every(criterion => criterion.publishedAllocation)) {
+        assert.ok(normal(await scheme.innerText()).includes('The scheme prints 12 + 12 + 11; it does not assign those marks to individual events.'));
+        const states = [];
+        for (const [label, values, score] of [['completed-zero', [0, 0, 0], 0], ['completed-partial', [6, 8, 7], 21], ['completed-full', [12, 12, 11], 35]]) {
+          for (const [index, value] of values.entries()) {
+            const group = scheme.getByRole('group', { name: criteria[index].groupLabel, exact: true });
+            await group.getByRole('button', { name: new RegExp(`^Award ${value} marks for `) }).click();
+          }
+          const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+          assert.ok(guidance.includes(`You claimed ${score} of 35 marks`), guidance);
+          assert.ok(!guidance.includes('assessment is not finished'));
+          for (let index = 0; index < criteria.length; index++) {
+            const group = scheme.getByRole('group', { name: criteria[index].groupLabel, exact: true });
+            await group.scrollIntoViewIfNeeded();
+            await page.screenshot({ path: resolve(output, `${name}-${label}-allocation-${index + 1}.png`), animations: 'disabled' });
+          }
+          states.push({ label, values, marksClaimed: score, marksAvailable: 35, noGradeSubmitted: true });
+        }
+        assessmentChecks.push({ publishedAllocations: states, noEventPrices: true, incompleteNotScored: true });
       }
       const pointRows = card.rows.filter(row => row.kind === 'point' && !row.permittedMarks && !row.parts);
       const pointCapacity = pointRows.reduce((sum, row) => sum + row.marks, 0);
@@ -584,14 +642,15 @@ try {
       assert.equal(query.get('topic'), card.reviewAtlasHeading);
       assert.equal(query.get('year'), String(card.year));
       assert.equal(query.get('level'), card.level);
-      assert.equal(query.get('q'), '10');
+      assert.equal(query.get('q'), card.reviewAtlasQuestion ?? '10');
       await page.screenshot({ path: resolve(output, `${name}-atlas-outward-link.png`), animations: 'disabled' });
       await outward.click();
       const practice = frame.locator(`a.ta-parts-practise[href*="${card.id}"]`);
       await practice.waitFor();
       const parts = frame.getByTestId('atlas-parts-on-topic').filter({ has: practice });
       assert.equal(await parts.count(), 1, `${name}: exactly one own parent question under the explicit heading`);
-      const expected = cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading);
+      const expected = cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading
+        && (candidate.reviewAtlasQuestion ?? '10') === (card.reviewAtlasQuestion ?? '10'));
       const returnHref = await practice.getAttribute('href');
       const ids = new URL(returnHref, origin).searchParams.get('cards').split(',');
       assert.deepEqual([...ids].sort(), expected.map(candidate => candidate.id).sort(), `${name}: practice includes all and only this heading's parts`);
