@@ -2,7 +2,7 @@
 
 This branch repairs 28 existing Classical Studies cards. It restores complete required passages, clips each attachment to its own question, removes neighbouring questions and scheme fragments, and restores the SEC's published assessment. All 516 card identities, concepts and topic headings remain; the other 488 full card objects remain unchanged. The separate 109 additions in #478 are not included.
 
-The current answer follow-up is documented in [answer-followup-20261202/README.md](answer-followup-20261202/README.md), with 19 full before/after records, original scheme pages and source hashes. Actual screenshots exposed these older answer defects after the earlier passage/crop review. Earlier independent source acceptance covers its recorded scope; it does not certify the newly changed answer rows.
+The current answer follow-up is documented in [answer-followup-20261202/README.md](answer-followup-20261202/README.md), with 19 full before/after records, original scheme pages and source hashes. Actual screenshots exposed these older answer defects after the earlier passage/crop review. Earlier independent source acceptance covers its recorded scope. Serving has now independently accepted all 19 new answer repairs at534a after reading all18 original scheme pages; its sole authoring-note finding is corrected without changing any runtime byte.
 
 The current records preserve the printed paragraphs, verse and paired extracts. [paragraph-followup-20261202/](paragraph-followup-20261202/) records 18 whitespace-only changes, independently accepted at a35fae4. The preceding three Higher 2023 Q10 paragraph fixes are in [paragraphs/](paragraphs/). Paragraph rendering already shipped in #475; it is not an outstanding shared implementation.
 

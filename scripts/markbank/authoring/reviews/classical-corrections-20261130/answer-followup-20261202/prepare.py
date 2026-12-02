@@ -121,7 +121,7 @@ add('2025-hl-q11aii',[criterion('horace-personal-response','Personal response, w
 
 5 marks – basic; opinion give, limited explanation, mostly generic points
 
-1 mark – only answers yes or no, no other valid point made.''',steps=[0,1,5,10,15])],['2025-hl-scheme-10'],'Restore the actual personal-response steps; yes/no-only is 1, not a second answer requirement.')
+1 mark – only answers yes or no, no other valid point made.''',steps=[0,1,5,10,15])],['2025-hl-scheme-10'],'Restore the actual personal-response steps; yes/no-only is 1, not a second answer requirement.',note='The scheme prints 15 for Q11(a)(ii) and 25 for Q11(a)(i), together the paper’s 40 for Q11(a). Retain the existing 15-mark personal-response total and its published 1/5/10/15 awards.')
 add('2025-ol-q10d',[criterion('sympathy-response','based on development of opinion or amount of knowledge, at least one clear example',10,'''10 marks: partial/full
 
 5 marks: very basic
