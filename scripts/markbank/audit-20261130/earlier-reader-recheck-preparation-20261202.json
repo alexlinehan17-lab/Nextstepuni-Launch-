@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T19:53:57.279858+00:00",
+  "parentQa": "2cdf4aabca9d7d1a960645ff1adbdf99b2bd39bd",
+  "unchangedApplication": "All components/types/design/index.css/review entry and dependency inputs must stay byte-exact parent2cdf4aab; the parallel56case run46954981353 already passed its26source/scoring suites and configuredtypes. This successor adds only further reader coverage.",
+  "scope": {
+    "cards": 29,
+    "fourModeCases": 116,
+    "individualReaderOpens": 188
+  },
+  "checks": {
+    "all29FixtureMappingsByteExact": true,
+    "syntax": "PASS",
+    "configuredJavaScriptRecommendedLint": "PASS",
+    "actualBrowser": "PENDING"
+  },
+  "findingsRetained": [
+    "First lint call was ignored by repository scripts policy; a dedicated recommended JavaScript configuration was then used. First dedicated configuration referenced absent optional globals package; replaced with explicit actual Node globals. Final scoped lint passes.",
+    "Static fixture replay caught absent optional correction overlays on original context-only cards. Corrected absence handling; every existing binding and extra-reader list remains exact source evidence."
+  ],
+  "casesSha256": "4b1a7070aed971c7721f92e97e8b507ba87f07f6eed02b3d4685bbc21ad7713a",
+  "lintLogSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "neverMergeQa": true,
+  "visualAccepted": false
+}

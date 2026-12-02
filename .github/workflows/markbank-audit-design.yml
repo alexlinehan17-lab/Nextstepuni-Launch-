@@ -10,40 +10,27 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npm ci --prefix functions
-      - name: Verify source-reader and scoring interactions in the approved frame
-        run: npx --no-install vitest run test/agriculturalScienceAuditSources.test.tsx test/markBankMediaAvailability.test.tsx test/markBankAssessmentStates.test.tsx test/markBankOpenAnswers.test.tsx test/biologyAuditSources.test.tsx test/arabicAuditSources.test.tsx test/physicsAuditSources.test.tsx test/physicsPartialSource.test.tsx test/ancientGreekAuditSources.test.tsx test/chemistryAuditSources.test.tsx test/frenchRubricAssessmentStates.test.tsx test/markBankSourceMaterialReader.test.tsx test/waysIn.test.tsx test/dcgOwnQuestions.test.tsx test/dcgAuditSolutions.test.tsx test/dcgCardAtlas.test.ts test/politicsOwnQuestions.test.tsx test/politicsAnswers.test.tsx test/markBankAnswerClarity.test.ts test/lcvpOwnQuestions.test.tsx test/markBankLcvp2020.test.ts test/markBankLcvp2023.test.ts test/cropViewExactScale.test.tsx test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts --maxWorkers=1
-      - name: Check review fixture types
-        run: npm run typecheck:test
+      - name: Verify unchanged reviewed application and source fixtures
+        run: |
+          git diff --exit-code HEAD^ HEAD -- components types design index.css .audit-markbank.tsx package.json package-lock.json functions/package.json functions/package-lock.json
+          node --check scripts/markbank/audit-20261130/verify-earlier-reader-design.mjs
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Inspect lcvp-own in the approved reader and card frame
-        run: node scripts/markbank/audit-20261130/verify-lcvp-own-design.mjs
+      - name: Recheck 29 earlier cards in the restored approved reader
+        run: node scripts/markbank/audit-20261130/verify-earlier-reader-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/lcvp-own
-      - name: Inspect dcg-own in the approved reader and card frame
-        run: node scripts/markbank/audit-20261130/verify-dcg-own-design.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/dcg-own
-      - name: Inspect reference-guidance in the approved reader and card frame
-        run: node scripts/markbank/audit-20261130/verify-reference-guidance-design.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/reference-guidance
-      - name: Inspect politics-own in the approved reader and card frame
-        run: node scripts/markbank/audit-20261130/verify-politics-own-design.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/politics-own
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/earlier-readers
       - name: Upload source, layout and screenshot evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
