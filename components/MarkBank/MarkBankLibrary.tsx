@@ -118,6 +118,9 @@ interface Props {
  savedIds?:string[];
 }
 
+/** The starting-point check's door on the subject home (off: the approved boards have none). */
+const SHOW_STARTING_POINT_DOOR = false;
+
 export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds}:Props){
   const base = SUBJECTS.find(item => item.id === subjectId) ?? SUBJECTS[0];
   const wide = useWide();
@@ -371,8 +374,9 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
             <p className="t-sub">{homeLine}</p>
             <Button kind="main" size="lg" block arrow="forward" onClick={() => { if (ready && !busy && home.queue.length) onStart(undefined, home.queue); }} aria-busy={busy || undefined}>{homeAction}</Button>
           </> : <LoadingShape label="Loading this question bank" rows={2} immediate />}
-          {/* Today's "Where should I start?" check (not on the board): it waits for the questions, as before. */}
-          {onStartingPoint && ready && <TextButton tone="quiet" className="mb-start-here" onClick={() => { if (!busy) onStartingPoint(); }}>Where should I start?</TextButton>}
+          {/* Today's "Where should I start?" check (not on the board): no door since area 15 (2 Dec 2026), to match the
+              boards he approved ("Not sure we need the where should I start button tho", 24 Nov). Its code stays. */}
+          {SHOW_STARTING_POINT_DOOR && onStartingPoint && ready && <TextButton tone="quiet" className="mb-start-here" onClick={() => { if (!busy) onStartingPoint(); }}>Where should I start?</TextButton>}
         </section>
         {settled && (recent.length > 0 || savedCards.length > 0) && <section className="mb-sec" aria-labelledby="mb-recent">
           <div className="mb-sec-head"><h2 id="mb-recent" className="t-heading">Jump back in</h2></div>

@@ -1,12 +1,11 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { resolveCurriculumSpecification } from '../curriculumRegistry';
 import type { SecCard, SecQuestionCard } from '../types/markBank';
 import type * as Deck from '../components/MarkBank/deck';
 import { planStartingPoint, startingPointResults, startingPointTopics } from '../components/MarkBank/startingPoint';
 import StartingPointCheck from '../components/MarkBank/StartingPointCheck';
 import MarkBank from '../components/MarkBank/MarkBank';
-import { readLocal } from '../components/MarkBank/store';
 
 const mocks = vi.hoisted(() => ({ loadCards: vi.fn<() => Promise<SecCard[]>>() }));
 vi.mock('../components/MarkBank/deck', async importOriginal => ({
@@ -167,20 +166,14 @@ describe('starting-point flow in the existing question interface', () => {
     expect(screen.getByRole('button', { name: /^Start check/ })).toBeDisabled();
   });
 
-  test('launches from Mark Bank and persists only marked questions through unmount and reload', async () => {
+  // Area 15 (2 Dec 2026): Mark Bank's subject home no longer shows the "Where should I start?" link, to match the
+  // boards Alex approved ("Not sure we need the where should I start button tho", 24 Nov). This test launched the
+  // check from that link; it now proves the link is gone and the home still lists its topics. The check itself, its
+  // marks and their saving are proved by the tests above.
+  test('Mark Bank\'s subject home has no "Where should I start?" link; its topics still list', async () => {
     const props = { examDate: '2026-06-03', studentSubjects: [{ subjectName: 'Chemistry', level: 'Ordinary' }], now };
-    const view = render(<MarkBank {...props} />);
-    await waitFor(() => expect(screen.getByRole('button', { name: 'Where should I start?' })).toBeEnabled());
-    fireEvent.click(screen.getByRole('button', { name: 'Where should I start?' }));
-    select(0); select(1); begin(); attempt(); reveal();
-    fireEvent.click(screen.getByRole('button', { name: 'Next question' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Skip question' }));
-    expect(Object.keys(readLocal(undefined, 'chemistry-ordinary').cards)).toEqual([cards[0].id]);
-    expect(readLocal(undefined, 'chemistry-ordinary').cards[cards[0].id].reps).toBe(1);
-    view.unmount();
     render(<MarkBank {...props} />);
-    await waitFor(() => expect(screen.getByRole('button', { name: 'Where should I start?' })).toBeEnabled());
-    expect(readLocal(undefined, 'chemistry-ordinary').cards[cards[0].id].reps).toBe(1);
     expect(within(await screen.findByRole('list', { name: 'All topics' })).getAllByRole('button').length).toBeGreaterThan(0);
+    expect(screen.queryByRole('button', { name: 'Where should I start?' })).toBeNull();
   });
 });
