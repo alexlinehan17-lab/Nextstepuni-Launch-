@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T20:03:59.830505+00:00",
+  "failedRun": 46954981353,
+  "artifactId": 15645469644,
+  "artifactSha256": "41a1f21e59c534c6cf5bb3d83c18d9627119778262618c24957d90edeb9d55a5",
+  "actuallyViewedFailure": "REVIEW/audit-2cdf4aab-20261202/politics-own/failure.png",
+  "finding": "The actual own-question control reads READ ORIGINAL QUESTION. Harness incorrectly required Open for every non-inline kind. No app/runtime/source failure is inferred.",
+  "fix": "Use the existing rendered verb contract: marking-scheme/exam-material Open, source-question/source-data Read. Also assert the exact own-source dialog title. No selector broadening or source change.",
+  "retainedSuccessfulCases": {
+    "lcvp": 16,
+    "dcg": 12,
+    "referenceGuidance": 8,
+    "errors": 0,
+    "writes": 0,
+    "actualScreenshotInspection": "PENDING"
+  },
+  "rerun": "Politics20 only; earlier116 reader run46957333628 continues independently with identical application source.",
+  "neverMergeQa": true,
+  "visualAccepted": false
+}

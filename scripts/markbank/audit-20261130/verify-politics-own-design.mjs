@@ -1,4 +1,4 @@
-/* global document, window, Node */
+/* global document, window, Node, requestAnimationFrame, getComputedStyle */
 // Review-only branch: the real approved SessionScreen and official source routes.
 // No production student data, writes, style overrides or mocked question images.
 import assert from 'node:assert/strict';
@@ -38,6 +38,7 @@ try {
     const dialog = page.locator('.mb-source-reader-dialog');
     await dialog.waitFor({ state: 'visible' });
     await assertApprovedSourceReader(page, name);
+    assert.equal(await dialog.locator('h2').innerText(), source.title, `${name}: exact own source title`);
     for (let current = 100; current < zoom; current += 25) {
       await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
     }
@@ -90,7 +91,7 @@ try {
   const escape = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const openSource = source => source.displayInline
     ? page.getByRole('button', { name: 'Enlarge printed pages', exact: true })
-    : page.getByRole('button', { name: new RegExp(`^Open ${escape(source.label)}`) });
+    : page.getByRole('button', { name: new RegExp(`^${source.kind === 'marking-scheme' || source.kind === 'exam-material' ? 'Open' : 'Read'} ${escape(source.label)}`) });
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);
     for (const theme of ['light', 'dark']) for (const item of items) {
