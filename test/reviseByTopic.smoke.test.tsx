@@ -31,6 +31,28 @@ beforeEach(() => {
 beforeAll(() => loadAllAtlasModels());
 
 describe('Topic Vault — ReviseByTopic', () => {
+  test('keeps the subject selected in Paper Trail ahead of the saved Atlas subject', () => {
+    localStorage.setItem('atlas.subject:guest', 'accounting');
+    render(<ReviseByTopic
+      subjects={[{ id: 'accounting', label: 'Accounting' }, { id: 'japanese', label: 'Japanese' }]}
+      mineIds={[]} subjectLabel={label} initialSubjectId="japanese"
+      onOpenQuestion={noop} onBack={noop}
+    />);
+    expect(screen.getByRole('button', { name: 'Choose a subject' })).toHaveTextContent('Japanese');
+    expect(screen.getByRole('heading', { name: 'Topics' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Common Level' })).not.toBeInTheDocument();
+  });
+
+  test('retains the saved subject when the handoff does not name an available subject', () => {
+    localStorage.setItem('atlas.subject:guest', 'accounting');
+    render(<ReviseByTopic
+      subjects={[{ id: 'accounting', label: 'Accounting' }, { id: 'japanese', label: 'Japanese' }]}
+      mineIds={[]} subjectLabel={label} initialSubjectId="unavailable-subject"
+      onOpenQuestion={noop} onBack={noop}
+    />);
+    expect(screen.getByRole('button', { name: 'Choose a subject' })).toHaveTextContent('Accounting');
+  });
+
   test('opens directly on a topic map with a subject picker', () => {
     render(
       <ReviseByTopic

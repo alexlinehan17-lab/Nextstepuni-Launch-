@@ -196,7 +196,7 @@ type View =
   | { v: 'home' }
   | { v: 'saved' }
   | { v: 'practice' }
-  | { v: 'revise'; restore?: VaultOrigin }
+  | { v: 'revise'; restore?: VaultOrigin; subjectId?: string }
   | { v: 'review' }
   | { v: 'progress' }
   | { v: 'mock' }
@@ -659,6 +659,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         uid={uid}
         subjectLabel={subjectLabelForId}
         restore={view.restore}
+        initialSubjectId={view.subjectId}
         onOpenQuestion={openCrossYear}
         onBack={() => setView({ v: 'home' })}
       />
@@ -792,7 +793,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
           <PaperSubjects subjects={visibleSubjects} selected={subj.id} labelFor={paperTrailSubjectLabel}
             levelFor={s => LEVEL_LABEL[profileLevelFor(s) ?? (state.lastLevel && s.levels.includes(state.lastLevel) ? state.lastLevel : s.levels[0])]}
             scope={scope} onScope={setScope} query={query} onQuery={setQuery} suggestions={suggestions} onSelect={pickSubject} />
-          <button className="pt-topic-link" onClick={() => setView({v:'revise'})}>Topic Atlas <ArrowRight size={17} /></button>
+          <button className="pt-topic-link" onClick={() => setView({v:'revise', subjectId: subj.id})}>Topic Atlas <ArrowRight size={17} /></button>
         </aside>
         <PaperSelection
       key={subj.id}
@@ -810,7 +811,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       onOpen={(selectedEntry, item, side) => openItem(subj, selectedEntry, item, side)}
       onSave={handleTogglePin}
       onBack={() => { setView({ v: 'home' }); setYear(null); }}
-      onTopics={() => setView({ v: 'revise' })}
+      onTopics={() => setView({ v: 'revise', subjectId: subj.id })}
     />
       </div>
     </section></KobraScope>;

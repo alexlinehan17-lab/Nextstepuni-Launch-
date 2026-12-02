@@ -22,7 +22,7 @@ import {
 import { PAPER_TRAIL_INDEX } from '../../paperTrailData';
 import { physicalEducationTask, withPhysicalEducationAtlasTasks } from './physicalEducationTasks';
 import { isDeferredFileid } from './sitting';
-import { atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingLabel, modelTopicsForQuestion } from './atlasModel';
+import { atlasHeadingGroups, atlasHeadings, atlasModelVersion, isModelSubject, modelHeadingGroupLabel, modelHeadingLabel, modelTopicsForQuestion } from './atlasModel';
 
 /** Normalise a paper label to a stable slot so P1 and P2 topic pools stay
  *  separate in the frequency counts. */
@@ -512,13 +512,15 @@ export function strandsFor(subjectId: string, taggedIds: string[]): AtlasStrand[
   const examTaxonomy = examTopicTaxonomyFor(subjectId);
   const modelGroups = atlasHeadingGroups(subjectId);
   if (modelGroups) {
+    const examLevels = [...new Set(RUNTIME_TOPIC_TAGS.filter(paper => paper.subjectId === subjectId).map(paper => paper.level))];
     // One heading list: the groups the Mark Bank shows, named by level where the list has two levels.
     const twoLevels = new Set(modelGroups.map(g => g.level).filter(l => l !== 'all')).size > 1;
     for (const group of modelGroups) {
       const ids = group.topics.map(t => t.id).filter(id => tagged.has(id));
       if (!ids.length) continue;
       const level = group.level === 'all' ? '' : `${group.level[0].toUpperCase()}${group.level.slice(1)} Level`;
-      const name = !twoLevels || !level || group.label.startsWith(level) ? group.label : `${level} · ${group.label}`;
+      const label = modelHeadingGroupLabel(group, examLevels);
+      const name = !twoLevels || !level || label.startsWith(level) ? label : `${level} · ${label}`;
       out.push({ id: group.id, name, subtopicIds: ids });
       for (const id of ids) claimed.add(id);
     }
