@@ -128,7 +128,9 @@ const ChangeSubjectsModal: React.FC<ChangeSubjectsModalProps> = ({ isOpen, onClo
     {step === 1
       ? <Button kind="main" size="lg" block arrow="forward" missing={selectedSubjects.size === 0 ? { sentence: 'Choose at least one subject.', goTo: stepBody } : undefined} onClick={() => setStep(2)}>Continue</Button>
       : <Button kind="main" size="lg" block missing={missingLevel ? { sentence: 'Choose a level for each subject.', goTo: stepBody } : undefined} onClick={handleSave}>Save changes</Button>}
-    <TextButton tone="quiet" className="sp-back" onClick={step === 2 ? () => setStep(1) : onClose}>{step === 2 ? 'Back' : 'Cancel'}</TextButton>
+    {/* One way out (Alex, 24 Nov 2026: Back, Close, Cancel and Exit "shouldn't be duplicated"): Close at the top
+        left leaves; step 2 keeps Back to step 1. Cancel under Continue was a second Close, so it is gone. */}
+    {step === 2 ? <TextButton tone="quiet" className="sp-back" onClick={() => setStep(1)}>Back</TextButton> : null}
   </>}>
     <h3 className="t-title sp-question">{step === 1 ? 'Change your subjects' : 'Set your grades'}</h3>
     <p className="t-sub sp-sub">{step === 1 ? <>{isJunior ? 'Tap to select your subjects.' : 'Tap to select your Leaving Cert subjects.'} {selectedSubjects.size} selected</> : 'Set where you are now and where you want to be.'}</p>
