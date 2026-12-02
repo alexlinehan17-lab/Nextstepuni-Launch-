@@ -647,14 +647,31 @@ try {
       await outward.click();
       const practice = frame.locator(`a.ta-parts-practise[href*="${card.id}"]`);
       await practice.waitFor();
-      const parts = frame.getByTestId('atlas-parts-on-topic').filter({ has: practice });
+      assert.equal(await practice.count(), 1, `${name}: exactly one Practice action contains the current card`);
+      const parts = card.reviewAtlasOwnQuestion
+        ? practice.locator('xpath=ancestor::div[contains(concat(" ",normalize-space(@class)," ")," ta-card ")][1]')
+        : frame.getByTestId('atlas-parts-on-topic').filter({ has: practice });
       assert.equal(await parts.count(), 1, `${name}: exactly one own parent question under the explicit heading`);
+      if (card.reviewAtlasOwnQuestion) {
+        assert.equal(await parts.getByTestId('atlas-parts-on-topic').count(), 0, 'same-heading optional asks retain the printed question, without a summed parts replacement');
+        assert.equal(await parts.getByRole('button', { name: 'Show the whole printed question', exact: true }).count(), 0);
+        assert.ok(normal(await parts.innerText()).includes(`Question ${card.reviewAtlasQuestion}`));
+        await parts.locator('canvas').first().waitFor();
+        await parts.getByRole('button', { name: 'Full paper', exact: true }).waitFor();
+        await frame.waitForFunction(id => {
+          const link = [...document.querySelectorAll('a.ta-parts-practise')].find(a => a.href.includes(id));
+          const canvases = [...(link?.closest('.ta-card')?.querySelectorAll('canvas') ?? [])];
+          return canvases.length > 0 && canvases.every(canvas => canvas.width > 0 && canvas.height > 0);
+        }, card.id);
+      }
       const expected = cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading
         && (candidate.reviewAtlasQuestion ?? '10') === (card.reviewAtlasQuestion ?? '10'));
       const returnHref = await practice.getAttribute('href');
       const ids = new URL(returnHref, origin).searchParams.get('cards').split(',');
       assert.deepEqual([...ids].sort(), expected.map(candidate => candidate.id).sort(), `${name}: practice includes all and only this heading's parts`);
+      if (!card.reviewAtlasOwnQuestion) {
       for (const candidate of expected) assert.ok(normal(await parts.innerText()).includes(normal(candidate.questionText)), `${name}: complete filed ask ${candidate.id}`);
+      }
       await practice.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-atlas-parts-practice.png`), animations: 'disabled' });
       await parts.screenshot({ path: resolve(output, `${name}-atlas-full-parts.png`), animations: 'disabled' });
@@ -668,7 +685,7 @@ try {
       const returnedLink = practiceDialog.getByTestId('mb-atlas-link');
       assert.equal(new URL(await returnedLink.getAttribute('href'), origin).searchParams.get('topic'), card.reviewAtlasHeading);
       await page.screenshot({ path: resolve(output, `${name}-atlas-returned-practice.png`), animations: 'disabled' });
-      atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id };
+      atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, presentation: card.reviewAtlasOwnQuestion ? 'printed-own-question' : 'filed-parts', practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id };
     }
     const themeEnd = await readTheme();
     results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, expectedRenders, renderedRegions, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks, atlasNavigation });
