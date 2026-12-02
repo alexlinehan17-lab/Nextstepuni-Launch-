@@ -1,0 +1,48 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 37,
+  "readerUniqueKeys": 37,
+  "independentAsks": 33,
+  "difference": -4,
+  "changes": [
+    {
+      "address": "Q1(a)",
+      "delta": -2,
+      "reason": "One three-row true/false task under CARD-STANDARD 10c.",
+      "paperPage": 3,
+      "schemePage": 6
+    },
+    {
+      "address": "Q3(a)",
+      "delta": 1,
+      "reason": "Speaker and Addressee are separately labelled responses with one mark each.",
+      "paperPage": 5,
+      "schemePage": 6
+    },
+    {
+      "address": "Q7",
+      "delta": -1,
+      "reason": "One printed Alexander/Caesar choice, retaining both alternatives.",
+      "paperPage": 9,
+      "schemePage": 8
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "reason": "One printed philosophy choice retaining all three prompts.",
+      "paperPage": 18,
+      "schemePage": 11
+    }
+  ],
+  "markFaults": [
+    "The paper reader assigns the shared 40-mark Q11(a) parent to both subparts; the scheme gives 25 and 15. This diagnostic does not assert the scheme reader or live cards make the same error."
+  ],
+  "pageFaults": [
+    "Q8(b) is tagged 10 but printed on 11.",
+    "Q11(a)(ii) is tagged 16 but printed on 17.",
+    "Q11(b) options are tagged 16 but printed on 18."
+  ],
+  "sourceCommentCorrection": "figure_pages() comment says 2025 Higher Q5 images span two pages; both images C/D are actually on Paper X PDF page 3. No code change made.",
+  "sharedReaderChanged": false
+}

@@ -1,0 +1,151 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 78,
+  "readerUniqueKeys": 78,
+  "independentAsks": 93,
+  "difference": 15,
+  "changes": [
+    {
+      "address": "T8 Q(ii)(b)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Five fixed theatre labels, with three marks for each in the scheme."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Vase type and use are separately requested and answered with 5+5."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 28,
+      "reason": "Two specified statue types with 5+5 in the scheme."
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 28,
+      "reason": "Two specified statue periods are requested and answered, but only ten overall is printed. First-reader two-request interpretation; no individual allocation is invented. Independent review required."
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 28,
+      "reason": "Scheme explicitly requests two points on each statue, 8+7 and 8+7. First-reader two-response interpretation within the comparison; shared thirty retained pending independent boundary review."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 29,
+      "reason": "Scheme explicitly assigns fifteen to the summary of each named simile."
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "delta": 1,
+      "paperPage": 7,
+      "schemePage": 29,
+      "reason": "Scheme requires explanation of both named similes with 10+10. First-reader one-award-per-simile interpretation requires independent review."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 32,
+      "reason": "Five fixed Trier plan labels, each with three marks in the scheme."
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 33,
+      "reason": "Event and monument are separately requested and answered with 5+5."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 78,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Corbulo is regarded by most historians as the greatest general of his time. Give an account of Corbulo’s achievements. ________________________________________ Turn Over GROUP II: Topics 5 to 7"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "What is your opinion of Socrates’ views on music? ________________________________________ Topic 10 Turn Over"
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T8 Q(iii)(b)",
+      "paperPage": 6,
+      "schemePage": 27,
+      "paperMarks": 5,
+      "schemeMarks": 5,
+      "schemePointMarks": [
+        10
+      ],
+      "schemePointMarksSum": 10,
+      "note": "Scheme point line prints ten; both printed totals give five. Preserve all values."
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "address": "T10 Q(ii)(d)",
+      "paperPage": 8,
+      "schemePage": 33,
+      "paperXPage": 6,
+      "note": "Scheme mentions Titus chariot; the supplied H is the spoils/menorah procession. Apparent panel mix-up requires independent review."
+    },
+    {
+      "address": "T1 Q(iv)",
+      "paperPage": 2,
+      "schemePage": 8,
+      "note": "Agreement/disagreement labels appear reversed against the quoted objection. Preserve wording; independent interpretation review required."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "paperPage": 4,
+      "schemePage": 20,
+      "note": "Scheme says fled Tyre, then warned to leave Carthage, then arrived in Carthage. Internal place-name inconsistency retained."
+    },
+    {
+      "address": "T6 Q(iv)",
+      "paperPage": 4,
+      "schemePage": 23,
+      "note": "Scheme opening says Aeneid or Odyssey; paper specifies Aeneid. Do not broaden the printed question."
+    },
+    {
+      "address": "T5 Q(iv)(b)",
+      "paperPage": 4,
+      "note": "Paper prints Do you thing. Question wording retained."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "T8 Q(iv)(b) two periods with only shared ten",
+    "T8 Q(iv)(c) two response groups within a comparison",
+    "T9 Q(i)(b) simile-to-ten-mark mapping",
+    "T10 Q(ii)(c) retained as one use-of-relief commentary",
+    "All split/retained boundaries and recorded source issues"
+  ]
+}

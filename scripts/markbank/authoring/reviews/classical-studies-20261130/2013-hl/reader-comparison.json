@@ -1,0 +1,240 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 86,
+  "readerUniqueKeys": 86,
+  "independentAsks": 102,
+  "difference": 16,
+  "changes": [
+    {
+      "address": "T1 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 6,
+      "reason": "Separate supported character assessments with explicitly named twenty-mark totals."
+    },
+    {
+      "address": "T2 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 9,
+      "reason": "Two parts of speech expressly required at 10+15; no named assignment of the unequal values. Retain shared twenty-five pending independent boundary/mapping review."
+    },
+    {
+      "address": "T3 Q(ii)",
+      "delta": 2,
+      "paperPage": 3,
+      "schemePage": 11,
+      "reason": "Three named treatments with scheme answer labels a/b/c and 17/17/16; do not assign sixteen by order."
+    },
+    {
+      "address": "T3 Q(iv)(a)",
+      "delta": 2,
+      "paperPage": 3,
+      "schemePage": 11,
+      "reason": "Criticism of each of three fixed government forms with 12/12/11; do not assign eleven by order."
+    },
+    {
+      "address": "T5 Q(i)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 14,
+      "reason": "Scheme explicitly assigns funny thirty and serious twenty, two supporting points each; preserve permission for uneven emphasis."
+    },
+    {
+      "address": "T7 Q(ii)",
+      "delta": 2,
+      "paperPage": 5,
+      "schemePage": 18,
+      "reason": "Three fixed compulsory pieces, two examples on each, 17/17/16 without named assignment. Shared fifty and unequal emphasis retained."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 20,
+      "reason": "Building identity and Athens location explicitly five each."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 20,
+      "reason": "Two requested treatments and two ten-mark points; independently review boundary interpretation."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 21,
+      "reason": "Two fixed simile accounts at fifteen each. Source role/scope flags retained."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 24,
+      "reason": "Five fixed plan features three each; repeated a/d spatial markers do not add asks."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 86,
+  "printedPartPagesMatched": 86,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "Do you agree that both Plutarch and Arrian were too lenient in their treatment of Alexander’s faults? Support your answer by reference to both texts on your course. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What is your opinion of Nero’s behaviour throughout this episode? Turn over Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "From your study of the Odyssey do you agree that Odysseus was a great leader of men? Support your answer with reference to the text. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "d",
+        null
+      ],
+      "text": "What features of this statue are typical of this period of Greek sculpture? Page 5 of 8 Turn over"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "How has the painter conveyed the action and drama of the scene? Page 6 of 8 Blank Page Page 7 of 8 Blank Page Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "T1 Q(i)(c)",
+      "note": "This victory needs the preceding Sphacteria question; stem is empty."
+    },
+    {
+      "address": "T2 Q(i)(c), T2 Q(iii)(c)",
+      "note": "This episode needs preceding Thebes or Opis context; stems are empty."
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "note": "Carry preceding Civil War date and prescribed Plutarch context."
+    },
+    {
+      "address": "T5 Q(iv)(c)",
+      "note": "Carry preceding Tiresias encounter and Sophocles title; reader correctly uses iv despite absent paper numeral."
+    },
+    {
+      "address": "T7 Q(i)(b), T7 Q(iv)(b)",
+      "note": "Carry Underworld excerpt title and Horatius story context from preceding parts."
+    },
+    {
+      "address": "T8 Q(i)(b)/(c)/(d), T8 Q(iii)(b)/(c)/(d), T8 Q(iv)(b)/(c)/(d)",
+      "note": "Photograph A/C/D is only within first part; following empty-stem rows need original full figure and source context."
+    },
+    {
+      "address": "T9 Q(i)(b), T9 Q(iii)(b)",
+      "note": "Carry both simile names and Seventh Letter title from preceding parts."
+    }
+  ],
+  "printedChoicesRetainedAsSingleRows": [],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T5 Q(iv)",
+      "schemePage": 15,
+      "note": "Paper page four omits numeral iv; scheme labels it explicitly. Logical addressing must not merge these parts with Medea."
+    },
+    {
+      "address": "T1 Q(iv)(a)",
+      "schemePage": 7,
+      "note": "Alcibiades/Spartan alliance wording needs primary-text verification."
+    },
+    {
+      "address": "T2 Q(i)(a)",
+      "schemePage": 8,
+      "note": "News of Philip death during northern campaign needs chronology verification."
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "schemePage": 9,
+      "note": "Issus wing directions need primary-text verification."
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "schemePage": 13,
+      "note": "Accession payment of 1500 sesterces needs primary-text verification."
+    },
+    {
+      "address": "T5 Q(iii)",
+      "schemePage": 15,
+      "note": "Chorus described as women of Thebes needs primary-text verification."
+    },
+    {
+      "address": "T5 Q(iv)(c)",
+      "schemePage": 16,
+      "note": "Physical violence against Tiresias needs primary-text verification."
+    },
+    {
+      "address": "T6 Q(iii)",
+      "schemePage": 17,
+      "note": "Hanging-maids fish simile needs primary-text verification."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "schemePage": 21,
+      "note": "Captain/navigator roles and abbreviated animal account need primary-text scope review."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "schemePage": 22,
+      "note": "First Syracuse visit explained by young ruler and Dion invitation; visit chronology needs primary-text verification."
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "schemePage": 23,
+      "note": "Harpsichord terminology requires source verification."
+    },
+    {
+      "address": "T10 Q(i)",
+      "schemePage": 24,
+      "note": "Plan assignments and broad housing/history assertions need authoritative verification."
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "schemePage": 25,
+      "note": "Novelty claim for realistic portraiture needs authoritative verification."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "sourceNumberingHandled": "Reader independently gives the three Oedipus parts logical Topic 5(iv), consistent with scheme despite omitted paper numeral.",
+  "independentBoundaryReviewRequired": [
+    "All ten boundaries and four unassigned shared groups",
+    "Opis speech split, Catullus three treatments, each government form, three compulsory Horace pieces",
+    "Composition/perspective split versus retained baths comparison and other joint judgments",
+    "Missing paper numeral iv and scheme-confirmed logical numbering",
+    "All seven caps, partial credits, historical flags, source wording, figures and cross-part context"
+  ]
+}

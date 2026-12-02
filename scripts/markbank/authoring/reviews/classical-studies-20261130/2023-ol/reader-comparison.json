@@ -1,0 +1,109 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 52,
+  "readerUniqueKeys": 52,
+  "independentAsks": 54,
+  "difference": 2,
+  "changes": [
+    {
+      "address": "Q1(d)",
+      "delta": 1,
+      "paperPage": 3,
+      "schemePage": 6,
+      "reason": "Two explicit requests, opinion then explanation/support/reasons, with separately printed marks. Full paired context retained."
+    },
+    {
+      "address": "Q3(e)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 7,
+      "reason": "Two explicit requests, opinion then explanation/support/reasons, with separately printed marks. Full paired context retained."
+    },
+    {
+      "address": "Q7(c)",
+      "delta": 1,
+      "paperPage": 10,
+      "schemePage": 9,
+      "reason": "Two explicit requests, opinion then explanation/support/reasons, with separately printed marks. Full paired context retained."
+    },
+    {
+      "address": "Q9(c)",
+      "delta": 1,
+      "paperPage": 13,
+      "schemePage": 10,
+      "reason": "Two explicit requests, opinion then explanation/support/reasons, with separately printed marks. Full paired context retained."
+    },
+    {
+      "address": "Q10(b)",
+      "delta": 1,
+      "paperPage": 14,
+      "schemePage": 10,
+      "reason": "Two explicit requests, opinion then explanation/support/reasons, with separately printed marks. Full paired context retained."
+    },
+    {
+      "address": "Q6(b)",
+      "delta": -2,
+      "paperPage": 9,
+      "schemePage": 8,
+      "reason": "One printed true/false task under CARD-STANDARD 10c, not three row cards."
+    },
+    {
+      "address": "Q9(a)",
+      "delta": 2,
+      "paperPage": 12,
+      "schemePage": 9,
+      "reason": "Three labelled fields: emotion and phrase from each fixed text, marked 4+3+3."
+    },
+    {
+      "address": "Q11(a)",
+      "delta": -1,
+      "paperPage": 16,
+      "schemePage": 11,
+      "reason": "One printed choice between building diagrams, with continuation on p17 and common 4x5 marking."
+    },
+    {
+      "address": "Q11(b)",
+      "delta": -2,
+      "paperPage": 18,
+      "schemePage": 11,
+      "reason": "One printed choice among three prompts sharing the same 30-mark structure."
+    }
+  ],
+  "pageFaults": [
+    "Q4(b)/(c)/(d) tagged p6 but printed p7.",
+    "Q9(c) tagged p12 but printed p13.",
+    "Q10(c) tagged p14 but printed p15.",
+    "Q11(a)(ii) tagged p16 but printed p17.",
+    "Q11(b) tagged p16 but printed p18."
+  ],
+  "textFaults": [
+    "Q11 stem includes the instruction fragment on the following pages.",
+    "Q11(b)(iii) includes optional answer-space material.",
+    "Q16(b) absorbs answer-space furniture, acknowledgements, copyright and back-cover text."
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "Q10 Text B",
+      "paperPages": [
+        14,
+        27
+      ],
+      "reason": "Extract label says Ode 1.36; acknowledgement says Ode 1.37."
+    },
+    {
+      "address": "Q11(b) scheme descriptors",
+      "schemePages": [
+        11,
+        13
+      ],
+      "reason": "30 marks explicitly for Q11(b), but general descriptor heading includes 11b in a 50-mark grid; preserve both."
+    },
+    {
+      "address": "Q11 scheme labels",
+      "schemePage": 11,
+      "reason": "Repeated 11bii and diagram option labels (a)/(b) differ from printed paper addresses."
+    }
+  ],
+  "sharedReaderChanged": false
+}

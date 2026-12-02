@@ -32548,7 +32548,7 @@
      ],
      "guidance": [
       "A. (2) Give your name, age and country of origin.",
-      "Ich bin ... Jahre alt. Ich komme aus Irland.",
+      "Ich heiβe .... Ich bin ... Jahre alt. Ich komme aus Irland.",
       "N.B. Look for THREE pieces of information for the full A2.",
       "ONE or TWO details get A1 only."
      ]
@@ -32683,11 +32683,18 @@
    "label": "ÄUSSERUNG ZUM THEMA",
    "title": "Äußerung zum Thema (b) — answer in German",
    "pages": [
-    10,
     11
    ],
    "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "The task exactly as the examination printed it."
+   "presentationNote": "The task exactly as the examination printed it.",
+   "regions": [
+    [
+     0.05,
+     0.05,
+     0.97,
+     0.57
+    ]
+   ]
   },
   "figureKey": "german-2014-OL-scheme-p18-AT-b"
  },

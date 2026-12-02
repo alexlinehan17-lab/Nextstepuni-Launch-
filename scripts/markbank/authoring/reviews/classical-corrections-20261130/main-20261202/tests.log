@@ -1,0 +1,8 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201
+
+
+ Test Files  7 passed (7)
+      Tests  340 passed (340)
+   Start at  01:56:23
+   Duration  51.72s (transform 20.11s, setup 179ms, import 12.48s, tests 36.93s, environment 1.75s)

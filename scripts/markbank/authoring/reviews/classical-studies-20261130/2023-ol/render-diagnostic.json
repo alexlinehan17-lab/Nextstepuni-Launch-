@@ -1,0 +1,20 @@
+{
+  "page": 17,
+  "sourcePdfSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+  "popplerAvailable": false,
+  "renderers": [
+    "PyMuPDF",
+    "PDFium"
+  ],
+  "result": "Both renders show the same purple lower region on Image Z; four labels and question text remain readable. Original PDF unchanged. Flag appearance for source-figure review; no corrected image invented.",
+  "renders": [
+    {
+      "path": "boundary-pages/paper-17.png",
+      "sha256": "1ab92a3792183bf590ecc3a205baf768d85c57283d4586defe3cf79ca6039cda"
+    },
+    {
+      "path": "boundary-pages/paper-17-pdfium.png",
+      "sha256": "6356f59e6e7d365288c1d036d928fccdbefe38889702ff80acb67e1e788213be"
+    }
+  ]
+}
