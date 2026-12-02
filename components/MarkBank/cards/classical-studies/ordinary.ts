@@ -6302,4 +6302,733 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q1c", topicId: "classical-studies-0-3", conceptId: "another-god-goddess-homer-odyssey",
+    section: "A", questionRef: "2026 OL Q1(c)",
+    stem: "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+    questionText: "Name another god/goddess in Homer’s Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "name of god/goddess (Greek or Roman).", marks: 4, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A",
+          "pages": [
+                1
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.4,
+                      0.91,
+                      0.82
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q1d", topicId: "classical-studies-3-0", conceptId: "write-myth-involves-ancient-greek-roman",
+    section: "A", questionRef: "2026 OL Q1(d)",
+    questionText: "Write about any myth that involves an ancient Greek or Roman god/goddess.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on level of detail and accuracy", marks: 14, contextNote: "14 marks: partial/full\n11 marks: basic\n6 marks: very basic; names a valid myth\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,11,14] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.4629688761296578,
+                      0.93,
+                      0.48434654833868396
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q2a", topicId: "classical-studies-0-4", conceptId: "aeneas-carrying-his-father-image",
+    section: "A", questionRef: "2026 OL Q2(a)",
+    questionText: "Why is Aeneas carrying his father in Image B?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on level of knowledge about scene in Aeneid / character of Aeneas", marks: 10, contextNote: "10 marks: partial/full\n5 marks: basic/very basic\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.105,
+                      0.8,
+                      0.505
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q2b", topicId: "classical-studies-0-4", conceptId: "connection-between-aeneas-augustus",
+    section: "A", questionRef: "2026 OL Q2(b)",
+    questionText: "Briefly explain the connection between Aeneas and Augustus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on level of detail and understanding", marks: 12, contextNote: "12 marks: partial/full\n10 marks: basic\n6 marks: very basic\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,10,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                4
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.39099726371130866,
+                      0.93,
+                      0.41237493592033475
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q2c", topicId: "classical-studies-0-4", conceptId: "think-augustus-decided-issue-coin-these",
+    section: "A", questionRef: "2026 OL Q2(c)",
+    stem: "Image B and Image C show the two sides of an ancient Roman coin. Image B is a scene from Virgil’s Aeneid and Image C is the face of Emperor Augustus.",
+    questionText: "Why do you think that Augustus decided to issue a coin with these two images on it?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and evidence used to support it.", marks: 8, contextNote: "8 marks: partial/full (specific)\n4 marks: basic (general)\n2 marks: very basic\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images B and C",
+          "title": "Images B and C",
+          "pages": [
+                2
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.105,
+                      0.8,
+                      0.905
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q3a", topicId: "classical-studies-3-0", conceptId: "complete-grid-information-goddess-temple-image",
+    section: "A", questionRef: "2026 OL Q3(a)",
+    questionText: "Complete the grid below with information about the goddess of the temple in Image D.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "grid", kind: "criterion", verbatim: "2 marks each for name, domain and symbol (any valid answer)", marks: 6, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,4,6], parts: [{"id":"name","verbatim":"Name of Roman Goddess","marks":2,"permittedMarks":[0,2]},{"id":"domain","verbatim":"Domain (goddess of...)","marks":2,"permittedMarks":[0,2]},{"id":"symbol","verbatim":"Symbol","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image D",
+          "title": "Image D",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.12,
+                      0.11,
+                      0.71,
+                      0.515
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    questionFigure: {
+          "candId": "classical-studies-2026-ol-q3a-goddess-grid",
+          "src": "/exam-figures/classical-studies/classical-studies-2026-ol-q3a-goddess-grid.png",
+          "srcHash": "7d826d3873361d8e6a401b1f584a6a45",
+          "alt": "Question 3(a). Complete the grid below with information about the goddess of the temple in Image D. Three columns: Name of Roman Goddess; Domain (goddess of...); Symbol. One blank answer row.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "includesPrompt": true
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q3c", topicId: "classical-studies-3-1", conceptId: "write-note-lives-priestesses-shown-image",
+    section: "A", questionRef: "2026 OL Q3(c)",
+    questionText: "Write a note about the lives of the priestesses shown in Image E. You may include points on the following:\n• duties; family background; importance in society.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on level of detailed knowledge of Vestal Virgins", marks: 15, contextNote: "15 marks: full (specific)\n12 marks: partial (more generalised)\n7 marks: basic (very general)\n3 marks: very basic; identified as Vestal Virgins\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,3,7,12,15] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image E",
+          "title": "Image E",
+          "pages": [
+                3
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.545,
+                      0.915,
+                      0.913
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q4a", topicId: "classical-studies-3-2", conceptId: "image-image-show-grief-mourners-details",
+    section: "A", questionRef: "2026 OL Q4(a)",
+    stem: "Image F and Image G show the prothesis (laying out) during an ancient Greek funeral.",
+    questionText: "How do Image F and Image G show the grief of the mourners? Refer to details in both images.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on level of detail and focus on ‘grief’ in the image", marks: 10, contextNote: "10 marks: partial/full (refers to both images)\n5 marks: basic/very basic\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images F and G",
+          "title": "Images F and G",
+          "pages": [
+                4
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.12,
+                      0.94,
+                      0.885
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q4c", topicId: "classical-studies-3-2", conceptId: "element-greek-roman-funeral-practices-find",
+    section: "A", questionRef: "2026 OL Q4(c)",
+    questionText: "Which element of Greek or Roman funeral practices do you find most interesting? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 8, contextNote: "8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.5439901827633239,
+                      0.93,
+                      0.5827550457662188
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q5c", topicId: "classical-studies-3-3", conceptId: "agree-socrates-crito-reason",
+    section: "A", questionRef: "2026 OL Q5(c)",
+    stem: "Context from parts (a) and (b):\narguments that Crito makes when trying to convince Socrates to escape from prison.\nreasons why Socrates will not let his friends take him out of prison.",
+    questionText: "Do you agree with Socrates or Crito? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 10, contextNote: "10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: opinion stated\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                7
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.6337764495342191,
+                      0.93,
+                      0.6551541217432453
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q6b", topicId: "classical-studies-1-2", conceptId: "based-study-euripides-medea-sophocles-philoctetes",
+    section: "A", questionRef: "2026 OL Q6(b)",
+    questionText: "Based on your study of Euripides’ Medea or Sophocles’ Philoctetes, give an account of your favourite scene from the play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on level of detail and accuracy in account.", marks: 12, contextNote: "12 marks: partial/full (specific)\n10 marks: basic (more generalised)\n6 marks: very basic (very general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,10,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                8
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.2533964397222016,
+                      0.93,
+                      0.2921613027250965
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q6c", topicId: "classical-studies-1-2", conceptId: "scene-chose-part-favourite-scene",
+    section: "A", questionRef: "2026 OL Q6(c)",
+    stem: "Context from part (b):\nyour favourite scene from Euripides’ Medea or Sophocles’ Philoctetes.",
+    questionText: "Explain why the scene you chose for part (b) is your favourite scene.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 8, contextNote: "8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                8
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.6101897685941211,
+                      0.93,
+                      0.6315674408031473
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q7c", topicId: "classical-studies-1-3", conceptId: "based-study-colosseum-these-buildings-think",
+    section: "A", questionRef: "2026 OL Q7(c)",
+    stem: "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+    questionText: "Based on your study of the Colosseum, which of these two buildings do you think is more impressive? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 10, contextNote: "10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n•  Indicative Material: engineering, architecture, seating capacity, events, significance of building to its society.\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images J and K",
+          "title": "Images J and K",
+          "pages": [
+                6
+          ],
+          "regions": [
+                [
+                      0.115,
+                      0.115,
+                      0.87,
+                      0.905
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q7d", topicId: "classical-studies-1-3", conceptId: "think-live-entertainment-important-today-ancient",
+    section: "A", questionRef: "2026 OL Q7(d)",
+    questionText: "Do you think that live entertainment is as important today as it was in ancient Rome? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 8, contextNote: "8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n1 mark: yes/no\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,4,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                9
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.6490972885892963,
+                      0.93,
+                      0.6878621515921912
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q8a", topicId: "classical-studies-1-3", conceptId: "learn-gladiators-image-image-support-details",
+    section: "A", questionRef: "2026 OL Q8(a)",
+    stem: "Image L and Image M are visual sources of gladiators in ancient Rome. Image L shows a piece of graffiti and Image M is a mosaic.",
+    questionText: "What can we learn about gladiators from Image L and Image M? Support your answer with details from both images.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on level of detail in analysis of both images", marks: 10, contextNote: "10 marks: partial/full (refers to both images)\n5 marks: basic/very basic (some reference to either image)\n2 marks: writes generally about gladiators, no reference to image\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images L and M",
+          "title": "Images L and M",
+          "pages": [
+                7
+          ],
+          "regions": [
+                [
+                      0.11,
+                      0.11,
+                      0.85,
+                      0.89
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q8b", topicId: "classical-studies-1-3", conceptId: "think-graffiti-mosaics-gladiators-popular-ancient",
+    section: "A", questionRef: "2026 OL Q8(b)",
+    questionText: "Why do you think that graffiti and mosaics of gladiators were so popular in ancient Rome? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 8, contextNote: "8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,4,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.492683791208154,
+                      0.93,
+                      0.5314486542110488
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q8c", topicId: "classical-studies-1-3", conceptId: "list-four-facts-chariot-racing-circus",
+    section: "A", questionRef: "2026 OL Q8(c)",
+    questionText: "List four facts about chariot racing in the Circus Maximus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "facts", kind: "criterion", verbatim: "3 marks for each valid fact.", marks: 12, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,3,6,9,12], parts: [{"id":"fact-1","verbatim":"Fact 1","marks":3,"permittedMarks":[0,3]},{"id":"fact-2","verbatim":"Fact 2","marks":3,"permittedMarks":[0,3]},{"id":"fact-3","verbatim":"Fact 3","marks":3,"permittedMarks":[0,3]},{"id":"fact-4","verbatim":"Fact 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                10
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.6973394180986491,
+                      0.93,
+                      0.7187170903076752
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q9a", topicId: "classical-studies-2-2", conceptId: "based-image-image-impression-get-alexander",
+    section: "A", questionRef: "2026 OL Q9(a)",
+    stem: "Image N shows Alexander with Darius’ body. Image O shows Caesar meeting with Vercingetorix.",
+    questionText: "Based on Image N and Image O, what impression do you get of Alexander’s and Caesar’s characters? Refer to details in both images to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on expression of opinion and the evidence used to support it, including reference to detail in both images", marks: 16, contextNote: "16 marks: full (specific details both images)\n12 marks: partial (general details both images)\n10 marks: basic (reference to at least one image)\n6 marks: very basic (some reference to one image)\n2 marks: writes generally about Alexander or Caesar, no reference to image\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,6,10,12,16] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images N and O",
+          "title": "Images N and O",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                [
+                      0.16,
+                      0.13,
+                      0.78,
+                      0.7
+                ],
+                [
+                      0.09,
+                      0.15,
+                      0.89,
+                      0.62
+                ]
+          ],
+          "sourceFileid": "LC008GLP004BV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q9b", topicId: "classical-studies-2-3", conceptId: "does-alexander-treat-darius-persians-after",
+    section: "A", questionRef: "2026 OL Q9(b)",
+    questionText: "Answer (i) or (ii).\n(i) How does Alexander treat Darius and the Persians after he conquers them?\n\nOR\n\n(ii) How does Caesar treat Vercingetorix and the Gauls after he conquers them?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "banded, based on level of understanding, supported by examples", marks: 14, contextNote: "14 marks: partial/full (specific, addresses full question)\n11 marks: basic (more generalised)\n6 marks: very basic (mostly general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,11,14] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                11
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.49,
+                      0.92,
+                      0.58
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q10a", topicId: "classical-studies-2-2", conceptId: "impression-get-alexander-caesar-character-chosen",
+    section: "A", questionRef: "2026 OL Q10(a)",
+    stem: "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Plutarch, Alexander the Great ☐\n\nIn the matter of delicacies, too, Alexander himself, at all events, was master of his appetite, so that often, when the rarest fruits or fish were brought to him from the sea-coast, he would distribute them to each of his companions until he was the only one for whom nothing remained.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nCaesar would distribute rewards and honours, and his own share in all this wealth was no greater than what he bestowed on his soldiers who deserved it. And secondly, he showed that there was no danger which he was not willing to face, no form of hard work from which he excused himself.",
+    questionText: "What impression do you get of Alexander’s or Caesar’s character from your chosen extract? Support your answer with reference to the extract.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 10, contextNote: "10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "OFFICIAL EXTRACT",
+          "pages": [
+                12
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.09,
+                      0.91,
+                      0.35
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q10b", topicId: "classical-studies-2-4", conceptId: "find-ancient-sources-alexander-caesar-reliable",
+    section: "A", questionRef: "2026 OL Q10(b)",
+    questionText: "Do you find ancient sources on Alexander and/or Caesar reliable? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 10, contextNote: "10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: yes/no\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,1,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                12
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.6270780223565543,
+                      0.93,
+                      0.6659141413672803
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2026-ol-q10c", topicId: "classical-studies-2-1", conceptId: "opinion-achievements-alexander-caesar-support-least",
+    section: "A", questionRef: "2026 OL Q10(c)",
+    questionText: "What is your opinion of the achievements of Alexander or Caesar? Support your answer with at least one example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "based on expression of opinion and the evidence used to support it.", marks: 10, contextNote: "10 marks: partial/full (specific example)\n5 marks: basic (example)\n2 marks: very basic (no example)\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,2,5,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "PRINTED QUESTION",
+          "pages": [
+                13
+          ],
+          "regions": [
+                [
+                      0.09,
+                      0.06662675943623812,
+                      0.93,
+                      0.10539162243913301
+                ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+  } as SecCard,
 ];

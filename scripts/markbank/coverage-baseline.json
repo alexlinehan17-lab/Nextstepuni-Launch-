@@ -153,19 +153,19 @@
     "refsHash": "d5b9f16a1e1b4af7"
   },
   "classical-studies": {
-    "cards": 523,
-    "contentHash": "7a5a82af3e373b71",
-    "coveragePct": 25.0,
-    "covered": 534,
+    "cards": 545,
+    "contentHash": "965ab54dd95bcdba",
+    "coveragePct": 25.9,
+    "covered": 557,
     "excluded": 115,
     "leaves": 2599,
-    "open": 1950,
+    "open": 1927,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "ef7a7a0650f38bef"
     },
-    "refsHash": "ceadb72c8eefc32f"
+    "refsHash": "8c56ce3e2ae3e4bb"
   },
   "computer-science": {
     "cards": 582,

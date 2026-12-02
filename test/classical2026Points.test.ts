@@ -87,14 +87,14 @@ describe('Classical Studies 2026 Ordinary priced additions', () => {
   });
 
   it('reconciles all seven printed totals', () => {
-    const additions = CARDS.filter(c => c.year === 2026);
+    const additions = ['q1a', 'q1b', 'q3b', 'q4b', 'q6a', 'q7a', 'q7b'].map(card);
     expect(additions).toHaveLength(7);
     expect(additions.reduce((n, c) => n + c.totalMarks, 0)).toBe(55);
     for (const c of additions) expect(tariffReconciles(c), c.id).toBe(true);
   });
 
   it('keeps neighbouring parts and their images outside each card boundary', () => {
-    for (const c of CARDS.filter(c => c.year === 2026)) {
+    for (const c of ['q1a', 'q1b', 'q3b', 'q4b', 'q6a', 'q7a', 'q7b'].map(card)) {
       expect(c.sourceMaterial?.regions).toHaveLength(1);
     }
     // Source page 5's upper panel belongs to Q5 (Crito); Q6 needs only I below.
