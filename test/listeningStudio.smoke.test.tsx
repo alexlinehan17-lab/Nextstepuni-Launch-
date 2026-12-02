@@ -182,7 +182,8 @@ describe('Irish', () => {
     if (document.querySelector('audio')?.getAttribute('src')) {
       await waitFor(() => expect(screen.getByLabelText(`0 of ${cuid.marks} marks`)).toBeInTheDocument());
     } else {
-      expect(screen.getByRole('button', { name: 'Recording needed before saving' })).toBeDisabled();
+      // The design system's button is never silently dead: it is marked unavailable and pressing it saves nothing.
+      expect(screen.getByRole('button', { name: 'Recording needed before saving' })).toHaveAttribute('aria-disabled', 'true');
       expect(screen.getByText('Marking guidance · no attempt saved.')).toBeInTheDocument();
     }
   });

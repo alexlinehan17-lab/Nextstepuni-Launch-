@@ -114,7 +114,8 @@ describe('required recording availability', () => {
     fireEvent.click(screen.getByText('Sean-nós'));
     fireEvent.error(document.querySelector('audio')!);
     const blocked = screen.getByRole('button', { name: 'Recording needed before saving' });
-    expect(blocked).toBeDisabled();
+    // The design system's button is never silently dead: it is marked unavailable and pressing it saves nothing.
+    expect(blocked).toHaveAttribute('aria-disabled', 'true');
     fireEvent.click(blocked);
     expect(onGrade).not.toHaveBeenCalled();
     fireEvent.canPlay(document.querySelector('audio')!);
