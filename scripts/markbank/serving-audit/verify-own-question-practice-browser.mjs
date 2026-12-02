@@ -1,0 +1,129 @@
+/* global document, window, localStorage, getComputedStyle */
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+// Repository browser regression using the existing localhost-only sample
+// account. Production authentication and student records are never changed.
+const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
+const destination = resolve(process.env.SERVING_BROWSER_OUTPUT);
+const { cases } = JSON.parse(await readFile('test/fixtures/atlasOwnQuestionPractice.json', 'utf8'));
+const origin = 'http://127.0.0.1:5273';
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5273', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
+let serverOutput = '';
+for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverOutput = (serverOutput + data).slice(-12000); });
+const browser = await chromium.launch({ headless: true });
+const results = [], errors = [], writes = [];
+const normal = text => text.replace(/\s+/gu, ' ').trim();
+let page;
+try {
+  let ready = false;
+  for (let attempt = 0; attempt < 100; attempt++) {
+    try { ready = (await fetch(origin)).ok; } catch { /* Wait for Vite. */ }
+    if (ready) break;
+    await new Promise(done => setTimeout(done, 500));
+  }
+  assert.ok(ready, serverOutput);
+  page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' });
+  page.setDefaultTimeout(60000);
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('request', request => {
+    if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
+  });
+  let appHref = '/', dark = false, phone = false;
+  await page.route(`${origin}/__serving-own-question`, route => route.fulfill({ contentType: 'text/html', body:
+    `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Atlas own-question Practice review" data-demo-account="true" data-app-preview="${phone ? 'mobile' : 'desktop'}"></iframe><script>const settings=JSON.stringify({darkMode:${dark}});localStorage.setItem('nextstep-settings',settings);localStorage.setItem('nextstep-settings:demo-student',settings);document.querySelector('iframe').src=${JSON.stringify(appHref)};</script></body></html>` }));
+  async function open(href) {
+    appHref = href;
+    await page.goto(`${origin}/__serving-own-question`);
+    const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
+    await frame.locator('body').waitFor();
+    const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
+    if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
+    return frame;
+  }
+  async function verifyTheme(frame) {
+    // Let the real settings hook apply the localhost demo preference. A
+    // one-off class toggle on iframe load can be overwritten by that hook.
+    await frame.waitForFunction(expected => document.documentElement.classList.contains('dark') === expected, dark);
+    const actual = await frame.evaluate(() => ({
+      dark: document.documentElement.classList.contains('dark'),
+      savedDark: JSON.parse(localStorage.getItem('nextstep-settings:demo-student')).darkMode,
+      bodyColor: getComputedStyle(document.body).color,
+      bodyBackground: getComputedStyle(document.body).backgroundColor,
+    }));
+    assert.equal(actual.dark, dark, 'the app applies the requested theme');
+    assert.equal(actual.savedDark, dark, 'the demo settings match the requested theme');
+    return actual;
+  }
+  const inPlace = process.env.SERVING_APPROVED_DESIGN === 'true';
+  for (const width of [1440, 390]) for (const theme of ['light', 'dark']) {
+    dark = theme === 'dark'; phone = width === 390;
+    await page.setViewportSize({ width, height: phone ? 844 : 1000 });
+    for (const c of cases) {
+      const name = `own-${c.subjectId}-${c.year}-${width}-${theme}`;
+      const query = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: c.atlasId,
+        topic: c.topicId, year: String(c.year), level: c.level, q: c.n, fileid: c.fileid });
+      const frame = await open(`/?${query}`);
+      const practice = frame.locator(`a[href*="${c.selectedCards[0]}"]`).filter({ hasText: /Practise .* in the Mark Bank/ }).first();
+      await practice.waitFor();
+      const href = await practice.getAttribute('href');
+      const target = new URL(href, origin);
+      assert.equal(target.searchParams.get('mbsubject'), c.subjectId, name);
+      assert.equal(target.searchParams.get('mblevel'), c.level, name);
+      assert.deepEqual(target.searchParams.get('cards').split(',').sort(), c.selectedCards, name);
+      const card = inPlace ? practice.locator('xpath=ancestor::div[contains(concat(" ",normalize-space(@class)," ")," ta-card ")][1]')
+        : practice.locator('xpath=../..');
+      assert.equal(await card.getByTestId('atlas-parts-on-topic').count(), 0, 'same-topic print is not replaced by a parts list or summed alternative marks');
+      assert.equal(await card.getByRole('button', { name: 'Show the whole printed question', exact: true }).count(), 0);
+      // A real paper crop is still decoded and available alongside the action.
+      await card.locator('canvas').first().waitFor();
+      await card.getByRole('button', { name: 'Full paper', exact: true }).waitFor();
+      await practice.evaluate(async element => {
+        element.scrollIntoView({ block: 'center', behavior: 'instant' });
+        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      });
+      const hit = await practice.evaluate(element => {
+        const box = element.getBoundingClientRect();
+        return { width: box.width, height: box.height,
+          clear: [box.left + 2, box.left + box.width / 2, box.right - 2].every(x =>
+            [box.top + 2, box.top + box.height / 2, box.bottom - 2].every(y => element.contains(document.elementFromPoint(x, y)))) };
+      });
+      assert.ok(hit.clear, `${name}: Practice link unobscured`);
+      if (inPlace) {
+        assert.ok(hit.height >= 44, 'approved target meets the shared minimum');
+        assert.ok(await practice.evaluate(element => element.classList.contains('ui-btn')));
+        assert.equal(await practice.getAttribute('target'), null);
+      }
+      const atlasTheme = await verifyTheme(frame);
+      const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: no horizontal overflow`);
+      await page.screenshot({ path: resolve(destination, `${name}-atlas.png`), animations: 'disabled' });
+      let bank;
+      if (inPlace) { await practice.click(); bank = frame; }
+      else { bank = await open(href); }
+      const question = bank.getByTestId('mark-bank-question-pane');
+      await question.waitFor();
+      assert.ok(normal(await question.innerText()).includes(normal(c.firstQuestionText)), `${name}: exact first own task opens`);
+      if (inPlace) assert.equal(page.context().pages().length, 1, 'approved practice opens in place');
+      const practiceTheme = await verifyTheme(bank);
+      await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
+      results.push({ ...c, width, theme, exactPracticeLink: true, printedQuestionRetained: true,
+        practiceOpened: true, actualInPlaceClick: inPlace, geometry, hit, atlasTheme, practiceTheme });
+      console.log(`OWN ${name}: exact practice and printed question retained`);
+    }
+  }
+  assert.equal(results.length, 8);
+  assert.deepEqual(writes, [], 'no production student writes');
+  assert.deepEqual(errors, [], 'no uncaught browser errors');
+} catch (error) {
+  errors.push(error.stack);
+  if (page) await page.screenshot({ path: resolve(destination, 'own-question-failure.png'), animations: 'disabled' });
+  throw error;
+} finally {
+  await writeFile(resolve(destination, 'own-question-browser.json'), JSON.stringify({ results, errors, writes, serverOutput }, null, 2) + '\n');
+  await browser.close();
+  server.kill('SIGTERM');
+}

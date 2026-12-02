@@ -20,5 +20,19 @@ for (const before of source.decks.filter(deck => subjects.includes(deck.subjectI
 }
 assert.equal(reports.length, 12);
 assert.equal(reports.reduce((sum, row) => sum + row.cards, 0), 15702);
-await writeFile(outputPath, JSON.stringify({ at: new Date().toISOString(), status: 'PASS', reports, subjects: 5, decks: 12, cards: 15702, visualAccepted: false }, null, 2) + '\n');
+const ownCases = JSON.parse(await readFile(new URL('../../../test/fixtures/atlasOwnQuestionPractice.json', import.meta.url), 'utf8')).cases;
+const ownQuestionReports = [];
+for (const c of ownCases) {
+  const before = source.decks.find(deck => deck.subjectId === c.subjectId && deck.level === c.level);
+  const after = approved.decks.find(deck => deck.subjectId === c.subjectId && deck.level === c.level);
+  assert.ok(before && after);
+  const select = deck => c.selectedCards.map(id => {
+    const card = deck.cards.find(card => card.id === id);
+    assert.ok(card, id);
+    return card;
+  });
+  assert.deepEqual(select(after), select(before), 'Every own-question sample retains its exact release object');
+  ownQuestionReports.push({ subjectId: c.subjectId, level: c.level, cards: c.selectedCards, allFullObjectsExact: true });
+}
+await writeFile(outputPath, JSON.stringify({ at: new Date().toISOString(), status: 'PASS', reports, ownQuestionReports, subjects: 5, decks: 12, cards: 15702, visualAccepted: false }, null, 2) + '\n');
 console.log('Approved frame retains all 15,702 full card objects and routes in the five affected subjects.');
