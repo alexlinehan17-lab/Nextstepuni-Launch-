@@ -53,7 +53,7 @@ function Setup({ start = vi.fn(), initial = {} as { subject?: string; method?: M
 }
 
 describe('study set-up', () => {
-  test('below the Your session box: no today total, no plan rows, no strategies; the quiz and colour switches stay (Alex, 24 Nov 2026)', () => {
+  test('below the Your session box: no today total, no plan rows, no strategies, no colour switch; the quiz switch stays (Alex, 24 Nov 2026)', () => {
     // "everything below the your session box can go. We need to keep the quiz button."
     render(<StudySessionSetup
       subjects={[{ subjectName: 'Mathematics', level: 'higher' }]} selectedSubject="" onSubject={vi.fn()} selectedType="" onType={vi.fn()}
@@ -66,7 +66,8 @@ describe('study set-up', () => {
     expect(screen.queryByText('On your plan today')).toBeNull();
     expect(screen.queryByText('Your study strategies')).toBeNull();
     expect(screen.getByRole('switch', { name: 'Offer me questions when I finish' })).toBeInTheDocument();
-    expect(screen.getByRole('switch', { name: 'I want my timer to have more colour!' })).toBeInTheDocument();
+    // The colour switch went with the rest on 2 Dec 2026: his words cover it. A student's saved choice is untouched.
+    expect(screen.queryByRole('switch', { name: 'I want my timer to have more colour!' })).toBeNull();
   });
 
   test('Start session names every missing step, takes the student to the first one and starts nothing', () => {

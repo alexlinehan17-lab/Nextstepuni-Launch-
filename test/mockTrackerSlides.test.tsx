@@ -4,7 +4,7 @@
  *
  * Points Passport's Mock Tracker with many mocks (Alex, 29 Nov 2026: "Yes" to the picture): fixed-width
  * columns in a strip that slides sideways and opens on the newest mocks and Now; a recorded mock's date
- * reads "27 Nov". The totals and the bars' heights are worked out as before.
+ * reads as the picture showed it ("2026-11-27"). The totals and the bars' heights are worked out as before.
  */
 import React from 'react';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
@@ -48,12 +48,13 @@ describe('Mock Tracker with many mocks', () => {
     expect(columns[8].querySelector('.pp7-delta')?.textContent).toBe('+21');
   });
 
-  test('a recorded mock\'s date is written like "27 Nov"', async () => {
+  test('a recorded mock\'s date is written as in the picture he said yes to ("2026-11-26")', async () => {
     render(<PointsPassport uid={DEMO_STUDENT_UID} profile={profile} />);
     fireEvent.click(screen.getByRole('button', { name: /Points Passport sections/ }));
     fireEvent.click(await screen.findByRole('menuitemradio', { name: 'Mock Tracker' }));
     const recorded = await screen.findByRole('region', { name: 'Recorded mocks' });
-    expect(within(recorded).getByText('26 Nov')).toBeInTheDocument();
-    expect(within(recorded).queryByText('2026-11-26')).toBeNull();
+    // The short form ("26 Nov") was Claude's change at the build and waits for his yes (MOCK_DATES_SHORT).
+    expect(within(recorded).getByText('2026-11-26')).toBeInTheDocument();
+    expect(within(recorded).queryByText('26 Nov')).toBeNull();
   });
 });

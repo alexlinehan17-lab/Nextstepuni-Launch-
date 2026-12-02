@@ -209,11 +209,9 @@ describe.each([false, true])('study setup selections (mobile: %s)', mobile => {
 
   test('with nothing chosen Start session waits, and the plan\'s rows are no longer on the set-up', () => {
     setup({ todayBlocks: [plannedBlock] });
-    const colourSwitch = screen.getByRole('switch', { name: 'I want my timer to have more colour!' });
-    const subjectsHeading = screen.getByRole('heading', { name: 'What are you studying?' });
-    expect(colourSwitch.compareDocumentPosition(subjectsHeading) & Node.DOCUMENT_POSITION_PRECEDING).toBeTruthy();
-    fireEvent.click(colourSwitch);
-    expect(colourSwitch).toHaveAttribute('aria-checked', 'true');
+    expect(screen.getByRole('heading', { name: 'What are you studying?' })).toBeInTheDocument();
+    // The colour switch went with the rest below the box (2 Dec 2026).
+    expect(screen.queryByRole('switch', { name: 'I want my timer to have more colour!' })).toBeNull();
     expect(startWaits()).toBe(mobile ? 'absent' : 'waiting');
     // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button."
     // "On your plan today" went with it (2 Dec 2026), so no row here sets up a planned block.

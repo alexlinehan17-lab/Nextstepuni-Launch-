@@ -82,9 +82,11 @@ test('all seven subjects remain visible and full mocks retain their all-subject 
   }
 });
 
-test('the next part is named at the foot, and the programme belongs only to Overview', async () => {
+test('the next part is named at the foot, and a phone draws no programme or Today block (the agreed board)', async () => {
   show();
-  expect(screen.getByText('Five climbs, all your own.')).toBeInTheDocument();
+  // The board he approved for My Progress on a phone (25 and 26 Nov 2026) draws neither; a laptop keeps both.
+  expect(screen.queryByText('Five climbs, all your own.')).not.toBeInTheDocument();
+  expect(document.querySelector('.mp-today')).toBeNull();
   fireEvent.click(screen.getByRole('button', { name: /Next · 2 of 5\s*Study/ }));
   expect(sectionButton()).toHaveTextContent(/Study.*2 of 5/);
   expect(screen.queryByText('Five climbs, all your own.')).not.toBeInTheDocument();

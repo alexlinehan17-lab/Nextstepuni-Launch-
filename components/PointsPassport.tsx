@@ -52,6 +52,9 @@ const CAOPointsSimulator = React.lazy(() => import('./CAOPointsSimulator'));
 
 /** The tallest a bar can be (625 points), px: the agreed chart (before-building 3). */
 const CHART_BAR_MAX = 128;
+/** The picture he said yes to (29 Nov 2026) showed a recorded mock's date as its day key ("2026-11-27"). The short
+ *  form ("27 Nov") was Claude's change at the build; it waits for his yes (his rule of 26 Nov). true puts it back. */
+const MOCK_DATES_SHORT: boolean = false;
 /** A recorded mock's date as the app writes a date in a list: "27 Nov" (a day key "2026-11-27"). */
 function shortMockDate(date: string): string {
   const day = /^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(`${date}T00:00:00`) : null;
@@ -455,7 +458,7 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
                 <p className="t-label pp7-label">Recorded mocks</p>
                 {mockResults.map((mock) => (
                   <div key={mock.id} className="pp7-mock-row">
-                    <div><span>{mock.label}</span><span className="t-meta">{shortMockDate(mock.date)}</span></div>
+                    <div><span>{mock.label}</span><span className="t-meta">{MOCK_DATES_SHORT ? shortMockDate(mock.date) : mock.date}</span></div>
                     <span className="t-readout">{mock.totalPoints} points</span>
                     <IconButton label={`Remove ${mock.label}`} icon={<Glyph icon={Trash2} size={20} />} onClick={() => setPendingDeleteMock(mock)} />
                   </div>

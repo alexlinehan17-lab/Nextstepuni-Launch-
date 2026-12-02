@@ -285,11 +285,14 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
   // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button." Today's
   // total, "On your plan today" and "Your study strategies" are no longer shown, on a phone or a laptop (area 15,
   // 2 Dec 2026; no agreed board, phone or laptop, draws them). Their code and data stay. The quiz switch (in the box)
-  // and the colour switch (a setting a student may have on; his call) stay.
+  // stays. The colour switch ("I want my timer to have more colour!") left with the rest on 2 Dec 2026 (final pass):
+  // his words cover it, and by his rule of 26 Nov a chosen design is built as chosen and anything Claude would keep
+  // is put to him instead. A student's saved choice stays as it is; SHOW_COLOUR_SWITCH puts the switch back.
   const SHOW_BELOW_BOX_INFO = false;
+  const SHOW_COLOUR_SWITCH = false;
   const extras = (
     <div className="sset-extras">
-      {props.onColourfulTimerChange && (
+      {SHOW_COLOUR_SWITCH && props.onColourfulTimerChange && (
         <div className="sset-switch sset-switch--page">
           <div>
             <label htmlFor={`${id}-colourful`} className="t-row">I want my timer to have more colour!</label>

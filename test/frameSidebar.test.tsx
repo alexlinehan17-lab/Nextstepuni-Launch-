@@ -6,7 +6,8 @@
  * The five places, then Workspace: exactly ten rows. The place you are on is
  * shaded (aria-current), with no bar at its edge. Every destination that left
  * the list is still reachable: Year Plans, Study Passport, Your setup,
- * Insights, My Direction and Account (Settings) from the menu under the
+ * and Account (Settings) from the menu under the (Insights and My Direction
+ * are not in the menu he approved: they open from My Progress)
  * student's name, References under Help, Learning paths from its card on Home,
  * War Room and Future Finder from the Launchpad.
  */
@@ -93,15 +94,18 @@ describe('sidebar B', () => {
     const choose = (name: RegExp) => { open(); act(() => { fireEvent.click(screen.getByRole('menuitem', { name })); vi.runAllTimers(); }); };
     open();
     const menu = screen.getByRole('menu');
-    for (const name of [/Year Plans/, /Study Passport\s*27 \/ 58/, /Your setup/, /Insights/, /My Direction/, /Account/, /Keyboard shortcuts/, /Language/, /Theme/, /Help/, /Log out/]) {
+    for (const name of [/Year Plans/, /Study Passport\s*27 \/ 58/, /Your setup/, /Account/, /Keyboard shortcuts/, /Language/, /Theme/, /Help/, /Log out/]) {
       expect(within(menu).getByRole('menuitem', { name })).toBeInTheDocument();
     }
     act(() => { fireEvent.keyDown(menu, { key: 'Escape' }); });
     choose(/Year Plans/); expect(nav.navigateToYearPlans).toHaveBeenCalled();
     choose(/Study Passport/); expect(props.onOpenPassport).toHaveBeenCalled();
     choose(/Your setup/); expect(nav.navigateToYourSetup).toHaveBeenCalled();
-    choose(/Insights/); expect(nav.navigateToInsights).toHaveBeenCalled();
-    choose(/My Direction/); expect(props.onOpenDirection).toHaveBeenCalled();
+    // Not in the menu he approved ("love", 25 Nov 2026); a stand-in until 2 Dec 2026.
+    open();
+    expect(within(screen.getByRole('menu')).queryByRole('menuitem', { name: /Insights/ })).toBeNull();
+    expect(within(screen.getByRole('menu')).queryByRole('menuitem', { name: /My Direction/ })).toBeNull();
+    act(() => { fireEvent.keyDown(screen.getByRole('menu'), { key: 'Escape' }); });
     choose(/^Account$/); expect(props.onOpenSettings).toHaveBeenCalled();
     choose(/Log out/); expect(props.onLogout).toHaveBeenCalled();
   });

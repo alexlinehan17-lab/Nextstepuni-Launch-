@@ -430,7 +430,13 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     </Sheet>
   );
 
-  const programme = (
+  // My Progress on a phone, as the board he approved (25 and 26 Nov 2026: "This is all great, well done"): the
+  // Overview draws neither "Five climbs, all your own" nor "Today", so on a phone they are not shown (final pass,
+  // 2 Dec 2026; by his rule of 26 Nov a chosen design is built as chosen). A laptop keeps both. Known cost, put to
+  // him: "Today" holds the only button that claims the daily quest's points. PHONE_OVERVIEW_EXTRAS puts both back.
+  const PHONE_OVERVIEW_EXTRAS = false;
+  const showOverviewExtras = !mobileAppDesign || PHONE_OVERVIEW_EXTRAS;
+  const programme = !showOverviewExtras ? null : (
     <Section label="Programme progress" title="Five climbs, all your own." className="mp-programme">
       <p className="t-sub">{fiveWorldCompleted === 0
         ? 'Your first completed module paints the first mountain.'
@@ -449,7 +455,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     </Section>
   );
 
-  const today = (
+  const today = !showOverviewExtras ? null : (
     <Section label="Today" title={nextBlock ? nextBlock.subjectName : 'Choose your next move'} className="mp-today">
       <p className="t-meta">{nextBlock ? `${nextBlock.durationMinutes} min · ${nextBlock.sessionType.replace('-', ' ')}` : 'Keep the momentum small and specific.'}</p>
       <p className="t-body">{recommendation?.reason === 'in-progress' ? 'Continue what you started.' : nextBlock ? 'One focused block is enough.' : 'Build evidence, one session at a time.'}</p>

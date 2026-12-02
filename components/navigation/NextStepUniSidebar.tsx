@@ -41,6 +41,8 @@ interface Props {
 
 type Item = { id: SidebarItemId; label: string; icon: NavigationIconName; go: () => void; coach?: string };
 const afterMenuCloses = (go: () => void) => window.setTimeout(go, 0);
+/** The account menu's two stand-in rows (Insights, My Direction): not in the menu he approved, so off. */
+const MENU_STAND_INS = false;
 const DEFAULT_WIDTH = 264;
 const MIN_WIDTH = 192;
 const MAX_WIDTH = 360;
@@ -180,8 +182,13 @@ export default function NextStepUniSidebar(props: Props) {
                 <DropdownMenuItem onClick={() => afterMenuCloses(nav.navigateToYearPlans)}><NavigationIcon name="yearplans" />Year Plans</DropdownMenuItem>
                 <DropdownMenuItem onClick={() => afterMenuCloses(props.onOpenPassport)}><NavigationIcon name="passport" />Study Passport<span className="nsu-nav-menu-end nsu-nav-readout">{props.completedCount} / {props.totalCount}</span></DropdownMenuItem>
                 <DropdownMenuItem onClick={() => afterMenuCloses(nav.navigateToYourSetup)}><NavigationIcon name="setup" />Your setup</DropdownMenuItem>
-                <DropdownMenuItem onClick={() => afterMenuCloses(nav.navigateToInsights)}><NavigationIcon name="insights" />Insights</DropdownMenuItem>
-                <DropdownMenuItem onClick={() => afterMenuCloses(props.onOpenDirection)}><NavigationIcon name="direction" />My Direction</DropdownMenuItem>
+                {/* Insights and My Direction were a stand-in here (26 Nov 2026) that the menu he approved does not draw
+                    ("love", 25 Nov 2026). Off since the final pass of 2 Dec 2026: Insights opens from My Progress and the
+                    command palette, My Direction from My Progress. MENU_STAND_INS puts the two rows back. */}
+                {MENU_STAND_INS && <>
+                  <DropdownMenuItem onClick={() => afterMenuCloses(nav.navigateToInsights)}><NavigationIcon name="insights" />Insights</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => afterMenuCloses(props.onOpenDirection)}><NavigationIcon name="direction" />My Direction</DropdownMenuItem>
+                </>}
               </DropdownMenuGroup>
               <DropdownMenuSeparator />
               <DropdownMenuGroup>

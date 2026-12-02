@@ -651,14 +651,17 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
         : activeView as Place;
   const sideCurrent: AdminView = activeView === 'years' ? 'schools' : activeView === 'funnel' ? 'overview' : activeView;
 
+  const schoolMenu = (
+    <Menu
+      label="School"
+      value={schoolFilter}
+      onChange={setSchoolFilter}
+      options={[{ value: 'all', label: 'All schools' }, ...schoolOptions.map(school => ({ value: school, label: displaySchool(school) }))]}
+    />
+  );
   const filterMenus = (
     <>
-      <Menu
-        label="School"
-        value={schoolFilter}
-        onChange={setSchoolFilter}
-        options={[{ value: 'all', label: 'All schools' }, ...schoolOptions.map(school => ({ value: school, label: displaySchool(school) }))]}
-      />
+      {schoolMenu}
       <Menu
         label="Year group"
         value={yearFilter}
@@ -764,6 +767,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
 
   // ── Schools, with Year groups behind the switch ──
   const yearSide = activeView === 'years';
+  // On a phone, as the boards he approved (24 Nov 2026): Schools has no menu under the switch, and Year groups keeps
+  // the school menu only (final pass, 2 Dec 2026; by his rule of 26 Nov a chosen design is built as chosen). A laptop
+  // keeps both menus. Known cost, put to him: a filter set on Overview still applies here and is changed there.
+  const PHONE_COHORT_MENUS = false;
+  const cohortFilters = wide || PHONE_COHORT_MENUS ? filters
+    : yearSide ? <div className="adm-filters" aria-label="Dashboard filters">{schoolMenu}</div> : null;
   const cohortRows = yearSide ? yearRows : schoolRows;
   const schools = (
     <>
@@ -777,7 +786,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
           value={yearSide ? 'years' : 'schools'}
           onChange={value => setActiveView(value)}
         />
-        {filters}
+        {cohortFilters}
       </header>
       {isLoading ? <LoadingShape rows={5} label="Loading existing records" /> : loadError ? studentsUnavailable : (
         <section className="gc8-sec" aria-label={yearSide ? 'Year groups' : 'Schools'}>
