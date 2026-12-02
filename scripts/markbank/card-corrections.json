@@ -58792,5 +58792,79 @@
     ]
    }
   }
+ },
+ "arabic": {
+  "ara-2021-ol-q10-d": {
+   "reason": "Restore the three distinct printed vowel endings and the published answer vowel from the inspected 2021 originals. Keep the three-mark task, row identity and all other words unchanged. Own reader carries only the common instruction and Q10(d), excluding the four neighbouring choices.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2021 OL Q10(d)",
+      "pages": [
+       10
+      ],
+      "regions": [
+       {
+        "p": 10,
+        "r": [
+         0.62351544,
+         0.2167266,
+         0.73990499,
+         0.25200767
+        ]
+       }
+      ],
+      "sourceFileid": "LC059GLP000EV",
+      "attribution": "SEC Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "This original row gives three marks for this part."
+     }
+    ],
+    "questionText": "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ - فنجانُ)",
+    "rows": [
+     {
+      "id": "r-1",
+      "kind": "point",
+      "verbatim": "فنجانَ",
+      "marks": 3,
+      "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+     }
+    ]
+   }
+  },
+  "ara-2023-ol-q12-b": {
+   "reason": "The existing original Q12(b) image already preserves the underlined خبز. Retain it byte-for-byte and attach only the shared instruction, own sentence and its complete three-mark scheme row; exclude all neighbouring parts.",
+   "set": {
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": false,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "2023 OL Q12(b)",
+      "pages": [
+       15
+      ],
+      "regions": [
+       {
+        "p": 15,
+        "r": [
+         0.52731591,
+         0.19320588,
+         0.79928741,
+         0.23688721
+        ]
+       }
+      ],
+      "sourceFileid": "LC059GLP000EV",
+      "attribution": "SEC Arabic 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "This original row gives three marks for this part."
+     }
+    ]
+   }
+  }
  }
 }

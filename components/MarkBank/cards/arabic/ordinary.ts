@@ -179,10 +179,68 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q10-d", topicId: "arabic-5-0", conceptId: "ara-grammar-10-d",
     section: "3", questionRef: "2021 OL Q10(d)",
-    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجان- فنجان)",
+    questionText: "اختر الكلمة المناسبة من بين القوسين، ثم ضعها في الفراغ المناسب:\n(د) يشربُ أحمد ..............القهوة. (فنجانَ - فنجانِ - فنجانُ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "فنجان", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-1", kind: "point", verbatim: "فنجانَ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.30240921,
+                            0.16508314,
+                            0.89042711,
+                            0.20071259
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.12432379,
+                            0.31591449,
+                            0.8702665,
+                            0.35391924
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "LC059GLP000EV",
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2021 OL Q10(d)",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.62351544,
+                                  0.2167266,
+                                  0.73990499,
+                                  0.25200767
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC059GLP000EV",
+                "attribution": "SEC Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "This original row gives three marks for this part."
+          }
     ],
   } as SecCard,
   {
@@ -1138,6 +1196,64 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "خبزاً: خبر صار منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.31915608,
+                            0.08076777,
+                            0.89531679,
+                            0.11877613
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.70046361,
+                            0.16509883,
+                            0.88859772,
+                            0.20310719
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "LC059GLP000EV",
+          "attribution": "SEC Arabic 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2023 OL Q12(b)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.52731591,
+                                  0.19320588,
+                                  0.79928741,
+                                  0.23688721
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC059GLP000EV",
+                "attribution": "SEC Arabic 2023 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "This original row gives three marks for this part."
+          }
     ],
     questionFigure: {
           "candId": "ara-2023-ol-q12-b-line",
