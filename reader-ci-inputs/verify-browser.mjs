@@ -1,0 +1,96 @@
+/* global document, window */
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
+const manifest = JSON.parse(await readFile('reader-ci-inputs/manifest.json', 'utf8'));
+const batch = manifest.batches[process.env.READER_BATCH];
+const output = resolve(process.env.READER_BROWSER_OUTPUT, process.env.READER_BATCH);
+await mkdir(output, { recursive: true });
+const origin = 'http://127.0.0.1:5273';
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5273', '--strictPort'], { stdio: ['ignore', 'pipe', 'pipe'] });
+let serverLog = ''; for (const stream of [server.stdout, server.stderr]) stream.on('data', data => { serverLog = (serverLog + data).slice(-20000); });
+const browser = await chromium.launch({ headless: true });
+const results = [], errors = [], writes = [];
+let page;
+const normal = text => text.replace(/\s+/g, ' ').trim();
+const shot = async name => page.screenshot({ path: resolve(output, `${name}.png`), animations: 'disabled' });
+try {
+  let ready = false;
+  for (let n = 0; n < 100; n++) { try { ready = (await fetch(origin + '/reader-ci.html')).ok; } catch { /* Startup. */ } if (ready) break; await new Promise(done => setTimeout(done, 500)); }
+  assert.ok(ready, serverLog);
+  page = await browser.newPage({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+  page.setDefaultTimeout(45000);
+  page.on('pageerror', error => errors.push(error.message));
+  await page.route('**/*', route => {
+    const request = route.request();
+    if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) { writes.push(request.url()); return route.abort(); }
+    return route.continue();
+  });
+  await page.route(`${origin}/__reader-review?*`, route => {
+    const q = new URL(route.request().url()).searchParams;
+    return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/reader-ci.html?${q.toString().replaceAll('&', '&amp;')}" title="Recovered reader review" data-app-preview="${q.get('device')}"></iframe></body></html>` });
+  });
+  for (const width of [1280, 390]) for (const theme of ['light', 'dark']) for (const card of batch.cases) {
+    const name = `${card.id}-${width}-${theme}`;
+    await page.setViewportSize({ width, height: width === 390 ? 844 : 800 });
+    const params = new URLSearchParams({ card: card.id, subject: card.subjectId, level: card.level, device: width === 390 ? 'mobile' : 'desktop', dark: theme === 'dark' ? '1' : '0' });
+    await page.goto(`${origin}/__reader-review?${params}`);
+    const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
+    const pane = frame.getByTestId('mark-bank-question-pane');
+    await pane.waitFor();
+    assert.equal(await frame.evaluate(() => window.__readerReviewCard.id), card.id);
+    await pane.locator('img').evaluateAll(async images => { await Promise.all(images.map(image => image.decode())); });
+    const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+    assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: horizontal overflow`);
+    await shot(`${name}-question`);
+    await pane.screenshot({ path: resolve(output, `${name}-full-question.png`), animations: 'disabled' });
+    const readers = [];
+    async function readSource(trigger, tag) {
+      await trigger.click();
+      const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
+      await dialog.waitFor();
+      const slides = dialog.locator('.mb-source-reader-slide');
+      const count = await slides.count();
+      assert.ok(count > 0, `${name}/${tag}: has source pages`);
+      await frame.waitForFunction(() => {
+        const dialog = document.querySelector('[aria-labelledby="mb-source-reader-title"]');
+        const slides = [...dialog.querySelectorAll('.mb-source-reader-slide')];
+        return slides.length && slides.every(slide => { const canvas = slide.querySelector('canvas[role="img"]'), image = slide.querySelector('.mb-source-reader-paper img'); return canvas ? canvas.width > 0 && canvas.height > 0 : image?.complete && image.naturalWidth > 0; });
+      }, null, { timeout: 90000 });
+      assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0);
+      const pages = [];
+      for (let i = 0; i < count; i++) {
+        await dialog.getByRole('button', { name: `Go to source page ${i + 1}`, exact: true }).click();
+        const slide = slides.nth(i);
+        await shot(`${name}-${tag}-page-${i + 1}`);
+        await slide.screenshot({ path: resolve(output, `${name}-${tag}-page-${i + 1}-full.png`), animations: 'disabled' });
+        const canvas = slide.locator('canvas[role="img"]');
+        if (await canvas.count()) {
+          const data = await canvas.first().evaluate(element => element.toDataURL('image/png').split(',')[1]);
+          await writeFile(resolve(output, `${name}-${tag}-page-${i + 1}-pixels.png`), Buffer.from(data, 'base64'));
+        }
+        pages.push(await slide.locator('.mb-source-reader-page-meta').innerText());
+      }
+      await dialog.locator('.mb-source-reader-close').click();
+      readers.push({ tag, count, pages });
+    }
+    const questionReaders = pane.locator('.mb-source-material-trigger');
+    for (let i = 0; i < await questionReaders.count(); i++) await readSource(questionReaders.nth(i), `question-source-${i + 1}`);
+    await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+    const scheme = frame.locator('.mb-scheme-reveal'); await scheme.waitFor(); await scheme.scrollIntoViewIfNeeded();
+    await scheme.locator('img').evaluateAll(async images => { await Promise.all(images.map(image => image.decode())); });
+    await shot(`${name}-answer`); await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
+    if (card.check?.exactText) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactText)), `${name}: restored answer text`);
+    if (card.check?.exactNote) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactNote)), `${name}: restored guidance`);
+    const schemeReaders = scheme.locator('.mb-source-material-trigger');
+    for (let i = 0; i < await schemeReaders.count(); i++) await readSource(schemeReaders.nth(i), `scheme-source-${i + 1}`);
+    assert.ok(readers.length > 0, `${name}: inspected a real source attachment`);
+    results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, revealed: true });
+    console.log(`READER ${name}: question, all source pages and scheme captured`);
+  }
+  assert.equal(results.length, batch.cases.length * 4); assert.deepEqual(writes, []); assert.deepEqual(errors, []);
+} catch (error) { errors.push(error.stack); if (page) await shot('failure'); throw error; }
+finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ head: batch.head, expected: batch.cases.length * 4, results, errors, writes }, null, 2)); await writeFile(resolve(output, 'server.log'), serverLog); await browser.close(); server.kill('SIGTERM'); }

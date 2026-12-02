@@ -1,0 +1,335 @@
+{
+  "qaOnlyNeverMerge": true,
+  "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
+  "batches": {
+    "construction": {
+      "head": "dcffb3b7d0d4773a3c5047460847aa437847c1c1",
+      "ready": false,
+      "cases": [
+        {
+          "id": "cons-2012-hl-q5-c",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "kind": "Restored scheme bullet",
+            "exactText": "• Hardcore – 15 to 35 mm diameter",
+            "boundaryRepairPending": true
+          }
+        },
+        {
+          "id": "cons-2013-hl-q4-c",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "kind": "Restored scheme bullet",
+            "exactText": "• Solar power is silent.",
+            "boundaryRepairPending": true
+          }
+        },
+        {
+          "id": "cons-2018-ol-q2-c",
+          "subjectId": "construction-studies",
+          "level": "ordinary",
+          "check": {
+            "kind": "Restored scheme bullet",
+            "exactText": "• Improves the BER rating",
+            "boundaryRepairPending": true
+          }
+        },
+        {
+          "id": "cons-2011-hl-q3-b",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "kind": "Own-question crop, complete part(b) guide, two10-mark criteria",
+            "boundaryRepairPending": true
+          }
+        },
+        {
+          "id": "cons-2011-hl-q3-complete",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "kind": "Complete-question mirror preserves40+20 and correct part(b) guide",
+            "boundaryRepairPending": true
+          }
+        },
+        {
+          "id": "cons-2012-hl-q5-complete",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "exactText": "• Hardcore – 15 to 35 mm diameter",
+            "kind": "Restored complete-card mirror"
+          }
+        },
+        {
+          "id": "cons-2013-hl-q4-complete",
+          "subjectId": "construction-studies",
+          "level": "higher",
+          "check": {
+            "exactText": "• Solar power is silent.",
+            "kind": "Restored complete-card mirror"
+          }
+        },
+        {
+          "id": "cons-2018-ol-q2-complete",
+          "subjectId": "construction-studies",
+          "level": "ordinary",
+          "check": {
+            "exactText": "• Improves the BER rating",
+            "kind": "Restored complete-card mirror"
+          }
+        }
+      ]
+    },
+    "maths": {
+      "head": "e18f3f7427de4ac3052448594d40c4cea0166288",
+      "ready": true,
+      "cases": [
+        {
+          "id": "maths-2012-fl-p1-project-q6",
+          "subjectId": "maths",
+          "level": "foundation",
+          "check": {
+            "kind": "Printed line breaks",
+            "exactStem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
+            "preserveGenuineDecimalDots": true
+          }
+        },
+        {
+          "id": "maths-2012-ol-p1-project-q5-c",
+          "subjectId": "maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Printed line breaks",
+            "exactStem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown.",
+            "preserveGenuineDecimalDots": true
+          }
+        },
+        {
+          "id": "maths-2012-ol-p1-project-q7-a",
+          "subjectId": "maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Printed line breaks",
+            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day.",
+            "preserveGenuineDecimalDots": true
+          }
+        },
+        {
+          "id": "maths-2012-ol-p1-project-q7-f",
+          "subjectId": "maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Printed line breaks",
+            "exactStem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day.",
+            "preserveGenuineDecimalDots": true
+          }
+        }
+      ]
+    },
+    "applied": {
+      "head": "07f4843818c3fdfcb4f1bb2a11910c3f0df0b9d2",
+      "ready": false,
+      "cases": [
+        {
+          "id": "am-2011-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2011/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2012-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2012/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2013-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2013/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2014-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2014/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2015-ol-2-i-a",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2015/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2016-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2016/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2017-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2017/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2018-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2018/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2019-ol-2-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2019/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2021-ol-2-a-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2021/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2022-ol-2",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2022/LC020GLP000EV.pdf",
+            "pdfPage": 1,
+            "exactSentence": "i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2023-hl-1-a-i",
+          "subjectId": "applied-maths",
+          "level": "higher",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2023/LC020ALP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2023-ol-1-a-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2023/LC020GLP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2024-hl-1-a",
+          "subjectId": "applied-maths",
+          "level": "higher",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2024/LC020ALP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2024-ol-1-i",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2024/LC020GLP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2025-hl-1-a-i",
+          "subjectId": "applied-maths",
+          "level": "higher",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2025/LC020ALP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2025-ol-1-a",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Applied paper instruction",
+            "paperFile": "exampapers/2025/LC020GLP000EV.pdf",
+            "pdfPage": 2,
+            "exactSentence": "Unless otherwise indicated, i⃗ and j⃗ are unit perpendicular vectors in the horizontal and vertical directions, respectively, or eastwards and northwards, respectively, as appropriate to the question."
+          }
+        },
+        {
+          "id": "am-2015-ol-2-i-b",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Mirrored B task source and solution boundary"
+          }
+        }
+      ]
+    }
+  },
+  "designEquivalentTo": "14ddc4eccfbdd0eba0c535bb539eb769dd955a43"
+}
