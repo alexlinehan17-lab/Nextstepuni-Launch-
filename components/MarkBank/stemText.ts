@@ -29,7 +29,8 @@ export const stemWithListBreaks = (stem: string): string =>
  * listening question's lead-in, its instruction bullets and the excerpt
  * heading are separate printed lines, as are a Q5 B essay's two printed
  * lines. Classical Studies also records source-verified passage paragraphs and
- * headings. These readers record breaks like these, so their stems
+ * headings. Physics also retains source-reviewed passage paragraphs.
+ * These readers record breaks like these, so their stems
  * are shown through this (stemKeepsPrintedBreaks); every other subject keeps
  * stemWithListBreaks, unchanged.
  */
@@ -39,4 +40,4 @@ export const stemWithPrintedBreaks = (stem: string): string =>
 
 /** The subjects whose stems record the paper's own line breaks. */
 export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
-  subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies';
+  subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics';
