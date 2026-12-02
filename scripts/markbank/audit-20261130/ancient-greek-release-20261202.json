@@ -191,7 +191,7 @@
     "configuredTypes": "PASS after restoring7exactHEADfixtures omitted locally",
     "lint": "test file PASS; helper follows existing ignored mjs pattern and is exercised by gate tests"
   },
-  "visual": "2022 source/scoring accepted from settled QA0fdd; final2023 boundary QAA9F review pending",
+  "visual": "PASS scoped three-card/four-mode review; see ancient-greek-visual-20261202.json",
   "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
   "files": {
     "components/MarkBank/cards/ancient-greek/higher.ts": "4bb436db29161767146fff24a9543b0b9a7cb472fe3dd32849c72f42ee99efe0",
