@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-12-02T07:52:40.301293+00:00",
+  "sourceAcceptance": "24 originals/64 finalregions inspected; independentreviewpending",
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "disposition": "Three original SEC PDFs SHA256 verified;12 original question assets, complete paper/PaperX readers. Reader/browser/live availability are separately checked."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "disposition": "All24 original pages and64 final own regions actually viewed. Every reader uses explicit p/r own boundaries. Q11a includes only its fullY/Z choice on pages16/17; Q11b remains separate."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "disposition": "Exact own questions; Q1a,Q9d andfiveDido tasks carry original printed grids/options. Q1a print includes its required intro because printedPrompt replaces typedstem. Current-frame review pending."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "disposition": "Complete A/B,C,D,E/F andthree-panelG; full Horace3lines andPlutarchparagraph; neutral prior-event context onQ9c, without importingQ9b. BothcompleteY/Z accessible inone2page source reader."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "disposition": "Five separatelypricedDido asks have fivecards, eachallthreeoptions. Q11aonechoose-one pool/fouranswer slots; Q11bthree same-topic/same-grid alternatives stayonecard. Open works/events/themes/myths do not fanout."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "disposition": "No gap-fill task. Original blanktable/matchinggrid retain complete headings, definitions and suppliedMercury."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "disposition": "Q1a exactlyfiveblank2markcells, never award suppliedMercury. Q9d three1markdefinitioncells. No answer mappings invented."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "disposition": "No inferred correct Dido option or factualmodelanswer. Q2a name1/description0..4 independent, no invented name-to-description gate. All own alternatives retained."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "disposition": "One copy of ownpublishedguidance. Full50mark essay descriptors explicitly combined-total guidance once, notanother scoredrow. No neighbouring scheme rows."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "disposition": "Evidence/correctionnotes remain outside studentdata. Standard fixedUNPRINTED_ANSWER line used only fortariff-only entries; exact ownscheme quoted. No invented answer or custom disclaimer."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "disposition": "23tasks351marks:10,10,10,4,6,10,5,five2s,6,8,15,4,3,20,30,four50s. Full602prior objects/tariffs preserved. Sourcezero definition from2024PDF3, not2025generalrule."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "disposition": "No scheme drawing published for these tasks. Images/blanktables are questioncontext; Q2a optionaldiagram remains permitted, withoriginalspace accessible."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "disposition": "Dido/Q1a/Q8a/Q9d have onlymarks, no printedanswer: establishedUNPRINTED_ANSWER criterion/unprintedtrue withexacttariff; no keyinvented. Otherentriesretainpublishedjudgement/indicativeguidance rather thanclaiming itabsent."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "disposition": "Q11b retainscomplete2024development andqualityguides, two10markunits usingall0..10. Q12/14/15/16 flexible30+20 withall16sentences ofoverall50guide. No2025sparsebandsborrowed."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "disposition": "Every ownprompt/context/schemeentry bound to inspectedoriginals. OriginalQ3 typo retained. Q16re-inspectedreads onyourcourse. Table-extractioncutwords caughtbeforewrite, correctedusingoriginalcoordinates."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "disposition": "Full Horacepoem,Plutarchparagraph,longthree-optionQ11bandessayguides retained. Actualviewport/reader/phonezoom acceptance pending92modebrowserreview."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "disposition": "No Maths task or mathematicalrepresentation change."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "disposition": "Originalpunctuation/accents and printedcheckboxes retained. Typedaccessiblecheckbox glyphs duplicate original unselectedoptions only; no answer supplied."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "disposition": "NoAccountingcomponentchange."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "disposition": "Approvedsharedrenderer reused. Numericwhole/componentcontrols andfullguides needcurrentframeinspection. Sharednumericinstructioncopy remainsaudit-owned/open; no releasewaiver."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "disposition": "No app-added commandunderlining introduced."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "disposition": "Wholebandedanswersstaywhole; explicitparts followpublishedtariffs. Q11same-grid choicepoolsstayonecard. Essayoverall50guide addsnomarks."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "disposition": "No matchingreason dependency inferred. Eachname/description/blankcell independentlypriced as published."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "disposition": "Q10b6+4example allocation andQ13conditional50remainseparate pending source-backedsharedcontracts, notsilently madefixed/unconditional. Noexistingcardchanged."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "disposition": "Tests cover sparse/continuouswholeawards,32five-cellcombinations,100featurecombinations,1331Q11bunit/qualitycombinations,651peressay30+20combinations, malformedfractions/ranges anduntouched/fullcredit. Resultsrecordedseparately."
+    }
+  ],
+  "section11": "Each ownquestion only across typedtext, print, figures, reader andscheme. Requiredsharedcontextretained; no neighbouringasks. AllfiveDidocropsseparate; Q11same-taskchoicepoolskeptcomplete.",
+  "completion": false
+}

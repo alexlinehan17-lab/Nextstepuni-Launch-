@@ -1,0 +1,11 @@
+# Classical Studies 2024 Ordinary: 23 own tasks
+
+Adds23 tasks/351marks above the reviewed602-card input8aa7b2f8198a142f892bb98acb7ca3fc4d23e501. Expected canonical625 (275Higher/350Ordinary), with every previous full object, identity, order, filing, Atlas join and originalasset preserved. These are additions, not subject completion.
+
+All24 original paper/PaperX/scheme pages and64 final regions were actually viewed. Full originalSHA256s, pagecoordinates and inspected pixel hashes are in full-pages.json/regions.json. All25 audit categories and CARD-STANDARD section11 are applied in audit-categories.json. Each ownquestion is clipped independently, retaining only necessarycontext; fiveDidoasks are fivecards, while the twoQ11choicepools each remain onecard.
+
+Q1a scores fiveblankcells, never the suppliedMercury. Q2a uses two1markfeatures and two0..4descriptions, retaining optionaldiagramspace. Q5b uses whole0/2/5. Q9c carries neutral earlier-eventcontext without the account-writingask. Q11a retains bothfullY/Z sources inone2pagereader, four5markslots and allindicativeterms. Q11b keeps allthreeprompts and2024continuous10markunits, not2025sparsebands. Four50markessays keep flexible30+20, allunit/quality guidance and all16overall-descriptor sentences, explicitly combinedtotalguidance rather than another award.
+
+Tariff-only entries Q1a,Q7c(i–v),Q8a,Q9d use the established UNPRINTED_ANSWER constant with the exactpublishedtariff; no factualanswerkey is invented. Firstcanonicalbuild correctlydropped fivebaretariffDidorows; it is retained asfailedprevalidation. No generator/validatorgate changed. The originalpaper is the source of allquestiontext, and thescheme of allmarkingcontent. Authoring/extraction corrections are recorded separately.
+
+Q10b andQ13 require sharedconditionalcontracts and remain separate. Existing602cards, including separatelyowned sourcecorrections, are not altered or recertified here. Only26supersededexclusionleaves are removed for23newcards. Tests/sourcepreservation, independentreview, approvedphone/laptop/light/darkbrowserinspection, latestmainintegration/current-headCI and liveverification remain separate gates. Genericnumeric-onlyinstructioncopy remains audit-owned/open. No merge orliveclaim; no designorQAbranch releaseinput.
