@@ -37,13 +37,14 @@ jobs:
           PY
       - name: Regenerate with every source guard enabled
         run: |
+          python3 scripts/markbank/authoring/applied_boundaries_20261201.py --write > "$RUNNER_TEMP/reader-release/boundary-replay.log" 2>&1
           node scripts/markbank/build-applied-reviewed.mjs > "$RUNNER_TEMP/reader-release/build.log" 2>&1
           python3 scripts/markbank/authoring/am_steps.py --write > "$RUNNER_TEMP/reader-release/steps.log" 2>&1
           python3 scripts/markbank/verify-applied-reader-release-20261201.py "$RUNNER_TEMP/reader-release/preservation.json"
       - name: Required subject and preservation checks
         env:
           VITEST_MAX_WORKERS: 1
-        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankAppliedMathematics.test.tsx
+        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankAppliedMathematics.test.tsx test/appliedQuestionBoundaries.test.tsx
       - name: Capture generated changes
         if: always()
         run: |
