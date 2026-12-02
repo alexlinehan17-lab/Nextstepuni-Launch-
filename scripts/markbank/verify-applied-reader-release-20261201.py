@@ -45,8 +45,16 @@ for name in ['higher.ts', 'ordinary.ts', 'reviewed.ts']:
 path = 'data/examTopics/applied-mathematics-reviewed-questions.json'
 assert before(path) == Path(path).read_bytes(), 'Atlas rows changed'
 proof['files'][path] = hashlib.sha256(Path(path).read_bytes()).hexdigest()
-for path in ['components/MarkBank/cards/sizes.json', 'scripts/markbank/coverage-baseline.json']:
-    assert json.loads(before(path))['applied-maths'] == json.loads(Path(path).read_text())['applied-maths'], path
+path = 'components/MarkBank/cards/sizes.json'
+assert json.loads(before(path))['applied-maths'] == json.loads(Path(path).read_text())['applied-maths'], path
+baseline_path = Path('scripts/markbank/coverage-baseline.json')
+baseline_text = baseline_path.read_text()
+baseline = json.loads(baseline_text)
+previous_measurements = json.loads(before(str(baseline_path)))['applied-maths']
+# Only the content fingerprint may advance after the full-object proof below.
+# Counts, addresses, corpus coverage and every other measurement stay frozen.
+previous_measurements['contentHash'] = baseline['applied-maths']['contentHash']
+assert previous_measurements == baseline['applied-maths'], 'Applied historical coverage measurements changed'
 for path in Path('scripts/markbank/authoring/translated/applied-maths').glob('*.json'):
     old_translation = json.loads(before(str(path))); actual = json.loads(path.read_text())
     for a, b in zip(old_translation['papers'], actual['papers']):
@@ -70,5 +78,18 @@ for path in sorted({record['file'] for record in map_changes}):
     assert expected == actual, path
 assert json.loads(Path('scripts/markbank/authored/applied-maths-steps-residue.json').read_text())['cards'] == []
 proof.update(nativeIrishFieldsPreserved=True, atlasRowsPreserved=True, paperTrailMapChanges=map_changes, stepResidue=0)
+sys.path.insert(0, 'scripts/markbank/authoring')
+from reconcile import content_hash
+fingerprint = content_hash('applied-maths')
+previous_fingerprint = baseline['applied-maths']['contentHash']
+if fingerprint != previous_fingerprint:
+    start = baseline_text.index('"applied-maths": {')
+    needle = f'"contentHash": "{previous_fingerprint}"'
+    index = baseline_text.index(needle, start)
+    replacement = baseline_text[:index] + baseline_text[index:].replace(needle, f'"contentHash": "{fingerprint}"', 1)
+    baseline['applied-maths']['contentHash'] = fingerprint
+    assert json.loads(replacement) == baseline
+    baseline_path.write_text(replacement)
+proof.update(previousContentHash=previous_fingerprint, contentHash=fingerprint)
 print(json.dumps(proof, indent=2))
 Path(sys.argv[1]).write_text(json.dumps(proof, indent=2) + '\n')
