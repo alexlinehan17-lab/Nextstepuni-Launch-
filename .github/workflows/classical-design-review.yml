@@ -2,6 +2,7 @@ name: Classical approved-design review
 permissions:
   contents: read
 on:
+  workflow_dispatch:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
