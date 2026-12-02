@@ -1,0 +1,39 @@
+{
+  "scope": "Opt-in original whole-response reference guidance; no existing card activates this prerequisite.",
+  "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "canonicalChemistry": {
+    "cards": 3655,
+    "higher": 2083,
+    "ordinary": 1572,
+    "unchangedFiles": {
+      "components/MarkBank/cards/chemistry/higher.ts": "f9bfac5615ba0b900cf66f59e6c76f24f47ed282d6014d86f326034ebb00b1a3",
+      "components/MarkBank/cards/chemistry/ordinary.ts": "55ea63d9d2a809e40ba9861ac7a84d8ea5230f282223638a310216f1eaa2ce58",
+      "components/MarkBank/cards/sizes.json": "a4b29d5d6d6306022f2d17566217b28d8931ca6cca43a32cc2a4d0df4074bfef",
+      "scripts/markbank/coverage-baseline.json": "8dde8626d6441076700c746cba3fb9c5edd80545d956fb5a66e414246396b8a0"
+    }
+  },
+  "checks": {
+    "requiredPreservationRegistryDeckAndAnyN": {
+      "tests": 268,
+      "passed": true,
+      "log": "/tmp/markbank-reference-release-tests.log"
+    },
+    "focusedReferenceGuidance": {
+      "tests": 4,
+      "passed": true,
+      "log": "/tmp/markbank-reference-release-focused.log"
+    },
+    "configuredTypecheck": "PASS",
+    "scopedESLint": "PASS",
+    "studyReview": "Existing summary action; reference guidance footer never displays0/15 and reporting is0/0. Non-reference required-part controls retained."
+  },
+  "initialFailure": "Test assumed normal Got it action in studyReview. Corrected to its See review summary action; separately fixed misleading0/15 footer. All4regressions then pass.",
+  "proofHelperCorrection": "Initial proof named nonexistent Chemistry index.ts; corrected to actual global sizes.json and replayed all4hashes without regenerating unchanged decks.",
+  "visual": {
+    "qaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
+    "cases": 8,
+    "status": "pending remote run and actual inspection",
+    "frame": "Existing approved QA frame retained; only reference study footer changed. QA never merges."
+  },
+  "release": "pending combined audit release after Serving490"
+}
