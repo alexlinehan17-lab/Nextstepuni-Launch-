@@ -624,12 +624,12 @@
         "S8",
         "S11"
       ],
-      "status": "review_pending",
+      "status": "source_and_component_verified",
       "examples": [
         {
           "cardId": "chem-2026-hl-q2-b-i-iv",
           "snapshotFingerprint": "67dcdc4bb8c20e33570b578c3fab86cd7a7fafaaa11f0e64a678186bdc24b101",
-          "individualRepairRecorded": false,
+          "individualRepairRecorded": true,
           "priorFindings": [
             {
               "status": "proposal_regression",
@@ -646,8 +646,12 @@
           ]
         }
       ],
-      "evidence": [],
-      "remaining": "Verify current served behavior against the original paper and marking scheme; historical proposal findings are review leads only."
+      "evidence": [
+        "chemistry-soap.json",
+        "chemistry-soap-preservation.json",
+        "test/chemistryAuditSources.test.tsx"
+      ],
+      "remaining": "Original scheme allocation conflict is disclosed; no invented score. Approved phone/laptop light/dark review and live release remain."
     },
     {
       "id": "chemistry-issue-4",

@@ -833,5 +833,12 @@
       "evidence": "serving-review/lithuanian-source-20261202/2025-{EV,IV}-writing3-context.png and pinned eight originals",
       "status": "Owner retains repair after map release; audit records without concurrent edit or counting as fixed."
     }
-  ]
+  ],
+  "chemistrySoap": {
+    "evidence": "chemistry-soap.json",
+    "preservation": "chemistry-soap-preservation.json",
+    "cardId": "chem-2026-hl-q2-b-i-iv",
+    "sourceAndComponent": "verified; original allocation conflict preserved explicitly, no calculated mark",
+    "browserAndRelease": "pending"
+  }
 }

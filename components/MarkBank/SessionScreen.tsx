@@ -3597,7 +3597,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
                           {wholeResponseAssessment
                             ? referenceAnswer
-                              ? 'Use the examples and the published scale to assess your complete response.'
+                              ? 'Use the published guidance to review your complete response.'
                               : 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
                             : hasMarkChoices
                               ? `${marksOnly
@@ -3729,7 +3729,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       ) : assessmentCard.tariffModel.kind === 'questionTotal' && (
                         <p style={{ margin: '2px 0 0', font: `400 12px/1.45 ${SANS}`, color: MUTED }}>
                           {referenceAnswer ? <>
-                            Assess your complete answer against the published {assessmentCard.totalMarks}-mark scale,
+                            This question carries {assessmentCard.totalMarks} marks on the paper. Compare your complete answer with the published guidance,
                             then choose how securely you answered.
                           </> : confidenceReview ? <>
                             Review your complete answer against the source guidance and required parts above,
@@ -3918,7 +3918,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                     {isNoSchemeCard(assessmentCard) || unpricedSection
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
                       : referenceAnswer
-                      ? <>Compare your complete response with the published guidance and scale, then choose how securely you answered.</>
+                      ? <>Compare your complete response with the published guidance, then choose how securely you answered. Marks are not calculated for this task.</>
                       : mathematicsCard
                       ? !schemeInteracted
                         ? <>No credit selected yet. Use the SEC {mathematicsCard.mathematicsScale.methods ? 'step marks' : 'scale'} above for a mark-based suggestion, or choose your own grade now.</>

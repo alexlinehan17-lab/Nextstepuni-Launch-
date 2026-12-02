@@ -55,12 +55,18 @@
       "cardsUnchanged": 3655,
       "refsHashUnchanged": "d5b9f16a1e1b4af7",
       "before": "4568d7443ae4904f",
-      "after": "7cabc9980143d556",
+      "after": "50e7cf4ddab9926f",
       "followup": {
         "before": "95feecba8da23790",
         "after": "7cabc9980143d556",
         "reason": "One original-source alternative-route correction;3655IDs/order/totalmarks/refs unchanged;3654fullobjects unchanged.",
         "evidence": "chemistry-preservation.json"
+      },
+      "soapFollowup": {
+        "before": "7cabc9980143d556",
+        "after": "50e7cf4ddab9926f",
+        "evidence": "chemistry-soap-preservation.json",
+        "reason": "Only reviewed soap practice; all3655 IDs/order/totals retained,3654fullobjects unchanged"
       }
     },
     {

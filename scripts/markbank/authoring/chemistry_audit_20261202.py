@@ -1,11 +1,13 @@
-"""Verify the inspected strong-base overlay without widening its source boundary."""
+"""Verify inspected Chemistry overlays without widening their source boundaries."""
 import hashlib
 import json
 from pathlib import Path
 import fitz
 
 ROOT = Path(__file__).resolve().parents[3]
-evidence = json.loads((ROOT / 'scripts/markbank/audit-20261130/chemistry-strong-base.json').read_text())
+import sys
+name = 'chemistry-soap.json' if '--soap' in sys.argv else 'chemistry-strong-base.json'
+evidence = json.loads((ROOT / 'scripts/markbank/audit-20261130' / name).read_text())
 cid = evidence['cardId']
 authored = {card['id']: card for card in json.loads((ROOT / 'scripts/markbank/authored/chemistry.json').read_text())}
 assert authored[cid] == evidence['authoredBefore'], 'Later Chemistry authoring needs renewed source review'
@@ -21,6 +23,7 @@ for region in evidence['regions']:
         fractions = [round(value / (page.rect.width if i % 2 == 0 else page.rect.height), 8) for i, value in enumerate(region['rect'])]
         assert region['region'] == {'p': region['page'], 'r': fractions}
         assert page.get_text(clip=fitz.Rect(region['rect'])) == region['text']
-rule = evidence['sourceGeneralRule']
-assert hashlib.sha256((ROOT / rule['path']).read_bytes()).hexdigest() == rule['sha256']
-print('Strong-base authored input, correction, binding and both inspected original-source regions match exactly.')
+if 'sourceGeneralRule' in evidence:
+    rule = evidence['sourceGeneralRule']
+    assert hashlib.sha256((ROOT / rule['path']).read_bytes()).hexdigest() == rule['sha256']
+print(f'{cid}: authored input, correction, binding and every inspected original-source region match exactly.')
