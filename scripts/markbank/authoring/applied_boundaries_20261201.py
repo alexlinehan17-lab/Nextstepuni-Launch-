@@ -72,6 +72,23 @@ def apply(write=False):
         for paper in load(translated)['papers']:
             assert paper['canonicalReviewSha256'] in [before, after], f'Stale translated dependency: {translated}'
             paper['canonicalReviewSha256'] = after
+    # The crop-review file pins each complete translated ledger. Only its
+    # canonical English dependency changed; prove every native field again
+    # before advancing that outer dependency pin.
+    dependencies = json.loads((REVIEW.parent / 'translated-dependencies.json').read_text())
+    crop_path = 'scripts/markbank/authoring/translated/applied-maths-crop-review.json'
+    crops = load(crop_path)
+    for dependency in dependencies:
+        path = dependency['path']
+        data = json.loads(encoded(path))
+        for paper in data['papers']:
+            paper.pop('canonicalReviewSha256')
+        assert sha(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()) == dependency['nativeContentSha256'], path
+        final_hash = sha(encoded(path).encode())
+        for paper in crops['papers']:
+            if paper['year'] == dependency['year']:
+                assert paper['ledgerSha256'] in dependency['acceptedCropLedgerSha256'] + [final_hash], path
+                paper['ledgerSha256'] = final_hash
     for path in loaded:
         expected = encoded(path)
         if write:
