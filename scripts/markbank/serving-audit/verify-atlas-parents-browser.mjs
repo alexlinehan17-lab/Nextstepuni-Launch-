@@ -110,11 +110,21 @@ try {
       }
       await practice.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(destination, `${name}-practice-link.png`), animations: 'disabled' });
-      // Reopen the exact UI-produced link in the same documented sample-account
-      // harness; a real user's new tab would carry their existing login.
-      const bank = await open(href);
+      // The approved frame opens practice in place. Exercise its actual click;
+      // the older release frame uses a new tab, whose exact URL is reopened in
+      // the same documented sample-account harness to retain its local login.
+      let bank;
+      const inPlace = process.env.SERVING_APPROVED_DESIGN === 'true';
+      if (inPlace) {
+        assert.equal(await practice.getAttribute('target'), null);
+        await practice.click();
+        bank = frame;
+      } else {
+        bank = await open(href);
+      }
       const question = bank.getByTestId('mark-bank-question-pane');
       await question.waitFor();
+      if (inPlace) assert.equal(page.context().pages().length, 1, 'approved practice opens without a new tab');
       if (c.firstQuestionFigure) {
         // This frozen Maths fixture presents the complete printed question in
         // its source image. Verify that exact asset, its own wording and its
@@ -129,7 +139,7 @@ try {
       }
       const practiceTheme = await verifyTheme(bank);
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
-      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry, partGeometry, atlasTheme, practiceTheme });
+      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, actualInPlaceClick: inPlace, geometry, partGeometry, atlasTheme, practiceTheme });
       console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
     }
   }
