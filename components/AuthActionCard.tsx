@@ -9,7 +9,6 @@
 import React from 'react';
 import { MotionButton, MotionDiv } from './Motion';
 import { Check, AlertTriangle } from 'lucide-react';
-import { COLORS } from '../design/tokens';
 
 export const SPRING_FAST = { type: 'spring' as const, stiffness: 500, damping: 28 };
 export const SPRING_GENTLE = { type: 'spring' as const, stiffness: 340, damping: 30 };
@@ -19,9 +18,11 @@ export const btnHover = { scale: 1.02, y: -1 };
 export const btnTap = { scale: 0.97, y: 1 };
 
 export const primaryBtn = "w-full py-3.5 rounded-xl text-[15px] font-semibold transition-all border-2 disabled:opacity-50 disabled:cursor-not-allowed";
-export const primaryBtnStyle = { backgroundColor: '#FFFFFF', color: '#1A1A1A', borderColor: 'rgba(26,26,26,0.55)' };
-export const headingStyle = { fontFamily: "'Source Serif 4', serif", color: '#1a1a1a' };
-export const bodyStyle = { color: '#7a7068' };
+// The sign-in standard (area 15, 2 Dec 2026): the one typeface at regular weight, ink and the surfaces (light and
+// dark), the charcoal main button as on sign-in. These were a serif heading, warm greys and a white button.
+export const primaryBtnStyle = { backgroundColor: 'var(--action)', color: 'var(--action-ink)', borderColor: 'var(--action)' };
+export const headingStyle = { fontFamily: 'var(--font-ui)', fontWeight: 400, letterSpacing: '-0.03em', color: 'var(--ink-primary)' };
+export const bodyStyle = { color: 'var(--ink-secondary)' };
 
 // Replace rather than append so a used one-time code is not left in the
 // browser's Back history on a shared device.
@@ -33,10 +34,10 @@ export const AuthActionCard: React.FC<{ children: React.ReactNode }> = ({ childr
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={SPRING_GENTLE}
-      className="w-full max-w-md bg-white rounded-2xl overflow-hidden p-8 md:p-10"
-      style={{ boxShadow: '0 2px 8px rgba(0,0,0,0.06), 0 12px 40px rgba(0,0,0,0.04)', border: '1.5px solid rgba(0,0,0,0.25)' }}
+      className="w-full max-w-md overflow-hidden rounded-[20px] p-8 md:p-10"
+      style={{ background: 'var(--surface-paper)', boxShadow: 'var(--lift)', border: '1px solid var(--outline-soft)' }}
     >
-      <p className="text-[10px] font-bold uppercase tracking-[0.2em] mb-4" style={{ color: '#9e9186' }}>NEXTSTEPUNI</p>
+      <p className="t-label mb-4" style={{ color: 'var(--ink-muted)' }}>NEXTSTEPUNI</p>
       {children}
     </MotionDiv>
   </div>
@@ -45,8 +46,8 @@ export const AuthActionCard: React.FC<{ children: React.ReactNode }> = ({ childr
 export const AuthActionProgress: React.FC<{ label: string }> = ({ label }) => (
   <div className="py-6 text-center" role="status">
     <svg className="animate-spin mx-auto mb-4" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-      <circle cx="18" cy="18" r="15" stroke="#e0dbd4" strokeWidth="3" />
-      <path d="M18 3a15 15 0 0 1 15 15" stroke={COLORS.accent} strokeWidth="3" strokeLinecap="round" />
+      <circle cx="18" cy="18" r="15" stroke="var(--hairline)" strokeWidth="3" />
+      <path d="M18 3a15 15 0 0 1 15 15" stroke="var(--ink-primary)" strokeWidth="3" strokeLinecap="round" />
     </svg>
     <p className="text-sm" style={bodyStyle}>{label}</p>
   </div>
@@ -61,10 +62,9 @@ export const AuthActionProblem: React.FC<{ title: string; message: string; child
       initial={{ scale: 0, rotate: -8 }}
       animate={{ scale: 1, rotate: 0 }}
       transition={SPRING_POP}
-      className="w-12 h-12 mb-4 rounded-full flex items-center justify-center"
-      style={{ backgroundColor: '#fef2f2' }}
+      className="mb-4 flex items-center"
     >
-      <AlertTriangle size={24} style={{ color: '#A8746E' }} aria-hidden="true" />
+      <AlertTriangle size={24} strokeWidth={1.75} style={{ color: 'var(--ink-primary)' }} aria-hidden="true" />
     </MotionDiv>
     <h2 className="text-2xl font-semibold tracking-tight mb-2" style={headingStyle}>{title}</h2>
     <p className="text-sm mb-6" style={bodyStyle}>{message}</p>
@@ -95,14 +95,14 @@ export const AuthActionSuccess: React.FC<{ title: string; message: string; notic
       animate={{ scale: 1, rotate: 0 }}
       transition={SPRING_POP}
       className="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-      style={{ backgroundColor: COLORS.successTint }}
+      style={{ backgroundColor: 'var(--success-hex)' }}
     >
-      <Check size={24} style={{ color: COLORS.success }} aria-hidden="true" />
+      <Check size={24} style={{ color: 'var(--surface-paper)' }} aria-hidden="true" />
     </MotionDiv>
     <MotionDiv initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={SPRING_GENTLE}>
       <h2 className="text-2xl font-semibold tracking-tight mb-1" style={headingStyle}>{title}</h2>
       <p className="text-sm mb-6" style={bodyStyle}>{message}</p>
-      {notice && <p role="alert" className="text-sm mb-6 text-red-600">{notice}</p>}
+      {notice && <p role="alert" className="text-sm mb-6" style={{ color: 'var(--ink-primary)' }}>{notice}</p>}
     </MotionDiv>
     <MotionDiv initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={SPRING_GENTLE}>
       <MotionButton

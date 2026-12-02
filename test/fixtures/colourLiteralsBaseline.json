@@ -16,10 +16,6 @@
    "hex": 11,
    "tailwind [#…]": 3
   },
-  "components/AuthActionCard.tsx": {
-   "hex": 8,
-   "rgb(": 4
-  },
   "components/CAOPointsSimulator.tsx": {
    "hex": 42,
    "rgb(": 5,
@@ -64,10 +60,6 @@
   "components/DiagramVault/DiagramVault.tsx": {
    "hex": 10,
    "tailwind [#…]": 4
-  },
-  "components/DiveIn.tsx": {
-   "hex": 2,
-   "tailwind [#…]": 10
   },
   "components/ExamReps/SubjectPicker.tsx": {
    "hex": 9,
@@ -268,10 +260,6 @@
   "components/ReflectionModal.tsx": {
    "hex": 7,
    "tailwind [#…]": 14
-  },
-  "components/ResetPasswordPage.tsx": {
-   "hex": 8,
-   "tailwind [#…]": 2
   },
   "components/ResumeCard.desktop.tsx": {
    "tailwind [#…]": 4
