@@ -58,6 +58,9 @@ export interface PaperAnswerQuestion {
    *  Always a sequential integer for ordering + uniqueness; the human-facing
    *  label (when it differs, e.g. section-restarting language papers) is `label`. */
   n: string;
+  /** Printed Topic Atlas question containing this stable full-paper answer
+   * link. Used when older answer links number reading parts independently. */
+  topicN?: string;
   /** Additive practice task inside a retained whole-question card. Its anchor
    * must not truncate that parent (or a preceding question) when deriving
    * whole-question paper crops. The child supplies its own explicit region. */
