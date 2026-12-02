@@ -1,0 +1,65 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 17,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/paper-17.png",
+    "imageSha256": "b558c2d967952b92e26621930edc01e48afd59455b64e56cae93883a9b2d82b1",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 18,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/paper-18.png",
+    "imageSha256": "66766866d00cc721a5bb5aeac66f23e36c5f06d2e53116ab2d2845bd58800629",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 24,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/paper-24.png",
+    "imageSha256": "5e78788587b9ff2505f7768e28916a2c8b7d7b1c3276e8ab540d2e78842df05c",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 11,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/scheme-11.png",
+    "imageSha256": "a4d05c9e589a7ccc2b13aa945acc171f40d3b8d11b264e031e0873d9ec90a0d9",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 12,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/scheme-12.png",
+    "imageSha256": "80100bd2e5767a9fe5d94a74e388ce0c85e12b0e27fc9920681db2cb5d109eba",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 13,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/scheme-13.png",
+    "imageSha256": "0241db70db781d000322325cf31ce84bd5ef95a70722bc00f4cc06cf3978f401",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 14,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-extended-20261202/scheme-14.png",
+    "imageSha256": "1ca9643ffcaeedc0d34536840edb10845d592fea93dbb1ff22796de83f1b400d",
+    "visuallyChecked": true
+  }
+]

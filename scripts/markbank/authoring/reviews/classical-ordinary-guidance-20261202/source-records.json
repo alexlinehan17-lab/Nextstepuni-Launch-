@@ -1,0 +1,1222 @@
+{
+  "base": "b97f38aeadcc3ad3a0c44fd511a1e6e136caf9ad",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "cards": [
+    {
+      "key": "q1c",
+      "id": "clas-2026-ol-q1c",
+      "paperPdfPage": 3,
+      "schemePdfPage": 7,
+      "questionText": "Name another god/goddess in Homer’s Odyssey.",
+      "stem": "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+      "totalMarks": 4,
+      "permittedMarks": [
+        0,
+        4
+      ],
+      "topicId": "classical-studies-0-3",
+      "heading": "classical-studies-ordinary-world-of-heroes",
+      "sourceKeys": [
+        "image-a"
+      ],
+      "descriptor": "name of god/goddess (Greek or Roman).",
+      "publishedEntry": "4 marks: name of god/goddess (Greek or Roman).",
+      "bands": [],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "image-a",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 1,
+          "region": [
+            0.09,
+            0.4,
+            0.91,
+            0.82
+          ],
+          "cropText": "A \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-a.png",
+          "imageSha256": "d5c74d2f8b5b192f1f35611c9fd0320c4078008855b803f161577942a9d7575b",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image A shows an Olympian god who plays a key role in Homer’s Odyssey.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q1d",
+      "id": "clas-2026-ol-q1d",
+      "paperPdfPage": 3,
+      "schemePdfPage": 7,
+      "questionText": "Write about any myth that involves an ancient Greek or Roman god/goddess.",
+      "stem": null,
+      "totalMarks": 14,
+      "permittedMarks": [
+        0,
+        6,
+        11,
+        14
+      ],
+      "topicId": "classical-studies-3-0",
+      "heading": "classical-studies-ordinary-mythology",
+      "sourceKeys": [
+        "q1d-question"
+      ],
+      "descriptor": "banded, based on level of detail and accuracy",
+      "publishedEntry": "14 marks banded, based on level of detail and accuracy\n14 marks: partial/full\n11 marks: basic\n6 marks: very basic; names a valid myth",
+      "bands": [
+        "14 marks: partial/full",
+        "11 marks: basic",
+        "6 marks: very basic; names a valid myth"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q1d-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 3,
+          "region": [
+            0.09,
+            0.4629688761296578,
+            0.93,
+            0.48434654833868396
+          ],
+          "cropText": "(d) \nWrite about any myth that involves an ancient Greek or Roman god/goddess.  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q1d-question.png",
+          "imageSha256": "5d007d236a035d4c21f80b879e88cb6d8967beb25fb907c10910674cabd30a4a",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q2a",
+      "id": "clas-2026-ol-q2a",
+      "paperPdfPage": 4,
+      "schemePdfPage": 7,
+      "questionText": "Why is Aeneas carrying his father in Image B?",
+      "stem": null,
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-0-4",
+      "heading": "classical-studies-ordinary-world-of-heroes",
+      "sourceKeys": [
+        "image-b"
+      ],
+      "descriptor": "based on level of knowledge about scene in Aeneid / character of Aeneas",
+      "publishedEntry": "10 marks, based on level of knowledge about scene in Aeneid / character of Aeneas\n10 marks: partial/full\n5 marks: basic/very basic",
+      "bands": [
+        "10 marks: partial/full",
+        "5 marks: basic/very basic"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "image-b",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 2,
+          "region": [
+            0.12,
+            0.105,
+            0.8,
+            0.505
+          ],
+          "cropText": "B \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-b.png",
+          "imageSha256": "7a088a8221dd95ebe3f47ce3ef1ca7e965c39dcc0beffb66818091eb09d15feb",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q2b",
+      "id": "clas-2026-ol-q2b",
+      "paperPdfPage": 4,
+      "schemePdfPage": 7,
+      "questionText": "Briefly explain the connection between Aeneas and Augustus.",
+      "stem": null,
+      "totalMarks": 12,
+      "permittedMarks": [
+        0,
+        6,
+        10,
+        12
+      ],
+      "topicId": "classical-studies-0-4",
+      "heading": "classical-studies-ordinary-world-of-heroes",
+      "sourceKeys": [
+        "q2b-question"
+      ],
+      "descriptor": "banded, based on level of detail and understanding",
+      "publishedEntry": "12 marks banded, based on level of detail and understanding\n12 marks: partial/full\n10 marks: basic\n6 marks: very basic",
+      "bands": [
+        "12 marks: partial/full",
+        "10 marks: basic",
+        "6 marks: very basic"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q2b-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 4,
+          "region": [
+            0.09,
+            0.39099726371130866,
+            0.93,
+            0.41237493592033475
+          ],
+          "cropText": "(b) \nBriefly explain the connection between Aeneas and Augustus.   \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q2b-question.png",
+          "imageSha256": "1e1be945caca4264441062ddcc4f6c45472ad47ddb989899f3dd46e57515e924",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q2c",
+      "id": "clas-2026-ol-q2c",
+      "paperPdfPage": 4,
+      "schemePdfPage": 7,
+      "questionText": "Why do you think that Augustus decided to issue a coin with these two images on it?",
+      "stem": "Image B and Image C show the two sides of an ancient Roman coin. Image B is a scene from Virgil’s Aeneid and Image C is the face of Emperor Augustus.",
+      "totalMarks": 8,
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "topicId": "classical-studies-0-4",
+      "heading": "classical-studies-ordinary-world-of-heroes",
+      "sourceKeys": [
+        "images-bc"
+      ],
+      "descriptor": "based on expression of opinion and evidence used to support it.",
+      "publishedEntry": "8 marks, based on expression of opinion and evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic (general)\n2 marks: very basic",
+      "bands": [
+        "8 marks: partial/full (specific)",
+        "4 marks: basic (general)",
+        "2 marks: very basic"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "images-bc",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 2,
+          "region": [
+            0.12,
+            0.105,
+            0.8,
+            0.905
+          ],
+          "cropText": "B \nC \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/images-bc.png",
+          "imageSha256": "9fbf473f30384552942c94a0dec84fba838fd26b35e652ee3937c6413d0f1dd0",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image B and Image C show the two sides of an ancient Roman coin. Image B is a scene from Virgil’s Aeneid and Image C is the face of Emperor Augustus.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q3a",
+      "id": "clas-2026-ol-q3a",
+      "paperPdfPage": 5,
+      "schemePdfPage": 8,
+      "questionText": "Complete the grid below with information about the goddess of the temple in Image D.",
+      "stem": null,
+      "totalMarks": 6,
+      "permittedMarks": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "topicId": "classical-studies-3-0",
+      "heading": "classical-studies-ordinary-mythology",
+      "sourceKeys": [
+        "image-d"
+      ],
+      "descriptor": "2 marks each for name, domain and symbol (any valid answer)",
+      "publishedEntry": "6 marks: 2 marks each for name, domain and symbol (any valid answer)",
+      "bands": [],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "image-d",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 3,
+          "region": [
+            0.12,
+            0.11,
+            0.71,
+            0.515
+          ],
+          "cropText": "D \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-d.png",
+          "imageSha256": "349f3a9456c81855b80cc194e7265d43db7e7688210f784d287bb6e9936097ac",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Three separately priced grid fields.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q3c",
+      "id": "clas-2026-ol-q3c",
+      "paperPdfPage": 5,
+      "schemePdfPage": 8,
+      "questionText": "Write a note about the lives of the priestesses shown in Image E. You may include points on the following:\n• duties; family background; importance in society.",
+      "stem": null,
+      "totalMarks": 15,
+      "permittedMarks": [
+        0,
+        3,
+        7,
+        12,
+        15
+      ],
+      "topicId": "classical-studies-3-1",
+      "heading": "classical-studies-ordinary-temples",
+      "sourceKeys": [
+        "image-e"
+      ],
+      "descriptor": "banded, based on level of detailed knowledge of Vestal Virgins",
+      "publishedEntry": "15 marks banded, based on level of detailed knowledge of Vestal Virgins\n15 marks: full (specific)\n12 marks: partial (more generalised)\n7 marks: basic (very general)\n3 marks: very basic; identified as Vestal Virgins",
+      "bands": [
+        "15 marks: full (specific)",
+        "12 marks: partial (more generalised)",
+        "7 marks: basic (very general)",
+        "3 marks: very basic; identified as Vestal Virgins"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "image-e",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 3,
+          "region": [
+            0.09,
+            0.545,
+            0.915,
+            0.913
+          ],
+          "cropText": "E \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-e.png",
+          "imageSha256": "7cb5fd49ee3374b1ae25edfc40d3b6707d8b189170f8ceb61e9218177ff5de04",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "The three suggested headings are illustrative, not independently priced or a finite choice.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q4a",
+      "id": "clas-2026-ol-q4a",
+      "paperPdfPage": 6,
+      "schemePdfPage": 8,
+      "questionText": "How do Image F and Image G show the grief of the mourners? Refer to details in both images.",
+      "stem": "Image F and Image G show the prothesis (laying out) during an ancient Greek funeral.",
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-3-2",
+      "heading": "classical-studies-ordinary-funerary-practices",
+      "sourceKeys": [
+        "images-fg"
+      ],
+      "descriptor": "based on level of detail and focus on ‘grief’ in the image",
+      "publishedEntry": "10 marks, based on level of detail and focus on ‘grief’ in the image\n10 marks: partial/full (refers to both images)\n5 marks: basic/very basic",
+      "bands": [
+        "10 marks: partial/full (refers to both images)",
+        "5 marks: basic/very basic"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "images-fg",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 4,
+          "region": [
+            0.09,
+            0.12,
+            0.94,
+            0.885
+          ],
+          "cropText": "F \nG \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/images-fg.png",
+          "imageSha256": "2327ce232f8d80281db271a532387af585349894bf7f4c8f7f194c25eb5b546f",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image F and Image G show the prothesis (laying out) during an ancient Greek funeral.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q4c",
+      "id": "clas-2026-ol-q4c",
+      "paperPdfPage": 6,
+      "schemePdfPage": 8,
+      "questionText": "Which element of Greek or Roman funeral practices do you find most interesting? Give reasons for your answer.",
+      "stem": null,
+      "totalMarks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ],
+      "topicId": "classical-studies-3-2",
+      "heading": "classical-studies-ordinary-funerary-practices",
+      "sourceKeys": [
+        "q4c-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+      "bands": [
+        "8 marks: partial/full (specific)",
+        "4 marks: basic/very basic (general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q4c-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 6,
+          "region": [
+            0.09,
+            0.5439901827633239,
+            0.93,
+            0.5827550457662188
+          ],
+          "cropText": "(c) \nWhich element of Greek or Roman funeral practices do you find most interesting?  \nGive reasons for your answer. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q4c-question.png",
+          "imageSha256": "4175b686464a86ce63b4b8af20d6b8d9febdf95e9fff8aa6d91426ed23a26505",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q5c",
+      "id": "clas-2026-ol-q5c",
+      "paperPdfPage": 7,
+      "schemePdfPage": 8,
+      "questionText": "Do you agree with Socrates or Crito? Give a reason for your answer.",
+      "stem": "Context from parts (a) and (b):\narguments that Crito makes when trying to convince Socrates to escape from prison.\nreasons why Socrates will not let his friends take him out of prison.",
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        1,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-3-3",
+      "heading": "classical-studies-ordinary-philosophy",
+      "sourceKeys": [
+        "q5c-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: opinion stated",
+      "bands": [
+        "10 marks: partial/full (specific)",
+        "5 marks: basic/very basic (general)",
+        "1 mark: opinion stated"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q5c-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 7,
+          "region": [
+            0.09,
+            0.6337764495342191,
+            0.93,
+            0.6551541217432453
+          ],
+          "cropText": "(c) \nDo you agree with Socrates or Crito? Give a reason for your answer. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q5c-question.png",
+          "imageSha256": "d41c3489931caeb5a9316b538dec9e962e4aa1219513780ab32826e609ba4c37",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Context from parts (a) and (b):\narguments that Crito makes when trying to convince Socrates to escape from prison.\nreasons why Socrates will not let his friends take him out of prison.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q6b",
+      "id": "clas-2026-ol-q6b",
+      "paperPdfPage": 8,
+      "schemePdfPage": 9,
+      "questionText": "Based on your study of Euripides’ Medea or Sophocles’ Philoctetes, give an account of your favourite scene from the play.",
+      "stem": null,
+      "totalMarks": 12,
+      "permittedMarks": [
+        0,
+        6,
+        10,
+        12
+      ],
+      "topicId": "classical-studies-1-2",
+      "heading": "classical-studies-ordinary-greek-drama",
+      "sourceKeys": [
+        "q6b-question"
+      ],
+      "descriptor": "banded, based on level of detail and accuracy in account.",
+      "publishedEntry": "12 marks banded, based on level of detail and accuracy in account.\n12 marks: partial/full (specific)\n10 marks: basic (more generalised)\n6 marks: very basic (very general)",
+      "bands": [
+        "12 marks: partial/full (specific)",
+        "10 marks: basic (more generalised)",
+        "6 marks: very basic (very general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q6b-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 8,
+          "region": [
+            0.09,
+            0.2533964397222016,
+            0.93,
+            0.2921613027250965
+          ],
+          "cropText": "(b) \nBased on your study of Euripides’ Medea or Sophocles’ Philoctetes, give an account of your \nfavourite scene from the play. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q6b-question.png",
+          "imageSha256": "ca74bf0b277bda2b3df01ca86e1321de2d205363b280edd55db683cd82bbfbdd",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Open work/source choice or and/or remains one complete task; no combination expansion.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q6c",
+      "id": "clas-2026-ol-q6c",
+      "paperPdfPage": 8,
+      "schemePdfPage": 9,
+      "questionText": "Explain why the scene you chose for part (b) is your favourite scene.",
+      "stem": "Context from part (b):\nyour favourite scene from Euripides’ Medea or Sophocles’ Philoctetes.",
+      "totalMarks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ],
+      "topicId": "classical-studies-1-2",
+      "heading": "classical-studies-ordinary-greek-drama",
+      "sourceKeys": [
+        "q6c-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+      "bands": [
+        "8 marks: partial/full (specific)",
+        "4 marks: basic/very basic (general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q6c-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 8,
+          "region": [
+            0.09,
+            0.6101897685941211,
+            0.93,
+            0.6315674408031473
+          ],
+          "cropText": "(c) \nExplain why the scene you chose for part (b) is your favourite scene.  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q6c-question.png",
+          "imageSha256": "69e35152c9c61df48d02afb1e2b0a26d53720f5e88c91b01d9a561d54888d857",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Open work/source choice or and/or remains one complete task; no combination expansion.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Context from part (b):\nyour favourite scene from Euripides’ Medea or Sophocles’ Philoctetes.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q7c",
+      "id": "clas-2026-ol-q7c",
+      "paperPdfPage": 9,
+      "schemePdfPage": 9,
+      "questionText": "Based on your study of the Colosseum, which of these two buildings do you think is more impressive? Give reasons for your answer.",
+      "stem": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-1-3",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "sourceKeys": [
+        "images-jk"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n•  Indicative Material: engineering, architecture, seating capacity, events, significance of building to its society.",
+      "bands": [
+        "10 marks: partial/full (specific)",
+        "5 marks: basic/very basic (general)",
+        "•  Indicative Material: engineering, architecture, seating capacity, events, significance of building to its society."
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "images-jk",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 6,
+          "region": [
+            0.115,
+            0.115,
+            0.87,
+            0.905
+          ],
+          "cropText": "J \nK \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/images-jk.png",
+          "imageSha256": "3c82743796a7bb51fe922ab9811197f0fb718873e15d149d5dd695a0b1cfbcfe",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image J shows a reconstruction of the Colosseum in Rome. Image K shows a photograph of the Aviva Stadium in Dublin.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q7d",
+      "id": "clas-2026-ol-q7d",
+      "paperPdfPage": 9,
+      "schemePdfPage": 9,
+      "questionText": "Do you think that live entertainment is as important today as it was in ancient Rome? Explain your answer.",
+      "stem": null,
+      "totalMarks": 8,
+      "permittedMarks": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "topicId": "classical-studies-1-3",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "sourceKeys": [
+        "q7d-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)\n1 mark: yes/no",
+      "bands": [
+        "8 marks: partial/full (specific)",
+        "4 marks: basic/very basic (general)",
+        "1 mark: yes/no"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q7d-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 9,
+          "region": [
+            0.09,
+            0.6490972885892963,
+            0.93,
+            0.6878621515921912
+          ],
+          "cropText": "(d) \nDo you think that live entertainment is as important today as it was in ancient Rome?  \nExplain your answer.  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q7d-question.png",
+          "imageSha256": "31e0545a091179f45d3447a563512503988569099b8bd99c62f0274cff614854",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q8a",
+      "id": "clas-2026-ol-q8a",
+      "paperPdfPage": 10,
+      "schemePdfPage": 10,
+      "questionText": "What can we learn about gladiators from Image L and Image M? Support your answer with details from both images.",
+      "stem": "Image L and Image M are visual sources of gladiators in ancient Rome. Image L shows a piece of graffiti and Image M is a mosaic.",
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        2,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-1-3",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "sourceKeys": [
+        "images-lm"
+      ],
+      "descriptor": "based on level of detail in analysis of both images",
+      "publishedEntry": "10 marks: based on level of detail in analysis of both images\n10 marks: partial/full (refers to both images)\n5 marks: basic/very basic (some reference to either image)\n2 marks: writes generally about gladiators, no reference to image",
+      "bands": [
+        "10 marks: partial/full (refers to both images)",
+        "5 marks: basic/very basic (some reference to either image)",
+        "2 marks: writes generally about gladiators, no reference to image"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "images-lm",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 7,
+          "region": [
+            0.11,
+            0.11,
+            0.85,
+            0.89
+          ],
+          "cropText": "L \nM \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/images-lm.png",
+          "imageSha256": "a14b27996f8aa370694d1d4abe49848396d761f85008948de83c7d6db1fa2e9d",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image L and Image M are visual sources of gladiators in ancient Rome. Image L shows a piece of graffiti and Image M is a mosaic.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q8b",
+      "id": "clas-2026-ol-q8b",
+      "paperPdfPage": 10,
+      "schemePdfPage": 10,
+      "questionText": "Why do you think that graffiti and mosaics of gladiators were so popular in ancient Rome? Give reasons for your answer.",
+      "stem": null,
+      "totalMarks": 8,
+      "permittedMarks": [
+        0,
+        4,
+        8
+      ],
+      "topicId": "classical-studies-1-3",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "sourceKeys": [
+        "q8b-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "8 marks, based on expression of opinion and the evidence used to support it.\n8 marks: partial/full (specific)\n4 marks: basic/very basic (general)",
+      "bands": [
+        "8 marks: partial/full (specific)",
+        "4 marks: basic/very basic (general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q8b-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 10,
+          "region": [
+            0.09,
+            0.492683791208154,
+            0.93,
+            0.5314486542110488
+          ],
+          "cropText": "(b) \nWhy do you think that graffiti and mosaics of gladiators were so popular in ancient Rome?  \nGive reasons for your answer. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q8b-question.png",
+          "imageSha256": "80e00d1652b9156ee0351f5680063b0239e5054267ed74f8a9595ee66ae2f055",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q8c",
+      "id": "clas-2026-ol-q8c",
+      "paperPdfPage": 10,
+      "schemePdfPage": 10,
+      "questionText": "List four facts about chariot racing in the Circus Maximus.",
+      "stem": null,
+      "totalMarks": 12,
+      "permittedMarks": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "topicId": "classical-studies-1-3",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "sourceKeys": [
+        "q8c-question"
+      ],
+      "descriptor": "3 marks for each valid fact.",
+      "publishedEntry": "12 marks, 3 marks for each valid fact.",
+      "bands": [],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q8c-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 10,
+          "region": [
+            0.09,
+            0.6973394180986491,
+            0.93,
+            0.7187170903076752
+          ],
+          "cropText": "(c) \nList four facts about chariot racing in the Circus Maximus.  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q8c-question.png",
+          "imageSha256": "ea0264b7235c767ed2166ed5dfd0e1e9c39afdfba390ee350f6cdeac36f43e2f",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Four independently priced valid facts; no invented examples.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q9a",
+      "id": "clas-2026-ol-q9a",
+      "paperPdfPage": 11,
+      "schemePdfPage": 10,
+      "questionText": "Based on Image N and Image O, what impression do you get of Alexander’s and Caesar’s characters? Refer to details in both images to support your answer.",
+      "stem": "Image N shows Alexander with Darius’ body. Image O shows Caesar meeting with Vercingetorix.",
+      "totalMarks": 16,
+      "permittedMarks": [
+        0,
+        2,
+        6,
+        10,
+        12,
+        16
+      ],
+      "topicId": "classical-studies-2-2",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "sourceKeys": [
+        "image-n",
+        "image-o"
+      ],
+      "descriptor": "banded, based on expression of opinion and the evidence used to support it, including reference to detail in both images",
+      "publishedEntry": "16 marks banded, based on expression of opinion and the evidence used to support it, including reference to detail in both images\n16 marks: full (specific details both images)\n12 marks: partial (general details both images)\n10 marks: basic (reference to at least one image)\n6 marks: very basic (some reference to one image)\n2 marks: writes generally about Alexander or Caesar, no reference to image",
+      "bands": [
+        "16 marks: full (specific details both images)",
+        "12 marks: partial (general details both images)",
+        "10 marks: basic (reference to at least one image)",
+        "6 marks: very basic (some reference to one image)",
+        "2 marks: writes generally about Alexander or Caesar, no reference to image"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "image-n",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 8,
+          "region": [
+            0.16,
+            0.13,
+            0.78,
+            0.7
+          ],
+          "cropText": "N \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-n.png",
+          "imageSha256": "0249a749ca7e63e685ceedb9d077ee970a8de0b76da8e184f194913ff6ad4734",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        },
+        {
+          "key": "image-o",
+          "role": "illustrations",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+          "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+          "pdfPage": 9,
+          "region": [
+            0.09,
+            0.15,
+            0.89,
+            0.62
+          ],
+          "cropText": "O \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/image-o.png",
+          "imageSha256": "2ec6014b2ac6575ba3e9cffce2ee370697fc28a292ad63441a5c7599f4adf267",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level Paper X — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "No finite choice; answer the one complete printed task.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Image N shows Alexander with Darius’ body. Image O shows Caesar meeting with Vercingetorix.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q9b",
+      "id": "clas-2026-ol-q9b",
+      "paperPdfPage": 11,
+      "schemePdfPage": 10,
+      "questionText": "Answer (i) or (ii).\n(i) How does Alexander treat Darius and the Persians after he conquers them?\n\nOR\n\n(ii) How does Caesar treat Vercingetorix and the Gauls after he conquers them?",
+      "stem": null,
+      "totalMarks": 14,
+      "permittedMarks": [
+        0,
+        6,
+        11,
+        14
+      ],
+      "topicId": "classical-studies-2-3",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "sourceKeys": [
+        "q9b-question"
+      ],
+      "descriptor": "banded, based on level of understanding, supported by examples",
+      "publishedEntry": "14 marks banded, based on level of understanding, supported by examples\n14 marks: partial/full (specific, addresses full question)\n11 marks: basic (more generalised)\n6 marks: very basic (mostly general)",
+      "bands": [
+        "14 marks: partial/full (specific, addresses full question)",
+        "11 marks: basic (more generalised)",
+        "6 marks: very basic (mostly general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q9b-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 11,
+          "region": [
+            0.09,
+            0.49,
+            0.92,
+            0.58
+          ],
+          "cropText": "(b) \nAnswer (i) or (ii).  \n(i) \nHow does Alexander treat Darius and the Persians after he conquers them?  \nOR \n(ii)  How does Caesar treat Vercingetorix and the Gauls after he conquers them?  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q9b-question.png",
+          "imageSha256": "8e5d6872c50d7865aff708f9726e61bf72fbcc875733113a3df8be81e87596a8",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Choose one of two printed alternatives; same guidance and canonical topic, so retain both on one card.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q10a",
+      "id": "clas-2026-ol-q10a",
+      "paperPdfPage": 12,
+      "schemePdfPage": 10,
+      "questionText": "What impression do you get of Alexander’s or Caesar’s character from your chosen extract? Support your answer with reference to the extract.",
+      "stem": "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Plutarch, Alexander the Great ☐\n\nIn the matter of delicacies, too, Alexander himself, at all events, was master of his appetite, so that often, when the rarest fruits or fish were brought to him from the sea-coast, he would distribute them to each of his companions until he was the only one for whom nothing remained.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nCaesar would distribute rewards and honours, and his own share in all this wealth was no greater than what he bestowed on his soldiers who deserved it. And secondly, he showed that there was no danger which he was not willing to face, no form of hard work from which he excused himself.",
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-2-2",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "sourceKeys": [
+        "q10-passages"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)",
+      "bands": [
+        "10 marks: partial/full (specific)",
+        "5 marks: basic/very basic (general)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q10-passages",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 12,
+          "region": [
+            0.09,
+            0.09,
+            0.91,
+            0.35
+          ],
+          "cropText": " \nRead Extract A or Extract B and answer the questions that follow.  \nTick () the box of your chosen extract.  \n \nExtract A: Plutarch, Alexander the Great   \nIn the matter of delicacies, too, Alexander himself, at all events, was master of his appetite, so \nthat often, when the rarest fruits or fish were brought to him from the sea-coast, he would \ndistribute them to each of his companions until he was the only one for whom nothing \nremained. \n \nExtract B: Plutarch, Julius Caesar \nCaesar would distribute rewards and honours, and his own share in all this wealth was no \ngreater than what he bestowed on his soldiers who deserved it. And secondly, he showed that \nthere was no danger which he was not willing to face, no form of hard work from which he \nexcused himself. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q10-passages.png",
+          "imageSha256": "fd3b3405c47f09e9c588953e47e47ef59b9304723a288ff540f37da6fe139c49",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Open work/source choice or and/or remains one complete task; no combination expansion.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": "Read Extract A or Extract B and answer the questions that follow. Tick (✓) the box of your chosen extract.\n\nExtract A: Plutarch, Alexander the Great ☐\n\nIn the matter of delicacies, too, Alexander himself, at all events, was master of his appetite, so that often, when the rarest fruits or fish were brought to him from the sea-coast, he would distribute them to each of his companions until he was the only one for whom nothing remained.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nCaesar would distribute rewards and honours, and his own share in all this wealth was no greater than what he bestowed on his soldiers who deserved it. And secondly, he showed that there was no danger which he was not willing to face, no form of hard work from which he excused himself.",
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q10b",
+      "id": "clas-2026-ol-q10b",
+      "paperPdfPage": 12,
+      "schemePdfPage": 10,
+      "questionText": "Do you find ancient sources on Alexander and/or Caesar reliable? Give a reason for your answer.",
+      "stem": null,
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        1,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-2-4",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "sourceKeys": [
+        "q10b-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific)\n5 marks: basic/very basic (general)\n1 mark: yes/no",
+      "bands": [
+        "10 marks: partial/full (specific)",
+        "5 marks: basic/very basic (general)",
+        "1 mark: yes/no"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q10b-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 12,
+          "region": [
+            0.09,
+            0.6270780223565543,
+            0.93,
+            0.6659141413672803
+          ],
+          "cropText": "(b)  Do you find ancient sources on Alexander and/or Caesar reliable?  \nGive a reason for your answer. \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q10b-question.png",
+          "imageSha256": "39e546e97ec3495ae6bebb2f2bef8c9cc10851528350206d7d454a7a742cd6ff",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Open work/source choice or and/or remains one complete task; no combination expansion.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    },
+    {
+      "key": "q10c",
+      "id": "clas-2026-ol-q10c",
+      "paperPdfPage": 13,
+      "schemePdfPage": 10,
+      "questionText": "What is your opinion of the achievements of Alexander or Caesar? Support your answer with at least one example.",
+      "stem": null,
+      "totalMarks": 10,
+      "permittedMarks": [
+        0,
+        2,
+        5,
+        10
+      ],
+      "topicId": "classical-studies-2-1",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "sourceKeys": [
+        "q10c-question"
+      ],
+      "descriptor": "based on expression of opinion and the evidence used to support it.",
+      "publishedEntry": "10 marks, based on expression of opinion and the evidence used to support it.\n10 marks: partial/full (specific example)\n5 marks: basic (example)\n2 marks: very basic (no example)",
+      "bands": [
+        "10 marks: partial/full (specific example)",
+        "5 marks: basic (example)",
+        "2 marks: very basic (no example)"
+      ],
+      "generalZeroPdfPage": 7,
+      "generalZeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+      "sourceRegions": [
+        {
+          "key": "q10c-question",
+          "role": "paper",
+          "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+          "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+          "pdfPage": 13,
+          "region": [
+            0.09,
+            0.06662675943623812,
+            0.93,
+            0.10539162243913301
+          ],
+          "cropText": "(c)  \nWhat is your opinion of the achievements of Alexander or Caesar? Support your answer with \nat least one example.  \n",
+          "reviewPath": "scripts/markbank/authoring/reviews/classical-ordinary-guidance-20261202/q10c-question.png",
+          "imageSha256": "47a8971058031c5d13524d437b425dec3c0b0a4c0b143e48b5bb682760a9fcc9",
+          "visuallyChecked": true,
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "neighbouringQuestionsExcluded": true
+        }
+      ],
+      "selection": "Open work/source choice or and/or remains one complete task; no combination expansion.",
+      "assessment": "Whole-response criterion; every permitted award is printed in its scheme entry, plus the printed general zero.",
+      "necessaryContext": null,
+      "section11": "Exact own task, scheme entry and required source only; neighbouring assessed asks excluded."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-02T11:27:37.391250+00:00",
+  "main": "eb96c1971bf16efe5b6e7ea3334e6c432519dc35",
+  "acceptedSource": "51bea8570c5874820d28a31b72ad43b07f83d98f",
+  "cards": 625,
+  "allAcceptedObjectsOrderJoinsFiguresExact": true,
+  "incomingFilesExactMain": [
+    "components/PaperTrail/ReviseByTopic.tsx",
+    "components/PaperTrail/atlasModel.ts",
+    "components/PaperTrail/index.tsx",
+    "components/PaperTrail/topics.ts",
+    "scripts/serving/atlas-handoff-review-20261202.json",
+    "test/atlasSharedTopicLabel.test.ts",
+    "test/paperTrailNavigation.test.tsx",
+    "test/reviseByTopic.smoke.test.tsx"
+  ],
+  "checks": "atlas-main-check-exits.jsonl",
+  "liveVerified": false
+}

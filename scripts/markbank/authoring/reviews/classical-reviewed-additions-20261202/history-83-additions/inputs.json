@@ -1,0 +1,10 @@
+{
+  "higherHead": "04ea8db26ae04ba5445d38ec8f3ffe5674519fef",
+  "ordinaryHead": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+  "mainHead": "4204d81d5a690233138fccacf404fec7e4535ebf",
+  "authoredUnion": 599,
+  "originalCards": 516,
+  "higherAdditions": 32,
+  "ordinaryAdditions": 51,
+  "notes": "Only matching full source objects/joins are unified. Generated outputs are rebuilt. No QA or design branch is included."
+}

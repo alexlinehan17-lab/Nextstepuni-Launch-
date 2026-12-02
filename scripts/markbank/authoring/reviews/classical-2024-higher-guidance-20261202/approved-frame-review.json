@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-02T06:48:53.239057+00:00",
+  "sourceHead": "8aa7b2f8198a142f892bb98acb7ca3fc4d23e501",
+  "qaHead": "b7e1837308bdba3a76826988e83ea8a26e0e8eae",
+  "runId": 46825600622,
+  "artifactId": 15576749716,
+  "artifactSha256": "265fad1c8567ecac7b65c081cd5e0152cba46de9c0e5eeb93c01d5cf9ea3e853",
+  "artifactRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46825600622",
+  "automatedModesPassed": 12,
+  "browserErrors": 0,
+  "writes": 0,
+  "actualComparisonSheetsInspected": 22,
+  "capturedPngs": 252,
+  "remainingComparisonSheets": "Additional intermediate/duplicate stages not claimed inspected; complete own text, guides and states are readable in the selected22sheets.",
+  "scopedContentSourceScoringAndLayout": "PASS",
+  "currentDesignProof": "current-design-equivalence.json, scoped to these3criterion cards",
+  "sharedNumericCopy": "OPEN audit-owned: Select the points / Tap every point / Select all / No points selected remain inappropriate for numeric-only controls.",
+  "releaseAcceptance": false,
+  "liveVerified": false,
+  "scope": "Three new2024Higher tasks. Full old599preservation and independent source acceptance retained. Existing failed/cancelled runs retained; this replay corrects the missingQ7intro."
+}

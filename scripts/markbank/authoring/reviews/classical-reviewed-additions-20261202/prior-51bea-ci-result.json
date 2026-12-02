@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-12-02T11:29:06.327416+00:00",
+  "head": "51bea8570c5874820d28a31b72ad43b07f83d98f",
+  "run": 46866293746,
+  "job": 143408448573,
+  "result": "FAIL",
+  "passed": [
+    "functions",
+    "lint",
+    "types",
+    "test types",
+    "full tests",
+    "web build",
+    "Android sync",
+    "asset prune",
+    "CodeQL",
+    "browser review"
+  ],
+  "failed": "Android Gradle dependency resolution: Maven Central HTTP429 Too Many Requests",
+  "log": "prior-51bea-android-failure.log",
+  "logSha256": "1aebeb6e7439f6cf1a016cdc388dc366dee16c1e5f8b277e644e247a259b4fdd",
+  "nextAction": "Current-main integration successor will rerun required CI; no gate waived and no retry of superseded head."
+}

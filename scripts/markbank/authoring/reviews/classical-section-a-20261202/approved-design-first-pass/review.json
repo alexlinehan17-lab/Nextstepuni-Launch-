@@ -1,0 +1,29 @@
+{
+  "run": 46790502506,
+  "qaHead": "136b7843607720bf5017a05f9f1c1fae34b4a5f7",
+  "sourceHeads": {
+    "sectionA": "29fb8ed7db794575f24238b7e0d29a8d084c863d",
+    "headings": "b919f1320a284e85ce2cae826854cedae5973fe3"
+  },
+  "checkedAt": "2026-12-02T02:07:33.288747+00:00",
+  "browserCases": 24,
+  "exactSourceDeckProvenance": "PASS (29fb)",
+  "errors": 0,
+  "writes": 0,
+  "comparisonSheetsInspected": 16,
+  "acceptedScope": [
+    "All six named Q7 choices and its two 10-mark response slots readable in phone/laptop light/dark.",
+    "Q8(a/c) own asks reachable after complete Plutarch passages; neutral prior-author context retained. Q8(b) keeps only the two necessary Plutarch headings and its own ask.",
+    "Complete original A/B reader independently inspected in all four modes, with no sibling ask; both full passages and choice boxes retained.",
+    "Sparse 0/2/4/7 and 0/1 awards, full 12-mark comparison range and selected states inspected in all four modes.",
+    "Two duplicated analytical headings removed once; original 9+8+8 and 10+10 allocations and complete guidance retained. Actual selected group viewports show every control in all four modes."
+  ],
+  "remaining": [
+    "Shared numeric assessment still instructs students to select/tap points; audit owns correction.",
+    "Untouched part aggregate display still shows zero before selection; shared correction pending.",
+    "Tall element full-answer captures clip offscreen material and are not whole-block proof. Actual group viewports establish control visibility.",
+    "Independent source review, final shared-code/current-main checks and live verification remain."
+  ],
+  "fullVisualAcceptance": false,
+  "liveVerified": false
+}

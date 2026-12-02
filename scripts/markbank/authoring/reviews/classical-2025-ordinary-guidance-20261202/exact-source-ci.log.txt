@@ -1,0 +1,357 @@
+﻿2026-12-02T05:12:59.7019897Z Current runner version: '2.338.2'
+2026-12-02T05:12:59.7042413Z ##[group]Runner Image Provisioner
+2026-12-02T05:12:59.7043138Z Hosted Compute Agent
+2026-12-02T05:12:59.7043536Z Version: 20261111.635
+2026-12-02T05:12:59.7044267Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T05:12:59.7044821Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T05:12:59.7045338Z Worker ID: {8ab8f2f7-7b22-49d8-9a93-2cef7127fe5c}
+2026-12-02T05:12:59.7045881Z Region: centralus
+2026-12-02T05:12:59.7046272Z Cloud: Azure
+2026-12-02T05:12:59.7046694Z ##[endgroup]
+2026-12-02T05:12:59.7047688Z ##[group]Operating System
+2026-12-02T05:12:59.7048184Z Ubuntu
+2026-12-02T05:12:59.7048605Z 26.04.1
+2026-12-02T05:12:59.7048968Z LTS
+2026-12-02T05:12:59.7049390Z ##[endgroup]
+2026-12-02T05:12:59.7049777Z ##[group]Runner Image
+2026-12-02T05:12:59.7050181Z Image: ubuntu-26.04
+2026-12-02T05:12:59.7050745Z Version: 20261122.9.1
+2026-12-02T05:12:59.7051623Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-02T05:12:59.7052678Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-02T05:12:59.7053316Z ##[endgroup]
+2026-12-02T05:12:59.7054329Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T05:12:59.7056284Z Contents: read
+2026-12-02T05:12:59.7056740Z Metadata: read
+2026-12-02T05:12:59.7057131Z ##[endgroup]
+2026-12-02T05:12:59.7058874Z Secret source: Actions
+2026-12-02T05:12:59.7059530Z Cache mode: write
+2026-12-02T05:12:59.7060051Z Prepare workflow directory
+2026-12-02T05:12:59.7334883Z Prepare all required actions
+2026-12-02T05:12:59.7389149Z Getting action download info
+2026-12-02T05:13:00.0207888Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-02T05:13:00.1231241Z Download action repository 'actions/setup-node@820762786026740c76f36085b0efc47a31fe5020' (SHA:820762786026740c76f36085b0efc47a31fe5020)
+2026-12-02T05:13:00.3598166Z Complete job name: release-deck-provenance
+2026-12-02T05:13:00.4234555Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-02T05:13:00.4235227Z with:
+2026-12-02T05:13:00.4235551Z   ref: e1d486f01b58327bfba6e751004945cd18c6823b
+2026-12-02T05:13:00.4235991Z   repository: alexlinehan17-lab/Nextstepuni-Launch-
+2026-12-02T05:13:00.4238827Z   token: ***
+2026-12-02T05:13:00.4239112Z   ssh-strict: true
+2026-12-02T05:13:00.4239402Z   ssh-user: git
+2026-12-02T05:13:00.4239702Z   persist-credentials: true
+2026-12-02T05:13:00.4240025Z   clean: true
+2026-12-02T05:13:00.4240324Z   sparse-checkout-cone-mode: true
+2026-12-02T05:13:00.4240663Z   fetch-depth: 1
+2026-12-02T05:13:00.4240959Z   fetch-tags: false
+2026-12-02T05:13:00.4241250Z   show-progress: true
+2026-12-02T05:13:00.4241542Z   lfs: false
+2026-12-02T05:13:00.4241816Z   submodules: false
+2026-12-02T05:13:00.4242113Z   set-safe-directory: true
+2026-12-02T05:13:00.4242445Z   allow-unsafe-pr-checkout: false
+2026-12-02T05:13:00.4242870Z ##[endgroup]
+2026-12-02T05:13:00.7835136Z Syncing repository: alexlinehan17-lab/Nextstepuni-Launch-
+2026-12-02T05:13:00.7836791Z ##[group]Getting Git version info
+2026-12-02T05:13:00.7837372Z Working directory is '/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-'
+2026-12-02T05:13:00.7838175Z [command]/usr/bin/git version
+2026-12-02T05:13:00.7902363Z git version 2.56.1
+2026-12-02T05:13:00.7919304Z ##[endgroup]
+2026-12-02T05:13:00.7930102Z Temporarily overriding HOME='/home/runner/work/_temp/d5bd00aa-a0c9-43bf-aaaf-8575d58a16f1' before making global git config changes
+2026-12-02T05:13:00.7931745Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T05:13:00.7935953Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+2026-12-02T05:13:00.8016140Z Deleting the contents of '/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-'
+2026-12-02T05:13:00.8019700Z ##[group]Determining repository object format
+2026-12-02T05:13:00.8021451Z ##[endgroup]
+2026-12-02T05:13:00.8022350Z ##[group]Initializing the repository
+2026-12-02T05:13:00.8026926Z [command]/usr/bin/git init /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+2026-12-02T05:13:00.8204993Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T05:13:00.8206524Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T05:13:00.8207757Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T05:13:00.8208629Z hint: call:
+2026-12-02T05:13:00.8209089Z hint:
+2026-12-02T05:13:00.8209729Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T05:13:00.8210478Z hint:
+2026-12-02T05:13:00.8211189Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T05:13:00.8212279Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T05:13:00.8213188Z hint:
+2026-12-02T05:13:00.8213712Z hint: 	git branch -m <name>
+2026-12-02T05:13:00.8214567Z hint:
+2026-12-02T05:13:00.8215271Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T05:13:00.8216764Z Initialized empty Git repository in /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/
+2026-12-02T05:13:00.8233709Z [command]/usr/bin/git remote add origin https://github.com/alexlinehan17-lab/Nextstepuni-Launch-
+2026-12-02T05:13:00.8303754Z ##[endgroup]
+2026-12-02T05:13:00.8304635Z ##[group]Disabling automatic garbage collection
+2026-12-02T05:13:00.8307047Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T05:13:00.8356749Z ##[endgroup]
+2026-12-02T05:13:00.8358413Z ##[group]Setting up auth
+2026-12-02T05:13:00.8359226Z Removing SSH command configuration
+2026-12-02T05:13:00.8362950Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T05:13:00.8422610Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T05:13:00.8896014Z Removing HTTP extra header
+2026-12-02T05:13:00.8901386Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T05:13:00.8938789Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T05:13:00.9211537Z Removing includeIf entries pointing to credentials config files
+2026-12-02T05:13:00.9216167Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T05:13:00.9257659Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T05:13:00.9588354Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T05:13:00.9647199Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path /home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:13:00.9691416Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:13:00.9739923Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:13:00.9781566Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:13:00.9819778Z ##[endgroup]
+2026-12-02T05:13:00.9820709Z ##[group]Fetching the repository
+2026-12-02T05:13:00.9827038Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin e1d486f01b58327bfba6e751004945cd18c6823b
+2026-12-02T05:14:20.0783808Z From https://github.com/alexlinehan17-lab/Nextstepuni-Launch-
+2026-12-02T05:14:20.0789581Z  * branch              e1d486f01b58327bfba6e751004945cd18c6823b -> FETCH_HEAD
+2026-12-02T05:14:20.0792095Z [command]/usr/bin/git rev-parse --verify --quiet e1d486f01b58327bfba6e751004945cd18c6823b^{object}
+2026-12-02T05:14:20.0823045Z e1d486f01b58327bfba6e751004945cd18c6823b
+2026-12-02T05:14:20.0826696Z ##[endgroup]
+2026-12-02T05:14:20.0827191Z ##[group]Determining the checkout info
+2026-12-02T05:14:20.0828074Z ##[endgroup]
+2026-12-02T05:14:20.0832749Z [command]/usr/bin/git sparse-checkout disable
+2026-12-02T05:14:20.0902049Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-02T05:14:20.0935744Z ##[group]Checking out the ref
+2026-12-02T05:14:20.0939267Z [command]/usr/bin/git checkout --progress --force e1d486f01b58327bfba6e751004945cd18c6823b
+2026-12-02T05:14:22.1523191Z Updating files:   5% (2172/40901)
+2026-12-02T05:14:23.1682925Z Updating files:   5% (2189/40901)
+2026-12-02T05:14:24.1840448Z Updating files:   5% (2206/40901)
+2026-12-02T05:14:25.2478498Z Updating files:   5% (2221/40901)
+2026-12-02T05:14:25.6624729Z Updating files:   5% (2227/40901)
+2026-12-02T05:14:26.0339070Z Updating files:   6% (2455/40901)
+2026-12-02T05:14:26.1480469Z Updating files:   7% (2864/40901)
+2026-12-02T05:14:26.4022116Z Updating files:   7% (2916/40901)
+2026-12-02T05:14:26.5318681Z Updating files:   8% (3273/40901)
+2026-12-02T05:14:26.6668352Z Updating files:   9% (3682/40901)
+2026-12-02T05:14:27.1499829Z Updating files:  10% (4091/40901)
+2026-12-02T05:14:27.3159528Z Updating files:  10% (4384/40901)
+2026-12-02T05:14:27.3581740Z Updating files:  11% (4500/40901)
+2026-12-02T05:14:27.6210479Z Updating files:  12% (4909/40901)
+2026-12-02T05:14:28.1477551Z Updating files:  13% (5318/40901)
+2026-12-02T05:14:28.2110901Z Updating files:  13% (5699/40901)
+2026-12-02T05:14:28.5933780Z Updating files:  14% (5727/40901)
+2026-12-02T05:14:28.8049350Z Updating files:  15% (6136/40901)
+2026-12-02T05:14:29.0060859Z Updating files:  16% (6545/40901)
+2026-12-02T05:14:29.1070135Z Updating files:  17% (6954/40901)
+2026-12-02T05:14:29.1474970Z Updating files:  18% (7363/40901)
+2026-12-02T05:14:29.2061262Z Updating files:  18% (7523/40901)
+2026-12-02T05:14:29.3285564Z Updating files:  19% (7772/40901)
+2026-12-02T05:14:29.4570102Z Updating files:  20% (8181/40901)
+2026-12-02T05:14:29.7092428Z Updating files:  21% (8590/40901)
+2026-12-02T05:14:30.1548009Z Updating files:  22% (8999/40901)
+2026-12-02T05:14:30.2488986Z Updating files:  22% (9333/40901)
+2026-12-02T05:14:30.8813753Z Updating files:  23% (9408/40901)
+2026-12-02T05:14:31.1479730Z Updating files:  24% (9817/40901)
+2026-12-02T05:14:31.5248771Z Updating files:  24% (9974/40901)
+2026-12-02T05:14:32.0040242Z Updating files:  25% (10226/40901)
+2026-12-02T05:14:32.1476795Z Updating files:  26% (10635/40901)
+2026-12-02T05:14:32.1634167Z Updating files:  26% (11026/40901)
+2026-12-02T05:14:32.3685695Z Updating files:  27% (11044/40901)
+2026-12-02T05:14:32.5265110Z Updating files:  28% (11453/40901)
+2026-12-02T05:14:32.8038497Z Updating files:  29% (11862/40901)
+2026-12-02T05:14:33.1538849Z Updating files:  30% (12271/40901)
+2026-12-02T05:14:33.4556101Z Updating files:  30% (12518/40901)
+2026-12-02T05:14:33.8543427Z Updating files:  31% (12680/40901)
+2026-12-02T05:14:34.1232230Z Updating files:  32% (13089/40901)
+2026-12-02T05:14:34.1502141Z Updating files:  33% (13498/40901)
+2026-12-02T05:14:34.5202025Z Updating files:  33% (13506/40901)
+2026-12-02T05:14:34.7250248Z Updating files:  34% (13907/40901)
+2026-12-02T05:14:34.8363229Z Updating files:  35% (14316/40901)
+2026-12-02T05:14:35.0156095Z Updating files:  36% (14725/40901)
+2026-12-02T05:14:35.1172444Z Updating files:  37% (15134/40901)
+2026-12-02T05:14:35.1507898Z Updating files:  38% (15543/40901)
+2026-12-02T05:14:35.2622128Z Updating files:  38% (15597/40901)
+2026-12-02T05:14:35.4566742Z Updating files:  39% (15952/40901)
+2026-12-02T05:14:35.5857630Z Updating files:  40% (16361/40901)
+2026-12-02T05:14:35.6982901Z Updating files:  41% (16770/40901)
+2026-12-02T05:14:35.7903917Z Updating files:  42% (17179/40901)
+2026-12-02T05:14:35.8985364Z Updating files:  43% (17588/40901)
+2026-12-02T05:14:35.9873132Z Updating files:  44% (17997/40901)
+2026-12-02T05:14:36.0978505Z Updating files:  45% (18406/40901)
+2026-12-02T05:14:36.1497647Z Updating files:  46% (18815/40901)
+2026-12-02T05:14:36.1756388Z Updating files:  46% (19078/40901)
+2026-12-02T05:14:36.2419493Z Updating files:  47% (19224/40901)
+2026-12-02T05:14:36.3159229Z Updating files:  48% (19633/40901)
+2026-12-02T05:14:36.4627171Z Updating files:  49% (20042/40901)
+2026-12-02T05:14:36.5568318Z Updating files:  50% (20451/40901)
+2026-12-02T05:14:36.6852809Z Updating files:  51% (20860/40901)
+2026-12-02T05:14:36.7866516Z Updating files:  52% (21269/40901)
+2026-12-02T05:14:36.8974716Z Updating files:  53% (21678/40901)
+2026-12-02T05:14:37.0131710Z Updating files:  54% (22087/40901)
+2026-12-02T05:14:37.1179078Z Updating files:  55% (22496/40901)
+2026-12-02T05:14:37.1473082Z Updating files:  56% (22905/40901)
+2026-12-02T05:14:37.1753070Z Updating files:  56% (23073/40901)
+2026-12-02T05:14:37.2198621Z Updating files:  57% (23314/40901)
+2026-12-02T05:14:37.3314752Z Updating files:  58% (23723/40901)
+2026-12-02T05:14:37.4906721Z Updating files:  59% (24132/40901)
+2026-12-02T05:14:37.5878709Z Updating files:  60% (24541/40901)
+2026-12-02T05:14:37.7188442Z Updating files:  61% (24950/40901)
+2026-12-02T05:14:37.9549301Z Updating files:  62% (25359/40901)
+2026-12-02T05:14:38.1475728Z Updating files:  63% (25768/40901)
+2026-12-02T05:14:38.1632807Z Updating files:  63% (26139/40901)
+2026-12-02T05:14:38.4260352Z Updating files:  64% (26177/40901)
+2026-12-02T05:14:38.7462185Z Updating files:  65% (26586/40901)
+2026-12-02T05:14:38.8199485Z Updating files:  66% (26995/40901)
+2026-12-02T05:14:38.8344891Z Updating files:  67% (27404/40901)
+2026-12-02T05:14:38.8469332Z Updating files:  68% (27813/40901)
+2026-12-02T05:14:38.8597768Z Updating files:  69% (28222/40901)
+2026-12-02T05:14:38.8722434Z Updating files:  70% (28631/40901)
+2026-12-02T05:14:38.8848375Z Updating files:  71% (29040/40901)
+2026-12-02T05:14:38.8986274Z Updating files:  72% (29449/40901)
+2026-12-02T05:14:38.9146903Z Updating files:  73% (29858/40901)
+2026-12-02T05:14:39.1502333Z Updating files:  74% (30267/40901)
+2026-12-02T05:14:39.2484498Z Updating files:  74% (30634/40901)
+2026-12-02T05:14:39.9338816Z Updating files:  75% (30676/40901)
+2026-12-02T05:14:39.9822141Z Updating files:  76% (31085/40901)
+2026-12-02T05:14:40.0246042Z Updating files:  77% (31494/40901)
+2026-12-02T05:14:40.0787404Z Updating files:  78% (31903/40901)
+2026-12-02T05:14:40.1405065Z Updating files:  79% (32312/40901)
+2026-12-02T05:14:40.1471539Z Updating files:  80% (32721/40901)
+2026-12-02T05:14:40.2902691Z Updating files:  80% (32793/40901)
+2026-12-02T05:14:40.7933890Z Updating files:  81% (33130/40901)
+2026-12-02T05:14:41.1474962Z Updating files:  82% (33539/40901)
+2026-12-02T05:14:41.1976983Z Updating files:  82% (33876/40901)
+2026-12-02T05:14:41.4880900Z Updating files:  83% (33948/40901)
+2026-12-02T05:14:41.8234877Z Updating files:  84% (34357/40901)
+2026-12-02T05:14:41.9979331Z Updating files:  85% (34766/40901)
+2026-12-02T05:14:42.1147386Z Updating files:  86% (35175/40901)
+2026-12-02T05:14:42.1472686Z Updating files:  87% (35584/40901)
+2026-12-02T05:14:42.3425553Z Updating files:  87% (35615/40901)
+2026-12-02T05:14:42.4174377Z Updating files:  88% (35993/40901)
+2026-12-02T05:14:42.4326662Z Updating files:  89% (36402/40901)
+2026-12-02T05:14:42.4467414Z Updating files:  90% (36811/40901)
+2026-12-02T05:14:42.4610722Z Updating files:  91% (37220/40901)
+2026-12-02T05:14:42.4754678Z Updating files:  92% (37629/40901)
+2026-12-02T05:14:42.4892050Z Updating files:  93% (38038/40901)
+2026-12-02T05:14:42.5037098Z Updating files:  94% (38447/40901)
+2026-12-02T05:14:42.5175181Z Updating files:  95% (38856/40901)
+2026-12-02T05:14:42.5335012Z Updating files:  96% (39265/40901)
+2026-12-02T05:14:42.5614905Z Updating files:  97% (39674/40901)
+2026-12-02T05:14:42.5899345Z Updating files:  98% (40083/40901)
+2026-12-02T05:14:42.6442911Z Updating files:  99% (40492/40901)
+2026-12-02T05:14:42.6443765Z Updating files: 100% (40901/40901)
+2026-12-02T05:14:42.6444663Z Updating files: 100% (40901/40901), done.
+2026-12-02T05:14:42.7207595Z Note: switching to 'e1d486f01b58327bfba6e751004945cd18c6823b'.
+2026-12-02T05:14:42.7208200Z 
+2026-12-02T05:14:42.7208602Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-02T05:14:42.7209314Z changes and commit them, and you can discard any commits you make in this
+2026-12-02T05:14:42.7209834Z state without impacting any branches by switching back to a branch.
+2026-12-02T05:14:42.7210103Z 
+2026-12-02T05:14:42.7210292Z If you want to create a new branch to retain commits you create, you may
+2026-12-02T05:14:42.7210796Z do so (now or later) by using -c with the switch command. Example:
+2026-12-02T05:14:42.7211193Z 
+2026-12-02T05:14:42.7211319Z   git switch -c <new-branch-name>
+2026-12-02T05:14:42.7211492Z 
+2026-12-02T05:14:42.7211595Z Or undo this operation with:
+2026-12-02T05:14:42.7309017Z 
+2026-12-02T05:14:42.7309261Z   git switch -
+2026-12-02T05:14:42.7309441Z 
+2026-12-02T05:14:42.7309668Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-02T05:14:42.7309983Z 
+2026-12-02T05:14:42.7310249Z HEAD is now at e1d486f0 Add fourteen complete 2025 Ordinary Classical tasks and source guidance
+2026-12-02T05:14:42.7333328Z ##[endgroup]
+2026-12-02T05:14:42.7334215Z [command]/usr/bin/git log -1 --format=%H
+2026-12-02T05:14:42.7334522Z e1d486f01b58327bfba6e751004945cd18c6823b
+2026-12-02T05:14:42.7633619Z ##[group]Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+2026-12-02T05:14:42.7634171Z with:
+2026-12-02T05:14:42.7634384Z   node-version: 22
+2026-12-02T05:14:42.7634604Z   cache: npm
+2026-12-02T05:14:42.7634839Z   check-latest: false
+2026-12-02T05:14:42.7637886Z   token: ***
+2026-12-02T05:14:42.7638112Z   package-manager-cache: true
+2026-12-02T05:14:42.7638372Z ##[endgroup]
+2026-12-02T05:14:42.8780291Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+2026-12-02T05:14:42.8782867Z ##[group]Environment details
+2026-12-02T05:14:43.2854678Z node: v22.23.5
+2026-12-02T05:14:43.2854972Z npm: 10.9.9
+2026-12-02T05:14:43.2855166Z yarn: 1.22.22
+2026-12-02T05:14:43.2855888Z ##[endgroup]
+2026-12-02T05:14:43.2869183Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+2026-12-02T05:14:43.3774822Z /home/runner/.npm
+2026-12-02T05:14:43.5524727Z Cache hit for: node-cache-Linux-x64-npm-e48b65cdf0a9367f2a6584cb0fb2be2667bf39fdd18020924572864d6988e0e9
+2026-12-02T05:14:45.0821343Z Received 134217728 of 227314374 (59.0%), 95.8 MBs/sec
+2026-12-02T05:14:45.4754391Z Received 227314374 of 227314374 (100.0%), 125.3 MBs/sec
+2026-12-02T05:14:45.4756116Z Cache Size: ~217 MB (227314374 B)
+2026-12-02T05:14:45.4780125Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ea3a5bd2-cd07-4970-a2b3-94e075640e45/cache.tzst -P -C /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch- --use-compress-program unzstd
+2026-12-02T05:14:46.4193848Z Cache restored successfully
+2026-12-02T05:14:46.4324924Z Cache restored from key: node-cache-Linux-x64-npm-e48b65cdf0a9367f2a6584cb0fb2be2667bf39fdd18020924572864d6988e0e9
+2026-12-02T05:14:46.5133596Z ##[group]Run npm ci
+2026-12-02T05:14:46.5133873Z npm ci
+2026-12-02T05:14:46.5218988Z shell: /usr/bin/bash -e {0}
+2026-12-02T05:14:46.5219202Z ##[endgroup]
+2026-12-02T05:14:53.2257290Z npm warn deprecated source-map@0.8.0-beta.0: The work that was done in this beta branch won't be included in future versions
+2026-12-02T05:14:53.7714523Z npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-02T05:14:53.9752016Z npm warn deprecated json-ptr@3.1.1: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+2026-12-02T05:14:54.9126697Z npm warn deprecated glob@11.1.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-02T05:14:54.9232197Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-02T05:14:54.9241686Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-02T05:14:54.9243830Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-02T05:14:54.9246088Z npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-02T05:15:05.3140873Z 
+2026-12-02T05:15:05.3148154Z added 1426 packages, and audited 1427 packages in 19s
+2026-12-02T05:15:05.3148430Z 
+2026-12-02T05:15:05.3148555Z 251 packages are looking for funding
+2026-12-02T05:15:05.3148935Z   run `npm fund` for details
+2026-12-02T05:15:05.5014590Z 
+2026-12-02T05:15:05.5015425Z 32 moderate severity vulnerabilities
+2026-12-02T05:15:05.5015679Z 
+2026-12-02T05:15:05.5016007Z To address issues that do not require attention, run:
+2026-12-02T05:15:05.5016381Z   npm audit fix
+2026-12-02T05:15:05.5016563Z 
+2026-12-02T05:15:05.5016796Z To address all issues (including breaking changes), run:
+2026-12-02T05:15:05.5017131Z   npm audit fix --force
+2026-12-02T05:15:05.5017235Z 
+2026-12-02T05:15:05.5017326Z Run `npm audit` for details.
+2026-12-02T05:15:05.6919518Z ##[group]Run npx --no-install vitest run test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts test/classical2025OrdinaryGuidance.test.ts test/classical2025OrdinaryTopicFiling.test.ts --maxWorkers=1
+2026-12-02T05:15:05.6920621Z npx --no-install vitest run test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts test/classical2025OrdinaryGuidance.test.ts test/classical2025OrdinaryTopicFiling.test.ts --maxWorkers=1
+2026-12-02T05:15:05.7011372Z shell: /usr/bin/bash -e {0}
+2026-12-02T05:15:05.7011606Z ##[endgroup]
+2026-12-02T05:15:06.2716034Z 
+2026-12-02T05:15:06.2718852Z  RUN  v4.1.11 /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+2026-12-02T05:15:06.2719447Z 
+2026-12-02T05:15:50.4571388Z  ✓ test/markBankCardPreservation.test.ts (135 tests) 735ms
+2026-12-02T05:16:24.2584588Z  ✓ test/markBankDeck.test.ts (107 tests) 23806ms
+2026-12-02T05:16:24.2585188Z      ✓ every marking point appears in its own scheme  22532ms
+2026-12-02T05:16:48.8823360Z  ✓ test/curriculumRegistry.test.ts (17 tests) 23910ms
+2026-12-02T05:16:48.8826645Z      ✓ resolves every Mark Bank card into the correct canonical specification  23892ms
+2026-12-02T05:16:51.4891063Z  ✓ test/classical2025OrdinaryGuidance.test.ts (15 tests) 49ms
+2026-12-02T05:16:52.2081782Z  ✓ test/classical2025OrdinaryTopicFiling.test.ts (1 test) 4ms
+2026-12-02T05:16:52.2110648Z 
+2026-12-02T05:16:52.2114273Z  Test Files  5 passed (5)
+2026-12-02T05:16:52.2115272Z       Tests  275 passed (275)
+2026-12-02T05:16:52.2115729Z    Start at  05:15:06
+2026-12-02T05:16:52.2116662Z    Duration  105.75s (transform 35.45s, setup 268ms, import 53.90s, tests 48.50s, environment 2.43s)
+2026-12-02T05:16:52.2118787Z 
+2026-12-02T05:16:52.4477984Z Post job cleanup.
+2026-12-02T05:16:52.5456670Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-e48b65cdf0a9367f2a6584cb0fb2be2667bf39fdd18020924572864d6988e0e9, not saving cache.
+2026-12-02T05:16:52.5632303Z Post job cleanup.
+2026-12-02T05:16:52.6339194Z [command]/usr/bin/git version
+2026-12-02T05:16:52.6399548Z git version 2.56.1
+2026-12-02T05:16:52.6428901Z Temporarily overriding HOME='/home/runner/work/_temp/36f3bbc7-dbb5-4d25-b6cf-12e55a325caa' before making global git config changes
+2026-12-02T05:16:52.6429976Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T05:16:52.6432771Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-
+2026-12-02T05:16:52.6478449Z Removing SSH command configuration
+2026-12-02T05:16:52.6484581Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T05:16:52.6526435Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T05:16:52.6942351Z Removing HTTP extra header
+2026-12-02T05:16:52.6949462Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T05:16:52.7006988Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T05:16:52.7330116Z Removing includeIf entries pointing to credentials config files
+2026-12-02T05:16:52.7335268Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-02T05:16:52.7366472Z includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path
+2026-12-02T05:16:52.7367300Z includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path
+2026-12-02T05:16:52.7367792Z includeif.gitdir:/github/workspace/.git.path
+2026-12-02T05:16:52.7368113Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-02T05:16:52.7375395Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path
+2026-12-02T05:16:52.7404672Z /home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:16:52.7415624Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-dfd94672\-5505\-4675\-87ec\-d232ff8786be\.config
+2026-12-02T05:16:52.7455722Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path
+2026-12-02T05:16:52.7487333Z /home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:16:52.7493787Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-dfd94672\-5505\-4675\-87ec\-d232ff8786be\.config
+2026-12-02T05:16:52.7533015Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-02T05:16:52.7559651Z /github/runner_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:16:52.7567451Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-dfd94672\-5505\-4675\-87ec\-d232ff8786be\.config
+2026-12-02T05:16:52.7605033Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-02T05:16:52.7631064Z /github/runner_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config
+2026-12-02T05:16:52.7638097Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-dfd94672\-5505\-4675\-87ec\-d232ff8786be\.config
+2026-12-02T05:16:52.7676669Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-02T05:16:52.7998828Z Removing credentials config '/home/runner/work/_temp/git-credentials-dfd94672-5505-4675-87ec-d232ff8786be.config'
+2026-12-02T05:16:52.8156929Z Cleaning up orphan processes

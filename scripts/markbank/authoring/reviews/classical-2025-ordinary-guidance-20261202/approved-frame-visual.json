@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-02T05:52:13.884235+00:00",
+  "status": "SCOPED_CONTENT_SOURCE_SCORING_LAYOUT_PASS_SHARED_COPY_AND_RELEASE_PENDING",
+  "sourceHead": "e1d486f01b58327bfba6e751004945cd18c6823b",
+  "sameRuntimeAndSourcesDocumentationHead": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+  "runtimeSHA256": "ba57f45f1a0046122a44e92def83293cdd6c4ebcdedfa11ab526fc4debd5120e",
+  "latestComparedDesignHead": "622bff3d058c95569d60e65c90ba5b7e655bd0bf",
+  "qaHead": "3ea49fc27d0e53c7f8a52d2a059da6c6dd0fbbd4",
+  "runId": "46815458804",
+  "modes": 56,
+  "errors": 0,
+  "writes": 0,
+  "artifact": {
+    "id": 15573768825,
+    "run": 46815458804,
+    "sha256": "0d47d20000d5728ee2b8f59517cf5377567ae4651db79476da82ba4fc5595673",
+    "bytes": 131967967,
+    "head": "3ea49fc27d0e53c7f8a52d2a059da6c6dd0fbbd4"
+  },
+  "resultsSha256": "dbba8f3cbd0ae319c98e48ebe3c1f0936197df00888ad5477e45bd23b544fb24",
+  "comparison": {
+    "uniqueSheets": 177,
+    "actuallyInspected": 119,
+    "requiredCriticalSheets": 119,
+    "exactDuplicateStages": 52,
+    "duplicateStagesWithActuallyInspectedRepresentative": 43,
+    "inventorySha256": "7052af782f0414d1f1800996e6c5d09e3a3f2d82686f0d1a38f14b2c46da8afd",
+    "planSha256": "f73e2fe50b070ed8d257227e7f207dcbe6fb03df19c349b71984847da54cdd07",
+    "duplicatesSha256": "d5a1f8f9f631a9ebbbc284bfe2a705f28f6cbc2dbcd42a6f608e68133fd52976",
+    "allSheetAndInputHashesRechecked": true,
+    "remaining58UniqueSheets": "Redundant control states/common essay guidance; not claimed actually inspected. All published mark choices and totals exercised by browser harness. Q12-Q16 have byte-equivalent source rows; each own question, source reader and full-credit viewport was separately inspected."
+  },
+  "findings": [
+    "All fourteen cards inspected at laptop 1280 and phone 390, light and dark. Own task wording, required context, untouched controls, exact published awards and full-credit totals remain readable.",
+    "Q1b retains the full Image A and neutral prior grid categories, with three four-mark fact slots. Q1c keeps its own myth task, image and 0/6/10/12 awards. No preceding identification asks are imported.",
+    "Q2b and Q2c each retain both full temple photographs because either can be chosen. Their own shape/beauty questions and sparse awards remain distinct. Enlarged figures and phone pan edges inspected.",
+    "Q7c retains the complete Plutarch introduction and extract with its own fame/reasons task, excluding adjacent asks. Q10b retains both complete tragedy extracts and blank choice boxes; the source reader includes only these extracts and its own b prompt.",
+    "The separately priced Q11a lines and explanation tasks each retain the complete ten-line Horace poem, line numbers and both topics. The lines task excludes the explanation ask; the explanation task uses neutral chosen-line context and excludes the identify-lines ask. No invented answer quotation.",
+    "Q11b retains all three philosophy choices and both OR labels within the same thirty-mark question. Two ten-mark development units keep 0/4/7/10; the ten-mark quality guide is complete. Its own printed region excludes adjacent questions.",
+    "Q12-Q16 retain five distinct complete essay questions and isolated original-paper regions. Each full-credit viewport shows 50/50. Flexible development 30 and quality 20 guidance stays intact, including indicative unit structures and all published bands.",
+    "The complete overall fifty-mark descriptor table, all four bands and all sixteen sentences were actually inspected. Its combined-total label is visible; it is not mislabelled as the separate twenty-mark quality scale. The table is from the 2025 scheme only.",
+    "All required source readers, original figures, long typed passage segments and phone 200-percent pan edges inspected. No neighbouring question is included. Full-element PNGs can be blank below an iframe viewport; actual scrolled segments, question tails and guidance-band viewports supply complete-content evidence instead."
+  ],
+  "unresolved": [
+    "Generic Select points / Tap every point / Select all / No points selected copy remains unsuitable for numeric-only controls; audit-owner shared dependency. No full visual release acceptance until fixed and rechecked.",
+    "Latest design/main comparison, current-head required CI, serialized merge and actual live parity/source verification remain release gates."
+  ],
+  "all25AuditCategoriesAndSection11Considered": true,
+  "releaseAcceptance": false,
+  "liveVerified": false
+}

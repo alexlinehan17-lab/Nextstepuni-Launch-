@@ -1,0 +1,15 @@
+{
+  "sourceHead": "b0056e8ecf313f3999fdf01408d6f9a43fbe75e7",
+  "main": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "canonical": "zero-legend-exits.jsonl",
+  "completeSourceRuntimeObjectsAndJoins": 625,
+  "prior516FullObjectsPreserved": true,
+  "figureAssets": 27,
+  "tests": 157,
+  "suites": 2,
+  "sourceReviewSuccessorPending": true,
+  "correctedBrowserRun": 46841214703,
+  "visualAcceptance": false,
+  "releaseAcceptance": false,
+  "liveVerified": false
+}

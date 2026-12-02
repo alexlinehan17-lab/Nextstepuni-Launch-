@@ -1,0 +1,86 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 3,
+    "file": "paper-03.png",
+    "sha256": "fac40d541e28a38961891ea442329c42768837d6925b2f9d089c470b872fe956",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 5,
+    "file": "paper-05.png",
+    "sha256": "9f1c59d7db29e2a54baeb2b08687120429906407b0fe13ffdf777faeb96bb35a",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 6,
+    "file": "paper-06.png",
+    "sha256": "b3d296cfbdc1845705c778c24ef753010d71ef6d40e856cdf865ecf3e4a476e1",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 8,
+    "file": "paper-08.png",
+    "sha256": "06397092f6ff923ce969b82fe7c806d1081f9483f956fcbf4a66b9b7fbce22e7",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 9,
+    "file": "paper-09.png",
+    "sha256": "f1dd64c0cc3dfd2974cfbe6b95d64ff764432c4026f42577daa0e2e7eadd50f0",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 1,
+    "file": "illustrations-01.png",
+    "sha256": "f36200ae1bba74eb8b074d3445e8d01ea9e21a32a27f1608c3aaed2f821a3236",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 3,
+    "file": "illustrations-03.png",
+    "sha256": "e20a6209149d7a83091c3a0da3e2a8c5258358c26c9ddb1276dbd8230fd1ab00",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 5,
+    "file": "illustrations-05.png",
+    "sha256": "7beb7486fcde30b4835c048bfd1a2912effd40e2841cefff3eaae270c64d59f3",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 6,
+    "file": "illustrations-06.png",
+    "sha256": "b6678c583051eadf011222633da2e773f830906b1666bc7cac7dad30d1ea4ac4",
+    "sourceSha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 7,
+    "file": "scheme-07.png",
+    "sha256": "af98414772024b1b25543c17d8301390e43d4957d1a610058d68bee9eff22d1d",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 8,
+    "file": "scheme-08.png",
+    "sha256": "299416124b7534ee144d8eff391d47da1076e967bbd5b96c3c1406ed46420e88",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 9,
+    "file": "scheme-09.png",
+    "sha256": "aef9d53cd36dcb496022ae81cbb551b229817d9ca7df85b829d3cc224c1a2d6e",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e"
+  }
+]

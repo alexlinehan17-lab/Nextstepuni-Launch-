@@ -1,0 +1,55 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+ ❯ test/atlasModelChecks.test.ts (6 tests | 1 failed) 6354ms
+     × every Topic Atlas question of a switched-on subject has a card (known misses may only shrink) 4ms
+ ❯ test/markBankCardPreservation.test.ts (135 tests | 1 failed) 350ms
+     × protects the complete current bank 11ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/atlasModelChecks.test.ts > the single model: Mark Bank and Topic Atlas, both ways > every Topic Atlas question of a switched-on subject has a card (known misses may only shrink)
+AssertionError: fixed: take these questions off the known-miss list (ATLAS_MISSES_WRITE=1): expected [ Array(1) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "classical-studies: 2026|higher|LC008ALP000EV.pdf|3",
++ ]
+
+ ❯ test/atlasModelChecks.test.ts:94:97
+     92|     const { grew, fixed } = compare(gated(result.questions), known!.qu…
+     93|     expect(grew, 'Atlas questions that newly have no card').toEqual([]…
+     94|     expect(fixed, 'fixed: take these questions off the known-miss list…
+       |                                                                                                 ^
+     95|   });
+     96|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > protects the complete current bank
+AssertionError: expected 29095 to be 29093 // Object.is equality
+
+- Expected
++ Received
+
+- 29093
++ 29095
+
+ ❯ test/markBankCardPreservation.test.ts:3824:12
+    3822|     expect(decks.reduce((total, [name, cards]) => (
+    3823|       total + cards.length - businessAdded(name, cards) + economicsFro…
+    3824|     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAddi…
+       |            ^
+    3825|       + appliedMathsDeferredTotal + peDeferredTotal);
+    3826|     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 4 passed (6)
+      Tests  2 failed | 334 passed (336)
+   Start at  23:00:58
+   Duration  52.59s (transform 21.81s, setup 174ms, import 12.03s, tests 38.39s, environment 1.62s)

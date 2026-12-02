@@ -1,0 +1,20 @@
+[
+  {
+    "key": "q9b-question",
+    "role": "paper",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.365,
+      0.91,
+      0.381
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+    "sourceSha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-ordinary-guidance-20261202/q9b-question.png",
+    "imageSha256": "1ae6b2d6ad4c3b29e874bc17edfaea60e668e7e2b9e242d760d14780abf992f1",
+    "visuallyChecked": false,
+    "reason": "First proposed crop showed only blank answer area; original PDF word bounds located the own prompt above it.",
+    "retainedDraft": "draft-crop-q9b-question.png"
+  }
+]

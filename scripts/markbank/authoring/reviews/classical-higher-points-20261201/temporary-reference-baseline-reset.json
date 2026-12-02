@@ -1,0 +1,33 @@
+{
+  "reason": "Unsupported uncommitted Q2(a-feature) suffixes inflated parser coverage. Correct supported Q2(a) \u2014 Feature references restore printed-part identity; reset only the temporary Classical measurement to the last committed source head before fresh reconciliation. No published baseline is lowered.",
+  "temporary": {
+    "cards": 522,
+    "contentHash": "02e3cb0f28305b66",
+    "coveragePct": 24.9,
+    "covered": 532,
+    "excluded": 115,
+    "leaves": 2599,
+    "open": 1952,
+    "orphans": 0,
+    "papers": {
+      "count": 66,
+      "hash": "ef7a7a0650f38bef"
+    },
+    "refsHash": "d211a3cb2079edb4"
+  },
+  "lastCommitted": {
+    "cards": 518,
+    "contentHash": "9ef1cddb4eb17bd7",
+    "coveragePct": 24.7,
+    "covered": 527,
+    "excluded": 115,
+    "leaves": 2599,
+    "open": 1957,
+    "orphans": 0,
+    "papers": {
+      "count": 66,
+      "hash": "ef7a7a0650f38bef"
+    },
+    "refsHash": "d94cdfeab0ec86a7"
+  }
+}

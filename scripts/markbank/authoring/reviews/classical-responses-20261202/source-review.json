@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-12-02T01:20:43.310797+00:00",
+  "sourceFiles": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPages": 32,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008ALP004BV.pdf",
+      "sha256": "bea6c17118f9026a036136a7e8132dc355038929bc223ec0f6e6ceb21707e2bb",
+      "pdfPages": 8,
+      "officialFileid": "LC008ALP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPages": 16,
+      "officialFileid": "LC008ALP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-hl"
+    }
+  ],
+  "fullPagesVisuallyInspected": [
+    "illustrations-04.png",
+    "illustrations-05.png",
+    "paper-05.png",
+    "paper-06.png",
+    "paper-07.png",
+    "paper-08.png",
+    "paper-12.png",
+    "paper-13.png",
+    "scheme-08.png",
+    "scheme-09.png",
+    "scheme-10.png"
+  ],
+  "regionsVisuallyInspected": 9,
+  "reusedInspectedRegion": "classical-studies-2026-hl-q4-passage",
+  "glyphRepairs": [
+    {
+      "extracted": "pracƟces",
+      "printed": "practices",
+      "evidence": "paper-12.png; original word visually read, no other substitution"
+    }
+  ],
+  "curriculum": {
+    "source": "curriculum.ts resolved through curriculumRegistry.ts; existing subject IDs",
+    "newTopicIds": [
+      "classical-studies-0-3",
+      "classical-studies-1-0",
+      "classical-studies-1-1",
+      "classical-studies-1-2",
+      "classical-studies-3-0",
+      "classical-studies-3-2",
+      "classical-studies-3-3"
+    ]
+  },
+  "all25AuditCategoriesRead": true,
+  "section11Read": true,
+  "independentReview": false,
+  "visualAppAcceptance": false,
+  "liveVerified": false
+}
