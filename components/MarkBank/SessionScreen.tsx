@@ -3056,6 +3056,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       />
     ) : null;
   });
+  // The printed listening task is safe to open before answering. A language
+  // transcript is a different source kind and must not be exposed here.
+  const listeningQuestionReaders = sourceReaders.filter((_, index) => sourceMaterials[index].kind === 'source-question');
   const audioMaterial = assessmentCard.audioMaterial;
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
@@ -3353,11 +3356,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             {!printedQuestionReplacesText && (audioMaterial && listeningScoredAlone(assessmentCard) ? (
               <>
                 <AudioSourcePlayer source={audioMaterial} />
-                {/* A Music listening question is answered against the listening booklet's
-                    own page (staves, lyric sheets, grids), so its reader stays beside the
-                    recording, where Music showed it before each card became its own
-                    exercise. The language subjects have never shown a reader here. */}
-                {assessmentCard.subjectId === 'music' && sourceReaders}
+                {/* Music keeps its listening booklet. Language cards may open their
+                    original question, while transcripts remain hidden. French's
+                    existing reader placement follows the question below. */}
+                {assessmentCard.subjectId === 'music' ? sourceReaders
+                  : assessmentCard.subjectId !== 'french' && listeningQuestionReaders}
                 <QuestionText text={assessmentCard.questionChoices ? assessmentCard.questionText.split('\n')[0] : assessmentCard.questionText} />
                 {assessmentCard.questionChoices && <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />}
               </>
