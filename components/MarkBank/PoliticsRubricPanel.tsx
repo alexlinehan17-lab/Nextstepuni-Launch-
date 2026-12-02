@@ -17,7 +17,6 @@ import {
   politicsAllocationMarks,
   politicsPartMarks,
   politicsPartScoreId,
-  politicsPartValue,
   politicsRowClaimed,
   politicsRowScoreId,
 } from './politicsScoring';
@@ -44,7 +43,7 @@ export function politicsMarks(card: SecRubricCard, scores: PoliticsScores): numb
 /** The scheme's quality bands as rows: the band's words, its descriptor, and the marks it carries. */
 const BandRows: React.FC<{
   bands: { label: string; marks: number[]; descriptor?: string }[];
-  value: number;
+  value: number | undefined;
   onSelect: (mark: number) => void;
 }> = ({ bands, value, onSelect }) => (
   <>
@@ -54,8 +53,9 @@ const BandRows: React.FC<{
         text={band.label}
         note={band.descriptor}
         steps={band.marks}
-        claimed={band.marks.includes(value)}
+        claimed={value !== undefined && band.marks.includes(value)}
         value={value}
+        unplaced={value === undefined}
         onToggle={() => undefined}
         onStep={step => onSelect(value === step ? 0 : step)}
       />
@@ -76,6 +76,8 @@ const PartSection: React.FC<{
 }> = ({ part, scores, onScore }) => {
   const claimed = (part.rows ?? []).filter(row => politicsRowClaimed(part, row.id, scores)).length;
   const full = claimed >= (part.count ?? 1);
+  const saved = scores[politicsPartScoreId(part.id) as PoliticsScoreId];
+  const placed = saved !== undefined && part.bands?.some(band => band.marks.includes(saved)) ? saved : undefined;
   return (
     <section className="mb-politics-part" aria-label={part.label}>
       <div className="mb-politics-part-head">
@@ -86,7 +88,7 @@ const PartSection: React.FC<{
         <span className="mb-claim-chip mb-politics-part-chip">{partCaption(part)}</span>
       </div>
       {part.bands && (
-        <BandRows bands={part.bands} value={politicsPartValue(part, scores)} onSelect={mark => onScore(politicsPartScoreId(part.id) as PoliticsScoreId, mark)} />
+        <BandRows bands={part.bands} value={placed} onSelect={mark => onScore(politicsPartScoreId(part.id) as PoliticsScoreId, mark)} />
       )}
       {part.rows?.map(row => {
         const id = politicsRowScoreId(part.id, row.id) as PoliticsScoreId;
@@ -105,7 +107,7 @@ const PartSection: React.FC<{
       })}
       <div className="mb-politics-part-total">
         <span>This part</span>
-        <strong>{marksChip(politicsPartMarks(part, scores))}</strong>
+        <strong>{part.bands && placed === undefined ? 'Not placed' : marksChip(politicsPartMarks(part, scores))}</strong>
       </div>
     </section>
   );
@@ -143,16 +145,17 @@ const GuideList: React.FC<{ blocks: readonly string[] }> = ({ blocks }) => (
 
 const CriterionControl: React.FC<{
   criterion: PoliticsCriterion;
-  selected: number;
+  selected: number | undefined;
   onSelect: (mark: number) => void;
 }> = ({ criterion, selected, onSelect }) => {
   if (criterion.bands?.length) return <BandRows bands={criterion.bands.map(band => ({ label: band.label, marks: band.marks, descriptor: band.guidance }))} value={selected} onSelect={onSelect} />;
   if (criterion.permittedMarks.length <= STRIP_MAX) return <MarkStrip label={criterion.label} marks={criterion.permittedMarks} selected={selected} onSelect={onSelect} />;
   return (
     <div className="mb-politics-slider">
-      <div><span>Mark selected</span><strong>{selected}</strong></div>
-      <input type="range" min={0} max={criterion.maxMarks} step={1} value={selected} aria-label={`${criterion.label} mark`} onChange={event => onSelect(Number(event.currentTarget.value))} />
+      <div><span>{selected === undefined ? 'No mark selected' : 'Mark selected'}</span><strong>{selected ?? '—'}</strong></div>
+      <input type="range" min={0} max={criterion.maxMarks} step={1} value={selected ?? 0} aria-label={`${criterion.label} mark`} aria-valuetext={selected === undefined ? 'No mark selected' : `${selected} marks`} onChange={event => onSelect(Number(event.currentTarget.value))} />
       <div className="mb-politics-slider-ends"><span>0</span><span>{criterion.maxMarks}</span></div>
+      <MarkStrip label={criterion.label} marks={[0]} selected={selected} onSelect={onSelect} />
     </div>
   );
 };
@@ -165,11 +168,27 @@ const PoliticsRubricPanel: React.FC<{
   const { rubric } = card;
   const allocation = rubric.allocation;
   const claimable = allocation?.parts.some(part => part.rows);
+  const placed = allocation ? allocation.parts.some(part => part.bands
+    ? part.bands.some(band => band.marks.includes(scores[politicsPartScoreId(part.id) as PoliticsScoreId] as number))
+    : part.rows?.some(row => scores[politicsRowScoreId(part.id, row.id) as PoliticsScoreId] !== undefined))
+    : rubric.criteria.some(criterion => criterion.permittedMarks.includes(scores[politicsScoreId(criterion.id)] as number));
   return (
     <div className="mb-politics-rubric">
       <p className="mb-politics-eyebrow">SEC Politics and Society marking scheme</p>
       <h3>{allocation ? (claimable ? 'Claim your answers and place the rest on the scheme’s bands.' : 'Place your answer on the scheme’s bands.') : 'Compare your answer with the published criteria.'}</h3>
       {rubric.taskRequirements.length > 0 && <p className="mb-politics-task">{rubric.taskRequirements.join(' · ')}</p>}
+      {rubric.answerFromPaper && (
+        <section className="mb-politics-examples" aria-label="Answer from the question’s data">
+          <strong>Answer from the question’s data</strong>
+          <p>{rubric.answerFromPaper.text}</p>
+          <SourceMaterialReader
+            subjectId={card.subjectId}
+            year={card.year}
+            paperFileid={card.paperFileid}
+            source={rubric.answerFromPaper.source}
+          />
+        </section>
+      )}
       {allocation ? (
         <StructuredPanel allocation={allocation} scores={scores} onScore={onScore} />
       ) : (
@@ -181,13 +200,13 @@ const PoliticsRubricPanel: React.FC<{
             </section>
           ) : null}
           {rubric.criteria.map(criterion => {
-            const value = scores[politicsScoreId(criterion.id)] ?? 0;
-            const selected = criterion.permittedMarks.includes(value) ? value : 0;
+            const value = scores[politicsScoreId(criterion.id)];
+            const selected = value !== undefined && criterion.permittedMarks.includes(value) ? value : undefined;
             return (
               <section key={criterion.id} className="mb-politics-criterion">
                 <div className="mb-politics-criterion-heading">
                   <h4>{criterion.label}</h4>
-                  <span className="mb-claim-chip">{marksChip(selected)} of {marksChip(criterion.maxMarks)}</span>
+                  <span className="mb-claim-chip">{selected === undefined ? `${marksChip(criterion.maxMarks)} available` : `${marksChip(selected)} of ${marksChip(criterion.maxMarks)}`}</span>
                 </div>
                 {criterion.guidance.map((text, index) => <p key={index} className="mb-politics-guidance">{text}</p>)}
                 <CriterionControl criterion={criterion} selected={selected} onSelect={mark => onScore(politicsScoreId(criterion.id), mark)} />
@@ -197,7 +216,7 @@ const PoliticsRubricPanel: React.FC<{
         </>
       )}
       <div className="mb-politics-total" aria-live="polite">
-        <span>Your placement</span><strong>{politicsMarks(card, scores)} / {card.totalMarks}</strong>
+        <span>Your placement</span><strong>{placed ? `${politicsMarks(card, scores)} / ${card.totalMarks}` : 'No marks selected'}</strong>
       </div>
       <p className="mb-politics-note">{rubric.markingGuideNote}</p>
       <SourceMaterialReader
@@ -205,7 +224,7 @@ const PoliticsRubricPanel: React.FC<{
         year={card.year}
         paperFileid={rubric.schemeFileid}
         documentKind="scheme"
-        source={{
+        source={rubric.schemeSource ?? {
           kind: 'source-data', label: 'the official scheme', title: card.questionRef,
           pages: rubric.schemePages,
           attribution: '© State Examinations Commission',

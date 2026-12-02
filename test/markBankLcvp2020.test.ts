@@ -58,8 +58,8 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
     expect(get('b1').rows[0].parts).toHaveLength(3);
     for (const name of ['Mentor:', 'Bookkeeping:', 'Sole trader:', 'Upskill:']) expect(get('b1').rows[0].contextNote).toContain(name);
     expect(get('b1').questionText).toBe('Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill');
-    expect(get('b1').stem).toContain('Climate Entrepreneur');
-    expect(get('b1').stem).toContain('600,000');
+    expect(get('b1').sourceMaterial?.transcripts?.['9']).toContain('Climate Entrepreneur');
+    expect(get('b1').sourceMaterial?.transcripts?.['9']).toContain('600,000');
     expect(get('b1').sourceMaterial?.pages).toEqual([9]);
     const guide = get('b2ii').rows[0].contextNote;
     expect(guide).toContain('Visit trade shows → allows for public to view the product and get information.');

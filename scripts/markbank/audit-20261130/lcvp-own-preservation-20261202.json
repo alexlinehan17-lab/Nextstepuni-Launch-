@@ -1,0 +1,57 @@
+{
+  "base": "3239605362342327df026204d2abb7a2f20f3e8f",
+  "cards": 905,
+  "allIdsAndOrderExact": true,
+  "otherFullObjectsUnchanged": 901,
+  "authoredInputsByteExact": true,
+  "allQuestionsTotalsTariffsMediaAndScoringRowsRetained": true,
+  "changes": [
+    {
+      "cardId": "lcvp-2020-cl-b1",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "553962c42439ff0ef4937ed990f0f439c67c0bffc4650799d410986d33407d8f",
+      "afterSha256": "6659746c433b720dff0108310605d8a4e809e93559833cd25ae72eb75307507e"
+    },
+    {
+      "cardId": "lcvp-2021-cl-c6d",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "47315e589624cbfe3497b0614c9bffc25c5cfacbe394722e9198dd4fb461ad58",
+      "afterSha256": "a3763194cd1787a8d463838de0e12fccdac9fbe657dcbbc51eb37e5dc17a59bb"
+    },
+    {
+      "cardId": "lcvp-2023-cl-a6",
+      "fields": [
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials",
+        "answerPresentation"
+      ],
+      "beforeSha256": "0fa13a8d1f780c7ddffe8a42f6ee52c8bfe3c270eff8cdc65c20973d3f4fddf9",
+      "afterSha256": "698802f671e58ee46674455cb1a72320eec8745d99e0a368d5f85ad108be17de"
+    },
+    {
+      "cardId": "lcvp-2026-cl-a6",
+      "fields": [
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "d3c2b60fc45ccfb6f312460ee563bacd5c7bfdbe309543ea9223e968b588d7e9",
+      "afterSha256": "566ed164c3cb3afea312e41c33f4cbe889f71412df75bcf9e49cf5e3db0a4499"
+    }
+  ],
+  "previousContentHash": "5c88a0bb71db4b0e",
+  "contentHash": "bf19e092f4a1a487",
+  "checks": "Pending regression and approved-design review.",
+  "videoPlaybackAccepted": false,
+  "visualAccepted": false,
+  "live": false
+}
