@@ -60,7 +60,8 @@ def build(write_assets=False):
         return '\n\n'.join(norm(p) for p in re.split(r'\n\s*\n', value) if norm(p))
 
     assert 'Zero marks awarded' in docs['scheme'][2].get_text()
-    zero = 'Zero marks awarded.'
+    # This annotation legend supports recording zero credit; it is not task
+    # guidance or a statement of the student's current score.
     figures = json.loads(old(FIGURES))
     asset_keys = ['images-a-b', 'image-c', 'image-d', 'images-e-f', 'image-g',
                   'q1a-question-grid', 'q9d-question-grid'] + [f'q7c-{n}-question' for n in ['i', 'ii', 'iii', 'iv', 'v']]
@@ -87,7 +88,7 @@ def build(write_assets=False):
         entry = own(key)
         # Entire own published entry remains visible, including the range and its qualification.
         return [{'id': 'response', 'kind': 'criterion', 'verbatim': entry,
-                 'marks': marks, 'permittedMarks': allowed, 'contextNote': zero}]
+                 'marks': marks, 'permittedMarks': allowed}]
 
     def components(key, parts):
         maximum = sum(p['marks'] for p in parts)
@@ -95,10 +96,10 @@ def build(write_assets=False):
         for p in parts:
             allowed = {a + b for a in allowed for b in p['permittedMarks']}
         row = {'id': 'response', 'kind': 'criterion', 'verbatim': own(key), 'marks': maximum,
-               'permittedMarks': sorted(allowed), 'parts': parts, 'contextNote': zero}
+               'permittedMarks': sorted(allowed), 'parts': parts}
         if key in ['q1a-scheme', 'q8a-scheme', 'q9d-scheme']:
             row.update(verbatim='The scheme prints no answer for this part.', unprinted=True,
-                       contextNote='The scheme reads: “' + own(key) + '”\n\n' + zero)
+                       contextNote='The scheme reads: “' + own(key) + '”')
         return [row]
 
     def slot(id, label, maximum, allowed=None):
@@ -111,9 +112,9 @@ def build(write_assets=False):
         qual = raw(prefix + '-quality').split(f'Overall Quality ({quality} marks)', 1)[1]
         rows = [
             {'id': 'development', 'kind': 'criterion', 'verbatim': 'Development of material required to fully answer the question',
-             'marks': development, 'permittedMarks': list(range(development + 1)), 'contextNote': blocks(dev) + '\n\n' + zero},
+             'marks': development, 'permittedMarks': list(range(development + 1)), 'contextNote': blocks(dev)},
             {'id': 'quality', 'kind': 'criterion', 'verbatim': 'Overall quality of the answer',
-             'marks': quality, 'permittedMarks': list(range(quality + 1)), 'contextNote': blocks(qual) + '\n\n' + zero}]
+             'marks': quality, 'permittedMarks': list(range(quality + 1)), 'contextNote': blocks(qual)}]
         if development == 20:
             assert '10 marks for each unit of development' in norm(dev)
             assert '8-10 marks for a developed point' in norm(dev)
@@ -186,7 +187,7 @@ def build(write_assets=False):
     for n, question, choices in options:
         key = f'q7c-{n}'; assert own(key + '-question') == question + ' ' + ' '.join(choices)
         prompt = question + ' ' + ' '.join('☐ ' + c for c in choices)
-        add(key, f'Q7(c)({n})', prompt, 2, '0-4', ['world-of-heroes'], [{'id': 'response', 'kind': 'criterion', 'verbatim': 'The scheme prints no answer for this part.', 'unprinted': True, 'marks': 2, 'permittedMarks': [0, 2], 'contextNote': 'The scheme reads: “10 marks, 2 marks each.”\n\n' + zero}], [key + '-question'], figure=key + '-question', printed=True,
+        add(key, f'Q7(c)({n})', prompt, 2, '0-4', ['world-of-heroes'], [{'id': 'response', 'kind': 'criterion', 'verbatim': 'The scheme prints no answer for this part.', 'unprinted': True, 'marks': 2, 'permittedMarks': [0, 2], 'contextNote': 'The scheme reads: “10 marks, 2 marks each.”'}], [key + '-question'], figure=key + '-question', printed=True,
             note='One separately priced2mark multiple-choice question, complete own three unselected options. The parent instruction about five questions and four neighbouring asks are omitted. Scheme publishes no answer key; no model option invented.')
     horace = '\n'.join(line.strip() for line in raw('q8-passage').splitlines() if line.strip())
     add('q8a', 'Q8(a)', own('q8a-question'), 6, '3-3', ['philosophy'], components('q8a-scheme', [slot(f'advice-{n}', f'Piece of advice {n}', 2) for n in [1, 2, 3]]), ['q8-passage', 'q8a-question'], horace, note='Three pieces of advice,2each, with allthree original poem lines; no inferred model quotations.')

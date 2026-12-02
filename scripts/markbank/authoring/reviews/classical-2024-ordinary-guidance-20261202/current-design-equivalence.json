@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-02T07:55:02.152576+00:00",
+  "checkedAt": "2026-12-02T08:24:42.731558+00:00",
   "status": "SCOPED_EQUIVALENCE_PASS",
   "scope": "Twenty-three2024Ordinary criterion cards; does not certify uninspected routes, shared numeric copy or live release.",
   "qaHead": "3ea49fc27d0e53c7f8a52d2a059da6c6dd0fbbd4",
-  "designHead": "2cd32a9796411f6bd916c5405a190a27d0cb74ce",
+  "designHead": "a82a7c5e03040015e97a38634d867851c716bd0d",
   "cards": [
     "clas-2024-ol-q1a",
     "clas-2024-ol-q1b",
@@ -77,9 +77,7 @@
   "releaseAcceptance": false,
   "liveVerified": false,
   "latestDesignDifferencesReviewed": [
-    "Applied Maths reviewed-data/panel integration is inactive for these Classical criterion cards.",
-    "Admin cohort filters, My Progress overview, Points Passport date labels and Study setup colour switch are outside this review route.",
-    "Sidebar change hides two account dropdown entries only; closed sidebar/frame dimensions and Mark Bank remain unchanged."
-  ],
-  "unprintedScope": "Positive-mark UNPRINTED_ANSWER rows use the same fixed numeric criterion path; no zero-mark multirow notice or new shared renderer path."
+    "Compared a82a7c5e to prior2cd32a97: Construction main source/generated/test changes do not affect Classical paths; ModuleLayout/moduleExercises/ToolErrorBoundary changes are outside these loaded Mark Bank sessions.",
+    "Earlier5c17-to2cd: AppliedMathematicsRubricPanel inactive; Admin/MyProgress/PointsPassport/setup outside these sessions; Sidebar closed-menu row changes do not alter the captured open frame."
+  ]
 }
