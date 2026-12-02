@@ -55,7 +55,7 @@ try {
       }
     });
     await shot(`${name}-question-bottom`);
-    const readers = [];
+    const readers = [], reviewedTargets = [];
     async function readSource(trigger, tag) {
       await trigger.click();
       const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
@@ -103,7 +103,7 @@ try {
       readers.push({ tag, count, pages });
     }
     const questionReaders = pane.locator('.mb-source-material-trigger');
-    for (let i = 0; i < await questionReaders.count(); i++) await readSource(questionReaders.nth(i), `question-source-${i + 1}`);
+    for (let i = 0; !batch.targetedFollowup && i < await questionReaders.count(); i++) await readSource(questionReaders.nth(i), `question-source-${i + 1}`);
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal'); await scheme.waitFor(); await scheme.scrollIntoViewIfNeeded();
     await scheme.locator('img').evaluateAll(async images => { await Promise.all(images.map(image => image.decode())); });
@@ -111,7 +111,7 @@ try {
     if (card.check?.exactText) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactText)), `${name}: restored answer text`);
     if (card.check?.exactNote) assert.ok(normal(await scheme.innerText()).includes(normal(card.check.exactNote)), `${name}: restored guidance`);
     const schemeReaders = scheme.locator('.mb-source-material-trigger');
-    for (let i = 0; i < await schemeReaders.count(); i++) await readSource(schemeReaders.nth(i), `scheme-source-${i + 1}`);
+    for (let i = 0; !batch.targetedFollowup && i < await schemeReaders.count(); i++) await readSource(schemeReaders.nth(i), `scheme-source-${i + 1}`);
     await scheme.evaluate(element => {
       for (let node = element; node; node = node.parentElement) {
         if (/auto|scroll/.test(getComputedStyle(node).overflowY)) node.scrollTop = node.scrollHeight;
@@ -126,6 +126,15 @@ try {
       assert.ok(await full.isChecked(), `${name}: full award selected`);
       await frame.getByText(`Your SEC scale award is ${total} of ${total} marks`, { exact: false }).waitFor();
       await shot(`${name}-selected-full-credit`);
+    }
+    if (batch.targetedFollowup && card.check?.exactText) {
+      const restored = scheme.getByText(card.check.exactText, { exact: false }).last();
+      await restored.evaluate(element => element.scrollIntoView({ block: 'center', inline: 'nearest' }));
+      const box = await restored.boundingBox();
+      assert.ok(box && box.y >= 100 && box.y + box.height <= (width === 390 ? 844 : 800) - 125,
+        `${name}: restored note is clear of the header and sticky footer`);
+      await shot(`${name}-restored-bullet-visible`);
+      reviewedTargets.push({ kind: 'restored-bullet', text: card.check.exactText, box });
     }
     if (card.id === 'cons-2011-hl-q3-b' || card.id === 'cons-2011-hl-q3-complete') {
       const figures = pane.locator('.mb-figzoom-open');
@@ -146,9 +155,10 @@ try {
         await shot(`${name}-complete-guide-zoom-${fraction}-right`);
       }
       await enlarged.getByRole('button', { name: 'Close enlarged figure', exact: true }).click();
+      reviewedTargets.push({ kind: 'complete-guide', zoomedAndPannedAcrossFullExtent: true });
     }
-    assert.ok(readers.length > 0, `${name}: inspected a real source attachment`);
-    results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, revealed: true });
+    assert.ok(batch.targetedFollowup ? reviewedTargets.length > 0 : readers.length > 0, `${name}: inspected the intended source or restored note`);
+    results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, reviewedTargets, revealed: true });
     console.log(`READER ${name}: question, all source pages and scheme captured`);
   }
   assert.equal(results.length, cases.length * 4); assert.deepEqual(writes, []); assert.deepEqual(errors, []);

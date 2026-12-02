@@ -77,10 +77,7 @@
           }
         }
       ],
-      "reviewSubset": [
-        "cons-2011-hl-q3-b",
-        "cons-2011-hl-q3-complete"
-      ]
+      "targetedFollowup": true
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
