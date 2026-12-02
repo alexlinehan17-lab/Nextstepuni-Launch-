@@ -4,7 +4,7 @@
   "batches": {
     "construction": {
       "head": "bf03763b716566f7ba1fd5adc3b7665c8ea90c7f",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",

@@ -232,7 +232,10 @@ try {
         await scheme.getByText(`Your mark: ${expected} / ${totalMarks}`, { exact: true }).waitFor();
       };
       for (const item of allocations) {
-        const group = scheme.locator('.mb-applied-credit').filter({ has: scheme.getByRole('button', { name: `Set ${item.label} to ${item.credit[0]} marks`, exact: true }) });
+        const firstAward = scheme.getByRole('button', { name: `Set ${item.label} to ${item.credit[0]} marks`, exact: true });
+        await firstAward.waitFor();
+        const group = firstAward.locator('..');
+        assert.ok((await group.getAttribute('class')).split(/\s+/).includes('mb-applied-credit'), `${name}: published credit group`);
         assert.deepEqual((await group.getByRole('button').allTextContents()).map(Number), item.credit, `${name}: exact published credit options`);
         await award(item, 0);
       }
