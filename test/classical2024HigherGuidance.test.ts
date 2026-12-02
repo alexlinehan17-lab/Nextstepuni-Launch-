@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/classical-studies/higher';
 import { isPointCard, tariffReconciles } from '../types/markBank';
 import { marksClaimed, selectAllClaims } from '../components/MarkBank/SessionScreen';
+import regions from '../scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/regions.json';
 
 const find = (part: string) => {
   const card = CARDS.find(c => c.id === `clas-2024-hl-${part}`);
@@ -45,6 +46,14 @@ describe('Classical 2024 Higher source-bound assessment', () => {
     expect(JSON.stringify(card.rows)).not.toMatch(/Aphrodite|Hera|Athena|Hermes|Mercury/);
     expect(card.questionFigure?.includesPrompt).toBe(true);
     expect(card.questionFigure?.src).toContain('q7a-question-grid.png');
+    // Printed prompts replace the typed stem in the approved renderer.
+    // The shipped crop must therefore contain the complete required introduction.
+    const printed = regions.find(r => r.key === 'q7a-question-grid')!.region;
+    const introduction = regions.find(r => r.key === 'q7-intro')!.region;
+    expect(printed[0]).toBeLessThanOrEqual(introduction[0]);
+    expect(printed[1]).toBeLessThanOrEqual(introduction[1]);
+    expect(printed[2]).toBeGreaterThanOrEqual(introduction[2]);
+    expect(printed[3]).toBeGreaterThanOrEqual(introduction[3]);
     expect(card.sourceMaterial?.sourceFileid).toBe('LC008ALP004BV');
     expect(card.sourceMaterial?.pages).toEqual([5]);
     expect(card.sourceMaterial?.regions).toEqual([[0.09, 0.135, 0.91, 0.763]]);

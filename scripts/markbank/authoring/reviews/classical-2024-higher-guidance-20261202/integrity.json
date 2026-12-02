@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-02T06:22:54.895Z",
+  "checkedAt": "2026-12-02T06:31:35.469Z",
   "base": "6379618bbbbb8660db2d5fa808049b752242d125",
   "counts": {
     "higher": {
       "preserved": 272,
       "total": 275,
       "idHash": "7e7bc7c07a925379f8953eeccbc9557fe4173af1d5b3d2201668c91ba44059ca",
-      "fileSha256": "b52ee16027125229e380e45dd04870ca5cb43cd3520ed834ec2df4c7d0c5e9ab"
+      "fileSha256": "c9592f552780bac3a7ab79be0a3fbdda6aac0dc6bfe4f1661761391aa74121d1"
     },
     "ordinary": {
       "preserved": 327,
@@ -19,7 +19,7 @@
   "newCards": 3,
   "newMarks": 28,
   "unplaced": 0,
-  "contentHash": "3e932831bbefafe7",
+  "contentHash": "c5ab179cd4c5d919",
   "sourceFullPagesInspected": 9,
   "sourceRegionsInspected": 13,
   "cardHashes": {
@@ -296,7 +296,7 @@
     "clas-2025-hl-q8b": "ad140f4e3ed6deb12e555b4bfb319bc1c127c5df66b323cd40bf21f33eaaca5e",
     "clas-2025-hl-q9b": "bd0728fa7e4aca79a49f357923021a5df73bb88e08c909d98c9f2b0665a8bb10",
     "clas-2024-hl-q1b": "0cff56ee8fb9f39939302a0a8fdf509ac79c8836056b5492a6814168cf103960",
-    "clas-2024-hl-q7a": "007b9fb1bacac9a34ec143fb782527f13bbedfbd1a1c09630d4267a534d93188",
+    "clas-2024-hl-q7a": "278ada544114bd6b3fdf5dbaae18c7ce5a667a1a73377c8a43420b5ba3a025cd",
     "clas-2024-hl-q9b": "de4f16fda1fd6899dfc3e69df4a33696c32475ae2ab8e9991f34dc91dd0902ff",
     "clas-2021-ol-t1ia": "0cf6c86c52efcb1c3bf8b624440726a04d35da89100b9b18b195f04ab8852f81",
     "clas-2021-ol-t1ib": "b23264bcc9f07ee8134348a4da310f64b0b9d38afdbeddb418ab3112d3832a51",

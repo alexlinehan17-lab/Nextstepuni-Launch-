@@ -9,7 +9,7 @@ specs=[
  ('q1-roman-terms','paper',3,[.095,.459,.296,.615]),
  ('q1b-question','paper',3,[.09,.633,.91,.650]),
  ('q7-intro','paper',9,[.09,.091,.91,.109]),
- ('q7a-question-grid','paper',9,[.09,.122,.91,.299]),
+ ('q7a-question-grid','paper',9,[.09,.091,.91,.299]),
  ('q9-passage','paper',11,[.09,.091,.91,.248]),
  ('q9b-question','paper',11,[.09,.327,.91,.347]),
  ('images-a-b','illustrations',1,[.12,.424,.775,.912]),

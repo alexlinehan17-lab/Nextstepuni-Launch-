@@ -90,19 +90,19 @@
     "pdfPage": 9,
     "region": [
       0.09,
-      0.122,
+      0.091,
       0.91,
       0.299
     ],
     "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
     "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
     "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/q7a-question-grid.png",
-    "imageSha256": "ecc1834df00a6dfbd2fccb733140883032a11feda3e039914e7536b1fb91556d",
+    "imageSha256": "cd03d7becff9f24d26dfc817c8afef42b1c997c4a07ad47ddcadf74e6e8f1f19",
     "visuallyChecked": true,
-    "checkedAt": "2026-12-02T06:02:23.964605+00:00",
     "src": "/exam-figures/classical-studies/2024/higher/q7a-question-grid.png",
     "alt": "The original Q7(a) instruction and blank three-row Greek-name and identifying-feature table.",
-    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level \u2014 \u00a9 State Examinations Commission."
+    "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level \u2014 \u00a9 State Examinations Commission.",
+    "checkedAt": "2026-12-02T06:30:14.779546+00:00"
   },
   {
     "key": "q9-passage",

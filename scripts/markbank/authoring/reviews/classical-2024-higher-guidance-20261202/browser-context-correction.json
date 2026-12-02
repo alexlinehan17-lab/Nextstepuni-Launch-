@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-02T06:31:31.436279+00:00",
+  "run": 46824307213,
+  "qaHead": "89cc07da0c2840107310077370bda0a62140769c",
+  "sourceHead": "c6227eefc0a39655ea518777ce518b387b41fe76",
+  "artifactId": 15576991998,
+  "artifactSha256": "6e6998a1e72bbb163cac3cb7864ad40995d49085387a491f36fc06eb5d7545bc",
+  "failure": "Q7a required stem absent: printedQuestionReplacesText hides typed stem and the original question crop began below it. Browser failed the stem-presence assertion; actual failure.png viewed and confirmed.",
+  "repair": "Expanded own Q7a printed crop from[.09,.122,.91,.299] to[.09,.091,.91,.299], retaining complete introductory sentence plus own question/grid and excluding(b). New crop actually viewed and hash-pinned. No question/scoring/authored object changed.",
+  "regression": "Source-bound test requires printed replacement crop to contain full intro. Browser will inspect pinned printed stem in enlarged figure; typed-stem chunk check only applies when typed stem is rendered.",
+  "acceptance": false,
+  "correctedCanonicalAndIntegrity": "PASS602/drop0; all599 prior full objects/order/joins/assets unchanged",
+  "targetedTests": "Six scoring/source-boundary tests PASS after crop correction"
+}
