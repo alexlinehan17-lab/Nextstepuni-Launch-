@@ -19,15 +19,16 @@
   "nativeAttempt": "In-app browser host unavailable; native browser returned to active user browsing before card content appeared. No visual acceptance. Use isolated CI review.",
   "higherCardsHead": "4eb7f450dc994371a623a3c553c41196f892fa7b",
   "higherGeneratedInputSha256": "53dce713acea5817872a92f904dd86f94ae818bca106cfd8ba4bfbdcc250ee50",
-  "currentDesignCheckedThrough": "14ddc4eccfbdd0eba0c535bb539eb769dd955a43",
+  "currentDesignCheckedThrough": "edcab801f",
   "currentDesignNote": "No Mark Bank, App, styles or index.css changes after design9097d5783; intervening changes are other-room/onboarding screens and their tests.",
   "currentRunBatches": [
-    "higher",
     "grid"
   ],
-  "currentRunLayoutCases": 32,
+  "currentRunLayoutCases": 8,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "524aee6409aba5d05fd553dcaaf9601719f4ec4b",
+  "releaseDeckProvenanceHead": "d4b9b50b5",
   "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
-  "priorCompletedBrowserRun": 46773935085
+  "priorCompletedBrowserRun": 46773935085,
+  "priorCompletedHigherBrowserRun": 46776450868,
+  "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed."
 }

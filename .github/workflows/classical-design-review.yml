@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 524aee6409aba5d05fd553dcaaf9601719f4ec4b
+          ref: d4b9b50b5
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
@@ -33,15 +33,6 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review the six Higher tasks, figure order and actual scoring
-        if: always()
-        run: |
-          cp classical-review-inputs/new-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
-          node classical-review-inputs/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: higher
       - name: Review the repaired Ordinary grid and complete comparison source
         if: always()
         run: |

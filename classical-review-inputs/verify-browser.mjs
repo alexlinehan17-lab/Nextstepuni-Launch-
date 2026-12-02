@@ -97,7 +97,8 @@ try {
       assert.equal(await pane.locator('img[src*="image-c"]').count(), 1, 'Required Image C is inline');
     }
     for (let figureIndex = 0; figureIndex < figureCount; figureIndex++) {
-      await pane.getByRole('button', { name: 'Enlarge: Figure', exact: true }).nth(figureIndex).click();
+      const label = card.questionFigureIncludesPrompt === true && figureIndex === 0 ? 'Enlarge: Printed question' : 'Enlarge: Figure';
+      await pane.getByRole('button', { name: label, exact: true }).nth(card.questionFigureIncludesPrompt === true ? 0 : figureIndex).click();
       const enlarged = frame.locator('.mb-figzoom-dialog');
       await enlarged.waitFor();
       await page.screenshot({ path: resolve(output, `${name}-figure-${figureIndex + 1}-enlarged.png`), animations: 'disabled' });
