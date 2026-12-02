@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02T15:37:38.338104+00:00",
+  "status": "SOURCE_ACCEPTED_RUNTIME_PENDING",
+  "originalSixSha256": "0e80b1eb5aefaba5eb10eaac77448b1b7db36f8e4ebac2af2ca340da3cc50969",
+  "sharedContractCandidateSha256": "bca94c0fa5b12e3bfee2041085db5ce7fbc640c7bac10e72339e385860986a1d",
+  "successorSixSha256": "76457c9a157798d183b2495901ea4e631683264ef5869fb3abbed2858d843ad5",
+  "fiveDraftsSha256": "e27754e562c53af67d4a71bb1f77f24953749c8339cb0cffc55531128f53cac1",
+  "changedFieldsOnly": [
+    "rows[0].verbatim",
+    "rows[0].group.options[0]"
+  ],
+  "cards": 5,
+  "printedPracticeMarks": 40,
+  "pendingUnfiled": [
+    {
+      "id": "clas-2010-ol-t10iia",
+      "reason": "AraPacis monument needs faithful canonical heading; unchanged original card retained, notexcluded/complete"
+    }
+  ],
+  "earlierStatusProseCorrection": "The original prints Gladiatorial AND animal fights. Earlier coordination prose saying or was incorrect; originalsource/candidate records retained and were correct.",
+  "runtimeAcceptance": false,
+  "visualAcceptance": false
+}

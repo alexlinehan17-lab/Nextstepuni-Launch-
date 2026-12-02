@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-02T16:04:08.334562+00:00",
+  "base": "dd131994cb9b97ac5629cc2585a716c63de62ad7",
+  "priorCards": 639,
+  "draftAdditions": 5,
+  "draftTotal": 644,
+  "newPrintedPracticeMarks": 40,
+  "ids": [
+    "clas-2010-ol-t10iib",
+    "clas-2010-ol-t10iiia",
+    "clas-2010-ol-t10iiib",
+    "clas-2010-ol-t10iiid",
+    "clas-2010-ol-t10iva"
+  ],
+  "newFigures": [
+    "classical-studies-2010-ol-photograph-f",
+    "classical-studies-2010-ol-photograph-g",
+    "classical-studies-2010-ol-photograph-h"
+  ],
+  "filings": [
+    {
+      "id": "clas-2010-ol-t10iib",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identity of the depicted Roman emperor; retains legacy Topic10, without asserting a current prescribed leader."
+    },
+    {
+      "id": "clas-2010-ol-t10iiia",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Location of the depicted amphitheatre, a venue of Roman public entertainment."
+    },
+    {
+      "id": "clas-2010-ol-t10iiib",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Why public shows at this amphitheatre were banned; one published explanation."
+    },
+    {
+      "id": "clas-2010-ol-t10iiid",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Kinds of entertainment in amphitheatres; the published two-point response."
+    },
+    {
+      "id": "clas-2010-ol-t10iva",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Historical battle depicted in the Alexander mosaic; assesses the military event, not generic mosaic technique."
+    }
+  ],
+  "sourceScope": "Exact independently accepted original objects with reviewed shared-noun successor; own-source/filing acceptance complete.",
+  "pendingUnfiled": [
+    {
+      "id": "clas-2010-ol-t10iia",
+      "reason": "AraPacis monument needs faithful canonical heading; unchanged original card retained, notexcluded/complete"
+    }
+  ],
+  "pending": [
+    "Current approved four-mode review",
+    "Latest-main CI and live release"
+  ],
+  "runtimeValidation": {
+    "canonical": 644,
+    "drops": 0,
+    "higher": 281,
+    "ordinary": 363,
+    "uniqueChecks": 475,
+    "suites": 12,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "all639PriorFullObjectsAndJoinsExact": true,
+    "sourceBindingsReplayed": 25,
+    "initialFailuresRetained": [
+      "tests.log:473passed/1animationwait",
+      "initial-types.log:unsupportedtestqueryproperties"
+    ],
+    "settledFocusedTests": 11
+  }
+}

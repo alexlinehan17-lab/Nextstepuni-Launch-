@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-02T16:04:08.334562+00:00",
+  "recordedAfterIndependentReview": true,
+  "sourceReadingPrecededIndependentReview": true,
+  "independentReviewerDidNotReadAuthorFilings": true,
+  "decisions": [
+    {
+      "id": "clas-2010-ol-t10iib",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identity of the depicted Roman emperor; retains legacy Topic10, without asserting a current prescribed leader."
+    },
+    {
+      "id": "clas-2010-ol-t10iiia",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Location of the depicted amphitheatre, a venue of Roman public entertainment."
+    },
+    {
+      "id": "clas-2010-ol-t10iiib",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Why public shows at this amphitheatre were banned; one published explanation."
+    },
+    {
+      "id": "clas-2010-ol-t10iiid",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Kinds of entertainment in amphitheatres; the published two-point response."
+    },
+    {
+      "id": "clas-2010-ol-t10iva",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Historical battle depicted in the Alexander mosaic; assesses the military event, not generic mosaic technique."
+    }
+  ]
+}

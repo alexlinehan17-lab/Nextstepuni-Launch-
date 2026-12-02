@@ -1,0 +1,14 @@
+{"at": "2026-12-02T16:06:23.244051+00:00", "step": "canonical", "exitCode": 0}
+{"at": "2026-12-02T16:06:24.911668+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-02T16:06:25.128349+00:00", "step": "verify", "exitCode": 0}
+{"at": "2026-12-02T16:06:25.882341+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-02T16:06:26.111552+00:00", "step": "pins", "exitCode": 0}
+{"at": "2026-12-02T16:06:48.597630+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-02T16:06:49.717314+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-02T16:07:55.716999+00:00", "step": "tests", "exitCode": 1}
+{"at": "2026-12-02T16:10:43.598045+00:00", "step": "focused-settled", "exitCode": 0}
+{"at": "2026-12-02T16:11:48.313304+00:00", "step": "types", "exitCode": 2}
+{"at": "2026-12-02T16:13:16.842570+00:00", "step": "focused-settled", "exitCode": 0}
+{"at": "2026-12-02T16:14:28.769280+00:00", "step": "types", "exitCode": 0}
+{"at": "2026-12-02T16:14:29.506459+00:00", "step": "lint", "exitCode": 0}
+{"at": "2026-12-02T16:14:29.768361+00:00", "step": "final-integrity", "exitCode": 0}
