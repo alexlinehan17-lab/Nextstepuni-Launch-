@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02T14:22:25.752621+00:00",
+  "main": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "prior": "eac94a9936ba97b85d47832ae9e6c95a15d8c9c2",
+  "head": "ddd9f7cd4b2a47fe5891dfa9eff084b85f2884c3",
+  "status": "PASS",
+  "incomingFilesExactMain": 22,
+  "acceptedClassicalFilesByteExact": [
+    "scripts/markbank/authored/classical-studies.json",
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json"
+  ],
+  "baselineOtherSubjectsExactMain": true,
+  "newInlineDisplayOptInAbsentOnEveryClassicalSource": true,
+  "sharedReaderRegressionTestsIncluded": true,
+  "visualAcceptanceScope": "Previously inspected accepted Classical cards and approved frame; new inline path remains unused, no assertion that all shared code is visually unchanged.",
+  "tests": 481,
+  "testFiles": 11,
+  "logs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-additions-release-20261202/temples-physics-integration",
+  "priorApprovedDesignReceipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-design-20261201/run-46895336107/visual-review.json"
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-02T12:18:13.412945+00:00",
+  "status": "PASS_SOURCE_SCOPE",
+  "draftsSha256": "916143b6934698b0943ec7ccab868c4c50dc37b4feba3acc97c1f1981f3da1bd",
+  "recordsSha256": "08b7748e9f999aead8bbb355a395f9d24770de30ed9c02a6631071a8de2a119c",
+  "actuallyInspectedImages": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-question.png": "f9c254eb87aadc03f025742d14b5a0f3c222ca4f435b3f5dd4e4ae9404c76b3b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-purpose-scheme.png": "e29d342e379cb5f9b09316c232f3295912506274baa4a2074eac0baeec37d439",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-shared-tariff.png": "cacbcc2703882498a72023b1d431a7ad35bd6bb7e4b21d658d6ff8bb678a518b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-question.png": "5a16b292a3e79aa26f9cf5601012814f2691a70e02658abf3bf21b618996cced",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-images-next-20261202/t8iiib-location-scheme.png": "bdcacd5e5bbc12d439165d74d73c0e2ff048ec03a6eb27495d018c68ee525ba9"
+  },
+  "sourcePDFs": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead"
+  },
+  "priorCompletePageAndPhotographEvidence": "classical-2010-nine-draft-independent-20261202.json",
+  "findings": [
+    "Five own-clause/answer/shared-tariff crops actually opened and inspected. Both complete original clauses retained verbatim, including leading and; printed scheme spelling Erectheion retained.",
+    "Source allocation is explicitly 10 (5,5): separate independently practised purpose and location tasks each receive five. Photograph C is required by both; earlier identification prompt is excluded.",
+    "Both asks concern architectural function/location of the depicted supporting figure, so blind canonical filing is Temples; retain the exact legacy specification/topic and use shared-owner crosswalk, not a feature-local syllabus."
+  ],
+  "filings": [
+    {
+      "id": "clas-2010-hl-t8iiib-purpose",
+      "heading": "Temples",
+      "legacyTopicId": "classical-studies-legacy-8"
+    },
+    {
+      "id": "clas-2010-hl-t8iiib-location",
+      "heading": "Temples",
+      "legacyTopicId": "classical-studies-legacy-8"
+    }
+  ],
+  "limits": "Source-only independent review; runtime/reference-reader/approved-design/production checks remain pending. No owner files edited."
+}
