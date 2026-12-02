@@ -1,0 +1,1055 @@
+[
+  {
+    "file": "2023-hl-q10a-stem-chunk-1.png",
+    "card": "clas-2023-hl-q10a",
+    "stage": "stem-chunk-1",
+    "sha256": "8bf6b77ce4b8cbb5119bb926179ea1edd50ce72b6867bba986e5ed09ab1758ce",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q10a-1280-light-stem-chunk-1.png",
+        "sha256": "58f22e7aca429eea28f9111fca0f08f833af8fac7f3e5fa15c1c573594e1a1a9"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-light-stem-chunk-1.png",
+        "sha256": "5012bac4b4c6c9bcda0e35240a063c4be07d1cd8b9b588fc09ec55e6197d1e95"
+      },
+      {
+        "file": "clas-2023-hl-q10a-1280-dark-stem-chunk-1.png",
+        "sha256": "ed8310519388206f6055bb7d5b1bb891d6ac23fc49b880005eea6aef116024fa"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-dark-stem-chunk-1.png",
+        "sha256": "9a5649a4874e3f8d13da10a302444070b654a139585d102dbb7dc2213b8ddc35"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All five actual viewport comparison chunks inspected: complete Odyssey and Aeneid extracts, distinct paragraph headings, and only own epic-feature question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q10a-stem-chunk-2.png",
+    "card": "clas-2023-hl-q10a",
+    "stage": "stem-chunk-2",
+    "sha256": "fd77d2f3f919fbe67aeee1ce41b0ab7610ef7d3290203df4c873fd837510e581",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q10a-1280-light-stem-chunk-2.png",
+        "sha256": "117c480813f497af5e2e8b865398635fc7205eac633b50c1d7bcbfd7b2b8c917"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-light-stem-chunk-2.png",
+        "sha256": "d3af24de3b93d0e6a4eb8e4279a8ddcd683b6d78f5ef15108a921bf02613a0aa"
+      },
+      {
+        "file": "clas-2023-hl-q10a-1280-dark-stem-chunk-2.png",
+        "sha256": "cf954ec18498bbcf5a85309a1fa7e442342a1f9a63095a39699993eb21603fcb"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-dark-stem-chunk-2.png",
+        "sha256": "1964a0b02d0e032e9de84cb240badd7913ed53854081bc25c7077cda9c081634"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All five actual viewport comparison chunks inspected: complete Odyssey and Aeneid extracts, distinct paragraph headings, and only own epic-feature question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q10a-stem-chunk-3.png",
+    "card": "clas-2023-hl-q10a",
+    "stage": "stem-chunk-3",
+    "sha256": "3862b1fbc8932ffe15c9eee002a769fc412a112b851c55a9ec2ba9b51304eacd",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q10a-1280-light-stem-chunk-3.png",
+        "sha256": "28735dc442c223a0020a44193a85dd4e318f9f9c6436bd733f5695236c5d919c"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-light-stem-chunk-3.png",
+        "sha256": "628aa69bccbe1be85498d06c072c76cf6293e0d0c4af4c870b7932701e8e1fb7"
+      },
+      {
+        "file": "clas-2023-hl-q10a-1280-dark-stem-chunk-3.png",
+        "sha256": "5681a07a9cc4f9466ea88778c05d2b5fe703a53f6de142076bb877856e298747"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-dark-stem-chunk-3.png",
+        "sha256": "4a35cc1a17abc3be8039b4cb6fbb0f3e301f91080b8e080e73417721ca556b1e"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All five actual viewport comparison chunks inspected: complete Odyssey and Aeneid extracts, distinct paragraph headings, and only own epic-feature question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q10a-stem-chunk-4.png",
+    "card": "clas-2023-hl-q10a",
+    "stage": "stem-chunk-4",
+    "sha256": "0532fa578b0def4764398751203ec1ecf4291b8779956c62b03cd9604b5e7350",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q10a-1280-light-stem-chunk-4.png",
+        "sha256": "426f1c30d6bb821aa633112f11bf83b8613f4f30f24e5795a1161723868f178f"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-light-stem-chunk-4.png",
+        "sha256": "f2c9c2bda8d86131e95f170b7aa31c22b18be9854c01ba90e9bf6a1173cba869"
+      },
+      {
+        "file": "clas-2023-hl-q10a-1280-dark-stem-chunk-4.png",
+        "sha256": "4037b5517cf586a8086666cade285d48b7f836d5556d293d6ff26a7e5d502a0a"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-dark-stem-chunk-4.png",
+        "sha256": "ab020e374e0a9de2708bc0a962d1298ece26f6f591f6f1024f285af437c727ba"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All five actual viewport comparison chunks inspected: complete Odyssey and Aeneid extracts, distinct paragraph headings, and only own epic-feature question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q10a-stem-chunk-5.png",
+    "card": "clas-2023-hl-q10a",
+    "stage": "stem-chunk-5",
+    "sha256": "853f94cf611d939090c7789d3e7379eb19586780173bff86f00676b6f019c803",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q10a-1280-light-stem-chunk-5.png",
+        "sha256": "426f1c30d6bb821aa633112f11bf83b8613f4f30f24e5795a1161723868f178f"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-light-stem-chunk-5.png",
+        "sha256": "09295fe060361426b4e72be91407372502de94d7f5c92136fe2b71bf6e200ae6"
+      },
+      {
+        "file": "clas-2023-hl-q10a-1280-dark-stem-chunk-5.png",
+        "sha256": "4037b5517cf586a8086666cade285d48b7f836d5556d293d6ff26a7e5d502a0a"
+      },
+      {
+        "file": "clas-2023-hl-q10a-390-dark-stem-chunk-5.png",
+        "sha256": "e097b57f99f682a3aadbbbc5ff9ab53d29dda5bfb8b602284b5f4266e7a58911"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All five actual viewport comparison chunks inspected: complete Odyssey and Aeneid extracts, distinct paragraph headings, and only own epic-feature question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q9a-stem-chunk-1.png",
+    "card": "clas-2023-hl-q9a",
+    "stage": "stem-chunk-1",
+    "sha256": "6b2845e4230e6c20da73f6d410e56c58432d66d11f1a539aa2aa5311031fe23d",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q9a-1280-light-stem-chunk-1.png",
+        "sha256": "94c6ad9222e330286ae464cd31e1ca2f80a7bfa113c1cf4c151ad9dc05c00599"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-light-stem-chunk-1.png",
+        "sha256": "d1cc06c7fd32bb99c1ec35be9fde80277f32e51acfc586edbd06fd252b7a03d8"
+      },
+      {
+        "file": "clas-2023-hl-q9a-1280-dark-stem-chunk-1.png",
+        "sha256": "492fea72ebc20080f2359323d820b46799a2d8344df56b14640de7be2debf27e"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-dark-stem-chunk-1.png",
+        "sha256": "0915e1b06d50320c2f5beae8978a08dbbe2304b396301c48ca1c2a861ac395dd"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All four actual viewport comparison chunks inspected: complete Creusa passage and own speaker/addressee question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q9a-stem-chunk-2.png",
+    "card": "clas-2023-hl-q9a",
+    "stage": "stem-chunk-2",
+    "sha256": "a8f259e64f578dc4240e8b750f73a13f309773726de8d6c9eb8e94f1ad52270c",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q9a-1280-light-stem-chunk-2.png",
+        "sha256": "9366b2ec77e3a4bdb3bacdc343c39024bd26a7758e7c5f8d88da2aeab93c652e"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-light-stem-chunk-2.png",
+        "sha256": "131a62aa4fb8ec8a34f32a1b090a9a97dd2dbcdaf4fda2de56746e5221b578d8"
+      },
+      {
+        "file": "clas-2023-hl-q9a-1280-dark-stem-chunk-2.png",
+        "sha256": "a4df871b63aba08be90bbec6818fec9f7d2c567672027e9816aea209f8afabff"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-dark-stem-chunk-2.png",
+        "sha256": "49088827f715009be0cb1d92504f48e643819a8ef3b7176e2c44797ab84bff21"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All four actual viewport comparison chunks inspected: complete Creusa passage and own speaker/addressee question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q9a-stem-chunk-3.png",
+    "card": "clas-2023-hl-q9a",
+    "stage": "stem-chunk-3",
+    "sha256": "6d937d79b166532c8640a9f2cd722825b9c2c445f837481ed000260cf9869b68",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q9a-1280-light-stem-chunk-3.png",
+        "sha256": "9366b2ec77e3a4bdb3bacdc343c39024bd26a7758e7c5f8d88da2aeab93c652e"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-light-stem-chunk-3.png",
+        "sha256": "d691c30320d33e7ac45872b0dabef853852bdf3d29bb90f8a6b60a9e38a227fa"
+      },
+      {
+        "file": "clas-2023-hl-q9a-1280-dark-stem-chunk-3.png",
+        "sha256": "a4df871b63aba08be90bbec6818fec9f7d2c567672027e9816aea209f8afabff"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-dark-stem-chunk-3.png",
+        "sha256": "91f7097365f9c653868978bcd46b5263fda9f20b960ec81dac0158d4d8f7c592"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All four actual viewport comparison chunks inspected: complete Creusa passage and own speaker/addressee question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-hl-q9a-stem-chunk-4.png",
+    "card": "clas-2023-hl-q9a",
+    "stage": "stem-chunk-4",
+    "sha256": "a3e900197fe8e753101ebe74f166dc23fe377d5c151ce4398f0cbd7b272f59d2",
+    "inputs": [
+      {
+        "file": "clas-2023-hl-q9a-1280-light-stem-chunk-4.png",
+        "sha256": "9366b2ec77e3a4bdb3bacdc343c39024bd26a7758e7c5f8d88da2aeab93c652e"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-light-stem-chunk-4.png",
+        "sha256": "c6e58ba89e685f25a9b26587f83288f92e97dd3e63deb777e131b104735e6d89"
+      },
+      {
+        "file": "clas-2023-hl-q9a-1280-dark-stem-chunk-4.png",
+        "sha256": "a4df871b63aba08be90bbec6818fec9f7d2c567672027e9816aea209f8afabff"
+      },
+      {
+        "file": "clas-2023-hl-q9a-390-dark-stem-chunk-4.png",
+        "sha256": "7b4f354b96ba9111549b57be8ad4f393698aaeafdad981484b869341463a673d"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All four actual viewport comparison chunks inspected: complete Creusa passage and own speaker/addressee question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2023-ol-q9a-stem-chunk-1.png",
+    "card": "clas-2023-ol-q9a",
+    "stage": "stem-chunk-1",
+    "sha256": "da54ec2a524e344557bcef28cc145b6af76e4a5c4261c440674225c007835ac6",
+    "inputs": [
+      {
+        "file": "clas-2023-ol-q9a-1280-light-stem-chunk-1.png",
+        "sha256": "30573deceb9f42009d67cd77cc9fae44fcc398fa5439483a895b2ff2fbd9654b"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-light-stem-chunk-1.png",
+        "sha256": "0c0b590dc7a358a2982d7fa7b4d5fc2b974a4adad961825e10db5d5e6fa1831c"
+      },
+      {
+        "file": "clas-2023-ol-q9a-1280-dark-stem-chunk-1.png",
+        "sha256": "4c78586169a00011f531229b748d6f68e178c32b09bc7e177d9098381ce8cc14"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-dark-stem-chunk-1.png",
+        "sha256": "ee76f388f015cc4172b7e679aa71c531d017596504134851d3b411a7c8e5e41f"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all four four-mode stem viewport sheets.",
+    "disposition": "Both complete extracts and own emotion/phrase task readable; no sibling task."
+  },
+  {
+    "file": "2023-ol-q9a-stem-chunk-2.png",
+    "card": "clas-2023-ol-q9a",
+    "stage": "stem-chunk-2",
+    "sha256": "eb833e42a5f9ff8753065fb3684a336cbcd95d1f5ec7e15f4c6ae1fba0ac9496",
+    "inputs": [
+      {
+        "file": "clas-2023-ol-q9a-1280-light-stem-chunk-2.png",
+        "sha256": "c520d44b890b74247d5b25b2084c750bcdaf4f0ebcaaf0e0e1326d86790152d5"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-light-stem-chunk-2.png",
+        "sha256": "9e15d4297e6bb9735aea4dc2b2c9689759e8ae3893228686e29ba746330e066e"
+      },
+      {
+        "file": "clas-2023-ol-q9a-1280-dark-stem-chunk-2.png",
+        "sha256": "aec33e38bc77dfc56c2ded6247ce7801c4549d60eb4f6c760c13de4d368c90a2"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-dark-stem-chunk-2.png",
+        "sha256": "155f335e219fee4d1064d8f51719776cf0395ec1770f0b6ba413a46ff17eada6"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all four four-mode stem viewport sheets.",
+    "disposition": "Both complete extracts and own emotion/phrase task readable; no sibling task."
+  },
+  {
+    "file": "2023-ol-q9a-stem-chunk-3.png",
+    "card": "clas-2023-ol-q9a",
+    "stage": "stem-chunk-3",
+    "sha256": "348911c08ad552920ed8febd93b00dfbb32ba3ac0271dc7411f5156b0b9006ea",
+    "inputs": [
+      {
+        "file": "clas-2023-ol-q9a-1280-light-stem-chunk-3.png",
+        "sha256": "e7b05bb66db6056fa024e2b5facc3059ad088451ea8fbdfd75622e6f3e071b58"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-light-stem-chunk-3.png",
+        "sha256": "bb151a80e40ad8f0bf018260dd1fc7e8e8bb24e09194968ac9bec58a93418fea"
+      },
+      {
+        "file": "clas-2023-ol-q9a-1280-dark-stem-chunk-3.png",
+        "sha256": "789088d70a08014a91027bf397ad366a601eaf2462495b6947bc0d5c1f013b9b"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-dark-stem-chunk-3.png",
+        "sha256": "b5f27c77281c4f5b71d8b501fbd51a66b9608eaf2553566764df3ac6c2f375a0"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all four four-mode stem viewport sheets.",
+    "disposition": "Both complete extracts and own emotion/phrase task readable; no sibling task."
+  },
+  {
+    "file": "2023-ol-q9a-stem-chunk-4.png",
+    "card": "clas-2023-ol-q9a",
+    "stage": "stem-chunk-4",
+    "sha256": "38786cd5527d5bfd92b6da938c68c63c2f9faa05244d63a812630213f8311a2f",
+    "inputs": [
+      {
+        "file": "clas-2023-ol-q9a-1280-light-stem-chunk-4.png",
+        "sha256": "e7b05bb66db6056fa024e2b5facc3059ad088451ea8fbdfd75622e6f3e071b58"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-light-stem-chunk-4.png",
+        "sha256": "ab54ba33e092cce6f93c641089cc2c3bbe858225ad49a95e8f6f170c1287c4af"
+      },
+      {
+        "file": "clas-2023-ol-q9a-1280-dark-stem-chunk-4.png",
+        "sha256": "789088d70a08014a91027bf397ad366a601eaf2462495b6947bc0d5c1f013b9b"
+      },
+      {
+        "file": "clas-2023-ol-q9a-390-dark-stem-chunk-4.png",
+        "sha256": "1e31b6285f72177e803ca71b3f0b47db7082460e437d0ad900772026bc8320f4"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all four four-mode stem viewport sheets.",
+    "disposition": "Both complete extracts and own emotion/phrase task readable; no sibling task."
+  },
+  {
+    "file": "2024-ol-q7a-stem-chunk-1.png",
+    "card": "clas-2024-ol-q7a",
+    "stage": "stem-chunk-1",
+    "sha256": "bf51b5764bb0c7d897916377fdac412ac52d5be5a7950f7f1f8a471620df1ef4",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7a-1280-light-stem-chunk-1.png",
+        "sha256": "9ca54a5141f56a803644c9f9218ecb03302f88b837c939d80cecc0f0d88d119c"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-light-stem-chunk-1.png",
+        "sha256": "a834e1d6105bb052140fdc57a9448aa00a3cafa0c7dbfaa7369cf95e6f00736e"
+      },
+      {
+        "file": "clas-2024-ol-q7a-1280-dark-stem-chunk-1.png",
+        "sha256": "b4eb557300ad6da36f4e63d283c6da24ab8a25fd8666cd3c57f667a3790b9a8b"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-dark-stem-chunk-1.png",
+        "sha256": "46f00758bac3d8fa78e2730b94fe958d755f0bbcfae47c63ab620b8c207db558"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2024-ol-q7a-stem-chunk-2.png",
+    "card": "clas-2024-ol-q7a",
+    "stage": "stem-chunk-2",
+    "sha256": "6d5abf2869e499de67cdf77ad2095fb8f51cc4f4dcb0b7575e2a1175c5cb046b",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7a-1280-light-stem-chunk-2.png",
+        "sha256": "124c6c31cfb51252c085f15897beffabfa9b1b6ccf9b8f7d663b4eb80a023ad4"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-light-stem-chunk-2.png",
+        "sha256": "4143c2fa768e3a4eb0a0cc0a65b31b8d2ba59446dd75ddba21d5b34d76aa4643"
+      },
+      {
+        "file": "clas-2024-ol-q7a-1280-dark-stem-chunk-2.png",
+        "sha256": "b6c8c378fd6f73c138112033c20b98d906567da4276205302e620c460eb63801"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-dark-stem-chunk-2.png",
+        "sha256": "856f6e2823c3f284ef2a0d5a5619a440c68ef3b293a63fbfabede729120c3a9f"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2024-ol-q7a-stem-chunk-3.png",
+    "card": "clas-2024-ol-q7a",
+    "stage": "stem-chunk-3",
+    "sha256": "307631e12fb4100b412bdfba776859b5b87adedb4f0b4e204bb72e1fdfb69c3e",
+    "inputs": [
+      {
+        "file": "clas-2024-ol-q7a-1280-light-stem-chunk-3.png",
+        "sha256": "124c6c31cfb51252c085f15897beffabfa9b1b6ccf9b8f7d663b4eb80a023ad4"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-light-stem-chunk-3.png",
+        "sha256": "d740a36108aae294343428c32e622ddea84cacd055e7c6ced4dca789265acf35"
+      },
+      {
+        "file": "clas-2024-ol-q7a-1280-dark-stem-chunk-3.png",
+        "sha256": "b6c8c378fd6f73c138112033c20b98d906567da4276205302e620c460eb63801"
+      },
+      {
+        "file": "clas-2024-ol-q7a-390-dark-stem-chunk-3.png",
+        "sha256": "690aeaea14098e06c17581adbfd16cf9e1592b00638d6fa48638ad1f5dec0b38"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q11ai-stem-chunk-1.png",
+    "card": "clas-2025-hl-q11ai",
+    "stage": "stem-chunk-1",
+    "sha256": "a7745574a69d9bc610a50c28d61f03221cfa392b04dbc2c291a04a64d5aee3e4",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q11ai-1280-light-stem-chunk-1.png",
+        "sha256": "85c9237e85490d5a95dde335b93ba3a83288b9a8fdece6bbce389d38fdb323c3"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-light-stem-chunk-1.png",
+        "sha256": "2e167f5e1353135bbd0e18a16c0e0356e7423dff0e30ad1657505c25ad7dbfa8"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-1280-dark-stem-chunk-1.png",
+        "sha256": "3e729ddd48fb028fe108e830946192b7574952d37ce6b850dc2105a9e48fa404"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-dark-stem-chunk-1.png",
+        "sha256": "5481703aa454225179d706e9c4acdd23e4057771d8636ca0b9b0e40e55951ed6"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  },
+  {
+    "file": "2025-hl-q11ai-stem-chunk-2.png",
+    "card": "clas-2025-hl-q11ai",
+    "stage": "stem-chunk-2",
+    "sha256": "2ae250645573d4c0d18e021c668cf6d6fac43ed01cca3c4d8920fcf909316245",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q11ai-1280-light-stem-chunk-2.png",
+        "sha256": "0f1f033636cf26e6d4f0bfe1c24c4e3f604f6617532e9f106ad876336d22f4f6"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-light-stem-chunk-2.png",
+        "sha256": "4a0acbee5e74bb355ab3bde5902ace9116c0b73109f0ea44331ebcb3a2b1943d"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-1280-dark-stem-chunk-2.png",
+        "sha256": "ad703f57322763f9fd1af13ba2c63dcea31117e773c0302297bad469c595ae7f"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-dark-stem-chunk-2.png",
+        "sha256": "1bd08b1c5710d4bba892bb0fd76e8aeb19d4aefac47c88649787366a3995d0ea"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  },
+  {
+    "file": "2025-hl-q11ai-stem-chunk-3.png",
+    "card": "clas-2025-hl-q11ai",
+    "stage": "stem-chunk-3",
+    "sha256": "0c0804531784e87b4f0ea06e061b409d17e1a779af8c3cb4860a81e7de0a387e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q11ai-1280-light-stem-chunk-3.png",
+        "sha256": "0f1f033636cf26e6d4f0bfe1c24c4e3f604f6617532e9f106ad876336d22f4f6"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-light-stem-chunk-3.png",
+        "sha256": "a28758d56374c57f439d5c6fb7ccfc456db8101d1983282c944ad320d5dd65de"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-1280-dark-stem-chunk-3.png",
+        "sha256": "ad703f57322763f9fd1af13ba2c63dcea31117e773c0302297bad469c595ae7f"
+      },
+      {
+        "file": "clas-2025-hl-q11ai-390-dark-stem-chunk-3.png",
+        "sha256": "bfaf196ee8fad74f57b07c9d3d8ed9d39d66a4893fd8f1676c9e69c4521545f4"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  },
+  {
+    "file": "2025-hl-q3a-stem-chunk-1.png",
+    "card": "clas-2025-hl-q3a",
+    "stage": "stem-chunk-1",
+    "sha256": "e1a580879353c5c8be65cc588274a801422e3f07c58cb07ae894fb0d2a16225e",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3a-1280-light-stem-chunk-1.png",
+        "sha256": "e9eb8dade88ef08873109559f1aa738115130f73149a2b10cea8813fa5e05df8"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-light-stem-chunk-1.png",
+        "sha256": "e88158c55f1db2deef3d8de92f35ab1c87e9228fc11b2e2d7ec21b7314cc78ed"
+      },
+      {
+        "file": "clas-2025-hl-q3a-1280-dark-stem-chunk-1.png",
+        "sha256": "fc7c88b3647aa55fe1fa967e6653ee9735795acb2c837095a5270f3bfdb8f26c"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-dark-stem-chunk-1.png",
+        "sha256": "abf089d9fa10edf4d0e3af1e96783743db1f213c80448ae83d8bfd0c0ea1d782"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q3a-stem-chunk-2.png",
+    "card": "clas-2025-hl-q3a",
+    "stage": "stem-chunk-2",
+    "sha256": "d05ceb21b935b3dde38d482b45ab7b4bf3fe5a899fa3c2386e69338cf8cb4609",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3a-1280-light-stem-chunk-2.png",
+        "sha256": "e9eb8dade88ef08873109559f1aa738115130f73149a2b10cea8813fa5e05df8"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-light-stem-chunk-2.png",
+        "sha256": "a83561b06327198115e986019224336ce015023c5ca3c7985f218a53399f460a"
+      },
+      {
+        "file": "clas-2025-hl-q3a-1280-dark-stem-chunk-2.png",
+        "sha256": "fc7c88b3647aa55fe1fa967e6653ee9735795acb2c837095a5270f3bfdb8f26c"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-dark-stem-chunk-2.png",
+        "sha256": "bf4b239ad92bc9342734c942e641c0be8b69011cb6f960bf9ccc16dacf0715bd"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q3a-stem-chunk-3.png",
+    "card": "clas-2025-hl-q3a",
+    "stage": "stem-chunk-3",
+    "sha256": "f942ac402171ba8f00bdc71255b5cb790da1c55412dbe43e2eda4650d2c7c8f5",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q3a-1280-light-stem-chunk-3.png",
+        "sha256": "e9eb8dade88ef08873109559f1aa738115130f73149a2b10cea8813fa5e05df8"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-light-stem-chunk-3.png",
+        "sha256": "a50720bc51e747059331a43d481548f1d9239e33164cfca054e4ee07fc9e98a2"
+      },
+      {
+        "file": "clas-2025-hl-q3a-1280-dark-stem-chunk-3.png",
+        "sha256": "fc7c88b3647aa55fe1fa967e6653ee9735795acb2c837095a5270f3bfdb8f26c"
+      },
+      {
+        "file": "clas-2025-hl-q3a-390-dark-stem-chunk-3.png",
+        "sha256": "b34c53943ec107374fea6bb41cffd43b5d18734502169c88ef34e4f40a8895da"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q4a-stem-chunk-1.png",
+    "card": "clas-2025-hl-q4a",
+    "stage": "stem-chunk-1",
+    "sha256": "93a03ecbad80f4b765bf7ac12277fce0c6690e6cb3d9d2be68850dc291fc3b2b",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q4a-1280-light-stem-chunk-1.png",
+        "sha256": "51b7784c47ecb2cca1a0d391d095ba52a3622846ac17d3a85a2dcc4c1cd8faf7"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-light-stem-chunk-1.png",
+        "sha256": "4213ce3bf28e479cc02c966a8f8e55ff88f9a51b3fbdaedc000e148caf0f506b"
+      },
+      {
+        "file": "clas-2025-hl-q4a-1280-dark-stem-chunk-1.png",
+        "sha256": "777a7e2d1e7bf0c06af389d0b73fe08c6718cbf539baf2cf325af36b9a8062df"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-dark-stem-chunk-1.png",
+        "sha256": "b29b6c61892d3c7f6f142849a1aff3cd06ed5a8baebbafedb885e122d816d4b7"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q4a-stem-chunk-2.png",
+    "card": "clas-2025-hl-q4a",
+    "stage": "stem-chunk-2",
+    "sha256": "4ed182fa24032add75d36ea63284404843e0d2c2cf836864e66f56ed9be26bbc",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q4a-1280-light-stem-chunk-2.png",
+        "sha256": "6cf4c9ad1eeddd5101e3d8a47d35c0dca7592e2bd3a5ad879769a13f5a8f5c28"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-light-stem-chunk-2.png",
+        "sha256": "d230a62ef4ab31e4b1338d4c56af6981b52fdca84f05068807bf9814b6f4d482"
+      },
+      {
+        "file": "clas-2025-hl-q4a-1280-dark-stem-chunk-2.png",
+        "sha256": "5596f63e174eabdac2938597187375c53841ced8d9f1a57547f30d01c41fe4a6"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-dark-stem-chunk-2.png",
+        "sha256": "443284293b9f49d029e1f77ebc77444695315cbcc235ad68767aeddc6a381da7"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q4a-stem-chunk-3.png",
+    "card": "clas-2025-hl-q4a",
+    "stage": "stem-chunk-3",
+    "sha256": "eb4249fc024f1e2b7863bef0e79a95ba87a345cb9170926b1a28b076bd13dd5f",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q4a-1280-light-stem-chunk-3.png",
+        "sha256": "aa2dc946c06b623c6293f357d2d5a085783c01971fcdbaaca3f4a60645cbd83e"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-light-stem-chunk-3.png",
+        "sha256": "5f928c13767bcfcf62b1a4ae91dab88b1f987b5a1dc116683ecc0151653076df"
+      },
+      {
+        "file": "clas-2025-hl-q4a-1280-dark-stem-chunk-3.png",
+        "sha256": "56092be5976876e7fd432205980fbda1529b7d164c1cb113a711f416b6e6fbd6"
+      },
+      {
+        "file": "clas-2025-hl-q4a-390-dark-stem-chunk-3.png",
+        "sha256": "b53e0f0293c23cef92dfcef22490d97a5b24d2524cbddb7357b03f19d16db759"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q6a-stem-chunk-1.png",
+    "card": "clas-2025-hl-q6a",
+    "stage": "stem-chunk-1",
+    "sha256": "94719f6e9a7256998c9abd6e56a34a6254759b0ee96f43907ac94b70003e8e6f",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q6a-1280-light-stem-chunk-1.png",
+        "sha256": "3e04cc850fe96100b84f61ed01fba9e15d249b99c1cfc9ddf48b243da1d56fc8"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-light-stem-chunk-1.png",
+        "sha256": "ad70e6fd3dfe31e6214a998cafbe46eba883030c04b2481156bf0292038e1fe0"
+      },
+      {
+        "file": "clas-2025-hl-q6a-1280-dark-stem-chunk-1.png",
+        "sha256": "2fc240d103c560c18d26d02c837cb784374a8304452c8a7de2cc6c8121991254"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-dark-stem-chunk-1.png",
+        "sha256": "c5fd673b647b04bf744b9727ed8a8e1fd95b8ef211e18cfa109942f614584cef"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q6a-stem-chunk-2.png",
+    "card": "clas-2025-hl-q6a",
+    "stage": "stem-chunk-2",
+    "sha256": "b4def4cc3fcea372350c3fa18f9c720fb5657f03ed1baa3edfdac771e7b5b84a",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q6a-1280-light-stem-chunk-2.png",
+        "sha256": "3e04cc850fe96100b84f61ed01fba9e15d249b99c1cfc9ddf48b243da1d56fc8"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-light-stem-chunk-2.png",
+        "sha256": "18d97a323cea0a52364cbd4669134824b08474cb48bb9472cab32e68c89594d0"
+      },
+      {
+        "file": "clas-2025-hl-q6a-1280-dark-stem-chunk-2.png",
+        "sha256": "2fc240d103c560c18d26d02c837cb784374a8304452c8a7de2cc6c8121991254"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-dark-stem-chunk-2.png",
+        "sha256": "45bf6976e4050159b3dd3783eb24457304e876b3a79b3ba68b1a046ff165ffa9"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q6a-stem-chunk-3.png",
+    "card": "clas-2025-hl-q6a",
+    "stage": "stem-chunk-3",
+    "sha256": "92130cfa2181c12e6fde0dd7bb645d39c59f4ab808ce79a0a669cfeaf06eeed1",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q6a-1280-light-stem-chunk-3.png",
+        "sha256": "3e04cc850fe96100b84f61ed01fba9e15d249b99c1cfc9ddf48b243da1d56fc8"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-light-stem-chunk-3.png",
+        "sha256": "d532d26173d1a57b611c6b8525d772a830b7950f19634dba6a4a707662411774"
+      },
+      {
+        "file": "clas-2025-hl-q6a-1280-dark-stem-chunk-3.png",
+        "sha256": "2fc240d103c560c18d26d02c837cb784374a8304452c8a7de2cc6c8121991254"
+      },
+      {
+        "file": "clas-2025-hl-q6a-390-dark-stem-chunk-3.png",
+        "sha256": "03f758f194a2bee9cb1041657c772424532b8ff7a6608f1617acd93b16015e5b"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, required texts and own task readable across scroll positions. Paragraph/line breaks retained; no sibling task."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-1.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-1",
+    "sha256": "01d4fa9111649c3cf0c0810e6fea60d0f3de2e3e99fc53a2e93a6a214b65d1a2",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-1.png",
+        "sha256": "992b7401174f4fb0b4ea79c9c89667dfbeb9e45fc70ae8f4322bd2403d44460e"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-1.png",
+        "sha256": "b87eda9bbc775fbe6606c1e5dc80569b602b31f6ed81f1ba1edeee91d1a8f76e"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-1.png",
+        "sha256": "308a0438a0b956a7b865682a550e6558b3e15ab56fcb354d915e3915cf9224d1"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-1.png",
+        "sha256": "8a182b8a6e8af56c80226909e37609ce2a9e9a609a8876804d780de3f2b5921c"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-2.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-2",
+    "sha256": "b5241ca5e28036eafd523a07d803185eb2fd1bf55cd88acdfbb21e5db17adb15",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-2.png",
+        "sha256": "4528a63101539b42cca0642f041a4f7a6a7dcf6cd127d7efaf312a0f2ce1245c"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-2.png",
+        "sha256": "1278e75338d198ed17de82ba5114a204ca690cd9d3832808775109241fa8921f"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-2.png",
+        "sha256": "4effa492f2b2ea0aeed02eb61b2c7a3b49e06387e60588f4417382dd8d912248"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-2.png",
+        "sha256": "8ba533e39ea813fd20d6859190c12531614b6460d3e86de220ab8ffab758d614"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-3.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-3",
+    "sha256": "7f1f595da5cee8059b39a236a8a8ffecf61ac378bc151b74216046350bce808a",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-3.png",
+        "sha256": "899bc293ce1a3ee9e1be869c9d1c4d6451c09a94d59616f4bc94f67a4b33ec0e"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-3.png",
+        "sha256": "cbf7b020a3c95490100aaea9387c03a29bb413e728a80d53b4eac32d33917677"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-3.png",
+        "sha256": "4bcd873e8dc91b23dc1c02092a1e1edd10894de03b8ae6e75d0246359fa89a42"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-3.png",
+        "sha256": "2072552c44bc92e6f754b2fb8955c60b4cf7cc220c85f5aa18c0f7fe2229a3b4"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-4.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-4",
+    "sha256": "c88e54ad42734b9e4e6a637ed4eece1cd7b9b71e27c74c0d3b6657bb2f153ca0",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-4.png",
+        "sha256": "fb96f2a6a803b03464b0cf39d371d31251f925819faa1ff8ba4b9104e985d503"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-4.png",
+        "sha256": "29eb340feabb85f9e374e7cf2f4feb6cd891a72c49f9782892c59925eb077f18"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-4.png",
+        "sha256": "973142e6b9069d454864002268504c37b50247d6f47a296443b17f57dcdbdaee"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-4.png",
+        "sha256": "5655ffa4e66c56e49e8e172dd1540c30da8c7474ab7f4e1d0f134e7e7161aced"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-5.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-5",
+    "sha256": "89f06eb6543e5bf166a43cf659c9ab06b59412ba6e55aa36c3c144c633ebaaa7",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-5.png",
+        "sha256": "10942c5a029a1d071dc84f8f91213dbf8fd9c1cf6f3b7c6d3c02b62f9369f5ac"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-5.png",
+        "sha256": "4e54ff0e7f709807e75e1b2bf307be6950020801ecc877c6b8fef4b3859f78d2"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-5.png",
+        "sha256": "fc0a667ac11e28ff692e9166c720aa0c2a84e4e61b53064133c8d69346e834b9"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-5.png",
+        "sha256": "2ae28d8790e69bfdfeb4ad067a947c1a7b6c91c3220f92f62645a39a2d285d9f"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-6.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-6",
+    "sha256": "c562dc1712e977f7e5949ad47b2ba8ea0f186b9f1e6f1aeaf45a2fdcd3c6911b",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-6.png",
+        "sha256": "cc8f16fabdbb1ea03eb4edc38bcfc3637fcd6a70f2204103c9166bff2c57acc0"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-6.png",
+        "sha256": "5def962954bab77c6e6df787e98ae8adb65257c82c1d5dc891849ced637f8aa7"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-6.png",
+        "sha256": "f1fa883ef67600eda38c582ee6a1e3188ca07cd880dff2c076bd018ddf9dd1ad"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-6.png",
+        "sha256": "204c53eaf4daa23621dd90b741cfaf22c647dfc53206f302a710b29438bb887a"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-7.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-7",
+    "sha256": "95be42e03af116311fb32e6760e4c79b78e60bceaef50d0c7763bbc1f383283d",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-7.png",
+        "sha256": "6bbdf8fd03b61c7c7debdb13b6c4009b4051fd4a7df6cd05a499d5e754d318bf"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-7.png",
+        "sha256": "c1e95fcc3573ccc1d476efda1d94ca59d22593479400bcef69efe5078141e6e7"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-7.png",
+        "sha256": "d8e7b090c1deda38a5883c3ff2162ddf312537317f551d8257a85fd7579b392f"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-7.png",
+        "sha256": "06a24458cbd59d4d9e92c731057f8f1929a8952e978735300a7d2688fed2ed70"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-hl-q8a-stem-chunk-8.png",
+    "card": "clas-2025-hl-q8a",
+    "stage": "stem-chunk-8",
+    "sha256": "ac19aaf35bac34a52fbf555585ba39d5f0ffbf62cad17a4f1b373fc8abaa2b0a",
+    "inputs": [
+      {
+        "file": "clas-2025-hl-q8a-1280-light-stem-chunk-8.png",
+        "sha256": "6bbdf8fd03b61c7c7debdb13b6c4009b4051fd4a7df6cd05a499d5e754d318bf"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-light-stem-chunk-8.png",
+        "sha256": "3f4fe3346d820ab789eff30c81d90c92d318c86dbb6b06cbda70eb75fe6b0550"
+      },
+      {
+        "file": "clas-2025-hl-q8a-1280-dark-stem-chunk-8.png",
+        "sha256": "d8e7b090c1deda38a5883c3ff2162ddf312537317f551d8257a85fd7579b392f"
+      },
+      {
+        "file": "clas-2025-hl-q8a-390-dark-stem-chunk-8.png",
+        "sha256": "456546b86a2f3d1ac5a8c37b8427a9fdc26bcfb9c4f86665a15802301a157b7e"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened the named four-mode viewport comparison.",
+    "disposition": "All eight actual viewport comparison chunks inspected: full choose-A-or-B instructions, both Arrian and Plutarch passages, and only own two-characteristics/analysis question readable across the scroll in phone/laptop light/dark."
+  },
+  {
+    "file": "2025-ol-q10a-stem-chunk-1.png",
+    "card": "clas-2025-ol-q10a",
+    "stage": "stem-chunk-1",
+    "sha256": "b5934a8b9fcd9c462cf584de4fb86b57c54291bbb05192e7abfa03b570eca3e8",
+    "inputs": [
+      {
+        "file": "clas-2025-ol-q10a-1280-light-stem-chunk-1.png",
+        "sha256": "3168410d0a610625c3fad86aa67f80ca74cfd9507efe397e0d74e6d30d29f41b"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-light-stem-chunk-1.png",
+        "sha256": "702ac92835021cb565a8bd9f38135f3ea2dc00f9b9bcd663e01ffe264f801dc2"
+      },
+      {
+        "file": "clas-2025-ol-q10a-1280-dark-stem-chunk-1.png",
+        "sha256": "9221f8f0ac17ed06a3d56e41449bab9b3f734c451d61e6eaf932ff1e0345f871"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-dark-stem-chunk-1.png",
+        "sha256": "93954ad04d3554e5353a0c5ed443d3f1eea179d8fa30acc535bc6c1f81991bb3"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  },
+  {
+    "file": "2025-ol-q10a-stem-chunk-2.png",
+    "card": "clas-2025-ol-q10a",
+    "stage": "stem-chunk-2",
+    "sha256": "6a13b1a17827609fbf21e507381fcc88f1a5ed2fe025ea23fbf45c8e41c21aec",
+    "inputs": [
+      {
+        "file": "clas-2025-ol-q10a-1280-light-stem-chunk-2.png",
+        "sha256": "d3876d8ccce74ee3748974747f2e1ebc096aa9f80719953329424fc7833a2d74"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-light-stem-chunk-2.png",
+        "sha256": "431852084780b281dd4e543187403e78503283f62b175e95cc1632488cb81488"
+      },
+      {
+        "file": "clas-2025-ol-q10a-1280-dark-stem-chunk-2.png",
+        "sha256": "7afcab603974c03f8744edb72c7af97ac4c085148783c46436508d9c18df2daf"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-dark-stem-chunk-2.png",
+        "sha256": "2c953289a4fd9a83d567ee628f672a3c58b832d15455c3983f51c9b7a4ec7ba9"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  },
+  {
+    "file": "2025-ol-q10a-stem-chunk-3.png",
+    "card": "clas-2025-ol-q10a",
+    "stage": "stem-chunk-3",
+    "sha256": "ec26d87ccf568139f8da59c71ebd881d1c4f19c3574f3205d3632925681f9412",
+    "inputs": [
+      {
+        "file": "clas-2025-ol-q10a-1280-light-stem-chunk-3.png",
+        "sha256": "d3876d8ccce74ee3748974747f2e1ebc096aa9f80719953329424fc7833a2d74"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-light-stem-chunk-3.png",
+        "sha256": "c8854c1d64bedab2ab9ef4a90baa49bb670e1235d23a478158142da2fc42b3c6"
+      },
+      {
+        "file": "clas-2025-ol-q10a-1280-dark-stem-chunk-3.png",
+        "sha256": "7afcab603974c03f8744edb72c7af97ac4c085148783c46436508d9c18df2daf"
+      },
+      {
+        "file": "clas-2025-ol-q10a-390-dark-stem-chunk-3.png",
+        "sha256": "561164094e55cb90c7739fe24bb4912ac01a43e58c692d220d9111d0d4916d28"
+      }
+    ],
+    "inspected": true,
+    "inspection": "Actually opened all three four-mode stem viewport sheets.",
+    "disposition": "Complete shared introduction, all required extracts/verse and own task readable across scroll positions. Paragraph/stanza breaks preserved; no neighbouring assessed task."
+  }
+]

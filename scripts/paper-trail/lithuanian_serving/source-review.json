@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2026-12-02T09:01:03.719143+00:00",
+  "scope": "Source review of 21 corrected 2025IV link starts, 12 recovered full-paper writing links and two 2025 Question3(c) context repairs. Every legacy scheme region retained. Not a new Mark Bank corpus-completeness or design acceptance claim.",
+  "originalPublicPdfs": 8,
+  "originalBytesVerified": true,
+  "sheetsActuallyViewed": 16,
+  "sourcePagesActuallyViewed": 28,
+  "images": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-EV-writing3-4.png",
+      "label": "2024-EV-writing3-4",
+      "pages": [
+        10,
+        13
+      ],
+      "sha256": "c1825b9274d07d320c8060272658ef590d1dd7609632a7f05a44bb1d7c622c1c",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-EV-writing5.png",
+      "label": "2024-EV-writing5",
+      "pages": [
+        16,
+        17
+      ],
+      "sha256": "472c57a594e3b7271c3bf1a50228e96140f298b54fb625d89bd44131af45e5db",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-EV-writing-scheme.png",
+      "label": "2024-EV-writing-scheme",
+      "pages": [
+        9,
+        10
+      ],
+      "sha256": "3205c0ea3b8103d4c5023d000c8900c2eafa5ee8e105518f4a47ceae80e39d98",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-IV-writing3-4.png",
+      "label": "2024-IV-writing3-4",
+      "pages": [
+        10,
+        13
+      ],
+      "sha256": "b8556f50c9e4674187bfc22810a3fd9b5f6cc4c17cbfc28ca3b3ed3487425fdc",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-IV-writing5.png",
+      "label": "2024-IV-writing5",
+      "pages": [
+        16,
+        17
+      ],
+      "sha256": "f825ce97a50bde0e31358fa8596a554613d9a0fd1cee7d9787e29508fbfe588b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2024-IV-writing-scheme.png",
+      "label": "2024-IV-writing-scheme",
+      "pages": [
+        9,
+        10
+      ],
+      "sha256": "aa9ef39988bff614df99fe4a1723322cdf846e8026403f67d8c5efca8af55e99",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-EV-writing3-4.png",
+      "label": "2025-EV-writing3-4",
+      "pages": [
+        10,
+        13
+      ],
+      "sha256": "c3b8be84d323a601863000b37382f67dfa83b0961bc5e4d5bb8828cc1d09e5f2",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-EV-writing5.png",
+      "label": "2025-EV-writing5",
+      "pages": [
+        16,
+        17
+      ],
+      "sha256": "bc7b02927a760bcb2356a598a83a16466da805fd2f8027cbfe36a70d3494d9f5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-EV-writing-scheme.png",
+      "label": "2025-EV-writing-scheme",
+      "pages": [
+        8,
+        9
+      ],
+      "sha256": "64a31e9eae49dec0049e5e773a1f12476bb5f53a93322fc5d6e7bb19b7df65da",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-writing3-4.png",
+      "label": "2025-IV-writing3-4",
+      "pages": [
+        10,
+        13
+      ],
+      "sha256": "c1d3870c65c0700e316b21a02c91a95acbdc59196b787a21fca280734ada427a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-writing5.png",
+      "label": "2025-IV-writing5",
+      "pages": [
+        16,
+        17
+      ],
+      "sha256": "c9a81533338b94922bc86fa4d2dcb250443ea024b0e5066dd41f0095f7115235",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-writing-scheme.png",
+      "label": "2025-IV-writing-scheme",
+      "pages": [
+        8,
+        9
+      ],
+      "sha256": "82c00630fb407f6fdf341e570f9350c0361fb9bd396c628251bda9caafaaed50",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-corrected-p5.png",
+      "label": "2025-IV-corrected-p5",
+      "pages": [
+        5
+      ],
+      "sha256": "2d890ca3e7fddf6b66f96fc20abf5ae5ed06ab807effb212bbdb31f35988eabd",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-corrected-p6.png",
+      "label": "2025-IV-corrected-p6",
+      "pages": [
+        6
+      ],
+      "sha256": "50e36d4b10e967977f09431b2ccefb8b5036ce29117355eb0938c05582b00dae",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-corrected-p8.png",
+      "label": "2025-IV-corrected-p8",
+      "pages": [
+        8
+      ],
+      "sha256": "5bd6e020398619484f1bee12f14a65ba8f95757493e69b075e4daca8b149ecd0",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-corrected-p9.png",
+      "label": "2025-IV-corrected-p9",
+      "pages": [
+        9
+      ],
+      "sha256": "42ad3796983778cf707214202eb673f011363994dd5308fad996574f143aaf02",
+      "actuallyViewed": true
+    }
+  ],
+  "findings": [
+    "All21 corrected starts bind to their own printed a-k marker in2025IV; EV coordinates differ, so no cross-language copy.",
+    "Every writing task retains all three printed choices, original30/30/20 allocations and shared complete15+15 or10+10 scheme grid.",
+    "Q5 third option continues onto page17 and is retained by the existing explicit endpoint.",
+    "2025Q3(c) refers to both earlier passages. Both complete original pages4and7, including illustrations, are now added before its retained question crop in EV and IV. Four source pages actually inspected in two new sheets."
+  ],
+  "unchanged": [
+    "All84 old reading IDs/labels/answer regions",
+    "All20 whole-question Atlas IDs/labels and previous crop segments; two2025Q3 crops additionally include required context.",
+    "AllMarkBank card data and scoring"
+  ],
+  "additionalContextReview": {
+    "checkedAt": "2026-12-02T09:17:56.760206+00:00",
+    "reason": "2025 Higher Question3(c) explicitly refers to both previous texts. Two original source passage pages added to the existing complete question crop in both EV and IV. All existing crop segments and every scheme region retained.",
+    "sheetsActuallyViewed": 2,
+    "sourcePagesActuallyViewed": 4,
+    "images": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-EV-writing3-context.png",
+        "pages": [
+          4,
+          7
+        ],
+        "sha256": "a1d69358fc0e487ad6a60bbe11310b77360c717f571b15141868fe73c4e13ee1"
+      },
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/lithuanian-source-20261202/2025-IV-writing3-context.png",
+        "pages": [
+          4,
+          7
+        ],
+        "sha256": "bb2e385f5f6a7e8bd390f4866d415e3ee2acf00e0ebfb257699b0aa622a1a1d7"
+      }
+    ]
+  }
+}

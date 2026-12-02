@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T10:40:10.227265+00:00",
+  "sourceRun": 46847600142,
+  "targetRun": 46860961615,
+  "condition": "Every referenced raw screenshot filename and SHA256 matches an actually inspected predecessor record. No unviewed predecessor used.",
+  "carried": [
+    "2021-ol-t8iia-full-answer.png",
+    "2021-ol-t8iid-full-answer.png",
+    "2021-ol-t8iid-selected-answer-viewport.png",
+    "2022-hl-t10ivc-full-question.png",
+    "2022-hl-t10ivc-full-answer.png",
+    "2022-ol-t3ivb-full-question.png",
+    "2022-ol-t3ivb-full-answer.png",
+    "2022-ol-t3ivb-selected-answer-viewport.png",
+    "2022-ol-t3ivb-reader.png",
+    "2023-hl-q10b-full-answer.png",
+    "2023-hl-q9b-full-answer.png",
+    "2024-ol-q8c-full-question.png",
+    "2024-ol-q8c-full-answer.png",
+    "2025-ol-q10c-full-answer.png"
+  ]
+}
