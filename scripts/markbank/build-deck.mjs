@@ -43,6 +43,7 @@ import { withLiveConceptId } from './liveConceptIds.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
 import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
+import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -1548,6 +1549,9 @@ const q = (s) => JSON.stringify(String(s));
  */
 function tariffFault(c) {
   const t = c.tariffModel ?? { kind: 'fixed' };
+  if (c.rows.some(row => row.publishedAllocations && (t.kind !== 'fixed' || !isPublishedAllocationRow(row)))) {
+    return 'invalid complete-account published allocations';
+  }
   if (c.rows.some(row => row.permittedMarks && (
     t.kind !== 'fixed' || row.kind !== 'criterion' || !Number.isFinite(row.marks)
     || !Array.isArray(row.permittedMarks) || row.permittedMarks.length < 2
@@ -2236,7 +2240,8 @@ for (const c of cards) {
       }
       continue;
     }
-    const claims = r.kind === 'anyN' && r.group ? groupSourceClaims(r) : [String(r.verbatim).split(/\s[—-]\s/).pop()];
+    const claims = r.publishedAllocations ? [r.verbatim]
+      : r.kind === 'anyN' && r.group ? groupSourceClaims(r) : [String(r.verbatim).split(/\s[—-]\s/).pop()];
     for (const claim of claims) {
       // A menu option that pairs a label with its value ("thoracic — 12") was
       // read from a scheme TABLE, names in one row and numbers in the next
@@ -2307,6 +2312,7 @@ for (const c of cards) {
     if (r.contextNote) parts.push(`contextNote: ${q(r.contextNote)}`);
     if (r.permittedMarks) parts.push(`permittedMarks: ${JSON.stringify(r.permittedMarks)}`);
     if (r.parts) parts.push(`parts: ${JSON.stringify(r.parts)}`);
+    if (r.publishedAllocations) parts.push('publishedAllocations: true');
     if (r.openList) parts.push('openList: true');
     if (r.ask) parts.push('ask: true');
     if (r.unprinted) parts.push('unprinted: true');
