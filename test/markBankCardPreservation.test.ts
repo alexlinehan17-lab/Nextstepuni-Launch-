@@ -1227,7 +1227,7 @@ const decks = [
    * bind an official SEC source, most of them the accompanying Paper X of
    * photographs and images. */
   // 2 Dec 2026: add 25 Section A tasks and Q11(a); all 240 prior Higher IDs retained.
-  ['classical-studies:higher', CLAS_HIGHER, 266, '2034f20325ff882ee1ff145986aa02c8a407e8922a6c1bee7b5ad44d3972c25c'],
+  ['classical-studies:higher', CLAS_HIGHER, 272, '66b24d9533bb428e901df25bcd20945f3e623e5632cf98ea6b047d48e79b6596'],
   ['classical-studies:ordinary', CLAS_ORDINARY, 276, '363ae6d0a26308e5c8b7459143bdbfa9c66c07f203c4125a03b67dc319ebd211'],
   /* Latin, added 10 September 2026 — the twenty-second subject, and the
    * seventh language. Every card is new; none replaces anything. Its 227
@@ -3823,10 +3823,10 @@ describe('Mark Bank card preservation', () => {
     expect(decks.reduce((total, [name, cards]) => (
       total + cards.length - businessAdded(name, cards) + economicsFrozenDelta(name, cards)
     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAdditionIds.size + accountingDeferredTotal
-      + appliedMathsDeferredTotal + peDeferredTotal + 26); // Twenty-five Section A tasks and one complete Q11(a) response, Classical 2026 Higher, 2 Dec 2026.
+      + appliedMathsDeferredTotal + peDeferredTotal + 32); // Twenty-six 2026 Higher tasks plus six source-checked 2025 Higher responses, 2 Dec 2026.
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 26 // Twenty-five Section A tasks and one complete Q11(a) response, Classical 2026 Higher, 2 Dec 2026.
+        + russianAdditionIds.size + 32 // Twenty-six 2026 Higher tasks plus six source-checked 2025 Higher responses, 2 Dec 2026.
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

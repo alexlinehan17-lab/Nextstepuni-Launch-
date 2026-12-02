@@ -1,0 +1,341 @@
+[
+  {
+    "id": "clas-2025-hl-q2c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-0-3",
+    "conceptId": "techniques-contributes-storytelling-homer-odyssey-virgil",
+    "questionRef": "2025 HL Q2(c)",
+    "questionText": "Explain how one of the above techniques contributes to the storytelling in Homer’s Odyssey or Virgil’s Aeneid. Support your answer with at least one example from the text.",
+    "stem": "Image B shows a visual representation of the structure of Books 10-12 in Homer’s Odyssey.\n\nBelow are other storytelling techniques used in epic poetry.\n1. epithet 2. simile 3. ecphrasis 4. in medias res",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 14,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Can choose any one device from part (a) or (b) and explain how it contributes to Homer’s/Virgil’s storytelling.",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "contextNote": "12-14 marks – full; well-developed with evidence.\n9-11 marks – partial; good development, some evidence\n6-8 marks – incomplete; some development or evidence, mostly generic points\n1-5 marks – basic; one valid point\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2025-hl-guidance-image-b",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image B",
+      "title": "Image B",
+      "pages": [
+        2
+      ],
+      "regions": [
+        [
+          0.095,
+          0.115,
+          0.82,
+          0.455
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2025-hl-q3b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-0-4",
+    "conceptId": "augustan-propaganda-important-understanding-virgil-aeneid",
+    "questionRef": "2025 HL Q3(b)",
+    "questionText": "Why is Augustan propaganda important for understanding Virgil’s Aeneid?",
+    "stem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid.\n\nSince this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "One well-developed point or two developed points for full marks.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "contextNote": "6 marks – full, very detailed answer.\n4 marks – partial, detailed answer.\n2 marks – basic, generic answer.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        5
+      ],
+      "regions": [
+        [
+          0.09,
+          0.326,
+          0.91,
+          0.345
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2025-hl-q5a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-1-3",
+    "conceptId": "opinion-person-participate-these-dangerous-forms",
+    "questionRef": "2025 HL Q5(a)",
+    "questionText": "In your opinion, why would a person participate in these dangerous forms of entertainment?",
+    "stem": "Image C and Image D show different types of Roman entertainment.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Two developed points or one well-developed point for full marks.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "8-10 marks – full, very good analysis, supported by evidence, detailed answer, addresses both forms of entertainment.\n5-7 marks – partial, good analysis, some evidence, generic details\n1-4 marks – basic, at least one accurate point, attempt to express opinion.\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2025-hl-guidance-images-c-d",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Images C and D",
+      "title": "Images C and D",
+      "pages": [
+        3
+      ],
+      "regions": [
+        [
+          0.12,
+          0.103,
+          0.79,
+          0.898
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2025-hl-q5b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-1-3",
+    "conceptId": "audience-experience-colosseum-circus-maximus",
+    "questionRef": "2025 HL Q5(b)",
+    "questionText": "Describe the audience experience at the Colosseum and the Circus Maximus.",
+    "stem": "Image C and Image D show different types of Roman entertainment.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Experience of audiences at both venues should be described for full marks.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          10
+        ],
+        "contextNote": "10 marks – full, very detailed description, reference to both (not nec. in equal amount).\n8 marks – partial, detailed description, reference to both (not nec. in equal amount).\n4 marks – basic answer, lacking detail/ specifics, reference to at least one\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2025-hl-guidance-images-c-d",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Images C and D",
+      "title": "Images C and D",
+      "pages": [
+        3
+      ],
+      "regions": [
+        [
+          0.12,
+          0.103,
+          0.79,
+          0.898
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2025-hl-q8b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-4",
+    "conceptId": "whether-consider-ancient-authors-reliable-sources",
+    "questionRef": "2025 HL Q8(b)",
+    "questionText": "Explain whether you consider ancient authors to be reliable sources on Alexander or Caesar. Refer to the language of your chosen extract and your study of other texts.",
+    "stem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen.\n\nExtract A: Arrian, Alexander the Great ☐\n\nOver and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nOn his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Two well-developed points or one very well-developed point for full marks. For full marks, should show an understanding of bias in the texts, reliability of ancient sources, etc., and give detailed examples.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          10
+        ],
+        "contextNote": "10 marks – full, very good explanation, supported by specific evidence in extract and another text (not necessarily equal weighting)\n8 marks – partial, good explanation, more generic evidence, reference to extract and another text/ author.\n4 marks – basic, at least one accurate point, only one author/ text referenced (extract or another text)\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and source",
+      "pages": [
+        10,
+        11
+      ],
+      "regions": [
+        [
+          0.09,
+          0.091,
+          0.92,
+          0.629
+        ],
+        [
+          0.09,
+          0.314,
+          0.92,
+          0.352
+        ]
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  },
+  {
+    "id": "clas-2025-hl-q9b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "imagine-young-woman-image-think-important",
+    "questionRef": "2025 HL Q9(b)",
+    "questionText": "Imagine that you are the young woman in Image G. Explain why you think that it is important to bring gifts to the ancient Greek person’s tomb.",
+    "stem": "Image G shows an ancient Greek vase painting of a young woman leaving gifts at a gravestone.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Two well-developed points for full marks. Role of women can be implicit.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          10
+        ],
+        "contextNote": "10 marks – full, very good understanding of importance in context of ancient Greek funerary practices, specific/ detailed evidence to support explanation\n8 marks – partial, good understanding of importance in context of ancient Greek funerary practices, evidence more generic, attempt at development or several different points stated\n4 marks – basic, at least one accurate point\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+      }
+    ],
+    "coversAsks": 1,
+    "questionFigureKey": "classical-studies-2025-hl-guidance-image-g",
+    "questionFigureIncludesPrompt": false,
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image G",
+      "title": "Image G",
+      "pages": [
+        5
+      ],
+      "regions": [
+        [
+          0.12,
+          0.115,
+          0.81,
+          0.706
+        ]
+      ],
+      "sourceFileid": "LC008ALP004BV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+      "presentationNote": "The original printed source required for this question."
+    }
+  }
+]
