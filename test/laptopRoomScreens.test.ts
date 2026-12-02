@@ -143,12 +143,15 @@ describe('Coursework Studio (the survey\'s section 19)', () => {
 });
 
 describe('Command-Word Reflex (the survey\'s sections 21 and 22)', () => {
-  test('the opening\'s halves centred on each other; a question spans the page, its line about 80 characters', () => {
+  test('the opening\'s halves centred on each other; a question spans the page, its line the survey\'s 920px', () => {
     const css = read('components/CommandWordReflex/command-word-7.css');
     expect(ruleIn(css, '.frame-laptop-page .cr7-home')).toMatch(/align-items:\s*center/);
     expect(css).toMatch(/\.cr7-home \{ display: grid; grid-template-columns: minmax\(0, 1fr\) 380px;/);
     expect(ruleIn(css, '.frame-laptop-page .cr7-play')).toMatch(/max-width:\s*none/);
-    expect(ruleIn(css, '.frame-laptop-page .cr7-play .cr7-stem')).toMatch(/max-width:\s*80ch/);
+    // The approved survey's measure (cwr-2): 920px at the question's 24px, about 85 characters. 80ch measured about
+    // 105 here. It is written in the question's own type size, so the two numbers must stay a pair.
+    expect(ruleIn(css, '.frame-laptop-page .cr7-play .cr7-stem')).toMatch(/max-width:\s*calc\(920em \/ 24\)/);
+    expect(ruleIn(css, '.cr7-stem')).toMatch(/font-size:\s*24px/);
   });
 });
 

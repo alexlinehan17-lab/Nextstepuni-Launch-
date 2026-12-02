@@ -94,5 +94,6 @@
 }
 .frame-laptop-page .cr7-play { max-width: none; }
 /* The survey's measure, as approved (spread/proto.css, cwr-2): 920px, about 85 characters at 24px. 80ch measured
-   about 105, because a ch is the width of a zero, wider than this typeface's average letter. */
-.frame-laptop-page .cr7-play .cr7-stem { max-width: 920px; }
+   about 105, because a ch is the width of a zero, wider than this typeface's average letter. Written against the
+   question's own type size (24px above), so it is a reading measure and not a page width: 920 / 24 em is 920px. */
+.frame-laptop-page .cr7-play .cr7-stem { max-width: calc(920em / 24); }

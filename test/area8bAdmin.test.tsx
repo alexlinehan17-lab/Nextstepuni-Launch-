@@ -352,7 +352,9 @@ describe('Overview\'s second and third rows', () => {
     else expect(await screen.findByRole('button', { name: /1 of 3 finished onboarding today/ })).toBeInTheDocument();
     if (inboxFallsBack) expect(screen.getByRole('button', { name: /Feedback inbox/ })).toHaveTextContent('Anonymous student voice');
     else expect(await screen.findByRole('button', { name: /2 new feedback messages/ })).toHaveTextContent('newest just now');
-    expect(screen.queryByRole('alert')).toBeNull();
+    // The system's one message keeps an empty place for an urgent one, so a screen reader hears it at once
+    // (components/ui/Message.tsx): no error means nothing is said there, and nothing else on the page is an alert.
+    expect(screen.queryAllByRole('alert').filter(alert => alert.textContent)).toEqual([]);
     quiet.mockRestore();
   });
 

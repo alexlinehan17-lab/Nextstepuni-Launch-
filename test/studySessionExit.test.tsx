@@ -183,36 +183,47 @@ describe.each([false, true])('study setup selections (mobile: %s)', mobile => {
     localStorage.clear();
   });
 
-  test('prefills a timetable block and starts with the edited type and duration', () => {
-    render(
-      <StudySessionView
-        user={createDemoStudentSession()}
-        studentProfile={null}
-        userProgress={{}}
-        allCourses={[]}
-        pointsReload={vi.fn()}
-        streak={{ currentStreak: 0, longestStreak: 0, lastActiveDate: '' }}
-        onBack={vi.fn()}
-        dismissedGuides={{ 'points-explainer': 'seen' }}
-        todayBlocks={[{ subject: 'Mathematics', sessionType: 'revision', durationMinutes: 45, dateKey: '2026-09-12', blockId: 'sample-block' }]}
-      />,
-    );
+  const plannedBlock = { subject: 'Mathematics', sessionType: 'revision' as const, durationMinutes: 45, dateKey: '2026-09-12', blockId: 'sample-block' };
+  const setup = (block: { timetableBlock?: typeof plannedBlock; todayBlocks?: typeof plannedBlock[] }) => render(
+    <StudySessionView
+      user={createDemoStudentSession()}
+      studentProfile={null}
+      userProgress={{}}
+      allCourses={[]}
+      pointsReload={vi.fn()}
+      streak={{ currentStreak: 0, longestStreak: 0, lastActiveDate: '' }}
+      onBack={vi.fn()}
+      dismissedGuides={{ 'points-explainer': 'seen' }}
+      {...block}
+    />,
+  );
+  // Start session never goes dead (agreed design): until everything is chosen
+  // it names what is missing and starts nothing. On a phone it is not there
+  // at all until something is chosen (the tab bar holds the bottom).
+  const startWaits = () => {
+    const start = screen.queryByRole('button', { name: 'Start session' });
+    if (start) { expect(start).toHaveAttribute('data-missing'); fireEvent.click(start); }
+    expect(mocks.startSession).not.toHaveBeenCalled();
+    return start ? 'waiting' : 'absent';
+  };
+
+  test('with nothing chosen Start session waits, and the plan\'s rows are no longer on the set-up', () => {
+    setup({ todayBlocks: [plannedBlock] });
     const colourSwitch = screen.getByRole('switch', { name: 'I want my timer to have more colour!' });
     const subjectsHeading = screen.getByRole('heading', { name: 'What are you studying?' });
     expect(colourSwitch.compareDocumentPosition(subjectsHeading) & Node.DOCUMENT_POSITION_PRECEDING).toBeTruthy();
     fireEvent.click(colourSwitch);
     expect(colourSwitch).toHaveAttribute('aria-checked', 'true');
-    // Start session never goes dead (agreed design): until everything is chosen
-    // it names what is missing and starts nothing. On a phone it is not there
-    // at all until something is chosen (the tab bar holds the bottom).
-    const startWaits = () => {
-      const start = screen.queryByRole('button', { name: 'Start session' });
-      if (start) { expect(start).toHaveAttribute('data-missing'); fireEvent.click(start); }
-      expect(mocks.startSession).not.toHaveBeenCalled();
-      return start ? 'waiting' : 'absent';
-    };
     expect(startWaits()).toBe(mobile ? 'absent' : 'waiting');
-    fireEvent.click(screen.getByRole('button', { name: 'Set up Mathematics, 45 minutes' }));
+    // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button."
+    // "On your plan today" went with it (2 Dec 2026), so no row here sets up a planned block.
+    expect(screen.queryByText('On your plan today')).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Set up Mathematics, 45 minutes' })).toBeNull();
+  });
+
+  test('prefills a timetable block and starts with the edited type and duration', () => {
+    // A planned block now arrives already chosen, from the plan's row on Home or in the Planner.
+    setup({ timetableBlock: plannedBlock });
     expect(screen.getByRole('radio', { name: '45 min' })).toHaveAttribute('aria-checked', 'true');
     fireEvent.click(screen.getByRole('radio', { name: 'Practice Work through questions' }));
     fireEvent.change(screen.getByRole('spinbutton', { name: 'Custom study duration in minutes' }), { target: { value: '3' } });

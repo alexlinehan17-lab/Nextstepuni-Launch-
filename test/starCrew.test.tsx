@@ -96,14 +96,16 @@ describe('approved Star Crew', () => {
     expect(view.container.querySelector('.home-plan-row img')?.getAttribute('src')).toContain('irish-v3.png');
   });
 
-  it('keeps study subject and timetable selection connected to the original controls', () => {
+  it('keeps study subject selection connected to the original controls; the plan\'s rows are off the set-up', () => {
     const onSubject = vi.fn(), onBlock = vi.fn();
     const block = { subject: 'Music', durationMinutes: 25, sessionType: 'practice' as const, blockId: 'music-1', dateKey: '2026-09-15' };
     const view = render(<StudySessionSetup subjects={[{ subjectName: 'Irish', level: 'higher' }, { subjectName: 'Music', level: 'higher' }]} selectedSubject="Irish" selectedType="practice" selectedMinutes={25} onSubject={onSubject} onBlock={onBlock} todayBlocks={[block]} onType={vi.fn()} onMinutes={vi.fn()} sessionCount={0} todayMinutes={0} reflectionCount={0} onReflections={vi.fn()} onBack={vi.fn()} onStart={vi.fn()} canStart startHint={null} />);
     fireEvent.click(screen.getByRole('radio', { name: 'Music' }));
     expect(onSubject).toHaveBeenCalledWith('Music');
-    fireEvent.click(screen.getByRole('button', { name: 'Set up Music, 25 minutes' }));
-    expect(onBlock).toHaveBeenCalledWith(block);
+    // Alex, 24 Nov 2026: "everything below the your session box can go. We need to keep the quiz button."
+    // "On your plan today" went with it (2 Dec 2026): a planned block is started from Home or the Planner.
+    expect(screen.queryByRole('button', { name: 'Set up Music, 25 minutes' })).toBeNull();
+    expect(onBlock).not.toHaveBeenCalled();
     expect(view.container.querySelectorAll('[role="radiogroup"][aria-label="Your subject"] [role="radio"]')).toHaveLength(2);
     expect(screen.getByRole('radio', { name: 'Irish' })).toHaveAttribute('aria-checked', 'true');
     expect(screen.getByRole('button', { name: 'Start session' })).toBeEnabled();
