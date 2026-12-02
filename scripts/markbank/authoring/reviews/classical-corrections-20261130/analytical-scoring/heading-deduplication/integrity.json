@@ -1,0 +1,10 @@
+{
+  "base": "f3b611736033370e83c821ccdca096ad18a221ae",
+  "total": 516,
+  "unchangedFullRuntimeObjects": 514,
+  "changedOnlyRepeatedContextHeading": [
+    "clas-2022-hl-t10ivc",
+    "clas-2021-ol-t8iid"
+  ],
+  "allOtherFieldsAndAllocationGuidanceExact": true
+}

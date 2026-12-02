@@ -1,0 +1,7 @@
+{"step": "author", "exitCode": 0}
+{"step": "build", "exitCode": 0}
+{"step": "verify", "exitCode": 0}
+{"step": "tests", "exitCode": 0}
+{"step": "types", "exitCode": 0}
+{"step": "lint", "exitCode": 0}
+{"step": "generator", "exitCode": 0}

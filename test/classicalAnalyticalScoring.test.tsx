@@ -50,6 +50,8 @@ test.each([
 test('both positions on the painting retain complete guidance, without adjacent tasks', () => {
   const card = find('clas-2022-hl-t10ivc');
   const guidance = card.rows[0].contextNote!;
+  expect(guidance).toMatch(/^\(9, 8, 8\.\) \(25 marks\)/);
+  expect(guidance).not.toContain('Three reasons.');
   expect(guidance).toContain('If candidates agree, they might mention');
   expect(guidance).toContain('If candidates disagree, they might argue');
   expect(guidance).toContain('Either stance is fine if it is argued with evidence of observation of the painting.');
@@ -61,6 +63,8 @@ test('both positions on the painting retain complete guidance, without adjacent 
 
 test('sculpture guidance remains complete and excludes the adjacent statue', () => {
   const card = find('clas-2021-ol-t8iid');
+  expect(card.rows[0].contextNote).toMatch(/^\(10, 10\.\) \(20 marks\)/);
+  expect(card.rows[0].contextNote).not.toContain('Two points.');
   expect(card.rows[0].contextNote).toContain('The figures of the leopards/panthers are very stylised rather than naturalistic.');
   expect(card.rows[0].contextNote).not.toContain('Either Zeus or Poseidon.');
   expect(card.sourceMaterial?.regions).toEqual([[0.09, 0.575, 0.79, 0.885]]);

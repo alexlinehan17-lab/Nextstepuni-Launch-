@@ -59,3 +59,13 @@ source-reviewed 2+10 rows instead of its superseded twelve-mark tick; its
 question/source/total assertions remain. Configured test types and lint pass.
 Full legacy generator replay reproduces the repairs and retains exactly the
 same five manual exceptions. Content hash: e71fd2f8bb8b0f4c.
+
+The 80-mode approved-frame review found the two analytical source headings
+repeated in their own context notes. The final follow-up removes only those
+two repeated prefixes; each heading stays as the criterion title, with every
+allocation and guidance word retained once. The narrow proof against f3b611736
+retains all 514 other full objects and every other field on the two repaired
+cards. Canonical 516/drop0, 333 tests in five suites, configured test types,
+lint and full generator replay pass. See heading-deduplication/. The exact f3
+full-deck provenance passed in run 46784048312; final-head provenance and the
+shared untouched-header/instruction corrections remain release checks.
