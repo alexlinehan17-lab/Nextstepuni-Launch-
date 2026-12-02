@@ -3,8 +3,8 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "537c37e40797ef83f4e5df38c1633fceebb03a2b",
-      "ready": false,
+      "head": "1c5f7f8e64b0a799684055c97d635bd55ce8decb",
+      "ready": true,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -143,7 +143,7 @@
       ]
     },
     "applied": {
-      "head": "ea3079223af18b203922cc61372be47899b4b627",
+      "head": "95e5da3dff732a128239b09fa36e327f76f3dafd",
       "ready": true,
       "cases": [
         {
@@ -373,5 +373,5 @@
       "targetedFollowup": false
     }
   },
-  "designEquivalentTo": "edcab801fd28376e9bdd2ebc20434619559b0238"
+  "designEquivalentTo": "622bff3d058c95569d60e65c90ba5b7e655bd0bf"
 }
