@@ -1,7 +1,7 @@
 {
   "previousCards": 360,
   "proposedCards": 360,
-  "unchanged": 292,
+  "unchanged": 289,
   "idsRetained": true,
   "changes": [
     {
@@ -248,6 +248,7 @@
     {
       "id": "ara-2024-hl-q6",
       "fields": [
+        "questionText",
         "sourceMaterial"
       ],
       "before": {
@@ -363,7 +364,7 @@
         "topicId": "arabic-3-6",
         "conceptId": "ara-directed-writing-6",
         "questionRef": "2024 HL Q6",
-        "questionText": "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية. Leaving Certificat Examination 2024 5",
+        "questionText": "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية.",
         "totalMarks": 30,
         "rubric": {
           "system": "french",
@@ -1095,7 +1096,7 @@
         "topicId": "arabic-6-0",
         "conceptId": "ara-literature-7-c",
         "questionRef": "2024 HL Q7(c)",
-        "questionText": "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7",
+        "questionText": "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك.",
         "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
         "totalMarks": 35,
         "rubric": {
@@ -1812,7 +1813,7 @@
         "topicId": "arabic-6-1",
         "conceptId": "ara-literature-8-c",
         "questionRef": "2024 HL Q8(c)",
-        "questionText": "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8",
+        "questionText": "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه.",
         "stem": "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
         "totalMarks": 35,
         "rubric": {
@@ -15769,6 +15770,273 @@
           ]
         }
       }
+    },
+    {
+      "id": "ara-2024-hl-q2",
+      "before": {
+        "id": "ara-2024-hl-q2",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "1",
+        "topicId": "arabic-3-2",
+        "conceptId": "ara-comprehension-2",
+        "questionRef": "2024 HL Q2",
+        "questionText": "أنشأت هند نوفل... Leaving Certificat Examination 2024 4\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "(ب) أول دورية نسائية في العالم العربي",
+            "marks": 5,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as the option letter (ب); the words are the paper’s own."
+          }
+        ],
+        "notes": "The scheme prices this ask at 5 marks. The paper prints it on page 4 of the question booklet.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+        }
+      },
+      "after": {
+        "id": "ara-2024-hl-q2",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "1",
+        "topicId": "arabic-3-2",
+        "conceptId": "ara-comprehension-2",
+        "questionRef": "2024 HL Q2",
+        "questionText": "أنشأت هند نوفل...\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 5,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "(ب) أول دورية نسائية في العالم العربي",
+            "marks": 5,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as the option letter (ب); the words are the paper’s own."
+          }
+        ],
+        "notes": "The scheme prices this ask at 5 marks. The paper prints it on page 4 of the question booklet.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+            3,
+            4
+          ],
+          "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+            {
+              "p": 3,
+              "r": [
+                0,
+                0.084388,
+                1,
+                0.854832
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0.083551,
+                1,
+                0.414745
+              ]
+            },
+            {
+              "p": 4,
+              "r": [
+                0,
+                0.674212,
+                1,
+                0.875439
+              ]
+            }
+          ]
+        }
+      },
+      "fields": [
+        "questionText",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q11-e",
+      "before": {
+        "id": "ara-2024-hl-q11-e",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-e",
+        "questionRef": "2024 HL Q11(e)",
+        "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح. Leaving Certificat Examination 2024 10",
+        "questionFigureKey": "ara-2024-hl-q11-e-line",
+        "questionFigureIncludesPrompt": false,
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "كلُ: اسم ليس مرفوع",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2024-hl-q11-e",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-grammar-11-e",
+        "questionRef": "2024 HL Q11(e)",
+        "questionText": "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح.",
+        "questionFigureKey": "ara-2024-hl-q11-e-line",
+        "questionFigureIncludesPrompt": false,
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "كلُ: اسم ليس مرفوع",
+            "marks": 3,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\""
+          }
+        ],
+        "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
+      },
+      "fields": [
+        "questionText"
+      ]
+    },
+    {
+      "id": "ara-2024-hl-q14",
+      "before": {
+        "id": "ara-2024-hl-q14",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-parsing-2024-hl",
+        "questionRef": "2024 HL Q14",
+        "questionText": "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\" Leaving Certificat Examination 2024 11",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "زرت فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل",
+            "marks": 8,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "المتاحف مفعول به منصوب بالفتحة",
+            "marks": 4,
+            "contextNote": ""
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "ما عدا ما حرف مصدري- عدا: فعل ماض مبني على الفتحة المقدرة على الألف والفاعل ضمير مستتر تقديره هو",
+            "marks": 4,
+            "contextNote": ""
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "متحفين متحفين: مفعول به منصوب وغلامة نصبه الياء لأنه مثنى",
+            "marks": 4,
+            "contextNote": ""
+          }
+        ],
+        "notes": "The scheme splits this ask’s 20 marks over 4 marking points, at 8/4/4/4. The paper prints it on page 11 of the question booklet."
+      },
+      "after": {
+        "id": "ara-2024-hl-q14",
+        "subjectId": "arabic",
+        "level": "higher",
+        "year": 2024,
+        "section": "3",
+        "topicId": "arabic-5-0",
+        "conceptId": "ara-parsing-2024-hl",
+        "questionRef": "2024 HL Q14",
+        "questionText": "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\"",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 20,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "زرت فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل",
+            "marks": 8,
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left."
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "المتاحف مفعول به منصوب بالفتحة",
+            "marks": 4,
+            "contextNote": ""
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "ما عدا ما حرف مصدري- عدا: فعل ماض مبني على الفتحة المقدرة على الألف والفاعل ضمير مستتر تقديره هو",
+            "marks": 4,
+            "contextNote": ""
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "متحفين متحفين: مفعول به منصوب وغلامة نصبه الياء لأنه مثنى",
+            "marks": 4,
+            "contextNote": ""
+          }
+        ],
+        "notes": "The scheme splits this ask’s 20 marks over 4 marking points, at 8/4/4/4. The paper prints it on page 11 of the question booklet."
+      },
+      "fields": [
+        "questionText"
+      ]
     }
   ],
   "releaseStatus": "Original text, scheme glyphs and all118 source regions visually reviewed. Canonical regeneration/tests and current-design source-reader checks remain required.",
@@ -15924,7 +16192,6 @@
     "ara-2023-ol-q13-e": "c03059dbdb382cdcc3e4f13dd1984f113c0bc077e1841a1ffeca6e1b18a3a729",
     "ara-2023-ol-q14": "9ec6587d886cb25b1a6472313b6cb6c08460db37a4a6bfad83927266f8516a6b",
     "ara-2024-hl-q1": "35242ef942f5d0dd117371f37f07bca4a0580465851291c6d4566ebf59426d4b",
-    "ara-2024-hl-q2": "88f74a2d7531d421e172cac48b0cfdb7845f8cb9f45dc73a96b51c054bc4ed89",
     "ara-2024-hl-q3": "bde7a7a9dc2a184a48ed514b852a07cc2636833d3424cd8bb66bdaaa574f92bc",
     "ara-2024-hl-q4": "28687a9c12383e6886a478e94724b6b7fbcb029d7d8f9153eb7ce8c6445a1720",
     "ara-2024-hl-q10-a": "31155cef112470737ee0b1b0bdadaaf3ab63a1e9ebc2a97d5ab6f8a6626594b4",
@@ -15936,7 +16203,6 @@
     "ara-2024-hl-q11-b": "d87b4e9c21fa2e013404e361138dd829e89d55596548d4cb796af784736049df",
     "ara-2024-hl-q11-c": "713690cc3f3ee2c9936703802e80f78ef03d6081839e81eeacbe8f79f6c386a8",
     "ara-2024-hl-q11-d": "1872f09556a68693e006d48cd418171b44e0829c9a4cb6354a801f021895e332",
-    "ara-2024-hl-q11-e": "9731fa7235d648888a98d25d321c57db5e3a9a991c3ddf03f93454fc3fc53f29",
     "ara-2024-hl-q12-a": "abd6a01a9c8df29e52b6208da5c9b730c29eeda1d33e5db6e90816113c17c155",
     "ara-2024-hl-q12-b": "83d4ed5ab69ed6253cb4300fae4d4d00baca99c141df8df3c79155dbd856fddd",
     "ara-2024-hl-q12-c": "c6d5f7c387a0ec1303e522925fc55971092d13fdf4d7cfcc288026b722e34b58",
@@ -15947,7 +16213,6 @@
     "ara-2024-hl-q13-c": "7c518a1794d666014e0535af618bcbf3b09e88ae6373057cd68b19dda31f52b1",
     "ara-2024-hl-q13-d": "a23bd704cc47a2c156acd0681f96fba61e1fed6128ad45071b73108dc953e1e3",
     "ara-2024-hl-q13-e": "a846f107b1991534a912f89a735a91fa4b545f7249314219d31ec1fb36609315",
-    "ara-2024-hl-q14": "fd404762d79f7ab08b9cfeebca558552b72a2bc4a57f8bbe17d30b2868128058",
     "ara-2024-ol-q1": "82b2143e2c362bd0e8add8d8dcb21ced26473fcde4c3f91bb67c5d647b4a8b72",
     "ara-2024-ol-q2": "674baa052ec57c616fe04919b6f66ec63da25189f83ab61d0aa11d8991b2a4a5",
     "ara-2024-ol-q3": "d19c109404a810a02e2f258c02208a6c5fb4001bde9c049b0198b9f0adedc3d7",

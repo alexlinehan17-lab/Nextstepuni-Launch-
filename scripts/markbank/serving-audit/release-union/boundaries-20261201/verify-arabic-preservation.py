@@ -18,4 +18,4 @@ for change in proof['changes']:
     assert by_id[cid] == change['after'], cid
     assert change['before']['totalMarks'] == change['after']['totalMarks'], cid
     assert set(change['fields']) <= {'sourceMaterial', 'questionText', 'rubric'}, cid
-print('Arabic: all 360 IDs/marks retained; 292 unchanged objects; 68 exact reviewed repairs.')
+print(f"Arabic: all {len(cards)} IDs/marks retained; {len(proof['unchangedHashes'])} unchanged objects; {len(proof['changes'])} exact reviewed repairs.")

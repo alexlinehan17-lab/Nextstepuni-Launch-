@@ -2245,5 +2245,55 @@
       "sha256": "0a894fe767a45f0851a79f015f488ee61cb05b40ef1f99eb2100bf3982d43731"
     }
   ],
-  "sourceVisualReview": "All 118 distinct original-PDF regions inspected across final sheets 1–29 on 1 December 2026. Each contains the card’s own printed question and necessary passage/photo, without neighbouring asks. Current-design integration review remains pending."
+  "sourceVisualReview": "All 118 distinct original-PDF regions inspected across final sheets 1–29 on 1 December 2026. Each contains the card’s own printed question and necessary passage/photo, without neighbouring asks. Current-design integration review remains pending.",
+  "q2AdditionalReview": [
+    {
+      "cardIds": [
+        "ara-2024-hl-q2"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-hl-paper.pdf",
+      "page": 3,
+      "region": [
+        0,
+        0.084388,
+        1,
+        0.854832
+      ],
+      "image": "original-captures/2024-hl-q2-region-1.png",
+      "sha256": "f00f049ebe5dbda8ba0b0fbf0bc70cf39d42a317a6f905b761ab91a2908cda14",
+      "visuallyReviewed": true
+    },
+    {
+      "cardIds": [
+        "ara-2024-hl-q2"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-hl-paper.pdf",
+      "page": 4,
+      "region": [
+        0,
+        0.083551,
+        1,
+        0.414745
+      ],
+      "image": "original-captures/2024-hl-q2-region-2.png",
+      "sha256": "389d755fbfe0dca7538b085c0951e861be79639b5eefedc442509659fa96aaf6",
+      "visuallyReviewed": true
+    },
+    {
+      "cardIds": [
+        "ara-2024-hl-q2"
+      ],
+      "pdf": "examiner-reports/arabic/papers/2024-hl-paper.pdf",
+      "page": 4,
+      "region": [
+        0,
+        0.674212,
+        1,
+        0.875439
+      ],
+      "image": "original-captures/2024-hl-q2-region-3.png",
+      "sha256": "c55d8d9c7b80fea65522ceff64040d64b032d1d6cffee64985cd774fd155c72f",
+      "visuallyReviewed": true
+    }
+  ]
 }

@@ -1328,7 +1328,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Higher Level — © State Examinations Commission.",
     id: "ara-2024-hl-q2", topicId: "arabic-3-2", conceptId: "ara-comprehension-2",
     section: "1", questionRef: "2024 HL Q2",
-    questionText: "أنشأت هند نوفل... Leaving Certificat Examination 2024 4\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
+    questionText: "أنشأت هند نوفل...\n(أ) مجلة \"السيدات\" (١٩٣٠-١٩٠٣).\n(ب) أول دورية نسائية في العالم العربي.\n(ج) مجلة تهتم بالعادات الأوروبية.\n(د) أول دورية نسائية في العالم.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(ب) أول دورية نسائية في العالم العربي", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as the option letter (ب); the words are the paper’s own." },
@@ -1339,11 +1339,39 @@ export const CARDS: SecCard[] = [
           "title": "Part 1 reading passage — answer in Arabic",
           "pages": [
                 3,
-                4,
-                5
+                4
           ],
           "attribution": "SEC Arabic 2024 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.854832
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083551,
+                            1,
+                            0.414745
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.674212,
+                            1,
+                            0.875439
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -1493,7 +1521,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Higher Level, p.5 — © State Examinations Commission.",
     id: "ara-2024-hl-q6", topicId: "arabic-3-6", conceptId: "ara-directed-writing-6",
     section: "1", questionRef: "2024 HL Q6",
-    questionText: "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية. Leaving Certificat Examination 2024 5",
+    questionText: "ما المعلومات الجديدة التي عرفتها عن الصحافة النسائية العربية من هذا النص؟ اكتب بما يقارب أربعين كلمة مفسراً أهمية الصحافة النسائية.",
     totalMarks: 30,
     rubric: {
           "system": "french",
@@ -1746,7 +1774,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2024-hl-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
     section: "2", questionRef: "2024 HL Q7(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك. Leaving Certificat Examination 2024 7",
+    questionText: "ما هي صفات المتقين حسب ما جاء في الآيات الكريمة أعلاه؟ وما معنى قول الله تعالى: \"الذين ينفقون في السراء والضراء\". اكتب ٥٠ كلمة عن ذلك.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -1986,7 +2014,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2024-hl-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
     section: "2", questionRef: "2024 HL Q8(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه. Leaving Certificat Examination 2024 8",
+    questionText: "اكتب حوالي ٥٠ كلمة عما تعرفه عن الشاعر وعن المقصود بشعر الرثاء وعن أشهر شعرائه.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -2452,7 +2480,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Higher Level — © State Examinations Commission.",
     id: "ara-2024-hl-q11-e", topicId: "arabic-5-0", conceptId: "ara-grammar-11-e",
     section: "3", questionRef: "2024 HL Q11(e)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح. Leaving Certificat Examination 2024 10",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "كلُ: اسم ليس مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -2604,7 +2632,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Higher Level — © State Examinations Commission.",
     id: "ara-2024-hl-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2024-hl",
     section: "3", questionRef: "2024 HL Q14",
-    questionText: "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\" Leaving Certificat Examination 2024 11",
+    questionText: "أعرب الجملة التالية: \"زرتُ المتاحف ما عدا متحفَين\"",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "r-1", kind: "point", verbatim: "زرت فعل ماضي مبني على السكون لاتصاله بتاء الفاعل. التاء ضمير متصل مبني على الضم في محل رفع فاعل", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
