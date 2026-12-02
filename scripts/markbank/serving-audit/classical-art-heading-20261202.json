@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-02T18:12:17.375627+00:00",
+  "status": "CHECKED_SHARED_DEPENDENCY_READY_FOR_CONCRETE_OWNER_BATCH",
+  "base": "abe06059694393ae19964dbbf0252c6eb49e4782",
+  "existingClassicalCardFilingsExact": 631,
+  "existingPrintedQuestionJoinsExact": 141,
+  "oldTopicDefinitionsExact": 16,
+  "addedTopics": [
+    {
+      "id": "classical-studies-higher-art-and-material-culture",
+      "title": "Art and material culture",
+      "level": "higher"
+    },
+    {
+      "id": "classical-studies-ordinary-art-and-material-culture",
+      "title": "Art and material culture",
+      "level": "ordinary"
+    }
+  ],
+  "otherSubjectHeadingObjectsExact": 54,
+  "generatedCardFilesChanged": 0,
+  "unplaced": 0,
+  "aliasesUnchanged": true,
+  "newHeadingPolicy": "Only explicit reviewed ask filings; no whole legacy topic or provider-association inference.",
+  "canonicalIdentityPolicy": "Historical cards keep existing classical-studies-legacy-8/10 identities and source years; current specification tree is untouched. Product navigation addition is not an official strand.",
+  "sourceEvidence": {
+    "url": "https://www.curriculumonline.ie/getmedia/4f756b6f-29c2-4651-bf1e-06739dee2106/Leaving_Certificate_Specification-Classical_Studies_EN.pdf",
+    "printedPages": [
+      6,
+      7,
+      21
+    ],
+    "summary": "Current subject rationale/objectives include visual art, architecture and material-culture interpretation; the research-study areas include material culture.",
+    "priorIndependentGapEvidence": "classical-current-heading-gap-source-review-20261202.json"
+  },
+  "releaseConstraint": "Isolated shared dependency for the owner to carry with concrete reviewed art cards, regenerate on their actual deck, and verify both directions in the approved design/live app. No standalone empty-topic deployment or new-card acceptance.",
+  "checkedAt": "2026-12-02T18:13:04.189046+00:00",
+  "validation": {
+    "uniqueTestsPassed": 286,
+    "suites": 8,
+    "commands": [
+      "npx --no-install vitest run test/classicalStudiesExamTopics.test.ts test/atlasModelChecks.test.ts test/atlasModelLink.test.ts test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/studyclixQuestionParity.test.ts test/studyclixSubjectTaxonomy.test.ts",
+      "npm run typecheck",
+      "npm run typecheck:test",
+      "npx --no-install eslint data/examTopics/registry.ts test/classicalStudiesExamTopics.test.ts --max-warnings 0",
+      "node scripts/atlas-model/build-ask-topics.mjs classical-studies",
+      "git diff --check"
+    ],
+    "allPassedAfterFixtureRestoration": true,
+    "initialFailuresRetained": [
+      "First run: 284/286 pass; two tests needed exact committed figure fixtures omitted by sparse checkout. Restored 420 exact Git fixtures (78,946,174 bytes); unchanged deck suite 107/107 passes.",
+      "Application types pass. Test types initially lacked the existing Firebase dependencies; reused the same functions/node_modules link as the checked Atlas worktree. Unchanged test types pass. No assertion or compiler setting changed."
+    ],
+    "logs": [
+      {
+        "path": "/tmp/serving-classical-art-heading-checks-20261202.log",
+        "sha256": "b94bd62062104988829d911c4b15ea98209a3c0960476119a5b674b4fb258582"
+      },
+      {
+        "path": "/tmp/serving-classical-art-heading-successor-20261202.log",
+        "sha256": "900adc9d3791826e6071a0b2771f205a86a388ddcfc1c309c4913f918df02e1f"
+      },
+      {
+        "path": "/tmp/serving-classical-art-heading-final-checks-20261202.log",
+        "sha256": "da0e3c809f2656eb2c00fbf2660ea62e61abab55715aa4f852e054a7b231692a"
+      }
+    ],
+    "deterministicGeneratedSha256": {
+      "data/atlasModel/classical-studies.json": "01f647c956462254bcfe6394e88c5701ba9743147f73872ea53250d8daeedd46",
+      "data/atlasModel/headings.json": "b29c1f936d68ec9d4b345ff64c6967aeef67e6b5920018aaf0bad92af71d0014"
+    }
+  },
+  "handoff": [
+    "Carry the central registry and test changes with actual independently reviewed art cards, preserving each source year and legacy curriculum identity.",
+    "Add the two topic IDs to the corresponding existing filing groups without replacing any owner-added asks.",
+    "Rebuild data/atlasModel/classical-studies.json and headings.json canonically against the actual owner deck. Never merge generated JSON by hand.",
+    "Repeat preservation checks against the actual integrated base and verify Mark Bank to Atlas and Atlas to own practice at each level, in the approved laptop/phone light/dark design.",
+    "No standalone empty-topic release, inferred broad Topic8/10 mapping, design-system merge or change to the 495 then497 then496 queue."
+  ],
+  "visualAccepted": false,
+  "liveAccepted": false
+}

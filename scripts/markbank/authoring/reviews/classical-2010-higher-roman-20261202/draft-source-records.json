@@ -1,0 +1,183 @@
+[
+  {
+    "id": "clas-2010-hl-t10ia",
+    "questionSourceNames": [
+      "t10i-context",
+      "t10ia-question"
+    ],
+    "schemeSourceNames": [
+      "t10ia-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-e",
+    "printedMarks": 15
+  },
+  {
+    "id": "clas-2010-hl-t10ib",
+    "questionSourceNames": [
+      "t10i-context",
+      "t10ib-question"
+    ],
+    "schemeSourceNames": [
+      "t10ib-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-e",
+    "printedMarks": 15
+  },
+  {
+    "id": "clas-2010-hl-t10ic",
+    "questionSourceNames": [
+      "t10i-context",
+      "t10ic-question"
+    ],
+    "schemeSourceNames": [
+      "t10ic-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-e",
+    "printedMarks": 20
+  },
+  {
+    "id": "clas-2010-hl-t10iia",
+    "questionSourceNames": [
+      "t10ii-context",
+      "t10iia-question"
+    ],
+    "schemeSourceNames": [
+      "t10iia-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-f",
+    "printedMarks": 5
+  },
+  {
+    "id": "clas-2010-hl-t10iib",
+    "questionSourceNames": [
+      "t10ii-context",
+      "t10iib-question"
+    ],
+    "schemeSourceNames": [
+      "t10iib-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-f",
+    "printedMarks": 15
+  },
+  {
+    "id": "clas-2010-hl-t10iic",
+    "questionSourceNames": [
+      "t10ii-context",
+      "t10iic-question"
+    ],
+    "schemeSourceNames": [
+      "t10iic-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-f",
+    "printedMarks": 30
+  },
+  {
+    "id": "clas-2010-hl-t10iiia",
+    "questionSourceNames": [
+      "t10iiia-question"
+    ],
+    "schemeSourceNames": [
+      "t10iiia-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-g",
+    "printedMarks": 5
+  },
+  {
+    "id": "clas-2010-hl-t10iiib",
+    "questionSourceNames": [
+      "photograph-g-named-context",
+      "t10iiib-question"
+    ],
+    "schemeSourceNames": [
+      "t10iiib-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-g",
+    "printedMarks": 5
+  },
+  {
+    "id": "clas-2010-hl-t10iiic",
+    "questionSourceNames": [
+      "photograph-g-named-context",
+      "t10iiic-question"
+    ],
+    "schemeSourceNames": [
+      "t10iiic-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-g",
+    "printedMarks": 25
+  },
+  {
+    "id": "clas-2010-hl-t10iiid",
+    "questionSourceNames": [
+      "photograph-g-named-context",
+      "t10iiid-question"
+    ],
+    "schemeSourceNames": [
+      "t10iiid-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-g",
+    "printedMarks": 15
+  },
+  {
+    "id": "clas-2010-hl-t10iva",
+    "questionSourceNames": [
+      "t10iv-context",
+      "t10iva-question"
+    ],
+    "schemeSourceNames": [
+      "t10iva-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-h",
+    "printedMarks": 5
+  },
+  {
+    "id": "clas-2010-hl-t10ivb",
+    "questionSourceNames": [
+      "t10iv-context",
+      "t10ivb-question"
+    ],
+    "schemeSourceNames": [
+      "t10ivb-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-h",
+    "printedMarks": 30
+  },
+  {
+    "id": "clas-2010-hl-t10ivc",
+    "questionSourceNames": [
+      "t10iv-context",
+      "t10ivc-question"
+    ],
+    "schemeSourceNames": [
+      "t10ivc-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-h",
+    "printedMarks": 5
+  },
+  {
+    "id": "clas-2010-hl-t10ivd",
+    "questionSourceNames": [
+      "t10iv-context",
+      "t10ivd-question"
+    ],
+    "schemeSourceNames": [
+      "t10ivd-scheme",
+      "general-valid-points"
+    ],
+    "figureSourceName": "photograph-h",
+    "printedMarks": 10
+  }
+]

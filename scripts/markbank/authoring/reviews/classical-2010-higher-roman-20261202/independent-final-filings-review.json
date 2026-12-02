@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T18:29:45.971035+00:00",
+  "status": "ALL14_SOURCE_FILINGS_ACCEPTED_CORRECTED_CANONICAL_IDS",
+  "canonicalCommit": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "originalFrozenSha256": "4b91dcce78dd66aabdcf3749bd7fff8fa2bc82e37542038d118c7d21b0181e64",
+  "correctedFilingsSha256": "4a7585fb525a7ac8b07cc5352ad897d2b70ad3d7ce8c43e7c059a3f09d50fb7e",
+  "exactChanges": [
+    {
+      "id": "clas-2010-hl-t10ic",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    }
+  ],
+  "allOtherFieldsExact": true,
+  "freshBlindAgreement": 14,
+  "allResolvedCanonicalIds": true,
+  "allLevelsCorrect": true,
+  "sourceContractReceipt": "classical-2010-higher-roman-response-slot-independent-20261202.json",
+  "draftSourceSha256": "a88d5b6f836361f319f7e8e19b51aa1f4d6da4b33b24bd636709a02edc690533",
+  "remaining": "Owner concrete runtime/canonical/approved-design/current-main/release checks. No new runtime or visual acceptance."
+}

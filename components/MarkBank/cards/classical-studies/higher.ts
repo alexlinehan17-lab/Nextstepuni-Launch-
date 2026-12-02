@@ -8406,4 +8406,1558 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ia", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ia",
+    section: "Topic 10(i)", questionRef: "2010 HL Topic 10(i) Q(a)",
+    stem: "Study the plan of Palmyra in Photograph E on Paper X and answer the following questions.",
+    questionText: "Identify the features marked at B, C, D, E, F.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "feature-b", kind: "point", verbatim: "B – Temple of Bel;", marks: 3, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    { id: "feature-c", kind: "point", verbatim: "C – Forum;", marks: 3, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    { id: "feature-d", kind: "point", verbatim: "D – Theatre;", marks: 3, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    { id: "feature-e", kind: "point", verbatim: "E – Colonnaded Streets;", marks: 3, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    { id: "feature-f", kind: "point", verbatim: "F – Fort of Diocletian.", marks: 3, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.455,
+                            0.97,
+                            0.475
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.484,
+                            0.97,
+                            0.50395
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph E",
+                "title": "Photograph E",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.537,
+                                  0.92,
+                                  0.935
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.124,
+                                  0.9,
+                                  0.162
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-e",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-e.png",
+          "srcHash": "8ce5c422db48bc0510cf86d83732da2c",
+          "alt": "Photograph E. The complete plan of Palmyra shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ib", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ib",
+    section: "Topic 10(i)", questionRef: "2010 HL Topic 10(i) Q(b)",
+    stem: "Study the plan of Palmyra in Photograph E on Paper X and answer the following questions.",
+    questionText: "Describe what Mortimer Wheeler called “the orientalising features” of the ancient city.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "15 marks. (8,7) Orientalizing features include the columns lining both sides of the streets; the mid-shaft brackets which once held statues; porticoes along the sidewalks; the Semitic elements in the Temple of Bel (the raised enclosure above the surrounding surface). There are oval-shaped spaces at the end of streets.", marks: null, contextNote: "N.B. Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":2,"perOptionSteps":[8,7],"options":["the columns lining both sides of the streets","the mid-shaft brackets which once held statues","porticoes along the sidewalks","the Semitic elements in the Temple of Bel (the raised enclosure above the surrounding surface)","There are oval-shaped spaces at the end of streets."],"perOption":8} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.455,
+                            0.97,
+                            0.475
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.50395,
+                            0.97,
+                            0.519
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph E",
+                "title": "Photograph E",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.537,
+                                  0.92,
+                                  0.935
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.173,
+                                  0.9,
+                                  0.277
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-e",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-e.png",
+          "srcHash": "8ce5c422db48bc0510cf86d83732da2c",
+          "alt": "Photograph E. The complete plan of Palmyra shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ic", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ic",
+    section: "Topic 10(i)", questionRef: "2010 HL Topic 10(i) Q(c)",
+    stem: "Study the plan of Palmyra in Photograph E on Paper X and answer the following questions.",
+    questionText: "“The Great Temple of Bel dominates the scene.” (Wheeler) Briefly describe the temple and its enclosure.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "20 marks. (7,7,6) Wheeler gives a detailed account of this temple (pp 63 – 4). Examiners will look for three significant features.", marks: null, contextNote: "N.B. Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":3,"perOptionSteps":[7,7,6],"options":[],"unlistedAnswersOnly":true,"perOption":7} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.455,
+                            0.97,
+                            0.475
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.519,
+                            0.97,
+                            0.55
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph E",
+                "title": "Photograph E",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.04,
+                                  0.537,
+                                  0.92,
+                                  0.935
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.288,
+                                  0.9,
+                                  0.359
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-e",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-e.png",
+          "srcHash": "8ce5c422db48bc0510cf86d83732da2c",
+          "alt": "Photograph E. The complete plan of Palmyra shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iia", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iia",
+    section: "Topic 10(ii)", questionRef: "2010 HL Topic 10(ii) Q(a)",
+    stem: "Photograph F shows the interior of the Pantheon at Rome.",
+    questionText: "Name the emperor who was responsible for the building of the temple.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "Hadrian.", marks: 5, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.56,
+                            0.97,
+                            0.58
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.59,
+                            0.97,
+                            0.6091
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph F",
+                "title": "Photograph F",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.07,
+                                  0.06,
+                                  0.85,
+                                  0.715
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.37,
+                                  0.9,
+                                  0.391
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-f",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-f.png",
+          "srcHash": "6717d40c60cb232d4d4087a7690f5e3b",
+          "alt": "Photograph F. The complete view of the Pantheon shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iib", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iib",
+    section: "Topic 10(ii)", questionRef: "2010 HL Topic 10(ii) Q(b)",
+    stem: "Photograph F shows the interior of the Pantheon at Rome.",
+    questionText: "Describe the exterior of the temple.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "15 marks. (5,5,5) The deep porch with its rows of pillars, the uncomfortable fit between the rotunda and the porch and the typical Classical pediment are the main features. The inscription of Agrippa, the oculus, the plain outer wall and the inset arches may also be mentioned.", marks: null, contextNote: "N.B. Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":3,"options":["The deep porch with its rows of pillars","the uncomfortable fit between the rotunda and the porch","the typical Classical pediment","The inscription of Agrippa","the oculus","the plain outer wall","the inset arches"],"perOption":5} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.56,
+                            0.97,
+                            0.58
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.6091,
+                            0.97,
+                            0.6241
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph F",
+                "title": "Photograph F",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.07,
+                                  0.06,
+                                  0.85,
+                                  0.715
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.403,
+                                  0.9,
+                                  0.506
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-f",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-f.png",
+          "srcHash": "6717d40c60cb232d4d4087a7690f5e3b",
+          "alt": "Photograph F. The complete view of the Pantheon shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iic", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iic",
+    section: "Topic 10(ii)", questionRef: "2010 HL Topic 10(ii) Q(c)",
+    stem: "Photograph F shows the interior of the Pantheon at Rome.",
+    questionText: "Do you agree with Wheeler when he writes, “As an interior the Pantheon is unsurpassed.”? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "30 marks. (8,8,7,7) If candidates agree, they should point to a number of features: the dome and its circular opening and coffered ceiling once spectacularly painted; the niches with their statuary, the floor.", marks: null, contextNote: "N.B. Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":4,"perOptionSteps":[8,8,7,7],"options":[],"responseSlotsOnly":true,"perOption":8} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.56,
+                            0.97,
+                            0.58
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.6241,
+                            0.97,
+                            0.655
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph F",
+                "title": "Photograph F",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.07,
+                                  0.06,
+                                  0.85,
+                                  0.715
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.534,
+                                  0.9,
+                                  0.621
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-f",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-f.png",
+          "srcHash": "6717d40c60cb232d4d4087a7690f5e3b",
+          "alt": "Photograph F. The complete view of the Pantheon shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iiia", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iiia",
+    section: "Topic 10(iii)", questionRef: "2010 HL Topic 10(iii) Q(a)",
+    questionText: "Identify the famous monument shown in Photograph G on Paper X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "Trajan’s Column.", marks: 5, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.68,
+                            0.97,
+                            0.6992
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph G",
+                "title": "Photograph G",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1,
+                                  0.058,
+                                  0.86,
+                                  0.784
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.632,
+                                  0.9,
+                                  0.654
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-g",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png",
+          "srcHash": "45947edcc2c845b6a22246bfdb1cf5dc",
+          "alt": "Photograph G. The complete monument shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iiib", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iiib",
+    section: "Topic 10(iii)", questionRef: "2010 HL Topic 10(iii) Q(b)",
+    stem: "Photograph G on Paper X.",
+    questionText: "What is commemorated by this monument?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "The conquest of Dacia.", marks: 5, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5134987471395858,
+                            0.6820092042755345,
+                            0.7253457911150069,
+                            0.6984449610766775
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.6992,
+                            0.97,
+                            0.7143
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph G",
+                "title": "Photograph G",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1,
+                                  0.058,
+                                  0.86,
+                                  0.784
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.665,
+                                  0.9,
+                                  0.687
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-g",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png",
+          "srcHash": "45947edcc2c845b6a22246bfdb1cf5dc",
+          "alt": "Photograph G. The complete monument shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iiic", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iiic",
+    section: "Topic 10(iii)", questionRef: "2010 HL Topic 10(iii) Q(c)",
+    stem: "Photograph G on Paper X.",
+    questionText: "“The strange convention of the ‘continuous style’ works.” (Wheeler) What is the ‘continuous style’ and, according to Wheeler, how does it work?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "25 marks. A straightforward description of the unbroken, continuous spiral with its thousand of figures and buildings is required. Answers need not necessarily treat the description of the style separately from “how it works”. Action, as Wheeler remarks, flows from episode to episode.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5134987471395858,
+                            0.6820092042755345,
+                            0.7253457911150069,
+                            0.6984449610766775
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.7143,
+                            0.97,
+                            0.74435
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph G",
+                "title": "Photograph G",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1,
+                                  0.058,
+                                  0.86,
+                                  0.784
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.698,
+                                  0.9,
+                                  0.801
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-g",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png",
+          "srcHash": "45947edcc2c845b6a22246bfdb1cf5dc",
+          "alt": "Photograph G. The complete monument shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iiid", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iiid",
+    section: "Topic 10(iii)", questionRef: "2010 HL Topic 10(iii) Q(d)",
+    stem: "Photograph G on Paper X.",
+    questionText: "“All perspective is at sixes and sevens.” (Wheeler) Comment on the sculptor’s treatment of perspective in the carving of the monument.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "15 marks. Further figures rise head and shoulders higher than nearer ones. High and low relief are treated quite differently to other sculptures.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5134987471395858,
+                            0.6820092042755345,
+                            0.7253457911150069,
+                            0.6984449610766775
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.74435,
+                            0.97,
+                            0.776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph G",
+                "title": "Photograph G",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1,
+                                  0.058,
+                                  0.86,
+                                  0.784
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      19,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 19,
+                            "r": [
+                                  0.13,
+                                  0.813,
+                                  0.9,
+                                  0.883
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-g",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png",
+          "srcHash": "45947edcc2c845b6a22246bfdb1cf5dc",
+          "alt": "Photograph G. The complete monument shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10iva", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10iva",
+    section: "Topic 10(iv)", questionRef: "2010 HL Topic 10(iv) Q(a)",
+    stem: "Photograph H on Paper X shows a wall painting from Pompeii.",
+    questionText: "To which style of Pompeian painting does this picture belong?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "4th Style.", marks: 5, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.801,
+                            0.97,
+                            0.82
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.83,
+                            0.97,
+                            0.84945
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph H",
+                "title": "Photograph H",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.09,
+                                  0.046,
+                                  0.85,
+                                  0.773
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      20,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.13,
+                                  0.089,
+                                  0.9,
+                                  0.113
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-h",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png",
+          "srcHash": "35a573cfa9da28e4e5b02005aee56231",
+          "alt": "Photograph H. The complete painting shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ivb", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ivb",
+    section: "Topic 10(iv)", questionRef: "2010 HL Topic 10(iv) Q(b)",
+    stem: "Photograph H on Paper X shows a wall painting from Pompeii.",
+    questionText: "Describe the features of this style of painting that are to be seen in this picture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "30 marks. (10,10,10) Examiners will look for three features of this style. It has elements of the fantastic in the architectural features; it has strong elements of the theatre; dramatic use of red and yellow colours; receding vistas; strange animals.", marks: null, contextNote: "N.B. Answers may contain valid points other than those listed.", openList: true, group: {"claimMax":3,"options":["It has elements of the fantastic in the architectural features","it has strong elements of the theatre","dramatic use of red and yellow colours","receding vistas","strange animals."],"perOption":10} },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.801,
+                            0.97,
+                            0.82
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.84945,
+                            0.97,
+                            0.8645
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph H",
+                "title": "Photograph H",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.09,
+                                  0.046,
+                                  0.85,
+                                  0.773
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      20,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.13,
+                                  0.125,
+                                  0.9,
+                                  0.211
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-h",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png",
+          "srcHash": "35a573cfa9da28e4e5b02005aee56231",
+          "alt": "Photograph H. The complete painting shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ivc", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ivc",
+    section: "Topic 10(iv)", questionRef: "2010 HL Topic 10(iv) Q(c)",
+    stem: "Photograph H on Paper X shows a wall painting from Pompeii.",
+    questionText: "In your opinion, why did the Romans have such pictures painted on their walls?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "point", verbatim: "To lighten and enlarge their rooms.", marks: 5, contextNote: "N.B. Answers may contain valid points other than those listed." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.801,
+                            0.97,
+                            0.82
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.8645,
+                            0.97,
+                            0.8795
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph H",
+                "title": "Photograph H",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.09,
+                                  0.046,
+                                  0.85,
+                                  0.773
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      20,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.13,
+                                  0.223,
+                                  0.9,
+                                  0.244
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-h",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png",
+          "srcHash": "35a573cfa9da28e4e5b02005aee56231",
+          "alt": "Photograph H. The complete painting shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2010, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2010 Higher Level — © State Examinations Commission.",
+    id: "clas-2010-hl-t10ivd", topicId: "classical-studies-legacy-10", conceptId: "2010-higher-roman-t10ivd",
+    section: "Topic 10(iv)", questionRef: "2010 HL Topic 10(iv) Q(d)",
+    stem: "Photograph H on Paper X shows a wall painting from Pompeii.",
+    questionText: "Name one other painting on your course that appealed to you and give reasons for your choice.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "10 marks. Candidates should either name the painting (e.g. The Trojan Horse) or make clear which painting they have in mind. Answers should show a good knowledge of the chosen painting.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B. Answers may contain valid points other than those listed.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.801,
+                            0.97,
+                            0.82
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.13,
+                            0.8795,
+                            0.97,
+                            0.896
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph H",
+                "title": "Photograph H",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.09,
+                                  0.046,
+                                  0.85,
+                                  0.773
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP004EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+                "presentationNote": "The original printed material required for this question."
+          },
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      20,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.13,
+                                  0.256,
+                                  0.9,
+                                  0.342
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.13,
+                                  0.09,
+                                  0.9,
+                                  0.123
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    questionFigure: {
+          "candId": "classical-studies-2010-hl-photograph-h",
+          "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png",
+          "srcHash": "35a573cfa9da28e4e5b02005aee56231",
+          "alt": "Photograph H. The complete painting shown on Paper X.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson.",
+          "includesPrompt": false
+    },
+  } as SecCard,
 ];
