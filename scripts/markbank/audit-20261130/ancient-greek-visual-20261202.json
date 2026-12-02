@@ -1,0 +1,475 @@
+{
+  "reviewedAt": "2026-12-02T14:53:30.535191+00:00",
+  "result": "PASS for the three scoped tasks in the approved SessionScreen at phone/laptop in light/dark",
+  "qaHead": "a9fbd6b68ad6fefcf581c40a24db51584f89046e",
+  "run": 46904906068,
+  "artifactId": 15617857900,
+  "artifactSha256": "92a3f583138e0b801e59068f7116bc7ca59bb72f6fe5eb174689413bdffef5f5",
+  "automatedCases": 12,
+  "errors": 0,
+  "studentWrites": 0,
+  "rawCaptures": 324,
+  "uniqueCaptures": 225,
+  "allRawCapturesManuallyInspected": false,
+  "actuallyInspectedSheets": [
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-13.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-dark-answer-untouched-7.png",
+        "agr-2023-hl-q4-viii-390-dark-guidance-reader-200-page1-0-left.png",
+        "agr-2023-hl-q4-viii-390-dark-guidance-reader-200-page1-0-right.png",
+        "agr-2023-hl-q4-viii-390-dark-guidance-reader-200-page2-0-left.png",
+        "agr-2023-hl-q4-viii-390-dark-guidance-reader-200-page2-0-right.png",
+        "agr-2023-hl-q4-viii-390-dark-question-0.png"
+      ],
+      "sha256": "900700d9370d1350d6edb29b036c1f94ef11b552c24d4b11146866b59b43b263"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-14.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-dark-question-1.png",
+        "agr-2023-hl-q4-viii-390-dark-question-2.png",
+        "agr-2023-hl-q4-viii-390-dark-question-3.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page1-0-left.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page1-0-right.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page2-0-left.png"
+      ],
+      "sha256": "dd3afffe41d6da34df66d38918c51f8d624f9a4501de97b0f2a3017998669716"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-15.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page2-0-right.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page3-0-left.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page3-0-right.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page3-1-left.png",
+        "agr-2023-hl-q4-viii-390-dark-question-reader-200-page3-1-right.png",
+        "agr-2023-hl-q4-viii-390-light-answer-complete-0.png"
+      ],
+      "sha256": "f47ee184c2eaf8f7d512e829ef553f8a4e91883621c4fbf2374df9da0b6d394f"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-20.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-light-answer-untouched-4.png",
+        "agr-2023-hl-q4-viii-390-light-answer-untouched-5.png",
+        "agr-2023-hl-q4-viii-390-light-answer-untouched-6.png",
+        "agr-2023-hl-q4-viii-390-light-answer-untouched-7.png",
+        "agr-2023-hl-q4-viii-390-light-guidance-reader-200-page1-0-left.png",
+        "agr-2023-hl-q4-viii-390-light-guidance-reader-200-page1-0-right.png"
+      ],
+      "sha256": "54071dbb5ad9383fc11620ca81b89e259597715983a712f8c5cc84f1fa9cddc2"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-21.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-light-guidance-reader-200-page2-0-left.png",
+        "agr-2023-hl-q4-viii-390-light-guidance-reader-200-page2-0-right.png",
+        "agr-2023-hl-q4-viii-390-light-question-0.png",
+        "agr-2023-hl-q4-viii-390-light-question-1.png",
+        "agr-2023-hl-q4-viii-390-light-question-2.png",
+        "agr-2023-hl-q4-viii-390-light-question-3.png"
+      ],
+      "sha256": "37638ec763288e0d1c73f47410253d43361210b7e65f6a8df73867caae724b96"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-22.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page1-0-left.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page1-0-right.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page2-0-left.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page2-0-right.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page3-0-left.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page3-0-right.png"
+      ],
+      "sha256": "7677bc166c0653fdd431650fdbff07338c679b51cbaa589614c832bea7857bef"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/390-23.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page3-1-left.png",
+        "agr-2023-hl-q4-viii-390-light-question-reader-200-page3-1-right.png"
+      ],
+      "sha256": "52a52283f68e9a2b04adef8313fbd40287c21618465da845f264a48ed5b33cc9"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-17.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-answer-complete-0.png",
+        "agr-2023-hl-q4-viii-1280-dark-answer-complete-1.png"
+      ],
+      "sha256": "48d2b17c8f4605659649a82a0016701de488294ce4580ba3313149eead723064"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-18.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-answer-complete-2.png",
+        "agr-2023-hl-q4-viii-1280-dark-answer-complete-3.png"
+      ],
+      "sha256": "85701b96f150bc60d8091891f1ccb9a880bcccdb1815251b12f519e4854a7e88"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-25.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-guidance-reader-100-page1-0-left.png",
+        "agr-2023-hl-q4-viii-1280-dark-guidance-reader-100-page2-0-left.png"
+      ],
+      "sha256": "aa0dc8c4fe6fb7af005637be4f11ae761369a0dfbb401ffb47ef621ca2ce38e1"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-26.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-0.png",
+        "agr-2023-hl-q4-viii-1280-dark-question-1.png"
+      ],
+      "sha256": "e1377ef45ef5fcf36503a84b4b2260b9c571667105633c5aead8fdcbe586c4a7"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-27.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-2.png",
+        "agr-2023-hl-q4-viii-1280-dark-question-3.png"
+      ],
+      "sha256": "b3a9c6809596cc22bed67a979050b20a3e7deaa1fe5d1848ffa5777d5fbabe4a"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-28.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-pane-0.png",
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "f22eb4d38ffa30da412806b3d25fa4412b999d2fff5abe0fbe9fe2b21d4b2a96"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-29.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page1-1-left.png",
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page2-0-left.png"
+      ],
+      "sha256": "7ba1874e68c91d1187283a04c71cbe9973a3990d3edd4c2fc392e394db909e05"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-30.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page2-1-left.png",
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page3-0-left.png"
+      ],
+      "sha256": "089e657bab8407ce85998c5db7a6ef627e5f017359cb1e64562edb01a5346846"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-31.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-dark-question-reader-100-page3-1-left.png",
+        "agr-2023-hl-q4-viii-1280-light-answer-complete-0.png"
+      ],
+      "sha256": "9ded5cf4cac06df1d112c34aba6e8b0d5e6cad20d1f8062203b63cf0cf105e70"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-32.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-answer-complete-1.png",
+        "agr-2023-hl-q4-viii-1280-light-answer-complete-2.png"
+      ],
+      "sha256": "15f77f1538aaf1f88ee087b8b604fb5d620b4e0289f2bdf86aa7798d1b6b71da"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-33.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-answer-complete-3.png",
+        "agr-2023-hl-q4-viii-1280-light-answer-partial-0.png"
+      ],
+      "sha256": "badbe9bb118ce740eae3f8906f58e41b50ce46e8e599c1ed2d386cd0cda978a5"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-39.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-answer-untouched-3.png",
+        "agr-2023-hl-q4-viii-1280-light-guidance-reader-100-page1-0-left.png"
+      ],
+      "sha256": "18194e6bfb360fbef5307990edab9faa16bfdff18e2a93b046ff9f4b1c875f09"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-40.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-guidance-reader-100-page2-0-left.png",
+        "agr-2023-hl-q4-viii-1280-light-question-0.png"
+      ],
+      "sha256": "be3616b29fcb9b0ec5142c86c2a9904191f431c2bba2911a8590cc32d7a6125c"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-41.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-1.png",
+        "agr-2023-hl-q4-viii-1280-light-question-2.png"
+      ],
+      "sha256": "6f6545f7bad3588e5dffc8299bf2000806715eb6683ffcc873082036fbf7fe40"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-42.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-3.png",
+        "agr-2023-hl-q4-viii-1280-light-question-pane-0.png"
+      ],
+      "sha256": "6733a712fa460660a29b9896e9d957c086a9339a2fbbc05364a769f8b86475c7"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-43.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-pane-1.png",
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page1-0-left.png"
+      ],
+      "sha256": "5cd5411daa29eb098f3b15bbb369d05f50c2f4f7952dcf47c6591eee4b2406d0"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-44.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page1-1-left.png",
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page2-0-left.png"
+      ],
+      "sha256": "c28e0e0e242f11cdfc67885dd917aa4bf6962c0278806bd8923e9e4a7f94da93"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-45.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page2-1-left.png",
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page3-0-left.png"
+      ],
+      "sha256": "26c753260979cf61b0ad3dbfc1b7dfb346f626ca734b62c73a899d889eda11cd"
+    },
+    {
+      "path": "/tmp/markbank-greek-final-visual-20261202/1280-46.jpg",
+      "files": [
+        "agr-2023-hl-q4-viii-1280-light-question-reader-100-page3-1-left.png"
+      ],
+      "sha256": "f02ae1db3eaf0a579122f62cfe9e38f9075456cacd72da7764c3a0689ee7e993"
+    }
+  ],
+  "distinctFreshCapturesActuallySeen": 75,
+  "priorReview": {
+    "run": 46899576554,
+    "qaHead": "0fdd69fb8bf38c3a471aaf9d254b1d14f308d22b",
+    "artifactSha256": "5cfccdcfebb18d2349323e326d2b8105e0e435f72ee2c5fc8e50a014154d8d8f",
+    "actuallyInspectedSheets": [
+      "/tmp/markbank-greek-settled-visual-20261202/390-01.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-02.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-03.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-04.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-05.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-06.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-07.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-08.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-09.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-10.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-11.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-12.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-13.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-14.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-15.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-16.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-17.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-18.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-19.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-20.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-21.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-22.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/390-23.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-01.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-02.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-03.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-04.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-05.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-06.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-07.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-08.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-09.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-10.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-11.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-12.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-13.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-14.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-15.jpg",
+      "/tmp/markbank-greek-settled-visual-20261202/1280-16.jpg"
+    ],
+    "scope": "All 2022 scansion/metre source, scoring and reader states in four modes accepted. 2023 phone scoring/context inspected; its allocation crop and duplicated A failed and were corrected before fresh final review."
+  },
+  "fixesVerified": [
+    "Original first Greek line, own clause, own six-mark scansion and separate four-mark metre source/answers are retained. The complete original ten-mark wording reassembles exactly.",
+    "2023 any-two task retains all three complete required photographs and own questions. Each option awards identification5 plus development0/5/10, capped at15; total30. Unpriced indicative examples remain readable guidance.",
+    "Final scheme allocation starts at y495: preceding(vii) pixels absent. Complete(viii) allocation and all own indicative guidance remain. Extracted question has one A.",
+    "Fresh final2023 question, answer, allocation and guidance readers inspected at390/1280 light/dark, phone200percent pans and laptop100percent scrolling."
+  ],
+  "provenance": "ancient-greek-reviewed-provenance-20261202.json",
+  "frameComparison": [
+    {
+      "path": "components/MarkBank/MarkBankLibrary.tsx",
+      "qaSha256": "738847b1ccfc018a7be3a758dfeb05c7f38db64ffd2253f1ba4ae0db8618ec89",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/SourceMaterialReader.tsx",
+      "qaSha256": "88526c53533e365335e27caac47c213d2eee9efc42a6d39134493c79b569f157",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/PdfRuler.tsx",
+      "qaSha256": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/FigureZoom.tsx",
+      "qaSha256": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/RouteHeading.tsx",
+      "qaSha256": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/WaysInPanel.tsx",
+      "qaSha256": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/sessionText.ts",
+      "qaSha256": "e5ca59f3750b07849abb48b60dd23c06e16f2c42288f6ee88e2195ba414ac76e",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/stemText.ts",
+      "qaSha256": "e9c68f0057ba4f22cbbf70a5fcde768239a20f8d35a5d15b456f33483e498896",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/questionEmphasis.ts",
+      "qaSha256": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/questionParts.ts",
+      "qaSha256": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/mark-bank-library.css",
+      "qaSha256": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/mark-bank-session-paper.css",
+      "qaSha256": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/source-reader-7.css",
+      "qaSha256": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/claim-rows.css",
+      "qaSha256": "ffbe6a89266de26850d3b59074265a65de449b882d2ed0acbaa4a1150fd01c1e",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/figure-zoom.css",
+      "qaSha256": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/route-heading.css",
+      "qaSha256": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/waysInPanel.css",
+      "qaSha256": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/PaperTrail/CropView.tsx",
+      "qaSha256": "d959defb76735793d27a7b10f9f29cf6beab8b2e7e7d067a950c784e88a723b2",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/PaperTrail/storage.ts",
+      "qaSha256": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/PaperTrail/vaultDocs.ts",
+      "qaSha256": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "utils/bodyScrollLock.ts",
+      "qaSha256": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/ui/Button.tsx",
+      "qaSha256": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/ui/Frame.tsx",
+      "qaSha256": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "design/postcss-hover-only.js",
+      "qaSha256": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "design/quiet-focus.css",
+      "qaSha256": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "design/tokens.ts",
+      "qaSha256": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+      "exactLatestDesign": true,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/MarkBank.tsx",
+      "qaSha256": "4e5350fde201b2c3ecde51c0bf21ba3090dd7f0c968b686c8ce6ec163df11e1e",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    },
+    {
+      "path": "components/MarkBank/markBankDeepLink.ts",
+      "qaSha256": "1eb01ada933a807fc10b2f374be021c0d8f972563442a02062648b5e47552115",
+      "exactLatestDesign": false,
+      "exactPriorReviewedQa": true
+    }
+  ],
+  "frameScope": "22 of28 reference files exact design901; remaining6 unchanged since accepted prior QA. Library/start-door and link-routing differences are outside isolated SessionScreen review. Source-reader/stem overlays and claim legibility are existing audit fixes. LanguageRubric directClaims branch is inactive for this genuine two-of-three criteria task. SessionScreen and seven active source/scoring frame files exact prior reviewed QA. No production frame files are changed by this release.",
+  "release": "Final-head CI, merge and production verification pending",
+  "designOrQaBranchMerged": false
+}
