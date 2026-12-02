@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { paperIndex, paperEntry, deferredPaperEntry, resolvePaperFileid } from './paperIndex.mjs';
+import { appliedPaperSources } from './appliedPaperRegions.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const reviewDir = resolve(root, 'scripts/markbank/authoring/reviewed/applied-maths');
@@ -101,6 +102,7 @@ print(json.dumps(sorted(set(clipped))))
     const questions = new Map();
     for (const task of paper.tasks) {
       const id = `am-${prefix}-${task.idSuffix}`;
+      appliedPaperSources(task, id); // Validate any inspected multi-panel route before emitting the card.
       if (reservedAliasIds.has(id)) throw new Error(`${prefix}: task revives a redirected progress ID ${id}`);
       if (originalBlocks.has(id) && !correctionIds.has(id))
         throw new Error(`${prefix}: unaudited correction of shipped card ${id}`);
@@ -157,13 +159,12 @@ print(json.dumps(sorted(set(clipped))))
       const pages = [...new Set(tasks.flatMap(task => task.paperPages))].sort((a, b) => a - b);
       const paperRegions = new Map();
       for (const task of tasks) {
-        task.paperPages.forEach((page, index) => {
-          const rect = task.paperRegions?.[index] ?? [0.05, 0.065, 0.96, 0.92];
+        for (const { page, region: rect } of appliedPaperSources(task, `am-${prefix}-${task.idSuffix}`)) {
           const previous = paperRegions.get(page);
           paperRegions.set(page, previous
             ? [Math.min(previous[0], rect[0]), Math.min(previous[1], rect[1]), Math.max(previous[2], rect[2]), Math.max(previous[3], rect[3])]
             : rect);
-        });
+        }
       }
       const schemeRegions = new Map();
       for (const task of tasks) {
