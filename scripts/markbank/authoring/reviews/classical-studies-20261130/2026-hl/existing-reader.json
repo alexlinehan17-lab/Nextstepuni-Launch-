@@ -1,0 +1,410 @@
+[
+ {
+  "key": [
+   null,
+   1,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Outline the significance of the Temple of Vesta to ancient Roman society.",
+  "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   1,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Discuss the role, duties and expectations of the Vestal Virgins.",
+  "stem": "Image A shows the Temple of Vesta in ancient Rome.",
+  "page": 3
+ },
+ {
+  "key": [
+   null,
+   2,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "State the name of the architectural feature in Image B and the temple it comes from. https://en.wikipedia.org/wiki/Romulus_and_Remus#/media/File:Lupa_Capitolina,_Rome.jpg Feature: Temple:",
+  "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   2,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Give a detailed description of Image B. Include key terms in your answer.",
+  "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   2,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "How did this architectural feature contribute to the design of its temple?",
+  "stem": "Image B shows the front and back of an architectural feature from a Greek temple.",
+  "page": 4
+ },
+ {
+  "key": [
+   null,
+   3,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Name the two boys shown in Image C. https://en.wikipedia.org/wiki/Romulus_and_Remus#/media/File:Lupa_Capitolina,_Rome.jpg",
+  "stem": "Image C shows a mosaic of a famous Roman myth.",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   3,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Write the Roman name of each god/ goddess next to their description in the table below. Description Roman Name The god who fathered the boys in Image C. Aeneas’ greatest divine enemy; she hates the Trojans. Aeneas’ mother. The Sybil of Cumae is this god’s priestess.",
+  "stem": "Image C shows a mosaic of a famous Roman myth.",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   3,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "What values do you think are reflected in Roman mythology? Support your answer with reference to any Roman myths you have studied.",
+  "stem": "Image C shows a mosaic of a famous Roman myth.",
+  "page": 5
+ },
+ {
+  "key": [
+   null,
+   4,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
+  "stem": "Read the passage below from Book 11 of the Odyssey. ‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+  "page": 6
+ },
+ {
+  "key": [
+   null,
+   4,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Identify one theme in this passage and discuss its importance to the Odyssey.",
+  "stem": "Read the passage below from Book 11 of the Odyssey. ‘Don’t say a word,’ he answered, ‘in death's favour; I would rather be a paid servant in a poor man's house and be above ground than king of kings among the dead. But give me news about my son; is he gone to the wars and will he be a great soldier, or not? Tell me also if you have heard anything about my father Peleus – does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him? Could I but stand by his side, in the light of day, with the same strength that I had when I killed the bravest of our foes upon the plain of Troy – could I but be as I then was and go even for a short time to my father's house, any one who tried to do him violence or supersede him would soon have me to deal with.’",
+  "page": 6
+ },
+ {
+  "key": [
+   null,
+   5,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Based on your study of Medea or Philoctetes, explain the significance of one of these scenes.",
+  "stem": "Image D and Image E are scenes from modern performances of Greek Tragedy. Image D is a scene from Euripides’ Medea. Image E is a scene from Sophocles’ Philoctetes.",
+  "page": 7
+ },
+ {
+  "key": [
+   null,
+   5,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Discuss the use of masks in the performance of Tragedy in ancient Athens.",
+  "stem": "Image D and Image E are scenes from modern performances of Greek Tragedy. Image D is a scene from Euripides’ Medea. Image E is a scene from Sophocles’ Philoctetes.",
+  "page": 7
+ },
+ {
+  "key": [
+   null,
+   6,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "What does this map tell us about the significance of theatres in the ancient Greek world?",
+  "stem": "Image F is a map showing locations of ancient Greek theatres near the Aegean Sea.",
+  "page": 8
+ },
+ {
+  "key": [
+   null,
+   6,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Name one ancient Greek theatre that you have studied.",
+  "stem": "Image F is a map showing locations of ancient Greek theatres near the Aegean Sea.",
+  "page": 8
+ },
+ {
+  "key": [
+   null,
+   6,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "Explain in detail how ancient Greek theatres were designed, including how sites were chosen.",
+  "stem": "Image F is a map showing locations of ancient Greek theatres near the Aegean Sea.",
+  "page": 8
+ },
+ {
+  "key": [
+   null,
+   7,
+   null,
+   null
+  ],
+  "marks": 20,
+  "text": "Image G shows Mark Antony and Julius Caesar in a scene from the TV series Rome. Image H shows Hephaestion and Alexander the Great in a scene from the film Alexander. Briefly discuss the influence that any two of the following had on the life of Alexander or Caesar. • Hephaestion; Olympias; Cleitus the Black. • Mark Antony; Brutus; Cleopatra. 1. 2.",
+  "stem": "",
+  "page": 9
+ },
+ {
+  "key": [
+   null,
+   8,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "What does this extract from Plutarch reveal about the character of Alexander or Caesar? Support your answer with analysis of the text.",
+  "stem": "Read Extract A or Extract B and answer the questions that follow. Tick ( ) the box of your chosen extract. Extract A: Alexander the Great by Plutarch For when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour. Extract B: Julius Caesar by Plutarch Caesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.",
+  "page": 10
+ },
+ {
+  "key": [
+   null,
+   8,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Name another ancient author from your study of Alexander or Caesar.",
+  "stem": "Read Extract A or Extract B and answer the questions that follow. Tick ( ) the box of your chosen extract. Extract A: Alexander the Great by Plutarch For when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour. Extract B: Julius Caesar by Plutarch Caesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.",
+  "page": 10
+ },
+ {
+  "key": [
+   null,
+   8,
+   "c",
+   null
+  ],
+  "marks": null,
+  "text": "How does this ancient author compare with Plutarch as a source on Alexander or Caesar? Support your answer with examples from your chosen author and Plutarch. You may refer to the above extracts.",
+  "stem": "Read Extract A or Extract B and answer the questions that follow. Tick ( ) the box of your chosen extract. Extract A: Alexander the Great by Plutarch For when they brought him news that his father had taken some famous city, or had won some great battle, he was not glad to hear it, but would say to his friends: ‘Sirs, my father will have all, I shall have nothing left to conquer with you, of any worth.’ For he delighting neither in pleasure nor riches, but only in courage and honour, thought that the greater conquests and realms his father should leave him, the less he should have to do for himself. And therefore, seeing that his father’s dominions and empire increased daily more and more, perceiving all occasion taken from him to do anything great, he desired no riches nor pleasure, but wars and battles, and aspired to opportunities where he might win honour. Extract B: Julius Caesar by Plutarch Caesar's friends advised him to return to Rome, but he went to Rhodes, and entered himself in the school of Apollonius, Molon's son, a famous rhetorician, one who had the reputation of a worthy man, and had Cicero for one of his scholars. Caesar is said to have been admirably fitted by nature to make a great statesman and orator, and to have taken such pains to improve his genius this way, that without dispute he might challenge the second place. More he did not aim at, choosing to be first amongst men of arms and power, and, therefore, never rose to that height of eloquence to which nature would have carried him, his attention being diverted to those expeditions and designs, which at length gained him the empire.",
+  "page": 10
+ },
+ {
+  "key": [
+   null,
+   9,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Examine what we can learn from this epitaph about the importance of Roman funerary practices and how Romans commemorated the dead.",
+  "stem": "Read the text below which is from the tomb of Diodorus the gladiator. Here I lie victorious, Diodorus the wretched. After breaking my opponent Demetrius, I did not kill him immediately. But murderous Fate and the cunning treachery of the referee killed me, and leaving the light I have gone to Hades… A good friend buried me here because of his piety.",
+  "page": 12
+ },
+ {
+  "key": [
+   null,
+   9,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Do you think that inscriptions are important sources for understanding society in ancient Rome? Give reasons for your answer.",
+  "stem": "Read the text below which is from the tomb of Diodorus the gladiator. Here I lie victorious, Diodorus the wretched. After breaking my opponent Demetrius, I did not kill him immediately. But murderous Fate and the cunning treachery of the referee killed me, and leaving the light I have gone to Hades… A good friend buried me here because of his piety.",
+  "page": 12
+ },
+ {
+  "key": [
+   null,
+   10,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Based on your understanding of Socrates’ beliefs, explain the line in this extract: ‘it is better to abide here and die than to undergo something more terrible than death.’",
+  "stem": "Read the following extract from Plato’s Crito and answer the questions that follow. Now, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+  "page": 13
+ },
+ {
+  "key": [
+   null,
+   10,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Outline two of Crito’s counter-arguments. Additional Answer Space for Section A: Additional Answer Space for Section A: Optional Answer Space for drawings, diagrams, etc.",
+  "stem": "Read the following extract from Plato’s Crito and answer the questions that follow. Now, before we go farther, let us examine, upon the principles you have agreed to, whether my departure from here, without the permission of the Athenians, is just or unjust. If it be found just, we must do our utmost to bring it about... If this be an unjust thing, we need not reason much upon the point, since it is better to abide here and die than to undergo something more terrible than death.",
+  "page": 13
+ },
+ {
+  "key": [
+   null,
+   11,
+   "a",
+   null
+  ],
+  "marks": 40,
+  "text": "Discuss how certain characters in the Odyssey ‘suffer because of their own recklessness’.",
+  "stem": "Answer the questions which follow. ‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’ - Zeus, the Odyssey",
+  "page": 17
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "i"
+  ],
+  "marks": 80,
+  "text": "Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid.",
+  "stem": "Answer the questions which follow. ‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’ - Zeus, the Odyssey",
+  "page": 17
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "ii"
+  ],
+  "marks": 80,
+  "text": "Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.",
+  "stem": "Answer the questions which follow. ‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’ - Zeus, the Odyssey",
+  "page": 17
+ },
+ {
+  "key": [
+   null,
+   11,
+   "b",
+   "iii"
+  ],
+  "marks": 80,
+  "text": "Evaluate the role of suffering in Virgil’s Aeneid. Additional Answer Space for",
+  "stem": "Answer the questions which follow. ‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’ - Zeus, the Odyssey",
+  "page": 17
+ },
+ {
+  "key": [
+   null,
+   11,
+   null,
+   null
+  ],
+  "marks": 80,
+  "text": ": Optional Answer Space for drawings, diagrams, etc:",
+  "stem": "",
+  "page": 22
+ },
+ {
+  "key": [
+   null,
+   12,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "Discuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living well. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes.",
+  "stem": "",
+  "page": 24
+ },
+ {
+  "key": [
+   null,
+   13,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "Assess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of ancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’ Philoctetes.",
+  "stem": "",
+  "page": 24
+ },
+ {
+  "key": [
+   null,
+   14,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "Compare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support your answer with analysis of examples from your studied texts.",
+  "stem": "",
+  "page": 24
+ },
+ {
+  "key": [
+   null,
+   15,
+   "a",
+   null
+  ],
+  "marks": null,
+  "text": "Describe the layout and design of the Parthenon or the Pantheon using architectural terms.",
+  "stem": "",
+  "page": 24
+ },
+ {
+  "key": [
+   null,
+   15,
+   "b",
+   null
+  ],
+  "marks": null,
+  "text": "Explain the significance that the temple described in part (a) had for its society.",
+  "stem": "",
+  "page": 24
+ },
+ {
+  "key": [
+   null,
+   16,
+   null,
+   null
+  ],
+  "marks": null,
+  "text": "The people that once bestowed commands, consulships, legions and all else, now meddle no more and long eagerly for just two things – bread and circuses. Juvenal, Satire 10 Discuss the political and social importance of spectacle to Roman society, based on your study of the Colosseum and the Circus Maximus. Additional Answer Space for Questions 12-16: Optional Answer Space for drawings, diagrams, etc: Extra Answer Space: Acknowledgements: Texts Page 6: Homer. The Odyssey. Translated by E.V. Rieu. Penguin Classics. 2003. Page 10: Plutarch. The Parallel Lives. Edited by Timothy Duff. Penguin Classics. 2012. Page 12: Carter, Michael J. “Blown Call? Diodorus and the Treacherous Summa Rudis.” Zeitschrift für Papyrologie und Epigraphik, vol. 177, 2011, pp. 63–69. https://www.jstor.org/stable/41291151 Page 13: Plato, The Last Days of Socrates: Euthyphro, Apology, Crito, Phaedo. Translated by Hugh Tredennick & Harold Tarrant. Penguin Books. 2003. Page 17: Homer’s Odyssey: Translated by A.S. Kline, 2004. [adapted] https://www.poetryintranslation.com/PITBR/Greek/Odyssey1.php#anchor_Toc90267059 Page 24: Carcopino, Jerome. Daily Life in Ancient Rome: The People and the City at the Height of the Empire: New Haven, Yale University Press, 1940. Copyright notice This examination paper may contain text or images for which the State Examinations Commission is not the copyright owner, and which may have been adapted, for the purpose of assessment, without the authors’ prior consent. This examination paper has been prepared in accordance with section 53(5) of the Copyright and Related Rights Act, 2000. Any subsequent use for a purpose other than the intended purpose is not authorised. The Commission does not accept liability for any infringement of third-party rights arising from unauthorised distribution or use of this examination paper. Leaving Certificate – Higher Level Classical Studies Monday 22 June Afternoon 2:00 - 4:30",
+  "stem": "",
+  "page": 24
+ }
+]

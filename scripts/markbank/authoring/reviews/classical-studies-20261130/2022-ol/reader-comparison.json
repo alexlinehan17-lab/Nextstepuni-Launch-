@@ -1,0 +1,82 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 110,
+  "readerUniqueKeys": 110,
+  "independentAsks": 115,
+  "difference": 5,
+  "changes": [
+    {
+      "address": "T2 Q(iv)(b)",
+      "delta": 1,
+      "paperPage": 2,
+      "schemePage": 10,
+      "reason": "Philip and Alexander are separately requested; first-reader interpretation of two reasons, ten each."
+    },
+    {
+      "address": "T5 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 19,
+      "reason": "Oedipus and Jocasta are fixed responses; 8+7 printed without a named allocation. Record two asks sharing fifteen, no invented individual mark."
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 4,
+      "schemePage": 20,
+      "reason": "Scylla and Charybdis descriptions, ten each."
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Poses and drapery are named aspects; two features, ten each. Preserve opinion/explanation context."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 27,
+      "reason": "Scene and central identity are separate requests; first-reader interpretation of 10+10."
+    }
+  ],
+  "pageFaults": [],
+  "printedPartMarksAndPagesMatched": 110,
+  "textFaults": [
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "What are Socrates’ views on the role of music in his ideal state? _____________________________________________________ Turn Over Topic 10"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Does the mosaic appeal to you? Give a reason for your answer. _____________________________________________________ Do not hand this up. This document will not be returned to the State Examinations Commission."
+    }
+  ],
+  "printedDiscrepancies": [
+    {
+      "address": "T3 Q(iv)(a)",
+      "paperPage": 3,
+      "schemePage": 13,
+      "reason": "Paper and scheme total twenty; printed components 7+6+6 sum to nineteen."
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "paperPage": 7,
+      "schemePage": 30,
+      "reason": "Paper twenty; scheme two points 10+10 but total ten."
+    }
+  ],
+  "sharedReaderChanged": false
+}

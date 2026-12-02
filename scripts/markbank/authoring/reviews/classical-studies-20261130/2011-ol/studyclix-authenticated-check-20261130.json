@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-30T21:48:36.758753+00:00",
+  "method": "Native Chrome UI in the existing authenticated Studyclix session; no authentication data accessed",
+  "ordinaryArchive": {
+    "url": "https://www.studyclix.ie/papers#subject=1042712&year=2011",
+    "heading": "1 Papers (2011-2011)",
+    "examPaperUrl": "https://blob-static.studyclix.ie/cms/media/b1528db9-31ba-41fa-8e16-e606de65a6df.pdf",
+    "markingSchemeLinkPresent": false,
+    "attachmentInspected": "Chrome PDF reader exposes 16 pages: eight question-paper pages followed by eight Paper X pages; not a marking scheme",
+    "paperVariantCheck": "Topic 10(i)(b) exterior description 30; (c) interior feature 5, matching the actual question paper"
+  },
+  "topicQuestion": {
+    "url": "https://www.studyclix.ie/leaving-certificate/classical-studies/ordinary/world-of-heroes/questions",
+    "heading": "2011 - Section 1 - Question 6",
+    "observedMessage": "No marking scheme currently available"
+  },
+  "higherCompanionCheck": {
+    "archiveUrl": "https://www.studyclix.ie/papers#subject=1042713&year=2011",
+    "schemeUrl": "https://blob-static.studyclix.ie/cms/media/markingSchemes/26f81430-d295-496f-b172-eb04119ea2a9.pdf",
+    "pdfPages": 20,
+    "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "result": "Byte-identical to the already-read 2011 Higher scheme; no new Ordinary scheme"
+  },
+  "result": "Actual English 2011 Ordinary scheme remains unresolved; these third-party observations do not establish SEC nonpublication",
+  "officialArchiveTerms": "Existing confirmation request remains pending; not accepted or re-asked",
+  "countIncludedInMeasurement": false,
+  "asksCounted": null,
+  "readerRun": false,
+  "browserFollowup": "Subsequent native Chrome inspection was rejected by automatic approval review because the current browser URL was not allowed. Computer Use stopped. No bypass or further browser action attempted."
+}

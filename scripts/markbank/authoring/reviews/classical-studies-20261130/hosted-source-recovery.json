@@ -1,0 +1,183 @@
+{
+  "recoveries": [
+    {
+      "at": "2026-11-30T13:14:33.632493+00:00",
+      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2023%2Fpaper%2FLC008GLP004BV.pdf?alt=media",
+      "storageObject": "papers/lc/classical-studies/2023/paper/LC008GLP004BV.pdf",
+      "secFileid": "LC008GLP004BV.pdf",
+      "year": 2023,
+      "level": "ol",
+      "role": "illustrations",
+      "expectedBytesFromAppIndex": 12053078,
+      "bytes": 12053078,
+      "sha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "httpStatus": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Last-Modified": "Thu, 11 Jun 2026 19:40:24 GMT",
+        "ETag": "\"cf2447924f3a1bbb8721eb8af4b1c4f3\"",
+        "x-goog-hash": "md5=zyRHkk86G7uHIeuK9LHE8w==",
+        "Content-Length": "12053078"
+      },
+      "downloadPath": "tmp/pdfs/recovered-classical/2023-ol-Paper-X.pdf",
+      "sourceIdentityEvidence": [
+        "paperTrailData.ts Classical Studies 2023 ordinary ev",
+        "components/PaperTrail/storage.ts",
+        "components/MarkBank/cards/classical-studies/ordinary.ts clas-2023-ol-q1a sourceMaterial"
+      ],
+      "secRequestsMade": 0,
+      "identityVisuallyVerified": true,
+      "pdfPages": 8,
+      "coverText": "Leaving Certificate Examination 2023 \nClassical Studies – Paper X – Ordinary Level \n1 \n2023.M86 / M86T\nCoimisiún na Scrúduithe Stáit\n2023L008GXBL \nState Examinations Commission \nPáipéar X - Paper X  \nScrúdú na hArdteistiméireachta \nLeaving Certificate Examination \n2023 \nLéann Clasaiceach - Gnáthleibhéal  \nClassical Studies - Ordinary Level  \nCeist 1  \nQuestion 1 \nC \nA \nB \n",
+      "metadataMd5Verified": true,
+      "coverRender": "scripts/markbank/authoring/reviews/classical-studies-20261130/recovered-source-covers/2023-ol-paper-x-cover.png",
+      "identityVerifiedAt": "2026-11-30T13:16:25.955156+00:00",
+      "restoredCorpusPath": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+      "restoreMode": "Created absent file exclusively; no existing file overwritten."
+    },
+    {
+      "at": "2026-11-30T13:15:00.447812+00:00",
+      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2016%2Fpaper%2FLC008GLP004EV.pdf?alt=media",
+      "storageObject": "papers/lc/classical-studies/2016/paper/LC008GLP004EV.pdf",
+      "secFileid": "LC008GLP004EV.pdf",
+      "year": 2016,
+      "level": "ol",
+      "role": "illustrations",
+      "expectedBytesFromAppIndex": 11129440,
+      "bytes": 11129440,
+      "sha256": "3f5e399bde730d57955606bcee1c1a4edfb4585711feb3ccc0b75320956b91f8",
+      "httpStatus": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Last-Modified": "Thu, 11 Jun 2026 19:40:47 GMT",
+        "ETag": "\"e3b420d5a20396a4dbcf48d52314df68\"",
+        "x-goog-hash": "md5=47Qg1aIDlqTbz0jVIxTfaA==",
+        "Content-Length": "11129440"
+      },
+      "downloadPath": "tmp/pdfs/recovered-classical/2016-ol-Paper-X.pdf",
+      "sourceIdentityEvidence": [
+        "paperTrailData.ts Classical Studies English index",
+        "components/PaperTrail/storage.ts",
+        "saved-classical-archive-records.json"
+      ],
+      "secRequestsMade": 0,
+      "identityVisuallyVerified": true,
+      "pdfPages": 8,
+      "coverText": "Page 1 of 8 \n \n2016.  M.86         \n \n \n \n \n \n \n \n \nPAPER X \n \n \n \n \n \n \n \nA.  \n \n \nLEAVING CERTIFICATE EXAMINATIONS, 2016 \n \nCLASSICAL STUDIES – ORDINARY LEVEL \n",
+      "metadataMd5Verified": true,
+      "coverRender": "scripts/markbank/authoring/reviews/classical-studies-20261130/recovered-source-covers/2016-ol-paper-x-cover.png",
+      "identityVerifiedAt": "2026-11-30T13:16:25.968130+00:00",
+      "restoredCorpusPath": "paper-trail-corpus/exampapers/2016/LC008GLP004EV.pdf",
+      "restoreMode": "Created absent file exclusively; no existing file overwritten."
+    },
+    {
+      "at": "2026-11-30T13:15:01.106856+00:00",
+      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2017%2Fpaper%2FLC008ALP004EV.pdf?alt=media",
+      "storageObject": "papers/lc/classical-studies/2017/paper/LC008ALP004EV.pdf",
+      "secFileid": "LC008ALP004EV.pdf",
+      "year": 2017,
+      "level": "hl",
+      "role": "illustrations",
+      "expectedBytesFromAppIndex": 14264799,
+      "bytes": 14264799,
+      "sha256": "14520348ce1f19fb95ede8ba0b6714abbdb2a39f6dc34e12586f56d057e6385c",
+      "httpStatus": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Last-Modified": "Thu, 11 Jun 2026 19:40:40 GMT",
+        "ETag": "\"fb41301573ac748c3afe68000f05586e\"",
+        "x-goog-hash": "md5=+0EwFXOsdIw6/mgADwVYbg==",
+        "Content-Length": "14264799"
+      },
+      "downloadPath": "tmp/pdfs/recovered-classical/2017-hl-Paper-X.pdf",
+      "sourceIdentityEvidence": [
+        "paperTrailData.ts Classical Studies English index",
+        "components/PaperTrail/storage.ts",
+        "saved-classical-archive-records.json"
+      ],
+      "secRequestsMade": 0,
+      "identityVisuallyVerified": true,
+      "pdfPages": 8,
+      "coverText": "Page 1 of 8 \n \n2017.  M.87 \n \n \n \n \n \n \n \n \nPAPER X \n \n \nA. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nLEAVING CERTIFICATE EXAMINATIONS, 2017 \n \nCLASSICAL STUDIES – HIGHER LEVEL \n",
+      "metadataMd5Verified": true,
+      "coverRender": "scripts/markbank/authoring/reviews/classical-studies-20261130/recovered-source-covers/2017-hl-paper-x-cover.png",
+      "identityVerifiedAt": "2026-11-30T13:16:25.986599+00:00",
+      "restoredCorpusPath": "paper-trail-corpus/exampapers/2017/LC008ALP004EV.pdf",
+      "restoreMode": "Created absent file exclusively; no existing file overwritten."
+    },
+    {
+      "at": "2026-11-30T13:15:01.779563+00:00",
+      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2020%2Fpaper%2FLC008ALP004EV.pdf?alt=media",
+      "storageObject": "papers/lc/classical-studies/2020/paper/LC008ALP004EV.pdf",
+      "secFileid": "LC008ALP004EV.pdf",
+      "year": 2020,
+      "level": "hl",
+      "role": "illustrations",
+      "expectedBytesFromAppIndex": 14181282,
+      "bytes": 14181282,
+      "sha256": "7598e49b2f0c2f899639da9615dfc7925dcad0022dfff1e080bcc1bd355f5f34",
+      "httpStatus": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Last-Modified": "Thu, 11 Jun 2026 19:40:44 GMT",
+        "ETag": "\"25b097c81a86ed0cf94f0be003b65355\"",
+        "x-goog-hash": "md5=JbCXyBqG7Qz5TwvgA7ZTVQ==",
+        "Content-Length": "14181282"
+      },
+      "downloadPath": "tmp/pdfs/recovered-classical/2020-hl-Paper-X.pdf",
+      "sourceIdentityEvidence": [
+        "paperTrailData.ts Classical Studies English index",
+        "components/PaperTrail/storage.ts",
+        "saved-classical-archive-records.json"
+      ],
+      "secRequestsMade": 0,
+      "identityVisuallyVerified": true,
+      "pdfPages": 8,
+      "coverText": "Leaving Certificate 2020 \n1 \nClassical Studies – Paper X – Higher Level \n2020.  M.87 \n \n \n \n \n \n \n \n \n \n     2020L008AXEL \n \n \n \n \n \nPAPER X \n \nA. \n \n \n \n \n \nLEAVING CERTIFICATE EXAMINATIONS, 2020 \nCLASSICAL STUDIES – HIGHER LEVEL \n",
+      "metadataMd5Verified": true,
+      "coverRender": "scripts/markbank/authoring/reviews/classical-studies-20261130/recovered-source-covers/2020-hl-paper-x-cover.png",
+      "identityVerifiedAt": "2026-11-30T13:16:26.002956+00:00",
+      "restoredCorpusPath": "paper-trail-corpus/exampapers/2020/LC008ALP004EV.pdf",
+      "restoreMode": "Created absent file exclusively; no existing file overwritten."
+    },
+    {
+      "at": "2026-11-30T13:15:02.464458+00:00",
+      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2021%2Fpaper%2FLC008ALP004EV.pdf?alt=media",
+      "storageObject": "papers/lc/classical-studies/2021/paper/LC008ALP004EV.pdf",
+      "secFileid": "LC008ALP004EV.pdf",
+      "year": 2021,
+      "level": "hl",
+      "role": "illustrations",
+      "expectedBytesFromAppIndex": 11219615,
+      "bytes": 11219615,
+      "sha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+      "httpStatus": 200,
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Last-Modified": "Thu, 11 Jun 2026 19:40:32 GMT",
+        "ETag": "\"e620e003802ad3646247a086168c77f4\"",
+        "x-goog-hash": "md5=5iDgA4Aq02RiR6CGFox39A==",
+        "Content-Length": "11219615"
+      },
+      "downloadPath": "tmp/pdfs/recovered-classical/2021-hl-Paper-X.pdf",
+      "sourceIdentityEvidence": [
+        "paperTrailData.ts Classical Studies English index",
+        "components/PaperTrail/storage.ts",
+        "saved-classical-archive-records.json"
+      ],
+      "secRequestsMade": 0,
+      "identityVisuallyVerified": true,
+      "pdfPages": 8,
+      "coverText": "Leaving Certificate Examination, 2021 \n1 \nClassical Studies – Higher level \n \n2021.  M.87 \n \n \n \n \n \n \n \n \n \n     2021L008AXEL \n \n \n \n \n \nPAPER X \nA.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nLEAVING CERTIFICATE EXAMINATIONS, 2021 \nCLASSICAL STUDIES – HIGHER LEVEL \n \n",
+      "metadataMd5Verified": true,
+      "coverRender": "scripts/markbank/authoring/reviews/classical-studies-20261130/recovered-source-covers/2021-hl-paper-x-cover.png",
+      "identityVerifiedAt": "2026-11-30T13:16:26.016482+00:00",
+      "restoredCorpusPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+      "restoreMode": "Created absent file exclusively; no existing file overwritten."
+    }
+  ],
+  "priorInventoryCommit": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
+  "priorMissingLocalFiles": 5,
+  "scope": "Restored already-hosted source PDFs; cover identity and byte integrity checked. This does not constitute full paper reading or current SEC archive verification.",
+  "secRequestsMade": 0
+}

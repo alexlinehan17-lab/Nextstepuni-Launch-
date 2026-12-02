@@ -1,0 +1,2633 @@
+{
+  "sitting": "2011-hl",
+  "readAt": "2026-11-30T19:50:36.172714+00:00",
+  "method": "Independent visual paper reading and full scheme-text cross-check, saved before existing-reader output",
+  "paperStructure": "Ten topics, four fifty-mark questions each; six questions from four topics across three groups for 300 candidate marks, 2000 offered marks.",
+  "printedPartsCount": 84,
+  "asksCounted": 92,
+  "newCardsAuthored": 0,
+  "questionPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "paperXPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "individualQuestionRendersInspected": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "individualWrittenSchemeRendersInspected": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+  ],
+  "inspectionNote": "Complete source texts and all overviews read; all question and illustrated pages individually inspected. Paper 7–8 and X6–8 blank notices; scheme2 blank, scheme20 pink back cover. No appendix. First reading only.",
+  "sharedMarkingGroups": [],
+  "responseBoundaries": [
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 5,
+      "schemePage": 14,
+      "reason": "Vase type and function are independently requested and separately priced, five each."
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "delta": 3,
+      "paperPage": 5,
+      "schemePage": 14,
+      "reason": "Four fixed terms, five each. Preserve paper Parados and scheme parodos literally, without silent standardisation."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 6,
+      "schemePage": 17,
+      "reason": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt."
+    }
+  ],
+  "printedMarkConflicts": [],
+  "sourceConflicts": [
+    {
+      "address": "T1 Q(iii)",
+      "schemePage": 4,
+      "note": "Nicias sea/land escape and eclipse chronology requires primary-text verification."
+    },
+    {
+      "address": "T1 Q(iv)",
+      "schemePage": 4,
+      "note": "Persian navy assertion and Persian fleet destroyed at Aegospotami require primary-text verification."
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "schemePage": 5,
+      "note": "Possible Alexander/Darius encounter before death attributed to Plutarch requires primary-text verification."
+    },
+    {
+      "address": "T2 Q(iii)(b)",
+      "schemePage": 6,
+      "note": "Aornos earthwork described as 600 feet high in one day requires source verification."
+    },
+    {
+      "address": "T3 Q(iv)",
+      "schemePage": 8,
+      "note": "Paper asks for Plutarch; scheme additionally cites Sallust. Preserve both source scopes without rewriting prompt."
+    },
+    {
+      "address": "T5 Q(iv)",
+      "schemePage": 10,
+      "note": "Scheme repeats iii for Prometheus question; paper is iv. Creator-of-humans assertion needs textual verification."
+    },
+    {
+      "address": "T6 Q(iii)",
+      "schemePage": 12,
+      "note": "No disharmony on Trojan voyages assertion requires verification; preserve unusual source grid notation."
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "schemePage": 13,
+      "note": "Journey itinerary, companions, food and illness details require primary-text verification."
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "schemePage": 14,
+      "note": "Amasis versus Amasis Painter attribution requires authoritative object-source review."
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "schemePage": 14,
+      "note": "Paper Parados and scheme parodos spellings differ; preserve each literally."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "schemePage": 15,
+      "note": "Stele date/period range needs authoritative object-source comparison."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "schemePage": 15,
+      "note": "Partial-credit punctuation and complete Delphi identity need review; do not infer additive location allocation."
+    },
+    {
+      "address": "T10 Q(ii)(b)/(c)",
+      "schemePage": 18,
+      "note": "Roman orchestra described as horseshoe shaped requires architectural source review."
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "schemePage": 18,
+      "note": "Highly evaluative physiognomic/character reading; distinguish scheme author judgments from facts established by image."
+    }
+  ],
+  "sourceCaps": [],
+  "sourcePartialCredits": [
+    {
+      "address": "T8 Q(ii)(b)",
+      "schemePage": 14,
+      "marks": 3,
+      "condition": "Polykleitos alone instead of Polykleitos the Younger for five"
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "schemePage": 15,
+      "marks": 2,
+      "condition": "Archaic alone instead of Middle Archaic for five"
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "schemePage": 15,
+      "marks": 3,
+      "condition": "Source notation bronze charioteer (3); retain exact wording alongside full Delphi identity for five"
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "schemePage": 15,
+      "marks": 2,
+      "condition": "Charioteer alone; not additive with the three-mark partial answer"
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "schemePage": 15,
+      "marks": 2,
+      "condition": "Classical alone instead of Early Classical for five"
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "schemePage": 18,
+      "marks": 2,
+      "condition": "Any reference to stage/auditorium instead of scaenae frons for five"
+    }
+  ],
+  "selectionPools": [],
+  "globalRubric": "Candidates may make other valid points beyond those listed. T6(iii) additionally permits accumulation of minor points.",
+  "independentReviewRequired": [
+    "All three response boundaries and five plan-label mappings",
+    "Whole Mantinea account with 10/20/10 named stages, vase description/comment and awning-evidence boundary",
+    "Better-ruler judgment, Catullus themes, Livia two emperors, characters/chorus and poem/example minimums",
+    "Unusual voyage grid, six partial-credit routes including charioteer identity notation",
+    "Source flags, Prometheus heading correction, literal spellings and cross-part/image context"
+  ],
+  "markTotalChecks": [
+    {
+      "topic": 1,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 3,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 5,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 7,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 9,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 9,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 9,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 9,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 10,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 10,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 10,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 10,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 6
+    }
+  ],
+  "printedParts": [
+    {
+      "address": "T1 Q(i)(a)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 35
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 15
+    },
+    {
+      "address": "T1 Q(ii)(a)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 40
+    },
+    {
+      "address": "T1 Q(ii)(b)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 10
+    },
+    {
+      "address": "T1 Q(iii)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50
+    },
+    {
+      "address": "T1 Q(iv)",
+      "topic": 1,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50
+    },
+    {
+      "address": "T2 Q(i)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 50
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 30
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 20
+    },
+    {
+      "address": "T2 Q(iii)(a)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 10
+    },
+    {
+      "address": "T2 Q(iii)(b)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 40
+    },
+    {
+      "address": "T2 Q(iv)(a)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 20
+    },
+    {
+      "address": "T2 Q(iv)(b)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 30
+    },
+    {
+      "address": "T3 Q(i)(a)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 30
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 20
+    },
+    {
+      "address": "T3 Q(ii)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 50
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 15
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 25
+    },
+    {
+      "address": "T3 Q(iii)(c)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 10
+    },
+    {
+      "address": "T3 Q(iv)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 50
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 35
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(ii)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 50
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 40
+    },
+    {
+      "address": "T4 Q(iii)(b)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 10
+    },
+    {
+      "address": "T4 Q(iv)",
+      "topic": 4,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 50
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 9,
+      "marks": 20
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 30
+    },
+    {
+      "address": "T5 Q(ii)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50
+    },
+    {
+      "address": "T5 Q(iii)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50
+    },
+    {
+      "address": "T5 Q(iv)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 30
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 20
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 25
+    },
+    {
+      "address": "T6 Q(ii)(b)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 25
+    },
+    {
+      "address": "T6 Q(iii)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 50
+    },
+    {
+      "address": "T6 Q(iv)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 50
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 12,
+      "marks": 35
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 12,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(ii)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 50
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 35
+    },
+    {
+      "address": "T7 Q(iii)(b)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 15
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 25
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 25
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 15
+    },
+    {
+      "address": "T8 Q(i)(d)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 25
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 15
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iv)(d)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(iv)(e)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "e",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 25
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 10
+    },
+    {
+      "address": "T9 Q(i)(c)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(ii)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 50
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 20
+    },
+    {
+      "address": "T9 Q(iii)(c)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 35
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(ii)(d)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(iii)(d)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20
+    }
+  ],
+  "asks": [
+    {
+      "address": "T1 Q(i)(a)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T1 Q(ii)(a)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 3,
+      "marks": 40,
+      "part": "a",
+      "schemeContinuationPages": [
+        4
+      ],
+      "boundaryNote": "Single battle account with named stage criteria 10/20/10. Stages are not separately requested tasks; retain whole forty and independently review boundary.",
+      "criterionAllocations": {
+        "line-up": 10,
+        "progress": 20,
+        "conclusion": 10
+      }
+    },
+    {
+      "address": "T1 Q(ii)(b)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T1 Q(iii)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "One discussion of Nicias responsibility and quotation claim about the enterprise itself, generic 13/13/12/12."
+    },
+    {
+      "address": "T1 Q(iv)",
+      "topic": 1,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 50,
+      "part": "whole"
+    },
+    {
+      "address": "T2 Q(i)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "whole",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "One assessment requiring Olympias and suggesting two/three other women. No printed finite pool; keep whole fifty."
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 30,
+      "part": "a"
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 20,
+      "part": "b",
+      "boundaryNote": "One death account under generic 10/10; both or either source account accepted. No compulsory two-route split."
+    },
+    {
+      "address": "T2 Q(iii)(a)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 10,
+      "part": "a"
+    },
+    {
+      "address": "T2 Q(iii)(b)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 40,
+      "part": "b",
+      "boundaryNote": "One explanation of genius, not merely narrative, under 14/13/13."
+    },
+    {
+      "address": "T2 Q(iv)(a)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 20,
+      "part": "a"
+    },
+    {
+      "address": "T2 Q(iv)(b)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 30,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(i)(a)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 30,
+      "part": "a",
+      "schemeContinuationPages": [
+        7
+      ]
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(ii)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "One discussion of love and loss under 15/15/10/10; scheme expressly permits unequal theme coverage. No per-theme allocations."
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 15,
+      "part": "a"
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 25,
+      "part": "b"
+    },
+    {
+      "address": "T3 Q(iii)(c)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 10,
+      "part": "c",
+      "boundaryNote": "Two open qualities under generic fives; not separately fixed targets."
+    },
+    {
+      "address": "T3 Q(iv)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 7,
+      "marks": 50,
+      "part": "whole",
+      "schemeContinuationPages": [
+        8
+      ],
+      "boundaryNote": "One discussion of factors under generic points; paper Plutarch scope preserved despite additional Sallust guidance in scheme."
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T4 Q(ii)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "One better-ruler judgment under one fifty-mark grid/topic; both emperors required. At least three reasons for preferred ruler and one point on other, no per-ruler tariff."
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 8,
+      "marks": 40,
+      "part": "a",
+      "schemeContinuationPages": [
+        9
+      ],
+      "boundaryNote": "At least one point on each emperor within four generic tens; no twenty/twenty split."
+    },
+    {
+      "address": "T4 Q(iii)(b)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T4 Q(iv)",
+      "topic": 4,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 50,
+      "part": "whole"
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 9,
+      "marks": 20,
+      "part": "a"
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 30,
+      "part": "b"
+    },
+    {
+      "address": "T5 Q(ii)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "Characters and chorus both required under 18/17/15; no separate allocation to each."
+    },
+    {
+      "address": "T5 Q(iii)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "One character analysis with at least four open qualities, generic 13/13/12/12."
+    },
+    {
+      "address": "T5 Q(iv)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 10,
+      "marks": 50,
+      "part": "whole",
+      "schemeContinuationPages": [
+        11
+      ],
+      "boundaryNote": "One discussion of characters views, generic 17/17/16; scheme mistakenly labels this iii."
+    },
+    {
+      "address": "T6 Q(i)(a)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 30,
+      "part": "a",
+      "boundaryNote": "One thirty-mark account with three suggested episodes; no printed finite choice."
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T6 Q(ii)(a)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T6 Q(ii)(b)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 11,
+      "marks": 25,
+      "part": "b",
+      "boundaryNote": "Whole fathers discussion, generic 9/8/8. Do not import preceding part Books 2–6 limitation."
+    },
+    {
+      "address": "T6 Q(iii)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "Whole comparison/difference under 12/12/12/14 with parenthetical 4+3/4+3 and cumulative minor-point credit; no per-hero or per-operation allocation.",
+      "sourceGridNotation": "12,12,12,14 (4+3/4+3); accumulation of minor points also merits marks"
+    },
+    {
+      "address": "T6 Q(iv)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "whole",
+      "paperPage": 4,
+      "schemePage": 12,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "Whole primary-epic comparison, four open features, both epics required."
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 12,
+      "marks": 35,
+      "part": "a",
+      "boundaryNote": "Three poems chosen as evidence for one attitude discussion, not three fixed poem cards."
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 12,
+      "marks": 15,
+      "part": "b",
+      "boundaryNote": "At least two poems for one humour discussion, generic 8/7."
+    },
+    {
+      "address": "T7 Q(ii)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "At least three extracts for one qualities discussion, generic 13/13/12/12."
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 35,
+      "part": "a",
+      "boundaryNote": "One journey narrative under 9/9/9/8; no fixed individually requested episodes."
+    },
+    {
+      "address": "T7 Q(iii)(b)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 13,
+      "marks": 25,
+      "part": "b",
+      "schemeContinuationPages": [
+        14
+      ],
+      "boundaryNote": "One mood comparison with at least three other poems chosen as evidence, generic 9/8/8."
+    },
+    {
+      "address": "T8 Q(i)(a-type)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "a-type",
+      "allocationInterpretation": "Vase type and function are independently requested and separately priced, five each.",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(a-function)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "a-function",
+      "allocationInterpretation": "Vase type and function are independently requested and separately priced, five each.",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "b",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ]
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 15,
+      "part": "c",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ],
+      "boundaryNote": "Description and artistic comment under three generic fives, at least one artistic comment. No fixed 10/5 or 5/10 assignment; independently review whole fifteen boundary."
+    },
+    {
+      "address": "T8 Q(i)(d)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 20,
+      "part": "d",
+      "paperXPages": [
+        1
+      ],
+      "paperXFigures": [
+        "A"
+      ],
+      "boundaryNote": "Whole black-figure process, generic 7/7/6."
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "b",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(c-Skene)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "c-Skene",
+      "allocationInterpretation": "Four fixed terms, five each. Preserve paper Parados and scheme parodos literally, without silent standardisation.",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(c-Orchestra)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "c-Orchestra",
+      "allocationInterpretation": "Four fixed terms, five each. Preserve paper Parados and scheme parodos literally, without silent standardisation.",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(c-Parados)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "c-Parados",
+      "allocationInterpretation": "Four fixed terms, five each. Preserve paper Parados and scheme parodos literally, without silent standardisation.",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(c-Theatron)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 5,
+      "part": "c-Theatron",
+      "allocationInterpretation": "Four fixed terms, five each. Preserve paper Parados and scheme parodos literally, without silent standardisation.",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ]
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 14,
+      "marks": 20,
+      "part": "d",
+      "paperXPages": [
+        2
+      ],
+      "paperXFigures": [
+        "B"
+      ],
+      "boundaryNote": "Whole suitability explanation, generic 7/7/6."
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 25,
+      "part": "b",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "C"
+      ],
+      "boundaryNote": "Whole stele description, generic 9/8/8."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5,
+      "part": "c",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "C"
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 15,
+      "part": "d",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "C"
+      ],
+      "boundaryNote": "Three open typical features under generic fives; no fixed list of targets."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ],
+      "boundaryNote": "Whole five-mark statue identity. Preserve bronze charioteer (3), Charioteer = 2 and complete Delphi answer; partial routes not additive, no separate location question."
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5,
+      "part": "b",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 5,
+      "part": "c",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(d)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "d",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 20,
+      "part": "d",
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ]
+    },
+    {
+      "address": "T8 Q(iv)(e)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "e",
+      "paperPage": 5,
+      "schemePage": 15,
+      "marks": 15,
+      "part": "e",
+      "schemeContinuationPages": [
+        16
+      ],
+      "paperXPages": [
+        3
+      ],
+      "paperXFigures": [
+        "D"
+      ],
+      "boundaryNote": "Whole hollow-casting process, generic fives."
+    },
+    {
+      "address": "T9 Q(i)(a)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 25,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(i)(b)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 10,
+      "part": "b"
+    },
+    {
+      "address": "T9 Q(i)(c)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 15,
+      "part": "c"
+    },
+    {
+      "address": "T9 Q(ii)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "whole",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 50,
+      "part": "whole",
+      "boundaryNote": "Open supported character opinion with assessment criteria, not automatically a missing model answer under R4."
+    },
+    {
+      "address": "T9 Q(iii)(a)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 16,
+      "marks": 15,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 20,
+      "part": "b"
+    },
+    {
+      "address": "T9 Q(iii)(c)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15,
+      "part": "c"
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 35,
+      "part": "a"
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15,
+      "part": "b"
+    },
+    {
+      "address": "T10 Q(i)(a-a)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 3,
+      "part": "a-a",
+      "allocationInterpretation": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt.",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(a-b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 3,
+      "part": "a-b",
+      "allocationInterpretation": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt.",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(a-c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 3,
+      "part": "a-c",
+      "allocationInterpretation": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt.",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(a-d)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 3,
+      "part": "a-d",
+      "allocationInterpretation": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt.",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(a-e)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 3,
+      "part": "a-e",
+      "allocationInterpretation": "Five fixed plan targets, three each. Retain complete shaded plan and pointers; independently review scheme mapping without answer labels in the prompt.",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ]
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 15,
+      "part": "b",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ],
+      "boundaryNote": "One earlier-to-later development explanation under generic 8/7; no individually requested stages."
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 17,
+      "marks": 20,
+      "part": "c",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "E"
+      ],
+      "boundaryNote": "One activities account, open examples under 7/7/6."
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "F"
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20,
+      "part": "b",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "F"
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15,
+      "part": "c",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "F"
+      ],
+      "boundaryNote": "One Greek/Roman theatre comparison under generic 8/7."
+    },
+    {
+      "address": "T10 Q(ii)(d)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "d",
+      "paperXPages": [
+        4
+      ],
+      "paperXFigures": [
+        "F"
+      ],
+      "boundaryNote": "One awning-evidence account under 7/3, not explicitly assigned to holes/corbels; independently review whole ten boundary."
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 5,
+      "part": "a",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "G"
+      ]
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 10,
+      "part": "b",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "G"
+      ],
+      "boundaryNote": "Lion skin and club support one Hercules-association explanation under one developed ten."
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 20,
+      "part": "c",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "G"
+      ],
+      "boundaryNote": "Whole character interpretation under generic 7/7/6; distinguish scheme judgments from observable facts."
+    },
+    {
+      "address": "T10 Q(iii)(d)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 18,
+      "marks": 15,
+      "part": "d",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "G"
+      ],
+      "boundaryNote": "One paired-portrait comparison under 8/7."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 15,
+      "part": "a",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "H"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 15,
+      "part": "b",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "H"
+      ]
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 19,
+      "marks": 20,
+      "part": "c",
+      "paperXPages": [
+        5
+      ],
+      "paperXFigures": [
+        "H"
+      ],
+      "boundaryNote": "One judgment requiring three paintings chosen as evidence, not three fixed painting cards."
+    }
+  ]
+}

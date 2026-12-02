@@ -1,0 +1,392 @@
+[
+  {
+    "sitting": "2021-hl",
+    "role": "paper",
+    "pdfPage": 4,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "175c2fd9572cc875466e4e5ef1ac62423044a82abdc908c98fc975443b1f7e33",
+    "image": "pages/2021-hl-paper-04.png",
+    "imageSha256": "189c6e5dc4f09180c6947bd1d70b8b733f6a7488fa3d48757a69c01bd14600e7",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/paper-04.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "paper",
+    "pdfPage": 6,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "175c2fd9572cc875466e4e5ef1ac62423044a82abdc908c98fc975443b1f7e33",
+    "image": "pages/2021-hl-paper-06.png",
+    "imageSha256": "5dedc2fd87d5167e03c2062ce02a7cebb0eee42dd47daea8fbd4c85785440c97",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/paper-06.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "paper",
+    "pdfPage": 8,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "175c2fd9572cc875466e4e5ef1ac62423044a82abdc908c98fc975443b1f7e33",
+    "image": "pages/2021-hl-paper-08.png",
+    "imageSha256": "047fef521fe1902a976ae929f0387848f67a59c5d5fa45e575bdce9b873530a9",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/paper-08.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 19,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-19.png",
+    "imageSha256": "091eb625943c63bf9b3ae4569589e1d51933819d92322044c2182fba71c40c4f",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-19.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 27,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-27.png",
+    "imageSha256": "2f9af5ba0e85647b15b7e5575b4d7c0aeffe0adbac6f2bc2d6c295987823510b",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-27.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 28,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-28.png",
+    "imageSha256": "235d7b6041857abca771d201a69d6823ae4aa187836ea66881771fc4b97e1aac",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-28.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 32,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-32.png",
+    "imageSha256": "34174d68033d8d7e87d47aa46ff7d1db26a21c974c9944b29947140e8c3ab16e",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-32.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 33,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-33.png",
+    "imageSha256": "e4648da0b12e69aeeead9230e0d19dfc3d9b437a0b089f98e9b1ed12f55aff15",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-33.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 34,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-34.png",
+    "imageSha256": "c4296a03f4ba77351a2df7cca3e6cec6a8713fef8bdfc7121d750342d0c65034",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-34.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "scheme",
+    "pdfPage": 35,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008ALP000EV.pdf",
+    "pdfSha256": "5132dae1c50f375b30bb672cc5a7bbd1305996c93947fcfdeaaa3a0f1df06f6e",
+    "image": "pages/2021-hl-scheme-35.png",
+    "imageSha256": "7dd7a29982b0bbf2f12eeca8d75df2ddebaa75b0082a6d7514c211e2f26893db",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/scheme-35.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 2,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-02.png",
+    "imageSha256": "596d734048f84b3e909450877114b52bc3b65d0b86a25808142ea1d5ebe59778",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/illustrations-02.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 3,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-03.png",
+    "imageSha256": "ed0c0e632faa8cb609a81c8fb95d4bdf39e60a89677cd10eafef0297184ccd1b",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 5,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-05.png",
+    "imageSha256": "12ffe095c7eb1274ba346328a0c52be0fad4b551416c931b8fbdf509550ac491",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/illustrations-05.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 6,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-06.png",
+    "imageSha256": "c49e2c3229aa99c81f0849f958c27e934a075c69052c531fef3076800d1f7dc4",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 7,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-07.png",
+    "imageSha256": "a90084461a7024430a6ccd5bc1d1441fe35d7880f876c02345e8ee192e46db86",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/illustrations-07.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-hl",
+    "role": "illustrations",
+    "pdfPage": 8,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008ALP004EV.pdf",
+    "pdfSha256": "adddce580a3c9e1b2c80ded17856bcaf3b6b956eb181c6c307754e363fafb3ad",
+    "image": "pages/2021-hl-illustrations-08.png",
+    "imageSha256": "5beae1520850e9f3d4293377c424b0cef6cacbce487110dc0ba331ba6a46ddc2",
+    "renderOrigin": {
+      "kind": "retained-source-review-image",
+      "path": "scripts/markbank/authoring/reviews/classical-studies-20261130/2021-hl/boundary-pages/illustrations-08.png",
+      "commit": "f763c7dc5282d400086516ef0827f991c1e171c8"
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "paper",
+    "pdfPage": 3,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b",
+    "image": "pages/2021-ol-paper-03.png",
+    "imageSha256": "27c7def55807f251bfb0e04228a8632cc8f85138292a8a5c51f1bebc1f0f1fb8",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "paper",
+    "pdfPage": 4,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b",
+    "image": "pages/2021-ol-paper-04.png",
+    "imageSha256": "03cff436de9636044c8c26ef4c9232a462dca0ed8aae5882b10714b827e354b1",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "paper",
+    "pdfPage": 7,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b",
+    "image": "pages/2021-ol-paper-07.png",
+    "imageSha256": "ffb1687e9b05d854cd1174d6127d610c396d12ae0872162a48fd70f7cf0dbff8",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "paper",
+    "pdfPage": 8,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b",
+    "image": "pages/2021-ol-paper-08.png",
+    "imageSha256": "bea2092c73ca846a5dc4a01c89079bfb0d2793a0945a9b455d19f78d3342f8f2",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "scheme",
+    "pdfPage": 14,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "image": "pages/2021-ol-scheme-14.png",
+    "imageSha256": "54502433c3376004256b0b7b64060cf7bd2f890a96031de960ed90ef0dd3308d",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "scheme",
+    "pdfPage": 16,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "image": "pages/2021-ol-scheme-16.png",
+    "imageSha256": "2c0cd441fe6425140413b348e99f19cabe74dbce1609cd9f00421ece3fa729ee",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "scheme",
+    "pdfPage": 25,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "image": "pages/2021-ol-scheme-25.png",
+    "imageSha256": "1a9ea67ceecc322655080ea3c2621578b8ea7895040474c99c6be6c18a205358",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "scheme",
+    "pdfPage": 26,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "image": "pages/2021-ol-scheme-26.png",
+    "imageSha256": "025cc73824989196d57d460c7d73eb8a2bb1d0acca6bead32ad91162a208196b",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "scheme",
+    "pdfPage": 27,
+    "pdfPath": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+    "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "image": "pages/2021-ol-scheme-27.png",
+    "imageSha256": "1baf20cd55a6406752a1bb79de052f45b5f8b8b8408fc155afaea8940b545c46",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  },
+  {
+    "sitting": "2021-ol",
+    "role": "illustrations",
+    "pdfPage": 4,
+    "pdfPath": "paper-trail-corpus/exampapers/2021/LC008GLP004EV.pdf",
+    "pdfSha256": "cd6fedcce84bd3518d3d7df82ab58b0788caaec707234d017be87678dcb53eb7",
+    "image": "pages/2021-ol-illustrations-04.png",
+    "imageSha256": "20015ef165d6c216033b6a1d013a8e8be3dcc0fe1970f73b99cd4f26ecb98a08",
+    "renderOrigin": {
+      "kind": "new-selected-page-render",
+      "renderer": "PyMuPDF",
+      "dpi": 108
+    },
+    "visuallyReviewed": true
+  }
+]

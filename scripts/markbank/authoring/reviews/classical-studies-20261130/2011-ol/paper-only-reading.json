@@ -1,0 +1,335 @@
+{
+  "sitting": "2011-ol",
+  "checkedAt": "2026-11-30T20:27:04.617465+00:00",
+  "status": "Paper and illustrations read; actual scheme unavailable, reading incomplete.",
+  "countIncludedInMeasurement": false,
+  "readerRun": false,
+  "printedPartsOnly": 91,
+  "asksCounted": null,
+  "candidateMarks": 300,
+  "offeredMarks": 2000,
+  "paperAllocationsByTopic": {
+    "1": [
+      [
+        15,
+        20,
+        15
+      ],
+      [
+        50
+      ],
+      [
+        50
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "2": [
+      [
+        40,
+        10
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        50
+      ],
+      [
+        50
+      ]
+    ],
+    "3": [
+      [
+        35,
+        15
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        35,
+        15
+      ]
+    ],
+    "4": [
+      [
+        50
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        50
+      ]
+    ],
+    "5": [
+      [
+        20,
+        30
+      ],
+      [
+        50
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        15,
+        20,
+        15
+      ]
+    ],
+    "6": [
+      [
+        15,
+        15,
+        20
+      ],
+      [
+        20,
+        15,
+        15
+      ],
+      [
+        10,
+        20,
+        20
+      ],
+      [
+        15,
+        20,
+        15
+      ]
+    ],
+    "7": [
+      [
+        25,
+        25
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        40,
+        10
+      ]
+    ],
+    "8": [
+      [
+        5,
+        5,
+        10,
+        30
+      ],
+      [
+        10,
+        10,
+        30
+      ],
+      [
+        5,
+        5,
+        10,
+        10,
+        20
+      ],
+      [
+        5,
+        5,
+        20,
+        20
+      ]
+    ],
+    "9": [
+      [
+        25,
+        10,
+        15
+      ],
+      [
+        35,
+        15
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        50
+      ]
+    ],
+    "10": [
+      [
+        15,
+        30,
+        5
+      ],
+      [
+        10,
+        15,
+        25
+      ],
+      [
+        10,
+        20,
+        20
+      ],
+      [
+        20,
+        20,
+        10
+      ]
+    ]
+  },
+  "paperPageByTopic": {
+    "1": 2,
+    "2": 2,
+    "3": 3,
+    "4": 3,
+    "5": 4,
+    "6": 4,
+    "7": 5,
+    "8": 5,
+    "9": 6,
+    "10": 6
+  },
+  "paperPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "individualPaperRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "illustrationPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "paperBlankPages": [
+    7,
+    8
+  ],
+  "illustrationBlankPages": [
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2011/LC008GLP000EV.pdf",
+      "sha256": "21b4253741ef812cc20bffd445e5bf224047dd377d293e932b163f9bc6c206b3",
+      "pdfPages": 8,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2011-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2011/LC008GLP004EV.pdf",
+      "sha256": "c88f64f6f56d2e3f620895e1f01f738abbaf4487aa500554a8f3dd941c9716fd",
+      "pdfPages": 8,
+      "officialFileid": "LC008GLP004EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2011-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC008GLP000EV.pdf",
+      "sha256": "c869f3ab988ae0c4818d262a3d881d5ff6606465304ba5586c087b9075a8054b",
+      "pdfPages": 8,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2011-ol"
+    }
+  ],
+  "selectionPools": [
+    {
+      "topic": 1,
+      "question": "ii",
+      "choose": 2,
+      "options": [
+        "Cleon (Athenian general and politician)",
+        "Pericles (Athenian general and politician)",
+        "Gylippus (Spartan general)"
+      ],
+      "paperMarksPerChoice": 25
+    },
+    {
+      "topic": 2,
+      "question": "iii",
+      "choose": 2,
+      "options": [
+        "Philotas (Alexander’s cavalry commander)",
+        "Porus (Indian king)",
+        "Darius (Persian king)"
+      ],
+      "paperMarksPerChoice": 25
+    },
+    {
+      "topic": 4,
+      "question": "i",
+      "choose": 2,
+      "options": [
+        "Mark Antony",
+        "Agrippa (Augustus’ right hand man)",
+        "Sejanus"
+      ],
+      "paperMarksPerChoice": 25
+    }
+  ],
+  "figurePages": {
+    "A": 1,
+    "B": 2,
+    "C": 2,
+    "D": 3,
+    "E": 3,
+    "F": 4,
+    "G": 4,
+    "H": 5
+  },
+  "sourceIssue": "Nominal scheme is an alternate question paper; retain SOURCE-ISSUE.md and actual exterior/interior wording in paper T10(i). No scheme-derived task boundaries or scoring assumptions yet."
+}

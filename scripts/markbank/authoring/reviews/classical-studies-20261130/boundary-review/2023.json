@@ -1,0 +1,2192 @@
+{
+  "sourceReviewBase": "ab042fe25e5899d314b31c15b84eed8487697767",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "reviewedAt": "2026-11-30T22:51:45.806159+00:00",
+  "method": "Same-reader recheck of all 22 full paper, scheme and relevant illustration pages. No independent second review claimed. Frozen first-reading ledgers and application inputs remain unchanged.",
+  "scope": "All eleven multi-task references in 2023; all remaining 28 references are from 2021–2022.",
+  "policyBasis": [
+    "PLAN R7/R12",
+    "CARD-STANDARD sections 2,5,7,10a,10f and 10c matching clarification",
+    "AGENTS.md required headings and open choices rule"
+  ],
+  "records": [
+    {
+      "id": "clas-2023-hl-q1a",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q1a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "temple-image-its-location-ancient-athens",
+        "questionRef": "2023 HL Q1(a)",
+        "questionText": "State the name of the temple in Image A and its location in ancient Athens. Temple: Location:",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Name of Temple: Parthenon",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Location: Acropolis",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Name of Temple: Parthenon, 2 marks. Location: Acropolis, 2 marks.' for this ask.",
+        "stem": "Image A is a photograph of an ancient Greek temple.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 1",
+          "title": "Paper X — the printed images",
+          "pages": [
+            1
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q1(a-location)",
+          "sitting": "2023-hl",
+          "address": "Q1(a-location)",
+          "key": [
+            "2023-hl",
+            "Q1",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q1a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q1(a-temple)",
+          "sitting": "2023-hl",
+          "address": "Q1(a-temple)",
+          "key": [
+            "2023-hl",
+            "Q1",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 3,
+          "schemePage": 6,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q1a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 2,
+        "reason": "The temple name and its location have separate blank fields and two marks each. Neither is a heading for a developed open response or a supplied matching option.",
+        "parts": [
+          {
+            "focus": "Temple:",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Parthenon",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Location:",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Acropolis",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Temple:",
+        "preserveConceptId": "temple-image-its-location-ancient-athens",
+        "notes": [
+          "Keep the original Image A with both tasks. Preserve the old ID and concept on the temple-name task."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        3
+      ],
+      "paperText": [
+        {
+          "pdfPage": 3,
+          "text": "Section A                 Stimulus Questions             200 marks\n\nAnswer all ten of the following questions. Each question carries twenty marks.\nRefer to the images on Paper X as indicated for Questions 1-6.\n\nQuestion 1                                                                       (20 marks)\n\nImage A is a photograph of an ancient Greek temple.\n\n(a)   State the name of the temple in Image A and its location in ancient Athens.\n\n Temple:                                           Location:\n\n(b)   Give an account of any two myths included in the sculptures on this temple.\n\n Name of Myth 1:\n\n Location on temple:\n\n Account:\n\n\n\n\n\n Name of Myth 2:\n\n Location on temple:\n\n Account:\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                   3"
+        }
+      ],
+      "schemePages": [
+        6
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                             Written Examination 2023\n\n\n\n\nSECTION A:                       STIMULUS QUESTIONS                      200 MARKS\n     •  Each question is worth 20 marks.\n\nQ                                                                            Marks\n1.      (a)  Name of Temple: Parthenon, 2 marks. Location: Acropolis, 2 marks.               4\n\n        (b)  Name of myth1: 2 marks. Location on temple 1 mark.                          9\n           Account of myth1: 6 marks. [Full 6 marks, Partial 2-5 marks]\n\n         Name of myth2: 2 marks. Location on temple 1 mark.                          7\n           Account of myth2: 4 marks. [Full 4 marks, Partial 1-3 marks]\n\n           NB: Repetition of name without elaboration not awarded any marks in the account.\n\n               List of correct myths\n                 - Birth of Athena\n                 - Contest of Poseidon and Athena\n                 - Battle of Lapiths and Centaurs\n                 - Amazonomachy\n                 - Gigantomachy\n                 - Trojan War\n\n2.      (a)   Greek and Roman Names of each god: 6 x 1 mark.\n                 1: Hermes, Mercury                                                  6\n                 2: Zeus, Jupiter\n                 3: Poseidon, Neptune\n\n        (b)   Correct relationship stated clearly. 2 marks.\n          Award 1 mark if relationship is correct, even if incorrect god(s) identified           2\n                   e.g. Zeus is the father of Apollo.\n\n\n\n         (c)   3 sets of symbols and 3 domains: 6 x 1 mark.\n                 1: Caduceus, winged sandals; travellers, merchants, psychopomp, etc.          6\n                 2: Throne, lightning bolt; sky, weather, king of gods, etc.\n                 3: Trident; sea, horses, earthquakes.\n\n        (d)   Opinion supported by evidence – one strong comment with more than one point to  6\n             explain its significance or two points supported with details or facts.\n             -Use of terms/ amount of specific facts or details/sophistication of comment is\n             difference between full and partial.\n          6 marks – full, 4 marks – partial, 2 marks – basic\n\n             Indicative points\n          communicated respect for the gods/piety; religious use - libations, funerary\n              offerings, etc.; many illiterate people, visuals for oral tradition, storytelling at\n           symposium; art as sign of wealth / status.\n\n\n\n                                             4"
+        }
+      ],
+      "illustrationPages": [
+        1
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 1,
+          "text": "2023.M87/M87T          Coimisiún na Scrúduithe Stáit               2023L008AXBL\n                   State Examinations Commission\n\n\n                 Scrúdú na hArdteistiméireachta\n                  Leaving Certificate Examination\n                         2023\n                Léann Clasaiceach - Ardleibhéal\n                     Classical Studies - Higher Level\n\n\n                       Páipéar X - Paper X\n\n\n\n\n Ceist 1                                                 Question 1\n\n\n  A\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Paper X – Higher Level            1"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-hl-paper-03.png",
+        "pages/2023-hl-scheme-06.png",
+        "pages/2023-hl-illustrations-01.png"
+      ],
+      "sourceAggregateMarks": 4,
+      "proposedAggregateMarks": 4,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-hl-q2a",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q2a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "greek-roman-names-gods-labelled-image",
+        "questionRef": "2023 HL Q2(a)",
+        "questionText": "Give the Greek and Roman names of the three gods labelled in Image B. Greek Name Roman Name God 1 God 2 God 3",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Hermes, Mercury",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Zeus, Jupiter",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Poseidon, Neptune",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Greek and Roman Names of each god: 6 x 1 mark.' for this ask.",
+        "stem": "Image B shows a red-figure calyx krater from ancient Greece.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 2",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q2(a-god-1-greek-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-1-greek-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(a-god-1-roman-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-1-roman-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(a-god-2-greek-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-2-greek-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(a-god-2-roman-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-2-roman-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(a-god-3-greek-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-3-greek-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(a-god-3-roman-name)",
+          "sitting": "2023-hl",
+          "address": "Q2(a-god-3-roman-name)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 6,
+        "reason": "The paper asks for six recalled names in six blank cells and the scheme prices each at one mark. The proposal treats this as a factual identification grid, not a supplied-options matching exercise. Because the stimulus has numbered figures, independent review must explicitly check this treatment against the diagram rule as well as section 10c.",
+        "parts": [
+          {
+            "focus": "God 1 - Greek Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Hermes",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 1 - Roman Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Mercury",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 2 - Greek Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Zeus",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 2 - Roman Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Jupiter",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 3 - Greek Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Poseidon",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 3 - Roman Name",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Neptune",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "retainExistingIdFor": "God 1 - Greek Name",
+        "preserveConceptId": "greek-roman-names-gods-labelled-image",
+        "notes": [
+          "Use the original full Image B and its numbering; never replace the identity being recalled with its answer in the prompt.",
+          "The photographed page labels the figures 1, 2 and 3. Extraction order is 2, 1, 3 and must not determine answer bindings.",
+          "The three old answer rows each bundle two names and carry no individual marks. Proposed splitting is pending independent review, not applied."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        4
+      ],
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "Question 2                                                                       (20 marks)\n\nImage B shows a red-figure calyx krater from ancient Greece.\n\n(a)   Give the Greek and Roman names of the three gods labelled in Image B.\n\n                      Greek Name                     Roman Name\n\n  God 1\n\n  God 2\n\n  God 3\n\n\n(b)  Choose two of the gods in Image B and explain how they are related to each other.\n\n\n\n\n(c)   Give the symbol(s) and domain of the three gods labelled in Image B.\n\n                         Symbol(s)                          Domain\n\n  God 1\n\n  God 2\n\n  God 3\n\n\n\n(d)   In your opinion, why did the ancient Greeks decorate their pottery with images of the gods?\n      Explain your answer.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                   4"
+        }
+      ],
+      "schemePages": [
+        6
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                             Written Examination 2023\n\n\n\n\nSECTION A:                       STIMULUS QUESTIONS                      200 MARKS\n     •  Each question is worth 20 marks.\n\nQ                                                                            Marks\n1.      (a)  Name of Temple: Parthenon, 2 marks. Location: Acropolis, 2 marks.               4\n\n        (b)  Name of myth1: 2 marks. Location on temple 1 mark.                          9\n           Account of myth1: 6 marks. [Full 6 marks, Partial 2-5 marks]\n\n         Name of myth2: 2 marks. Location on temple 1 mark.                          7\n           Account of myth2: 4 marks. [Full 4 marks, Partial 1-3 marks]\n\n           NB: Repetition of name without elaboration not awarded any marks in the account.\n\n               List of correct myths\n                 - Birth of Athena\n                 - Contest of Poseidon and Athena\n                 - Battle of Lapiths and Centaurs\n                 - Amazonomachy\n                 - Gigantomachy\n                 - Trojan War\n\n2.      (a)   Greek and Roman Names of each god: 6 x 1 mark.\n                 1: Hermes, Mercury                                                  6\n                 2: Zeus, Jupiter\n                 3: Poseidon, Neptune\n\n        (b)   Correct relationship stated clearly. 2 marks.\n          Award 1 mark if relationship is correct, even if incorrect god(s) identified           2\n                   e.g. Zeus is the father of Apollo.\n\n\n\n         (c)   3 sets of symbols and 3 domains: 6 x 1 mark.\n                 1: Caduceus, winged sandals; travellers, merchants, psychopomp, etc.          6\n                 2: Throne, lightning bolt; sky, weather, king of gods, etc.\n                 3: Trident; sea, horses, earthquakes.\n\n        (d)   Opinion supported by evidence – one strong comment with more than one point to  6\n             explain its significance or two points supported with details or facts.\n             -Use of terms/ amount of specific facts or details/sophistication of comment is\n             difference between full and partial.\n          6 marks – full, 4 marks – partial, 2 marks – basic\n\n             Indicative points\n          communicated respect for the gods/piety; religious use - libations, funerary\n              offerings, etc.; many illiterate people, visuals for oral tradition, storytelling at\n           symposium; art as sign of wealth / status.\n\n\n\n                                             4"
+        }
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 2,
+          "text": " Ceist 2                                                 Question 2\n\n\n  B\n\n\n\n\n\n                                         2.                           1.                                 3.\n\n\n\n\n\nScrúdú na hArdteistiméireachta 2023\nLéann Clasaiceach – Páipéar X – Ardleibhéal          2"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-hl-paper-04.png",
+        "pages/2023-hl-scheme-06.png",
+        "pages/2023-hl-illustrations-02.png"
+      ],
+      "sourceAggregateMarks": 6,
+      "proposedAggregateMarks": 6,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-hl-q2c",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q2c",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "symbol-domain-gods-labelled-image-symbol",
+        "questionRef": "2023 HL Q2(c)",
+        "questionText": "Give the symbol(s) and domain of the three gods labelled in Image B. Symbol(s) Domain God 1 God 2 God 3",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Caduceus, winged sandals; travellers, merchants, psychopomp, etc",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Throne, lightning bolt; sky, weather, king of gods, etc",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "Trident; sea, horses, earthquakes",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints '3 sets of symbols and 3 domains: 6 x 1 mark.' for this ask.",
+        "stem": "Image B shows a red-figure calyx krater from ancient Greece.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 2",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q2(c-god-1-domain)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-1-domain)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(c-god-1-symbols)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-1-symbols)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(c-god-2-domain)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-2-domain)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(c-god-2-symbols)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-2-symbols)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(c-god-3-domain)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-3-domain)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q2(c-god-3-symbols)",
+          "sitting": "2023-hl",
+          "address": "Q2(c-god-3-symbols)",
+          "key": [
+            "2023-hl",
+            "Q2",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 4,
+          "schemePage": 6,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q2c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 6,
+        "reason": "The six blank cells ask for symbol sets and domains, separately priced at one mark per cell. A symbol set is one answer field; individual symbols and the open domain examples must not be expanded into more cards. The photographed numbered stimulus and the identification-grid/diagram distinction require independent review.",
+        "parts": [
+          {
+            "focus": "God 1 - Symbol(s)",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Caduceus, winged sandals",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 1 - Domain",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "travellers, merchants, psychopomp, etc.",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 2 - Symbol(s)",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Throne, lightning bolt",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 2 - Domain",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "sky, weather, king of gods, etc.",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 3 - Symbol(s)",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Trident",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "God 3 - Domain",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "sea, horses, earthquakes.",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "retainExistingIdFor": "God 1 - Symbol(s)",
+        "preserveConceptId": "symbol-domain-gods-labelled-image-symbol",
+        "notes": [
+          "Preserve the exact symbol-set wording. The scheme does not explicitly say whether one item from a multi-item symbol set is sufficient; do not silently introduce that rule.",
+          "Preserve the full numbered image and the source wording for every reviewed unit."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        4
+      ],
+      "paperText": [
+        {
+          "pdfPage": 4,
+          "text": "Question 2                                                                       (20 marks)\n\nImage B shows a red-figure calyx krater from ancient Greece.\n\n(a)   Give the Greek and Roman names of the three gods labelled in Image B.\n\n                      Greek Name                     Roman Name\n\n  God 1\n\n  God 2\n\n  God 3\n\n\n(b)  Choose two of the gods in Image B and explain how they are related to each other.\n\n\n\n\n(c)   Give the symbol(s) and domain of the three gods labelled in Image B.\n\n                         Symbol(s)                          Domain\n\n  God 1\n\n  God 2\n\n  God 3\n\n\n\n(d)   In your opinion, why did the ancient Greeks decorate their pottery with images of the gods?\n      Explain your answer.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                   4"
+        }
+      ],
+      "schemePages": [
+        6
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 6,
+          "text": "                             Written Examination 2023\n\n\n\n\nSECTION A:                       STIMULUS QUESTIONS                      200 MARKS\n     •  Each question is worth 20 marks.\n\nQ                                                                            Marks\n1.      (a)  Name of Temple: Parthenon, 2 marks. Location: Acropolis, 2 marks.               4\n\n        (b)  Name of myth1: 2 marks. Location on temple 1 mark.                          9\n           Account of myth1: 6 marks. [Full 6 marks, Partial 2-5 marks]\n\n         Name of myth2: 2 marks. Location on temple 1 mark.                          7\n           Account of myth2: 4 marks. [Full 4 marks, Partial 1-3 marks]\n\n           NB: Repetition of name without elaboration not awarded any marks in the account.\n\n               List of correct myths\n                 - Birth of Athena\n                 - Contest of Poseidon and Athena\n                 - Battle of Lapiths and Centaurs\n                 - Amazonomachy\n                 - Gigantomachy\n                 - Trojan War\n\n2.      (a)   Greek and Roman Names of each god: 6 x 1 mark.\n                 1: Hermes, Mercury                                                  6\n                 2: Zeus, Jupiter\n                 3: Poseidon, Neptune\n\n        (b)   Correct relationship stated clearly. 2 marks.\n          Award 1 mark if relationship is correct, even if incorrect god(s) identified           2\n                   e.g. Zeus is the father of Apollo.\n\n\n\n         (c)   3 sets of symbols and 3 domains: 6 x 1 mark.\n                 1: Caduceus, winged sandals; travellers, merchants, psychopomp, etc.          6\n                 2: Throne, lightning bolt; sky, weather, king of gods, etc.\n                 3: Trident; sea, horses, earthquakes.\n\n        (d)   Opinion supported by evidence – one strong comment with more than one point to  6\n             explain its significance or two points supported with details or facts.\n             -Use of terms/ amount of specific facts or details/sophistication of comment is\n             difference between full and partial.\n          6 marks – full, 4 marks – partial, 2 marks – basic\n\n             Indicative points\n          communicated respect for the gods/piety; religious use - libations, funerary\n              offerings, etc.; many illiterate people, visuals for oral tradition, storytelling at\n           symposium; art as sign of wealth / status.\n\n\n\n                                             4"
+        }
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 2,
+          "text": " Ceist 2                                                 Question 2\n\n\n  B\n\n\n\n\n\n                                         2.                           1.                                 3.\n\n\n\n\n\nScrúdú na hArdteistiméireachta 2023\nLéann Clasaiceach – Páipéar X – Ardleibhéal          2"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-hl-paper-04.png",
+        "pages/2023-hl-scheme-06.png",
+        "pages/2023-hl-illustrations-02.png"
+      ],
+      "sourceAggregateMarks": 6,
+      "proposedAggregateMarks": 6,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-hl-q5a",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q5a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-1-3",
+        "conceptId": "list-categories-people-who-sat-five",
+        "questionRef": "2023 HL Q5(a)",
+        "questionText": "List the categories of people who sat in each of the five areas labelled in Image F. 1. 2. 3. 4. 5.",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 1,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "State officials – Emperor, Senators, Magistrates, Priests, Vestal Virgins",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Patricians, Equites (knights), merchants, nobles who weren’t in government",
+            "marks": null
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "(Rich) Plebeians",
+            "marks": null
+          },
+          {
+            "id": "r-4",
+            "kind": "point",
+            "verbatim": "(Poor) Plebeians",
+            "marks": null
+          },
+          {
+            "id": "r-5",
+            "kind": "point",
+            "verbatim": "Slaves, women",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints '1 mark for one correct person from each area : 5 x 1 mark.' for this ask.",
+        "stem": "Image F is a labelled diagram of the seating layout in the Colosseum.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 5",
+          "title": "Paper X — the printed images",
+          "pages": [
+            4
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q5(a-area-1)",
+          "sitting": "2023-hl",
+          "address": "Q5(a-area-1)",
+          "key": [
+            "2023-hl",
+            "Q5",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q5a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q5(a-area-2)",
+          "sitting": "2023-hl",
+          "address": "Q5(a-area-2)",
+          "key": [
+            "2023-hl",
+            "Q5",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q5a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q5(a-area-3)",
+          "sitting": "2023-hl",
+          "address": "Q5(a-area-3)",
+          "key": [
+            "2023-hl",
+            "Q5",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q5a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q5(a-area-4)",
+          "sitting": "2023-hl",
+          "address": "Q5(a-area-4)",
+          "key": [
+            "2023-hl",
+            "Q5",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q5a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q5(a-area-5)",
+          "sitting": "2023-hl",
+          "address": "Q5(a-area-5)",
+          "key": [
+            "2023-hl",
+            "Q5",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 7,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q5a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-diagram",
+        "unitCount": 1,
+        "reason": "The paper explicitly calls Image F a labelled diagram and asks for the categories attached to its five numbered areas. Apply the diagram rule: one card with the original figure and all five labelKey entries, rather than five isolated cards.",
+        "parts": [
+          {
+            "focus": "1.",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "State officials – Emperor, Senators, Magistrates, Priests, Vestal Virgins",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "2.",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Patricians, Equites (knights), merchants, nobles who weren’t in government",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "3.",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "(Rich) Plebeians",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "4.",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "(Poor) Plebeians",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "5.",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Slaves, women.",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "retainExistingIdFor": "whole printed task",
+        "preserveConceptId": "list-categories-people-who-sat-five",
+        "notes": [
+          "The scheme awards one mark for one correct person from each area, five marks total. Do not require every listed example for a label.",
+          "The current total is one, while the scheme total is five. The question paper prints only Q5 overall at twenty, so this is not a paper-printed part-mark exception to the live-mark release rule.",
+          "Image E on the same Paper X page is a different question; the diagram is Image F. Preserve all five areas and their numbering.",
+          "Keep the original ID and concept for the whole diagram. A complete figure/labelKey treatment is required, not just a total increase."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        7
+      ],
+      "paperText": [
+        {
+          "pdfPage": 7,
+          "text": "Question 5                                                                       (20 marks)\n\nImage F is a labelled diagram of the seating layout in the Colosseum.\n\n(a)    List the categories of people who sat in each of the five areas labelled in Image F.\n\n  1.\n\n  2.\n\n  3.\n\n  4.\n\n  5.\n\n\n(b)   Give a detailed description of the audience experience in the Colosseum based on the\n      perspective of someone from one of the categories you identified in part (a).\n\n Chosen Category:\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                   7"
+        }
+      ],
+      "schemePages": [
+        8
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 8,
+          "text": "                             Written Examination 2023\n\n\n\n\n5.      (a)   1 mark for one correct person from each area : 5 x 1 mark.                      5\n\n              1: State officials – Emperor, Senators, Magistrates, Priests, Vestal Virgins\n              2: Patricians, Equites (knights), merchants, nobles who weren’t in government\n              3: (Rich) Plebeians\n              4: (Poor) Plebeians\n              5: Slaves, women.\n\n        (b)  15 marks, banded.                                                      15\n           The description should include a vivid account of important aspects related to:\n                 - the structure\n                 - the activities staged there\n                 - audience experience\n                 - relevant terms\n\n            13-15: An accurate, full of description with an amount of detail, that clearly\n            captures audience experience. Full marks require reference to perspective from\n            seating arrangement.\n\n             9-12: Very good material, accurately and clearly expressed, lacking in detail\n\n             5-8: Valid information, reasonably well expressed, mostly generic details\n\n             1-4: Limited information/ barely expressed, mostly generalised statements\n\n\n\n\n6.      (a)   Weaving: 1 mark.                                                       2\n           Tending to the fire of Vesta: 1 mark.\n\n        (b)  A brief discussion: 5 marks. (1-5 marks based on quality)                        5\n\n             Indicative Material\n                 - political and religious importance of Vestals and Temple of Vesta\n                 - Greek family duty, value of female virtue, practical importance of textiles\n                 - fulfilment of role related to status/reputation, reflects well on their families and\n            themselves.\n\n\n\n\n\n                                             6"
+        }
+      ],
+      "illustrationPages": [
+        4
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 4,
+          "text": " Ceist 4                                                 Question 4\n\n   E\n\n\n\n\n\n Ceist 5                                                 Question 5\n\n    F\n\n                  1.            2.                  3.            4.        5.\n\n\n\n\n\nScrúdú na hArdteistiméireachta 2023\nLéann Clasaiceach – Páipéar X – Ardleibhéal          4"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-hl-paper-07.png",
+        "pages/2023-hl-scheme-08.png",
+        "pages/2023-hl-illustrations-04.png"
+      ],
+      "sourceAggregateMarks": 5,
+      "proposedAggregateMarks": 5,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": false
+    },
+    {
+      "id": "clas-2023-hl-q6a",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q6a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "female-duties-portrayed-image-image-image",
+        "questionRef": "2023 HL Q6(a)",
+        "questionText": "What female duties are portrayed in Image G and Image H? Image G: Image H:",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 2,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Weaving:",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Tending to the fire of Vesta:",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Weaving: 1 mark.' for this ask.",
+        "stem": "Image G shows an ancient Greek vase with a scene from daily life. Image H shows the Vestal Virgins.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 6",
+          "title": "Paper X — the printed images",
+          "pages": [
+            5
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Higher Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q6(a-image-g)",
+          "sitting": "2023-hl",
+          "address": "Q6(a-image-g)",
+          "key": [
+            "2023-hl",
+            "Q6",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q6a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q6(a-image-h)",
+          "sitting": "2023-hl",
+          "address": "Q6(a-image-h)",
+          "key": [
+            "2023-hl",
+            "Q6",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 8,
+          "schemePage": 8,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q6a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 2,
+        "reason": "The two images have separate answer fields and the scheme gives one mark for each independently identified duty.",
+        "parts": [
+          {
+            "focus": "Image G:",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Weaving",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "Image H:",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Tending to the fire of Vesta",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Image G:",
+        "preserveConceptId": "female-duties-portrayed-image-image-image",
+        "notes": [
+          "Keep the Greek vase and Vestal image bindings distinct. The scheme gives the second duty its own one mark; the current note only quotes the first.",
+          "Keep both printed context sentences and the correct Paper X source. No candidate choice is being expanded."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        8
+      ],
+      "paperText": [
+        {
+          "pdfPage": 8,
+          "text": "Question 6                                                                       (20 marks)\n\nImage G shows an ancient Greek vase with a scene from daily life.\nImage H shows the Vestal Virgins.\n\n(a)  What female duties are portrayed in Image G and Image H?\n\n Image G:\n\n Image H:\n\n\n(b)   Discuss the importance that one duty in part (a) had in its society.\n\n\n\n\n\n(c)  Do you think that the women shown in Image G and Image H lived well in their daily lives?\n      Explain your answer with reference to the role of women in ancient Greece and Rome.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                   8"
+        }
+      ],
+      "schemePages": [
+        8
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 8,
+          "text": "                             Written Examination 2023\n\n\n\n\n5.      (a)   1 mark for one correct person from each area : 5 x 1 mark.                      5\n\n              1: State officials – Emperor, Senators, Magistrates, Priests, Vestal Virgins\n              2: Patricians, Equites (knights), merchants, nobles who weren’t in government\n              3: (Rich) Plebeians\n              4: (Poor) Plebeians\n              5: Slaves, women.\n\n        (b)  15 marks, banded.                                                      15\n           The description should include a vivid account of important aspects related to:\n                 - the structure\n                 - the activities staged there\n                 - audience experience\n                 - relevant terms\n\n            13-15: An accurate, full of description with an amount of detail, that clearly\n            captures audience experience. Full marks require reference to perspective from\n            seating arrangement.\n\n             9-12: Very good material, accurately and clearly expressed, lacking in detail\n\n             5-8: Valid information, reasonably well expressed, mostly generic details\n\n             1-4: Limited information/ barely expressed, mostly generalised statements\n\n\n\n\n6.      (a)   Weaving: 1 mark.                                                       2\n           Tending to the fire of Vesta: 1 mark.\n\n        (b)  A brief discussion: 5 marks. (1-5 marks based on quality)                        5\n\n             Indicative Material\n                 - political and religious importance of Vestals and Temple of Vesta\n                 - Greek family duty, value of female virtue, practical importance of textiles\n                 - fulfilment of role related to status/reputation, reflects well on their families and\n            themselves.\n\n\n\n\n\n                                             6"
+        }
+      ],
+      "illustrationPages": [
+        5
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 5,
+          "text": " Ceist 6                                                 Question 6\n\n  G\n\n\n\n\n\n  H\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Paper X – Higher Level            5"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-hl-paper-08.png",
+        "pages/2023-hl-scheme-08.png",
+        "pages/2023-hl-illustrations-05.png"
+      ],
+      "sourceAggregateMarks": 2,
+      "proposedAggregateMarks": 2,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-hl-q9a",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q9a",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "who-speaker-passage-who-being-addressed",
+        "questionRef": "2023 HL Q9(a)",
+        "questionText": "Who is the speaker of this passage and who is being addressed? Give their names. Speaker: Addressee:",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Speaker: Creusa",
+            "marks": null
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Addressee: Aeneas",
+            "marks": null
+          }
+        ],
+        "notes": "The scheme prints 'Speaker: Creusa, 2 marks. Addressee: Aeneas, 2 marks.' for this ask.",
+        "stem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal brid",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q9(a-addressee)",
+          "sitting": "2023-hl",
+          "address": "Q9(a-addressee)",
+          "key": [
+            "2023-hl",
+            "Q9",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 11,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q9a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q9(a-speaker)",
+          "sitting": "2023-hl",
+          "address": "Q9(a-speaker)",
+          "key": [
+            "2023-hl",
+            "Q9",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 11,
+          "schemePage": 10,
+          "marks": 2,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q9a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-facts",
+        "unitCount": 2,
+        "reason": "Speaker and addressee are two separate factual identifications in labelled answer fields, each explicitly worth two marks.",
+        "parts": [
+          {
+            "focus": "Speaker:",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Creusa",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "focus": "Addressee:",
+            "marks": 2,
+            "schemeAnswerOrGuidance": "Aeneas",
+            "allowedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Speaker:",
+        "preserveConceptId": "who-speaker-passage-who-being-addressed",
+        "notes": [
+          "Carry the complete Book 2 extract on both tasks, using the full-passage correction in PR #462.",
+          "The original paper prints “They fare you well.” Preserve source wording rather than silently correcting the quotation."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        11
+      ],
+      "paperText": [
+        {
+          "pdfPage": 11,
+          "text": "Question 9                                                                       (20 marks)\n\nRead the passage below, which is taken from Book 2 of Virgil’s Aeneid.\n\n  “O husband that I love, why do you choose to give yourself to such wild grief? These things\n  do not happen without the approval of the gods. It is not their will that Creusa should go\n   with you when you leave this place. The king of High Olympus does not allow it. Before you\n    lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia\n  where the Lydian river Thybris flows with smooth advance through a rich land of brave\n   warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away\n   the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces\n   of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son\n   of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of\n   the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”\n\n\n(a)  Who is the speaker of this passage and who is being addressed? Give their names.\n\n  Speaker:                                  Addressee:\n\n\n(b)  Examine how this passage supports the view that Virgil’s Aeneid is a work of propaganda on\n      behalf of Augustus. In your answer, reference at least two examples from the passage.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                  11"
+        }
+      ],
+      "schemePages": [
+        10
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 10,
+          "text": "                             Written Examination 2023\n\n\n\n\n8.      (a)  A coherent analysis of text A or any other poem for 12 marks, banded.            12\n             Quality of analysis and focus on the natural/ rural setting in relation to beliefs on\n               living well are the distinguishing features for full marks.\n\n            11-12: Excellent/ comprehensive analysis of the meaning of the poetry, with\n            reference to Text A or other poem(s). A complete understanding of the link\n          between the poet’s beliefs on living well and his love of nature and the country life.\n\n             8-10: Good/ partial analysis with accurate references used, direct references to\n             rural/natural setting, good explanation between nature and living well, coherently\n            conveyed.\n\n             5-7: An incomplete analysis with vague references used and few direct references\n            to rural/ natural setting and relationship with living well.\n\n             1-4: A basic reference to rural/natural setting in Horace’s poetry in general\n\n        (b)  Two points of comparison, 4 marks for each.                                 8\n             Clear expression of Horace’s views and statement of own views supported by\n            expansion /evidence, such as:\n                 - reference to Horace’s poems\n           and/or\n                 - explanation of own beliefs\n\n                 i.e. 2 x (2 marks for clear expression + 2 marks for expansion / evidence )\n\n\n9.      (a)   Speaker: Creusa, 2 marks. Addressee: Aeneas, 2 marks.                        4\n\n\n\n        (b)  A coherent examination of the view that the Aeneid is a work of pro Augustus       16\n           propaganda featuring two explained examples from the passage.\n          2 marks for explanation of Augustan propaganda.\n            1-7 marks for each point, with example from passage.\n                 • 2 marks for the point, 2 marks for example, 3 marks for analysis\n\n\n\n\n10.     (a)  An invocation to the muse: 2 marks.                                        2\n           * in medias res also accepted for full marks\n\n\n        (b)  Two techniques to be referenced, one from each text: 1-3 marks each.            6\n            Examples: foreshadowing, in medias res, asking questions, epithets, etc.\n             *Inclusion of correct term for storytelling technique is not required for full marks.\n\n\n\n\n\n                                             8"
+        }
+      ],
+      "illustrationPages": [],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2023-hl-paper-11.png",
+        "pages/2023-hl-scheme-10.png"
+      ],
+      "sourceAggregateMarks": 4,
+      "proposedAggregateMarks": 4,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "sitting": "2023-hl",
+      "before": {
+        "id": "clas-2023-hl-q10b",
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "other-storytelling-techniques-used-text-text",
+        "questionRef": "2023 HL Q10(b)",
+        "questionText": "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text. Text A: Text B:",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "foreshadowing, in medias res, asking questions, epithets, etc",
+            "marks": 6
+          }
+        ],
+        "notes": "The scheme prints 'Two techniques to be referenced, one from each text: 1-3 marks each. 6' for this ask.",
+        "stem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-hl:Q10(b-text-a)",
+          "sitting": "2023-hl",
+          "address": "Q10(b-text-a)",
+          "key": [
+            "2023-hl",
+            "Q10",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 10,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q10b"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-hl:Q10(b-text-b)",
+          "sitting": "2023-hl",
+          "address": "Q10(b-text-b)",
+          "key": [
+            "2023-hl",
+            "Q10",
+            [
+              "b"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 10,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-hl-q10b"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-separately-answered-text-tasks",
+        "unitCount": 2,
+        "reason": "The paper requires one technique/example for each of two fixed texts, in separate Text A and Text B answer spaces. The scheme awards each text response 1–3 marks. Keep the candidate-selected technique together with its example within each text task.",
+        "parts": [
+          {
+            "focus": "Text A:",
+            "marks": 3,
+            "schemeAnswerOrGuidance": "Two techniques to be referenced, one from each text: 1-3 marks each. Examples: foreshadowing, in medias res, asking questions, epithets, etc. *Inclusion of correct term for storytelling technique is not required for full marks.",
+            "allowedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "focus": "Text B:",
+            "marks": 3,
+            "schemeAnswerOrGuidance": "Two techniques to be referenced, one from each text: 1-3 marks each. Examples: foreshadowing, in medias res, asking questions, epithets, etc. *Inclusion of correct term for storytelling technique is not required for full marks.",
+            "allowedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "retainExistingIdFor": "Text A:",
+        "preserveConceptId": "other-storytelling-techniques-used-text-text",
+        "notes": [
+          "Keep both complete passages and part (a) context: the word “other” refers to the technique identified there. The scheme accepts invocation to the muse or in medias res for (a).",
+          "Do not demand a named technical term: the scheme explicitly says it is unnecessary for full marks.",
+          "The example list is guidance, not a list of priced answers. The current single six-mark answer row must be replaced with the proper 0–3 treatment for each text after review.",
+          "The shared Classical rubric requirements remain coordinator work; do not borrow another subject’s scoring system."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        12
+      ],
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 10                                                                      (20 marks)\n\nRead the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\n   Text A: The Odyssey\n\n   Tell me, Muse, the story of that resourceful man who was driven to wander far and wide\n   after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt\n   their ways. He suffered great anguish on the high seas in his struggles to preserve his life and\n   bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It\n  was their own transgression that brought them to their doom, for in their folly they\n  devoured the oxen of Hyperion the sun God and he saw to it that day would never return.\n   Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\n   Text B: The Aeneid\n\n     I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and\n  came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the\n  hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too\n  were his sufferings in war before he could find his city and carry his gods into Latium. This\n  was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me,\n  muse, the causes of her anger. How did he violate the will of the queen of the gods? What\n  was his offence? Why did she drive a man famous for his piety to such endless hardship and\n   suffering? Can there be so much anger in the hearts of the heavenly gods?\n\n(a)  Name the feature of epic poetry found in both Text A and Text B.\n\n\n\n(b)  What other storytelling techniques are used in Text A and Text B to engage the audience?\n     Refer to one example from each text.\n\n Text A:\n\n\n\n\n\n Text B:\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Higher Level                  12"
+        }
+      ],
+      "schemePages": [
+        10
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 10,
+          "text": "                             Written Examination 2023\n\n\n\n\n8.      (a)  A coherent analysis of text A or any other poem for 12 marks, banded.            12\n             Quality of analysis and focus on the natural/ rural setting in relation to beliefs on\n               living well are the distinguishing features for full marks.\n\n            11-12: Excellent/ comprehensive analysis of the meaning of the poetry, with\n            reference to Text A or other poem(s). A complete understanding of the link\n          between the poet’s beliefs on living well and his love of nature and the country life.\n\n             8-10: Good/ partial analysis with accurate references used, direct references to\n             rural/natural setting, good explanation between nature and living well, coherently\n            conveyed.\n\n             5-7: An incomplete analysis with vague references used and few direct references\n            to rural/ natural setting and relationship with living well.\n\n             1-4: A basic reference to rural/natural setting in Horace’s poetry in general\n\n        (b)  Two points of comparison, 4 marks for each.                                 8\n             Clear expression of Horace’s views and statement of own views supported by\n            expansion /evidence, such as:\n                 - reference to Horace’s poems\n           and/or\n                 - explanation of own beliefs\n\n                 i.e. 2 x (2 marks for clear expression + 2 marks for expansion / evidence )\n\n\n9.      (a)   Speaker: Creusa, 2 marks. Addressee: Aeneas, 2 marks.                        4\n\n\n\n        (b)  A coherent examination of the view that the Aeneid is a work of pro Augustus       16\n           propaganda featuring two explained examples from the passage.\n          2 marks for explanation of Augustan propaganda.\n            1-7 marks for each point, with example from passage.\n                 • 2 marks for the point, 2 marks for example, 3 marks for analysis\n\n\n\n\n10.     (a)  An invocation to the muse: 2 marks.                                        2\n           * in medias res also accepted for full marks\n\n\n        (b)  Two techniques to be referenced, one from each text: 1-3 marks each.            6\n            Examples: foreshadowing, in medias res, asking questions, epithets, etc.\n             *Inclusion of correct term for storytelling technique is not required for full marks.\n\n\n\n\n\n                                             8"
+        }
+      ],
+      "illustrationPages": [],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2023-hl-paper-12.png",
+        "pages/2023-hl-scheme-10.png"
+      ],
+      "sourceAggregateMarks": 6,
+      "proposedAggregateMarks": 6,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-ol-q3e",
+      "sitting": "2023-ol",
+      "before": {
+        "id": "clas-2023-ol-q3e",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "opinion-life-vestal-virgin-support-information",
+        "questionRef": "2023 OL Q3(e)",
+        "questionText": "What is your opinion about the life of a Vestal Virgin? Support your answer with information about the role of women in ancient Rome.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "positive opinion - certain freedoms other women did not have, could remain in the temple after retirement, could own property. negative opinion: could include severe punishment if suspected of unchaste behaviour; death by burial while living, no marriage or children. 4 marks for opinion",
+            "marks": 12
+          }
+        ],
+        "notes": "Partial credit: 8 marks for explanation, banded. Full: 8 Partial: 5-7 Very Basic: 1-4",
+        "stem": "Image E shows a reconstruction of the Temple of Vesta in ancient Rome.",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 3",
+          "title": "Paper X — the printed images",
+          "pages": [
+            2
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-ol:Q3(e-opinion)",
+          "sitting": "2023-ol",
+          "address": "Q3(e-opinion)",
+          "key": [
+            "2023-ol",
+            "Q3",
+            [
+              "e"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 7,
+          "marks": 4,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q3e"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-ol:Q3(e-explanation)",
+          "sitting": "2023-ol",
+          "address": "Q3(e-explanation)",
+          "key": [
+            "2023-ol",
+            "Q3",
+            [
+              "e"
+            ]
+          ],
+          "paperPage": 5,
+          "schemePage": 7,
+          "marks": 8,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q3e"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "A chosen opinion and the evidence explaining it form one supported response. The two score components do not justify separate opinion-only and explanation-only cards.",
+        "parts": [
+          {
+            "focus": "Opinion",
+            "marks": 4,
+            "schemeAnswerOrGuidance": "Accept any valid opinion, with clear explanation, supported by evidence. 4 marks for opinion.",
+            "allowedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "focus": "Explanation",
+            "marks": 8,
+            "schemeAnswerOrGuidance": "8 marks for explanation, banded. Full: 8; Partial: 5-7; Very Basic: 1-4",
+            "allowedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "retainExistingIdFor": "whole printed task",
+        "preserveConceptId": "opinion-life-vestal-virgin-support-information",
+        "notes": [
+          "Retain the complete indicative material after reveal, including both positive and negative opinions. It is not a twelve-mark binary answer.",
+          "The explanation bands allow every integer from 1 to 8, with zero for no credit. The opinion component allows zero or four.",
+          "Image E is the Temple of Vesta; the unrelated Cronos Image D shares the Paper X page."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        5
+      ],
+      "paperText": [
+        {
+          "pdfPage": 5,
+          "text": "Question 3                                                                       (30 marks)\n\nImage E shows a reconstruction of the Temple of Vesta in ancient Rome.\n\n(a)  Where is the Temple of Vesta located? Tick () the correct box below.\n\n    Forum Romanum                 Palatine Hill                 Capitoline Hill\n\n(b)   Identify two architectural features of this temple.\n\n\n\n\n\n(c)  What was Vesta’s role?\n\n\n\n\n(d)   Outline two duties of the Vestal Virgins in Roman religion.\n\n\n\n\n\n(e)  What is your opinion about the life of a Vestal Virgin? Support your answer with information\n     about the role of women in ancient Rome.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Ordinary Level                 5"
+        }
+      ],
+      "schemePages": [
+        7
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 7,
+          "text": "                        Written Examination 2023\n\n\n\n3.     (a)   In the Forum Romanum. 3 marks.                                    3\n\n       (b)  Any two features (term and/or description): podium, columns, Corinthian    6\n             capitals, cella/ naos, architrave, circular shape, roof vent, etc. 4 + 2 marks\n\n       (c)  Any valid point: goddess of the hearth, goddess of the eternal flame of       3\n         Rome. 3 marks.\n\n       (d)  Any two, such as: tend the flame of Vesta; protect the Roman people; carry   6\n          out rituals associated with Vesta; train other recruits; attending festivals;\n            staying chaste. 4 + 2 marks\n\n       (e)  Accept any valid opinion, with clear explanation, supported by evidence.    12\n            Indicative Material\n                positive opinion - certain freedoms other women did not have, could\n          remain in the temple after retirement, could own property.\n              negative opinion: could include severe punishment if suspected of\n          unchaste behaviour; death by burial while living, no marriage or children.\n         4 marks for opinion.\n         8 marks for explanation, banded.\n                      Full: 8\n                     Partial: 5-7\n                Very Basic: 1-4\n\n4.     (a)    (i) Explanation of any two features, 1-4 marks each.                      8\n          Accept any valid term/description; terms may be in English.\n\n            Indicative Material:\n              Phalanx - 16x16 lochoi totalling 256 men (accept approximation);\n           oblique line formation in centre; used to pull the enemy out of line; armed\n           with sarissa (weighted, 6m long pike) and light armour including shield.\n              Legion - 5,300 men (accept approximation); divided into contubernia,\n            centuries, cohorts; led by centurions, primus pilus, legate; used to break\n         enemy line through solid shield wall; lorica, pilum, gladius, pugio, caligae,\n          scutum, galea.\n\n                  (ii) any valid point: examples - organised, group effort, professional, well-     5\n            trained, well-supplied, etc.\n\n       (b)  Any valid military event named. 4 marks.                              4\n\n       (c)  Any five distinct points, specific to the military event. 5 x 1 mark.           5\n\n       (d)  Reasons with explanation, supported by evidence. 8 marks, banded.        8\n                     Full (at least two reasons): 7-8\n                    Partial (at least one reason): 4-6\n                Very Basic: 1-3\n\n\n\n\n\n                                       5"
+        }
+      ],
+      "illustrationPages": [
+        2
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 2,
+          "text": " Ceist 2                                                 Question 2\n\n  D\n\n\n\n\n\n Ceist 3                                                 Question 3\n\n   E\n\n\n\n\n\nScrúdú na hArdteistiméireachta 2023\nLéann Clasaiceach – Páipéar X – Gnáthleibhéal         2"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-ol-paper-05.png",
+        "pages/2023-ol-scheme-07.png",
+        "pages/2023-ol-illustrations-02.png"
+      ],
+      "sourceAggregateMarks": 12,
+      "proposedAggregateMarks": 12,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    },
+    {
+      "id": "clas-2023-ol-q4a",
+      "sitting": "2023-ol",
+      "before": {
+        "id": "clas-2023-ol-q4a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-2-1",
+        "conceptId": "features-infantry-unit-such-its-structure",
+        "questionRef": "2023 OL Q4(a)",
+        "questionText": "(a)(i) Explain two features of this infantry unit, such as: its structure, organisation, leadership, equipment, tactics, etc. You may support your answer with a diagram. (a)(ii) What does this infantry unit tell us about the military culture of its society?",
+        "tariffModel": {
+          "kind": "questionTotal"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Phalanx - 16x16 lochoi totalling 256 men (accept approximation); oblique line formation in centre; used to pull the enemy out of line; armed with sarissa (weighted, 6m long pike) and light armour including shield",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-2",
+            "kind": "point",
+            "verbatim": "Legion - 5,300 men (accept approximation); divided into contubernia, centuries, cohorts; led by centurions, primus pilus, legate; used to break enemy line through solid shield wall; lorica, pilum, gladius, pugio, caligae, scutum, galea",
+            "marks": null,
+            "openList": true
+          },
+          {
+            "id": "r-3",
+            "kind": "point",
+            "verbatim": "any valid point: examples - organised, group effort, professional, well-trained, well-supplied, etc",
+            "marks": null,
+            "openList": true
+          }
+        ],
+        "notes": "The scheme prints '(i) Explanation of any two features, 1-4 marks each.' for this ask.",
+        "stem": "Image F shows an infantry unit in Alexander the Great’s army: The Macedonian Phalanx. Image G shows an infantry unit in Julius Caesar’s army: The Roman Legion. Choose one of the infantry units shown in these images and answer the following questions. Chosen Infantry Unit:",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "PAPER X — Question 4",
+          "title": "Paper X — the printed images",
+          "pages": [
+            3
+          ],
+          "sourceLabel": "Picture/Illustration",
+          "attribution": "SEC Classical Studies 2023 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-ol:Q4(a-i)",
+          "sitting": "2023-ol",
+          "address": "Q4(a-i)",
+          "key": [
+            "2023-ol",
+            "Q4",
+            [
+              "a",
+              "i"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 8,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q4a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-ol:Q4(a-ii)",
+          "sitting": "2023-ol",
+          "address": "Q4(a-ii)",
+          "key": [
+            "2023-ol",
+            "Q4",
+            [
+              "a",
+              "ii"
+            ]
+          ],
+          "paperPage": 6,
+          "schemePage": 7,
+          "marks": 5,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q4a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "split-printed-parts",
+        "unitCount": 2,
+        "reason": "The paper prints separate (a)(i) and (a)(ii) questions with separate answer spaces; the scheme prices them at eight and five. Both retain the chosen infantry unit. The open choice of two features within (i) stays one response.",
+        "parts": [
+          {
+            "focus": "(a)(i)",
+            "marks": 8,
+            "schemeAnswerOrGuidance": "Explanation of any two features, 1-4 marks each. Accept any valid term/description; terms may be in English.",
+            "allowedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "scoreSlots": [
+              {
+                "label": "First feature chosen",
+                "marks": 4,
+                "allowedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "label": "Second feature chosen",
+                "marks": 4,
+                "allowedMarks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "focus": "(a)(ii)",
+            "marks": 5,
+            "schemeAnswerOrGuidance": "any valid point: examples - organised, group effort, professional, well-trained, well-supplied, etc.",
+            "allowedMarks": [
+              0,
+              5
+            ]
+          }
+        ],
+        "retainExistingIdFor": "(a)(i)",
+        "preserveConceptId": "features-infantry-unit-such-its-structure",
+        "notes": [
+          "Keep the existing eight-mark ID and concept on (a)(i); add a distinct (a)(ii) ID and filing. Do not increase the old card to thirteen while retaining both prompts.",
+          "The phalanx/legion alternatives share the same score structure and the current Power and Identity Atlas heading. Retain the choose-one instruction and both routes in each printed part, subject to independent topic review. Do not multiply by route or by feature combination.",
+          "Within (i), use two chosen-feature score slots, each 0–4. The list introduced by “such as” is illustrative, not a fixed finite pool.",
+          "The optional supporting diagram is not another task or a diagram-labelling card.",
+          "Preserve both complete indicative descriptions after reveal. Any valid culture point earns the printed five marks in (ii); the scheme does not print a partial-credit range for that part."
+        ],
+        "topicChoiceEvidence": {
+          "filingPath": "scripts/atlas-model/filings/classical-studies.json",
+          "currentHeadingIds": [
+            "classical-studies-ordinary-power-and-identity"
+          ],
+          "sameSchemeAllocationForBothInfantryOptions": true,
+          "independentTopicSignoff": false
+        }
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        6
+      ],
+      "paperText": [
+        {
+          "pdfPage": 6,
+          "text": "Question 4                                                                       (30 marks)\n\nImage F shows an infantry unit in Alexander the Great’s army: The Macedonian Phalanx.\nImage G shows an infantry unit in Julius Caesar’s army: The Roman Legion.\n\n (a)  Choose one of the infantry units shown in these images and answer the following questions.\n\n Chosen Infantry Unit:\n\n\n         (i)   Explain two features of this infantry unit, such as: its structure, organisation,\n            leadership, equipment, tactics, etc. You may support your answer with a diagram.\n\n\n\n\n\n Optional Space for Diagram:\n\n\n\n\n\n        (ii)  What does this infantry unit tell us about the military culture of its society?\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Ordinary Level                 6"
+        }
+      ],
+      "schemePages": [
+        7
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 7,
+          "text": "                        Written Examination 2023\n\n\n\n3.     (a)   In the Forum Romanum. 3 marks.                                    3\n\n       (b)  Any two features (term and/or description): podium, columns, Corinthian    6\n             capitals, cella/ naos, architrave, circular shape, roof vent, etc. 4 + 2 marks\n\n       (c)  Any valid point: goddess of the hearth, goddess of the eternal flame of       3\n         Rome. 3 marks.\n\n       (d)  Any two, such as: tend the flame of Vesta; protect the Roman people; carry   6\n          out rituals associated with Vesta; train other recruits; attending festivals;\n            staying chaste. 4 + 2 marks\n\n       (e)  Accept any valid opinion, with clear explanation, supported by evidence.    12\n            Indicative Material\n                positive opinion - certain freedoms other women did not have, could\n          remain in the temple after retirement, could own property.\n              negative opinion: could include severe punishment if suspected of\n          unchaste behaviour; death by burial while living, no marriage or children.\n         4 marks for opinion.\n         8 marks for explanation, banded.\n                      Full: 8\n                     Partial: 5-7\n                Very Basic: 1-4\n\n4.     (a)    (i) Explanation of any two features, 1-4 marks each.                      8\n          Accept any valid term/description; terms may be in English.\n\n            Indicative Material:\n              Phalanx - 16x16 lochoi totalling 256 men (accept approximation);\n           oblique line formation in centre; used to pull the enemy out of line; armed\n           with sarissa (weighted, 6m long pike) and light armour including shield.\n              Legion - 5,300 men (accept approximation); divided into contubernia,\n            centuries, cohorts; led by centurions, primus pilus, legate; used to break\n         enemy line through solid shield wall; lorica, pilum, gladius, pugio, caligae,\n          scutum, galea.\n\n                  (ii) any valid point: examples - organised, group effort, professional, well-     5\n            trained, well-supplied, etc.\n\n       (b)  Any valid military event named. 4 marks.                              4\n\n       (c)  Any five distinct points, specific to the military event. 5 x 1 mark.           5\n\n       (d)  Reasons with explanation, supported by evidence. 8 marks, banded.        8\n                     Full (at least two reasons): 7-8\n                    Partial (at least one reason): 4-6\n                Very Basic: 1-3\n\n\n\n\n\n                                       5"
+        }
+      ],
+      "illustrationPages": [
+        3
+      ],
+      "illustrationText": [
+        {
+          "pdfPage": 3,
+          "text": " Ceist 4                                                 Question 4\n\n   F\n\n\n\n\n\n   G\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Paper X – Ordinary Level           3"
+        }
+      ],
+      "sourceImages": [
+        "pages/2023-ol-paper-06.png",
+        "pages/2023-ol-scheme-07.png",
+        "pages/2023-ol-illustrations-03.png"
+      ],
+      "sourceAggregateMarks": 13,
+      "proposedAggregateMarks": 13,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": false
+    },
+    {
+      "id": "clas-2023-ol-q9a",
+      "sitting": "2023-ol",
+      "before": {
+        "id": "clas-2023-ol-q9a",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "emotion-found-texts-list-phrase-text",
+        "questionRef": "2023 OL Q9(a)",
+        "questionText": "Identify one emotion found in both texts. List one phrase from each text that helped you decide on this emotion. Emotion: Text A: Text B:",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "for expression of valid emotion (e.g. fear, sadness, despair, overwhelmed, guilt, wants to die, etc.) 3 + 3 marks for phrase from each text conveying the emotion",
+            "marks": 4
+          }
+        ],
+        "notes": "The scheme prints '4 marks for expression of valid emotion (e.g. fear, sadness, despair,' for this ask.",
+        "stem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-ol:Q9(a-emotion)",
+          "sitting": "2023-ol",
+          "address": "Q9(a-emotion)",
+          "key": [
+            "2023-ol",
+            "Q9",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 9,
+          "marks": 4,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q9a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-ol:Q9(a-text-a-phrase)",
+          "sitting": "2023-ol",
+          "address": "Q9(a-text-a-phrase)",
+          "key": [
+            "2023-ol",
+            "Q9",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 9,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q9a"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-ol:Q9(a-text-b-phrase)",
+          "sitting": "2023-ol",
+          "address": "Q9(a-text-b-phrase)",
+          "key": [
+            "2023-ol",
+            "Q9",
+            [
+              "a"
+            ]
+          ],
+          "paperPage": 12,
+          "schemePage": 9,
+          "marks": 3,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q9a"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The student chooses one emotion and then supports that same emotion with a phrase from each text. Emotion, Text A and Text B are required headings for one supported identification, not three unrelated choices. Retain the complete response while exposing all three separately claimable score components.",
+        "parts": [
+          {
+            "focus": "Emotion:",
+            "marks": 4,
+            "schemeAnswerOrGuidance": "4 marks for expression of valid emotion (e.g. fear, sadness, despair, overwhelmed, guilt, wants to die, etc.)",
+            "allowedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "focus": "Text A:",
+            "marks": 3,
+            "schemeAnswerOrGuidance": "3 + 3 marks for phrase from each text conveying the emotion.",
+            "allowedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "focus": "Text B:",
+            "marks": 3,
+            "schemeAnswerOrGuidance": "3 + 3 marks for phrase from each text conveying the emotion.",
+            "allowedMarks": [
+              0,
+              3
+            ]
+          }
+        ],
+        "retainExistingIdFor": "whole printed task",
+        "preserveConceptId": "emotion-found-texts-list-phrase-text",
+        "notes": [
+          "This revises the first reader’s proposed three-task boundary; the original reading ledger remains frozen and unchanged.",
+          "The current four-mark total covers only the emotion. The printed scheme total is ten with 4+3+3, not three arbitrary partial ranges.",
+          "Keep both complete passages from PR #462. Each phrase must support the same chosen emotion; a generic correct quotation does not automatically qualify.",
+          "The scheme supplies emotion examples and phrase criteria, but no verbatim model phrases. Do not invent a quotation model or claim the current official R4 check is complete.",
+          "Keep the original ID and concept on the whole response. The part total is scheme-printed, while the question paper prints the whole Q9 at thirty."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        12
+      ],
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 9                                                                       (30 marks)\n\nRead Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\n   Text A: The Odyssey, Book 5.\n   Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that\n     I am, what will become of me after all? …Three and four times blessed are those countrymen\n   of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If\n   only I too could have met my fate and died the day the Trojan hordes let fly at me with their\n   bronze spears over Achilles’ corpse!”\n\n   Text B: The Aeneid, Book 1.\n   At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the\n   stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring\n   walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand—\n  Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”\n\n\n(a)   Identify one emotion found in both texts. List one phrase from each text that helped you\n     decide on this emotion.\n\n Emotion:\n\n Text A:\n\n\n\n Text B:\n\n\n\n\n(b)   Describe in your own words what is happening in either Text A or Text B.\n\n Chosen Text:\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Ordinary Level                 12"
+        }
+      ],
+      "schemePages": [
+        9
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 9,
+          "text": "                        Written Examination 2023\n\n\n\n7.     (a)   Specific terms/details of the fight, arena or the event must be included for    15\n               full marks. 15 marks, banded.\n                      Full: 12-15\n                     Partial: 7-11\n                Very Basic: 1-6\n\n            Indicative Material\n           Description could include gladiator pairing and combat technique, types of\n          equipment, audience experience, description of the arena, schedule of\n          games, other types of events (naumachia, executions).\n\n       (b)  Any two valid differences between them. Examples: blood sports versus the  6\n             arts; size/ architecture of the buildings, religious versus secular etc.\n         4 + 2 marks.\n\n       (c)  An opinion, with clear explanation, supported by evidence.               9\n         2 marks for opinion.\n         7 marks for explanation, banded.\n                      Full: 7\n                     Partial: 5-6\n                Very Basic: 1-4\n\n8.     (a)   Anchises – father of Aeneas;                                        8\n          Penates – household gods;\n           Ascanius/Iulus – son of Aeneas.\n          Creusa – wife of Aeneas;\n         4 x 2 marks\n\n       (b)  Any valid point in relation to Aeneas’ character that is shown in Image M.    12\n         12 marks, banded.\n                      Full: 11-12\n                     Partial: 7-10\n                Very Basic: 1-6\n\n       (c)   Description/ account/ summary of any two moments that influenced        10\n          Aeneas’ decision, 1-5 marks for each moment.\n\n\n\n\n\n9.     (a)  4 marks for expression of valid emotion (e.g. fear, sadness, despair,         10\n          overwhelmed, guilt, wants to die, etc.)\n         3 + 3 marks for phrase from each text conveying the emotion.\n\n       (b)  A clear, accurate description of either text in their own words.             7\n         7 marks, banded.\n                      Full: 7\n                     Partial: 5-6\n                Very Basic: 1-4\n\n\n                                       7"
+        }
+      ],
+      "illustrationPages": [],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2023-ol-paper-12.png",
+        "pages/2023-ol-scheme-09.png"
+      ],
+      "sourceAggregateMarks": 10,
+      "proposedAggregateMarks": 10,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": false
+    },
+    {
+      "id": "clas-2023-ol-q9c",
+      "sitting": "2023-ol",
+      "before": {
+        "id": "clas-2023-ol-q9c",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "hero-odysseus-aeneas-better-overcoming-challenges",
+        "questionRef": "2023 OL Q9(c)",
+        "questionText": "Which hero, Odysseus or Aeneas, was better at overcoming challenges? Give reasons for your answer with reference to either the Odyssey or the Aeneid.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 13,
+        "rows": [
+          {
+            "id": "r-1",
+            "kind": "point",
+            "verbatim": "Opinion given, with clear explanation about one hero (may include both), supported by evidence. 1 mark for opinion",
+            "marks": 13
+          }
+        ],
+        "notes": "Partial credit: 12 marks for explanation, banded. Full: 11-12 Partial: 7-10 Very Basic: 1-6",
+        "stem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "firstReadingTasks": [
+        {
+          "id": "2023-ol:Q9(c-opinion)",
+          "sitting": "2023-ol",
+          "address": "Q9(c-opinion)",
+          "key": [
+            "2023-ol",
+            "Q9",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 13,
+          "schemePage": 10,
+          "marks": 1,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q9c"
+          ],
+          "legacyExclusionRefs": []
+        },
+        {
+          "id": "2023-ol:Q9(c-explanation)",
+          "sitting": "2023-ol",
+          "address": "Q9(c-explanation)",
+          "key": [
+            "2023-ol",
+            "Q9",
+            [
+              "c"
+            ]
+          ],
+          "paperPage": 13,
+          "schemePage": 10,
+          "marks": 12,
+          "sharedMarkingGroup": null,
+          "candidateCardIds": [
+            "clas-2023-ol-q9c"
+          ],
+          "legacyExclusionRefs": []
+        }
+      ],
+      "proposal": {
+        "kind": "retain-open-response",
+        "unitCount": 1,
+        "reason": "The preferred hero is the thesis of one supported opinion. The opinion and explanation remain one answer; the scheme permits reference to both heroes rather than requiring two separate hero cards.",
+        "parts": [
+          {
+            "focus": "Opinion",
+            "marks": 1,
+            "schemeAnswerOrGuidance": "Opinion given, with clear explanation about one hero (may include both), supported by evidence. 1 mark for opinion.",
+            "allowedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "focus": "Explanation",
+            "marks": 12,
+            "schemeAnswerOrGuidance": "12 marks for explanation, banded. Full: 11-12; Partial: 7-10; Very Basic: 1-6",
+            "allowedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "retainExistingIdFor": "whole printed task",
+        "preserveConceptId": "hero-odysseus-aeneas-better-overcoming-challenges",
+        "notes": [
+          "The actual question is on page 13; retain the preceding page’s full context as appropriate without changing the source reference to page 12.",
+          "The existing thirteen-mark row is marking guidance, not a single correct answer. Preserve the separate 1+12 components and the full bands.",
+          "The hero choice shares one grid and the World of Heroes heading; it does not create one card per hero."
+        ]
+      },
+      "status": "same-reader source review; independent boundary review required; no card changes applied",
+      "paperPages": [
+        12,
+        13
+      ],
+      "paperText": [
+        {
+          "pdfPage": 12,
+          "text": "Question 9                                                                       (30 marks)\n\nRead Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\n   Text A: The Odyssey, Book 5.\n   Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that\n     I am, what will become of me after all? …Three and four times blessed are those countrymen\n   of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If\n   only I too could have met my fate and died the day the Trojan hordes let fly at me with their\n   bronze spears over Achilles’ corpse!”\n\n   Text B: The Aeneid, Book 1.\n   At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the\n   stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring\n   walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand—\n  Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”\n\n\n(a)   Identify one emotion found in both texts. List one phrase from each text that helped you\n     decide on this emotion.\n\n Emotion:\n\n Text A:\n\n\n\n Text B:\n\n\n\n\n(b)   Describe in your own words what is happening in either Text A or Text B.\n\n Chosen Text:\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Ordinary Level                 12"
+        },
+        {
+          "pdfPage": 13,
+          "text": "(c)   Which hero, Odysseus or Aeneas, was better at overcoming challenges?\n     Give reasons for your answer with reference to either the Odyssey or the Aeneid.\n\n\n\n\n\nLeaving Certificate Examination 2023\nClassical Studies – Ordinary Level                 13"
+        }
+      ],
+      "schemePages": [
+        10
+      ],
+      "schemeText": [
+        {
+          "pdfPage": 10,
+          "text": "                        Written Examination 2023\n\n\n\n       (c)   Opinion given, with clear explanation about one hero (may include both),    13\n          supported by evidence.\n         1 mark for opinion.\n         12 marks for explanation, banded.\n                      Full: 11-12\n                     Partial: 7-10\n                Very Basic: 1-6\n\n\n\n10.    (a)   Clear explanation of either Text A or Text B.                            10\n         10 marks, banded.\n                      Full: 9-10\n                     Partial: 6-8\n                Very Basic: 1-5\n\n            Indicative Answers\n           Text A: Don’t let the bad times get you down, be strong and resilient when\n               life is difficult, keep trying and never give up, etc.\n           Text B: Enjoy the moment, live in the moment, Carpe Diem, have fun while\n          you can, live life to the fullest, etc.\n\n       (b)  Accept any valid opinion, with clear explanation, supported by evidence.    12\n         2 marks for opinion.\n         10 marks for explanation, banded.\n                      Full: 9-10\n                     Partial: 6-8\n                Very Basic: 1-5\n\n            Indicative material for explanation and/ or evidence\n          Knowledge of Horace’s views\n          Knowledge of text in Horace’s poems (including Text A/Text B)\n           Discussion of their own views/experiences.\n\n       (c)  Two specific points, 1-4 marks each.                                  8\n\n            Indicative material\n          a Roman poet\n          from Southern Italy/ Venusia\n          son of a Freedman\n            father’s investment in his education\n          time studying in Athens and Rome\n           fought in Civil War against Octavian\n           poetic success helped by Maecenas\n           ‘poet laureate’ of Augustus\n            style/ types/ names of poetry\n               life on his Sabine Farm\n            interests/ personality/ philosophy\n\n\n\n\n\n                                       8"
+        }
+      ],
+      "illustrationPages": [],
+      "illustrationText": [],
+      "sourceImages": [
+        "pages/2023-ol-paper-12.png",
+        "pages/2023-ol-paper-13.png",
+        "pages/2023-ol-scheme-10.png"
+      ],
+      "sourceAggregateMarks": 13,
+      "proposedAggregateMarks": 13,
+      "preservesSourceAggregateMarks": true,
+      "matchesExistingTotal": true
+    }
+  ],
+  "remainingCardIds": [
+    "clas-2021-hl-t10ia",
+    "clas-2021-hl-t10ib",
+    "clas-2021-hl-t10iia",
+    "clas-2021-hl-t10iiia",
+    "clas-2021-hl-t10ivc",
+    "clas-2021-hl-t5iiic",
+    "clas-2021-hl-t8iia",
+    "clas-2021-hl-t8iib",
+    "clas-2021-hl-t8iiia",
+    "clas-2021-ol-t10ic",
+    "clas-2021-ol-t4iib",
+    "clas-2021-ol-t5ia",
+    "clas-2021-ol-t5iib",
+    "clas-2021-ol-t9iia",
+    "clas-2021-ol-t9iiia",
+    "clas-2022-hl-t10ia",
+    "clas-2022-hl-t5iiia",
+    "clas-2022-hl-t6ia",
+    "clas-2022-hl-t6iia",
+    "clas-2022-hl-t8iva",
+    "clas-2022-hl-t9ia",
+    "clas-2022-hl-t9ib",
+    "clas-2022-hl-t9iiia",
+    "clas-2022-ol-t2ivb",
+    "clas-2022-ol-t5iiic",
+    "clas-2022-ol-t6iia",
+    "clas-2022-ol-t8iiid",
+    "clas-2022-ol-t8iva"
+  ],
+  "summary": {
+    "reviewedReferencesInBatch": 11,
+    "proposedSplitReferences": 7,
+    "proposedRetainedOpenResponses": 3,
+    "proposedRetainedDiagram": 1,
+    "firstReaderCandidateTasksAtReviewedReferences": 34,
+    "proposedPracticeUnitsAtReviewedReferences": 26,
+    "existingAggregateMarks": 66,
+    "sourceAndProposedAggregateMarks": 81,
+    "appliedCardChanges": 0,
+    "independentReviewComplete": false,
+    "completionClaim": false
+  },
+  "releaseConstraints": [
+    "Every original ID and concept must survive any implementation.",
+    "Scheme-only changes to existing live marks require Alex release confirmation under CARD-STANDARD; no mark change applied here.",
+    "New or shared Classical rubric support remains coordinator work. No unrelated rubric system is substituted.",
+    "Independent boundary, figure/grid distinction, topic and scoring review remains open.",
+    "Current official scope/R4 evidence and the actual 2011 Ordinary scheme remain open."
+  ],
+  "sourcePageManifest": "2023-source-pages.json"
+}

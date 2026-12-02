@@ -1,0 +1,1619 @@
+{
+  "sitting": "2022-hl",
+  "readAt": "2026-11-30T13:34:25.015264+00:00",
+  "method": "Independent visual paper reading and complete scheme-text cross-check, saved before existing-reader output",
+  "paperStructure": "Ten topics, each with four 50-mark questions; candidate answers four questions, with at least one from each group, for 200. Offered total across all alternatives is 2000.",
+  "printedPartsCount": 88,
+  "asksCounted": 99,
+  "newCardsAuthored": 0,
+  "questionPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "paperXPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "individualQuestionRendersInspected": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "individualWrittenSchemeRendersInspected": [
+    16,
+    17,
+    18,
+    19,
+    27,
+    29,
+    30,
+    32,
+    36
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "inspectionNote": "All source overviews and full question/scheme texts read. All question-bearing paper pages and all illustration-bearing pages inspected individually. Individual scheme renders check split boundaries, the printed conflict and the criteria table; other narrative pages read in full extracted text with overview layout. No missing scheme or recording.",
+  "markTotalChecks": [
+    {
+      "topic": 1,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 1,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 2,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 2
+    },
+    {
+      "topic": 3,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 3,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 4,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 3
+    },
+    {
+      "topic": 5,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 5,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 6,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 4
+    },
+    {
+      "topic": 7,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 7,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 5
+    },
+    {
+      "topic": 8,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 8,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 6
+    },
+    {
+      "topic": 9,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 9,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 7
+    },
+    {
+      "topic": 10,
+      "question": 1,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 2,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 3,
+      "expectedMarks": 50,
+      "paperPage": 8
+    },
+    {
+      "topic": 10,
+      "question": 4,
+      "expectedMarks": 50,
+      "paperPage": 8
+    }
+  ],
+  "asks": [
+    {
+      "address": "T1 Q(i)(a)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 35,
+      "markingCriteria": {
+        "Engagement": 14,
+        "Development": 14,
+        "Overall Evaluation": 7
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T1 Q(i)(b)",
+      "topic": 1,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 15
+    },
+    {
+      "address": "T1 Q(ii)(a)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 4,
+      "marks": 35,
+      "schemeContinuationPages": [
+        5
+      ]
+    },
+    {
+      "address": "T1 Q(ii)(b)",
+      "topic": 1,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 15
+    },
+    {
+      "address": "T1 Q(iii)",
+      "topic": 1,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 2,
+      "schemePage": 5,
+      "marks": 50,
+      "schemeContinuationPages": [
+        6
+      ],
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T1 Q(iv)",
+      "topic": 1,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T2 Q(i)(a)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 6,
+      "marks": 20
+    },
+    {
+      "address": "T2 Q(i)(b)",
+      "topic": 2,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 30
+    },
+    {
+      "address": "T2 Q(ii)(a)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 30
+    },
+    {
+      "address": "T2 Q(ii)(b)",
+      "topic": 2,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 7,
+      "marks": 20,
+      "schemeContinuationPages": [
+        8
+      ]
+    },
+    {
+      "address": "T2 Q(iii)(a)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25
+    },
+    {
+      "address": "T2 Q(iii)(b)",
+      "topic": 2,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 2,
+      "schemePage": 8,
+      "marks": 25,
+      "schemeContinuationPages": [
+        9
+      ]
+    },
+    {
+      "address": "T2 Q(iv)",
+      "topic": 2,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 2,
+      "schemePage": 9,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T3 Q(i)(a)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 9,
+      "marks": 35,
+      "schemeContinuationPages": [
+        10
+      ]
+    },
+    {
+      "address": "T3 Q(i)(b)",
+      "topic": 3,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 15
+    },
+    {
+      "address": "T3 Q(ii)",
+      "topic": 3,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 3,
+      "schemePage": 10,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T3 Q(iii)(a)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 20
+    },
+    {
+      "address": "T3 Q(iii)(b)",
+      "topic": 3,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 30
+    },
+    {
+      "address": "T3 Q(iv)(a)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 11,
+      "marks": 30
+    },
+    {
+      "address": "T3 Q(iv)(b)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 12,
+      "marks": 10
+    },
+    {
+      "address": "T3 Q(iv)(c)",
+      "topic": 3,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 12,
+      "marks": 10
+    },
+    {
+      "address": "T4 Q(i)(a)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 12,
+      "marks": 20
+    },
+    {
+      "address": "T4 Q(i)(b)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 12,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(i)(c)",
+      "topic": 4,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 3,
+      "schemePage": 12,
+      "marks": 15,
+      "schemeContinuationPages": [
+        13
+      ]
+    },
+    {
+      "address": "T4 Q(ii)(a)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 13,
+      "marks": 35
+    },
+    {
+      "address": "T4 Q(ii)(b)",
+      "topic": 4,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 13,
+      "marks": 15
+    },
+    {
+      "address": "T4 Q(iii)(a)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 3,
+      "schemePage": 13,
+      "marks": 30,
+      "schemeContinuationPages": [
+        14
+      ]
+    },
+    {
+      "address": "T4 Q(iii)(b)",
+      "topic": 4,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 3,
+      "schemePage": 14,
+      "marks": 20
+    },
+    {
+      "address": "T4 Q(iv)",
+      "topic": 4,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 3,
+      "schemePage": 14,
+      "marks": 50,
+      "schemeContinuationPages": [
+        15
+      ],
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T5 Q(i)(a)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 30
+    },
+    {
+      "address": "T5 Q(i)(b)",
+      "topic": 5,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 15,
+      "marks": 20,
+      "schemeContinuationPages": [
+        16
+      ]
+    },
+    {
+      "address": "T5 Q(ii)",
+      "topic": 5,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 4,
+      "schemePage": 16,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T5 Q(iii)(a-place)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a-place",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 16,
+      "marks": 5,
+      "schemeContinuationPages": [
+        17
+      ],
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "allocationInterpretation": "Paper separately asks place and jailors\u2019 attitudes. The ordered scheme gives three points (5, 10, 10): location fact 5, attitudes together 20. Do not create one card per jailor or a further unprinted question."
+    },
+    {
+      "address": "T5 Q(iii)(a-jailors-attitudes)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a-jailors-attitudes",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 16,
+      "marks": 20,
+      "schemeContinuationPages": [
+        17
+      ],
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "allocationInterpretation": "Paper separately asks place and jailors\u2019 attitudes. The ordered scheme gives three points (5, 10, 10): location fact 5, attitudes together 20. Do not create one card per jailor or a further unprinted question."
+    },
+    {
+      "address": "T5 Q(iii)(b)",
+      "topic": 5,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 17,
+      "marks": 25
+    },
+    {
+      "address": "T5 Q(iv)",
+      "topic": 5,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 4,
+      "schemePage": 17,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T6 Q(i)(a-odysseus)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-odysseus",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 18,
+      "marks": 5,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T6 Q(i)(a-aeneas)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-aeneas",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 18,
+      "marks": 5,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T6 Q(i)(b)",
+      "topic": 6,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 18,
+      "marks": 40,
+      "schemeContinuationPages": [
+        19
+      ],
+      "markingCriteria": {
+        "Engagement": 16,
+        "Development": 16,
+        "Overall Evaluation": 8
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T6 Q(ii)(a-poseidon)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a-poseidon",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 19,
+      "marks": 10,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T6 Q(ii)(a-athena)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a-athena",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 19,
+      "marks": 10,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T6 Q(ii)(b)",
+      "topic": 6,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 19,
+      "marks": 30,
+      "schemeContinuationPages": [
+        20
+      ]
+    },
+    {
+      "address": "T6 Q(iii)(a)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 4,
+      "schemePage": 20,
+      "marks": 25
+    },
+    {
+      "address": "T6 Q(iii)(b)",
+      "topic": 6,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 4,
+      "schemePage": 20,
+      "marks": 25,
+      "schemeContinuationPages": [
+        21
+      ]
+    },
+    {
+      "address": "T6 Q(iv)",
+      "topic": 6,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "",
+      "sourcePart": "",
+      "paperPage": 4,
+      "schemePage": 21,
+      "marks": 50,
+      "markingCriteria": {
+        "Engagement": 20,
+        "Development": 20,
+        "Overall Evaluation": 10
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T7 Q(i)(a)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 21,
+      "marks": 35,
+      "schemeContinuationPages": [
+        22
+      ],
+      "markingCriteria": {
+        "Engagement": 14,
+        "Development": 14,
+        "Overall Evaluation": 7
+      },
+      "criteriaPage": 36
+    },
+    {
+      "address": "T7 Q(i)(b)",
+      "topic": 7,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 22,
+      "marks": 15,
+      "schemeContinuationPages": [
+        23
+      ]
+    },
+    {
+      "address": "T7 Q(ii)(a)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 23,
+      "marks": 30
+    },
+    {
+      "address": "T7 Q(ii)(b)",
+      "topic": 7,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 23,
+      "marks": 20
+    },
+    {
+      "address": "T7 Q(iii)(a)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 23,
+      "marks": 30,
+      "schemeContinuationPages": [
+        24
+      ]
+    },
+    {
+      "address": "T7 Q(iii)(b)",
+      "topic": 7,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 24,
+      "marks": 20
+    },
+    {
+      "address": "T7 Q(iv)(a)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 5,
+      "schemePage": 24,
+      "marks": 35
+    },
+    {
+      "address": "T7 Q(iv)(b)",
+      "topic": 7,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 5,
+      "schemePage": 24,
+      "marks": 15,
+      "schemeContinuationPages": [
+        25
+      ]
+    },
+    {
+      "address": "T8 Q(i)(a)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 25,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(i)(b)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 25,
+      "marks": 10
+    },
+    {
+      "address": "T8 Q(i)(c)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 25,
+      "marks": 15
+    },
+    {
+      "address": "T8 Q(i)(d)",
+      "topic": 8,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "d",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 25,
+      "marks": 20
+    },
+    {
+      "address": "T8 Q(ii)(a)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 25,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 26,
+      "marks": 25
+    },
+    {
+      "address": "T8 Q(ii)(c)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 26,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "topic": 8,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "d",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 26,
+      "marks": 15
+    },
+    {
+      "address": "T8 Q(iii)(a)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 26,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 26,
+      "marks": 25,
+      "schemeContinuationPages": [
+        27
+      ]
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 27,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iii)(d)",
+      "topic": 8,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "d",
+      "sourcePart": "d",
+      "paperPage": 6,
+      "schemePage": 27,
+      "marks": 15,
+      "sourceConflict": "Paper p6 prints 15. Scheme PDF p27 prints (8, 7.) followed by (20 marks). Retain paper total 15 and quote both scheme figures in contextNote."
+    },
+    {
+      "address": "T8 Q(iv)(a-statue)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a-statue",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 27,
+      "marks": 5,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T8 Q(iv)(a-place)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a-place",
+      "sourcePart": "a",
+      "paperPage": 6,
+      "schemePage": 27,
+      "marks": 5,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T8 Q(iv)(b)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 6,
+      "schemePage": 27,
+      "marks": 5
+    },
+    {
+      "address": "T8 Q(iv)(c)",
+      "topic": 8,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 6,
+      "schemePage": 28,
+      "marks": 35
+    },
+    {
+      "address": "T9 Q(i)(a-sea-captain)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-sea-captain",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 28,
+      "marks": 15,
+      "schemeContinuationPages": [
+        29
+      ],
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T9 Q(i)(a-large-animal)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-large-animal",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 28,
+      "marks": 15,
+      "schemeContinuationPages": [
+        29
+      ],
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T9 Q(i)(b-sea-captain)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b-sea-captain",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 29,
+      "marks": 10,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T9 Q(i)(b-large-animal)",
+      "topic": 9,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b-large-animal",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 29,
+      "marks": 10,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring."
+    },
+    {
+      "address": "T9 Q(ii)(a)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 29,
+      "marks": 20
+    },
+    {
+      "address": "T9 Q(ii)(b)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 29,
+      "marks": 15,
+      "schemeContinuationPages": [
+        30
+      ]
+    },
+    {
+      "address": "T9 Q(ii)(c)",
+      "topic": 9,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 7,
+      "schemePage": 30,
+      "marks": 15
+    },
+    {
+      "address": "T9 Q(iii)(a-wealth)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a-wealth",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 30,
+      "marks": 13,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "allocationInterpretation": "The printed named order is wealth then poverty, followed by (13, 12). This first reading follows that order; no live mark change implied.",
+      "sharedMarkingCondition": "Maximum 20 marks for the combined answer if the potter is not mentioned. Preserve this condition across both asks; never independently grant the full 25 without it."
+    },
+    {
+      "address": "T9 Q(iii)(a-poverty)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a-poverty",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 30,
+      "marks": 12,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "allocationInterpretation": "The printed named order is wealth then poverty, followed by (13, 12). This first reading follows that order; no live mark change implied.",
+      "sharedMarkingCondition": "Maximum 20 marks for the combined answer if the potter is not mentioned. Preserve this condition across both asks; never independently grant the full 25 without it."
+    },
+    {
+      "address": "T9 Q(iii)(b)",
+      "topic": 9,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 30,
+      "marks": 25,
+      "schemeContinuationPages": [
+        31
+      ]
+    },
+    {
+      "address": "T9 Q(iv)(a)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 7,
+      "schemePage": 31,
+      "marks": 30
+    },
+    {
+      "address": "T9 Q(iv)(b)",
+      "topic": 9,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 7,
+      "schemePage": 31,
+      "marks": 20,
+      "schemeContinuationPages": [
+        32
+      ]
+    },
+    {
+      "address": "T10 Q(i)(a-aa)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-aa",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 3,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "figureLabel": "aa",
+      "figurePage": 4,
+      "figureNote": "Full Ostia plan required. Repeated a endpoints form one aa feature; repeated d labels identify one feature type. Preserve all printed labels, not only the asked five."
+    },
+    {
+      "address": "T10 Q(i)(a-d)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-d",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 3,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "figureLabel": "d",
+      "figurePage": 4,
+      "figureNote": "Full Ostia plan required. Repeated a endpoints form one aa feature; repeated d labels identify one feature type. Preserve all printed labels, not only the asked five."
+    },
+    {
+      "address": "T10 Q(i)(a-e)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-e",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 3,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "figureLabel": "e",
+      "figurePage": 4,
+      "figureNote": "Full Ostia plan required. Repeated a endpoints form one aa feature; repeated d labels identify one feature type. Preserve all printed labels, not only the asked five."
+    },
+    {
+      "address": "T10 Q(i)(a-f)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-f",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 3,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "figureLabel": "f",
+      "figurePage": 4,
+      "figureNote": "Full Ostia plan required. Repeated a endpoints form one aa feature; repeated d labels identify one feature type. Preserve all printed labels, not only the asked five."
+    },
+    {
+      "address": "T10 Q(i)(a-g)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "a-g",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 3,
+      "splitNote": "Distinct fixed responses and a printed scheme allocation; retain full original prompt and relevant shared context. Independent source review required before authoring.",
+      "figureLabel": "g",
+      "figurePage": 4,
+      "figureNote": "Full Ostia plan required. Repeated a endpoints form one aa feature; repeated d labels identify one feature type. Preserve all printed labels, not only the asked five."
+    },
+    {
+      "address": "T10 Q(i)(b)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(i)(c)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(i)(d)",
+      "topic": 10,
+      "question": 1,
+      "questionLabel": "i",
+      "part": "d",
+      "sourcePart": "d",
+      "paperPage": 8,
+      "schemePage": 32,
+      "marks": 10,
+      "schemeContinuationPages": [
+        33
+      ]
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 33,
+      "marks": 5
+    },
+    {
+      "address": "T10 Q(ii)(b)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 33,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(ii)(c)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 33,
+      "marks": 20
+    },
+    {
+      "address": "T10 Q(ii)(d)",
+      "topic": 10,
+      "question": 2,
+      "questionLabel": "ii",
+      "part": "d",
+      "sourcePart": "d",
+      "paperPage": 8,
+      "schemePage": 33,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iii)(a)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 5
+    },
+    {
+      "address": "T10 Q(iii)(b)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 30
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "topic": 10,
+      "question": 3,
+      "questionLabel": "iii",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "a",
+      "sourcePart": "a",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 10
+    },
+    {
+      "address": "T10 Q(iv)(b)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "b",
+      "sourcePart": "b",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 15
+    },
+    {
+      "address": "T10 Q(iv)(c)",
+      "topic": 10,
+      "question": 4,
+      "questionLabel": "iv",
+      "part": "c",
+      "sourcePart": "c",
+      "paperPage": 8,
+      "schemePage": 34,
+      "marks": 25,
+      "schemeContinuationPages": [
+        35
+      ]
+    }
+  ]
+}

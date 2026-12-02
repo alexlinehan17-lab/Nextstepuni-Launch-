@@ -1,0 +1,330 @@
+{
+  "updatedAt": "2026-11-30T20:43:45.981507+00:00",
+  "goalStatus": "Active: confirmed by get_goal after Alex resumed on 30 November 2026.",
+  "subject": {
+    "branch": "codex/classical-studies-20261130",
+    "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130",
+    "base": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "phase": "source-measurement-and-existing-card-reconciliation",
+    "coordinatorCount": 2599,
+    "independentCount": null,
+    "sittingsRead": [
+      {
+        "year": 2026,
+        "level": "hl",
+        "asks": 33,
+        "head": "6af4ec03641e814c27106157a5e7460da3f24e2f",
+        "pushed": true
+      },
+      {
+        "year": 2026,
+        "level": "ol",
+        "asks": 41,
+        "head": "e67b7dba99cb038bb08d81e4feffb2e46acad300",
+        "pushed": true
+      },
+      {
+        "year": 2025,
+        "level": "hl",
+        "asks": 33,
+        "head": "72b777056fc064d966f390ca96e9b0a0b7bf9853",
+        "pushed": true
+      },
+      {
+        "year": 2025,
+        "level": "ol",
+        "asks": 49,
+        "head": "d80c0cc363ba2731b4a38347bda978e5ac1e2ae1",
+        "pushed": true
+      },
+      {
+        "year": 2024,
+        "level": "hl",
+        "asks": 39,
+        "head": "61dd306fffeb22e1b50b51fe4190c4fa04b5819f",
+        "pushed": true
+      },
+      {
+        "year": 2024,
+        "level": "ol",
+        "asks": 52,
+        "record": "2024-ol/reading.json",
+        "head": "4562fbe2339d80db5eb55db8eb1632d806626dd9",
+        "pushed": true
+      },
+      {
+        "year": 2023,
+        "level": "hl",
+        "asks": 53,
+        "record": "2023-hl/reading.json",
+        "head": "a1201422fd81aa055b4a93e801fd41f792e65b9d",
+        "pushed": true
+      },
+      {
+        "year": 2023,
+        "level": "ol",
+        "asks": 54,
+        "record": "2023-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "08840ed7b81a59c0aa7d62248f8be65356ae2c37",
+        "pushed": true
+      },
+      {
+        "year": 2022,
+        "level": "hl",
+        "asks": 99,
+        "record": "2022-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "588005a4d448b54d5e8151e09ab282db90ed3f6d",
+        "pushed": true
+      },
+      {
+        "year": 2022,
+        "level": "ol",
+        "asks": 115,
+        "record": "2022-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "72745fc358692a1012db75bb995f9ad20a94b16e",
+        "pushed": true
+      },
+      {
+        "year": 2021,
+        "level": "hl",
+        "asks": 100,
+        "record": "2021-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "6049f3c08d0e3cfa1b50415f9723f897bcf084e2",
+        "pushed": true
+      },
+      {
+        "year": 2021,
+        "level": "ol",
+        "asks": 113,
+        "record": "2021-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "6e339067a47c327f449062a62c4f609a564d2301",
+        "pushed": true
+      },
+      {
+        "year": 2020,
+        "level": "hl",
+        "asks": 95,
+        "record": "2020-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "37156055fc14a4ab7e4d444d1e7b2c8f0688c3a4",
+        "pushed": true
+      },
+      {
+        "year": 2019,
+        "level": "hl",
+        "asks": 93,
+        "record": "2019-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "43199398adac3c6583f2279b26e7db0806ef97d8",
+        "pushed": true
+      },
+      {
+        "year": 2019,
+        "level": "ol",
+        "asks": 100,
+        "record": "2019-ol/reading.json",
+        "manualReadingHead": "7b569fc43518ef3e11611b4e482b29a74c08f053",
+        "manualReadingPushed": true,
+        "commit": "Comparison/integrity completed in this sitting verification commit; exact pushed head is recorded in the plans checkpoint.",
+        "head": "69023b4b4ca85b90881daed6e9def4d7184c1886",
+        "pushed": true
+      },
+      {
+        "year": 2018,
+        "level": "hl",
+        "asks": 93,
+        "record": "2018-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "118cf5c8e9ea9f4ef601ec310698c637a8f4d811",
+        "pushed": true
+      },
+      {
+        "year": 2018,
+        "level": "ol",
+        "asks": 108,
+        "record": "2018-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "948b1bc2aa84bbaba75664dc9d9f4517ec056a3c",
+        "pushed": true
+      },
+      {
+        "year": 2017,
+        "level": "hl",
+        "asks": 105,
+        "record": "2017-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "2d1a0d4ecad7633dd9cd2d0cbf5caf9228d9d4ff",
+        "pushed": true
+      },
+      {
+        "year": 2017,
+        "level": "ol",
+        "asks": 105,
+        "record": "2017-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "43c709042bdcd3bd5acf7d92e6390e594c5ecff7",
+        "pushed": true
+      },
+      {
+        "year": 2016,
+        "level": "hl",
+        "asks": 95,
+        "record": "2016-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "70b62ab298d709f9f87df9a13faf50ddb4d6ff0f",
+        "pushed": true
+      },
+      {
+        "year": 2016,
+        "level": "ol",
+        "asks": 101,
+        "record": "2016-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "166153c46c3f926ed1e30ff90134eee81d25ada2",
+        "pushed": true
+      },
+      {
+        "year": 2015,
+        "level": "hl",
+        "asks": 91,
+        "record": "2015-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "2e4567010f70f1ee480b1c300379b22c8e8f6ab7",
+        "pushed": true
+      },
+      {
+        "year": 2015,
+        "level": "ol",
+        "asks": 106,
+        "record": "2015-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "d699d14d8359b936b93684a43bc9c691208c8499",
+        "pushed": true
+      },
+      {
+        "year": 2014,
+        "level": "hl",
+        "asks": 101,
+        "record": "2014-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "5314e2e93a9317dd46b089db72ec91b1a8aefbe6",
+        "pushed": true
+      },
+      {
+        "year": 2014,
+        "level": "ol",
+        "asks": 105,
+        "record": "2014-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "0bd03e05f7e482b16fb4a96e34d7021362ba0658",
+        "pushed": true
+      },
+      {
+        "year": 2013,
+        "level": "hl",
+        "asks": 102,
+        "record": "2013-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "58221284a102b1170014e14595b8b40982811a82",
+        "pushed": true
+      },
+      {
+        "year": 2013,
+        "level": "ol",
+        "asks": 97,
+        "record": "2013-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "711e5ea745ec9c3edefdbca992772dc0d111ea81",
+        "pushed": true,
+        "sourceVerificationHead": "680d0b5741f2350a32b54926596dd65eb4be9bd7"
+      },
+      {
+        "year": 2012,
+        "level": "hl",
+        "asks": 89,
+        "record": "2012-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "e78fe535c146df68d18f1eb79647766a681ce480",
+        "pushed": true
+      },
+      {
+        "year": 2012,
+        "level": "ol",
+        "asks": 98,
+        "record": "2012-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "0d1c0e7737d2544788f0dfadfc4c2bd8e9c903c0",
+        "pushed": true
+      },
+      {
+        "year": 2011,
+        "level": "hl",
+        "asks": 92,
+        "record": "2011-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head is recorded in the plans checkpoint after push.",
+        "head": "3cf7cadce7256d8bc99095832f41ab53dba8a8d0",
+        "pushed": true
+      },
+      {
+        "year": 2010,
+        "level": "hl",
+        "asks": 92,
+        "record": "2010-hl/reading.json",
+        "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push.",
+        "head": "ef5cfe6d202acf51e69052d600adc628135acce8",
+        "pushed": true
+      },
+      {
+        "year": 2010,
+        "level": "ol",
+        "asks": 101,
+        "record": "2010-ol/reading.json",
+        "commit": "This sitting commit; exact pushed head recorded in plans checkpoint after push.",
+        "head": "ba54bde5b3ec091047cbca2929906c3434e58aa1",
+        "pushed": true
+      }
+    ],
+    "newCards": 0,
+    "inventoryHead": "094a7dd98b7eed877110eb7d011132a66f36bd42",
+    "inventoryPushed": true,
+    "sourceFilesListed": 99,
+    "sourceFilesLocal": 99,
+    "questionPapersLocal": 33,
+    "missingIllustrations": 0,
+    "next": "Recover 2011 Ordinary actual scheme and complete its reading; thirty-two complete first readings / 2750 asks, one incomplete among saved papers. Current archive checks for 2020 Ordinary/deferred sittings and sparse scheme guidance, independent review and whole-subject reconciliation precede authoring. No absence-of-scheme claim.",
+    "head": "70f9d21a5f844fa6020d92f3bdf18f7e71e6ed3b",
+    "asksCountedSoFar": 2750,
+    "pr": 460,
+    "prUrl": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/460",
+    "prHeadAtRecord": "70f9d21a5f844fa6020d92f3bdf18f7e71e6ed3b",
+    "papersStillUnread": 1,
+    "hostedSourceRecovery": "hosted-source-recovery.json",
+    "nominalSchemesLocal": 33,
+    "knownMislabelledSchemes": [
+      {
+        "sitting": "2011-ol",
+        "record": "2011-ol/SOURCE-ISSUE.md",
+        "status": "Actual scheme unresolved. Paper and illustrations fully inspected; 91 printed parts only, no scheme-supported ask count or reader run."
+      }
+    ],
+    "sourceIssueHead": "6792fc66d1843130846192cad76550343e165189",
+    "paperOnlyIncompleteReading": "2011-ol/paper-only-reading.json",
+    "additionalRecoveryChecks": "2011-ol/additional-recovery-checks-20261130.json",
+    "paperOnlyReadingHead": "70f9d21a5f844fa6020d92f3bdf18f7e71e6ed3b",
+    "existingCardSourceReview": "EXISTING-CARD-SOURCE-REVIEW.md",
+    "existingCardSourceMap": "existing-card-source-map.json",
+    "existingCardSourceIssues": "existing-card-source-issues.json",
+    "latestMirrorCheck": "2011-ol/stikleaf-recovery-check-20261130.json"
+  },
+  "applicationDataChanged": false,
+  "sourceOnly": true,
+  "laterSubjects": "Physics and Chemistry, Mandarin, Latin, Ancient Greek, Hebrew, both 2027 sample subjects remain in original order; check claims before starting each.",
+  "pendingEarlierSubjects": "Russian and LCVP release, scoring, same-heading navigation, recordings and reported source/filing decisions remain open.",
+  "recoveredFromThread": "01a2273e-cefe-73a3-8ccf-a740845e88ce",
+  "activeThread": "01a22d0f-7a50-7462-bda0-1b1a2dbd0eed"
+}

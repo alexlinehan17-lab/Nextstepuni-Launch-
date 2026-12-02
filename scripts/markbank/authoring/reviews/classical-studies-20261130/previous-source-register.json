@@ -1,0 +1,2094 @@
+{
+  "secName": "Classical Studies",
+  "secCode": "008",
+  "sittings": [
+    {
+      "year": 2010,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2010/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2010/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2010/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2010,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2010/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2010/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2010/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2011,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2011/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2011/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2011/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2011,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2011/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2011/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2011/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2012,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2012/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2012/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2012/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2012,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2012/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2012/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2012/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2013,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2013/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2013/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2013/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2013,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2013/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2013/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2013/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2014,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2014/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2014/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2014/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2014,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2014/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2014/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2014/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2015,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2015/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2015/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2015/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2015,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2015/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2015/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2015/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2016,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2016/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2016/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2016/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2016,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2016/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2016/LC008GLP004EV.pdf",
+          "inLocalCorpus": false,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2016/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2017,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2017/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2017/LC008ALP004EV.pdf",
+          "inLocalCorpus": false,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2017/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2017,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2017/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2017/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2017/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2018,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2018/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2018/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2018/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2018,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2018/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2018/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2018/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2019,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2019/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2019/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2019/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2019,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2019/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2019/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2019/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": "200"
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2020,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2020/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2020/LC008ALP004EV.pdf",
+          "inLocalCorpus": false,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2020/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2020,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [],
+      "scheme": [],
+      "audio": [],
+      "listeningBooklet": [],
+      "practicalAudio": [],
+      "schemeIrishOnly": [],
+      "inAppIndex": false,
+      "indexHasScheme": false,
+      "inFirebase": false,
+      "absent": true,
+      "absenceEvidence": [
+        "not in the 31 Aug 2026 archive listing"
+      ],
+      "probes": {}
+    },
+    {
+      "year": 2021,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2021/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2021/LC008ALP004EV.pdf",
+          "inLocalCorpus": false,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2021/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2021,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2021/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2021/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2021/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2022,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2022/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004EV.pdf",
+          "label": "Picture/Illustration / Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2022/LC008ALP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2022/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2022,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2022/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP004EV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2022/LC008GLP004EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2022/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2023,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2023/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004BV.pdf",
+          "label": "Picture/Illustration / Higher Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2023/LC008ALP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2023/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2023,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2023/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP004BV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2023/LC008GLP004BV.pdf",
+          "inLocalCorpus": false,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2023/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2024,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2024/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004BV.pdf",
+          "label": "Picture/Illustration / Higher Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2024/LC008ALP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2024/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2024,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP0004BV.pdf",
+          "label": "/ Ordinary Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2024/LC008GLP0004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2024/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2024/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2025,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2025/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004BV.pdf",
+          "label": "Picture/Illustration / Higher Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2025/LC008ALP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2025/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2025,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2025/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP004BV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2025/LC008GLP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2025/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2026,
+      "level": "Higher",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2026/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008ALP004BV.pdf",
+          "label": "Picture/Illustration / Higher Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2026/LC008ALP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008ALP000EV.pdf",
+          "label": "Higher Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2026/LC008ALP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    },
+    {
+      "year": 2026,
+      "level": "Ordinary",
+      "sitting": "june",
+      "paper": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2026/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        },
+        {
+          "fileid": "LC008GLP004BV.pdf",
+          "label": "Picture/Illustration / Ordinary Level (BV)",
+          "url": "https://www.examinations.ie/archive/exampapers/2026/LC008GLP004BV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "scheme": [
+        {
+          "fileid": "LC008GLP000EV.pdf",
+          "label": "Ordinary Level (EV)",
+          "url": "https://www.examinations.ie/archive/markingschemes/2026/LC008GLP000EV.pdf",
+          "inLocalCorpus": true,
+          "live": null
+        }
+      ],
+      "schemeIrishOnly": [],
+      "listeningBooklet": [],
+      "audio": [],
+      "practicalAudio": [],
+      "inAppIndex": true,
+      "indexHasScheme": true,
+      "inFirebase": true,
+      "absenceEvidence": []
+    }
+  ],
+  "exclusions": {
+    "total": 115,
+    "counts": {
+      "GRID_OR_MODEL/CONFIRMED": 96,
+      "GRID_OR_MODEL/WRONG": 4,
+      "NO_ANSWER/CONFIRMED": 15
+    },
+    "items": [
+      {
+        "ref": "2021 OL Topic 10(i) Q(d)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2021 OL Topic 9(iv) Q(c)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2022 HL Topic 7(iii) Q(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2022 OL Topic 10(iv) Q(c)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2022 OL Topic 3(ii) Q(c)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 HL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q12",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q13",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q14(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q14(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q16(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 HL Q16(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2023 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2023 OL Q1(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 OL Q1(d)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q10(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q11(a)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "WRONG",
+        "why": "2023 OL scheme PDF p.11 prints \"Indicative Answers: (i) Theatre: 1. theatron/ cavea/ auditorium/ seats 2. orchestra/ chorus space 3. parodos/ eisodos 4. skene/ set/ stage building (ii) Parthenon: 1. pediment 2. cult statue/Athena Parthenos 3. frieze/ Panathenaic Procession 4. cella/ naos\""
+      },
+      {
+        "ref": "2023 OL Q11(a)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "WRONG",
+        "why": "2023 OL scheme PDF p.11 prints \"Indicative Answers: (i) Theatre: 1. theatron/ cavea/ auditorium/ seats 2. orchestra/ chorus space 3. parodos/ eisodos 4. skene/ set/ stage building (ii) Parthenon: 1. pediment 2. cult statue/Athena Parthenos 3. frieze/ Panathenaic Procession 4. cella/ naos\""
+      },
+      {
+        "ref": "2023 OL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q12(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q12(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q13(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q13(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q14(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q14(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q16(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q16(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q4(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 OL Q4(d)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q5(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 OL Q7(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "scheme re-read (2023 OL PDF pp.6-11; 2021 OL quoted text): this part prints only an opinion/explanation band ladder or the common essay grid; 2023 OL Q10(b) lists only generic guidance (\"Knowledge of Horace's views\")"
+      },
+      {
+        "ref": "2023 OL Q8(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 OL Q8(c)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2023 OL Q9(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2024 HL Q1(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2024 HL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q12",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q13",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q14(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q14(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q16(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q16(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2024 HL Q7(a)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2024 HL Q9(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2024 OL Q1(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q1(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q10(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q11(a)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "WRONG",
+        "why": "2024 OL scheme (Question 11(a)) prints example answers: \"e.g. (i) arch, arcade, velarium, arena, emperor's box ... (ii) spina, obelisk, carceres, turning post\" (the exclusion quotes the Q12-16 essay grid instead)"
+      },
+      {
+        "ref": "2024 OL Q11(a)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "WRONG",
+        "why": "2024 OL scheme (Question 11(a)) prints example answers: \"e.g. (i) arch, arcade, velarium, arena, emperor's box ... (ii) spina, obelisk, carceres, turning post\" (the exclusion quotes the Q12-16 essay grid instead)"
+      },
+      {
+        "ref": "2024 OL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q12",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q13(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q13(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q14",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q16",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2024 OL Q2(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q3(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q4(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q5(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q5(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q7(c)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q7(c)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q7(c)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q7(c)(iv)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q7(c)(v)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q8(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q9(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q9(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q9(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2024 OL Q9(d)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2024 OL scheme re-read: this part prints only its marks or a band ladder (\"2 marks each\", \"any one valid point\", \"1-5 very basic ... 6-10 partial/full\"), no answer content"
+      },
+      {
+        "ref": "2025 HL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q12(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q12(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q13",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q14",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q16",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme: Q11(b)-Q16 use one common essay grid and print no indicative material after it (checked all three schemes)"
+      },
+      {
+        "ref": "2025 HL Q2(c)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2025 HL Q3(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 HL Q5(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 HL Q5(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 HL Q7(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme prints Question 7 as one 20-mark allocation (\"Any three strategies ... 7+7+6, in any order\") with explanation bands and no answer content"
+      },
+      {
+        "ref": "2025 HL Q7(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme prints Question 7 as one 20-mark allocation (\"Any three strategies ... 7+7+6, in any order\") with explanation bands and no answer content"
+      },
+      {
+        "ref": "2025 HL Q8(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 HL Q9(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 HL Q9(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 HL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q1(b)",
+        "cls": "NO_ANSWER",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "the scheme text quoted in the exclusion is marking guidance only; 2024 HL Q7(a) and 2023 OL Q4(b) re-read in the PDF and confirmed"
+      },
+      {
+        "ref": "2025 OL Q1(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q10(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q11(a)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q11(b)(i)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q11(b)(ii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q11(b)(iii)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q12",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2025 OL Q13",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2025 OL Q14",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2025 OL Q15",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2025 OL Q16",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "verdict": "CONFIRMED",
+        "why": "OL essay questions 12-16 use one common grid (\"Development of material ... Overall quality\"); no answer content"
+      },
+      {
+        "ref": "2025 OL Q2(b)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q2(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q3(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      },
+      {
+        "ref": "2025 OL Q7(c)",
+        "cls": "GRID_OR_MODEL",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "verdict": "CONFIRMED",
+        "why": "2025 OL scheme re-read: this part prints only a band ladder or mark split, no answer content or indicative material"
+      }
+    ]
+  }
+}

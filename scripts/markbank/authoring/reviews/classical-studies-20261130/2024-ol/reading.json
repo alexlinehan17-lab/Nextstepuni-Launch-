@@ -1,0 +1,672 @@
+{
+  "sitting": "2024-ol",
+  "readAt": "2026-11-30T13:03:47.991065+00:00",
+  "method": "Independent visual paper reading plus scheme cross-check, recorded before existing-reader output",
+  "asksCounted": 52,
+  "newCardsAuthored": 0,
+  "questionPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "paperXPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "schemePagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "individualQuestionRendersInspected": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    21
+  ],
+  "individualWrittenSchemeRendersInspected": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "individualIllustrationRendersInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "inspectionNote": "Complete overview sheets and extracted text inspected; question-bearing pages and written scheme additionally inspected as individual renders. Paper X page 6 is the same source in Irish, not an additional English ask.",
+  "workedExamplesNotAsks": [
+    {
+      "paperPage": 3,
+      "field": "Q1(a), Image A, Roman Name",
+      "printedAnswer": "Mercury",
+      "rule": "CARD-STANDARD 10d"
+    }
+  ],
+  "asks": [
+    {
+      "address": "Q1(a-image-a-greek-name)",
+      "question": 1,
+      "part": "a-image-a-greek-name",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "note": "Fixed fact field. Image A Roman name Mercury is already printed and is not an ask."
+    },
+    {
+      "address": "Q1(a-image-a-symbol)",
+      "question": 1,
+      "part": "a-image-a-symbol",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "note": "Fixed fact field. Image A Roman name Mercury is already printed and is not an ask."
+    },
+    {
+      "address": "Q1(a-image-b-greek-name)",
+      "question": 1,
+      "part": "a-image-b-greek-name",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "note": "Fixed fact field. Image A Roman name Mercury is already printed and is not an ask."
+    },
+    {
+      "address": "Q1(a-image-b-roman-name)",
+      "question": 1,
+      "part": "a-image-b-roman-name",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "note": "Fixed fact field. Image A Roman name Mercury is already printed and is not an ask."
+    },
+    {
+      "address": "Q1(a-image-b-symbol)",
+      "question": 1,
+      "part": "a-image-b-symbol",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "note": "Fixed fact field. Image A Roman name Mercury is already printed and is not an ask."
+    },
+    {
+      "address": "Q1(b)",
+      "question": 1,
+      "part": "b",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 10
+    },
+    {
+      "address": "Q1(c-god-name)",
+      "question": 1,
+      "part": "c-god-name",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "context": "Retain the original choice of another god/goddess and any studied text."
+    },
+    {
+      "address": "Q1(c-text-name)",
+      "question": 1,
+      "part": "c-text-name",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 2,
+      "context": "Retain the original choice of another god/goddess and any studied text."
+    },
+    {
+      "address": "Q1(c-role)",
+      "question": 1,
+      "part": "c-role",
+      "paperPage": 3,
+      "schemePage": 6,
+      "marks": 6,
+      "context": "Retain the original choice of another god/goddess and any studied text."
+    },
+    {
+      "address": "Q2(a)",
+      "question": 2,
+      "part": "a",
+      "paperPage": 4,
+      "schemePage": 6,
+      "marks": 10,
+      "responseCount": 2,
+      "markingPerResponse": {
+        "name": 1,
+        "description": "1-4"
+      },
+      "note": "Any two chosen architectural features: retain choice and both descriptions together."
+    },
+    {
+      "address": "Q2(b)",
+      "question": 2,
+      "part": "b",
+      "paperPage": 5,
+      "schemePage": 6,
+      "marks": 8,
+      "choice": {
+        "answer": 4,
+        "options": [
+          "Name",
+          "Location",
+          "Commissioner",
+          "Material",
+          "Deity",
+          "Religious festival",
+          "Years"
+        ],
+        "keepTogether": true
+      },
+      "marksPerResponse": 2
+    },
+    {
+      "address": "Q2(c)",
+      "question": 2,
+      "part": "c",
+      "paperPage": 5,
+      "schemePage": 6,
+      "marks": 12
+    },
+    {
+      "address": "Q3(a)",
+      "question": 3,
+      "part": "a",
+      "paperPage": 6,
+      "schemePage": 6,
+      "marks": 4
+    },
+    {
+      "address": "Q3(b)",
+      "question": 3,
+      "part": "b",
+      "paperPage": 6,
+      "schemePage": 6,
+      "marks": 2,
+      "markingComponents": [
+        1,
+        1
+      ],
+      "note": "One compound identity of the chorus, not two separately requested answers."
+    },
+    {
+      "address": "Q3(c)",
+      "question": 3,
+      "part": "c",
+      "paperPage": 6,
+      "schemePage": 6,
+      "marks": 12
+    },
+    {
+      "address": "Q3(d)",
+      "question": 3,
+      "part": "d",
+      "paperPage": 6,
+      "schemePage": 6,
+      "marks": 12
+    },
+    {
+      "address": "Q4(a)",
+      "question": 4,
+      "part": "a",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 6,
+      "responseCount": 3,
+      "marksPerResponse": 2,
+      "note": "Three chosen similarities; no fixed independent subquestions."
+    },
+    {
+      "address": "Q4(b)",
+      "question": 4,
+      "part": "b",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 9,
+      "printedConflict": {
+        "totalLine": "(b) 9 marks, banded:",
+        "bandLine": "1-5: basic (general); 6-10 good (specific) or 2 points"
+      },
+      "note": "Keep printed total 9; quote the conflicting band in contextNote after reveal."
+    },
+    {
+      "address": "Q4(c)",
+      "question": 4,
+      "part": "c",
+      "paperPage": 7,
+      "schemePage": 7,
+      "marks": 15
+    },
+    {
+      "address": "Q5(a)",
+      "question": 5,
+      "part": "a",
+      "paperPage": 8,
+      "schemePage": 7,
+      "marks": 10
+    },
+    {
+      "address": "Q5(b)",
+      "question": 5,
+      "part": "b",
+      "paperPage": 8,
+      "schemePage": 7,
+      "marks": 5
+    },
+    {
+      "address": "Q5(c)",
+      "question": 5,
+      "part": "c",
+      "paperPage": 8,
+      "schemePage": 7,
+      "marks": 15
+    },
+    {
+      "address": "Q6(a)",
+      "question": 6,
+      "part": "a",
+      "paperPage": 9,
+      "schemePage": 7,
+      "marks": 10,
+      "illustrationPages": [
+        5
+      ]
+    },
+    {
+      "address": "Q6(b)",
+      "question": 6,
+      "part": "b",
+      "paperPage": 9,
+      "schemePage": 7,
+      "marks": 10,
+      "illustrationPages": [
+        5
+      ]
+    },
+    {
+      "address": "Q6(c)",
+      "question": 6,
+      "part": "c",
+      "paperPage": 9,
+      "schemePage": 8,
+      "marks": 10,
+      "illustrationPages": [
+        5
+      ]
+    },
+    {
+      "address": "Q7(a)",
+      "question": 7,
+      "part": "a",
+      "paperPage": 10,
+      "schemePage": 8,
+      "marks": 12
+    },
+    {
+      "address": "Q7(b)",
+      "question": 7,
+      "part": "b",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 8
+    },
+    {
+      "address": "Q7(c-i)",
+      "question": 7,
+      "part": "c-i",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 2,
+      "printedStem": "Where does Dido live?",
+      "note": "Paper explicitly says five questions; each has its own stem and 2 marks. CARD-STANDARD 10c clarification applies. Keep all three options with each question; scheme prints no answers."
+    },
+    {
+      "address": "Q7(c-ii)",
+      "question": 7,
+      "part": "c-ii",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 2,
+      "printedStem": "Who is Dido?",
+      "note": "Paper explicitly says five questions; each has its own stem and 2 marks. CARD-STANDARD 10c clarification applies. Keep all three options with each question; scheme prints no answers."
+    },
+    {
+      "address": "Q7(c-iii)",
+      "question": 7,
+      "part": "c-iii",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 2,
+      "printedStem": "Which goddess supports Dido?",
+      "note": "Paper explicitly says five questions; each has its own stem and 2 marks. CARD-STANDARD 10c clarification applies. Keep all three options with each question; scheme prints no answers."
+    },
+    {
+      "address": "Q7(c-iv)",
+      "question": 7,
+      "part": "c-iv",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 2,
+      "printedStem": "Who is Dido’s sister?",
+      "note": "Paper explicitly says five questions; each has its own stem and 2 marks. CARD-STANDARD 10c clarification applies. Keep all three options with each question; scheme prints no answers."
+    },
+    {
+      "address": "Q7(c-v)",
+      "question": 7,
+      "part": "c-v",
+      "paperPage": 11,
+      "schemePage": 8,
+      "marks": 2,
+      "printedStem": "How does Dido die?",
+      "note": "Paper explicitly says five questions; each has its own stem and 2 marks. CARD-STANDARD 10c clarification applies. Keep all three options with each question; scheme prints no answers."
+    },
+    {
+      "address": "Q8(a)",
+      "question": 8,
+      "part": "a",
+      "paperPage": 12,
+      "schemePage": 8,
+      "marks": 6,
+      "responseCount": 3,
+      "marksPerResponse": 2
+    },
+    {
+      "address": "Q8(b-title)",
+      "question": 8,
+      "part": "b-title",
+      "paperPage": 12,
+      "schemePage": 8,
+      "marks": 2
+    },
+    {
+      "address": "Q8(b-discussion)",
+      "question": 8,
+      "part": "b-discussion",
+      "paperPage": 12,
+      "schemePage": 8,
+      "marks": 10
+    },
+    {
+      "address": "Q8(c-message)",
+      "question": 8,
+      "part": "c-message",
+      "paperPage": 12,
+      "schemePage": 8,
+      "marks": 2
+    },
+    {
+      "address": "Q8(c-explanation)",
+      "question": 8,
+      "part": "c-explanation",
+      "paperPage": 12,
+      "schemePage": 8,
+      "marks": 10
+    },
+    {
+      "address": "Q9(a)",
+      "question": 9,
+      "part": "a",
+      "paperPage": 13,
+      "schemePage": 9,
+      "marks": 8
+    },
+    {
+      "address": "Q9(b)",
+      "question": 9,
+      "part": "b",
+      "paperPage": 13,
+      "schemePage": 9,
+      "marks": 15
+    },
+    {
+      "address": "Q9(c)",
+      "question": 9,
+      "part": "c",
+      "paperPage": 13,
+      "schemePage": 9,
+      "marks": 4
+    },
+    {
+      "address": "Q9(d)",
+      "question": 9,
+      "part": "d",
+      "paperPage": 13,
+      "schemePage": 9,
+      "marks": 3,
+      "matchingRows": 3,
+      "note": "One matching task using supplied Biography/Epic/History; retain entire table."
+    },
+    {
+      "address": "Q10(a)",
+      "question": 10,
+      "part": "a",
+      "paperPage": 14,
+      "schemePage": 9,
+      "marks": 10,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "Aeneas",
+          "Odysseus",
+          "Neoptolemus",
+          "Jason",
+          "Creon"
+        ],
+        "keepTogether": true
+      }
+    },
+    {
+      "address": "Q10(b-alexander)",
+      "question": 10,
+      "part": "b-alexander",
+      "paperPage": 14,
+      "schemePage": 9,
+      "marks": 10,
+      "responseCount": 2,
+      "markingComponents": [
+        "1-6",
+        "1-4"
+      ],
+      "contextPages": [
+        14,
+        15
+      ],
+      "note": "Fixed leader, two chosen examples: keep both examples for this leader together. Do not assign a fixed 6/4 to first/second response."
+    },
+    {
+      "address": "Q10(b-caesar)",
+      "question": 10,
+      "part": "b-caesar",
+      "paperPage": 15,
+      "schemePage": 9,
+      "marks": 10,
+      "responseCount": 2,
+      "markingComponents": [
+        "1-6",
+        "1-4"
+      ],
+      "contextPages": [
+        14,
+        15
+      ],
+      "note": "Fixed leader, two chosen examples: keep both examples for this leader together. Do not assign a fixed 6/4 to first/second response."
+    },
+    {
+      "address": "Q11(a)",
+      "question": 11,
+      "part": "a",
+      "paperPage": 16,
+      "schemePage": 10,
+      "marks": 20,
+      "paperContinuationPages": [
+        17
+      ],
+      "choice": {
+        "answer": 1,
+        "options": [
+          "Image Y, Colosseum",
+          "Image Z, Circus Maximus"
+        ],
+        "keepTogether": true
+      },
+      "responseCount": 4,
+      "marksPerResponse": 5,
+      "note": "Both figures are embedded in main paper, not Paper X; scheme gives actual architectural terms for each."
+    },
+    {
+      "address": "Q11(b)",
+      "question": 11,
+      "part": "b",
+      "paperPage": 18,
+      "schemePage": 10,
+      "marks": 30,
+      "choice": {
+        "answer": 1,
+        "options": [
+          "i",
+          "ii",
+          "iii"
+        ],
+        "keepTogether": true
+      },
+      "markingComponents": {
+        "Development of material": 20,
+        "Overall quality": 10
+      }
+    },
+    {
+      "address": "Q12",
+      "question": 12,
+      "part": "",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": 50,
+      "schemeContinuationPages": [
+        12
+      ]
+    },
+    {
+      "address": "Q13(a)",
+      "question": 13,
+      "part": "a",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 13",
+        "totalMarks": 50,
+        "schemePage": 11
+      },
+      "note": "No printed allocation to a/b. Preserve both-part development/quality conditions and prohibition on double counting."
+    },
+    {
+      "address": "Q13(b)",
+      "question": 13,
+      "part": "b",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": null,
+      "sharedQuestionMarks": {
+        "label": "Question 13",
+        "totalMarks": 50,
+        "schemePage": 11
+      },
+      "note": "No printed allocation to a/b. Preserve both-part development/quality conditions and prohibition on double counting."
+    },
+    {
+      "address": "Q14",
+      "question": 14,
+      "part": "",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": 50,
+      "schemeContinuationPages": [
+        12
+      ]
+    },
+    {
+      "address": "Q15",
+      "question": 15,
+      "part": "",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": 50,
+      "schemeContinuationPages": [
+        12
+      ]
+    },
+    {
+      "address": "Q16",
+      "question": 16,
+      "part": "",
+      "paperPage": 21,
+      "schemePage": 11,
+      "marks": 50,
+      "schemeContinuationPages": [
+        12
+      ]
+    }
+  ]
+}
