@@ -125,6 +125,26 @@ try {
       await frame.getByText(`Your SEC scale award is ${total} of ${total} marks`, { exact: false }).waitFor();
       await shot(`${name}-selected-full-credit`);
     }
+    if (card.id === 'cons-2011-hl-q3-b' || card.id === 'cons-2011-hl-q3-complete') {
+      const figures = pane.locator('.mb-figzoom-open');
+      assert.equal(await figures.count(), 2, `${name}: question and complete scheme guide attached`);
+      await figures.last().click();
+      const enlarged = frame.locator('.mb-figzoom-dialog'); await enlarged.waitFor();
+      await enlarged.locator('img').evaluate(image => image.decode());
+      const stage = enlarged.locator('.mb-figzoom-stage');
+      await shot(`${name}-complete-guide-fit`);
+      for (let step = 0; step < 12 && await enlarged.getByRole('button', { name: 'Zoom in', exact: true }).isEnabled(); step++) {
+        await enlarged.getByRole('button', { name: 'Zoom in', exact: true }).click();
+      }
+      assert.ok(await stage.getAttribute('data-zoomed') === 'true');
+      for (const fraction of [0, 0.25, 0.5, 0.75, 1]) {
+        await stage.evaluate((element, value) => { element.scrollTop = value * (element.scrollHeight - element.clientHeight); element.scrollLeft = 0; }, fraction);
+        await shot(`${name}-complete-guide-zoom-${fraction}-left`);
+        await stage.evaluate(element => { element.scrollLeft = element.scrollWidth; });
+        await shot(`${name}-complete-guide-zoom-${fraction}-right`);
+      }
+      await enlarged.getByRole('button', { name: 'Close enlarged figure', exact: true }).click();
+    }
     assert.ok(readers.length > 0, `${name}: inspected a real source attachment`);
     results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, revealed: true });
     console.log(`READER ${name}: question, all source pages and scheme captured`);
