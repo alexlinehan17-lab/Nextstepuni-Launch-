@@ -7,7 +7,7 @@ const params = new URLSearchParams(location.search);
 const id=params.get('card') || 'maths-2026-hl-p2-q1-a';
 if(params.get('dark'))document.documentElement.classList.add('dark');
 const families = [
-  {prefix:'ara-',load:()=>import('./scripts/markbank/audit-20261130/arabic-grid-review.json').then(m=>[m.default.card as SecCard])},
+  {prefix:'ara-',load:()=>Promise.all([import('./scripts/markbank/audit-20261130/arabic-grid-review.json').then(m=>[m.default.card as SecCard]),import('./components/MarkBank/cards/arabic/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'maths-',load:()=>Promise.all([import('./components/MarkBank/cards/maths/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/maths/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
   {prefix:'am-',load:()=>Promise.all([import('./components/MarkBank/cards/applied-maths/reviewed').then(m=>m.REVIEWED_CARDS)]).then(decks=>decks.flat())},
   {prefix:'agsci-',load:()=>Promise.all([import('./components/MarkBank/cards/agricultural-science/higher').then(m=>m.CARDS)]).then(decks=>decks.flat())},

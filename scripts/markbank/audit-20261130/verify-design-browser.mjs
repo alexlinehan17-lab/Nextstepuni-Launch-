@@ -130,7 +130,20 @@ try {
     await button.click();
     const dialog = page.locator('.mb-figzoom-dialog');
     await dialog.waitFor({ state: 'visible' });
-    await page.waitForFunction(() => { const img = document.querySelector('.mb-figzoom-canvas img'); return img?.complete && img.naturalWidth > 0 && img.clientWidth > 0; });
+    // Loaded pixels alone are insufficient: FigureViewer deliberately hides the
+    // image until the first fit calculation completes. Await that actual state.
+    const fittedImage = dialog.locator('.mb-figzoom-canvas img');
+    await fittedImage.waitFor({ state: 'visible' });
+    await fittedImage.evaluate(async img => { await img.decode(); });
+    await page.waitForFunction(() => {
+      const img = document.querySelector('.mb-figzoom-canvas img');
+      const stage = document.querySelector('.mb-figzoom-stage');
+      if (!img || !stage || !img.style.width || !img.style.height) return false;
+      const box = img.getBoundingClientRect(), frame = stage.getBoundingClientRect();
+      return img.complete && img.naturalWidth > 0 && getComputedStyle(img).visibility === 'visible'
+        && box.width > 0 && box.height > 0 && box.left >= frame.left - 1
+        && box.right <= frame.right + 1 && box.top >= frame.top - 1 && box.bottom <= frame.bottom + 1;
+    });
     await page.screenshot({ path: resolve(output, `${name}-figure-fit.png`), animations: 'disabled' });
     for (let i = 0; i < 3; i++) {
       const plus = dialog.getByRole('button', { name: 'Zoom in', exact: true });
@@ -200,12 +213,58 @@ try {
         await page.getByRole('button', { name: /Write the equilibrium constant/ }).click();
         await page.getByText(/You claimed 6 of 6 marks/).waitFor();
       } else {
+        await captureScrolls(name, 'answer-untouched');
+        const [definition, property] = primary.assessmentFollowup.separatePoints;
+        await page.getByRole('button', { name: property, exact: true }).click();
+        await page.getByText(/You claimed 3 of 5 marks/).waitFor();
+        await captureScrolls(name, 'answer-property-three');
+        await page.getByRole('button', { name: property, exact: true }).click();
+        await page.getByRole('button', { name: definition, exact: true }).click();
+        await page.getByText(/You claimed 3 of 5 marks/).waitFor();
+        await captureScrolls(name, 'answer-definition-three');
+        await page.getByRole('button', { name: property, exact: true }).click();
+        await page.getByText(/You claimed 5 of 5 marks/).waitFor();
         await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-guidance`, primary.correction.set.additionalSourceMaterials[0], viewport.width === 390 ? 200 : 100);
       }
       await captureScrolls(name, 'answer');
       assert.equal(await page.evaluate(() => window.auditGrades.length), 0);
       results.push({ cardId: id, viewport, theme, geometry, sourceScope: 'Own original question and required context; scheme hidden until reveal', visualAcceptance: 'Requires actual screenshot inspection' });
       console.log(`REVIEW ${name}: exact question, answer placement and route state checked`);
+    }
+  }
+
+  const arabic = JSON.parse(await readFile('scripts/markbank/audit-20261130/arabic-original-issues.json', 'utf8'));
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
+    await page.setViewportSize(viewport);
+    for (const theme of ['light', 'dark']) for (const item of arabic.cards) {
+      const id = item.cardId, name = `${id}-${viewport.width}-${theme}`;
+      await page.goto(`http://127.0.0.1:8327/.audit-markbank.html?card=${id}${theme === 'dark' ? '&dark=1' : ''}`);
+      await page.locator('.mb-paper-session').waitFor({ state: 'visible' });
+      await page.evaluate(() => document.fonts.ready);
+      await page.waitForFunction(() => [...document.querySelectorAll('.mb-paper-session img')].every(img => img.complete && img.naturalWidth > 0));
+      const geometry = await page.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
+      assert.equal(await page.getByText('ORIGINAL MARKING GUIDANCE', { exact: true }).count(), 0, 'Own scheme hidden before reveal');
+      const question = page.getByTestId('mark-bank-question-text');
+      assert.equal(await question.getAttribute('dir'), 'auto');
+      if (id === 'ara-2021-ol-q10-d') assert.ok((await question.textContent()).includes('(فنجانَ - فنجانِ - فنجانُ)'));
+      await captureScrolls(name, 'question');
+      await captureReader(page.getByRole('button', { name: /Read OFFICIAL SOURCE/i }), `${name}-question`, item.binding, viewport.width === 390 ? 200 : 100);
+      if (id === 'ara-2023-ol-q12-b') await captureFigure(page.getByRole('button', { name: 'Enlarge: Printed question', exact: true }), `${name}-question`);
+      await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
+      await captureScrolls(name, 'answer-untouched');
+      const answer = item.correction.set.rows?.[0].verbatim ?? item.authoredBefore.rows[0].verbatim;
+      const award = page.locator('button.mb-claim-row').filter({ hasText: answer });
+      assert.equal(await award.count(), 1, 'One complete original answer row');
+      await award.waitFor();
+      await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-guidance`, item.correction.set.additionalSourceMaterials[0], viewport.width === 390 ? 200 : 100);
+      await award.click();
+      await page.getByText(/You claimed 3 of 3 marks/).waitFor();
+      await captureScrolls(name, 'answer-full');
+      await page.getByRole('button', { name: 'Got it', exact: true }).click();
+      assert.deepEqual(await page.evaluate(() => window.auditGrades), [{ cardId: id, grade: 'got', marksClaimed: 3, marksAvailable: 3 }]);
+      results.push({ cardId: id, viewport, theme, geometry, sourceScope: 'Common instruction and own Arabic sentence only; own original scheme row after reveal', visualAcceptance: 'Requires actual screenshot inspection' });
+      console.log(`REVIEW ${name}: exact vowels, own source boundaries and three-mark award checked`);
     }
   }
 
