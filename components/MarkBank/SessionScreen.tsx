@@ -2783,25 +2783,25 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'
       : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)
     : 'shaky';
+  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)
+    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {
+      const value = claims[partClaimId(row.id, part.id)];
+      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
+    })));
   const reportAssessment = embedded?.onAssessment;
   useEffect(() => {
     if (!reportAssessment || !card) return;
     reportAssessment({
-      cardId: card.id, grade: suggested, marksClaimed: got,
-      marksAvailable: reportableTotal(card), touched: schemeInteracted,
+      cardId: card.id, grade: suggested, marksClaimed: allocationPlacementPending ? 0 : got,
+      marksAvailable: allocationPlacementPending ? 0 : reportableTotal(card), touched: schemeInteracted && !allocationPlacementPending,
     });
-  }, [reportAssessment, card, suggested, got, schemeInteracted]);
+  }, [reportAssessment, card, suggested, got, schemeInteracted, allocationPlacementPending]);
   /* A History essay is placed in two halves, paragraph by paragraph and then
      as a whole. Until the whole answer is placed on an OE band its marks are a
      running total, and a grade suggested from them preselected "Missed it"
      after two paragraphs. Every other rubric is placed in one go. */
   /* A translation is marked unit by unit: a grade suggested before every unit
      is marked would read the unmarked units as wrong. */
-  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)
-    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {
-      const value = claims[partClaimId(row.id, part.id)];
-      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
-    })));
   const placementPending = allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
@@ -2942,7 +2942,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card || mediaBlocked) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: got, marksAvailable: referenceAnswer ? 0 : total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: allocationPlacementPending ? 0 : got, marksAvailable: referenceAnswer || allocationPlacementPending ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -2955,8 +2955,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       return {
         cardId: member.id,
         grade,
-        marksClaimed: memberGot,
-        marksAvailable: reportableTotal(member),
+        marksClaimed: allocationPlacementPending ? 0 : memberGot,
+        marksAvailable: allocationPlacementPending ? 0 : reportableTotal(member),
       } satisfies SessionCardResult;
     });
     let words: string | void;
@@ -3005,7 +3005,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (position + 1 >= nextQueue.length) onFinish(nextResults);
     else setPosition(position + 1);
   }, [
-    card, got, hasCombinedListeningAssessment, listeningAssessmentCards,
+    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, allocationPlacementPending,
     rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
@@ -3868,10 +3868,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? allocationPlacementPending ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <Button variant="outline" onClick={() => advanceStudy()}>Skip question</Button>}
-          {revealed && (!mediaBlocked || revisit) && <Button className="sq-primary" onClick={() => revisit ? advanceStudy() : commit(suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <Button className="sq-primary" onClick={() => revisit ? advanceStudy() : commit(allocationPlacementPending ? 'shaky' : suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </Button>}
         </div>
