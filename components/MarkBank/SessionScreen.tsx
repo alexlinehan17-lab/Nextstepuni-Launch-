@@ -3093,7 +3093,6 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const levelLabel = `${MARK_BANK_LEVEL_LABELS[assessmentCard.level].toUpperCase()} LEVEL`;
   const figure = 'figure' in assessmentCard ? assessmentCard.figure : undefined;
   const questionFigure = 'questionFigure' in assessmentCard ? assessmentCard.questionFigure : undefined;
-  const printedQuestionReplacesText = Boolean(questionFigure && questionFigure.includesPrompt !== false);
   const sourceMaterial = assessmentCard.sourceMaterial;
   const sourceMaterials = [
     ...(sourceMaterial ? [sourceMaterial] : []),
@@ -3101,7 +3100,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   ];
   const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
     || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
-  const questionSources = sourceMaterials.filter(source => !isSchemeSource(source));
+  const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
+  const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false)
+    && sourceMaterial?.kind === 'source-question' && !isSchemeSource(sourceMaterial) && sourceMaterial.displayInline
+    ? sourceMaterial : undefined;
+  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
+  const questionSources = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source));
   const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
     return sourceFileid ? (
@@ -3112,6 +3116,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         questionRef={assessmentCard.questionRef}
         year={assessmentCard.year}
         paperFileid={sourceFileid}
+        embedded={source.displayInline}
       />
     ) : null;
   };
@@ -3391,6 +3396,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                   : stemWithListBreaks(assessmentCard.stem)}
               </p>
             )}
+
+            {printedSource && printedPaperFileid && <SourceMaterialReader
+              key={assessmentCard.id} source={printedSource} subjectId={assessmentCard.subjectId}
+              questionRef={assessmentCard.questionRef} year={assessmentCard.year}
+              paperFileid={printedPaperFileid} embedded
+            />}
 
             {questionFigure && (
               /* The SEC's own print of the question — setup, notation and

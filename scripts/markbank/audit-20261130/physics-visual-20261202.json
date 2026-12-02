@@ -1,0 +1,1318 @@
+{
+  "scope": "Five Physics cards/four original audit issues; approved phone/laptop light/dark source, context and printed scoring acceptance. Release/live pending.",
+  "sourceCommit": "dafdb9124b59a01b8424bf40ec8a08a770b1d697",
+  "latestIntegratedSource": "408e40cb7a43b4cefbc1d6de85e1bd050968ee5a",
+  "modes": [
+    "390 light",
+    "390 dark",
+    "1280 light",
+    "1280 dark"
+  ],
+  "preservationReceipt": "physics-preservation.json",
+  "sourceReceipt": "physics-original-issues.json",
+  "reviewedRuns": [
+    {
+      "run": 46874375011,
+      "qaHead": "320c93caeb43089b3882f190cc73ddfe29463625",
+      "artifactId": 15600707626,
+      "artifactSha256": "3e31f3eb8093d2d8f4fb7e55142fe4d1e97349c1abab882e1bac2b663d6dc8bc",
+      "browserCases": 132,
+      "errors": 0,
+      "studentWrites": 0,
+      "acceptedCards": [
+        "phys-2026-hl-q1-iv",
+        "phys-2026-hl-q4-vi-b",
+        "phys-2023-ol-q2-i",
+        "phys-2026-ol-q1-vi"
+      ],
+      "actuallyInspectedSheets": [
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-01.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-answer-partial-0.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-1.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-2.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-3.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-4.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-0.png"
+          ],
+          "sha256": "1b43ef4cfc3ceda24ad0fc8bd5126f7935274768b1435bff728b5a57f77c90f3",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-02.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-1.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-2.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-3.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-4.png",
+            "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-left.png",
+            "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-right.png"
+          ],
+          "sha256": "b0f3380480332a630a74b7ba51c126bdb073bbc9cc19c75a667107aa599c013d",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-03.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-question-0.png",
+            "phys-2017-ol-q11-h-390-dark-question-1.png",
+            "phys-2017-ol-q11-h-390-dark-question-2.png",
+            "phys-2017-ol-q11-h-390-dark-question-3.png",
+            "phys-2017-ol-q11-h-390-dark-question-pane-0.png",
+            "phys-2017-ol-q11-h-390-dark-question-reader-200-page1-0-left.png"
+          ],
+          "sha256": "c26f8f468f44e2f50660a79c1430ad6c33b3123db7e8776aad74ab9311d63989",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-08.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-390-dark-answer-partial-0.png",
+            "phys-2023-ol-q2-i-390-dark-answer-partial-1.png",
+            "phys-2023-ol-q2-i-390-dark-answer-partial-2.png",
+            "phys-2023-ol-q2-i-390-dark-answer-untouched-0.png",
+            "phys-2023-ol-q2-i-390-dark-answer-untouched-1.png",
+            "phys-2023-ol-q2-i-390-dark-answer-untouched-2.png"
+          ],
+          "sha256": "b493f6fc39a5973e20065c29f8ccde5e3f3c4878352c4b8391b50295c670ee44",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-09.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-0-left.png",
+            "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-0-right.png",
+            "phys-2023-ol-q2-i-390-dark-question-0.png",
+            "phys-2023-ol-q2-i-390-dark-question-1.png",
+            "phys-2023-ol-q2-i-390-dark-question-pane-0.png",
+            "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-0-left.png"
+          ],
+          "sha256": "5301aa618f6ba516e60b00236115074bc918b004534fc422b35e760e316c0efa",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-10.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-0-right.png",
+            "phys-2023-ol-q2-i-390-light-answer-partial-0.png",
+            "phys-2023-ol-q2-i-390-light-answer-partial-1.png",
+            "phys-2023-ol-q2-i-390-light-answer-partial-2.png",
+            "phys-2023-ol-q2-i-390-light-answer-untouched-0.png",
+            "phys-2023-ol-q2-i-390-light-answer-untouched-1.png"
+          ],
+          "sha256": "beb0f7a34a10d3cd7c297a38b7ff7d683ad7fbcb0d687911b39eae8ae8e160d5",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-11.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-390-light-answer-untouched-2.png",
+            "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-0-left.png",
+            "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-0-right.png",
+            "phys-2023-ol-q2-i-390-light-question-0.png",
+            "phys-2023-ol-q2-i-390-light-question-1.png",
+            "phys-2023-ol-q2-i-390-light-question-pane-0.png"
+          ],
+          "sha256": "753aa63c3bba98734e565ac1efd763811b22830009f759c4628decfad834c821",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-12.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-390-light-question-reader-200-page1-0-left.png",
+            "phys-2023-ol-q2-i-390-light-question-reader-200-page1-0-right.png",
+            "phys-2026-hl-q1-iv-390-dark-answer-untouched-0.png",
+            "phys-2026-hl-q1-iv-390-dark-answer-untouched-1.png",
+            "phys-2026-hl-q1-iv-390-dark-answer-untouched-2.png",
+            "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-0-left.png"
+          ],
+          "sha256": "ecdeee5d31f32a0e43f8370654b7a48c41bad5e665bc8bf5b1c25b0e4db61558",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-13.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-0-right.png",
+            "phys-2026-hl-q1-iv-390-dark-question-0.png",
+            "phys-2026-hl-q1-iv-390-dark-question-1.png",
+            "phys-2026-hl-q1-iv-390-dark-question-pane-0.png",
+            "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-0-left.png",
+            "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-0-right.png"
+          ],
+          "sha256": "36ece1030c49f243314938930c642a4e16e1eb6ddc98604cfe328b537bf5ec02",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-14.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-390-light-answer-untouched-0.png",
+            "phys-2026-hl-q1-iv-390-light-answer-untouched-1.png",
+            "phys-2026-hl-q1-iv-390-light-answer-untouched-2.png",
+            "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-0-left.png",
+            "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-0-right.png",
+            "phys-2026-hl-q1-iv-390-light-question-0.png"
+          ],
+          "sha256": "f7d592d383c3c5539f3e5396991253177ef0631763d665f8e0cc364310b96bc7",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-15.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-390-light-question-1.png",
+            "phys-2026-hl-q1-iv-390-light-question-pane-0.png",
+            "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-0-left.png",
+            "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-0-right.png",
+            "phys-2026-hl-q4-vi-b-390-dark-answer-untouched-0.png",
+            "phys-2026-hl-q4-vi-b-390-dark-answer-untouched-1.png"
+          ],
+          "sha256": "0e9d5ae647032628e63354c2cc192b80d849285c5b2ebc0dd4be3efde06dda92",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-16.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-390-dark-answer-untouched-2.png",
+            "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-0-left.png",
+            "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-0-right.png",
+            "phys-2026-hl-q4-vi-b-390-dark-question-0.png",
+            "phys-2026-hl-q4-vi-b-390-dark-question-1.png",
+            "phys-2026-hl-q4-vi-b-390-dark-question-pane-0.png"
+          ],
+          "sha256": "24e96767870a9e974b00e4ea58254d84310c854bce002b1c711fec5d18ef4bd2",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-17.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-0-left.png",
+            "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-0-right.png",
+            "phys-2026-hl-q4-vi-b-390-light-answer-untouched-0.png",
+            "phys-2026-hl-q4-vi-b-390-light-answer-untouched-1.png",
+            "phys-2026-hl-q4-vi-b-390-light-answer-untouched-2.png",
+            "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-0-left.png"
+          ],
+          "sha256": "a9ce0b87120671bc3bf03bca78d7c42cb62bf2b5dfb7cff82e1feb09c9b65dc0",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-18.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-0-right.png",
+            "phys-2026-hl-q4-vi-b-390-light-question-0.png",
+            "phys-2026-hl-q4-vi-b-390-light-question-1.png",
+            "phys-2026-hl-q4-vi-b-390-light-question-pane-0.png",
+            "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-0-left.png",
+            "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-0-right.png"
+          ],
+          "sha256": "bd808cd96944a04b5d9c433b3986df5dcbe38a3d83f8e713143a57df1cce8626",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-19.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-390-dark-answer-untouched-0.png",
+            "phys-2026-ol-q1-vi-390-dark-answer-untouched-1.png",
+            "phys-2026-ol-q1-vi-390-dark-answer-untouched-2.png",
+            "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-0-left.png",
+            "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-0-right.png",
+            "phys-2026-ol-q1-vi-390-dark-question-0.png"
+          ],
+          "sha256": "0d3bd9aa526e053f72596f51efef017442d073fa71585f5dd1a35f6b71b072d2",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-20.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-390-dark-question-1.png",
+            "phys-2026-ol-q1-vi-390-dark-question-pane-0.png",
+            "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-0-left.png",
+            "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-0-right.png",
+            "phys-2026-ol-q1-vi-390-light-answer-untouched-0.png",
+            "phys-2026-ol-q1-vi-390-light-answer-untouched-1.png"
+          ],
+          "sha256": "be4c201148e4d78073c6943db6e49cf648d5a431a3fbd1f02577f571ecfb782b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-21.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-390-light-answer-untouched-2.png",
+            "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-0-left.png",
+            "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-0-right.png",
+            "phys-2026-ol-q1-vi-390-light-question-0.png",
+            "phys-2026-ol-q1-vi-390-light-question-1.png",
+            "phys-2026-ol-q1-vi-390-light-question-pane-0.png"
+          ],
+          "sha256": "d6fa341c86a9eb4d4e5d3114e43f8a478daf722ce14b7fe65702f1dfb8b5a6b6",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/390-22.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-0-left.png",
+            "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-0-right.png"
+          ],
+          "sha256": "f422e0560cce3eec526cd176adc0bd5d392715f0272bc5ca264829d180863489",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-14.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-1-left.png",
+            "phys-2023-ol-q2-i-1280-dark-answer-partial-0.png"
+          ],
+          "sha256": "3ceb4e708bfaf42791e6ac2e24f6a66dd87a711b88a2dc0cf9b6f44641686aef",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-15.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-dark-answer-partial-1.png",
+            "phys-2023-ol-q2-i-1280-dark-answer-untouched-0.png"
+          ],
+          "sha256": "1334625ddc2d2ddc534a1d8778a04ff5731e2b5995de508022ea8ec9dd1669e1",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-16.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-dark-answer-untouched-1.png",
+            "phys-2023-ol-q2-i-1280-dark-guidance-reader-100-page1-0-left.png"
+          ],
+          "sha256": "b2d7fae66fba92470de0cd86c57bbe7c1e1ed501927935b1f8bb15be4dbebeff",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-17.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-dark-question-0.png",
+            "phys-2023-ol-q2-i-1280-dark-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "633eeda1e1e48c4f5ca1f7bdb681c0ac19739fe0c24c52882ce8911c1ff9e895",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-18.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-light-answer-partial-0.png",
+            "phys-2023-ol-q2-i-1280-light-answer-partial-1.png"
+          ],
+          "sha256": "511cfc91d1e11a9de2fc31ef7ad45654b28a11eee5f5f9d82f43c2aa81efe32f",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-19.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-light-answer-untouched-0.png",
+            "phys-2023-ol-q2-i-1280-light-answer-untouched-1.png"
+          ],
+          "sha256": "6b49bb4eb8262fa21c24d0e5a75ca4f5f16df7279332ee3d9af6542c1aa31a51",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-20.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-light-guidance-reader-100-page1-0-left.png",
+            "phys-2023-ol-q2-i-1280-light-question-0.png"
+          ],
+          "sha256": "06318a6b736ea9a04c2888dabee94b594c9b39b7a781ea0f4b690e2bccf659c6",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-21.jpg",
+          "files": [
+            "phys-2023-ol-q2-i-1280-light-question-reader-100-page1-0-left.png",
+            "phys-2026-hl-q1-iv-1280-dark-answer-untouched-0.png"
+          ],
+          "sha256": "418d09b53acf707b5bad982ef583728ae125a56b12f11886533df9dd653bf1f8",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-22.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-dark-answer-untouched-1.png",
+            "phys-2026-hl-q1-iv-1280-dark-guidance-reader-100-page1-0-left.png"
+          ],
+          "sha256": "25112a2fb98957dabbc96c80ce280fac0004233c14d7c81a06636c65314a989d",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-23.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-dark-question-0.png",
+            "phys-2026-hl-q1-iv-1280-dark-question-1.png"
+          ],
+          "sha256": "d6caccfdc3e0e4abf862b635030fbd49ed134938931039ce2e27f3f846e84a45",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-24.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-dark-question-pane-0.png",
+            "phys-2026-hl-q1-iv-1280-dark-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "fb08b628920c80c30af95c9679658ed84bb08e15ff36c2caadc75b598204387e",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-25.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-light-answer-untouched-0.png",
+            "phys-2026-hl-q1-iv-1280-light-answer-untouched-1.png"
+          ],
+          "sha256": "b2899b305ff375753d8dacb9d79ec6d5c2250823073a7655bc3d12fe114321dd",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-26.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-light-guidance-reader-100-page1-0-left.png",
+            "phys-2026-hl-q1-iv-1280-light-question-0.png"
+          ],
+          "sha256": "217713e804e6123257a3e0c2aaa19e2555b2f627059f8e63d3c5d0dc6cfbe70c",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-27.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-light-question-1.png",
+            "phys-2026-hl-q1-iv-1280-light-question-pane-0.png"
+          ],
+          "sha256": "f89809ef1fabe150a840976b657b921fa6761a0e6fe4c3dfd7b615b380e42577",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-28.jpg",
+          "files": [
+            "phys-2026-hl-q1-iv-1280-light-question-reader-100-page1-0-left.png",
+            "phys-2026-hl-q4-vi-b-1280-dark-answer-untouched-0.png"
+          ],
+          "sha256": "8c551f5b8795fbdb55710ecf658ad22e03bd9080b722763425f885cd03d31844",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-29.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-dark-answer-untouched-1.png",
+            "phys-2026-hl-q4-vi-b-1280-dark-guidance-reader-100-page1-0-left.png"
+          ],
+          "sha256": "d43911e4161fc95165dbc415e1ff15651613471c90e45072ad8f7f94d1614286",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-30.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-dark-question-0.png",
+            "phys-2026-hl-q4-vi-b-1280-dark-question-1.png"
+          ],
+          "sha256": "0ca6a191a6ec8390c8005030122ed28970ba8cc22522f344650f261b6ae70e9e",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-31.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-dark-question-pane-0.png",
+            "phys-2026-hl-q4-vi-b-1280-dark-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "7c94201d4acc414e0e986f549c8c0d12a3961bab4dd429c7acf7f1fc98e0a605",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-32.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-light-answer-untouched-0.png",
+            "phys-2026-hl-q4-vi-b-1280-light-answer-untouched-1.png"
+          ],
+          "sha256": "967284f1959c4f9543e5420e89eb680dd6727ef434b970f523956424bc90f50b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-33.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-light-guidance-reader-100-page1-0-left.png",
+            "phys-2026-hl-q4-vi-b-1280-light-question-0.png"
+          ],
+          "sha256": "c24e1671a0d6eda4b23fc4b86c71013abc10777a60316edbb891dd697f4ed657",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-34.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-light-question-1.png",
+            "phys-2026-hl-q4-vi-b-1280-light-question-pane-0.png"
+          ],
+          "sha256": "a5c8089e840cf112e3079e4be78b3f992f58c34879869912d607c93ac118b956",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-35.jpg",
+          "files": [
+            "phys-2026-hl-q4-vi-b-1280-light-question-reader-100-page1-0-left.png",
+            "phys-2026-ol-q1-vi-1280-dark-answer-untouched-0.png"
+          ],
+          "sha256": "6d8883762d45e31170a6ab0333178c3cba143213c18b9446268e0e47b9033162",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-36.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-dark-answer-untouched-1.png",
+            "phys-2026-ol-q1-vi-1280-dark-guidance-reader-100-page1-0-left.png"
+          ],
+          "sha256": "46d0cd4bd080d78a5690ad4e5eee98947f10c9305de607d851b4be4d7d6688de",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-37.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-dark-question-0.png",
+            "phys-2026-ol-q1-vi-1280-dark-question-1.png"
+          ],
+          "sha256": "4e2100717cd0761602f0ad2a813c537d5a597c0bfe12e1056ccba0018ee9630e",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-38.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-dark-question-pane-0.png",
+            "phys-2026-ol-q1-vi-1280-dark-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "e4e1091fff1ec68fc10daa5f6e84b10efe9ea5389a277550a6f87534721e7e2b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-39.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-light-answer-untouched-0.png",
+            "phys-2026-ol-q1-vi-1280-light-answer-untouched-1.png"
+          ],
+          "sha256": "78e43eb8999f91420eba3260321355251af2f5ac7255f619d31e5870ad72fc07",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-40.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-light-guidance-reader-100-page1-0-left.png",
+            "phys-2026-ol-q1-vi-1280-light-question-0.png"
+          ],
+          "sha256": "9caf6ad7293d6f99aa45dbb16cc3fc6453459ca08438182db3bd7f87d2d4c0be",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-41.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-light-question-1.png",
+            "phys-2026-ol-q1-vi-1280-light-question-pane-0.png"
+          ],
+          "sha256": "d381352e155959c86ec9656c081cf7c2705097a8c1d3b6ac3cc39e9a1c9503ef",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-visual-20261202/sheets/1280-42.jpg",
+          "files": [
+            "phys-2026-ol-q1-vi-1280-light-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "d34bab8d08d1a59e13159f2a845a5f33e5c1f87c791a4693d5ca44ac2db44d68",
+          "actuallyViewed": true
+        }
+      ],
+      "duplicates": [
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-answer-partial-3.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-answer-partial-2.png",
+          "sha256": "f4bde3ed8ad5b7d02a6bd8ec4f46540fb47ae6ae32e73d3a96016cbe02a2b306"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "7762cac17f210947889303ad58dae4d9bc29e90284b25fb79eb4b877a5b7095d"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-question-3.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-question-2.png",
+          "sha256": "1ac3c646ee75d6f8c054e005b371df219b4b7c8008670f1cdb5fd09a7ab986fe"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-question-0.png",
+          "sha256": "eca2596091f11c98b5fd3150b951eb170866575412772c88eba5b6abf37f4829"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-2-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-1-left.png",
+          "sha256": "df3170c9413160f10f2044bf6dd61b63b401bc5e83aa80fd8d3a5b25a5f8e907"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-answer-partial-3.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-answer-partial-2.png",
+          "sha256": "5d4ded3c1f9b60a9c86e9bff8e9b34854c6759a8c1af57f79784dca721268628"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "fdf6c467a6ca59eb37ebb80b8161d784c5a2fddb300dca7bed248b2c41a27308"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-3.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-2.png",
+          "sha256": "86a1bcf4ffd73bdf8b270dd41ba41376067075c37954df919183081dde20b733"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-pane-0.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-0.png",
+          "sha256": "d21d605701457eda6377259a3294d59896c7874b529b46abe1b323049c6a8e5e"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-0.png",
+          "sha256": "d21d605701457eda6377259a3294d59896c7874b529b46abe1b323049c6a8e5e"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-2-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-1-left.png",
+          "sha256": "45ff01497e749edc2edb8ae355e7b121398c6ba0b2eadc85cdb2772eb2b8f733"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "2cb0499034165275e545e60f48368a17e2c25d7217c5375c94cb0a7df09073d8"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "adcf54139805e4e81c1797f7bfc97d1e99e006086e008397ae56c4172895eec2"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-question-0.png",
+          "sha256": "0c682d3d7d58c6d803473e6fd7769bc52db2a8f06a956e87446130cd5736a4a3"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "430ce7fd7edfa0994b0188f260fddbcd7fb19772319ca71066297f9514e516d9"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "7b6e2259a3a2a08b517e1173bc967db7bd55b8475854b9d6a8e795e0714eedf2"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-question-0.png",
+          "sha256": "1aaaef91acacd7fffd58b3467ada97cfb3243eb02185e9821e158f7e949a7fa9"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "8d966279c0cf5f88ad4d1df6ca4fd6b1f46a09a1a36bf49c01f2945d177d5e07"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-dark-question-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-dark-question-0.png",
+          "sha256": "cdcaa6ef33c53db58541cd4e3ee3afbffdce379e65777c4fa920f1e51a1ef5a7"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-dark-question-pane-0.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-dark-question-0.png",
+          "sha256": "cdcaa6ef33c53db58541cd4e3ee3afbffdce379e65777c4fa920f1e51a1ef5a7"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-dark-question-0.png",
+          "sha256": "cdcaa6ef33c53db58541cd4e3ee3afbffdce379e65777c4fa920f1e51a1ef5a7"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-dark-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "ebc148b2e7dca191a79fe81b962319fcb3ba1a9065d6daab79824a66bea62668"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "aedfca29d9d76296a320001603c4bc664b4c102f12ee3ae2895d7ad4a6e8b71f"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-light-question-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-light-question-0.png",
+          "sha256": "397232ffc41215b2e5fc0979017024079fd031b67f16f7a64487015b622e4b27"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-light-question-pane-0.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-light-question-0.png",
+          "sha256": "397232ffc41215b2e5fc0979017024079fd031b67f16f7a64487015b622e4b27"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-light-question-0.png",
+          "sha256": "397232ffc41215b2e5fc0979017024079fd031b67f16f7a64487015b622e4b27"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-1280-light-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "fca6bfbc1825edf42ebe5f9a74068dd681f7d623406b198ed9b915b9159c0f1d"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "bf14251483246970c7397a3c572cc5fe3197014f2d836d05935284c3fb8cc6cf"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "87f2f15c9ab5752b25f86bcf11f217edbc384cabbbb5ed01e82072b74548394d"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-dark-question-0.png",
+          "sha256": "c41aa0f124ae75fc454a391069730fe887eeef30c044f24ff702701c05a347e2"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-0-left.png",
+          "sha256": "7be4f852e3c2f4179c4fc531f1958cc4104595de828204306511469c73445e41"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-dark-question-reader-200-page1-0-right.png",
+          "sha256": "ab651af369b9cc6e734d9136d9885720d8dd87a3a39582b0289c1ec3edf3ed25"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "9d5fa5a3c142a7a194f3f132ca1ad8d6386011bb3978f6aba6142eaa9e6d7464"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "f809a5d2f41fd1dd37c181be14c51ab4f4aa7a3504c26fa3e8514c53ef3612b0"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-light-question-pane-1.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-light-question-0.png",
+          "sha256": "a56a25134aa284ad8bf1792923daf7eb298fff885c5cd6dcf5f1a99ba61a2ff6"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-light-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-light-question-reader-200-page1-0-left.png",
+          "sha256": "4f04f8cbbc2a06d3564e1de1e5dc2a44112cf1adb88deffec283be0b0027c1f2"
+        },
+        {
+          "file": "phys-2023-ol-q2-i-390-light-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2023-ol-q2-i-390-light-question-reader-200-page1-0-right.png",
+          "sha256": "13ebebf4fe4c33d8eef681a9d64e6168638f9e1c0b595ff077a9958471ca540d"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "6ceaa8fc8e8fe9d717bda59d7a9b85ba3b2b7280351770a93a9b379dd78ede0c"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-dark-question-0.png",
+          "sha256": "ba88ac5e9a05fb646448c6106115ec817a96280fd9f15ae65826e8945683b7eb"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-dark-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "edf926b6bb5b948651e9d258394b340c85a253d508790dca73b75062390aca56"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "e5287807a6d66e1ca2d29289b3e7e430a5fcefcc0e40f75970dd9856d3b29866"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-light-question-0.png",
+          "sha256": "a25ff4029ff1867077aa15a5dc99d1188564796d7032c2e23579a47275fc8524"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-1280-light-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "1228e61270b896975ae3d82f031c84cc3540449fc6ca30cc299a880f16aa6fe5"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "8c3a460e8f23ab05d325028308392fb8c85dd5e5eb3fdfc990ed9c43a91554ae"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "90464361ca895415606b6e02dbf7fa7f6bd134432dc97b09ccc9802767918d51"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-dark-question-0.png",
+          "sha256": "e2d473ad3552eb668918abcba6662994adb4b36fecb46d5b892545634fc17765"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-0-left.png",
+          "sha256": "d82cb49125d97b332788f3a65e0ff2f857f13c8de7c6da5e0ba2adaba63df7b9"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-dark-question-reader-200-page1-0-right.png",
+          "sha256": "dd40a2bf8f6e7710df9106d66ea09a4caa04f43c17dcc3ef485a68ad1948dab8"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "fee37142e5694518200bbdeca7b17159d7976350fb8ba5c2b0d2e492bce07406"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "68a39c721860affb5f763f6a03c3abf3bff95fe60f0319da292dcf6b24bc2a81"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-light-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-light-question-0.png",
+          "sha256": "781e0d17a2f2912dfbb81cf747b67fafbcb8de22beb9fe15912d9e77c59afae1"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-0-left.png",
+          "sha256": "7bd06998adf9bf8e742781516dbe070a56d5226fc5bad2fd9407172f4972525d"
+        },
+        {
+          "file": "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q1-iv-390-light-question-reader-200-page1-0-right.png",
+          "sha256": "469b7bdc613e8938468eee70ded7a29fd6d866660652b8107cc92686b0e873d9"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "ea98376ab1a55b0109f49f68aefe1d1ee100f08c50e33c7a4072d51758003f4e"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-dark-question-0.png",
+          "sha256": "639febeee245ee598e654240182a6b05f99de500a9e6e9434ed8183790314710"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-dark-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "b6d1c33f053ff635e3b66487372cdd8a7e8e6cfb54233e278f237ac01095adce"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "5210e13efdf690fbaad3e125eb66b36d31d1a6fbcdfc6004d1b910703fba593d"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-light-question-0.png",
+          "sha256": "ec1f86244d19624f2602a062dd0200fa5b290b66c02ea61ed936afb26cad8102"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-1280-light-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "2e4263f4e489007da8d3f50aa78a658d8e96f13632ee40505120d80309109f50"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "4c4342208f467f03e4c18f8da3a046cd525e8c749940aa0af7db51e4c1bf348b"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "c3f928252102b2fad610c6c6bee4408870cb3c15dd369f1e5ff90470341f9eb2"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-dark-question-0.png",
+          "sha256": "e725b4d581cd68da3d0b6d28870339f5bfaa8084e0b75d035a4ac41ed66f496f"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-0-left.png",
+          "sha256": "4152cbc9740cba5f1e9385a231aebd86f1f907dec0716bfc2812b58d5e75482e"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-dark-question-reader-200-page1-0-right.png",
+          "sha256": "d27aadff5c0560e29b1276a825f1808e05173c079e37fc6359d6e06f55b12d43"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "7913d4e6f3b13099f9fc24c4c074166d6ba9cbda76038eccbceaf33b8ed848d6"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "6aa3c7b42c64cb28f90313e5d910bfb598a95ec5e58ec7b461d0df8d51d18e10"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-light-question-pane-1.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-light-question-0.png",
+          "sha256": "547a6f41f157ce647f1372f9d5c41741127699ec08c702a042d45cfa18fdc55e"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-0-left.png",
+          "sha256": "7d84f47d7e48968f3992ec278ee876045ca046e92024170d5211df3bfc16499c"
+        },
+        {
+          "file": "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-hl-q4-vi-b-390-light-question-reader-200-page1-0-right.png",
+          "sha256": "9720364120b7c371abd16a1c7c3faf7c359cce37f058e7a6c9c4496d6305c04e"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "9a08fb1bf1ca29b7ea74d961db21afe7915f3559f7b9d8f4959e31cc3aff744a"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-dark-question-0.png",
+          "sha256": "1fd280f790649aead4412ccd172dab6b08229b5ca43713f0ff3b4df3433b51f7"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-dark-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-dark-question-reader-100-page1-0-left.png",
+          "sha256": "715c3659c995be9ccc7f4491ff285d24cb551ed814cf4bb1d1551d6128922df9"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "de16bf49748f64295d736d4920860e3228f6bb8b8cfd0616e6573ae6c78c5ccd"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-light-question-0.png",
+          "sha256": "655f96f1103fa97e4a18178c1c6a4858d134f2cc7d7789a72bb1d79a538c0934"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-1280-light-question-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-1280-light-question-reader-100-page1-0-left.png",
+          "sha256": "3a375494b4784477a58b4cf8ccfc29405cf2024d1c1bcbaf33e3f79b601c16c2"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-answer-untouched-3.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-answer-untouched-2.png",
+          "sha256": "8bcbf86d87e8f8f1966acd435da2391f0da58f8194ba69a18a112c9bf83a198e"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "7a793b5fa7707446578cbb188dc7fdecbe706224c8eaa5726b8fc50119e5b185"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "95d88f288ee1b7aed1c244fc9a90cb5b028f5ad190263dfc95e2a0f24def9ca9"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-question-0.png",
+          "sha256": "b54d0c44c65f207726b2f48d3ffd9f8edfe70c64da44d52b13a2eee6cf8bd125"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-0-left.png",
+          "sha256": "c076738554bcc9d2a6cbaa2eefa726b6ac34a40517e7a65c6d5e686b5b70902f"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-dark-question-reader-200-page1-0-right.png",
+          "sha256": "8489f088344d4c5bc0265099f6a087ba8507a232e8079db1103fac6c1fd2af46"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-answer-untouched-3.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-answer-untouched-2.png",
+          "sha256": "6a3870e0d3940f5a90292ec6e24227c0eaf3813269daec1db6dd19835d2bf3a3"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "d0fd8620f8b3a3464966ae437040b606f58198fa6f0cea4d398c1ab336910133"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "55a5e3780bc4aa0d3947c04faceb1fccf6da99c0fc89332269372921458efdcb"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-question-pane-1.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-question-0.png",
+          "sha256": "e81a7e5aec8a12a9fdd444d54b906caf4df5961fba4b9a8ac21f052c80025ee0"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-0-left.png",
+          "sha256": "740fb57483639d9e4f69b50e96890821702beb626cc735f52046c2918e8346f8"
+        },
+        {
+          "file": "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2026-ol-q1-vi-390-light-question-reader-200-page1-0-right.png",
+          "sha256": "312738acfeb9c0227688f110141438b9b754b83cdca02763252f2465887c35b7"
+        }
+      ],
+      "scopeFindings": {
+        "fourOtherCards": "All phone390/laptop1280 light/dark unique captures actually inspected: source-own readers, readable transcripts, required data/apparatus, untouched state and published awards. Accepted in this run scope.",
+        "2017Passage": "Paragraph flattening observed, rejected until fresh QA7ff1db26 inspection. Only phone01-03 and one reader image in desktop14 inspected in this prior run; no final acceptance."
+      }
+    },
+    {
+      "run": 46877345011,
+      "qaHead": "7ff1db26446c61effc483b85c7d37d0131ff5ef4",
+      "artifactId": 15602430707,
+      "artifactSha256": "6a78b197430cab57726c4c7f1b40439a2e38229e2bc006609efcb20181975787",
+      "browserCases": 132,
+      "errors": 0,
+      "studentWrites": 0,
+      "acceptedCards": [
+        "phys-2017-ol-q11-h"
+      ],
+      "actuallyInspectedSheets": [
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-01.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-answer-partial-0.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-1.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-2.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-3.png",
+            "phys-2017-ol-q11-h-390-dark-answer-partial-4.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-0.png"
+          ],
+          "sha256": "39b001804da46144d0cc9d9f0c53e5593aef0377ad551c860395cbdd891dc496",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-02.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-1.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-2.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-3.png",
+            "phys-2017-ol-q11-h-390-dark-answer-untouched-4.png",
+            "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-left.png",
+            "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-right.png"
+          ],
+          "sha256": "ee92737264860dce1a79813832847920186cdaee254010b0788916f7cbd56a2e",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-03.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-question-0.png",
+            "phys-2017-ol-q11-h-390-dark-question-1.png",
+            "phys-2017-ol-q11-h-390-dark-question-2.png",
+            "phys-2017-ol-q11-h-390-dark-question-3.png",
+            "phys-2017-ol-q11-h-390-dark-question-reader-200-page1-0-left.png",
+            "phys-2017-ol-q11-h-390-dark-question-reader-200-page1-0-right.png"
+          ],
+          "sha256": "6668ddd9ea08f0177c23ad5ded764c9d4f7b2748e85be2c8188900d9c162142a",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-04.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-dark-question-reader-200-page1-1-left.png",
+            "phys-2017-ol-q11-h-390-dark-question-reader-200-page1-1-right.png",
+            "phys-2017-ol-q11-h-390-light-answer-partial-0.png",
+            "phys-2017-ol-q11-h-390-light-answer-partial-1.png",
+            "phys-2017-ol-q11-h-390-light-answer-partial-2.png",
+            "phys-2017-ol-q11-h-390-light-answer-partial-3.png"
+          ],
+          "sha256": "075c4961a16d9a301906c2c665b9a4cf4c631025414383c5a67ef2f58db56ccb",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-05.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-light-answer-partial-4.png",
+            "phys-2017-ol-q11-h-390-light-answer-untouched-0.png",
+            "phys-2017-ol-q11-h-390-light-answer-untouched-1.png",
+            "phys-2017-ol-q11-h-390-light-answer-untouched-2.png",
+            "phys-2017-ol-q11-h-390-light-answer-untouched-3.png",
+            "phys-2017-ol-q11-h-390-light-answer-untouched-4.png"
+          ],
+          "sha256": "3d45a738f3ec5a81d939f35b50e536e4a70b0bc44b7b8ebf13bce29ee79ce62b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-06.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-left.png",
+            "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-right.png",
+            "phys-2017-ol-q11-h-390-light-question-0.png",
+            "phys-2017-ol-q11-h-390-light-question-1.png",
+            "phys-2017-ol-q11-h-390-light-question-2.png",
+            "phys-2017-ol-q11-h-390-light-question-3.png"
+          ],
+          "sha256": "9aa743586da70be70c7410c4eeaa9c9f3dd908ebd2a312cc80b30fe265406852",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/390-07.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-390-light-question-pane-0.png",
+            "phys-2017-ol-q11-h-390-light-question-reader-200-page1-0-left.png",
+            "phys-2017-ol-q11-h-390-light-question-reader-200-page1-0-right.png",
+            "phys-2017-ol-q11-h-390-light-question-reader-200-page1-1-left.png",
+            "phys-2017-ol-q11-h-390-light-question-reader-200-page1-1-right.png"
+          ],
+          "sha256": "2601b6569b19c127d0865022762501dbb4bc80b6b778ea663a43d23fa112becc",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-01.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-answer-partial-0.png",
+            "phys-2017-ol-q11-h-1280-dark-answer-partial-1.png"
+          ],
+          "sha256": "50a5cd7a22fd7ae849eb375daed29c8cfabb21105ea9da0ef610fa1401e44df7",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-02.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-answer-partial-2.png",
+            "phys-2017-ol-q11-h-1280-dark-answer-partial-3.png"
+          ],
+          "sha256": "22985039d1c9f17081228a14999a40bbbced4c749c58baaf569b408f85db974b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-03.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-answer-untouched-0.png",
+            "phys-2017-ol-q11-h-1280-dark-answer-untouched-1.png"
+          ],
+          "sha256": "79089c0bfeac880c4eb70c23d4dd979d83676e8371627ee6506a87a428820356",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-04.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-answer-untouched-2.png",
+            "phys-2017-ol-q11-h-1280-dark-answer-untouched-3.png"
+          ],
+          "sha256": "38cbebd7674511fc23c3f62403a4bdfcaae65e6a89260b9c0b5be5e4b1f137fe",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-05.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-guidance-reader-100-page1-0-left.png",
+            "phys-2017-ol-q11-h-1280-dark-question-0.png"
+          ],
+          "sha256": "204b98cdee6df0aa002f680b5f7cc94feb830ddcc8840b632d17e789a289dee2",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-06.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-question-1.png",
+            "phys-2017-ol-q11-h-1280-dark-question-2.png"
+          ],
+          "sha256": "f9ede96f98efe7a72ce3cbf4911a93e2ca09e075ec70e89ac105e90b11c92b6b",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-07.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-question-3.png",
+            "phys-2017-ol-q11-h-1280-dark-question-pane-0.png"
+          ],
+          "sha256": "5509d53f103122422c0f7116e2f5f40e77e6bc47d3cdf6d532f1aac204fb655a",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-08.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-0-left.png",
+            "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-1-left.png"
+          ],
+          "sha256": "7bb46fef90b425706b622486d7d19c244f9cbfd218fbfbe081edbefd69dcefda",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-09.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-answer-partial-0.png",
+            "phys-2017-ol-q11-h-1280-light-answer-partial-1.png"
+          ],
+          "sha256": "c83c5c1dc73c45e7f51482de51766a1768a2fc8e9c642899e6c3c4ecdb4cae45",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-10.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-answer-partial-2.png",
+            "phys-2017-ol-q11-h-1280-light-answer-partial-3.png"
+          ],
+          "sha256": "e6ea158bae5ed15669c827ed6c29a3772d7aa2dee79f18e00d82950e3408463d",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-11.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-answer-untouched-0.png",
+            "phys-2017-ol-q11-h-1280-light-answer-untouched-1.png"
+          ],
+          "sha256": "6617e690add5c92c201cf677ae1124ec61379631eedf71136cb91abbe9f499c4",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-12.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-answer-untouched-2.png",
+            "phys-2017-ol-q11-h-1280-light-answer-untouched-3.png"
+          ],
+          "sha256": "7fb74e4213da8d80c161d7210daedd32f592aae2a93cdbb975c817fc1df77e6f",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-13.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-guidance-reader-100-page1-0-left.png",
+            "phys-2017-ol-q11-h-1280-light-question-0.png"
+          ],
+          "sha256": "939ebbbe70b3662dfad5e34334e7d88762e8be44f4731568115aea3422eb17df",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-14.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-question-1.png",
+            "phys-2017-ol-q11-h-1280-light-question-2.png"
+          ],
+          "sha256": "5c65cafb23a3fcfd43d11bba7771044f3cde985550223e2146312f506a02cb35",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-15.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-question-3.png",
+            "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-0-left.png"
+          ],
+          "sha256": "191a446c7b0904a60eee68ff81634240b95982935e1078385477ab43ceea0224",
+          "actuallyViewed": true
+        },
+        {
+          "path": "/tmp/markbank-physics-paragraph-visual-20261202/1280-16.jpg",
+          "files": [
+            "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-1-left.png"
+          ],
+          "sha256": "a0d30c59a2a49af6f7239caea8093f81eb4d3838df3a2a454cd7452e4fdbfeee",
+          "actuallyViewed": true
+        }
+      ],
+      "duplicates": [
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-answer-untouched-5.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-answer-untouched-4.png",
+          "sha256": "d5bcede20701b3bb979f1b6e70e3f74fb20ef2947b47241b22e858bcf36d29f3"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-left.png",
+          "sha256": "2cb0499034165275e545e60f48368a17e2c25d7217c5375c94cb0a7df09073d8"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-guidance-reader-200-page1-0-right.png",
+          "sha256": "adcf54139805e4e81c1797f7bfc97d1e99e006086e008397ae56c4172895eec2"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-question-pane-0.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-question-0.png",
+          "sha256": "1f7b27b82dad39068e773436d2da4d5e1a4225a7551ba818af0fd9401b8924e0"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-dark-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-dark-question-0.png",
+          "sha256": "1f7b27b82dad39068e773436d2da4d5e1a4225a7551ba818af0fd9401b8924e0"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-answer-untouched-5.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-answer-untouched-4.png",
+          "sha256": "af7b0a5baa789c69e4d4df30874ffc1bacba1dc82806ac127001e4c92bea1e85"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-left.png",
+          "sha256": "430ce7fd7edfa0994b0188f260fddbcd7fb19772319ca71066297f9514e516d9"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-1-right.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-guidance-reader-200-page1-0-right.png",
+          "sha256": "7b6e2259a3a2a08b517e1173bc967db7bd55b8475854b9d6a8e795e0714eedf2"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-390-light-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-390-light-question-0.png",
+          "sha256": "47cf8139788a0f0195ded8f02051d3611a842eb475ee475bfafb72e92537c493"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-guidance-reader-100-page1-0-left.png",
+          "sha256": "7762cac17f210947889303ad58dae4d9bc29e90284b25fb79eb4b877a5b7095d"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-question-0.png",
+          "sha256": "9f1e84d6a3190e96275796c2693a6b7eda56434dfbb713d838feff81c31acf2e"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-2-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-dark-question-reader-100-page1-1-left.png",
+          "sha256": "df3170c9413160f10f2044bf6dd61b63b401bc5e83aa80fd8d3a5b25a5f8e907"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-guidance-reader-100-page1-1-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-guidance-reader-100-page1-0-left.png",
+          "sha256": "fdf6c467a6ca59eb37ebb80b8161d784c5a2fddb300dca7bed248b2c41a27308"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-pane-0.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-0.png",
+          "sha256": "41cf370445ab1865de3051cda856796244661b6fde4ccf2f33e855f65da05055"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-pane-1.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-0.png",
+          "sha256": "41cf370445ab1865de3051cda856796244661b6fde4ccf2f33e855f65da05055"
+        },
+        {
+          "file": "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-2-left.png",
+          "identicalTo": "phys-2017-ol-q11-h-1280-light-question-reader-100-page1-1-left.png",
+          "sha256": "45ff01497e749edc2edb8ae355e7b121398c6ba0b2eadc85cdb2772eb2b8f733"
+        }
+      ],
+      "comparisonNote": "Four other cards retain their acceptance on run46874375011. Fresh screenshots are not claimed byte-identical: some pixels differ in borders and anti-aliasing. Their source and rendered stem strings require exact comparison; changed images remain retained.",
+      "renderedStemComparison": {
+        "cards": 4059,
+        "changed": [
+          "phys-2017-ol-q11-h"
+        ],
+        "others": "4058 strings exactly unchanged"
+      }
+    }
+  ],
+  "findings": [
+    "Required common setup/table/apparatus retained for each question. Own-question and own-scheme regions exclude neighbouring prompts and answers. All eight public PDFs match inspected originals.",
+    "2026 HL Boyle graph context and values readable; 2026 HL steam required measurements present; 2026 OL graph apparatus/table preserved without old answer-leaking figure.",
+    "2023 OL apparatus-diagram printed 6+3+3/minus-one rule permits only 0,5,6,8,9,11,12. Retired old pooled claim cannot reprice saved selections.",
+    "2017 original five passage blocks, every word and original plug retained; only own h prompt shown. Printed 7 or 4 scheme stays intact with 0/4/7 selection.",
+    "Untouched/revealed/partial states and full original readers inspected at phone/laptop light/dark. Scrolling/panning reaches complete own source."
+  ],
+  "historicalFailures": [
+    {
+      "run": 46871586233,
+      "finding": "Local-basename source IDs failed public loading; corrected to canonical SEC IDs, eight published PDF hashes verified."
+    },
+    {
+      "run": 46874375011,
+      "finding": "Actual visual inspection caught 2017 flattened paragraphs despite runner PASS. Source dafdb912 and fresh QA7ff1db26 fix/assert original five blocks; all 23 fresh 2017 sheets actually inspected."
+    }
+  ],
+  "result": "PASS in stated source/component/approved-visual scope; no release/live claim"
+}
