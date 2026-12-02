@@ -1,4 +1,4 @@
-/* global document, window */
+/* global document, window, localStorage, getComputedStyle */
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { readFile, writeFile } from 'node:fs/promises';
@@ -34,7 +34,7 @@ try {
   });
   let appHref = '/', dark = false, phone = false;
   await page.route(`${origin}/__serving-parent`, route => route.fulfill({ contentType: 'text/html', body:
-    `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Atlas parent serving review" data-demo-account="true" data-app-preview="${phone ? 'mobile' : 'desktop'}"></iframe><script>const f=document.querySelector('iframe');f.addEventListener('load',()=>f.contentDocument.documentElement.classList.toggle('dark',${dark}));f.src=${JSON.stringify(appHref)};</script></body></html>` }));
+    `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Atlas parent serving review" data-demo-account="true" data-app-preview="${phone ? 'mobile' : 'desktop'}"></iframe><script>const settings=JSON.stringify({darkMode:${dark}});localStorage.setItem('nextstep-settings',settings);localStorage.setItem('nextstep-settings:demo-student',settings);document.querySelector('iframe').src=${JSON.stringify(appHref)};</script></body></html>` }));
   async function open(href) {
     appHref = href;
     await page.goto(`${origin}/__serving-parent`);
@@ -43,6 +43,20 @@ try {
     const tour = frame.getByRole('dialog', { name: 'Quick tour', exact: true });
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     return frame;
+  }
+  async function verifyTheme(frame) {
+    // Let the real settings hook apply the localhost demo preference. A
+    // one-off class toggle on iframe load can be overwritten by that hook.
+    await frame.waitForFunction(expected => document.documentElement.classList.contains('dark') === expected, dark);
+    const actual = await frame.evaluate(() => ({
+      dark: document.documentElement.classList.contains('dark'),
+      savedDark: JSON.parse(localStorage.getItem('nextstep-settings:demo-student')).darkMode,
+      bodyColor: getComputedStyle(document.body).color,
+      bodyBackground: getComputedStyle(document.body).backgroundColor,
+    }));
+    assert.equal(actual.dark, dark, 'the app applies the requested theme');
+    assert.equal(actual.savedDark, dark, 'the demo settings match the requested theme');
+    return actual;
   }
   for (const width of [1280, 390]) for (const theme of ['light', 'dark']) {
     dark = theme === 'dark'; phone = width === 390;
@@ -66,6 +80,7 @@ try {
       await parts.getByText(c.firstQuestionText, { exact: true }).waitFor();
       assert.equal(await parts.locator('ol > li').count(), c.selectedCards.length, name);
       await parts.scrollIntoViewIfNeeded();
+      const atlasTheme = await verifyTheme(frame);
       const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
       assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
       await page.screenshot({ path: resolve(destination, `${name}-atlas.png`), animations: 'disabled' });
@@ -87,8 +102,9 @@ try {
       } else {
         assert.ok(normal(await question.innerText()).includes(normal(c.firstQuestionText)), `${name}: the linked reviewed task opens`);
       }
+      const practiceTheme = await verifyTheme(bank);
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
-      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry });
+      results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry, atlasTheme, practiceTheme });
       console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
     }
   }
