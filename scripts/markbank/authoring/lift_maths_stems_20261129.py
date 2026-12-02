@@ -40,8 +40,8 @@ Nothing is typed. Every character comes from the paper's text layer, read in pri
     point the font maps to U+2027 becomes · (U+00B7, as everywhere else in the bank);
   - spacing only: no space before . , ; : ) ] or after ( [; one space round = ≠ ≤ ≥ ∈ → and round a
     + − × between two terms; "f (x)" -> "f(x)", "| AB |" -> "|AB|";
-  - a formula the paper displays on a line of its own is set off with " · " (the separator #435
-    used to set printed tables on one line).
+  - a formula the paper displays on a line of its own keeps a line break; no mathematical
+    operator or punctuation is inserted to join it to the next printed line.
 A card is flagged "glyphRepaired" when its lifted text differs, beyond spacing and ligatures, from
 the plain text layer's reading of the same lines; those are the cards a second reader checks first.
 
@@ -683,16 +683,15 @@ class Piece:
     def __init__(self, lines):
         lines = [l for l in lines if not any(re.search(x, l[3]) for x in EXCLUDE.get(CUR[0], ()))]
         self.lines = lines
-        # A formula the paper displays on a line of its own is set off with " · " when the
-        # passage is written on one line (the separator #435 used for printed tables).
+        # Preserve the break after a displayed formula. A middle dot here would introduce
+        # an unprinted mathematical operator (independent source review, 1 Dec 2026).
         parts = []
         for i, l in enumerate(lines):
             disp = len(l) > 8 and l[8] == 'display'
-            nxt_disp = i + 1 < len(lines) and len(lines[i + 1]) > 8 and lines[i + 1][8] == 'display'
             ends_open = re.search(r'(?:\band|\bor|[,;:])$', l[3].strip())
-            parts.append(l[3].strip() + (' ·' if disp and i + 1 < len(lines) and not ends_open else ''))
+            parts.append(l[3].strip() + ('\n' if disp and i + 1 < len(lines) and not ends_open else ' '))
             self.display = getattr(self, 'display', False) or disp
-        self.text = tidy(' '.join(parts))
+        self.text = '\n'.join(tidy(part) for part in ''.join(parts).strip().split('\n'))
         for l in lines:
             for f, c, ch in l[5]:
                 GLYPHS.append((CUR[0], l[0], f, c, ch))

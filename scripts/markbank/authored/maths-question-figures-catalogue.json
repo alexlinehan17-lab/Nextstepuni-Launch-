@@ -17469,7 +17469,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2012 OL Paper 1 Q5(c)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of a function f. The functions g and f are defined for x \u2208 \u211d by: g: x \u21a6 ax + b \u00b7 f: x \u21a6 x\u00b2 + px + q \u00b7 where a, b, p, and q are constants. The graph of f crosses the x-axis at \u20131 and 3, as shown. For x \u2208 \u211d, g(x) = ax + b and f(x) = x\u00b2 + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at \u22121 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
+  "description": "The question as printed on the paper \u2014 The diagram shows the graph of a function f. The functions g and f are defined for x \u2208 \u211d by: g: x \u21a6 ax + b\nf: x \u21a6 x\u00b2 + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at \u20131 and 3, as shown. For x \u2208 \u211d, g(x) = ax + b and f(x) = x\u00b2 + px + q, where a, b, p, q are constants. The graph of f crosses the x-axis at \u22121 and 3. Find a, b, p, q and use algebra to solve g(x) = f(x)."
  },
  {
   "file": "maths-2012-OL-ask-p1-project-q6-a.png",
@@ -17497,7 +17497,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2012 OL Paper 1 Q7(a)",
-  "description": "The question as printed on the paper \u2014 Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. One rule for working out the child\u2019s dose from the adult dose is called Clark\u2019s rule. It is: C = (W/68) \u00d7 A \u00b7 where C is the child\u2019s dose, A is the adult\u2019s dose, and W is the child\u2019s weight in kilograms. The adult dose of a certain medicine is 125 mg per day. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark\u2019s rule, to the nearest 5 mg."
+  "description": "The question as printed on the paper \u2014 Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. One rule for working out the child\u2019s dose from the adult dose is called Clark\u2019s rule. It is: C = (W/68) \u00d7 A\nwhere C is the child\u2019s dose, A is the adult\u2019s dose, and W is the child\u2019s weight in kilograms. The adult dose of a certain medicine is 125 mg per day. The adult dose is 125 mg per day. Calculate the dose for a child weighing 30 kg using Clark\u2019s rule, to the nearest 5 mg."
  },
  {
   "file": "maths-2012-OL-ask-p1-project-q7-b-i.png",
@@ -17546,7 +17546,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2012 OL Paper 1 Q7(f)",
-  "description": "The question as printed on the paper \u2014 Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. Another rule for working out a child\u2019s dose is based on \u201cbody surface area\u201d (BSA). The rule is: child's dose = (child's BSA in m\u00b2)/1\u00b773 \u00d7 adult dose \u00b7 BSA is difficult to measure directly, but an estimate can be calculated from a person\u2019s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0\u00b767 m\u00b2. The correct adult dose of a certain medicine is 200 mg per day. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg."
+  "description": "The question as printed on the paper \u2014 Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child\u2019s age, weight, height, or some other measure. Another rule for working out a child\u2019s dose is based on \u201cbody surface area\u201d (BSA). The rule is: child's dose = (child's BSA in m\u00b2)/1\u00b773 \u00d7 adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person\u2019s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0\u00b767 m\u00b2. The correct adult dose of a certain medicine is 200 mg per day. The adult dose is 200 mg per day. Use the BSA rule to calculate the dose for a child of height 125 cm and weight 26 kg."
  },
  {
   "file": "maths-2012-OL-ask-p1-project-q7-g.png",
@@ -17889,7 +17889,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2012 FL Paper 1 Q6(a), Q6(b), Q6(c), Q6(d), Q6(e)",
-  "description": "The question as printed on the paper \u2014 The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x \u2212 x\u00b2 \u00b7 g(x) = 2x\u00b2 \u2212 5x \u2212 2 \u00b7 Use the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2\u00b76). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) \u2264 0. (e) Solve 8 + 3x \u2212 x\u00b2 = 2x\u00b2 \u2212 5x \u2212 2."
+  "description": "The question as printed on the paper \u2014 The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x \u2212 x\u00b2\ng(x) = 2x\u00b2 \u2212 5x \u2212 2\nUse the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2\u00b76). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) \u2264 0. (e) Solve 8 + 3x \u2212 x\u00b2 = 2x\u00b2 \u2212 5x \u2212 2."
  },
  {
   "file": "maths-2012-FL-ask-p1-project-q7-a-i.png",

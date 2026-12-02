@@ -56700,7 +56700,7 @@
   "maths-2012-fl-p1-project-q6": {
    "reason": "29 Nov 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003BLP130EV.pdf, page 8): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_stems_20261129.py with glyphs repaired by font and position and checked against the rendered page by an independent reader. Approved by Alex 29 Nov 2026 (listed in #435). Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram."
+    "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram."
    }
   },
   "maths-2012-fl-p1-project-q7-a-i-ii": {
@@ -57342,7 +57342,7 @@
   "maths-2012-ol-p1-project-q5-c": {
    "reason": "29 Nov 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 7): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_stems_20261129.py with glyphs repaired by font and position and checked against the rendered page by an independent reader. Approved by Alex 29 Nov 2026 (listed in #435). Ids, marks and rows unchanged.",
    "set": {
-    "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b · f: x ↦ x² + px + q · where a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown."
+    "stem": "The diagram shows the graph of a function f. The functions g and f are defined for x ∈ ℝ by: g: x ↦ ax + b\nf: x ↦ x² + px + q\nwhere a, b, p, and q are constants. The graph of f crosses the x-axis at –1 and 3, as shown."
    }
   },
   "maths-2012-ol-p1-project-q6-a": {
@@ -57366,7 +57366,7 @@
   "maths-2012-ol-p1-project-q7-a": {
    "reason": "29 Nov 2026: the stem was the app's retelling of the question, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 10): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_stems_20261129.py with glyphs repaired by font and position and checked against the rendered page by an independent reader. Approved by Alex 29 Nov 2026 (listed in #435). Ids, marks and rows unchanged.",
    "set": {
-    "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A · where C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day."
+    "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. One rule for working out the child’s dose from the adult dose is called Clark’s rule. It is: C = (W/68) × A\nwhere C is the child’s dose, A is the adult’s dose, and W is the child’s weight in kilograms. The adult dose of a certain medicine is 125 mg per day."
    }
   },
   "maths-2012-ol-p1-project-q7-b-i": {
@@ -57408,7 +57408,7 @@
   "maths-2012-ol-p1-project-q7-f": {
    "reason": "29 Nov 2026: the stem was the app's retelling of the question with its sentence about \"the original\" diagram or table, not the paper's words. Restored word for word from the paper (LC003GLP130EV.pdf, page 10, 12): the question's opening and this part's printed setup, lifted from the text layer by lift_maths_stems_20261129.py with glyphs repaired by font and position and checked against the rendered page by an independent reader. Approved by Alex 29 Nov 2026 (listed in #435). Ids, marks and rows unchanged.",
    "set": {
-    "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose · BSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day."
+    "stem": "Doctors sometimes need to work out how much medicine to give a child, based on the correct dose for an adult. There are different ways of doing this, based on the child’s age, weight, height, or some other measure. Another rule for working out a child’s dose is based on “body surface area” (BSA). The rule is: child's dose = (child's BSA in m²)/1·73 × adult dose\nBSA is difficult to measure directly, but an estimate can be calculated from a person’s height and weight. The chart below allows you to read off the BSA for a given height and weight, by drawing a straight line from the height on the left scale to the weight on the right. For example, the dotted line shows that a person of height 100 cm and weight 16 kg has a BSA of 0·67 m². The correct adult dose of a certain medicine is 200 mg per day."
    }
   },
   "maths-2012-ol-p1-project-q7-g": {

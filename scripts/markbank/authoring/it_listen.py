@@ -194,6 +194,21 @@ def _join(spans):
     return out
 
 
+# Section A keys printed as letters under "SECTION A (16 marks)", with the
+# marks only on the last line, "8. (b) (2 marks each)", and one answer
+# printed with the others it also accepts, "2. (d) (a) and (c) also accepted"
+# (2010 Higher). Every line asserted in the scheme.
+SECTION_A_PRINTED = {
+    (2010, 'hl'): {
+        'per': 2, 'priced': '(2 marks each)',
+        'key': {1: 'c', 2: 'd', 3: 'a', 4: 'd', 5: 'a', 6: 'b', 7: 'c', 8: 'b'},
+        'lines': ['SECTION A (16 marks) 1. (c) 2. (d) (a) and (c) also accepted 3. (a) 4. (d) 5. (a) 6. (b) 7. (c) '
+                  '8. (b) (2 marks each)'],
+        'also': {2: 'The scheme prints “2. (d) (a) and (c) also accepted”: options (d), (a) and (c) are each '
+                    'accepted.'}},
+}
+
+
 def section_a_key(year, level):
     """(marks a question, {question: (letter, scheme words or None)}) for Section A.
 
@@ -548,6 +563,14 @@ def cards(year, level, refuse, row_for, concept_for):
         return a
 
     per, key = section_a_key(year, level)
+    printed_key = SECTION_A_PRINTED.get((year, level))
+    if printed_key:
+        # the key printed as letters with the marks on the last line only
+        text = _flat(' '.join(ItScheme(year, level).lines))
+        for line in printed_key['lines']:
+            assert _flat(line) in text, f'{year} {level}: {line!r} is not in the scheme'
+        per = printed_key['per']
+        key = {n: (letter, None) for n, letter in printed_key['key'].items()}
     # The Section A instruction's last sentence ("Choose what you consider the
     # most appropriate answer to each question below and indicate your choice
     # by circling …") loses a printed line in the booklet's text layer in
@@ -586,11 +609,13 @@ def cards(year, level, refuse, row_for, concept_for):
             'questionChoices': options,
             'tariffModel': {'kind': 'fixed'}, 'totalMarks': per,
             'rows': [{'id': 'r-1', 'kind': 'point', 'verbatim': answer, 'marks': per,
-                      'contextNote': (f'The scheme accepts option ({letter}) only.' if letter_only
+                      'contextNote': ((printed_key or {}).get('also', {}).get(n) or (
+                                      f'The scheme accepts option ({letter}) only.' if letter_only
                                       else 'The scheme sets the right option in bold: '
-                                      f'({letter}).')}],
-            'notes': (f'The scheme prices Section A "8x{per}": {per} marks a question; '
-                      f'the listening booklet prints this ask on page {q["page"]}.'),
+                                      f'({letter}).'))}],
+            'notes': ((f'The scheme prices Section A "{printed_key["priced"]}": {per} marks a question; '
+                       if printed_key else f'The scheme prices Section A "8x{per}": {per} marks a question; ')
+                      + f'the listening booklet prints this ask on page {q["page"]}.'),
             'stem': stem_a,
             'sourceMaterial': source('Section A', n, q['page']),
             'audioMaterial': audio_for('Section A'),
@@ -761,6 +786,145 @@ def cards(year, level, refuse, row_for, concept_for):
 # a directive) cannot see it. Each option is a cut of the scheme's own line,
 # checked present in the scheme before it is used, never typed.
 OVERRIDES = {
+    # 2010 Ordinary: "One of" lists the reader joined into one answer, splits
+    # it read as one answer, and D3 Q1's "(ii) Three 1 mark" (the dialogue's
+    # printed 32 needs Q1 at 2 + 1), each as printed.
+    (2010, 'ol', 1, 1): {'total': 4, 'points': [('Month: January', 2), ('Year: 2005', 2)]},
+    (2010, 'ol', 1, 2): {'total': 4, 'rows': [
+        {'kind': 'point', 'verbatim': '(i) President', 'marks': 2},
+        {'kind': 'anyN', 'verbatim': '(ii) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 2, 'options': ['Do not go out', 'Keep windows shut']},
+         'contextNote': '(ii): the scheme prints “(ii) One of” over these two answers, “2 marks” beside the second.'}]},
+    (2010, 'ol', 1, 3): {'total': 6, 'rows': [
+        {'kind': 'anyN', 'verbatim': '(i) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 3, 'options': ['People wearing masks', 'Protests', 'Pollution']},
+         'contextNote': '(i): the scheme prints “3. (i) One of” over these three answers, “3 marks” beside the last.'},
+        {'kind': 'point', 'verbatim': '(ii) Once a month', 'marks': 3}]},
+    (2010, 'ol', 1, 4): {'total': 4, 'groups': [3], 'points': [
+        ('To come with her to help', 2), ('distributing leaflets', 1), ('talk to passers by', 1)],
+        'note': ['4. To come with her to help 4 marks (2+1+1)'],
+        'contextNote': ('The scheme prints “4. To come with her to help 4 marks (2+1+1)” over “distributing leaflets” '
+                        'and “talk to passers by”.')},
+    (2010, 'ol', 2, 3): {'total': 6, 'rows': [
+        {'kind': 'anyN', 'verbatim': '(i) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 3, 'options': [
+             'Brought supplies to the abandoned cats e.g. (blankets, towels, bedding, food and medicines)',
+             'help to feed cats/help the abandoned cats', 'worked in the office']},
+         'contextNote': '(i): the scheme prints “3. (i) One of” over these answers, “3 marks” beside the last.'},
+        {'kind': 'point', 'verbatim': '(ii) Interesting and satisfying', 'marks': 3}]},
+    (2010, 'ol', 3, 1): {'total': 3, 'points': [('(i) Venice / Venezia', 2), ('(ii) Three', 1)]},
+    # 2010 Higher prices each dialogue on its head, "(4+4+4+4)" and
+    # "(4+3+3+7+5+3+4+3)", and marks each answer line on its own: the
+    # questions whose lines the reader could not group, as printed.
+    (2010, 'hl', 1, 1): {'total': 4, 'groups': [1, 2], 'points': [
+        ('(i) Giovani Antismog/Young people against smog', 1), ('(ii) To do something about the pollution problem', 2),
+        ('in Milan', 1)]},
+    (2010, 'hl', 2, 1): {'total': 4, 'points': [('(i) Before Easter', 2), ('(ii) At Mario’s wedding', 2)],
+                         'note': ['(Easter 1 mark)', '(Wedding 1 mark)'],
+                         'contextNote': ('The scheme also prints, for shorter answers: “(Easter 1 mark)”; '
+                                         '“(Wedding 1 mark)”.')},
+    (2010, 'hl', 2, 2): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 2, 'options': [
+             'It is a refuge for (stray) cats', 'It is the best known refuge',
+             'Lots of tourists go there/ take a lot of photos there']},
+         'contextNote': 'The scheme prints “Two of 2+2marks” over these three answers.'}]},
+    (2010, 'hl', 2, 3): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 2, 'options': [
+             'She brought materials to the centre', 'Fed the cats',
+             'Worked in the office/worked on publicity material']},
+         'contextNote': 'The scheme prints “Two of” over these three answers, “2+2 marks” beside the first.'}]},
+    (2010, 'hl', 2, 4): {'total': 4, 'points': [
+        ('It is a beautiful city', 1), ('With negative aspects/difficulties', 2),
+        ('It is necessary to do something about it.', 1)]},
+    (2010, 'hl', 3, 1): {'total': 4, 'points': [('(i) It won 3 prizes/awards', 2), ('(ii) He is also a great dreamer', 2)],
+                         'note': ['(It won prizes/awards 1 mark)'],
+                         'contextNote': 'The scheme also prints, for shorter answers: “(It won prizes/awards 1 mark)”.'},
+    (2010, 'hl', 3, 2): {'total': 3, 'points': [('It is a city that has had a lot of bad press/negative publicity', 3)],
+                         'note': ['(Naples has a lot of problems 1 mark))'],
+                         'contextNote': ('The scheme also prints, for shorter answers: “(Naples has a lot of problems '
+                                         '1 mark))”.')},
+    (2010, 'hl', 3, 4): {'total': 7, 'points': [
+        ('A young man', 1), ('Unemployed', 2), ('Without money', 2),
+        ('Who wants to improve his life/ discover a different world', 1),
+        ('The only thing he brings with him is his guitar', 1)]},
+    (2010, 'hl', 3, 5): {'total': 5, 'groups': [2, 1], 'points': [
+        ('(i) Ordinary people (with dreams)', 2), ('People who play an instrument', 2),
+        ('(ii) Very important - it’s like another character in his films', 1)]},
+    (2010, 'hl', 3, 7): {'total': 4, 'points': [('He likes every kind of art', 2),
+                                                ('(In particular) the French Impressionists', 2)],
+                         'note': ['(It’s his greatest passion/he likes contemporary/art 1 mark)'],
+                         'contextNote': ('The scheme also prints, for shorter answers: “(It’s his greatest '
+                                         'passion/he likes contemporary/art 1 mark)”.')},
+    # 2013 Higher Dialogue 2 Q1 "What present did Enrico's friends decide to buy
+    # him and why?": "1. Skis 3 marks" over "Because he had broken them 1
+    # mark". The second line is the "why", not a shorter answer: the
+    # dialogue's printed 18 marks need its 1 (4 + 5 + 5 + 4).
+    (2013, 'hl', 2, 1): {'total': 4, 'points': [('Skis', 3), ('Because he had broken them', 1)]},
+    # 2012 Ordinary Dialogue 1 Q2 "Give two details about Roscigno": "Two of 4
+    # marks (3+1)" over six lines, one detail each.
+    (2012, 'ol', 1, 2): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 3, 'perOptionSteps': [3, 1], 'options': [
+             'It is small', 'old', 'in the hills', 'south of Naples', '800 inhabitants', 'It has a music festival']},
+         'contextNote': 'The scheme prints “Two of 4 marks (3+1)” over these six lines, one detail to a line.'}]},
+    # 2012 Ordinary Dialogue 2 Q3: "(a) At least, three or four 3 marks (2+1)"
+    # and "(b) Fruit juice, (freshly squeezed) orange juice, (green) tea 3 marks
+    # (2+1)" for "(i) (ii)": any two of the three drinks, 2 then 1.
+    (2012, 'ol', 2, 3): {'total': 6, 'rows': [
+        {'kind': 'point', 'verbatim': '(a) — At least, three or four', 'marks': 3},
+        {'kind': 'anyN', 'verbatim': '(b) — The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 2, 'perOption': 2, 'perOptionSteps': [2, 1], 'options': [
+             'Fruit juice', '(freshly squeezed) orange juice', '(green) tea']},
+         'contextNote': ('(b): the scheme prints “Fruit juice, (freshly squeezed) orange juice, (green) tea 3 marks '
+                         '(2+1)”.')}]},
+    # 2012 Higher Dialogue 1 Q2 "Give three details about the village of
+    # Roscigno": "Three of 3 marks (1+1+1)" over six lines, one detail each
+    # ("It is small", "old", "in the hills", ...), which the reader joined at
+    # their lower-case starts.
+    (2012, 'hl', 1, 2): {
+        'claimMax': 3, 'perOption': 1,
+        'options': ['It is small', 'old', 'in the hills', 'south of Naples/near Naples (Napoli 1 mark)',
+                    'There are 800 inhabitants.', 'There is a music festival there every year.'],
+        'note': ['Three of 3 marks (1+1+1)'],
+        'contextNote': 'The scheme prints “Three of 3 marks (1+1+1)” over these six lines, one detail to a line.'},
+    # 2012 Higher Dialogue 1 Q3 "What does Pasquale say about young people in
+    # Roscigno?": "There are very few young people left in Roscigno/ 4 marks
+    # (2+2)" over "The young people have moved away" (the same answer, worded
+    # twice) and "To get a job or to study/They are working or studying.".
+    (2012, 'hl', 1, 3): {'total': 4, 'rows': [
+        {'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full', 'marks': None,
+         'group': {'claimMax': 1, 'perOption': 2, 'options': [
+             'There are very few young people left in Roscigno', 'The young people have moved away']},
+         'contextNote': ('The scheme prints “There are very few young people left in Roscigno/ 4 marks (2+2)” '
+                         'over “The young people have moved away”: one answer, worded either way.')},
+        {'kind': 'point', 'verbatim': 'To get a job or to study/They are working or studying.', 'marks': 2}]},
+    # 2012 Higher Dialogue 2 Q4: "(a) Last summer 4 marks (2+2)" over "(b)
+    # Taking photographs": one tariff over the two parts the booklet prints,
+    # a term of the split each.
+    (2012, 'hl', 2, 4): {'total': 4, 'points': [('(a) — Last summer', 2), ('(b) — Taking photographs', 2)]},
+    # 2012 Higher Dialogue 3 Q2: "(i) Military/army training (ii) Study in the
+    # library 3 marks (2+1)", the two answers on one line.
+    (2012, 'hl', 3, 2): {'total': 3, 'points': [('(i) Military/army training', 2), ('(ii) Study in the library', 1)]},
+    # 2013 Ordinary Dialogue 2 Q3 "Name two things that Anna will bring to the
+    # party": "3. A cake" over "Strawberries and cream 5 marks (2+2+1)". Two
+    # answers, a split of three: the scheme does not say which earns which,
+    # so the card is judged against the printed 5 (as 2014 Higher LB3 Q7).
+    (2013, 'ol', 2, 3): {
+        'total': 5, 'tariff': 'questionTotal',
+        'rows': [{'kind': 'criterion', 'verbatim': 'A cake', 'marks': None,
+                  'contextNote': ('The scheme prints “3. A cake” over “Strawberries and cream 5 marks (2+2+1)” and '
+                                  'does not say which answer earns which part: judge your two answers against the '
+                                  '5 marks. It also prints, for a shorter answer: “(Dessert 2 marks)”.')},
+                 {'kind': 'criterion', 'verbatim': 'Strawberries and cream', 'marks': None}]},
+    # 2013 Higher Dialogue 3 Q2: "Food, climate and culture are similar to
+    # Italy (- one element 3 marks) 4 marks": one answer worth 4, and 3 where
+    # one of its three elements is missing.
+    (2013, 'hl', 3, 2): {'total': 4, 'points': [('Food, climate and culture are similar to Italy', 4)],
+                         'note': ['Food, climate and culture are similar to Italy (- one element 3 marks) 4 marks'],
+                         'contextNote': ('The scheme prints “Food, climate and culture are similar to Italy (- one '
+                                         'element 3 marks) 4 marks”.')},
     # "1. (Last) May 4 marks", the first line under the Dialogue 3 head, lost
     # by the reader.
     (2022, 'ol', 3, 1): {'total': 4, 'points': [('(Last) May', 4)]},

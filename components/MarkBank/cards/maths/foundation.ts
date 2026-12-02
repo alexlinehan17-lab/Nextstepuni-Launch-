@@ -25670,7 +25670,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2012 Foundation Level — © State Examinations Commission.",
     id: "maths-2012-fl-p1-project-q6", topicId: "maths-5-1", conceptId: "p1-project-q6",
     section: "A", questionRef: "2012 FL Paper 1 Q6(a), (b), (c), (d), (e) — Project Maths",
-    stem: "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+    stem: "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
     questionText: "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -25680,7 +25680,7 @@ export const CARDS: SecCard[] = [
     { id: "maths-2012-fl-p1-project-q6-solution-4", kind: "point", verbatim: "High Partial Credit — 2 parts correct + work of merit in two other parts.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     { id: "maths-2012-fl-p1-project-q6-solution-5", kind: "point", verbatim: "Note — Accept use of candidates’ values from their work on the graph. Allow tolerance of ± 0·2.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
     ],
-    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"generalNotesPages":[21,22]},
+    mathematicsScale: {"code":"25D","marks":[0,15,19,22,25],"fullCreditMinusOne":false,"schemeFileid":"LC003BLP030EV.pdf","schemePages":[12,13,26],"schemeRegions":[{"p":12,"r":[0.08735444,0.06176579,0.92058138,0.89204051]},{"p":13,"r":[0.10079358,0.0653292,0.88866341,0.89204051]},{"p":26,"r":[0.08399465,0.63309933,0.92562105,0.87303565]}],"generalNotesPages":[21]},
     sourceMaterial: {
           "kind": "source-question",
           "label": "OFFICIAL QUESTION PAGES",
@@ -25698,7 +25698,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2012-FL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2012-FL-ask-p1-project-q6-a.png",
           "srcHash": "cca091231b0f40d40641238945066d73",
-          "alt": "The question as printed on the paper — The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
+          "alt": "The question as printed on the paper — The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram. (a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2012 Foundation Level Project Maths Phase 3 — © State Examinations Commission"
     },

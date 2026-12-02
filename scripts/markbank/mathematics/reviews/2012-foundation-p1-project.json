@@ -388,9 +388,41 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x² · g(x) = 2x² − 5x − 2 · Use the diagram to answer the questions below. Show your work on the diagram.",
+      "stem": "The graphs of two functions f and g are shown on the next page. The functions are: f(x) = 8 + 3x − x²\ng(x) = 2x² − 5x − 2\nUse the diagram to answer the questions below. Show your work on the diagram.",
       "questionText": "(a) Find f(2·6). (b) Find the maximum value of f. (c) Find the values of x for which g(x) = 11. (d) Find the range of x for which g(x) ≤ 0. (e) Solve 8 + 3x − x² = 2x² − 5x − 2.",
-      "measurementRequired": true
+      "measurementRequired": true,
+      "schemeRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.08735444,
+            0.06176579,
+            0.92058138,
+            0.89204051
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.10079358,
+            0.0653292,
+            0.88866341,
+            0.89204051
+          ]
+        },
+        {
+          "p": 26,
+          "r": [
+            0.08399465,
+            0.63309933,
+            0.92562105,
+            0.87303565
+          ]
+        }
+      ],
+      "generalNotesPages": [
+        21
+      ]
     },
     {
       "id": "maths-2012-fl-p1-project-q7-a-i-ii",

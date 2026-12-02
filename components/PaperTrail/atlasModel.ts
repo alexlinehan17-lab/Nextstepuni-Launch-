@@ -10,7 +10,9 @@
  * - M3. Each ask's headings are stored once (data/atlasModel/<subject>.json, generated from
  *   scripts/atlas-model/filings/<subject>.json); a printed question's headings are its parts' headings. A subject's
  *   asks load only when that subject opens (loadAtlasModel), so no student downloads another subject's filing.
- * - M4. The link both ways: a card knows its Atlas question and heading; an Atlas question knows its cards.
+ * - M4. The link both ways: a card knows its Atlas question and heading; an Atlas question knows its cards. An older or
+ *   duplicate row that lists a printed question again (a question alias) knows the cards of the question it stands
+ *   for, and shows their headings; each card still links to its one question.
  *
  * Free of the Atlas's tag files and the exam-topic registry, so the Mark Bank can import it without pulling the
  * Atlas into its chunk. Curriculum ids stay where they were (card.topicId, modules, quizzes, progress).
@@ -33,6 +35,10 @@ interface AskTopicFile {
   questions: Array<[string, number, string, string, string, Array<[string, number[]]>]>;
   /** Asks whose printed question the Atlas does not list yet. */
   unplaced: Array<[string, number[]]>;
+  /** Question aliases (absent for most subjects): an older or duplicate row of a booklet that lists a printed question
+   *  again, with the cards filed on the question(s) it stands for. [Atlas subject, year, level, booklet, printed
+   *  number, [card id…]]; the cards' headings are their own records in `questions`. */
+  aliases?: Array<[string, number, string, string, string, string[]]>;
 }
 
 export interface ModelHeading { id: string; level: string; code: string; title: string; label: string }
@@ -98,11 +104,16 @@ const ready = new Set<string>();
 let version = 0;
 const askById = new Map<string, AskRecord>();
 const asksByQuestion = new Map<string, AskRecord[]>();
+const asksByAlias = new Map<string, AskRecord[]>();
 
 /** An Irish-language edition is the same printed question as its English one. */
-const englishBooklet = (fileid: string) => fileid.replace(/IV(?=\.pdf$)/i, 'EV');
+export const englishBooklet = (fileid: string): string => fileid.replace(/IV(?=\.pdf$)/i, 'EV');
 const questionKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
   `${atlasId}|${year}|${level}|${englishBooklet(fileid)}|${n}`;
+// A question alias names its own booklet only: an Irish-language edition may number its rows differently (Russian's
+// do), so its row of the same number is not the alias.
+const aliasKey = (atlasId: string, year: number, level: string, fileid: string, n: string) =>
+  `${atlasId}|${year}|${level}|${fileid}|${n}`;
 
 function register(file: AskTopicFile) {
   const subject = bySubject.get(file.subjectId);
@@ -119,6 +130,12 @@ function register(file: AskTopicFile) {
   }
   for (const [cardId, topics] of file.unplaced) {
     askById.set(cardId, { cardId, subjectId: file.subjectId, atlasSubjectId: subject.entry.atlasIds[0], year: 0, level: '', fileid: '', n: '', topics: topics.map(i => headings[i]) });
+  }
+  // An alias row shows the records already registered for its cards: each keeps its own question and headings, and
+  // askById (a card's own Atlas question, its deep link) is never touched.
+  for (const [atlasSubjectId, year, level, fileid, n, cardIds] of file.aliases ?? []) {
+    const group = cardIds.map(id => askById.get(id)).filter((r): r is AskRecord => r?.subjectId === file.subjectId && Boolean(r.n));
+    if (group.length) asksByAlias.set(aliasKey(atlasSubjectId, year, level, fileid, n), group);
   }
 }
 
@@ -164,9 +181,15 @@ export const loadAllAtlasModels = (): Promise<void> => Promise.all(SUBJECTS.map(
 /** The record for one ask (card), or null outside the model or before its subject has loaded. */
 export const askRecord = (cardId: string): AskRecord | null => askById.get(cardId) ?? null;
 
-/** Every ask of one printed question (by its Atlas subject id), in card-id order. */
+/** Every ask of one printed question (by its Atlas subject id), in card-id order. On a question alias (an older or
+ *  duplicate row that lists the question again) these are the cards of the question(s) it stands for, each record
+ *  still naming its card's own question. */
 export const asksForQuestion = (atlasId: string, year: number, level: string, fileid: string, n: string): AskRecord[] =>
-  asksByQuestion.get(questionKey(atlasId, year, level, fileid, n)) ?? [];
+  asksByQuestion.get(questionKey(atlasId, year, level, fileid, n)) ?? asksByAlias.get(aliasKey(atlasId, year, level, fileid, n)) ?? [];
+
+/** Is this Atlas row a question alias: it has no cards of its own and shows the cards filed elsewhere? */
+export const isQuestionAlias = (atlasId: string, year: number, level: string, fileid: string, n: string): boolean =>
+  !asksByQuestion.has(questionKey(atlasId, year, level, fileid, n)) && asksByAlias.has(aliasKey(atlasId, year, level, fileid, n));
 
 /** A printed question's headings are its parts' headings; null when the question has no asks loaded. */
 export function modelTopicsForQuestion(atlasId: string, year: number, level: string, fileid: string, n: string): string[] | null {
@@ -181,12 +204,17 @@ export function modelHeadings(subjectId: string): ModelHeading[] | null {
   return id ? bySubject.get(id)!.headings : null;
 }
 
-/** The Mark Bank's heading groups at one level ('all' groups too), in list order. */
+/** Heading lists can be shared by exam levels. An Atlas 'common' topic list
+ *  (Japanese) is not a Common-level exam deck: Higher and Ordinary keep their
+ *  own cards. Match the topic-level rule below at the group boundary too. */
 export function modelHeadingGroups(subjectId: string, level: string): ModelHeadingGroup[] {
   const id = modelSubjectOf(subjectId);
   if (!id) return [];
-  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all')
-    .map(g => ({ ...g, topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common') }))
+  return bySubject.get(id)!.groups.filter(g => g.level === level || g.level === 'all' || g.level === 'common')
+    .map(g => ({ ...g,
+      label: g.level === 'common' && level !== 'common' && g.label === 'Common Level' ? 'Topics' : g.label,
+      topics: g.topics.filter(t => t.level === level || t.level === 'all' || t.level === 'common' || level === 'common'),
+    }))
     .filter(g => g.topics.length);
 }
 
@@ -214,6 +242,9 @@ export function atlasLinkForCard(cardId: string): { href: string; heading: Model
   if (!ask || !ask.topics.length || !ask.n) return null;
   const heading = ask.topics[0];
   const p = new URLSearchParams({ view: 'innovation-zone', tool: 'paper-trail', subject: ask.atlasSubjectId, topic: heading.id, year: String(ask.year), level: ask.level, q: ask.n });
+  // June and deferred papers can reuse the same year, level and question
+  // number. Carry the exact booklet so the Atlas can open the right one.
+  if (ask.fileid) p.set('fileid', ask.fileid);
   // Some Atlas lists number a paper's questions or parts in their own way (Agricultural Science 1001, 1002…;
   // Russian c1-1-i): name the printed question only when the Atlas number is one, the card shows its own citation.
   // A 2010-2019 Geography booklet files Part One as 1000 + its printed number (topics.ts questionLabel).
