@@ -7,6 +7,8 @@ import { pathToFileURL } from 'node:url';
 const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
 const manifest = JSON.parse(await readFile('reader-ci-inputs/manifest.json', 'utf8'));
 const batch = manifest.batches[process.env.READER_BATCH];
+const cases = batch.reviewSubset ? batch.cases.filter(card => batch.reviewSubset.includes(card.id)) : batch.cases;
+assert.ok(cases.length && (!batch.reviewSubset || cases.length === batch.reviewSubset.length));
 const output = resolve(process.env.READER_BROWSER_OUTPUT, process.env.READER_BATCH);
 await mkdir(output, { recursive: true });
 const origin = 'http://127.0.0.1:5273';
@@ -33,7 +35,7 @@ try {
     const q = new URL(route.request().url()).searchParams;
     return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/reader-ci.html?${q.toString().replaceAll('&', '&amp;')}" title="Recovered reader review" data-app-preview="${q.get('device')}"></iframe></body></html>` });
   });
-  for (const width of [1280, 390]) for (const theme of ['light', 'dark']) for (const card of batch.cases) {
+  for (const width of [1280, 390]) for (const theme of ['light', 'dark']) for (const card of cases) {
     const name = `${card.id}-${width}-${theme}`;
     await page.setViewportSize({ width, height: width === 390 ? 844 : 800 });
     const params = new URLSearchParams({ card: card.id, subject: card.subjectId, level: card.level, device: width === 390 ? 'mobile' : 'desktop', dark: theme === 'dark' ? '1' : '0' });
@@ -149,6 +151,6 @@ try {
     results.push({ id: card.id, head: batch.head, width, theme, geometry, readers, revealed: true });
     console.log(`READER ${name}: question, all source pages and scheme captured`);
   }
-  assert.equal(results.length, batch.cases.length * 4); assert.deepEqual(writes, []); assert.deepEqual(errors, []);
+  assert.equal(results.length, cases.length * 4); assert.deepEqual(writes, []); assert.deepEqual(errors, []);
 } catch (error) { errors.push(error.stack); if (page) await shot('failure'); throw error; }
-finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ head: batch.head, expected: batch.cases.length * 4, results, errors, writes }, null, 2)); await writeFile(resolve(output, 'server.log'), serverLog); await browser.close(); server.kill('SIGTERM'); }
+finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ head: batch.head, expected: cases.length * 4, results, errors, writes }, null, 2)); await writeFile(resolve(output, 'server.log'), serverLog); await browser.close(); server.kill('SIGTERM'); }

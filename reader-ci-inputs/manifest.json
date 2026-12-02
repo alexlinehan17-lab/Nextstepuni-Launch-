@@ -76,11 +76,15 @@
             "kind": "Restored complete-card mirror"
           }
         }
+      ],
+      "reviewSubset": [
+        "cons-2011-hl-q3-b",
+        "cons-2011-hl-q3-complete"
       ]
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "maths-2012-fl-p1-project-q6",
