@@ -110,15 +110,11 @@ describe('the single model: Mark Bank and Topic Atlas, both ways', () => {
     expect([...ruledKey].filter(k => !listed.has(k)), 'ruled but not on the known-miss list (ATLAS_MISSES_WRITE=1)').toEqual([]);
   });
 
-  it('a subject on question aliases counts an Atlas question as having a card only where the app shows one', () => {
-    // Its older and duplicate rows are counted through the cards the app lists on them (atlasModel.asksForQuestion),
-    // never through a credit of the card's own (cardAtlasAddress.ts extraCredit).
-    const onAliases = (headings as { subjects: Array<{ subjectId: string; atlasIds: string[] }> }).subjects.filter(s => {
-      const file = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'atlasModel', `${s.subjectId}.json`), 'utf8'));
-      return Array.isArray(file.aliases);
-    });
-    expect(onAliases.map(s => s.subjectId).sort()).toEqual(['accounting', 'agricultural-science', 'french', 'irish', 'japanese', 'maths', 'russian']);
-    for (const s of onAliases) for (const atlasId of s.atlasIds) expect(result.creditOnly[atlasId] ?? [], atlasId).toEqual([]);
+  it('every active subject counts an Atlas question as covered only where the app shows its cards', () => {
+    // Older and parent rows must expose their reviewed cards in the app. A
+    // build-only extraCredit relation cannot conceal an empty navigation row,
+    // including in a subject that has not previously used question aliases.
+    expect(result.creditOnly).toEqual({});
   });
 
   it('the committed topic record of every switched-on subject is the one the model derives today', async () => {
