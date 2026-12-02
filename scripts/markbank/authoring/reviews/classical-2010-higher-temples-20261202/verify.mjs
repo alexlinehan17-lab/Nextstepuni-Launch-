@@ -77,7 +77,7 @@ if (process.argv.includes('--refresh-preservation-pin')) {
 }
 if (process.argv.includes('--final')) {
   const p = 'scripts/markbank/coverage-baseline.json';
-  const before = JSON.parse(old(p)), after = JSON.parse(readFileSync(p, 'utf8'));
+  const before = JSON.parse(execFileSync('git', ['show', `1a91cba0c743cc22c38bbfaba1e614e944b6ccdc:${p}`], { encoding: 'utf8' })), after = JSON.parse(readFileSync(p, 'utf8'));
   for (const key of Object.keys(before)) if (key !== 'classical-studies') assert.equal(canonical(after[key]), canonical(before[key]), key);
   const measured = JSON.parse(readFileSync(dir + 'measurement.json', 'utf8'));
   assert.equal(measured.cards, 631); assert.deepEqual(measured.orphans, []); assert.deepEqual(measured.unparsed, []);
