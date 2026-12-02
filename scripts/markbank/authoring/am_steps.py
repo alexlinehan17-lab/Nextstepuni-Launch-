@@ -149,6 +149,8 @@ def main():
         if not result: stats['scale only']+=1; continue
         for a,region in result: a['region']=region
         stats['cut']+=1
+    from applied_boundaries_20261201 import apply_inspected_allocation_regions
+    apply_inspected_allocation_regions(cards)
     print(dict(stats), file=sys.stderr)
     if write:
         open(PATH,'w',encoding='utf-8').write(json.dumps(cards,ensure_ascii=False,indent=2)+'\n')
