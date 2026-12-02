@@ -1,0 +1,186 @@
+{
+  "readerPath": "scripts/markbank/authoring/cl_paper.py",
+  "readerSha256": "728548820a996266f2002037ff3aa00e315556c1d8b1e1ffa9e6e853c2cc87f1",
+  "readerRows": 83,
+  "readerUniqueKeys": 83,
+  "independentAsks": 95,
+  "difference": 12,
+  "changes": [
+    {
+      "address": "T8 Q(i)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 22,
+      "reason": "Kylix identity and use separately priced five each."
+    },
+    {
+      "address": "T8 Q(ii)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 22,
+      "reason": "Temple location and architectural order separately priced five each."
+    },
+    {
+      "address": "T8 Q(ii)(d)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 23,
+      "reason": "Period explicitly five; two reason points five each remain one ten-mark explanation."
+    },
+    {
+      "address": "T8 Q(iii)(b)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 23,
+      "reason": "Periods of fixed statues D and E separately priced five each; source period/figure mapping requires review."
+    },
+    {
+      "address": "T8 Q(iii)(c)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 23,
+      "reason": "Two developed points on each statue explicitly required. Two figure responses share thirty-five; no unequal figure subtotal assigned. Retain whole development/comparison context; independent boundary review required."
+    },
+    {
+      "address": "T8 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 6,
+      "schemePage": 24,
+      "reason": "Nike identity and original location separately priced five each."
+    },
+    {
+      "address": "T10 Q(i)(a)",
+      "delta": 4,
+      "paperPage": 8,
+      "schemePage": 27,
+      "reason": "Five fixed plan features explicitly priced three each; bb is one cardo."
+    },
+    {
+      "address": "T10 Q(ii)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 28,
+      "reason": "Two fixed amphitheatre identities explicitly priced five each."
+    },
+    {
+      "address": "T10 Q(iv)(a)",
+      "delta": 1,
+      "paperPage": 8,
+      "schemePage": 29,
+      "reason": "Two fixed paintings require two detailed descriptions, ten each."
+    }
+  ],
+  "printedPartMarksAndPagesMatched": 83,
+  "pageFaults": [],
+  "textFaults": [
+    {
+      "key": [
+        "Topic 2(iv)",
+        null,
+        "b",
+        null
+      ],
+      "text": "In what ways did some of the Macedonians object to this policy? Support your answer by reference to the texts. Page 2 of 8"
+    },
+    {
+      "key": [
+        "Topic 4(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "Based on your study of the prescribed texts of Tacitus and Suetonius, which of the two historians, Tacitus or Suetonius, do you prefer? Support your answer by reference to the texts. Turn over GROUP II: Topics 5 to 7 Page 3 of 8"
+    },
+    {
+      "key": [
+        "Topic 6(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "In your opinion, how does the world of Homer’s Odyssey compare with the world portrayed in the Irish epic the Táin? Support your answer with reference to both texts. Page 4 of 8"
+    },
+    {
+      "key": [
+        "Topic 7(iv)",
+        null,
+        null,
+        null
+      ],
+      "text": "“To Propertius, love is a like a war, to Ovid it is like a game.” Do you agree with this statement about the two poets? Answer with reference to the prescribed poems of Ovid and Propertius. Page 5 of 8"
+    },
+    {
+      "key": [
+        "Topic 8(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Compare this sculpture with the typical sculptures of women in the Archaic period. Page 6 of 8"
+    },
+    {
+      "key": [
+        "Topic 9(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Do you agree with Socrates’ ideas on physical education? Page 7 of 8 Turn over Topic 10"
+    },
+    {
+      "key": [
+        "Topic 10(iv)",
+        null,
+        "c",
+        null
+      ],
+      "text": "Comment briefly on any one other style of wall painting favoured by the Romans. Page 8 of 8"
+    }
+  ],
+  "contextFaults": [
+    {
+      "address": "Cross-part anaphora",
+      "note": "T1 Q(ii)(b)/(c), T2 Q(ii)(b), T7 Q(i)(b), T7 Q(ii)(b) and T9 Q(iii)(b)/(c) need preceding source context despite empty reader stems. Carry full original context into later cards."
+    }
+  ],
+  "printedDiscrepancies": [],
+  "sourceConflicts": [
+    {
+      "address": "T8 Q(iii)",
+      "schemePage": 23,
+      "note": "Scheme b prints Early Archaic 660–580 BC and Late Archaic 540–480 BC; c names New York kouros and Kritios Boy. Preserve period labels pending independent primary-source figure/period review."
+    },
+    {
+      "address": "T5 Q(iii)",
+      "schemePage": 15,
+      "note": "Prometheus’s advice appears where question and surrounding answer concern Oceanus advising Prometheus; apparent name slip retained."
+    },
+    {
+      "address": "T7 Q(iv)",
+      "paperPage": 5,
+      "note": "Paper prints love is a like a war; preserve wording."
+    },
+    {
+      "address": "T10 Q(iii)(c)",
+      "schemePage": 29,
+      "note": "Scheme prints 100 foot (38 mtrs.), inconsistent units; preserve both figures."
+    },
+    {
+      "address": "Appendix 1",
+      "schemePage": 31,
+      "note": "Heading says greater than thirty marks but table includes thirty. Six-mark D-band cell is blank; preserve rather than fill it or replace question-specific rubrics."
+    }
+  ],
+  "sharedReaderChanged": false,
+  "beforeReaderLedgerHashStillMatches": true,
+  "beforeReaderNoteArchive": "READING-before-reader.md",
+  "independentBoundaryReviewRequired": [
+    "All nine split decisions and allocations, especially D/E development responses sharing thirty-five",
+    "T4 grievances/demands, Agrippina across reigns and Sejanus rise/fall retained under whole-task awards",
+    "T6 Q(i)(b) Suitors/maidservants judgment retained: two generic reasons have no per-group allocation",
+    "Topic 5 whole essays and Topic 7 multi-text discussions remain whole rubric tasks",
+    "T8 Q(i)(c) scene/artistic quality under generic points; T8 Q(iv)(c) drapery comparison retained",
+    "T9 Q(iv)(b) relationship summary retained; T10 Q(ii)(c) architecture and T10 Q(iv)(b) paintings under generic points",
+    "Drusus/Germanicus same-grid choice, open answer slots, all source issues and figure mappings"
+  ]
+}

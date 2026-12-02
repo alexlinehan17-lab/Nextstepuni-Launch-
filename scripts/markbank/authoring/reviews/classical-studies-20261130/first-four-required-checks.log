@@ -1,0 +1,12 @@
+
+> nextstepuni-app@0.0.0 test
+> vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts
+
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130
+
+
+ Test Files  3 passed (3)
+      Tests  259 passed (259)
+   Start at  12:44:38
+   Duration  54.19s (transform 16.96s, setup 118ms, import 11.54s, tests 41.23s, environment 1.02s)

@@ -1,13 +1,16 @@
 /** Official examination video, with native playback, seeking and fullscreen.
  *  An SEC video plays from the app's verified copy where one has been uploaded
  *  (audioStorage.ts), because the SEC blocks other sites from embedding it. */
-import React, { useState } from 'react';
+import React, { useRef } from 'react';
 import type { CardVideoMaterial } from '../../types/markBank';
 import { audioPlaybackUrl } from './audioStorage';
+import { useMediaAvailability, type MediaAvailability } from './useMediaAvailability';
+import { Button } from '../approved-ui-runtime';
 
-const VideoSourcePlayer: React.FC<{ source: CardVideoMaterial }> = ({ source }) => {
-  const [failedUrl, setFailedUrl] = useState<string | null>(null);
+const VideoSourcePlayer: React.FC<{ source: CardVideoMaterial; onAvailabilityChange?: (status: MediaAvailability) => void }> = ({ source, onAvailabilityChange }) => {
   const src = audioPlaybackUrl(source);
+  const player = useRef<HTMLVideoElement>(null);
+  const { status, ...events } = useMediaAvailability(src, onAvailabilityChange);
   return (
     <section aria-label={`${source.label}, official examination video`} style={{
       marginTop: 15, padding: '13px 14px 14px', border: '1px solid var(--mb-muted-border, #d4d4d4)',
@@ -20,23 +23,24 @@ const VideoSourcePlayer: React.FC<{ source: CardVideoMaterial }> = ({ source }) 
       <strong style={{ display: 'block', marginTop: 2, fontSize: 13.5, lineHeight: 1.35,
         color: 'var(--mb-ink, #242424)' }}>{source.title}</strong>
       <video
+        ref={player}
         key={src}
         aria-label={source.title}
         controls
         playsInline
         preload="metadata"
         src={src}
-        onError={() => setFailedUrl(src)}
-        onCanPlay={() => setFailedUrl(null)}
+        {...events}
         style={{ display: 'block', width: '100%', maxHeight: 430, marginTop: 11, background: '#000' }}
       >Your browser does not support video playback.</video>
       <p style={{ margin: '8px 0 0', fontSize: 11.5, lineHeight: 1.45, color: 'var(--mb-muted, #6b6b6b)' }}>
         {source.presentationNote}
       </p>
-      {failedUrl === src && (
+      {status === 'unavailable' && (
         <p role="status" style={{ margin: '8px 0 0', fontSize: 11.5, lineHeight: 1.45,
           color: 'var(--mb-muted, #6b6b6b)' }}>
-          This video could not be played here. Open the official SEC video to use another player.
+          This video could not be played here.{' '}
+          <Button type="button" variant="outline" onClick={() => player.current?.load()}>Retry video</Button>
         </p>
       )}
       <p style={{ margin: '7px 0 0', fontSize: 10.5, lineHeight: 1.45, color: 'var(--mb-label, #6b6b6b)' }}>

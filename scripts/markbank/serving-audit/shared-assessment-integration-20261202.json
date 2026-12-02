@@ -1,0 +1,36 @@
+{
+  "sourceCommits": [
+    "1a8cc9401ee110d326ab109b24c86ba6a3963e1c",
+    "bfd8946d966e1f60a3bb69834627ac694a457726"
+  ],
+  "owner": "Audit #461",
+  "scope": "Components and regression tests only; no subject/audit data or QA branch imported.",
+  "requiredByRelease": [
+    "241 LCVP authored cards have open example pools; other valid responses must share the same source-priced cap.",
+    "Failed or pending required audio/video must not save a score or attempt.",
+    "Untouched fixed-criterion controls must remain unselected."
+  ],
+  "integration": [
+    "Retains serving source-question reader fix26067290d and printed Atlas captions3579b75f0.",
+    "Retains shared Arabic/French gridfdba8379.",
+    "The audit branch referenceAnswer renderer is a separate prior dependency; its two incidental variable references in the cherry-picked diff are excluded here. Existing confidence/unpriced behavior is retained.",
+    "Irish listening session regression now signals canPlay before asserting a saved grade; source-failure regressions prove grades remain unavailable without it."
+  ],
+  "validation": {
+    "distinctTests": 220,
+    "testFiles": 18,
+    "result": "PASS after correcting one old fixture that did not signal recording readiness",
+    "configuredTestTypes": "PASS",
+    "changedFileLint": "PASS",
+    "logs": [
+      "/tmp/serving-shared-assessment-checks.log",
+      "/tmp/serving-shared-assessment-final.log"
+    ]
+  },
+  "sourceAndRuntimeData": "Unchanged from e2ff224c1; canonical main b01ce74 rebuild already empty.",
+  "pending": [
+    "Real LCVP open-answer and required-media four-mode review",
+    "Latest-head required CI",
+    "Production verification"
+  ]
+}

@@ -1,0 +1,75 @@
+/* global document, window */
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const {chromium}=await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
+const width=Number(process.env.REVIEW_WIDTH),theme=process.env.REVIEW_THEME;
+assert.ok([390,1440].includes(width));assert.ok(['light','dark'].includes(theme));
+const dest=resolve(process.env.SERVING_BROWSER_OUTPUT);await mkdir(dest,{recursive:true});
+const all=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
+const requested=['lcvp-2010-cl-b2ii','lcvp-2016-cl-c4d','lcvp-2026-cl-a1','ru-2010-hl-l1-1-i','ara-2024-ol-q9-a','ara-2024-ol-q15'];
+const cards=requested.map(id=>{const c=all.find(c=>c.id===id);assert.ok(c,id);return c;});
+const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
+let serverOutput='';for(const s of [server.stdout,server.stderr])s.on('data',d=>serverOutput=(serverOutput+d).slice(-6000));
+const browser=await chromium.launch({headless:true}),results=[],errors=[],writes=[];let page,activeCard;
+try{
+ for(let n=0;n<100;n++){try{if((await fetch('http://127.0.0.1:5271')).ok)break;}catch{}await new Promise(r=>setTimeout(r,500));}
+ page=await browser.newPage({viewport:{width,height:1000},reducedMotion:'reduce'});page.setDefaultTimeout(45000);
+ page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(r.url()))writes.push(r.url());});
+ // Deliberate failure of the real Russian card's source tests the shared guard;
+ // it is not evidence that the official recording is permanently unavailable.
+ await page.route(/LC099ZLP017EV\.mp3/,route=>route.abort('failed'));
+ await page.route('http://127.0.0.1:5271/__serving-assessment?*',route=>{
+  const c=cards.find(c=>c.id===new URL(route.request().url()).searchParams.get('id'));assert.ok(c);
+  const q=new URLSearchParams({view:'innovation-zone',tool:'mark-bank',mbsubject:c.subjectId,mblevel:c.level,cards:c.id});
+  return route.fulfill({contentType:'text/html',body:`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?${q.toString().replaceAll('&','&amp;')}" data-demo-account="true" data-app-preview="desktop"></iframe></body></html>`});
+ });
+ for(const c of cards){
+  activeCard=c.id;await page.goto('http://127.0.0.1:5271/__serving-assessment?id='+encodeURIComponent(c.id));
+  const frame=await(await page.locator('iframe').elementHandle()).contentFrame();await frame.getByTestId('mark-bank-question-pane').waitFor();await frame.evaluate(dark=>document.documentElement.classList.toggle('dark',dark),theme==='dark');
+  const result={id:c.id,width,theme};
+  if(c.subjectId==='arabic'){
+   await frame.locator('button.mb-source-material-trigger').first().click();const dialog=frame.locator('.mb-source-reader-dialog');await dialog.waitFor();
+   // 200% gives the original Arabic print a readable phone scale. Inspect both
+   // horizontal edges and the bottom without dropping any attached region.
+   for(let n=0;n<4;n++)await dialog.getByRole('button',{name:'Zoom in',exact:true}).click();
+   await dialog.getByText('200%',{exact:true}).waitFor();
+   for(let index=0;index<c.sourceMaterial.pages.length;index++){
+    if(c.sourceMaterial.pages.length>1)await dialog.getByRole('button',{name:`Go to source page ${index+1}`,exact:true}).click();
+    const slide=dialog.locator('.mb-source-reader-slide').nth(index),expected=c.sourceMaterial.regions?.filter(r=>r.p===c.sourceMaterial.pages[index]).length||1;
+    await slide.evaluate(async(el,count)=>{for(let n=0;n<150;n++){const cs=[...el.querySelectorAll('canvas')];if(cs.length===count&&cs.every(c=>c.width>0&&c.height>0))return;await new Promise(r=>setTimeout(r,50));}throw new Error('All source regions must render');},expected);
+    const pan=slide.locator('.mb-source-reader-page-pan');
+    for(const edge of ['left','right']){
+     const geo=await pan.evaluate((el,edge)=>{el.scrollLeft=edge==='left'?0:el.scrollWidth;el.scrollTop=0;return{x:el.scrollLeft,w:el.clientWidth,total:el.scrollWidth};},edge);
+     assert.ok(edge==='left'?geo.x<=1:geo.x+geo.w>=geo.total-2);await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-200-${edge}.png`),animations:'disabled'});
+    }
+    await pan.evaluate(el=>{el.scrollTop=el.scrollHeight;});await page.screenshot({path:resolve(dest,`${c.id}-page-${index}-200-bottom.png`),animations:'disabled'});
+   }
+   result.sourceZoom='200%, every page/region, left/right/bottom';await dialog.locator('button.mb-source-reader-close').click();
+  }else if(c.id==='ru-2010-hl-l1-1-i'){
+   await frame.getByText('The required recording is unavailable.',{exact:false}).waitFor();
+   assert.equal(await frame.locator('button.mb-source-material-trigger').count(),1);
+   await frame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();await frame.locator('.mb-scheme-reveal').waitFor();
+   assert.equal(await frame.getByRole('button',{name:'Got it',exact:true}).count(),0);assert.ok(await frame.getByRole('button',{name:'Skip question',exact:true}).isEnabled());
+   await page.screenshot({path:resolve(dest,c.id+'-injected-source-failure.png'),animations:'disabled'});result.injectedFailure='Guidance and safe question reader remain; grade absent; Skip available; no attempt saved.';
+  }else if(c.videoMaterial){
+   const video=frame.locator('video');await video.waitFor();await frame.waitForFunction(()=>{const v=document.querySelector('video');return v&&v.readyState>=3&&v.duration>280;},{},{timeout:90000});
+   result.video=await video.evaluate(v=>({src:v.currentSrc,duration:v.duration,width:v.videoWidth,height:v.videoHeight}));assert.ok(result.video.src.startsWith('https://firebasestorage.googleapis.com/'));
+   await frame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();await frame.getByRole('button',{name:'Got it',exact:true}).waitFor();
+   await video.evaluate(v=>v.dispatchEvent(new Event('error')));await frame.getByText('The required recording is unavailable.',{exact:false}).waitFor();assert.equal(await frame.getByRole('button',{name:'Got it',exact:true}).count(),0);
+   await page.screenshot({path:resolve(dest,c.id+'-injected-video-failure.png'),animations:'disabled'});
+   await frame.getByRole('button',{name:'Retry video',exact:true}).click();await frame.getByRole('button',{name:'Got it',exact:true}).waitFor({timeout:90000});await page.screenshot({path:resolve(dest,c.id+'-recovered-video.png'),animations:'disabled'});result.videoRecovery='Actual hosted original loads; injected error hides grade; retry restores grade. No grading click or write.';
+  }else{
+   await frame.getByRole('button',{name:'Reveal the marking scheme',exact:true}).click();await frame.locator('.mb-scheme-reveal').waitFor();
+   const row=c.rows.find(r=>r.kind==='anyN'&&r.openList);assert.ok(row);const picks=[];
+   for(let n=1;n<=row.group.claimMax;n++){const name=n===2?row.group.options[0]:`Other valid answer ${n===1?1:n-1}`;await frame.getByRole('button',{name,exact:true}).click();picks.push(name);}
+   assert.ok(await frame.getByRole('button',{name:`Other valid answer ${row.group.claimMax}`,exact:true}).isDisabled());assert.ok(await frame.getByRole('button',{name:row.group.options[1],exact:true}).isDisabled());
+   await frame.getByText(`You claimed ${c.totalMarks} of ${c.totalMarks} marks`,{exact:false}).waitFor();await page.screenshot({path:resolve(dest,c.id+'-mixed-published-and-other.png'),animations:'disabled'});result.openAnswers={picks,cap:row.group.claimMax,marks:c.totalMarks};
+  }
+  results.push(result);console.log('ASSESSMENT',c.id,width,theme);
+ }
+ assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
+}catch(e){errors.push(e.stack);if(page)await page.screenshot({path:resolve(dest,'failure.png'),animations:'disabled'});throw e;}
+finally{await writeFile(resolve(dest,'assessment-browser.json'),JSON.stringify({activeCard,results,errors,writes,serverOutput},null,2)+'\n');await browser.close();server.kill('SIGTERM');}
