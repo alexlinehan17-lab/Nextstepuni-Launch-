@@ -73,8 +73,20 @@ try {
       // Reopen the exact UI-produced link in the same documented sample-account
       // harness; a real user's new tab would carry their existing login.
       const bank = await open(href);
-      await bank.getByTestId('mark-bank-question-pane').waitFor();
-      assert.ok(normal(await bank.getByTestId('mark-bank-question-pane').innerText()).includes(normal(c.firstQuestionText)), `${name}: the linked reviewed task opens`);
+      const question = bank.getByTestId('mark-bank-question-pane');
+      await question.waitFor();
+      if (c.firstQuestionFigure) {
+        // This frozen Maths fixture presents the complete printed question in
+        // its source image. Verify that exact asset, its own wording and its
+        // decoded pixels instead of expecting duplicated DOM question text.
+        const figure = question.locator(`img[src="${c.firstQuestionFigure}"]`);
+        await figure.waitFor();
+        assert.ok(normal(await figure.getAttribute('alt') ?? '').includes(normal(c.firstQuestionText)), `${name}: the exact printed task opens`);
+        await figure.evaluate(async img => { await img.decode(); });
+        assert.ok(await figure.evaluate(img => img.naturalWidth > 0 && img.naturalHeight > 0), `${name}: the printed task is decoded`);
+      } else {
+        assert.ok(normal(await question.innerText()).includes(normal(c.firstQuestionText)), `${name}: the linked reviewed task opens`);
+      }
       await page.screenshot({ path: resolve(destination, `${name}-practice.png`), animations: 'disabled' });
       results.push({ ...c, width, theme, opened: true, exactPracticeLink: true, practiceOpened: true, geometry });
       console.log(`ATLAS ${name}: parent parts and exact Mark Bank task opened`);
