@@ -3,8 +3,8 @@
   "designHead": "fc5a6d744093a2eaddd10c5c47b3928dd26d4592",
   "batches": {
     "construction": {
-      "head": "3c865e2e39c5fd9611279cceded1ec81664f0b2c",
-      "ready": false,
+      "head": "f629c8e4ea549cfa05e4d1a81714cdefd8da4782",
+      "ready": true,
       "cases": [
         {
           "id": "cons-2012-hl-q5-c",
@@ -77,11 +77,11 @@
           }
         }
       ],
-      "targetedFollowup": true
+      "targetedFollowup": false
     },
     "maths": {
       "head": "660b1608583f5d599012787d9b9d86b97a170a24",
-      "ready": true,
+      "ready": false,
       "cases": [
         {
           "id": "maths-2012-fl-p1-project-q6",
@@ -322,6 +322,30 @@
           "level": "ordinary",
           "check": {
             "kind": "Mirrored B task source and solution boundary"
+          }
+        },
+        {
+          "id": "am-2015-ol-2-ii",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Own 2015 task with shared ship context and exact 5+5 solution"
+          }
+        },
+        {
+          "id": "am-2015-ol-2-iii",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Own 2015 task with shared ship context and exact 5+5 solution"
+          }
+        },
+        {
+          "id": "am-2015-ol-2-iv",
+          "subjectId": "applied-maths",
+          "level": "ordinary",
+          "check": {
+            "kind": "Own 2015 task with shared ship context and exact 5+5 solution"
           }
         }
       ]
