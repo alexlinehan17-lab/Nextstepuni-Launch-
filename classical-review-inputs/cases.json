@@ -6989,5 +6989,69 @@
       "reviewFullGuidance": true,
       "reviewQuestionTail": true
     }
+  ],
+  "higher2025LongSource": [
+    {
+      "id": "clas-2025-hl-q8b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "section": "A",
+      "topicId": "classical-studies-2-4",
+      "conceptId": "whether-consider-ancient-authors-reliable-sources",
+      "questionRef": "2025 HL Q8(b)",
+      "questionText": "Explain whether you consider ancient authors to be reliable sources on Alexander or Caesar. Refer to the language of your chosen extract and your study of other texts.",
+      "stem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen.\n\nExtract A: Arrian, Alexander the Great ☐\n\nOver and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot.\n\nExtract B: Plutarch, Julius Caesar ☐\n\nOn his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 10,
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "verbatim": "Two well-developed points or one very well-developed point for full marks. For full marks, should show an understanding of bias in the texts, reliability of ancient sources, etc., and give detailed examples.",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            4,
+            8,
+            10
+          ],
+          "contextNote": "10 marks – full, very good explanation, supported by specific evidence in extract and another text (not necessarily equal weighting)\n8 marks – partial, good explanation, more generic evidence, reference to extract and another text/ author.\n4 marks – basic, at least one accurate point, only one author/ text referenced (extract or another text)\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+        }
+      ],
+      "coversAsks": 1,
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "PRINTED QUESTION",
+        "title": "The printed question and source",
+        "pages": [
+          10,
+          11
+        ],
+        "regions": [
+          [
+            0.09,
+            0.091,
+            0.92,
+            0.629
+          ],
+          [
+            0.09,
+            0.314,
+            0.92,
+            0.352
+          ]
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed source required for this question."
+      },
+      "reviewReaderZoom": true,
+      "reviewFullGuidance": true,
+      "reviewQuestionTail": true,
+      "reviewStemChunks": true
+    }
   ]
 }

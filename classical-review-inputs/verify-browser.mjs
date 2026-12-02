@@ -80,6 +80,36 @@ try {
       assert.equal(stemState?.text, card.stem, `${name}: complete source-authored paragraphs`);
       assert.equal(stemState?.whitespace, 'pre-line', `${name}: paragraph breaks remain visible`);
     }
+    if (card.reviewStemChunks && card.stem) {
+      const chunks = [];
+      for (let start = 0; start < card.stem.length;) {
+        let end = Math.min(start + 300, card.stem.length);
+        if (end < card.stem.length) {
+          const space = card.stem.lastIndexOf(' ', end);
+          if (space > start + 150) end = space;
+        }
+        chunks.push({ start, end });
+        start = end;
+      }
+      for (const [index, chunk] of chunks.entries()) {
+        const placement = await pane.evaluate((element, { expected, start, end }) => {
+          const note = [...element.querySelectorAll('p')].find(el => el.textContent === expected);
+          if (!note || note.childNodes.length !== 1 || note.firstChild.nodeType !== 3) return null;
+          const range = document.createRange();
+          range.setStart(note.firstChild, start); range.setEnd(note.firstChild, end);
+          let scroller = note.parentElement;
+          while (scroller && !(scroller.scrollHeight > scroller.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(scroller).overflowY))) scroller = scroller.parentElement;
+          scroller ??= document.scrollingElement;
+          scroller.scrollTo({ top: scroller.scrollTop + range.getBoundingClientRect().top - 180, behavior: 'instant' });
+          const boxes = [...range.getClientRects()].filter(box => box.width > 0);
+          const first = boxes[0], last = boxes.at(-1);
+          const visible = box => { const hit = document.elementFromPoint(box.left + Math.min(box.width / 2, 60), box.top + box.height / 2); return Boolean(hit && note.contains(hit)); };
+          return { first: first?.top, last: last?.bottom, height: window.innerHeight, unobscured: Boolean(first && last && visible(first) && visible(last)), text: expected.slice(start, end) };
+        }, { expected: card.stem, ...chunk });
+        assert.ok(placement && placement.first >= 0 && placement.last <= placement.height && placement.unobscured, `${name}: source chunk ${index + 1} reachable and unobscured`);
+        await page.screenshot({ path: resolve(output, `${name}-stem-chunk-${index + 1}.png`), animations: 'disabled' });
+      }
+    }
     const geometry = await frame.evaluate(() => ({ viewport: window.innerWidth, scroll: document.documentElement.scrollWidth }));
     assert.ok(geometry.scroll <= geometry.viewport + 1, `${name}: page overflow`);
     await page.screenshot({ path: resolve(output, `${name}-question.png`), animations: 'disabled' });
