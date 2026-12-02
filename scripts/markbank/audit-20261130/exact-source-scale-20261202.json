@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-02T17:42:15.508928+00:00",
+  "sourceBase": "b622b6119f72854b1b78752ef1abc56909dc0fd0",
+  "trigger": "Classical498 approvedQA6e7/run46933134791 failed: a complete 5-mark crop expanded to900px wide/1968px high. Actual failure image independently inspected.",
+  "failureImageSha256": "924156b543263cd585875bc10bf84c791efa5503c27c14d5f05a5ba65f031192",
+  "implementation": "Optional CropView maxScale caps CSS pixels per PDF point without trim or source-bound changes. Exact-region SourceMaterialReader uses1.75 at100%, increasing with explicit user zoom. Embedded exact sources use same cap. Printed-scale measurement paths and callers without opt-in retain previous behavior.",
+  "sourceAndCardObjectsChanged": 0,
+  "stylesChanged": 0,
+  "validation": {
+    "focusedFirstRun": {
+      "tests": 123,
+      "passed": 122,
+      "failed": 1,
+      "reason": "New measurement-path test expected Open printed question; actual existing label is Open question pages. Corrected locator only."
+    },
+    "focusedAndRequiredSuccessor": {
+      "tests": 272,
+      "suites": 4,
+      "passed": true,
+      "includes": [
+        "source reader",
+        "card preservation",
+        "curriculum registry",
+        "deck"
+      ]
+    },
+    "unchangedFocusedSuitesRetained": [
+      "cropViewExactScale",
+      "cropTrim",
+      "markBankAccounting",
+      "markBankAppliedMathematics"
+    ],
+    "configuredTypes": true,
+    "scopedLint": true,
+    "firstTypeFailure": "Testing Library getByRole does not accept Playwright exact option; removed it from the test, same exact string name retained.",
+    "logs": [
+      {
+        "path": "/tmp/markbank-crop-scale-tests.log",
+        "sha256": "51a1c1a7358bdb91ed47d461591caecd2b89b367f4a24f557ae8ab16db538e6e"
+      },
+      {
+        "path": "/tmp/markbank-crop-scale-tests2.log",
+        "sha256": "d5bc09eb1498bb067b2a1d1e51c5b8ba6ddffa0a5b0eef993760c9b472d7ff6d"
+      },
+      {
+        "path": "/tmp/markbank-crop-scale-types-first.log",
+        "sha256": "2c770cf4ec010e38577f79632fdbcc0bdce86c33b7b372dfd2a6aee4cd6a5442"
+      },
+      {
+        "path": "/tmp/markbank-crop-scale-types2.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "path": "/tmp/markbank-crop-scale-lint.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "approvedDesignAcceptance": "Pending actual source-fragment screenshots after integration; Classical owner retains full all-region/theme assertions.",
+  "live": false
+}
