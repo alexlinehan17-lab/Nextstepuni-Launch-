@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-02T13:49:58.579834+00:00",
+  "sourcePreparationOnly": true,
+  "visualInspection": false,
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf",
+      "fileid": "LC008GLP000EV",
+      "role": "exampapers",
+      "sha256": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+      "bytes": 168818,
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP000EV.txt",
+      "pages": 8
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf",
+      "fileid": "LC008GLP004EV",
+      "role": "exampapers",
+      "sha256": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+      "bytes": 15015554,
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP004EV.txt",
+      "pages": 8
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf",
+      "fileid": "LC008GLP000EV",
+      "role": "markingschemes",
+      "sha256": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+      "bytes": 228521,
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV.txt",
+      "pages": 19
+    }
+  ],
+  "initialTextAttempt": "pdftotext executable absent; used existing PyMuPDF without install or environment change"
+}

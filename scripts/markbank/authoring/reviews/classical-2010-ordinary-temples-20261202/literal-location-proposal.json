@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-02T14:52:26.327566+00:00",
+  "sourceDraftSha256": "7ac8e149602c1ec50d1241bca5be1b58871797302c5a4247b702243701d803b4",
+  "successorDraftSha256": "7b10258fc878ac99562bc3014d771c72924b9c66db8dc764c92c7e93f841a97a",
+  "onlyChange": {
+    "id": "clas-2010-ol-t8ia-location",
+    "field": "rows[0].verbatim",
+    "before": "Acropolis or Athens",
+    "after": "Acropolis (5) or Athens (5)."
+  },
+  "reason": "Canonicalquotecheck correctly refuses text not contiguous in scheme because original printed(5)annotations interrupt the alternatives. Restoring exactownprintedanswer, sameone5markpoint and unchanged ownsource/total/ID/everyotherfield.",
+  "originalOwnAnswerCrop": "../t8ia-location-answer.png",
+  "independentReview": "pending",
+  "initialCanonical": "638 built,1 dropped;Atlasrefusedunservedfiling;bothlogsretained",
+  "longOptionDiagnostic": "All10one/twowordsourcearchitecturalfeatures retained. Legacy8-optionwarning is diagnostic; CARD-STANDARD2requiresallMoptions. Actualreadability pendingapproveddesign."
+}
