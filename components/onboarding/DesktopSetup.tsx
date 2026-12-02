@@ -225,7 +225,7 @@ export default function DesktopSetup(props: OnboardingProps) {
                               aria-label={`Remove ${item.label}`}
                             >
                               <img src={VISION_CARD_ART[item.id]} alt="" />
-                              <span>{item.label}</span>
+                              <span>{sentenceCase(item.label)}</span>
                               <X size={15} />
                             </button>
                           ))}
@@ -480,23 +480,18 @@ export default function DesktopSetup(props: OnboardingProps) {
                   )}
                   {draft.step === "vision" && (
                     <>
-                      <label className="setup-field">
+                      <div className="setup-field setup-ideas-field">
                         <span>Explore ideas</span>
-                        <select
+                        <SetupSelect
+                          label="Explore ideas"
                           value={
                             visionGroup || draft.category || categories[0].id
                           }
-                          onChange={(event) =>
-                            setVisionGroup(event.target.value)
-                          }
-                        >
-                          {categories.map((item) => (
-                            <option key={item.id} value={item.id}>
-                              {item.label}
-                            </option>
-                          ))}
-                        </select>
-                      </label>
+                          onChange={setVisionGroup}
+                          placeholder="Explore ideas"
+                          options={categories.map((item) => ({ value: item.id, label: sentenceCase(item.label) }))}
+                        />
+                      </div>
                       <div className="setup-list">
                         {visions
                           .filter(
@@ -528,7 +523,7 @@ export default function DesktopSetup(props: OnboardingProps) {
                                 }
                               >
                                 <img src={VISION_CARD_ART[item.id]} alt="" />
-                                <span>{item.label}</span>
+                                <span>{sentenceCase(item.label)}</span>
                                 <SelectionMark on={selected} shape="square" />
                               </button>
                             );
