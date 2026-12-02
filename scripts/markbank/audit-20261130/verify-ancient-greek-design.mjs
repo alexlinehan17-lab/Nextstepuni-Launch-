@@ -57,6 +57,14 @@ try {
     }, sourcePanels(source));
     for (let index = 0; index < source.pages.length; index++) {
       if (index) await dialog.getByRole('button', { name: `Go to source page ${index + 1}`, exact: true }).click();
+      // The reader animates its real page strip. A selected navigation dot is
+      // not proof that the requested page has reached the viewport.
+      await page.waitForFunction(index => {
+        const track = document.querySelector('.mb-source-reader-dialog .mb-source-reader-track');
+        const slide = track?.querySelectorAll('.mb-source-reader-slide')[index];
+        return track && slide && Math.abs(track.scrollLeft - index * track.clientWidth) < 1
+          && Math.abs(slide.getBoundingClientRect().left - track.getBoundingClientRect().left) < 1;
+      }, index);
       const pan = dialog.locator('.mb-source-reader-page-pan').nth(index);
       const bounds = await pan.evaluate(el => ({ height: el.clientHeight, total: el.scrollHeight, width: el.scrollWidth - el.clientWidth }));
       const steps = Math.max(1, Math.ceil(bounds.total / Math.max(1, bounds.height * 0.8)));
@@ -64,6 +72,7 @@ try {
       for (let step = 0; step < steps; step++) for (const edge of bounds.width > 1 ? ['left', 'right'] : ['left']) {
         await pan.evaluate((el, pos) => { el.scrollTop = pos.y; el.scrollLeft = pos.x; },
           { y: step * bounds.height * 0.8, x: edge === 'right' ? bounds.width : 0 });
+        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         await page.screenshot({ path: resolve(output, `${name}-reader-${zoom}-page${index + 1}-${step}-${edge}.png`), animations: 'disabled' });
       }
     }
