@@ -343,6 +343,16 @@ export interface CardSourceMaterial {
   pageRotations?: Record<number, 90 | 180 | 270>;
   /** Optional inspected crops, one per page; coordinates are PDF fractions. */
   regions?: Array<[number, number, number, number] | { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  /** Source-reviewed text for these exact crops, keyed by PDF page. Use when
+   * column order or PDF glyphs corrupt extraction; never include neighbouring
+   * questions or replace the original printed figures. */
+  transcripts?: Record<number, string>;
+  /** Show a reviewed reading copy immediately when fitted print is too small.
+   * Requires transcripts and exact source regions; the original stays visible. */
+  transcriptInitiallyOpen?: boolean;
+  /** Exact, unique phrases underlined in the original print. Never inferred
+   * emphasis; these phrases must occur in the corresponding reviewed transcript. */
+  transcriptUnderlines?: Record<number, string[]>;
   /** Attributed reading editions for named studied works absent from the paper. */
   texts?: SupplementaryReading[];
   /** Published reading copies for named studied works absent from this paper. */
