@@ -1,0 +1,100 @@
+{
+  "at": "2026-12-02T16:26:27.523922+00:00",
+  "scope": "Independent shared scoring contract review only; no source-card authoring, canonical filing, runtime, design or release acceptance",
+  "contractsSha256": "e298d22bc4e4e70a2ec02157ce5ebbbf2bd2af017cd6c04b3d91902c2cf54a23",
+  "actualInspection": {
+    "nineUnscaledSheets": [
+      {
+        "file": "t10ia-review.png",
+        "sha256": "c33a98d76587dea936a2dedf2252eb3606109b00cb33101bb8ca2fe9277e54a0"
+      },
+      {
+        "file": "t10ib-review.png",
+        "sha256": "7840fb43eabf96e6467311bb4dc04f0fd695788727ab4d4b4644f8fe39c6e00a"
+      },
+      {
+        "file": "t10ic-review.png",
+        "sha256": "2c8d71c08f7e84fe67b4e6505b90c529950ca7722632144705ff6bbe854d1a75"
+      },
+      {
+        "file": "t10iic-review.png",
+        "sha256": "34717231cd39a506a8a5d7230fd27401bf01e3be8f8d05ae5270a7d7b0093147"
+      },
+      {
+        "file": "t10iid-review.png",
+        "sha256": "ddb1575e239e37deb0ad74bfe6f9c981c8e9a06d99bb1b884c85e77a9bc3cc56"
+      },
+      {
+        "file": "t10iiic-review.png",
+        "sha256": "55ba8db6209de2cc37c5b6c345fea5fac670bce0ad88bdc0a638120ad3fdbe99"
+      },
+      {
+        "file": "t10ivb-review.png",
+        "sha256": "40a83bf795bdcee10055e8fe1433921e447e3b2afc3e844fc6b9cc130c4c2024"
+      },
+      {
+        "file": "t10ivc-review.png",
+        "sha256": "a4a4b682c188b9aab234bc9c62b6082a2695474b04f5085ceae287d102c6dd25"
+      },
+      {
+        "file": "t10ivd-review.png",
+        "sha256": "564f109f0842054e625144c106ae6a20df8e1633d288a9881c3497e247e9c46b"
+      }
+    ],
+    "uniqueOwnCropsInThoseSheets": 19,
+    "originalPhotographH": {
+      "file": "../photograph-h.png",
+      "sha256": "c8611c22a9d3c753f0f0055c48d1bc7a28ebe4a837dba398190575301c6ec6d7"
+    },
+    "allThreeOriginalPdfHashesAndOwnCropHashesReplayed": true
+  },
+  "acceptedWholeReferences": {
+    "ids": [
+      "t10ib",
+      "t10ic",
+      "t10iic",
+      "t10ivc",
+      "t10ivd"
+    ],
+    "totals": [
+      10,
+      10,
+      15,
+      15,
+      15
+    ],
+    "contract": "questionTotal plus answerPresentation:reference; complete original unpriced guidance and the general valid-other instruction; confidence results0/0, no claimable invented points; prerequisite495 not yet live",
+    "specificRequirements": {
+      "t10ib": "Retain in the East qualification on gladiatorial shows.",
+      "t10ic": "The published any two differences requirement is the entire guidance; no examples or5+5 allocation are supplied. Do not invent either.",
+      "t10iic": "Retain head covering, sacrifice and not otherwise singled out.",
+      "t10ivc": "Retain base preparation and tesserae; formal-art canonical heading remains with source owner.",
+      "t10ivd": "Retain BOTH tumult and terror and the entire unpriced illustration; formal-art canonical heading remains with source owner."
+    }
+  },
+  "figureIdentification": {
+    "id": "t10ivb",
+    "sourceAllocation": [
+      5,
+      5
+    ],
+    "acceptedMapping": {
+      "centralFigureInChariot": "Darius",
+      "manOnHorsebackNearTree": "Alexander"
+    },
+    "basis": "Original Photograph H actually viewed; independently browsed government catalogue1500572905 and Oxford accession10020. The mapping is an inference from identified figure positions, not the reversed order of the SEC list.",
+    "sources": [
+      "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1500572905",
+      "https://www.cabinet.ox.ac.uk/alexander-mosaic-0"
+    ],
+    "ownerNext": "Draft the two separately priced own clauses with shared identification context and original figure. Preserve original SEC names/5+5; do not map by list order. Source-crop/text and runtime checks still required."
+  },
+  "pendingContracts": {
+    "t10ia": "30(10,10,10) and four required architectural references do not license any-three-of-four. Retain all four in guidance; no whole-total substitution or invented per-feature prices. Needs explicit response allocation.",
+    "t10iid": "Separate15variety and10depth are explicit. Section5 permits separate tasks, with exact shared question words and own clause/crops. Full own explanation must follow each clause, without invented pose/arm prices. Concrete split draft/source boundaries needed before acceptance.",
+    "t10iiic": "Three significant differences at9+8+8, no examples. Existing anyN open-answer runtime can represent unlisted answers, but current generator rejects an empty options array. A focused guard/contract change and runtime proof are needed; do not invent example answers or hide the25marks as confidence-only."
+  },
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

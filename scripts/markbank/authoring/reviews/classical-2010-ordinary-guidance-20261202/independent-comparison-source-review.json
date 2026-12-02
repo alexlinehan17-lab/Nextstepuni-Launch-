@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-02T16:48:53.362496+00:00",
+  "status": "PASS_FINAL_COMPARISON_SOURCE_OBJECT_RUNTIME_PREREQUISITE_PENDING",
+  "id": "clas-2010-ol-t10iiic",
+  "draftSha256": "ec00e9ecc104d9f5f20bfef2a738c91b70eaa287003d096c0bf76e9f1c56721b",
+  "bindingSha256": "6ccd6a642b4bd7e1cd50e9ba061872899c856c173b3f3202cc891465261db7b6",
+  "ownBindings": 5,
+  "actuallyViewed": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/t10iiic-review.png": "55ba8db6209de2cc37c5b6c345fea5fac670bce0ad88bdc0a638120ad3fdbe99",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/photograph-g.png": "66ab498eac2a01a2fbda7cb02d1d85669864318c2a6eb327f4a7d8666d3944da",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/general-valid-other-points.png": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+  },
+  "acceptedQuestionAndContextExact": true,
+  "publishedTariff": 25,
+  "publishedRequiredResponses": 3,
+  "publishedSteps": [
+    9,
+    8,
+    8
+  ],
+  "cumulativeAwards": [
+    0,
+    9,
+    17,
+    25
+  ],
+  "schemeProvidesExamples": false,
+  "inventedExamples": 0,
+  "canonicalHeading": "classical-studies-ordinary-roman-spectacle",
+  "legacyTopicPreserved": "classical-studies-legacy-10",
+  "prerequisite": "3091d0f577c868377c9724529cb75cf1f2363741 plus owner canonical/runtime/scoring/approved-design checks",
+  "conditions": [
+    "Keep the complete visible three-significant-differences instruction and three independently assessable valid responses; no hidden label or fabricated named options.",
+    "Preserve exact original photograph/context and own scheme/general guidance after reveal.",
+    "The authoring-only notes field must not appear in the student interface; remove it from the serving object or prove it is excluded.",
+    "This accepts source/scoring boundaries, not runtime, design, whole-paper completeness or production."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}
