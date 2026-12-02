@@ -1,5 +1,5 @@
 {
-  "acceptedDraftSha256": "3aa34b71259a84c991c482d2e0eac70ff4d6c6301eb12e0127a2fd8073ec041c",
+  "acceptedDraftSha256": "12a7af091b93298c038d4625820e58d651d9cea3b6e03fb4a5ff1c1035fa4070",
   "ownSourceRegionBindings": [
     {
       "id": "clas-2010-ol-t9ia",
@@ -923,5 +923,9 @@
     "sha256": "1fec825e2d5e7d42bf8d178ec9f479ee37577f64ef47233665b41d2e871eb29b"
   },
   "sourceObjectSuccessor": "reference-paragraph-successor.json",
-  "citationFormatSuccessor": "citation-format-successor.json"
+  "citationFormatSuccessor": "citation-format-successor.json",
+  "preInstructionContextDraftSha256": "3aa34b71259a84c991c482d2e0eac70ff4d6c6301eb12e0127a2fd8073ec041c",
+  "instructionContextSuccessor": "instruction-context-successor.json",
+  "preWealthParagraphDraftSha256": "2a7b1f7f34da933a893269fab36d388443614d0840afc053cc8ed881be09b4b2",
+  "wealthParagraphSuccessor": "wealth-paragraph-successor.json"
 }

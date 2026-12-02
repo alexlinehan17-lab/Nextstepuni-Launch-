@@ -23,6 +23,7 @@ describe('2010 Ordinary own-question guidance preserves its published assessment
   it.each(referenceIds)('%s presents all own reference guidance with no priced claims', async id => {
     const c = card(id), grade = vi.fn();
     expect(c.answerPresentation).toBe('reference');
+    if (id === 'clas-2010-ol-t9iiib') expect(c.rows[0].verbatim).toContain('trade.\n\nAt the other extreme');
     expect(c.rows.every(row => row.marks === null)).toBe(true);
     expect(marksClaimed(c, Object.fromEntries(c.rows.map(row => [row.id, 'yes' as const])))).toBe(0);
     expect(reportableTotal(c)).toBe(0);
@@ -92,6 +93,12 @@ describe('2010 Ordinary own-question guidance preserves its published assessment
     reveal();
     await waitFor(() => expect(screen.getByText('25 marks. (9,8,8) Three significant differences required.')).toBeVisible());
     expect(screen.getAllByRole('button', { name: /^Other valid answer/ })).toHaveLength(3);
+    expect(c.rows).toHaveLength(1);
+    expect(row.contextNote).toBe('NB Answers may contain valid points other than those listed.');
+    expect(screen.getByText(row.contextNote!)).toBeVisible();
+    expect(screen.queryByRole('button', { name: /NB Answers may contain/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole('checkbox', { name: /NB Answers may contain/ })).not.toBeInTheDocument();
+    expect(screen.queryByText(/^0 marks$/)).not.toBeInTheDocument();
     for (const [index, total] of [9, 17, 25].entries()) {
       fireEvent.click(screen.getByRole('button', { name: `Other valid answer ${index + 1}` }));
       expect(screen.getByText(new RegExp(`You claimed ${total} of 25 marks`))).toBeInTheDocument();
