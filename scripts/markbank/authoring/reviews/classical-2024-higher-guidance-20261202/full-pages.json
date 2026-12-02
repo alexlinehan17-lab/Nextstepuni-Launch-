@@ -1,0 +1,92 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 3,
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/paper-03.png",
+    "imageSha256": "56414b0b83496cdb2f8a4382d691d2527767335ab78e21a57339c3bf7cd20cbf",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.275587+00:00"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/paper-09.png",
+    "imageSha256": "f4dea7b678fd4b48f8fda67805d1d4ba29db9df76e91eb8673d61a3205736df9",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.276458+00:00"
+  },
+  {
+    "role": "paper",
+    "pdfPage": 11,
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/paper-11.png",
+    "imageSha256": "2f63f490629e3d629a294bd1c9e1ae0ee152af9632c2bb060cfcb6bbbdf69747",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.276746+00:00"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 1,
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP004BV.pdf",
+    "sourceSha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/illustrations-01.png",
+    "imageSha256": "46527695da9e01db02ea78afc6501dd53a700b0bc0d1591bc50e81a94f3d50a5",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.278734+00:00"
+  },
+  {
+    "role": "illustrations",
+    "pdfPage": 5,
+    "sourcePath": "paper-trail-corpus/exampapers/2024/LC008ALP004BV.pdf",
+    "sourceSha256": "c3ba78617650a0c8d7ec4802d16c1f2c9ed8f77cc2a3238e837c6a95186274aa",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/illustrations-05.png",
+    "imageSha256": "4cdde9021437c27b3cfbceedb031d74101adf39e26177f82252f84442d71469b",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.281949+00:00"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 3,
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/scheme-03.png",
+    "imageSha256": "c618efab52a8f76f7122bf7ae4e3fa0712f78657acba635b5e196937eff808fe",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.282371+00:00"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 6,
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/scheme-06.png",
+    "imageSha256": "aedc3ada88ed40af4308137a36200348ba61a80f0fd8adb874e0d392a14742f4",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.282770+00:00"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 9,
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/scheme-09.png",
+    "imageSha256": "0a077f19dbc2e8d1decb92e8948f22d6778dae49cff7490e6c7f90744ec5ee48",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.283149+00:00"
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 10,
+    "sourcePath": "paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+    "sourceSha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2024-higher-guidance-20261202/scheme-10.png",
+    "imageSha256": "ce5d442f30e1809b4c961999cf45e46adcf18e3a72b267a3c75e5ff8c4377cf0",
+    "visuallyChecked": true,
+    "checkedAt": "2026-12-02T06:00:07.283585+00:00"
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "key": "image-a",
+    "role": "illustrations",
+    "pdfPage": 1,
+    "region": [
+      0.105,
+      0.407,
+      0.79,
+      0.909
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+    "sourceSha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/image-a.png",
+    "imageSha256": "a2d1628701db7b85ad514449f61a339e93f0f87f6d4104fc656acf62dbaa19d9",
+    "visuallyChecked": true,
+    "src": "/exam-figures/classical-studies/2025/ordinary/guidance-image-a.png",
+    "alt": "Image A: the complete printed statue of an ancient Greek god.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  {
+    "key": "images-b-c",
+    "role": "illustrations",
+    "pdfPage": 2,
+    "region": [
+      0.128,
+      0.111,
+      0.875,
+      0.901
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+    "sourceSha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/images-b-c.png",
+    "imageSha256": "b006254c19e1901fe1abf2654521ef3d521f4a6341e8c9bdd8b5b2b48b1ae17d",
+    "visuallyChecked": true,
+    "src": "/exam-figures/classical-studies/2025/ordinary/guidance-images-b-c.png",
+    "alt": "Images B and C: both complete temple photographs and their printed labels.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  {
+    "key": "q1b-question",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.357,
+      0.91,
+      0.379
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q1b-question.png",
+    "imageSha256": "127ca1b8deee5f99f435ee498b526b690e5dbd5964be3ac746f517bd9bea8d77",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q1c-question",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.52,
+      0.91,
+      0.556
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q1c-question.png",
+    "imageSha256": "0ebe2cc6f5789fa2cbefa5edaaf725a273d3fe4a74c9cc4350c7def26b056c40",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q2b-question",
+    "role": "paper",
+    "pdfPage": 4,
+    "region": [
+      0.09,
+      0.273,
+      0.91,
+      0.328
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q2b-question.png",
+    "imageSha256": "380a959ed310c8a4250385f6694936ed5e01ccae4cc6b4e01b6c1463e62fdf40",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q2c-question",
+    "role": "paper",
+    "pdfPage": 4,
+    "region": [
+      0.09,
+      0.618,
+      0.91,
+      0.64
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q2c-question.png",
+    "imageSha256": "1ee068fffea3c1151791ab047bdfef342bacdb07f1ed9b2816f052d50a3cdd58",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q7-passage",
+    "role": "paper",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.203
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q7-passage.png",
+    "imageSha256": "ec5a9df0483a4fad6f7caad56b2f423228aea7c5e9f20bc17703f18b91f28157",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q7c-question",
+    "role": "paper",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.656,
+      0.91,
+      0.695
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q7c-question.png",
+    "imageSha256": "9e1f87b4c805fb476efee7b66907ccc54184f54458d0717ccc2d2a4f0fc2ff27",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q10-passages",
+    "role": "paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.09,
+      0.91,
+      0.359
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q10-passages.png",
+    "imageSha256": "7c5de23bba6b6dce5f3ca2f6ce077f2fbc9534fac5e5bcf3e320f1d4192ab738",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q10b-question",
+    "role": "paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.423,
+      0.91,
+      0.448
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q10b-question.png",
+    "imageSha256": "980d99ae8a0243476260f5c7471acbdfaa2bc95e9f5046f2bc84ad99e2a1d994",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-quote",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.09,
+      0.169,
+      0.91,
+      0.387
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-quote.png",
+    "imageSha256": "35bd4bdba62cc77942de7aaad2a97d3d409ccfb7c6a155222064d60978729e23",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-lines-start",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.09,
+      0.393,
+      0.91,
+      0.411
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-lines-start.png",
+    "imageSha256": "092df77eef1a3c8128aa0153399f0556c6234e28a198e3e9980bb8aa54066ba2",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-lines-end",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.14,
+      0.413,
+      0.205,
+      0.429
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-lines-end.png",
+    "imageSha256": "84b3ff15ad048ddfe52adc8e6c316a3f71fe1a1c01fc7aa0043ac74d18a1f496",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-explanation-question",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.205,
+      0.412,
+      0.38,
+      0.429
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-explanation-question.png",
+    "imageSha256": "215a78cdd188f0f69aa2c84330e5218b6b714fe9d641dac8fbcaf830a82a312b",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-topic-choices",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.165,
+      0.436,
+      0.49,
+      0.474
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-topic-choices.png",
+    "imageSha256": "1900c62b1c5c03326b2a4df87470eec83e4d0ad5de77b2dcd573ac7268625bd3",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11b-question",
+    "role": "paper",
+    "pdfPage": 15,
+    "region": [
+      0.09,
+      0.064,
+      0.91,
+      0.296
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11b-question.png",
+    "imageSha256": "fc82313de565de13d2fd3a73120cd89f94cef5feeb92c086e9451067374f7171",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q12-question",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.128,
+      0.91,
+      0.161
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q12-question.png",
+    "imageSha256": "026bee66c3420913effedeb03200373ab76b3223ba11d5f29f9502009ddbc474",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q13-question",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.234,
+      0.91,
+      0.267
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q13-question.png",
+    "imageSha256": "a2409a4f3a26c7a5280c749527ee4272cee7dcc1de993e5978c91598df96a7a1",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q14-question",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.342,
+      0.91,
+      0.375
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q14-question.png",
+    "imageSha256": "c9aa56224decef51a197523d546f83812ff7f56efd5e3ae51153a640b378bf22",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q15-question",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.45,
+      0.91,
+      0.486
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q15-question.png",
+    "imageSha256": "95611086b0b2edfbff710ae0d504a9397aeef33da5d32f668d799408554f9578",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q16-question",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.559,
+      0.91,
+      0.594
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q16-question.png",
+    "imageSha256": "c35cc7b93b7144d28f05c7cae22a82d9e221fa7b53ee19339db16985d0195b3b",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q1b-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.145,
+      0.323,
+      0.63,
+      0.346
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q1b-scheme.png",
+    "imageSha256": "55e7ebe444ade4a0f55f6b335067fc55c2b489c656a42b6f23717ae5729519d4",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q1c-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.14,
+      0.373,
+      0.84,
+      0.485
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q1c-scheme.png",
+    "imageSha256": "14f18e235d216613d61dc79faad07ee241dbd57f4c9480b81c4bd7679d805ec6",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q2b-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.125,
+      0.69,
+      0.92,
+      0.836
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q2b-scheme.png",
+    "imageSha256": "fdc94640cb0b0eccecbc72e51d34f5aba2ec94c4c94290d710b9363089bd436a",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q2c-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.125,
+      0.848,
+      0.65,
+      0.918
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q2c-scheme.png",
+    "imageSha256": "76f6e6f484b423f340180ad5bc5a8c3af0d244cbd15c17443f8284c08d54730c",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q7c-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.12,
+      0.675,
+      0.91,
+      0.796
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q7c-scheme.png",
+    "imageSha256": "8fcd68683153ea18db729d2aed790bf92902d281d14d116ee7591188d1f6bc47",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q10b-scheme",
+    "role": "scheme",
+    "pdfPage": 11,
+    "region": [
+      0.125,
+      0.414,
+      0.55,
+      0.48
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q10b-scheme.png",
+    "imageSha256": "e5e7f56de17f508e1581a8834424bcd734def7bd789ed627f72a5bf39cb6bf6c",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-lines-scheme",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.205,
+      0.15,
+      0.43,
+      0.171
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-lines-scheme.png",
+    "imageSha256": "fe7abe33fb417d1dd4b175455c44940b033df8564ed955fa559b2ccdb8a9b688",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11-explanation-scheme",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.15,
+      0.18,
+      0.55,
+      0.292
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11-explanation-scheme.png",
+    "imageSha256": "8cc8ad35ec7f65dd35033149130c1df4641159a55fb4c25bda2d8e6d5e0f0ca4",
+    "visuallyChecked": true
+  },
+  {
+    "key": "q11b-guidance",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.33,
+      0.92,
+      0.922
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/q11b-guidance.png",
+    "imageSha256": "ca04ed97d34057535f996ae1ec668f6115582843e0b59cb18513b97af805e899",
+    "visuallyChecked": true
+  },
+  {
+    "key": "essay-guidance",
+    "role": "scheme",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.068,
+      0.92,
+      0.706
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/essay-guidance.png",
+    "imageSha256": "30788dc480d0dc06076e6980c959bbd0c7dd623ee50b6f240cd8a75e8b533117",
+    "visuallyChecked": true
+  },
+  {
+    "key": "essay-overall",
+    "role": "scheme",
+    "pdfPage": 14,
+    "region": [
+      0.102,
+      0.094,
+      0.963,
+      0.502
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "reviewPath": "scripts/markbank/authoring/reviews/classical-2025-ordinary-guidance-20261202/essay-overall.png",
+    "imageSha256": "4b929c09a47ed4eb6a5856cf4d66b83eb94aeb9406b59b7306604eac48831d87",
+    "visuallyChecked": true
+  }
+]

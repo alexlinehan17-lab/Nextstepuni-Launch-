@@ -1,0 +1,47 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 15,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-extended-20261202/paper-15.png",
+    "imageSha256": "60357002f21cfe8b61026ce7a1ce8828c1a58a5f00dcadfd3543979e1596b36c",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 16,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-extended-20261202/paper-16.png",
+    "imageSha256": "d828175906141bedb579e6d12d972b7e344ba0f1282a15a6b84fd3a9c6ad70f8",
+    "visuallyChecked": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 19,
+    "sourcePath": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-extended-20261202/paper-19.png",
+    "imageSha256": "4c6badecee1eb4619dac70c04919d55012c92f8f84276417d0f431c18bb72a26",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 11,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-extended-20261202/scheme-11.png",
+    "imageSha256": "644ab9044d025ad5ffd3665bfbf4018a00eeac5dae2c9a1b7950de16f13615d4",
+    "visuallyChecked": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 12,
+    "sourcePath": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-ordinary-extended-20261202/scheme-12.png",
+    "imageSha256": "9615549b0282dbe5136c9f240c634da3f387f77903902abb93fd05899bad8fc7",
+    "visuallyChecked": true
+  }
+]

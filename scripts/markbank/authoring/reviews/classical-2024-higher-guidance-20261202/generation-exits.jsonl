@@ -1,0 +1,3 @@
+{"step": "build", "exitCode": 0}
+{"step": "atlas", "exitCode": 0}
+{"step": "reconcile", "exitCode": 120}

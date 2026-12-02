@@ -1,0 +1,325 @@
+{
+  "base": "524aee6409aba5d05fd553dcaaf9601719f4ec4b",
+  "changedOnlyRows": [
+    {
+      "id": "clas-2026-ol-q1a",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "alt",
+          "verbatim": "Poseidon/ Neptune",
+          "marks": 4,
+          "contextNote": "4 marks: Poseidon/ Neptune"
+        }
+      ],
+      "after": [
+        {
+          "id": "r-1",
+          "kind": "alt",
+          "verbatim": "Poseidon/ Neptune",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q1b",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: sea, trident, horses, dolphins.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "sea",
+              "trident",
+              "horses",
+              "dolphins"
+            ]
+          },
+          "contextNote": "8 marks: 4 marks each for valid symbol, e.g.: sea, trident, horses, dolphins."
+        }
+      ],
+      "after": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "sea, trident, horses, dolphins.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "sea",
+              "trident",
+              "horses",
+              "dolphins"
+            ]
+          },
+          "contextNote": "8 marks: 4 marks each for valid symbol"
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q3b",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: columns, podium, frieze, circular shape, etc.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 3,
+            "options": [
+              "columns",
+              "podium",
+              "frieze",
+              "circular shape"
+            ]
+          },
+          "contextNote": "9 marks: 3 marks each feature, e.g.: columns, podium, frieze, circular shape, etc."
+        }
+      ],
+      "after": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "columns, podium, frieze, circular shape, etc.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 3,
+            "options": [
+              "columns",
+              "podium",
+              "frieze",
+              "circular shape"
+            ]
+          },
+          "contextNote": "9 marks: 3 marks each feature"
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q4b",
+      "before": [
+        {
+          "id": "r-i",
+          "kind": "point",
+          "verbatim": "(i) True",
+          "marks": 4,
+          "contextNote": "12 marks, 4 marks each. (i) True (ii) False (iii) True"
+        },
+        {
+          "id": "r-ii",
+          "kind": "point",
+          "verbatim": "(ii) False",
+          "marks": 4
+        },
+        {
+          "id": "r-iii",
+          "kind": "point",
+          "verbatim": "(iii) True",
+          "marks": 4
+        }
+      ],
+      "after": [
+        {
+          "id": "r-i",
+          "kind": "point",
+          "verbatim": "(i) True",
+          "marks": 4
+        },
+        {
+          "id": "r-ii",
+          "kind": "point",
+          "verbatim": "(ii) False",
+          "marks": 4
+        },
+        {
+          "id": "r-iii",
+          "kind": "point",
+          "verbatim": "(iii) True",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q6a",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: tiered seats, theatron, stage, skene, etc.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 3,
+            "perOption": 4,
+            "options": [
+              "tiered seats",
+              "theatron",
+              "stage",
+              "skene"
+            ],
+            "perOptionSteps": [
+              4,
+              3,
+              3
+            ]
+          },
+          "contextNote": "10 marks: marks for each feature identified (4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
+        }
+      ],
+      "after": [
+        {
+          "id": "distinct-features",
+          "kind": "criterion",
+          "verbatim": "marks for each feature identified",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            4,
+            7,
+            10
+          ],
+          "contextNote": "(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc."
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q7a",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 4,
+            "options": [
+              "gladiator combat",
+              "wild animal hunts",
+              "public executions",
+              "re-enactments of battles"
+            ]
+          },
+          "contextNote": "4 marks, any valid answer, e.g.: gladiator combat, wild animal hunts, public executions, re-enactments of battles."
+        }
+      ],
+      "after": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "gladiator combat, wild animal hunts, public executions, re-enactments of battles.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 1,
+            "perOption": 4,
+            "options": [
+              "gladiator combat",
+              "wild animal hunts",
+              "public executions",
+              "re-enactments of battles"
+            ]
+          },
+          "contextNote": "4 marks, any valid answer"
+        }
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q7b",
+      "before": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "e.g.: shape, tiered seating, outdoors.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "shape",
+              "tiered seating",
+              "outdoors"
+            ]
+          },
+          "contextNote": "8 marks, 4 marks each: any valid point, e.g.: shape, tiered seating, outdoors."
+        }
+      ],
+      "after": [
+        {
+          "id": "r-1",
+          "kind": "anyN",
+          "verbatim": "shape, tiered seating, outdoors.",
+          "marks": null,
+          "openList": true,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "shape",
+              "tiered seating",
+              "outdoors"
+            ]
+          },
+          "contextNote": "8 marks, 4 marks each: any valid point"
+        }
+      ]
+    }
+  ],
+  "all523IdsAndTotalsPreserved": true,
+  "all516PriorFullCardsUnchanged": true,
+  "schemeSources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "illustrations",
+      "path": "paper-trail-corpus/exampapers/2026/LC008GLP004BV.pdf",
+      "sha256": "fb9db94d528998b75b022dedb7e5dbe195940911c2625af7503932c39bb7b01e",
+      "pdfPages": 12,
+      "officialFileid": "LC008GLP004BV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pdfPages": 13,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108,
+      "renders": "tmp/pdfs/classical-2026-ol"
+    }
+  ],
+  "zeroRulePdfPage": 7,
+  "zeroRule": "0 marks given if an answer is not attempted or not valid according to marking scheme.",
+  "distinctFeatureAwards": [
+    0,
+    4,
+    7,
+    10
+  ],
+  "derivation": "Zero,4,4+3,4+3+3; all other intermediate scores excluded. No named feature or synonym gets a different price.",
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}

@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-02T03:09:13.015Z",
+  "base": "b8aa01179a7440b979a24aabbbc27999d7fb0b53",
+  "counts": {
+    "higher": {
+      "preserved": 240,
+      "total": 240,
+      "idHash": "c7ef8e6be63fdd3108213d5f94333eff67b067893036821eb3164bbedffe0c66"
+    },
+    "ordinary": {
+      "preserved": 305,
+      "total": 313,
+      "idHash": "c0feda6bc2f170088704f29c1e62f98f8e79d20b27f04c7c2dcd28474869a3e9"
+    }
+  },
+  "priorFullObjectsAndJoinsPreserved": 545,
+  "newCards": 8,
+  "newMarks": 300,
+  "unplaced": 0,
+  "contentHash": "29e63c11d26c5606",
+  "sourceRegionsInspected": 10,
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}

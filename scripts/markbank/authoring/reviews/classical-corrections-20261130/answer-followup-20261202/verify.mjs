@@ -16,11 +16,29 @@ const runtime = text => {
   runInNewContext(transformSync(text, { loader: 'ts', format: 'cjs' }).code, { module, exports: module.exports });
   return JSON.parse(JSON.stringify(module.exports.CARDS));
 };
+// The historical516-card repair proof is retained verbatim on its exact subset.
+// The separately released109 additions are independently proved equal to main.
+const metadataMain = 'f630af38a755a29c86c704c49aeaa0da55ae450a';
+const incomingProof = {};
+const currentHistoricalSubset = (path, parse, historical) => {
+  const current = parse(read(path));
+  const incoming = parse(execFileSync('git', ['show', `${metadataMain}:${path}`], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 }));
+  const original = parse(execFileSync('git', ['show', `723187026853809ae985a90e939676ff634baa01:${path}`], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 }));
+  const ids = new Set(historical.map(c => c.id));
+  assert.equal(new Set(current.map(c => c.id)).size, current.length, path);
+  assert.deepEqual(current.map(c => c.id), incoming.map(c => c.id), 'Every released identity/order preserved');
+  assert.equal(canonical(incoming.filter(c => ids.has(c.id))), canonical(original), 'Incoming main did not change historical card content');
+  const incomingNew = incoming.filter(c => !ids.has(c.id));
+  const currentNew = current.filter(c => !ids.has(c.id));
+  assert.equal(canonical(currentNew), canonical(incomingNew), 'All109 released additions remain exact complete objects');
+  incomingProof[path] = { cards: current.length, historical: ids.size, addedIds: incomingNew.map(c => c.id), allNewFullObjectsExact: true };
+  return current.filter(c => ids.has(c.id));
+};
 let count = 0, unchanged = 0;
 for (const path of ['scripts/markbank/authored/classical-studies.json',
   'components/MarkBank/cards/classical-studies/higher.ts', 'components/MarkBank/cards/classical-studies/ordinary.ts']) {
   const parse = path.endsWith('.json') ? JSON.parse : runtime;
-  const before = parse(old(path)), after = parse(read(path));
+  const before = parse(old(path)), after = currentHistoricalSubset(path, parse, before);
   assert.deepEqual(after.map(c => c.id), before.map(c => c.id));
   for (let i = 0; i < before.length; i++) {
     const record = review.records.find(r => r.id === before[i].id);
@@ -57,7 +75,7 @@ for (const path of ['scripts/markbank/authored/classical-studies.json',
   'components/MarkBank/cards/classical-studies/higher.ts', 'components/MarkBank/cards/classical-studies/ordinary.ts']) {
   const parse = path.endsWith('.json') ? JSON.parse : runtime;
   const before = parse(execFileSync('git', ['show', `${main}:${path}`], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 }));
-  const predecessor = parse(old(path)), after = parse(read(path));
+  const predecessor = parse(old(path)), after = currentHistoricalSubset(path, parse, before);
   assert.deepEqual(after.map(c => c.id), before.map(c => c.id));
   const expected = before.filter((c, i) => canonical(c) !== canonical(predecessor[i])).map(c => c.id);
   const changed = before.filter((c, i) => canonical(c) !== canonical(after[i])).map(c => c.id);
@@ -79,7 +97,7 @@ for (const source of review.sourcePages) {
   assert.equal(hash(readFileSync(source.image)), source.imageSha256);
   assert.equal(source.actuallyViewed, true);
 }
-for (const path of ['scripts/atlas-model/filings/classical-studies.json', 'data/atlasModel/classical-studies.json', 'test/markBankCardPreservation.test.ts']) assert.equal(read(path), old(path), path);
+for (const path of ['scripts/atlas-model/filings/classical-studies.json', 'data/atlasModel/classical-studies.json', 'test/markBankCardPreservation.test.ts', 'components/MarkBank/figures-classical-studies.json']) assert.equal(read(path), execFileSync('git', ['show', `${metadataMain}:${path}`], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 }), path);
 const boundaryDir = 'scripts/markbank/authoring/reviews/classical-corrections-20261130/question-boundaries/';
 for (const image of JSON.parse(read(boundaryDir + 'regions.json')).images) {
   assert.equal(hash(readFileSync(image.sourcePath)), image.sourceSha256);
@@ -87,11 +105,10 @@ for (const image of JSON.parse(read(boundaryDir + 'regions.json')).images) {
   assert.equal(image.visuallyChecked, true);
 }
 const baselinePath = 'scripts/markbank/coverage-baseline.json';
-const baseline = JSON.parse(read(baselinePath)), previous = JSON.parse(old(baselinePath));
+const baseline = JSON.parse(read(baselinePath)), previous = JSON.parse(execFileSync('git', ['show', `${metadataMain}:${baselinePath}`], { encoding: 'utf8' }));
 previous['classical-studies'].contentHash = baseline['classical-studies'].contentHash;
-// The independently reviewed Classical baseline is unchanged. Other subjects
-// follow the exact integrated main, including Lithuanian's reviewed source hash.
-const metadataMain = '6f71917154833a229d3119e27b0e4a9aa0149f14';
+// All625 released counts/coverage remain exact main; only the verified repaired
+// runtime content hash may change. Every other subject remains exactly main.
 const mainBaseline = JSON.parse(execFileSync('git', ['show', `${metadataMain}:${baselinePath}`], { encoding: 'utf8' }));
 assert.equal(canonical(baseline['classical-studies']), canonical(previous['classical-studies']));
 const otherSubjects = value => Object.fromEntries(Object.entries(value).filter(([subject]) => subject !== 'classical-studies'));
@@ -103,9 +120,17 @@ if (process.argv.includes('--update-content-hash')) {
   writeFileSync(baselinePath, read(baselinePath).replace(previous, `"contentHash": "${contentHash}"`));
 }
 assert.equal(JSON.parse(read(baselinePath))['classical-studies'].contentHash, contentHash);
-const report = { base: review.base, metadataMain, cards: count, unchangedFullObjects: unchanged,
+const incomingRuntime = Object.entries(incomingProof).filter(([path]) => path.endsWith('.ts')).reduce((n, [, proof]) => n + proof.addedIds.length, 0);
+assert.equal(incomingRuntime, 109);
+assert.equal(incomingProof['scripts/markbank/authored/classical-studies.json'].cards, 625);
+cumulative.historicalCards = cumulative.cards;
+cumulative.historicalUnchangedFullObjects = cumulative.unchangedFullObjects;
+cumulative.cards += incomingRuntime;
+cumulative.unchangedFullObjects += incomingRuntime;
+const report = { base: review.base, metadataMain, cards: count + incomingRuntime, unchangedFullObjects: unchanged + incomingRuntime,
+  historicalSubset: { cards: count, unchangedFullObjects: unchanged }, incomingProof,
   changedOnlyReviewedScoring: review.records.map(r => r.id), questionWordingIdsAtlasAndSourcesUnchanged: true,
-  unchangedTotals: 515, changedTotal: { id: 'clas-2023-ol-q9a', before: 4, after: 10, approval: 'pending' },
+  unchangedTotals: 515 + incomingRuntime, changedTotal: { id: 'clas-2023-ol-q9a', before: 4, after: 10, approval: 'pending' },
   staleFragmentClaimsIgnored: true, sourceRegionsReverified: 12, contentHash,
   cumulative,
   independentReview: false, approvedDesignVisualAcceptance: false, liveVerified: false };
