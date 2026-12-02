@@ -10,7 +10,7 @@ jobs:
     # Keep exact pixel equality: the Linux/x64 renderer differs by one grey
     # level in 131 pixels of an unchanged indexed raster in 2011 Q10.
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
@@ -44,7 +44,7 @@ jobs:
           VITEST_MAX_WORKERS: 1
           # Full-deck source compilation exceeds Node's default 2 GiB heap.
           NODE_OPTIONS: --max-old-space-size=6144
-        run: npx vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts test/constructionQuestionBoundaries.test.tsx test/sourceBindingRegions.test.ts
+        run: npx vitest run --maxWorkers=1 test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/markBankCoverage.test.ts test/markBankConstructionReviewedPapers.test.ts test/constructionQuestionBoundaries.test.tsx test/sourceBindingRegions.test.ts
       - name: Retain exact historical figure replay diagnostics
         if: failure()
         run: python3 scripts/markbank/diagnose-construction-figures-20261202.py "$RUNNER_TEMP/card-text-review/historical-replay"
