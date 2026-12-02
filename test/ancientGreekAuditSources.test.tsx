@@ -64,6 +64,10 @@ describe('Ancient Greek own questions and separately priced answers', () => {
     if (Array.isArray(first)) throw new Error('The task must use an explicit PDF-page region');
     expect(first.r[1]).toBeGreaterThan(0.44);
     expect(card.sourceMaterial?.transcripts?.[9]).not.toMatch(/\(vii\)/);
+    expect(card.sourceMaterial?.transcripts?.[9]).not.toMatch(/\bA\s+A$/);
+    const allocation = evidence.cards.find(item => item.cardId === card.id)!.regions.find(region => region.page === 5)!;
+    expect(allocation.text.trimStart()).toMatch(/^\(viii\)/);
+    expect(allocation.rect[1]).toBeGreaterThan(493.38); // Bottom edge of the preceding (vii) glyphs.
     expect('rows' in card).toBe(false);
     expect(card.totalMarks).toBe(30);
     expect(card.rubric.count).toBe(2);

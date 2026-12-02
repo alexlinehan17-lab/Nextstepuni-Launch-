@@ -6629,7 +6629,7 @@ export const CARDS: SecCard[] = [
                 }
           ],
           "transcripts": {
-                "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA",
+                "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA",
                 "10": "B",
                 "11": "C"
           },
@@ -6655,7 +6655,7 @@ export const CARDS: SecCard[] = [
                             "p": 5,
                             "r": [
                                   0.08736266,
-                                  0.58432304,
+                                  0.58788599,
                                   0.29736905,
                                   0.64251781
                             ]
