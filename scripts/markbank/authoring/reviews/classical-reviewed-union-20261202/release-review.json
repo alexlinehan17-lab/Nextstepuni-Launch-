@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T23:13:45.243478+00:00",
+  "at": "2026-12-02T23:30:03.261934+00:00",
   "currentMain": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
   "acceptedAdditionSource": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
   "acceptedRepairSource": "906ea667581b8d7b5072714dedde89b2d982e48a",
@@ -100,10 +100,16 @@
       "receipt": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/visual/review.json",
       "sha256": "e8b2e8a71bf35b51651c136e8a6ea42a076fc8d009f920cb7616174d11091c2a",
       "verdict": "PASS named approved-design source/wording/scoring scopes"
+    },
+    {
+      "scope": "athens-six",
+      "run": 46992335783,
+      "receipt": "athens-six-visual-review.json",
+      "sha256": "993d6983b55e68161a5dc902c8db7e9fb8e000dad5229867fb6a7c73a4cc7ab7",
+      "verdict": "PASS_ATHENS_APPROVED_DESIGN_SCOPE"
     }
   ],
   "remaining": [
-    "Athens final24-case browser acceptance and actual current-frame screenshots",
     "Shared same-heading Practice fix #503 accepted and in main",
     "Latest-head required CI",
     "Serialized merge/deploy/public verification"
@@ -112,5 +118,6 @@
   "neverMerge": [
     "codex/classical-design-qa-20261201",
     "#432"
-  ]
+  ],
+  "all70ChangedCardsScopedVisualAccepted": true
 }
