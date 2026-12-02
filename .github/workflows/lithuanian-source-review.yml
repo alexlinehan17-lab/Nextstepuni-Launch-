@@ -1,0 +1,50 @@
+name: Lithuanian source approved-design review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/lithuanian-source-design-qa-20261202]
+jobs:
+  source-provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 12abbacdd01a668e39b5cf6a6a35c129289571a0
+          fetch-depth: 0
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/markbank/lithuanian-context-20261202/verify.mjs
+      - run: npx --no-install vitest run test/lithuanianSourceContext.test.ts test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts --maxWorkers=1
+  browser-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lithuanian-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/lithuanian-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Review exact source in four approved-frame modes
+        run: |
+          cp lithuanian-source-review/higher.ts.txt components/MarkBank/cards/lithuanian/higher.ts
+          cp lithuanian-source-review/ordinary.ts.txt components/MarkBank/cards/lithuanian/ordinary.ts
+          node lithuanian-source-review/verify-browser.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/lithuanian-browser/node_modules/playwright/index.mjs
+          LITHUANIAN_REVIEW_OUTPUT: ${{ runner.temp }}/lithuanian-source-review
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: lithuanian-source-approved-design-review
+          path: ${{ runner.temp }}/lithuanian-source-review
+          retention-days: 7
