@@ -2378,7 +2378,7 @@
           "kind": "point",
           "verbatim": "d. で",
           "marks": 2,
-          "contextNote": "(v)    学校 a. へ b. で c. が 勉強します。 — Source discrepancy: scheme labels で as d, but the paper labels it b and has no d option. Preserve the answer text で and both literal labels.",
+          "contextNote": "(v)    学校 a. へ b. で c. が 勉強します。 — The scheme prints this answer as d. で; on the paper で is option b, and there is no option d.",
           "id": "r-5"
         }
       ],
@@ -2387,11 +2387,19 @@
         "label": "2011 Japanese Ordinary Level",
         "title": "Original examination material",
         "pages": [
-          8
+          10
         ],
         "attribution": "© State Examinations Commission.",
         "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
-        "_component": "paper"
+        "_component": "paper",
+        "regions": [
+          [
+            0.065,
+            0.025,
+            0.97,
+            0.325
+          ]
+        ]
       },
       "questionFigureKey": "ja-2011-ol-3b-1",
       "taskGroups": [

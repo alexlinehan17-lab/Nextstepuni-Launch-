@@ -1,0 +1,138 @@
+{
+  "reviewedAt": "2026-12-01",
+  "authority": "Alex 22:09 / CARD-STANDARD section11",
+  "fixes": [
+    {
+      "id": "ja-2011-ol-3b-1",
+      "source": "exampapers/2011/LC058GLP000EV.pdf",
+      "sha256": "8f3cc484584f2f3d92d8ff527ea504244f3cdecd7bb9a317050a6c18f3788a6d",
+      "reason": "The prior page8 binding opened the home-stay passage. Page10 contains the complete particle task; use the same inspected boundary as its existing question figure and omit the separate past-tense task below.",
+      "authoredBefore": {
+        "kind": "source-text",
+        "label": "2011 Japanese Ordinary Level",
+        "title": "Original examination material",
+        "pages": [
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
+        "_component": "paper"
+      },
+      "authoredAfter": {
+        "kind": "source-text",
+        "label": "2011 Japanese Ordinary Level",
+        "title": "Original examination material",
+        "pages": [
+          10
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
+        "_component": "paper",
+        "regions": [
+          [
+            0.065,
+            0.025,
+            0.97,
+            0.325
+          ]
+        ]
+      },
+      "runtimeBefore": {
+        "kind": "source-text",
+        "label": "2011 Japanese Ordinary Level",
+        "title": "Original examination material",
+        "pages": [
+          8
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
+        "sourceFileid": "LC058GLP000EV",
+        "sourceYear": 2011
+      },
+      "runtimeAfter": {
+        "kind": "source-text",
+        "label": "2011 Japanese Ordinary Level",
+        "title": "Original examination material",
+        "pages": [
+          10
+        ],
+        "attribution": "© State Examinations Commission.",
+        "presentationNote": "Where the examination paper prints a kana reading above a kanji (furigana), this card shows it in brackets after the kanji it belongs to — 秋葉原（あきはばら） — because a card is one line of text and the paper sets it on two.",
+        "sourceFileid": "LC058GLP000EV",
+        "sourceYear": 2011,
+        "regions": [
+          [
+            0.065,
+            0.025,
+            0.97,
+            0.325
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-2014-ol-at-b",
+      "source": "exampapers/2014/LC011GLP000EV.pdf",
+      "sha256": "53f6d1439a95ed0cf12e0b36d15e90380c384efc3d786e4bb39dba60ef547c90",
+      "reason": "Page10 is alternative(a). Keep only option(b) on page11, including both language versions of its own instructions, all five points, word limit, complete job advertisement and email headings.",
+      "authoredBefore": {
+        "kind": "source-text",
+        "label": "ÄUSSERUNG ZUM THEMA",
+        "title": "Äußerung zum Thema (b) — answer in German",
+        "pages": [
+          10,
+          11
+        ],
+        "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "The task exactly as the examination printed it."
+      },
+      "authoredAfter": {
+        "kind": "source-text",
+        "label": "ÄUSSERUNG ZUM THEMA",
+        "title": "Äußerung zum Thema (b) — answer in German",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "The task exactly as the examination printed it.",
+        "regions": [
+          [
+            0.05,
+            0.05,
+            0.97,
+            0.57
+          ]
+        ]
+      },
+      "runtimeBefore": {
+        "kind": "source-text",
+        "label": "ÄUSSERUNG ZUM THEMA",
+        "title": "Äußerung zum Thema (b) — answer in German",
+        "pages": [
+          10,
+          11
+        ],
+        "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "The task exactly as the examination printed it."
+      },
+      "runtimeAfter": {
+        "kind": "source-text",
+        "label": "ÄUSSERUNG ZUM THEMA",
+        "title": "Äußerung zum Thema (b) — answer in German",
+        "pages": [
+          11
+        ],
+        "attribution": "SEC German 2014 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "The task exactly as the examination printed it.",
+        "regions": [
+          [
+            0.05,
+            0.05,
+            0.97,
+            0.57
+          ]
+        ]
+      }
+    }
+  ]
+}
