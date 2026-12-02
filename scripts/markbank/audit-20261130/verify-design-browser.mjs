@@ -151,6 +151,8 @@ try {
     await dialog.getByRole('button', { name: 'Close enlarged figure' }).click();
   }
   const strongBase = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-strong-base.json', 'utf8'));
+  const primary = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-primary-standard.json', 'utf8'));
+  const kc = JSON.parse(await readFile('scripts/markbank/audit-20261130/chemistry-kc.json', 'utf8'));
   for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 800 }]) {
     await page.setViewportSize(viewport);
     for (const theme of ['light', 'dark']) for (const id of ['chem-2024-ol-q9-a-i', 'chem-2012-hl-q1-a', 'chem-2015-ol-q11-b-kc']) {
@@ -167,7 +169,14 @@ try {
       if (id === strongBase.cardId) {
         await captureReader(page.getByRole('button', { name: /Read OFFICIAL SOURCE/i }), `${name}-question`, { pages: [10], regions: [strongBase.regions[0].region] });
       } else {
-        await captureFigure(page.getByRole('button', { name: /^Enlarge: (Printed question|Figure)$/ }), `${name}-question`);
+        const source = id === primary.cardId ? primary : kc;
+        await settledSources(source.binding.regions.length);
+        const reading = page.locator('.mb-printed-source-transcript');
+        assert.equal(await reading.getAttribute('open'), '');
+        assert.equal(await reading.locator('u').textContent(), source.binding.transcriptUnderlines[source.binding.pages[0]][0]);
+        assert.equal(await reading.locator('p').textContent(), source.binding.transcripts[source.binding.pages[0]]);
+        await captureScrolls(name, 'question-readable');
+        await captureReader(page.getByRole('button', { name: 'Enlarge printed pages', exact: true }), `${name}-question`, source.binding, viewport.width === 390 ? 200 : 100);
       }
       await page.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
       if (id === strongBase.cardId) {
@@ -184,7 +193,14 @@ try {
         const schemeImage = page.locator('img[src*="chemistry-2015-OL-scheme-q11b-kc"]');
         await schemeImage.waitFor({ state: 'visible' });
         assert.equal(await page.getByTestId('mark-bank-question-pane').locator('img[src*="scheme-q11b-kc"]').count(), 0, 'Solution belongs with the revealed answer');
+        assert.ok((await schemeImage.getAttribute('src')).includes('scheme-q11b-kc-fraction.png'));
+        await captureScrolls(name, 'answer-untouched');
         await captureFigure(page.getByRole('button', { name: 'Enlarge: Marking scheme', exact: true }), `${name}-answer`);
+        await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-guidance`, kc.correction.set.additionalSourceMaterials[0], viewport.width === 390 ? 200 : 100);
+        await page.getByRole('button', { name: /Write the equilibrium constant/ }).click();
+        await page.getByText(/You claimed 6 of 6 marks/).waitFor();
+      } else {
+        await captureReader(page.getByRole('button', { name: /Open ORIGINAL MARKING GUIDANCE/i }), `${name}-guidance`, primary.correction.set.additionalSourceMaterials[0], viewport.width === 390 ? 200 : 100);
       }
       await captureScrolls(name, 'answer');
       assert.equal(await page.evaluate(() => window.auditGrades.length), 0);

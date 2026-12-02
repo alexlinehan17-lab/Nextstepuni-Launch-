@@ -30277,14 +30277,63 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "can be dissolved (used) to make up a solution of exact (known) concentration / no need to standardise by titration (can be made up directly)", marks: null, contextNote: "The scheme prices its two points \"ANY TWO: (3 + 2)\".", openList: true },
     { id: "r-2", kind: "point", verbatim: "pure / stable / anhydrous (not hydrated) / no water loss (no efflorescence) / not deliquescent (not hygroscopic ) / does not sublime / high formula (molecular, molar) mass (Mr)", marks: null, openList: true },
     ],
-    questionFigure: {
-          "candId": "chemistry-2012-HL-paper-q1a-print",
-          "src": "/exam-figures/chemistry/markbank/chemistry-2012-HL-paper-q1a-print.png",
-          "srcHash": "a09aef091a20308136a2cecd1531f614",
-          "alt": "The paper's own print of 2012 HL Q1(a): \"A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\", the words \"primary standard\" underlined; \"The balanced equation for the titration reaction was:\" and, in bold, \"2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\", its arrow drawn; then \"(a) Explain the underlined term.\" and its mark \"(5)\".",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Chemistry 2012 Higher Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10080307,
+                            0.12589074,
+                            0.88706701,
+                            0.28503563
+                      ]
+                }
+          ],
+          "transcripts": {
+                "2": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a 0.05 M primary standard solution of anhydrous sodium carbonate. The portions of sodium carbonate solution were measured into a conical flask using a 25 cm³ pipette. The hydrochloric acid solution was added from a burette. The mean titre was 20.8 cm³.\n\nThe balanced equation for the titration reaction was:\n2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂\n\n(a) Explain the underlined term. (5)"
+          },
+          "transcriptInitiallyOpen": true,
+          "transcriptUnderlines": {
+                "2": [
+                      "primary standard"
+                ]
+          },
+          "displayInline": true,
+          "attribution": "SEC Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Q1(a) — primary standard",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.10079358,
+                                  0.07601943,
+                                  0.88698352,
+                                  0.16272909
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC022ALP000EV",
+                "attribution": "SEC Chemistry 2012 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original guidance prices the two points together at 3 + 2 marks."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

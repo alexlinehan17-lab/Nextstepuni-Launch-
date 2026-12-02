@@ -1,0 +1,13 @@
+{
+  "sourceHead": "1e309056e752714a1640ee130b7cc6596599b5a8",
+  "designHead": "360a867dfe58cfad74ede05dcf837b8531704f68",
+  "designScope": "805541bf to360a: no changes in components/MarkBank, components/ui, design, types/markBank.ts or index.css. Approved frame carry remains valid. QA branch is never merged.",
+  "exactSourceFiles": {
+    "components/MarkBank/SourceMaterialReader.tsx": "88526c53533e365335e27caac47c213d2eee9efc42a6d39134493c79b569f157",
+    "test/markBankSourceMaterialReader.test.tsx": "2e53c06be0a36803391b9340d5a1eedd52f8cd178cd5933a1ff4f02cead9780a",
+    "test/chemistryAuditSources.test.tsx": "12aaa369cc150d319683eeacef4f61fb48427b1556ea9ad3cc178b675f9b45ac",
+    "components/MarkBank/cards/chemistry/higher.ts": "a2f9808c3fbde889e2b2f8d032e5d3f959771f43757e09119efab69849cd6db6",
+    "components/MarkBank/cards/chemistry/ordinary.ts": "44d924eb6c197ac93cf70ec8b4c59d9a28f44313509c58ac05bf86daef4b0397"
+  },
+  "scope": "Two source-readability repairs in104-case browser regression; no source or scoring replacement from design."
+}

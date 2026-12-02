@@ -107,6 +107,22 @@ const CloseIcon = () => (
  *  wrap in full and stay visible on phones (index.css .mb-source-notes-full). */
 const SOURCE_NOTES_FULL = new Set(['maths', 'physics', 'home-economics', 'japanese', 'russian', 'lcvp']);
 
+/** Restore only emphasis explicitly checked against this original source. */
+function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNode {
+  const spans = phrases.map(phrase => ({ phrase, start: text.indexOf(phrase) }))
+    .filter(({ phrase, start }) => phrase.length > 0 && start >= 0 && text.indexOf(phrase, start + 1) < 0)
+    .sort((a, b) => a.start - b.start);
+  const parts: React.ReactNode[] = [];
+  let end = 0;
+  for (const { phrase, start } of spans) {
+    if (start < end) continue;
+    parts.push(text.slice(end, start), <u key={start}>{phrase}</u>);
+    end = start + phrase.length;
+  }
+  parts.push(text.slice(end));
+  return parts;
+}
+
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
@@ -565,9 +581,9 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
                     ariaLabel={pageAriaLabel} responsive maxWidth={1200}
                     failText="This page could not be rendered. Use Enlarge printed pages to retry." />
                 : <p role="status">Loading printed page…</p>}
-              {pageTexts[index] && <details className="mb-printed-source-transcript">
+              {pageTexts[index] && <details className="mb-printed-source-transcript" open={source.transcriptInitiallyOpen}>
                 <summary>Read this printed content as text</summary>
-                <p style={{ whiteSpace: 'pre-wrap' }}>{pageTexts[index]}</p>
+                <p style={{ whiteSpace: 'pre-wrap' }}>{reviewedTranscript(pageTexts[index], source.transcriptUnderlines?.[page])}</p>
               </details>}
             </div>
           ))}
