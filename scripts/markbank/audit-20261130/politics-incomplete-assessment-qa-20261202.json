@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T19:42:04.737630+00:00",
+  "sourceHead": "5d5a88264b51e3d32da972331086879e16535bf4",
+  "parentQa": "26229830045bbae01afdb61e070f738b830a817c",
+  "scope": "Equivalent Politics-only callback port. Preserve approved UiButton footer and existing reference-answer copy; no Classical allocation dependency or whole SessionScreen import. Test file byte-exact source. No card/source/criteria/maxima/style changes.",
+  "behavior": "Normal and study unfinished assessment reports 0/0; preserve manual grade. Embedded unfinished touched:false. Complete zero remains 0/100; complete partial/full scores remain unchanged.",
+  "checks": {
+    "tests": 310,
+    "suites": 7,
+    "configuredApplicationAndTestTypes": "PASS",
+    "configuredScopedLint": "PASS",
+    "actualNormalAndStudySubmitCases": 12,
+    "embeddedSequentialPlacement": "PASS"
+  },
+  "logs": [
+    {
+      "path": "/tmp/markbank-politics-callback-qa-tests.log",
+      "sha256": "f2dc6314136f59ff68c5879d3aea7d3a0798c6365f3ea795dc99b0697ca60772"
+    },
+    {
+      "path": "/tmp/markbank-politics-callback-qa-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-politics-callback-qa-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "browser": "PENDING: fresh 56 mode cases across LCVP/DCG/reference-guidance/Politics, with computed approved-reader assertions.",
+  "neverMergeQa": true
+}
