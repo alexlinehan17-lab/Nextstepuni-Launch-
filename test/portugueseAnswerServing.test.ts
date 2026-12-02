@@ -42,8 +42,10 @@ describe.each(['EV', 'IV'])('Portuguese 2022 Ordinary %s written answers', lang 
     expect(topic.q[2].schemeNote).toContain('(e)–(h)');
     const anchors = read(`public/paper-anchors/2022/${file}.json`);
     expect(anchors.paperOnly).toBe(1);
+    expect(anchors.schemeFileid).toBe('');
     expect(anchors.q.map(q => q.paperRegion)).toEqual(topic.q.map(q => q.paperRegion));
     expect(anchors.q.every(q => q.region.length === 0)).toBe(true);
+    expect(anchors.q.every(q => q.mode === 'pagejump' && q.conf === 0)).toBe(true);
   });
 
   it('uses the correct map in both real reader routes without changing other papers', () => {

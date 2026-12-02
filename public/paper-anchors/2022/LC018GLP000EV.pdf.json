@@ -1,7 +1,7 @@
 {
   "v": 1,
   "paperFileid": "LC018GLP000EV.pdf",
-  "schemeFileid": "LC018GLP000EV.pdf",
+  "schemeFileid": "",
   "component": "",
   "band": [
     1,
@@ -47,8 +47,8 @@
         }
       ],
       "n": "1",
-      "mode": "crop",
-      "conf": 1,
+      "mode": "pagejump",
+      "conf": 0,
       "region": []
     },
     {
@@ -88,8 +88,8 @@
         }
       ],
       "n": "2",
-      "mode": "crop",
-      "conf": 1,
+      "mode": "pagejump",
+      "conf": 0,
       "region": []
     },
     {
@@ -129,8 +129,8 @@
         }
       ],
       "n": "3",
-      "mode": "crop",
-      "conf": 1,
+      "mode": "pagejump",
+      "conf": 0,
       "region": []
     },
     {
@@ -161,8 +161,8 @@
         }
       ],
       "n": "4",
-      "mode": "crop",
-      "conf": 1,
+      "mode": "pagejump",
+      "conf": 0,
       "region": []
     },
     {
@@ -193,8 +193,8 @@
         }
       ],
       "n": "5",
-      "mode": "crop",
-      "conf": 1,
+      "mode": "pagejump",
+      "conf": 0,
       "region": []
     }
   ],

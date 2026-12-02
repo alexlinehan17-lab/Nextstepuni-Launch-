@@ -57,8 +57,10 @@ def build_maps(root=ROOT):
             full['q'].append(current)
         anchors = copy.deepcopy(topic)
         anchors['paperOnly'] = 1
+        anchors['schemeFileid'] = ''
         anchors['band'] = [1, 17]
         for q in anchors['q']:
+            q.update(mode='pagejump', conf=0)
             q['region'] = []
             q.pop('schemeNote', None)
         for path, data in [
