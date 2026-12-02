@@ -6,7 +6,8 @@ const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
 const ts = require(process.cwd() + '/node_modules/typescript');
 const base = process.env.AUDIT_RELEASE_BASE || '1a91cba0c743cc22c38bbfaba1e614e944b6ccdc';
-const audit = '/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130';
+const audit = 'de756ca4f4f1e70ea6f4ea420777da504c96944b';
+const qaHead = 'd324ca2be6d2b5164b31d9ce3ddbac028550de0c';
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === 'object'
   ? Object.fromEntries(Object.keys(value).sort().map(key => [key, stable(value[key])])) : value;
 const serial = value => JSON.stringify(stable(value));
@@ -29,24 +30,27 @@ const checked = {
 const addition = 'agr-2022-hl-b-q3-ii-g-metre';
 const subjects = {};
 for (const [subject, ids] of Object.entries(targets)) {
-  const before = [], after = [], reviewed = [];
+  const before = [], after = [], reviewed = [], visual = [];
   const hash = crypto.createHash('sha256');
   for (const level of ['higher', 'ordinary']) {
     const path = `components/MarkBank/cards/${subject}/${level}.ts`;
     const bytes = fs.readFileSync(path, 'utf8');
     before.push(...cards(git(base, path))); after.push(...cards(bytes)); hash.update(bytes);
-    reviewed.push(...cards(checked[subject] ? git(checked[subject], path) : fs.readFileSync(`${audit}/${path}`, 'utf8')));
+    reviewed.push(...cards(git(checked[subject] || audit, path)));
+    visual.push(...cards(git(qaHead, path)));
     if (checked[subject]) assert.equal(bytes, git(checked[subject], path), `${subject}: exact checked module`);
   }
   assert.equal(serial(before.map(card => card.id)), serial(after.filter(card => card.id !== addition).map(card => card.id)), `${subject}: old IDs and order`);
   const next = new Map(after.map(card => [card.id, card]));
   const approved = new Map(reviewed.map(card => [card.id, card]));
+  const pictured = new Map(visual.map(card => [card.id, card]));
   const changes = [];
   for (const old of before) {
     const current = next.get(old.id);
     if (serial(old) === serial(current)) continue;
     assert.ok(ids.includes(old.id), `Unexpected changed card ${old.id}`);
     assert.equal(serial(current), serial(approved.get(old.id)), `${old.id}: full reviewed object`);
+    assert.equal(serial(current), serial(pictured.get(old.id)), `${old.id}: full approved-frame object`);
     for (const field of ['id', 'conceptId', 'topicId', 'questionRef']) assert.equal(current[field], old[field], field);
     if (old.id !== 'agr-2022-hl-b-q3-ii-g') assert.equal(current.totalMarks, old.totalMarks, `${old.id}: original total`);
     changes.push({ cardId: old.id, fields: [...new Set([...Object.keys(old), ...Object.keys(current)])].filter(key => serial(old[key]) !== serial(current[key])), beforeSha256: digest(old), afterSha256: digest(current) });
@@ -56,6 +60,7 @@ for (const [subject, ids] of Object.entries(targets)) {
   assert.equal(serial(additions.map(card => card.id)), serial(subject === 'ancient-greek' ? [addition] : []));
   if (subject === 'ancient-greek') {
     assert.equal(serial(additions[0]), serial(approved.get(addition)));
+    assert.equal(serial(additions[0]), serial(pictured.get(addition)));
     const old = before.find(card => card.id === 'agr-2022-hl-b-q3-ii-g');
     const scansion = next.get(old.id), metre = next.get(addition);
     assert.equal(scansion.totalMarks + metre.totalMarks, old.totalMarks);
@@ -69,7 +74,7 @@ for (const subject of ['physics', 'ancient-greek']) assert.equal(baseline[subjec
 const previous = baseline.chemistry.contentHash;
 assert.equal(raw.split(previous).length, 2, 'Unique prior Chemistry fingerprint');
 fs.writeFileSync(baselinePath, raw.replace(previous, subjects.chemistry.contentHash));
-const report = { base, sourceHeads: checked, subjects, chemistryFingerprintBefore: previous,
+const report = { base, sourceHeads: { ...checked, chemistry: audit }, qaHead, allEightTargetFullObjectsEqualQa: true, subjects, chemistryFingerprintBefore: previous,
   scope: 'Seven repaired existing tasks and one additive metre task; no other existing full card object changed. The original Greek10mark task retains its exact wording and total as6+4.',
   checks: 'Source, combined regression and approved-frame checks recorded separately; no production claim.' };
 fs.writeFileSync('scripts/markbank/audit-20261130/combined-source-release-20261202.json', JSON.stringify(report, null, 2) + '\n');

@@ -2,8 +2,11 @@
   "base": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
   "sourceHeads": {
     "physics": "04ea757e5abd9d5c678e4d96ada583e54f64b92d",
-    "ancient-greek": "1ab67c17d6c31b61c620aaf300c7fe279b29bbec"
+    "ancient-greek": "1ab67c17d6c31b61c620aaf300c7fe279b29bbec",
+    "chemistry": "de756ca4f4f1e70ea6f4ea420777da504c96944b"
   },
+  "qaHead": "d324ca2be6d2b5164b31d9ce3ddbac028550de0c",
+  "allEightTargetFullObjectsEqualQa": true,
   "subjects": {
     "physics": {
       "cards": 4059,
