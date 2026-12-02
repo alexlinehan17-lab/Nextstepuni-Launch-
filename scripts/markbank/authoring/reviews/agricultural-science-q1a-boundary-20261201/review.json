@@ -1,0 +1,135 @@
+{
+  "cardId": "agsci-2025-hl-q1a",
+  "authority": "CARD-STANDARD section 11; original 2025 paper3 and scheme3/4/12 inspected 1 Dec2026. Main-compatible release dependency for #442; no shared SessionScreen change.",
+  "rawAuthoredSha256": "7514a2c61b0c66cfff085644b6c405c364457892d90c1f33b362dcd5da8b3c98",
+  "sources": [
+    {
+      "path": "paper-trail-corpus/exampapers/2025/LC024ALP000EV.pdf",
+      "sha256": "5d6ace875795ceeed7f7738b6c137a17f62e7247be067b540907afa71f9880f0",
+      "pdfPages": [
+        3
+      ]
+    },
+    {
+      "path": "paper-trail-corpus/markingschemes/2025/LC024ALP000EV.pdf",
+      "sha256": "47f040304b88a81e2c6de9783dc71914ac5863ea80416a280cf242c64014ba6d",
+      "pdfPages": [
+        3,
+        4,
+        12
+      ]
+    }
+  ],
+  "region": {
+    "source": "paper-trail-corpus/exampapers/2025/LC024ALP000EV.pdf",
+    "page": 3,
+    "rect": [
+      52,
+      132,
+      550,
+      378
+    ],
+    "region": {
+      "p": 3,
+      "r": [
+        0.08736266,
+        0.1567696,
+        0.92402814,
+        0.44893112
+      ]
+    }
+  },
+  "renderDpi": 150,
+  "imageSha256": "8536e8515e72f8b9d0f7c6cb29f44f6968c35639f75c765ffaa358b3a5f68cc1",
+  "figureKey": "agricultural-science-2025-HL-q1a-only-20261201",
+  "figureBefore": null,
+  "figureAfter": {
+    "src": "/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-q1a-only-20261201.png",
+    "md5": "86cc90d86875f979f690074c41564dab",
+    "alt": "Original Question 1(a): Identify both cattle breeds in A and B. Photograph A shows a solid black, hornless bull in a rope halter. Photograph B shows a red-brown bull with a white face and white markings on its underside and lower legs. Both complete photographs and their printed A/B labels are present.",
+    "attribution": "SEC Leaving Certificate Agricultural Science 2025 Higher Level, PDF page 3 — © State Examinations Commission.",
+    "solution": false
+  },
+  "bindingBefore": {
+    "pages": [
+      3
+    ]
+  },
+  "bindingAfter": {
+    "pages": [
+      3
+    ],
+    "regions": [
+      {
+        "p": 3,
+        "r": [
+          0.08736266,
+          0.1567696,
+          0.92402814,
+          0.44893112
+        ]
+      }
+    ]
+  },
+  "correctionBefore": {
+    "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026.",
+    "set": {
+      "rows": [
+        {
+          "id": "r-1",
+          "kind": "point",
+          "verbatim": "A: Aberdeen Angus",
+          "marks": 5
+        },
+        {
+          "id": "r-2",
+          "kind": "point",
+          "verbatim": "B: Hereford",
+          "marks": 1
+        }
+      ]
+    }
+  },
+  "correctionAfter": {
+    "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning.",
+    "set": {
+      "rows": [
+        {
+          "id": "breeds-5-plus-1",
+          "kind": "anyN",
+          "verbatim": "A: Aberdeen Angus / B: Hereford",
+          "marks": 6,
+          "group": {
+            "claimMax": 2,
+            "perOption": 5,
+            "perOptionSteps": [
+              5,
+              1
+            ],
+            "options": [
+              "A: Aberdeen Angus",
+              "B: Hereford"
+            ]
+          },
+          "contextNote": "The first correct breed earns 5 marks; the second earns 1 more (6 in total). Either correctly labelled breed can earn the first 5 marks. The scheme’s general instructions apply this order to correct answers, not to named positions."
+        }
+      ],
+      "figureKey": null,
+      "labelKey": null,
+      "questionFigureKey": "agricultural-science-2025-HL-q1a-only-20261201",
+      "questionFigureIncludesPrompt": true
+    }
+  },
+  "sourceVerdict": "Question, labels and both photos complete; Q1(b)/(c) and response boxes excluded. Scheme12 prints5+1; general scheme3/4 awards first correct answer first value, so either breed alone earns5 and both earn6. Source-image crop is byte-identical to the inspected audit crop.",
+  "savedClaims": "Card/concept and total retained; old r-1/r-2 claims cannot acquire a different tariff. New breeds-5-plus-1 key matches audit8a565ce4.",
+  "preservation": {
+    "comparedTo": "c8d4a09e4e468a41e112f0e632d0898106d95b98",
+    "cards": 2549,
+    "exactChangedRecords": [
+      "agsci-2025-hl-q1a"
+    ],
+    "contentHashBefore": "8e268ef6eeb052fb",
+    "contentHashAfter": "f237f660efa9bd4b",
+    "retained": "All IDs, concepts, references, question wording, totals and order; all2548othergeneratedcards byte-identical; Ordinary and raw authored inputs unchanged."
+  }
+}
