@@ -19,6 +19,38 @@ SOURCE = ROOT / "scripts/markbank/authoring/reviews/classical-studies-20261130/2
 REVIEW = ROOT / "scripts/markbank/authoring/reviews/classical-points-20261201"
 AUTHORED = "scripts/markbank/authored/classical-studies.json"
 FILING = "scripts/atlas-model/filings/classical-studies.json"
+FIGURES = ROOT / 'components/MarkBank/figures-classical-studies.json'
+GRID_KEY = 'classical-studies-2026-ol-q4b-true-false'
+
+
+def grid_figure(write=False):
+    boundary = next(r for r in json.loads((REVIEW / 'boundaries.json').read_text())
+                    if r['cardId'] == 'clas-2026-ol-q4b')
+    assert boundary['visuallyChecked'] and boundary['neighbouringLabelsExcluded']
+    source = ROOT / boundary['sourcePath']
+    assert hashlib.sha256(source.read_bytes()).hexdigest() == boundary['sourceSha256']
+    data = (REVIEW / boundary['image']).read_bytes()
+    assert hashlib.sha256(data).hexdigest() == boundary['imageSha256']
+    src = f'/exam-figures/classical-studies/{GRID_KEY}.png'
+    record = {
+        'src': src, 'md5': hashlib.md5(data).hexdigest(),
+        'alt': 'Question 4(b). Answer these true or false questions by ticking (✓) the correct box for each one. '
+               'True and False columns, with six blank answer boxes. '
+               '(i) A stele is a carved piece of stone used to identify a grave. '
+               '(ii) Male relatives were responsible for preparing the corpse for burial. '
+               '(iii) A lekythos is a type of vase used in funerary rites.',
+        'attribution': 'SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.',
+    }
+    manifest = json.loads(FIGURES.read_text()) if FIGURES.exists() else {}
+    assert GRID_KEY not in manifest or manifest[GRID_KEY] == record
+    target = ROOT / 'public' / src.lstrip('/')
+    if write:
+        assert not target.exists() or target.read_bytes() == data
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        manifest[GRID_KEY] = record
+        FIGURES.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+    assert target.read_bytes() == data and manifest[GRID_KEY] == record
 
 # CARD-STANDARD section 11 (Alex, 1 Dec): every attachment is bounded to
 # this task. Coordinates are left/top/right/bottom fractions of the PDF.
@@ -137,6 +169,9 @@ def build():
         card['sourceMaterial']['label'] = source_label
         card['sourceMaterial']['title'] = source_label
         card['sourceMaterial']['presentationNote'] = 'The original printed material required for this question.'
+        if address == 'Q4(b)':
+            card['questionFigureKey'] = GRID_KEY
+            card['questionFigureIncludesPrompt'] = True
         # The part's own topic has one level-specific crosswalk heading ('x').
         filings[card_id] = [[f"classical-studies-ordinary-{heading}"], "x"]
         records.append({"id": card_id, "candidate": ask, "rawQuestionSlice": raw_question,
@@ -155,6 +190,7 @@ def main():
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
+    grid_figure(write=args.write)
     cards, additions, records = build()
     before_raw = original(AUTHORED)
     before = json.loads(before_raw)

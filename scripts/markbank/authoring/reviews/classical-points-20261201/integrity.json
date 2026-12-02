@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T22:18:24.312Z",
+  "checkedAt": "2026-12-02T00:07:50.314Z",
   "status": "passed",
   "sourceReviewBase": "9f08a750dc947116a6d0a4c41f6c1be54138e0d8",
   "existingRuntimeCardsUnchanged": 516,
@@ -12,10 +12,13 @@
   "retainedSourceImages": 12,
   "otherSubjectBaselinesUnchanged": true,
   "taskBoundaryCropsInspected": 7,
-  "contentHash": "2261b5cad129b745",
+  "contentHash": "2db4a75cd67ea6c0",
   "all25AuditCategoriesReviewed": true,
   "cardStandardSection11Checked": true,
   "independentReviewComplete": false,
   "visualReviewComplete": false,
-  "openExampleMenusAwaitSharedUi": 5
+  "openExampleMenusAwaitSharedUi": 5,
+  "gridPresentationBase": "0e22542b0309948043065ad586ead10b1508e198",
+  "fullObjectsUnchangedFromGridBase": 522,
+  "changedOnlyQuestionFigure": "clas-2026-ol-q4b"
 }

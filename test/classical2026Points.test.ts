@@ -21,6 +21,22 @@ describe('Classical Studies 2026 Ordinary priced additions', () => {
     ]);
     expect(marksClaimed(c, { 'r-i': 'yes', 'r-iii': 'yes' })).toBe(8);
     expect(marksClaimed(c, { 'r-i': 'yes', 'r-ii': 'yes', 'r-iii': 'yes' })).toBe(12);
+    for (let mask = 0; mask < 8; mask++) {
+      const claims = Object.fromEntries(c.rows.map((row, i) => [row.id, mask & (1 << i) ? 'yes' as const : 'no' as const]));
+      expect(marksClaimed(c, claims)).toBe(mask.toString(2).replaceAll('0', '').length * 4);
+    }
+  });
+
+  it('uses the complete inspected blank grid as the question before reveal', () => {
+    const c = card('q4b');
+    if (c.kind !== 'question') throw new Error('The three verdicts remain one question');
+    expect(c.questionFigure?.includesPrompt).toBe(true);
+    expect(c.questionFigure?.src).toBe('/exam-figures/classical-studies/classical-studies-2026-ol-q4b-true-false.png');
+    expect(c.questionFigure?.alt).toContain('six blank answer boxes');
+    expect(c.questionFigure?.alt).toContain('ticking (✓)');
+    expect(c.questionFigure?.alt).not.toContain('(ii) False');
+    expect(c.questionFigure?.solution).toBeUndefined();
+    expect(c.sourceMaterial?.regions).toEqual([[0.09, 0.415, 0.91, 0.53]]);
   });
 
   it('pays theatre features 4, then 3, then 3 without binding four marks to a named feature', () => {

@@ -68,6 +68,23 @@ approved denominator or completion claim. The measurement writes the scoped
 baseline and exits 120 because the subject still has open tasks; that is not
 reported as a complete reconciliation pass.
 
+## Printed grid repair, 2 December
+
+Run 46766945787 exposed a flattened typed True/False prompt despite the
+correct original grid in its reader. The exact already-inspected Q4(b) crop
+now replaces that typed display before reveal. It preserves the instruction,
+three complete statements, True/False headings, six blank boxes and the tick;
+no neighbouring (a)/(c) is included. `grid-repair.json` pins the source and
+records all 25 categories and section 11. No shared screen or style changes.
+
+Canonical output remains 523/drop0. The strict proof preserves all 522 other
+full runtime objects and every authored field except this card's figure binding.
+The existing generator normalizes only fallback whitespace for a printed prompt;
+that exact change is separately asserted, never treated as unrestricted text drift.
+All 326 tests/four files, configured test types and lint pass. The required full
+deck provenance check is queued with all assets in CI; current-design grid
+readability/enlargement still needs actual screenshot inspection.
+
 ## Release dependencies
 
 Keep this batch draft. Independent boundary/category/scoring review and the

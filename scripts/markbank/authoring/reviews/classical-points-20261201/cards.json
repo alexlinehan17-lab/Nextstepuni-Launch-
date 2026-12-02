@@ -209,7 +209,9 @@
           0.53
         ]
       ]
-    }
+    },
+    "questionFigureKey": "classical-studies-2026-ol-q4b-true-false",
+    "questionFigureIncludesPrompt": true
   },
   {
     "id": "clas-2026-ol-q6a",
