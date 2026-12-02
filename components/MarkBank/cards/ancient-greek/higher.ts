@@ -5549,12 +5549,178 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level — © State Examinations Commission.",
     id: "agr-2022-hl-b-q3-ii-g", topicId: "ancient-greek-4-3", conceptId: "agr-first-line-mark-metre",
     section: "Q3", questionRef: "2022 HL Section B Q3(ii)(g)",
-    stem: "Answer any three of the following questions. They carry ten marks each:-",
-    questionText: "Scan the first line in the passage above. Mark the quantities and name the metre.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    questionText: "Scan the first line in the passage above. Mark the quantities",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "– – u – | u – u – | – – u – Iambic Trimeter", marks: 10 },
+    { id: "scansion", kind: "point", verbatim: "– – u – | u – u – | – – u –", marks: 6 },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.30240921,
+                            0.15914489,
+                            0.68042072,
+                            0.18052257
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.13608414,
+                            0.82185273,
+                            0.67151645,
+                            0.84441805
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "LC007ALP000EV",
+          "attribution": "SEC Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2022 HL Section B Q3(ii)(g) — scansion",
+                "pages": [
+                      5,
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.21166667,
+                                  0.39672652,
+                                  0.31666006,
+                                  0.4204826
+                            ]
+                      },
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.1444844,
+                                  0.85273159,
+                                  0.43177315,
+                                  0.87410926
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+    questionFigure: {
+          "candId": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+          "src": "/exam-figures/ancient-greek/ancient-greek-2022-HL-q3Bii-g-first-line-20261202.png",
+          "srcHash": "9f2773e7bee7c981bdc3a120310c0a8f",
+          "alt": "The first printed Greek line required for this scansion question.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission.",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC007ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2022 Higher Level — © State Examinations Commission.",
+    id: "agr-2022-hl-b-q3-ii-g-metre", topicId: "ancient-greek-4-3", conceptId: "agr-first-line-mark-metre",
+    section: "Q3", questionRef: "2022 HL Section B Q3(ii)(g) — metre",
+    questionText: "and name the metre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "metre", kind: "point", verbatim: "Iambic Trimeter", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Source and question",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.30240921,
+                            0.15914489,
+                            0.68042072,
+                            0.18052257
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.67252448,
+                            0.82185273,
+                            0.85178594,
+                            0.84441805
+                      ]
+                }
+          ],
+          "displayInline": false,
+          "sourceFileid": "LC007ALP000EV",
+          "attribution": "SEC Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the concise prompt above."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2022 HL Section B Q3(ii)(g) — metre",
+                "pages": [
+                      5,
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.33093916,
+                                  0.39672652,
+                                  0.49220901,
+                                  0.4204826
+                            ]
+                      },
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.17640537,
+                                  0.87470309,
+                                  0.31920972,
+                                  0.89548694
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2022 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
+    questionFigure: {
+          "candId": "ancient-greek-2022-HL-q3Bii-g-first-line-20261202",
+          "src": "/exam-figures/ancient-greek/ancient-greek-2022-HL-q3Bii-g-first-line-20261202.png",
+          "srcHash": "9f2773e7bee7c981bdc3a120310c0a8f",
+          "alt": "The first printed Greek line required for this scansion question.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Ancient Greek 2022 Higher Level examination paper — © State Examinations Commission.",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -6307,34 +6473,208 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2023, level: "higher",
     paperFileid: "LC007ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, pp.5,8 — © State Examinations Commission.",
     id: "agr-2023-hl-q4-viii", topicId: "ancient-greek-4-5", conceptId: "agr-belong-black-building-depicted",
     section: "Q4", questionRef: "2023 HL Q4(viii)(a), (b), (c)",
-    stem: "Look at Photographs A, B and C below and answer any two of the following questions:",
-    questionText: "(a) What type of building is shown in Photograph A? State the main features of this type of building and give a brief description of their functions. (b) Is the vase in Photograph B Red Figure or Black Figure? Evaluate how the scene on this vase has been depicted. (c) To what period does the statue in Photograph C belong? In your opinion, is this a good example of sculpture from this period? Explain your answer.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
-    rows: [
-    { id: "r-1", kind: "point", verbatim: "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Seating set into a hill, good acoustics.", marks: null },
-    { id: "r-3", kind: "point", verbatim: "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed.", marks: null },
-    { id: "r-4", kind: "point", verbatim: "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period.", marks: null },
-    { id: "r-5", kind: "point", verbatim: "Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic", marks: null },
-    ],
+    stem: "Look at Photographs A, B and C below and answer any two of the following questions:", questionText: "(a) What type of building is shown in Photograph A? State the main features of this type of building and give a brief description of their functions. (b) Is the vase in Photograph B Red Figure or Black Figure? Evaluate how the scene on this vase has been depicted. (c) To what period does the statue in Photograph C belong? In your opinion, is this a good example of sculpture from this period? Explain your answer.",
+    totalMarks: 30,
+    rubric: {
+          "system": "language-points",
+          "count": 2,
+          "taskRequirements": [
+                "Look at Photographs A, B and C below and answer any two of the following questions:",
+                "(a) 5 + (5 + 5)",
+                "(b) 5 + (5 + 5)",
+                "(c) 5 + (5 + 5)"
+          ],
+          "groups": [
+                {
+                      "id": "a",
+                      "label": "Photograph A",
+                      "rows": [],
+                      "criteria": [
+                            {
+                                  "id": "a-identification",
+                                  "label": "Type of building",
+                                  "maxMarks": 5,
+                                  "permittedMarks": [
+                                        0,
+                                        5
+                                  ],
+                                  "guidance": [
+                                        "Theatre"
+                                  ]
+                            },
+                            {
+                                  "id": "a-response",
+                                  "label": "Features and their functions",
+                                  "maxMarks": 10,
+                                  "permittedMarks": [
+                                        0,
+                                        5,
+                                        10
+                                  ],
+                                  "guidance": [
+                                        "Photo A Theatre: Theatron, Orchestra, Skene, Parodos, Exodos, Altar. Seating set into a hill, good acoustics."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b",
+                      "label": "Photograph B",
+                      "rows": [],
+                      "criteria": [
+                            {
+                                  "id": "b-identification",
+                                  "label": "Red Figure or Black Figure",
+                                  "maxMarks": 5,
+                                  "permittedMarks": [
+                                        0,
+                                        5
+                                  ],
+                                  "guidance": [
+                                        "Red figure"
+                                  ]
+                            },
+                            {
+                                  "id": "b-response",
+                                  "label": "Evaluation of the scene",
+                                  "maxMarks": 10,
+                                  "permittedMarks": [
+                                        0,
+                                        5,
+                                        10
+                                  ],
+                                  "guidance": [
+                                        "Photo B Red figure vase comment may include: composition, poses, framing, proportion, details of figures and the action portrayed."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c",
+                      "label": "Photograph C",
+                      "rows": [],
+                      "criteria": [
+                            {
+                                  "id": "c-identification",
+                                  "label": "Period",
+                                  "maxMarks": 5,
+                                  "permittedMarks": [
+                                        0,
+                                        5
+                                  ],
+                                  "guidance": [
+                                        "the beginning of the Classical period"
+                                  ]
+                            },
+                            {
+                                  "id": "c-response",
+                                  "label": "Opinion and explanation",
+                                  "maxMarks": 10,
+                                  "permittedMarks": [
+                                        0,
+                                        5,
+                                        10
+                                  ],
+                                  "guidance": [
+                                        "Photo C The Artemision Bronze of Zeus/Poseidon from the beginning of the Classical period. Free standing, pose, emphasis on the human form, male nude, musculature, idealised but naturalistic"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Each chosen photograph is marked 5 + (5 + 5). Assess the identification and the developed response against the original guidance. The examples are guidance, not a checklist of separately priced answers."
+    },
     sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "Photograph A, Photograph B, Photograph C",
-          "title": "The photographs printed with this question",
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
           "pages": [
                 9,
                 10,
                 11
           ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.09072276,
+                            0.44536817,
+                            0.91394783,
+                            0.92042755
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.09072276,
+                            0.1543943,
+                            0.91226778,
+                            0.72684086
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.09072276,
+                            0.1543943,
+                            0.93074834,
+                            0.83847981
+                      ]
+                }
+          ],
+          "transcripts": {
+                "9": "(viii) Look at Photographs A, B and C below and answer any two of the following questions: \n(a) \nWhat type of building is shown in Photograph A? State the main features of this type \nof building and give a brief description of their functions.   \n \n(b) \nIs the vase in Photograph B Red Figure or Black Figure?  \nEvaluate how the scene on this vase has been depicted.  \n \n(c) \nTo what period does the statue in Photograph C belong? In your opinion, is this a good \nexample of sculpture from this period? Explain your answer. \n \n \nA \n \nA",
+                "10": "B",
+                "11": "C"
+          },
+          "transcriptInitiallyOpen": true,
+          "displayInline": true,
+          "sourceFileid": "LC007ALP000EV",
           "attribution": "SEC Ancient Greek 2023 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The plates exactly as the examination printed them at the back of the booklet."
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": false,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "2023 HL Q4(viii) — any two photographs",
+                "pages": [
+                      5,
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.08736266,
+                                  0.58432304,
+                                  0.29736905,
+                                  0.64251781
+                            ]
+                      },
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.09072276,
+                                  0.67672209,
+                                  0.90050742,
+                                  0.80285036
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC007ALP000EV",
+                "attribution": "SEC Ancient Greek 2023 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original allocation and guidance for this question only."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
