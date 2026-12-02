@@ -237,7 +237,7 @@ const LEVEL_WORD: Record<string, string> = { higher: 'Higher', ordinary: 'Ordina
 
 /** Where a card sits in the Topic Atlas, as a link the Mark Bank opens (the Atlas's own deep link, plus the
  *  question's year, level and number so the topic opens on it). Null until the card's subject has loaded. */
-export function atlasLinkForCard(cardId: string): { href: string; heading: ModelHeading; question: string } | null {
+export function atlasLinkForCard(cardId: string, questionRef?: string): { href: string; heading: ModelHeading; question: string } | null {
   const ask = askRecord(cardId);
   if (!ask || !ask.topics.length || !ask.n) return null;
   const heading = ask.topics[0];
@@ -251,7 +251,9 @@ export function atlasLinkForCard(cardId: string): { href: string; heading: Model
   const geographyPartOne = /^LC005[AG]LP000(EV|IV)\.pdf$/.test(ask.fileid) && Number(ask.n) > 1000 ? Number(ask.n) - 1000 : 0;
   const printed = geographyPartOne ? ` Part One Question ${geographyPartOne}`
     : /^\d{1,2}[a-z]?$|^[A-Z]{1,3}\d{0,2}$|^S\dQ\d{1,2}$|^\d{1,2}[A-Z]?\([a-z]+\)/.test(ask.n) ? ` Question ${ask.n}` : '';
-  return { href: `/?${p.toString()}`, heading, question: `${ask.year} ${LEVEL_WORD[ask.level] ?? ask.level}${printed}` };
+  // The card's source citation is authoritative. Atlas keys can also be small
+  // ordinal numbers (Arabic Q11(e) is key17), so their shape alone proves nothing.
+  return { href: `/?${p.toString()}`, heading, question: questionRef || `${ask.year} ${LEVEL_WORD[ask.level] ?? ask.level}${printed}` };
 }
 
 /** A link that opens the Mark Bank on exactly these cards (read once at boot by markBankDeepLink.ts). */
