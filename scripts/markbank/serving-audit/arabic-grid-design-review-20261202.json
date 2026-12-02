@@ -1,0 +1,57 @@
+{
+  "run": 46784627344,
+  "commit": "d1bc9211b93d3c940b77cebf39ece1ae8f257f3c",
+  "design": "f4b78e9c97aa65422bcac959a1e6b4997b1d5430",
+  "cards": {
+    "release": 60,
+    "recoveredFollowOn": 12
+  },
+  "results": [
+    {
+      "mode": "390-dark",
+      "artifactId": 15560031625,
+      "sha256": "74fda3085e35a0aff8e360ce1f4478754c6433f4be39547cd2f4005436952958",
+      "cases": 72,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "1440-dark",
+      "artifactId": 15559796888,
+      "sha256": "a51ed83b085193064e16b71f21eabae8f1fce1cc129e17f8828e38924dc0db69",
+      "cases": 72,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "390-light",
+      "artifactId": 15558842579,
+      "sha256": "17ae204cbb0e2e741879760b3c6fbf3f1ea1a751a3d28aafa51ce3f485f297e7",
+      "cases": 72,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "1440-light",
+      "artifactId": 15557988879,
+      "sha256": "714fd68c68a90ec23b51058a4eec3ece270ccb2658efac4db9e52739708f1453",
+      "cases": 72,
+      "errors": [],
+      "writes": []
+    }
+  ],
+  "checks": [
+    "Untouched zero buttons absent; native slider announces No mark selected.",
+    "Explicit zero before moving a slider; source maximum, one per criterion, then explicit zero again.",
+    "Every attached original PDF region rendered; source bottom reached.",
+    "Own printed citation; no horizontal page overflow; no errors or student writes."
+  ],
+  "independentlyInspected": [
+    "390-dark/ara-2024-ol-q7-c-full-guidance.png",
+    "1440-light/ara-2024-hl-q7-c-full-guidance.png",
+    "390-light/ara-2024-ol-q9-a-source-0-page-0-bottom.png",
+    "1440-dark/ara-2024-ol-q15-partial-placement.png"
+  ],
+  "findings": "Three criteria retain complete printed maxima/guidance; no selected zero until input; partial composition total3/100 correct; Q9 own poem/question complete.",
+  "pending": "Additional real-source 200% phone reader inspection in the final shared-assessment QA."
+}

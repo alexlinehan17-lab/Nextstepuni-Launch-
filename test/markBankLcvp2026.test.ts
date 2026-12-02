@@ -10,7 +10,7 @@ import { curriculumNodeIdsForExamTopic } from '../data/examTopics/registry';
 // Large review JSON is read at run time, not imported, so the test typecheck stays within its heap.
 const local = JSON.parse(readFileSync(`${__dirname}/../data/examTopics/link-modules-local-crosswalk.json`, 'utf8'));
 
-const all = CARDS.filter(c => c.id.startsWith('lcvp-2026-cl-'));
+const all = CARDS.filter(c => c.id.startsWith('lcvp-2026-cl-') && !c.id.includes('-deferred-'));
 const get = (suffix: string) => {
   const card = all.find(c => c.id === `lcvp-2026-cl-${suffix}`);
   if (!card || card.kind !== 'question') throw new Error(suffix);
@@ -18,13 +18,13 @@ const get = (suffix: string) => {
 };
 
 describe('LCVP 2026: independently reviewed original sources', () => {
-  it('preserves 45 source leaves as 44 coherent tasks, offering 235 marks', () => {
+  it('preserves the original review and covers all 47 independently counted asks, offering 235 marks', () => {
     expect(review.manualOriginalLeaves).toBe(45);
     expect(review.manualSectionLeaves).toEqual({ A: 8, B: 7, C: 30 });
-    expect(all).toHaveLength(44);
-    expect(['a', 'b', 'c'].map(s => all.filter(c => c.id.startsWith(`lcvp-2026-cl-${s}`)).length)).toEqual([8, 7, 29]);
+    expect(all).toHaveLength(47);
+    expect(['a', 'b', 'c'].map(s => all.filter(c => c.id.startsWith(`lcvp-2026-cl-${s}`)).length)).toEqual([8, 7, 32]);
     expect(all.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(235);
-    expect(all.map(c => c.id).sort()).toEqual(review.tasks.map(c => c.id).sort());
+    expect(all.map(c => c.id).sort()).toEqual([...review.tasks.map(c => c.id), 'lcvp-2026-cl-c2c-2', 'lcvp-2026-cl-c5aii', 'lcvp-2026-cl-c5c-2'].sort());
     for (const c of all) {
       if (c.kind !== 'question') throw new Error(c.id);
       expect(tariffReconciles(c), c.id).toBe(true);
@@ -72,6 +72,7 @@ describe('LCVP 2026: independently reviewed original sources', () => {
     }
     const row = get('b3iii').rows[0];
     expect(row.marks).toBe(2);
+    expect(row).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
     expect(row.parts?.map(p => p.marks)).toEqual([1, 1]);
     expect(row.contextNote).toContain('NO MARKS FOR HEADINGS');
     for (const heading of ['Aims/Objectives', 'Research methods', 'Analysis of research', 'Resources', 'Action steps', 'Schedule of time', 'Costings/finance', 'Evaluation methods']) expect(row.contextNote).toContain(heading);
@@ -96,15 +97,25 @@ describe('LCVP 2026: independently reviewed original sources', () => {
       expect(get(`c1${letter}`).stem).toContain('examples of your work');
     }
     expect(get('c2c').rows).toHaveLength(3);
-    expect(get('c2c').rows.map(r => r.parts?.map(p => p.marks))).toEqual([[1, 2], [1, 2], [1, 2]]);
+    expect(get('c2c').rows.map(r => r.marks)).toEqual([1, 1, 1]);
+    expect(get('c2c-2').rows.map(r => r.marks)).toEqual([2, 2, 2]);
+    expect(get('c2c-2').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
+    expect(get('c2c-2').rows[0].contextNote).toContain('No repetition of descriptions');
     expect(get('c2c').rows[0].contextNote).toContain('Cultural differences');
     expect(get('c3b').rows.map(r => r.marks)).toEqual([1, 3]);
     expect(get('c3b').rows[0].contextNote).toContain('OR “Not discriminated”');
-    expect(get('c4c').rows.map(r => r.marks)).toEqual(Array(8).fill(1));
-    expect(get('c4c').rows.map(r => r.verbatim)).toEqual(['To: email address', 'Subject line', 'Salutation', 'Introduction', 'Reason for email', 'Dates', 'CV attached', 'Closing']);
-    expect(get('c5a').rows.map(r => r.permittedMarks)).toEqual([[0, 2], [0, 2]]);
+    expect(get('c4c').rows.map(r => r.marks)).toEqual([...Array(8).fill(1), 0]);
+    expect(get('c4c').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
+    expect(get('c4c').rows.slice(0, 8).map(r => r.verbatim)).toEqual(['To: email address', 'Subject line', 'Salutation', 'Introduction', 'Reason for email', 'Dates', 'CV attached', 'Closing']);
+    expect(['c5a', 'c5aii'].map(s => get(s).rows[0].permittedMarks)).toEqual([[0, 2], [0, 2]]);
+    for (const suffix of ['c5a', 'c5aii']) expect(get(suffix).rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 2, unprinted: true });
+    expect(get('c5aii').rows[0].contextNote).toContain('must help achieve the career/job selected in (i)');
     expect(get('c5c').stem).toContain('What job would you like to do when you leave school?');
-    expect(get('c5c').rows.map(r => r.marks)).toEqual([1, 2, 6]);
+    expect(get('c5c').rows.map(r => r.marks)).toEqual([1, 2, 0]);
+    expect(get('c5c').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
+    expect(get('c5c-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 6, unprinted: true });
+    expect(get('c5c-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2, 3], [0, 1, 2, 3]]);
+    expect(get('c5c-2').rows[0].contextNote).toContain('Both pieces must come from the same career-investigation activity');
   });
 
   it('keeps one group, one personal and one other evaluation response', () => {

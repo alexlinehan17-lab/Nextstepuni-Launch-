@@ -1,0 +1,5 @@
+The sixteen earlier sittings have original-paper reading records covering 742 asks. Their recorded whole-paper page ranges and all 48 cached PDF hashes match the historical archive inventory and the current saved source index. These records predate the generated release validation; this packet does not infer its denominator from card counts.
+
+The historical audit snapshot is copied exactly from the old continuation checkout, including its uncommitted state, with the file hash and checkout commit recorded. It is preserved here rather than silently substituted for main. Main's audit at the recorded pin omits the 2017 Ordinary and 2021 Higher sitting records; separate original-paper/split records for those sittings are already available in the release reviews.
+
+This establishes the provenance of the earlier reading counts, not a fresh reading, current card correctness, full task-by-task coverage, audio availability, navigation or live completion. Next: bind all 33 sittings to separately reviewed task identities and check the actual merged exports.

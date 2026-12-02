@@ -1,0 +1,2 @@
+read 580 cards: lcvp 580
+clean

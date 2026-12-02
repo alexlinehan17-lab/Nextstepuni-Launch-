@@ -1,0 +1,26 @@
+{
+  "ara-2024-hl-q7-a": {
+    "before": "• الثقة با�.",
+    "after": "• الثقة بالله.",
+    "pdf": "examiner-reports/arabic/schemes/2024-hl.pdf",
+    "page": 6,
+    "sha256": "3b4b4b75b621c9ba683288e610ec61fd190770f1702d1ebf496be3948251ff1d",
+    "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
+  },
+  "ara-2025-ol-q7-c": {
+    "before": "• الثقة با�.",
+    "after": "• الثقة بالله.",
+    "pdf": "examiner-reports/arabic/schemes/2025-ol.pdf",
+    "page": 7,
+    "sha256": "9e1b60b0f3b0688a1fb9f559b5cce6d8239d187008d694fe3ff403e1ad6d945f",
+    "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
+  },
+  "ara-2024-ol-q7-a": {
+    "before": "• لا تشركوا با� شيئًا بالوالدين احساناً.",
+    "after": "• لا تشركوا بالله شيئًا بالوالدين احساناً.",
+    "pdf": "examiner-reports/arabic/schemes/2024-ol.pdf",
+    "page": 6,
+    "sha256": "9c10aaf4b2217e6a9364937624d914a92b99b828b91aede67131c55fa7f52191",
+    "basis": "Original rendered scheme page visually inspected on 1 December 2026; replace only the missing glyph in the exact printed word."
+  }
+}

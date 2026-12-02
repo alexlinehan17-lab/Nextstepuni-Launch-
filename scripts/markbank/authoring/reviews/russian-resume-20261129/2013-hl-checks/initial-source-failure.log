@@ -1,0 +1,26 @@
+test_all_40_original_asks_are_covered_with_cultural_numeric_conflict_retained (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_collection_quota_requires_its_own_source_page (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_cultural_omitted_option_invented_allocation_and_wrong_page_are_rejected (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_cultural_original_options_and_conflicting_totals_survive_as_unpriced_review (test_ru_2013_hl_sources.Original2013HigherSources) ... FAIL
+test_invented_parent_allocation_fails_source_gate (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_last_no_full_credit_line_survives_and_exact_footer_does_not (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_published_supported_cards_equal_original_derivation (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+test_two_places_wording_and_explicit_two_mark_scale_are_both_original (test_ru_2013_hl_sources.Original2013HigherSources) ... ok
+
+======================================================================
+FAIL: test_cultural_original_options_and_conflicting_totals_survive_as_unpriced_review (test_ru_2013_hl_sources.Original2013HigherSources)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/test_ru_2013_hl_sources.py", line 73, in test_cultural_original_options_and_conflicting_totals_survive_as_unpriced_review
+    self.verify_cultural_original(self.get('ca1'))
+  File "/Users/alexlinehan/Documents/Nextstepuni-Russian-Release-20261119/scripts/markbank/authoring/test_ru_2013_hl_sources.py", line 63, in verify_cultural_original
+    self.assertEqual(card['tariffModel'],{'kind':'questionTotal'})
+AssertionError: {'kind': 'fixed'} != {'kind': 'questionTotal'}
+- {'kind': 'fixed'}
++ {'kind': 'questionTotal'}
+
+----------------------------------------------------------------------
+Ran 8 tests in 8.588s
+
+FAILED (failures=1)
+40 Russian cards: 368 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

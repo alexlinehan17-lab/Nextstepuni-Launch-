@@ -1,0 +1,143 @@
+{
+  "at": "2026-11-30T12:08:45.138073+00:00",
+  "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+  "cardsChecked": 905,
+  "passed": false,
+  "failures": [
+    {
+      "id": "lcvp-2018-cl-c6c",
+      "marks": 8,
+      "questionRef": "2018 CL Section C Q6(c)",
+      "questionText": "Draft the marketing section you would have included in your report on this activity.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2019-cl-c6b",
+      "marks": 4,
+      "questionRef": "2019 CL Section C Q6(b)",
+      "questionText": "Why are ICT skills necessary for an employee in today’s working environment?",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2020-cl-c3a",
+      "marks": 4,
+      "questionRef": "2020 CL Section C Q3(a)",
+      "questionText": "What further preparation would you carry out having secured your work experience/work shadowing placement?",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2020-cl-c5ai",
+      "marks": 2,
+      "questionRef": "2020 CL Section C Q5(a)(i)",
+      "questionText": "Outline the benefits of inviting a guest speaker to address the LCVP class.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2023-cl-a6",
+      "marks": 6,
+      "questionRef": "2023 CL Section A Q6",
+      "questionText": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2025-cl-b1",
+      "marks": 6,
+      "questionRef": "2025 CL Section B Q1",
+      "questionText": "A SWOT analysis is a study undertaken to identify Strengths, Weaknessess, Opportunities and Threats of an organisation or an area. Using the case study, identify one strength, one weakness, one opportunity and one threat of the town of Glenhale.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2026-cl-a2",
+      "marks": 2,
+      "questionRef": "2026 CL Section A Q2",
+      "questionText": "Why does Aisling sell products made by other local designers?",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2026-cl-c5d",
+      "marks": 8,
+      "questionRef": "2026 CL Section C Q5(d)",
+      "questionText": "Explain two types of training in the workplace and how each can benefit an employee.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2016-cl-c3d",
+      "marks": 9,
+      "questionRef": "2016 CL Section C Q3(d)",
+      "questionText": "Write out the evaluation you completed for your work experience/work shadowing placement.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2015-cl-b2ii",
+      "marks": 4,
+      "questionRef": "2015 CL Section B Q2(ii)",
+      "questionText": "Outline a corporate social responsibility policy implemented by Robert and Maria in Recruit Me Ltd.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c4a",
+      "marks": 2,
+      "questionRef": "2023 CL Section C Q4(a) — Deferred sitting",
+      "questionText": "A voluntary organisation in your community has asked your class to promote volunteering in your school. Suggest four ways your class would do this.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    },
+    {
+      "id": "lcvp-2023-cl-deferred-c5b",
+      "marks": 8,
+      "questionRef": "2023 CL Section C Q5(b) — Deferred sitting",
+      "questionText": "Outline three ways the owner of a business can ensure that customers remain loyal.",
+      "confidenceOnly": true,
+      "requiredConfidenceOnly": false
+    }
+  ],
+  "typesSha256": "97955979d1466c560fbb3f8029eba9ebba3d453473d9eb6543faf0c99a6c0877",
+  "inputs": [
+    {
+      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2025-main/checks-20261130T115446Z/runtime-before.json",
+      "sha256": "dedb36beea538cb04ab93626d03886a6cec43d4e16e29a3b3d4217daf3f601a5"
+    },
+    {
+      "head": "5b79022883079ecb32c80c5f1aaa456e6f2aa78a",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch2-20261129/late-main-refresh/runtime.json",
+      "sha256": "c0fdc82dbe0281238b6e85d6113573adad9ac97181cccac0664df281566cdaf6"
+    },
+    {
+      "head": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2016-main/checks-20261130T104433Z/runtime-after.json",
+      "sha256": "2b5b8242bdb581cf4dcaec52081a10735a123a58247a181af34c95ea6744a6aa"
+    },
+    {
+      "head": "bd7ebfbfcbe63a25718fbd524429c747e9058603",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch4-20261130/2020-main/checks-20261130T111107Z/runtime-after.json",
+      "sha256": "fdfe1423079bba7a896d35a0b011ab6944c66823e0a91383e9a2866fe9716262"
+    },
+    {
+      "head": "61c747362ae2afcee3a16cba9dd65c63b21bee52",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch5-20261130/2024-main/checks-20261130T113824Z/runtime-after.json",
+      "sha256": "7657c2c4375d55a54a43ddcaf25f0381251c286da1b42c65718d80c685e39a64"
+    },
+    {
+      "head": "0592e4084cf156c11f24e26f4bf4b6c42e0a43c6",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch6-20261130/2026-main/checks-20261130T115708Z/runtime-after.json",
+      "sha256": "1a1cc88b8b6e1d6f564d8a8f2ddab93346c5177544a58cc390988b26d4a4857d"
+    },
+    {
+      "head": "22a0cf8cf9aee7307b1b2b9198f09e613c904da5",
+      "path": "scripts/markbank/authoring/reviews/lcvp-batch3-20261130/2023-deferred/media-status.json",
+      "sha256": "0b990f91968ac70be254362d9797e3f20f38fc4b5b6cde3c06788a86bc3f8cf7"
+    }
+  ],
+  "scope": "The real shared predicate executed on all 905 runtime cards from the exact submitted commits. Read-only, not merged or browser evidence. R3 requires no confidence-only holds."
+}

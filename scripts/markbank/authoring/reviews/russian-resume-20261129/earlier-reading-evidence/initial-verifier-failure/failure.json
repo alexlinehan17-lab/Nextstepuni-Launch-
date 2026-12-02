@@ -1,0 +1,28 @@
+{
+  "error": "Verifier assumed a source content hash uniquely identifies an archive filename; the same bilingual bytes may have multiple filenames. Original evidence builder had already checked exact archive/file IDs.",
+  "ambiguousHashRows": [
+    {
+      "year": 2017,
+      "level": "ol",
+      "kind": "paper",
+      "matchingArchiveRows": [
+        {
+          "archive": "exampapers",
+          "year": 2017,
+          "fileid": "LC099GLP000EV.pdf",
+          "sha256": "2b705ed6fdff983ac7effe1b4d3737fdaca5a1cd893f19b8b58946f544d713f6",
+          "pages": 20,
+          "language": "english"
+        },
+        {
+          "archive": "exampapers",
+          "year": 2017,
+          "fileid": "LC099GLP000IV.pdf",
+          "sha256": "2b705ed6fdff983ac7effe1b4d3737fdaca5a1cd893f19b8b58946f544d713f6",
+          "pages": 20,
+          "language": "irish"
+        }
+      ]
+    }
+  ]
+}

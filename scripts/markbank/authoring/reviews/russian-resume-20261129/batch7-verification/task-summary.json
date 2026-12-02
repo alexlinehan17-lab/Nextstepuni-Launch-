@@ -1,0 +1,14 @@
+{
+  "head": "2e4b888a23566a3b93b5edb7d6370316ecf2450c",
+  "actualRuntimeCards": 1485,
+  "batchSourceAsks": 164,
+  "batchCoveredAsks": 164,
+  "batchOpenAsks": 0,
+  "thirteenSittingCoveredAsks": 547,
+  "thirteenSittingCountedAsks": 560,
+  "thirteenSittingOpenAsks": 13,
+  "bindingsSha256": "8b32b16f5085e9f18d4e3fe1f4e4e2965a923271e7b8427c1163b1323a25e71d",
+  "runtimeSnapshotSha256": "439080d7dbd2d1b1a26588833dc7c0f177d6cb4c55b1b90dd9e87112eb26a4b2",
+  "wholeSubjectCompletion": false,
+  "sourceCheckEvidenceCommit": "61f7731dac56d1b8230c668e15ef7f043835c349"
+}

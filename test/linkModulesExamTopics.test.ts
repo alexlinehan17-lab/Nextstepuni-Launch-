@@ -116,7 +116,7 @@ describe('LCVP Link Modules exam-topic registry', () => {
 
   it('adds the anchored 2026 paper and keeps printed-question counts distinct', () => {
     expect(subjectAtlasStats('link-modules')).toMatchObject({
-      questions: 295,
+      questions: 331,
       topics: 10,
       yearMin: 2010,
       yearMax: 2026,

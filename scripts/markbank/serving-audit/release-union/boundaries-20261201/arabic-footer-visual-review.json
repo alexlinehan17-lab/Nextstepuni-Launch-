@@ -1,0 +1,45 @@
+{
+  "source": "examiner-reports/arabic/papers/2024-hl-paper.pdf",
+  "pdfSha256": "8262afed0dd893791c9f1b6ae368c01a23e4fb869cd0bef95c2875ca734eb991",
+  "finding": "Exact printed footer Leaving Certificat Examination 2024 entered six typed questions. Removed only that footer and page number; every original task/options/marks retained.",
+  "pages": [
+    {
+      "page": 4,
+      "capture": "original-captures/2024-hl-footer-paper-4.png",
+      "sha256": "adab508c4e2bc7d715fc831806e0ac10d1007e5a4d1bc8542804dadab494cabf",
+      "visuallyReviewed": true
+    },
+    {
+      "page": 5,
+      "capture": "original-captures/2024-hl-footer-paper-5.png",
+      "sha256": "6066f1333cc1cb68d36f5b197df453096d41a531953202e4ebfb1b961a74599a",
+      "visuallyReviewed": true
+    },
+    {
+      "page": 7,
+      "capture": "original-captures/2024-hl-footer-paper-7.png",
+      "sha256": "64296f3e061cddb405fea45e8e94851704fbc0616e036660cb14dc59a2e67ca9",
+      "visuallyReviewed": true
+    },
+    {
+      "page": 8,
+      "capture": "original-captures/2024-hl-footer-paper-8.png",
+      "sha256": "5cf477aaf7f1f077565cadbe4e918e3d1600a7ab4bacc9cf2dca9ba1e7fc4c7f",
+      "visuallyReviewed": true
+    },
+    {
+      "page": 10,
+      "capture": "original-captures/2024-hl-footer-paper-10.png",
+      "sha256": "24b19d13298d793f58a35a7ce4696c206ec91e7a694d5f9c48b70879e6668f1c",
+      "visuallyReviewed": true
+    },
+    {
+      "page": 11,
+      "capture": "original-captures/2024-hl-footer-paper-11.png",
+      "sha256": "33483e08a01171d909c723e84aa2e73d199ccd1d816111a4b27218125995d342",
+      "visuallyReviewed": true
+    }
+  ],
+  "q11eFigure": "Existing ara-2024-hl-q11-e-line.png visually checked: complete own sentence and printed underline; retained unchanged.",
+  "q2Source": "Three final regions visually inspected: complete passage on pages3–4, shared MCQ instruction and all four own options/5marks; no Q1 or Q3–6, footer or clipped glyphs."
+}

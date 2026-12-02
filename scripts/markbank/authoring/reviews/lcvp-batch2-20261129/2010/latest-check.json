@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30T00:05:52.733274+00:00",
+  "base": "08ebc24130e4022c966279c7fcb692a802ec4e1a",
+  "year": 2010,
+  "sourceAsks": 48,
+  "coveredAsks": 48,
+  "newCards": 48,
+  "existingRuntimeCardsByteIdentical": 563,
+  "allExistingIdsConceptsMarksPreserved": true,
+  "exactReviewedQuestionAnswerAndMarkFieldsPreserved": true,
+  "newFilings": 48,
+  "sourceAskOpen": 0,
+  "allNewCardsReachSameHeadingAtlasQuestion": true,
+  "otherSubjectFilesByteIdentical": true,
+  "sourceAskAudit": 553,
+  "sourceAskTotal": 905,
+  "remainingWholeSubjectSourceAsks": 352,
+  "initialRequiredRun": "Six files passed; three preservation-count failures retained.",
+  "followup": "All 138 checks passed in preservation, older-source asks and LCVP identity; lint passed.",
+  "printedPartMeasure": "2010 41/41, zero open/excluded/orphans; known C6(d) shared reader overcount remains explicitly recorded.",
+  "wholeSubjectComplete": false
+}

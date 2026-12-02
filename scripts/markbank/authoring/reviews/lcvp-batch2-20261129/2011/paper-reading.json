@@ -1,0 +1,831 @@
+{
+  "reviewedAt": "2026-11-29T15:35:57.851070+00:00",
+  "subject": "lcvp",
+  "year": 2011,
+  "level": "common",
+  "sitting": "main",
+  "status": "Original sources recounted and selected layouts visually confirmed; saved draft needs two over-splits recombined before authoring",
+  "sources": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2011/LC462CLP000EV.pdf",
+      "sha256": "29ae5c3837408a0de0881d46a6871d1e0f1dae7c4915049becba3a43537570e4",
+      "pages": 32,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "role": "case",
+      "path": "paper-trail-corpus/exampapers/2011/LC462CLP016EV.pdf",
+      "sha256": "87b9b66203f2fdfcb7ce97b274f2ffd0f264a3b6fe57b6447a9afcb19a5f0f51",
+      "pages": 4,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2011/LC462CLP000EV.pdf",
+      "sha256": "8eca146e38fa8bb2a92f49e324cd28f827f346fda7b7b384290c42e3c6e7692f",
+      "pages": 28,
+      "pagesRead": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "printedLeafLabels": 39,
+  "asksCountedFromPapers": 45,
+  "candidateCards": 47,
+  "sections": [
+    {
+      "section": "A",
+      "asks": 9,
+      "marksOffered": 30
+    },
+    {
+      "section": "B",
+      "asks": 6,
+      "marksOffered": 30
+    },
+    {
+      "section": "C",
+      "asks": 30,
+      "marksOffered": 150
+    }
+  ],
+  "examMarksRequired": 160,
+  "allOptionsMarksOffered": 210,
+  "separateMarkedAsks": [
+    {
+      "reference": "A7",
+      "paperPages": [
+        6
+      ],
+      "schemePages": [
+        6
+      ],
+      "asks": 2,
+      "marks": [
+        1,
+        5
+      ],
+      "reason": "Separate questions about omitting the interview and what Orla learned."
+    },
+    {
+      "reference": "C2(d)(ii)",
+      "paperPages": [
+        19
+      ],
+      "schemePages": [
+        14
+      ],
+      "asks": 2,
+      "marks": [
+        3,
+        3
+      ],
+      "reason": "Separate method and reason instructions, with a reason printed beside each method; the third reader explicitly settled both cards."
+    },
+    {
+      "reference": "C3(b)",
+      "paperPages": [
+        20
+      ],
+      "schemePages": [
+        15
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        4
+      ],
+      "reason": "Naming types and explaining advantages have separate 2 @ 1m and 2 @ 2m awards."
+    },
+    {
+      "reference": "C3(c)",
+      "paperPages": [
+        21
+      ],
+      "schemePages": [
+        16
+      ],
+      "asks": 2,
+      "marks": [
+        4,
+        4
+      ],
+      "reason": "Scheme explicitly separates challenges and ways to overcome them."
+    },
+    {
+      "reference": "C4(c)",
+      "paperPages": [
+        24
+      ],
+      "schemePages": [
+        18
+      ],
+      "asks": 2,
+      "marks": [
+        2,
+        6
+      ],
+      "reason": "Definition of a trade union and reasons to join have separate awards."
+    },
+    {
+      "reference": "C6(d)",
+      "paperPages": [
+        31
+      ],
+      "schemePages": [
+        24
+      ],
+      "asks": 2,
+      "marks": [
+        3,
+        6
+      ],
+      "reason": "The paper prints separate naming and explanation instructions; the scheme labels the one- and two-mark components."
+    }
+  ],
+  "readingNotes": [
+    "Paper page 13 repeats the Section C index; page 32 is examiner administration. Neither adds asks.",
+    "All six optional Section C questions are included; the case supplement adds no asks.",
+    "Paper page 8 and case page 2 contain the domestic-holidaymaker table; preserve original values and columns.",
+    "C5(c) scheme page 21 contains a sample questionnaire with a compulsory payment question. Its checkbox glyphs need original-render verification; it is printed answer content.",
+    "C5(d) remains one seven-mark marketing-plan task with a research mark and the printed 2 @ 2m plus 2 @ 1m allocation.",
+    "C6(a) is an any-four email checklist; no full sample email is supplied in this scheme.",
+    "No live SEC request or recording download was made.",
+    "B1 on paper page 9 and C1(b) on paper page 14 each print a single state-and-explain instruction. Scheme pages 7 and 11 name the internal one-plus-one components. Under the final coordinator ruling these are components of one response, not separate cards; the saved 47-card draft therefore overcounts by two.",
+    "The 19 November third-reader packet for 2011 settled ten filing differences, not these two split decisions. Its general splitting rule applies.",
+    "Visual check confirms the questionnaire contains empty square boxes and a compulsory question asking the amount the student would pay for one bracelet; all sample wording remains printed answer content."
+  ],
+  "candidateReference": {
+    "gitRef": "8166f87df23e23d7f6f363ee910d4ec3cb32a77b",
+    "path": "docs/markbank/review/lcvp/2026-11-19/2011/candidate.json",
+    "sha256": "fa712f9f9970c683acaced3e58be644b26e497ef35ce5bd3130fdecd7e1eb085",
+    "countMatchesRecount": false,
+    "marksMatch": true,
+    "difference": 2,
+    "correction": "B1 and C1(b) each stay one six-mark card under the final 19 November single state-and-explain instruction rule."
+  },
+  "asks": [
+    {
+      "id": "lcvp-2011-cl-a1",
+      "questionRef": "2011 CL Section A Q1",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-a2",
+      "questionRef": "2011 CL Section A Q2",
+      "section": "A",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-a3",
+      "questionRef": "2011 CL Section A Q3",
+      "section": "A",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-a4",
+      "questionRef": "2011 CL Section A Q4",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a5",
+      "questionRef": "2011 CL Section A Q5",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a6",
+      "questionRef": "2011 CL Section A Q6",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a7",
+      "questionRef": "2011 CL Section A Q7 \u2014 decision",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-a7-2",
+      "questionRef": "2011 CL Section A Q7 \u2014 learning",
+      "section": "A",
+      "marks": 5
+    },
+    {
+      "id": "lcvp-2011-cl-a8",
+      "questionRef": "2011 CL Section A Q8",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-b1",
+      "questionRef": "2011 CL Section B Q1 \u2014 characteristics",
+      "section": "B",
+      "marks": 6,
+      "sourceRecountNote": "One state-and-explain instruction; saved draft splits it into two three-mark cards. Combine before authoring; no live card affected."
+    },
+    {
+      "id": "lcvp-2011-cl-b2i",
+      "questionRef": "2011 CL Section B Q2(i)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-b2ii",
+      "questionRef": "2011 CL Section B Q2(ii)",
+      "section": "B",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2011-cl-b3i",
+      "questionRef": "2011 CL Section B Q3(i)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-b3ii",
+      "questionRef": "2011 CL Section B Q3(ii)",
+      "section": "B",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-b3iii",
+      "questionRef": "2011 CL Section B Q3(iii)",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c1a",
+      "questionRef": "2011 CL Section C Q1(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-c1b",
+      "questionRef": "2011 CL Section C Q1(b) \u2014 characteristics",
+      "section": "C",
+      "marks": 6,
+      "sourceRecountNote": "One state-and-explain instruction; saved draft splits it into two three-mark cards. Combine before authoring; no live card affected."
+    },
+    {
+      "id": "lcvp-2011-cl-c1c",
+      "questionRef": "2011 CL Section C Q1(c)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c1d",
+      "questionRef": "2011 CL Section C Q1(d)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c2a",
+      "questionRef": "2011 CL Section C Q2(a)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c2b",
+      "questionRef": "2011 CL Section C Q2(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c2c",
+      "questionRef": "2011 CL Section C Q2(c)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c2di",
+      "questionRef": "2011 CL Section C Q2(d)(i)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c2dii",
+      "questionRef": "2011 CL Section C Q2(d)(ii) \u2014 methods",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c2dii-2",
+      "questionRef": "2011 CL Section C Q2(d)(ii) \u2014 reasons",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c3a",
+      "questionRef": "2011 CL Section C Q3(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-c3b",
+      "questionRef": "2011 CL Section C Q3(b) \u2014 types",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c3b-2",
+      "questionRef": "2011 CL Section C Q3(b) \u2014 advantages",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3c",
+      "questionRef": "2011 CL Section C Q3(c) \u2014 challenges",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3c-2",
+      "questionRef": "2011 CL Section C Q3(c) \u2014 ways to overcome",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3d",
+      "questionRef": "2011 CL Section C Q3(d)",
+      "section": "C",
+      "marks": 10
+    },
+    {
+      "id": "lcvp-2011-cl-c4a",
+      "questionRef": "2011 CL Section C Q4(a)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c4b",
+      "questionRef": "2011 CL Section C Q4(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c4c",
+      "questionRef": "2011 CL Section C Q4(c) \u2014 definition",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c4c-2",
+      "questionRef": "2011 CL Section C Q4(c) \u2014 reasons",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c4d",
+      "questionRef": "2011 CL Section C Q4(d)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c5a",
+      "questionRef": "2011 CL Section C Q5(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c5b",
+      "questionRef": "2011 CL Section C Q5(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c5c",
+      "questionRef": "2011 CL Section C Q5(c)",
+      "section": "C",
+      "marks": 10
+    },
+    {
+      "id": "lcvp-2011-cl-c5d",
+      "questionRef": "2011 CL Section C Q5(d)",
+      "section": "C",
+      "marks": 7
+    },
+    {
+      "id": "lcvp-2011-cl-c6a",
+      "questionRef": "2011 CL Section C Q6(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c6b",
+      "questionRef": "2011 CL Section C Q6(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c6c",
+      "questionRef": "2011 CL Section C Q6(c)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c6d",
+      "questionRef": "2011 CL Section C Q6(d) \u2014 characteristics",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c6d-2",
+      "questionRef": "2011 CL Section C Q6(d) \u2014 explanations",
+      "section": "C",
+      "marks": 6
+    }
+  ],
+  "filingPreparation": {
+    "prepared": 47,
+    "needsMethodEvidence": [],
+    "note": "All 47 draft filings have recorded methods. Two draft pairs need combining with their complete evidence when the corrected 45-card candidate is authored."
+  },
+  "mediaRequired": {
+    "fileid": "LC462CLP031EV.mp4",
+    "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+    "localEvidence": "scripts/markbank/authoring/lcvp/media-inventory-20261110.json",
+    "downloadedNow": false,
+    "playbackVerifiedNow": false
+  },
+  "visualReview": {
+    "status": "complete",
+    "allSheetsInspected": true,
+    "paperPages": [
+      6,
+      8,
+      9,
+      14,
+      19,
+      20,
+      21,
+      24,
+      31
+    ],
+    "schemePages": [
+      6,
+      7,
+      11,
+      14,
+      15,
+      16,
+      18,
+      21,
+      24
+    ],
+    "folder": "2011-main-contacts",
+    "contactSheets": 10
+  },
+  "draftAsks": [
+    {
+      "id": "lcvp-2011-cl-a1",
+      "questionRef": "2011 CL Section A Q1",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-a2",
+      "questionRef": "2011 CL Section A Q2",
+      "section": "A",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-a3",
+      "questionRef": "2011 CL Section A Q3",
+      "section": "A",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-a4",
+      "questionRef": "2011 CL Section A Q4",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a5",
+      "questionRef": "2011 CL Section A Q5",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a6",
+      "questionRef": "2011 CL Section A Q6",
+      "section": "A",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-a7",
+      "questionRef": "2011 CL Section A Q7 \u2014 decision",
+      "section": "A",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-a7-2",
+      "questionRef": "2011 CL Section A Q7 \u2014 learning",
+      "section": "A",
+      "marks": 5
+    },
+    {
+      "id": "lcvp-2011-cl-a8",
+      "questionRef": "2011 CL Section A Q8",
+      "section": "A",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-b1",
+      "questionRef": "2011 CL Section B Q1 \u2014 characteristics",
+      "section": "B",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-b1-2",
+      "questionRef": "2011 CL Section B Q1 \u2014 explanations",
+      "section": "B",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-b2i",
+      "questionRef": "2011 CL Section B Q2(i)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-b2ii",
+      "questionRef": "2011 CL Section B Q2(ii)",
+      "section": "B",
+      "marks": 8
+    },
+    {
+      "id": "lcvp-2011-cl-b3i",
+      "questionRef": "2011 CL Section B Q3(i)",
+      "section": "B",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-b3ii",
+      "questionRef": "2011 CL Section B Q3(ii)",
+      "section": "B",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-b3iii",
+      "questionRef": "2011 CL Section B Q3(iii)",
+      "section": "B",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c1a",
+      "questionRef": "2011 CL Section C Q1(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-c1b",
+      "questionRef": "2011 CL Section C Q1(b) \u2014 characteristics",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c1b-2",
+      "questionRef": "2011 CL Section C Q1(b) \u2014 explanations",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c1c",
+      "questionRef": "2011 CL Section C Q1(c)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c1d",
+      "questionRef": "2011 CL Section C Q1(d)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c2a",
+      "questionRef": "2011 CL Section C Q2(a)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c2b",
+      "questionRef": "2011 CL Section C Q2(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c2c",
+      "questionRef": "2011 CL Section C Q2(c)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c2di",
+      "questionRef": "2011 CL Section C Q2(d)(i)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c2dii",
+      "questionRef": "2011 CL Section C Q2(d)(ii) \u2014 methods",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c2dii-2",
+      "questionRef": "2011 CL Section C Q2(d)(ii) \u2014 reasons",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c3a",
+      "questionRef": "2011 CL Section C Q3(a)",
+      "section": "C",
+      "marks": 1
+    },
+    {
+      "id": "lcvp-2011-cl-c3b",
+      "questionRef": "2011 CL Section C Q3(b) \u2014 types",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c3b-2",
+      "questionRef": "2011 CL Section C Q3(b) \u2014 advantages",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3c",
+      "questionRef": "2011 CL Section C Q3(c) \u2014 challenges",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3c-2",
+      "questionRef": "2011 CL Section C Q3(c) \u2014 ways to overcome",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c3d",
+      "questionRef": "2011 CL Section C Q3(d)",
+      "section": "C",
+      "marks": 10
+    },
+    {
+      "id": "lcvp-2011-cl-c4a",
+      "questionRef": "2011 CL Section C Q4(a)",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c4b",
+      "questionRef": "2011 CL Section C Q4(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c4c",
+      "questionRef": "2011 CL Section C Q4(c) \u2014 definition",
+      "section": "C",
+      "marks": 2
+    },
+    {
+      "id": "lcvp-2011-cl-c4c-2",
+      "questionRef": "2011 CL Section C Q4(c) \u2014 reasons",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c4d",
+      "questionRef": "2011 CL Section C Q4(d)",
+      "section": "C",
+      "marks": 9
+    },
+    {
+      "id": "lcvp-2011-cl-c5a",
+      "questionRef": "2011 CL Section C Q5(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c5b",
+      "questionRef": "2011 CL Section C Q5(b)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c5c",
+      "questionRef": "2011 CL Section C Q5(c)",
+      "section": "C",
+      "marks": 10
+    },
+    {
+      "id": "lcvp-2011-cl-c5d",
+      "questionRef": "2011 CL Section C Q5(d)",
+      "section": "C",
+      "marks": 7
+    },
+    {
+      "id": "lcvp-2011-cl-c6a",
+      "questionRef": "2011 CL Section C Q6(a)",
+      "section": "C",
+      "marks": 4
+    },
+    {
+      "id": "lcvp-2011-cl-c6b",
+      "questionRef": "2011 CL Section C Q6(b)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c6c",
+      "questionRef": "2011 CL Section C Q6(c)",
+      "section": "C",
+      "marks": 6
+    },
+    {
+      "id": "lcvp-2011-cl-c6d",
+      "questionRef": "2011 CL Section C Q6(d) \u2014 characteristics",
+      "section": "C",
+      "marks": 3
+    },
+    {
+      "id": "lcvp-2011-cl-c6d-2",
+      "questionRef": "2011 CL Section C Q6(d) \u2014 explanations",
+      "section": "C",
+      "marks": 6
+    }
+  ]
+}

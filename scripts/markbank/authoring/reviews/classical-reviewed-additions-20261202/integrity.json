@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T05:22:36.177Z",
+  "checkedAt": "2026-12-02T05:24:52.073Z",
   "inputs": {
     "higherHead": "04ea8db26ae04ba5445d38ec8f3ffe5674519fef",
     "ordinaryHead": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
@@ -10,7 +10,7 @@
     "ordinaryAdditions": 51,
     "notes": "Only matching full source objects/joins are unified. Generated outputs are rebuilt. No QA or design branch is included."
   },
-  "baselineRef": "525fc3cae75b93449df32ae7b3ed0c616413ab0d",
+  "baselineRef": "0e4728d5a46533155e6d057afbcad2a8424d901e",
   "authored": 599,
   "unchangedOriginalFullObjects": 516,
   "reviewedAdditions": 83,

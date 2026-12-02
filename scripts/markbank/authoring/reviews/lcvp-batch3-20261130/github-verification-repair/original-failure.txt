@@ -1,0 +1,48 @@
+PR #456 at a71370aa601ccd21da7f7f919db1ae2dad20753c
+Run 46404567406 / job 141799421007
+https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/46404567406
+
+2944700Z ⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+2026-11-30T11:26:14.2945532Z 
+2026-11-30T11:26:14.2947609Z  FAIL  test/paperTrailSyllabus.test.ts > Topic Atlas stays on the reviewed June papers > never surfaces a pre-2010 or sample paper, or a deferred paper not yet carded, as a topic question
+2026-11-30T11:26:14.2950423Z AssertionError: link-modules 2023 LC462CLP000EV-deferred.pdf: expected true to be false // Object.is equality
+2026-11-30T11:26:14.2951469Z 
+2026-11-30T11:26:14.2952057Z - Expected
+2026-11-30T11:26:14.2953044Z + Received
+2026-11-30T11:26:14.2953656Z 
+2026-11-30T11:26:14.2954058Z - false
+2026-11-30T11:26:14.2954619Z + true
+2026-11-30T11:26:14.2954998Z 
+2026-11-30T11:26:14.2955758Z  ❯ test/paperTrailSyllabus.test.ts:180:109
+2026-11-30T11:26:14.3001376Z     178|         checked++;
+2026-11-30T11:26:14.3002849Z     179|         expect(q.year, `${subjectId} ${q.fileid}`).toBeGreaterThanOrEq…
+2026-11-30T11:26:14.3004980Z     180|         expect(archiveOnly.has(`${subjectId}|${q.year}|${q.fileid}`), …
+2026-11-30T11:26:14.3006682Z        |                                                                                                             ^
+2026-11-30T11:26:14.3010023Z     181|       }
+2026-11-30T11:26:14.3010740Z     182|     }
+2026-11-30T11:26:14.3011029Z 
+2026-11-30T11:26:14.3011262Z 
+2026-11-30T11:26:14.3011828Z ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+2026-11-30T11:26:14.3012359Z 
+2026-11-30T11:26:14.3051506Z  Test Files  1 failed | 667 passed | 1 skipped (669)
+2026-11-30T11:26:14.3164215Z       Tests  1 failed | 12350 passed | 138 skipped (12489)
+2026-11-30T11:26:14.3173053Z    Start at  11:05:51
+2026-11-30T11:26:14.3178093Z    Duration  1223.26s (transform 132.05s, setup 68.05s, import 1373.74s, tests 1365.05s, environment 696.57s)
+2026-11-30T11:26:14.3179601Z 
+2026-11-30T11:26:14.3324518Z 
+2026-11-30T11:26:14.3369184Z ##[error]AssertionError: link-modules 2023 LC462CLP000EV-deferred.pdf: expected true to be false // Object.is equality
+
+- Expected
++ Received
+
+- false
++ true
+
+ ❯ test/paperTrailSyllabus.test.ts:180:109
+
+
+2026-11-30T11:26:14.7435305Z ##[error]Process completed with exit code 1.
+2026-11-30T11:26:15.0397188Z Temporarily overriding HOME='/home/runner/work/_temp/444ccb6f-fee6-448e-aa8f-fe64bb7ae1de' before making global git config changes
+2026-11-30T11:26:15.0398837Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T11:26:15.0484218Z Removing SSH command configuration
+2026-11-30T11:26:15.1003789Z Removing HTTP extra header

@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-30T00:17:21.616078+00:00",
+  "recordings": [
+    {
+      "year": 2010,
+      "path": "video/2010/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2010/LC462CLP031EV.mov",
+      "sourceReadingSha256": "5f983209d731fb58a5d8f47b29d8b7920bb8982b6f1ae09bae46477426713a4d",
+      "downloaded": false,
+      "hosted": false,
+      "playbackVerified": false,
+      "owner": "audio-hosting lane",
+      "ruling": "CARD-STANDARD section 10g, coordinator 19 November 2026; Alex 29 November: do not download recordings, list requirements in STATUS."
+    },
+    {
+      "year": 2011,
+      "path": "video/2011/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2011/LC462CLP031EV.mp4",
+      "sourceReadingSha256": "2b7c733a2564c8198a42e58d721ab7b3084d50d28f5d1161000f257a35fb0f41",
+      "downloaded": false,
+      "hosted": false,
+      "playbackVerified": false,
+      "owner": "audio-hosting lane",
+      "ruling": "CARD-STANDARD section 10g, coordinator 19 November 2026; Alex 29 November: do not download recordings, list requirements in STATUS."
+    },
+    {
+      "year": 2012,
+      "path": "video/2012/LC462CLP031EV.mov",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2012/LC462CLP031EV.mov",
+      "sourceReadingSha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+      "downloaded": false,
+      "hosted": false,
+      "playbackVerified": false,
+      "owner": "audio-hosting lane",
+      "ruling": "CARD-STANDARD section 10g, coordinator 19 November 2026; Alex 29 November: do not download recordings, list requirements in STATUS."
+    },
+    {
+      "year": 2013,
+      "path": "video/2013/LC462CLP031EV.mp4",
+      "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2013/LC462CLP031EV.mp4",
+      "sourceReadingSha256": "80ecb3b60830b645ade932eb1cb502339bc025618dcbd2bdbdfa1fb1f28299cb",
+      "downloaded": false,
+      "hosted": false,
+      "playbackVerified": false,
+      "owner": "audio-hosting lane",
+      "ruling": "CARD-STANDARD section 10g, coordinator 19 November 2026; Alex 29 November: do not download recordings, list requirements in STATUS."
+    }
+  ]
+}

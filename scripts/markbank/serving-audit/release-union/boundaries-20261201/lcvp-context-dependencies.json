@@ -1,0 +1,812 @@
+{
+  "lcvp-2010-cl-b1ii": [
+    {
+      "key": [
+        "B",
+        1,
+        null,
+        "i"
+      ],
+      "question": "List three stakeholders other than the County Enterprise Board and the County Council.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c1b": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "State the product/service provided by this business/enterprise.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c1c": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "State the product/service provided by this business/enterprise.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c1d": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "State the product/service provided by this business/enterprise.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c2b": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Identify one teamwork activity in which you have been involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c2c": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Identify one teamwork activity in which you have been involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c2d": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Identify one teamwork activity in which you have been involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c4b": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Was the activity successful? Explain.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c4c": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Was the activity successful? Explain.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c4di": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Was the activity successful? Explain.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2010-cl-c4dii": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Was the activity successful? Explain.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c1b": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name the career you investigated as part of your LCVP Link Modules.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c1c": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name the career you investigated as part of your LCVP Link Modules.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c1d": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name the career you investigated as part of your LCVP Link Modules.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c2b": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name the business enterprise your class visited.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c2c": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name the business enterprise your class visited.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c2di": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name the business enterprise your class visited.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c2dii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name the business enterprise your class visited.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2011-cl-c2dii-2": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name the business enterprise your class visited.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2012-cl-c3b": [
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "question": "Name one LCVP team activity in which you were involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2012-cl-c3c": [
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "question": "Name one LCVP team activity in which you were involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2012-cl-c3di": [
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "question": "Name one LCVP team activity in which you were involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2012-cl-c3dii": [
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "question": "Name one LCVP team activity in which you were involved.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    },
+    {
+      "key": [
+        "C",
+        3,
+        "d",
+        "i"
+      ],
+      "question": "State and explain the difficulties/challenges associated with teamwork.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2012-cl-c4dii": [
+    {
+      "key": [
+        "C",
+        4,
+        "d",
+        "i"
+      ],
+      "question": "Describe the different areas of the enterprise activity that need to be evaluated.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2013-cl-b2ii": [
+    {
+      "key": [
+        "B",
+        2,
+        null,
+        "i"
+      ],
+      "question": "Name two relevant government agencies the Town Council and Local Chamber of Commerce should consult for support in dealing with the closure of Axel Computers.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2013-cl-c4b": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Name a business you have visited as part of your Leaving Certificate Vocational Programme.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2013-cl-c4c": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Name a business you have visited as part of your Leaving Certificate Vocational Programme.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2013-cl-c4d": [
+    {
+      "key": [
+        "C",
+        4,
+        "a",
+        null
+      ],
+      "question": "Name a business you have visited as part of your Leaving Certificate Vocational Programme.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2015-cl-c5c": [
+    {
+      "key": [
+        "C",
+        5,
+        "b",
+        "i"
+      ],
+      "question": "Name a career you investigated.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2015-cl-c5d": [
+    {
+      "key": [
+        "C",
+        5,
+        "b",
+        "i"
+      ],
+      "question": "Name a career you investigated.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2015-cl-c5c-2": [
+    {
+      "key": [
+        "C",
+        5,
+        "b",
+        "i"
+      ],
+      "question": "Name a career you investigated.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2016-cl-b2a": [
+    {
+      "key": [
+        "B",
+        1,
+        null,
+        null
+      ],
+      "question": "List three stakeholders that could be involved in Glenor’s Development Committee.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2016-cl-b2aii": [
+    {
+      "key": [
+        "B",
+        1,
+        null,
+        null
+      ],
+      "question": "List three stakeholders that could be involved in Glenor’s Development Committee.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2017-cl-c1b": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2017-cl-c1d": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2017-cl-c1b-2": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated and outline one reason why you chose to investigate this career.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2019-cl-b3ii": [
+    {
+      "key": [
+        "B",
+        3,
+        null,
+        "i"
+      ],
+      "question": "Name a suitable enterprise for the site.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2021-cl-a6ii": [
+    {
+      "key": [
+        "A",
+        6,
+        null,
+        "i"
+      ],
+      "question": "Name and explain one skill and one quality that Mark shows in his interview.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2021-cl-c2aii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        "i"
+      ],
+      "question": "(i) Identify an employer/placement where you would like to do work experience.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-c2aii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        "i"
+      ],
+      "question": "(i) Name the career you would like to investigate.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c2b": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name one community association in your area.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c2ci": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name one community association in your area.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c2cii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name one community association in your area.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c2d": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name one community association in your area.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c6aii": [
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        "i"
+      ],
+      "question": "What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c6b": [
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        "i"
+      ],
+      "question": "What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c6c": [
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        "i"
+      ],
+      "question": "What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c6c-2": [
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        "i"
+      ],
+      "question": "What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2022-cl-deferred-c6d": [
+    {
+      "key": [
+        "C",
+        6,
+        "a",
+        "i"
+      ],
+      "question": "What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c1b": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name an enterprise you planned to visit",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c1c": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name an enterprise you planned to visit",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c1di": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name an enterprise you planned to visit",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c1dii": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name an enterprise you planned to visit",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c1dii-2": [
+    {
+      "key": [
+        "C",
+        1,
+        "a",
+        null
+      ],
+      "question": "Name an enterprise you planned to visit",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c2b": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c2b-2": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c2c": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2023-cl-deferred-c2d": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        null
+      ],
+      "question": "Name a career you have investigated",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2024-cl-c3b": [
+    {
+      "key": [
+        "C",
+        3,
+        "a",
+        null
+      ],
+      "question": "List four key aspects of your local area.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2024-cl-c7aii": [
+    {
+      "key": [
+        "C",
+        7,
+        "a",
+        "i"
+      ],
+      "question": "(i) Name one LCVP team activity in which you participated.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2024-cl-c2aii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        "i"
+      ],
+      "question": "(i) Name the business enterprise you invited to your school.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2025-cl-c2aii": [
+    {
+      "key": [
+        "C",
+        2,
+        "a",
+        "i"
+      ],
+      "question": "(i) Name two Leaving Certificate subjects you are studying.",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2026-cl-c5c": [
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        "i"
+      ],
+      "question": "(i) What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        "ii"
+      ],
+      "question": "(ii) What qualification would help you to achieve this career?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2026-cl-c5aii": [
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        "i"
+      ],
+      "question": "(i) What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ],
+  "lcvp-2026-cl-c5c-2": [
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        "i"
+      ],
+      "question": "(i) What job would you like to do when you leave school?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    },
+    {
+      "key": [
+        "C",
+        5,
+        "a",
+        "ii"
+      ],
+      "question": "(ii) What qualification would help you to achieve this career?",
+      "basis": "Already-reviewed necessary stem contains this preceding task."
+    }
+  ]
+}

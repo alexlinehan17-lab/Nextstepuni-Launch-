@@ -1,0 +1,16 @@
+test_all_39_original_asks_have_39_real_cards (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_approved_practice_maxima_preserve_the_printed_45_and_paper_40_conflict (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_coverage_checks_independent_census_and_does_not_inflate_cards (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_first_identity_binding_and_all_four_prompts_match_originals (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_full_matching_partials_and_grammar_variants_are_original (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_joint_identity_rejects_missing_duplicate_unknown_or_mismatched_evidence (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_manual_language_retains_general_rule_and_specific_discretion_exception (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_non_russian_reconciliation_does_not_use_joint_metadata (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_page_boundary_slices_recombine_without_changing_printed_headings (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+test_published_records_equal_original_derivation (test_ru_2011_hl_sources.Original2011HigherSources) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.237s
+
+OK
+39 Russian cards: 350 answer/guidance slices verified against their original scheme pages and explicitly accepted paper bindings.

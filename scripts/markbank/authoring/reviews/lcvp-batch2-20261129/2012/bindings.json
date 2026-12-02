@@ -1,0 +1,2147 @@
+[
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A1",
+    "cardId": "lcvp-2012-cl-a1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a1-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2012 CL Section A Q1",
+    "questionText": "What is the name of the company where Dermot works?",
+    "questionTextSha256": "7a4664689337b15b39b0c3a0dd06d8186e3c3a9959411226002cb799fbc8bc46",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/0"
+      }
+    ],
+    "originalReadingNote": "Company name; one printed answer."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A2",
+    "cardId": "lcvp-2012-cl-a2",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a2-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section A Q2",
+    "questionText": "State Dermot’s qualifications.",
+    "questionTextSha256": "1a1c67d0afe1f92dc5a3854ac2cdcf47541fd71b3abcee01def06ab959acb674",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/1"
+      }
+    ],
+    "originalReadingNote": "Retain the full two printed qualification sentences with2 @1m. Do not turn studied engineering into an invented third separately marked qualification."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A3",
+    "cardId": "lcvp-2012-cl-a3",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a3-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2012 CL Section A Q3",
+    "questionText": "Describe Dermot’s role as a ‘Project Manager’.",
+    "questionTextSha256": "aae661d5b37df0def5b0139d07d8ee67e67167845de7669df866a695f27e6f36",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      3
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/2"
+      }
+    ],
+    "originalReadingNote": "3 @ 1m; five project-manager role options."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A4",
+    "cardId": "lcvp-2012-cl-a4",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a4-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section A Q4",
+    "questionText": "Explain why Dermot felt the need to arrange a meeting with Tom.",
+    "questionTextSha256": "5aa0b7a774617428c2661a5d8daadb94683be153e41f6684bc062b80b636f2ec",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/3"
+      }
+    ],
+    "originalReadingNote": "4 @ 1m; six reasons for the meeting."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A5",
+    "cardId": "lcvp-2012-cl-a5",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a5-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section A Q5",
+    "questionText": "Describe how Tom might benefit from his meeting with Dermot.",
+    "questionTextSha256": "bc41ebecd151ab4abb8690078110d0759752dbcf0fb6c8d2e6f94bdf5dd2e91b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      4,
+      5
+    ],
+    "schemePhysicalPages": [
+      5
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/4"
+      }
+    ],
+    "originalReadingNote": "4 @ 1m; five employee-benefit options."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A6",
+    "cardId": "lcvp-2012-cl-a6",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a6-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section A Q6",
+    "questionText": "What could Dermot have done to reduce Tom’s stress levels on this particular project?",
+    "questionTextSha256": "7eed4a73faac48bd555f9df4d6533dc1107373f2c15be1197a93ffcfb5e0b39b",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      5
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/5"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (1 + 1); four management/planning responses."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A7",
+    "cardId": "lcvp-2012-cl-a7",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a7-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section A Q7",
+    "questionText": "Why is it necessary for managers like Dermot to have good communication skills? Explain your answer.",
+    "questionTextSha256": "7fcebec799aa0e0d1ac918648d269a13f175a3a61ef4b8f4c6378282c0f619fa",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      6
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/6"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m (1 + 1); communication rationale."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:A8",
+    "cardId": "lcvp-2012-cl-a8",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "a8-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section A Q8",
+    "questionText": "Dermot has shown a good aptitude/ability for management. Do you agree with this statement? Explain your answer.",
+    "questionTextSha256": "8bffd643c154e33966edb4e99fc24772d5c494a435d3c53b6f8282c36bdae69c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      7
+    ],
+    "schemePhysicalPages": [
+      6
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/7"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m (1 + 1); retain printed acceptance of a No answer."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B1",
+    "cardId": "lcvp-2012-cl-b1",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "b1-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section B Q1",
+    "questionText": "Explain the benefits that the community resource centre will bring to the people of Glencar.",
+    "questionTextSha256": "079d842f6366433e3247f1e57d2e1a87daace1693bbf68ab27be35bf8fb9c945",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      9
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/8"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m, one for stating and one for description; preserve Glencar case."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B2i",
+    "cardId": "lcvp-2012-cl-b2i",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "b2i-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section B Q2(i)",
+    "questionText": "Outline two reasons why the County Council wants people from the local community and business groups to participate in the resource centre committee.",
+    "questionTextSha256": "8408b21cbbfa27aa434e0f8f95ccd5ac038b16db21d8153cbb4a5a2fd74bd04e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      10
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/9"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (1 + 1); local community and business participation in committee."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B2ii",
+    "cardId": "lcvp-2012-cl-b2ii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "b2ii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section B Q2(ii)",
+    "questionText": "Explain why it is important that the committee carried out market research before devising its plan.",
+    "questionTextSha256": "e8f5019e8daae2ff01da0f7f3a391a53a2e46bf95b92d9cbf81ee265b936be0c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      10
+    ],
+    "schemePhysicalPages": [
+      7
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/10"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (1 + 1); market research purpose."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B3i",
+    "cardId": "lcvp-2012-cl-b3i",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "b3i-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2012 CL Section B Q3(i)",
+    "questionText": "What are the benefits for the local community of using the FÁS CES?",
+    "questionTextSha256": "4b9b52306e8b9274b6edbd532d99f46a7315b11705ceb393bbba6e56fe8e94a6",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      11
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/12"
+      }
+    ],
+    "originalReadingNote": "3 @ 1m; benefits of FAS Community Employment Scheme."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B3ii",
+    "cardId": "lcvp-2012-cl-b3ii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "b3ii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2012 CL Section B Q3(ii)",
+    "questionText": "Set out the Finance section of the Development Plan for the Glencar resource centre, covering the initial set up and subsequent running of the centre.",
+    "questionTextSha256": "5b210cce38a8ff3a2f02af206e222e7c703609c87e3019797b27a0a8ac7f38cf",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      11,
+      12
+    ],
+    "schemePhysicalPages": [
+      9
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/13"
+      }
+    ],
+    "originalReadingNote": "One finance-plan output; 3 @ 3m (1 + 1 + 1). Require two set-up points plus one running point OR reverse; no repeated points. Preserve all seven options and this restriction."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C1a",
+    "cardId": "lcvp-2012-cl-c1a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c1a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q1(a)",
+    "questionText": "Name four other ways jobs can be advertised.",
+    "questionTextSha256": "f458c1954bbe664f7bbe00820c435494913d438209e36afa8c599320c3423a8a",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/14"
+      }
+    ],
+    "originalReadingNote": "Any four job-advertising methods at 1m; preserve advertisement and other wording."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C1bi",
+    "cardId": "lcvp-2012-cl-c1bi",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c1bi-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q1(b)(i)",
+    "questionText": "Explain why Newsradio Ltd is seeking an employee with good interpersonal skills.",
+    "questionTextSha256": "643b5c2bfb08d565a3598d9b2e36752a0358e4c6a4dc2487f8b62aee21eee02c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/15"
+      }
+    ],
+    "originalReadingNote": "2 @ 1m; interpersonal/team skills for advertised employee."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C1bii",
+    "cardId": "lcvp-2012-cl-c1bii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c1bii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q1(b)(ii)",
+    "questionText": "Explain why applicants are asked to submit references or name referees on their CV.",
+    "questionTextSha256": "9ba0294ead2b9a3ee4fce47db928b653184d86fa85498dd145f089479b3b1d1c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      14
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/16"
+      }
+    ],
+    "originalReadingNote": "2 @ 1m; references/referees in job selection."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C1c",
+    "cardId": "lcvp-2012-cl-c1c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c1c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2012 CL Section C Q1(c)",
+    "questionText": "Write the letter of application for the position advertised.",
+    "questionTextSha256": "b974a4288a0098212e42fd7c86116c022dca2d0e6291b84a6a49787cb86e67aa",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      15
+    ],
+    "schemePhysicalPages": [
+      10
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/17"
+      }
+    ],
+    "originalReadingNote": "One letter, 9 marks. The image prints one mark beside sender address/addressee grouping and one beside the opening/closing grouping, plus date, reason, statement, enclosed CV, spelling, grammar and layout. No complete letter answer is printed; preserve the criteria and fixed R4 line."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C1d",
+    "cardId": "lcvp-2012-cl-c1d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c1d-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2012 CL Section C Q1(d)",
+    "questionText": "Describe how to leave a lasting impression at an interview in order to improve your chances of success.",
+    "questionTextSha256": "ed15102c53dbbae7298b25b3da7957d8408c9ab526c94287e4fcbddf0acc81fe",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      16
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/18"
+      }
+    ],
+    "originalReadingNote": "4 @ 2m (1 + 1); interview behaviour."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C2a",
+    "cardId": "lcvp-2012-cl-c2a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c2a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q2(a)",
+    "questionText": "Outline the reasons why people volunteer for community/charity organisations.",
+    "questionTextSha256": "c20ff877b5e89b50b39e9562062180636c75cd9cb7880ec89465715791763b3d",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      17
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/19"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (1 + 1); reasons for volunteering."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C2b",
+    "cardId": "lcvp-2012-cl-c2b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c2b-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q2(b)",
+    "questionText": "State and explain the responsibilities a volunteer has towards community/charity organisations.",
+    "questionTextSha256": "df3c0704fbef7a67c21cbec65923b1eaaa67679c8846bd8ba40a327727b4ba8e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      17
+    ],
+    "schemePhysicalPages": [
+      11
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/20"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m (1 + 1); volunteer responsibilities, valid expansion required."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C2c",
+    "cardId": "lcvp-2012-cl-c2c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c2c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q2(c)",
+    "questionText": "Describe the issues a community/charity organisation must consider before recruiting volunteers.",
+    "questionTextSha256": "d855bd00a9a0d3a9495be26824c8dad27a12452f08eb30a719204d33472ea98e",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      18
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/21"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m (1 + 1); organisation preparations for volunteers."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C2d",
+    "cardId": "lcvp-2012-cl-c2d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c2d-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 9,
+    "questionRef": "2012 CL Section C Q2(d)",
+    "questionText": "Describe how a community/charity organisation can evaluate the success of its use of volunteers.",
+    "questionTextSha256": "ceea533cf253190ad8e05863f3145549844041451cf9bec934a1969c3263789c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      19
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/22"
+      }
+    ],
+    "originalReadingNote": "3 @ 3m (1 + 2); evaluating volunteers in community organisation."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C3a",
+    "cardId": "lcvp-2012-cl-c3a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c3a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2012 CL Section C Q3(a)",
+    "questionText": "Name one LCVP team activity in which you were involved.",
+    "questionTextSha256": "3c9b906bad68759fe896ec779f8a9647d929e03d1516f64c1b7e1bc73cf114dc",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/23"
+      }
+    ],
+    "originalReadingNote": "Any relevant activity is the entire criterion; no named answer printed. R4 notice required."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C3b",
+    "cardId": "lcvp-2012-cl-c3b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c3b-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q3(b)",
+    "questionText": "Outline three benefits of teamwork in this LCVP activity.",
+    "questionTextSha256": "caa4c2ab6b0ccb25589409559c85189d3b1beeb8b9d08dd123e98b0e93cb46d3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      20
+    ],
+    "schemePhysicalPages": [
+      12
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/24"
+      }
+    ],
+    "originalReadingNote": "3 @ 2m (1 + 1); teamwork benefits linked to named activity."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C3c",
+    "cardId": "lcvp-2012-cl-c3c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c3c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2012 CL Section C Q3(c)",
+    "questionText": "Describe the characteristics of a successful team.",
+    "questionTextSha256": "009dc7bcbdf29cda513b5ae125a6f9e4330b36cdf672157ff4ef4b78bd344e51",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      21
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/25"
+      }
+    ],
+    "originalReadingNote": "4 @ 2m (0, 2); successful-team characteristics. No one-mark award."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C3di",
+    "cardId": "lcvp-2012-cl-c3di",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c3di-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q3(d)(i)",
+    "questionText": "State and explain the difficulties/challenges associated with teamwork.",
+    "questionTextSha256": "1a41dd8f226144b8352e85f95dbebd37dd0b75598f3050183c86e686cc45da55",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/26"
+      }
+    ],
+    "originalReadingNote": "State and explain 2 @ 3m (2 + 1); retain five paired challenge/response models."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C3dii",
+    "cardId": "lcvp-2012-cl-c3dii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c3dii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q3(d)(ii)",
+    "questionText": "Outline how these difficulties/challenges may be overcome.",
+    "questionTextSha256": "c1d6e13b3727257cb24e337fad01f613de3f702d19516d22b432089c665ce9de",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      22
+    ],
+    "schemePhysicalPages": [
+      13
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/27"
+      }
+    ],
+    "originalReadingNote": "Overcoming 2 @ 2m (0, 2); maintain selected challenge context. No separate cross-part deduction is printed."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4a",
+    "cardId": "lcvp-2012-cl-c4a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c4a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q4(a)",
+    "questionText": "Outline why planning is so important in setting up and running an enterprise activity.",
+    "questionTextSha256": "0f6f79e32913645a773f2d542eed2410e22797c0b9d2a914a2ac0048e18d9ab1",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/28"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (1 + 1); planning an enterprise activity."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4di",
+    "cardId": "lcvp-2012-cl-c4di",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c4di-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2012 CL Section C Q4(d)(i)",
+    "questionText": "Describe the different areas of the enterprise activity that need to be evaluated.",
+    "questionTextSha256": "2e0d44db99a4f874e2e9e9fec231f295787838748fadb31585672ca488ac1ee7",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24,
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/31"
+      }
+    ],
+    "originalReadingNote": "Three separately requested evaluation areas, one mark each, from the printed 3 @ 3m / 1 + 2m award. Keep all six numbered scheme entries."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4dii",
+    "cardId": "lcvp-2012-cl-c4dii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c4dii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q4(d)(ii)",
+    "questionText": "Explain why each of these different areas should be evaluated.",
+    "questionTextSha256": "5a00e9d8a5a6b19768fb2877729d88ca9d1089880ff95633a7308376659e31e4",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24,
+      25
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/32"
+      }
+    ],
+    "originalReadingNote": "The six numbered scheme entries primarily identify evaluation areas. The first explicitly adds This shows that they were realistic. Do not invent why-statements for the other areas. Preserve the full printed material, 3 @ 3m / 1 + 2m / (0, 2), selected-area context, and the fixed no-answer line for the missing explanation content."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5c",
+    "cardId": "lcvp-2012-cl-c5c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c5c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 7,
+    "questionRef": "2012 CL Section C Q5(c)",
+    "questionText": "Your class has decided to invite a business owner to speak to the LCVP class. Draft the agenda for the first meeting to organise the visit-in.",
+    "questionTextSha256": "efc43f70b492eed4518784f2ea04e21aa6a2b850e3fb87fbbed6d8fc03213eba",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      27
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/35"
+      }
+    ],
+    "originalReadingNote": "One agenda output: heading 1, layout 1, five items @1, with Election of committee compulsory. Preserve whole model and compulsory condition."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5di",
+    "cardId": "lcvp-2012-cl-c5di",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c5di-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 5,
+    "questionRef": "2012 CL Section C Q5(d)(i)",
+    "questionText": "What steps should be taken to ensure the success of the visit-in?",
+    "questionTextSha256": "8119cc6fdf7e4fe5ccfb0b28d9e819aea2b05400e7fbb2005cb3d5f86ee257be",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/36"
+      }
+    ],
+    "originalReadingNote": "5 @ 1m; practical arrangements for visit-in."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5dii",
+    "cardId": "lcvp-2012-cl-c5dii",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c5dii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q5(d)(ii)",
+    "questionText": "Outline the most important factors for the successful running of a business.",
+    "questionTextSha256": "97eeeb6327212a4bbb2aa0ce3b5167addfcbf31f214d3c80e84472a8c851d475",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      28
+    ],
+    "schemePhysicalPages": [
+      17
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/37"
+      }
+    ],
+    "originalReadingNote": "2 @ 2m (0, 2); successful-business factors."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C6a",
+    "cardId": "lcvp-2012-cl-c6a",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c6a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 3,
+    "questionRef": "2012 CL Section C Q6(a)",
+    "questionText": "‘Diversity in the workplace is encouraged in the modern working environment.’ Explain what is meant by diversity in the workplace.",
+    "questionTextSha256": "bc47f63231e6b0ae5ba81b9eaa0b6f53b251be8eed01e0b160bf2978ec44bf89",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/38"
+      }
+    ],
+    "originalReadingNote": "One diversity explanation: mix of people 1m plus two examples at1. These are components of one requested explanation, not separate printed asks."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C6b",
+    "cardId": "lcvp-2012-cl-c6b",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c6b-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 6,
+    "questionRef": "2012 CL Section C Q6(b)",
+    "questionText": "Outline the benefits that diversity in the workplace might bring to an organisation.",
+    "questionTextSha256": "9dcf18befa160f4963759a3f3ab8bce02fa253d100302339e9b81b18dfd397b8",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      29
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/39"
+      }
+    ],
+    "originalReadingNote": "2 @ 3m (2 + 1); diversity benefits."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C6c",
+    "cardId": "lcvp-2012-cl-c6c",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c6c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2012 CL Section C Q6(c)",
+    "questionText": "Employers have very clear legal responsibilities in relation to employing young workers (under 18 years of age). Outline four of these responsibilities.",
+    "questionTextSha256": "5aa97e49f1eef7460e3a94584b9289503ab64845d6f8b29632ba6510195bbfa3",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      30
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/40"
+      }
+    ],
+    "originalReadingNote": "4 @ 2m (0, 2); employment obligations as printed in this 2012 scheme. Historical source content, not current legal advice."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C6d",
+    "cardId": "lcvp-2012-cl-c6d",
+    "method": "One source ask and one card at the exact year/sitting/reference; equal marks and source page overlap.",
+    "conceptId": "c6d-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 8,
+    "questionRef": "2012 CL Section C Q6(d)",
+    "questionText": "State and explain the responsibilities of workers with regard to Health and Safety in the workplace.",
+    "questionTextSha256": "548795486bf91c20a608dcb137db01cddbe3b81631d1fee265110fd5bd25f9b0",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      31
+    ],
+    "schemePhysicalPages": [
+      18
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/41"
+      }
+    ],
+    "originalReadingNote": "4 @ 2m (1 + 1); worker health/safety responsibilities."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B2iii.1",
+    "cardId": "lcvp-2012-cl-b2iii",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Select one community need",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main B2iii",
+      "sourceRef": "B2iii.1",
+      "cardSuffix": "b2iii"
+    },
+    "conceptId": "b2iii-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section B Q2(iii)",
+    "questionText": "Select one of the community needs identified in the survey.",
+    "questionTextSha256": "eee948207cfc3227f9c65fbc861615a55efaf6405754fbf6aa12aecc1c5a92db",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      10
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/11"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/0"
+      }
+    ],
+    "originalReadingNote": "Selecting one community need is marked separately from its implications."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:B2iii.2",
+    "cardId": "lcvp-2012-cl-b2iii-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Implications for the committee",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main B2iii",
+      "sourceRef": "B2iii.2",
+      "cardSuffix": "b2iii-2"
+    },
+    "conceptId": "b2iii-2012-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section B Q2(iii) — implications for the committee",
+    "questionText": "What are the implications for the committee if they decide to provide that service?",
+    "questionTextSha256": "bfccbf189ee57bd7dd73a1ac650a6ff4cedc0d7c5f89881a1ec861aacbc5324f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      10
+    ],
+    "schemePhysicalPages": [
+      8
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/11"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/0"
+      }
+    ],
+    "originalReadingNote": "Selecting one community need is marked separately from its implications."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4b.1",
+    "cardId": "lcvp-2012-cl-c4b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "State two research methods",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C4b",
+      "sourceRef": "C4b.1",
+      "cardSuffix": "c4b"
+    },
+    "conceptId": "c4b-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q4(b)",
+    "questionText": "State two research methods used when planning an enterprise activity.",
+    "questionTextSha256": "e513ad19109899c8cf3b6df0e6aedc319a74aa4898b436c46e964b77663ca3fa",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/29"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/1"
+      }
+    ],
+    "originalReadingNote": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2)."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4b.2",
+    "cardId": "lcvp-2012-cl-c4b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Analyse usefulness of each method",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C4b",
+      "sourceRef": "C4b.2",
+      "cardSuffix": "c4b-2"
+    },
+    "conceptId": "c4b-2012-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q4(b) — usefulness of each research method",
+    "questionText": "Analyse the usefulness of each research method used.",
+    "questionTextSha256": "4f556289b648d436ef9b3e445cb609be99e28a0f4d228d48918ed403cc53ceb2",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      23
+    ],
+    "schemePhysicalPages": [
+      14
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/29"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/1"
+      }
+    ],
+    "originalReadingNote": "Two separate instructions: state methods, then analyse their usefulness; the scheme gives 2 @ 3m (1+2)."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4c.1",
+    "cardId": "lcvp-2012-cl-c4c",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Name two subjects",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C4c",
+      "sourceRef": "C4c.1",
+      "cardSuffix": "c4c"
+    },
+    "conceptId": "c4c-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q4(c)",
+    "questionText": "Name two Leaving Certificate subjects that helped you in completing your part in the class enterprise activity.",
+    "questionTextSha256": "7212a94433deb350c6e429e5917a0a14aea083c69ce8e9133c486861528f972f",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/30"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/2"
+      }
+    ],
+    "originalReadingNote": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C4c.2",
+    "cardId": "lcvp-2012-cl-c4c-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Reason for each subject choice",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C4c",
+      "sourceRef": "C4c.2",
+      "cardSuffix": "c4c-2"
+    },
+    "conceptId": "c4c-2012-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q4(c) — reason for each subject choice",
+    "questionText": "Give a reason for each subject choice.",
+    "questionTextSha256": "c3a73865e3d48dc03df70a346f400aca8209dd0447a18d090b2f315caddad064",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      24
+    ],
+    "schemePhysicalPages": [
+      15
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/30"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/2"
+      }
+    ],
+    "originalReadingNote": "Name two subjects, then give a reason for each; scheme names the one- and two-mark components."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5a.1",
+    "cardId": "lcvp-2012-cl-c5a",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Name the enterprise",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C5a",
+      "sourceRef": "C5a.1",
+      "cardSuffix": "c5a"
+    },
+    "conceptId": "c5a-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 1,
+    "questionRef": "2012 CL Section C Q5(a)",
+    "questionText": "Name a local commercial business enterprise",
+    "questionTextSha256": "16cf83261c6dc1a32264a338434ffddc8b9531ef55fa86e5e496180f543ca8b5",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/33"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/3"
+      }
+    ],
+    "originalReadingNote": "Name of enterprise and product/service have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5a.2",
+    "cardId": "lcvp-2012-cl-c5a-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Identify its product or service",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C5a",
+      "sourceRef": "C5a.2",
+      "cardSuffix": "c5a-2"
+    },
+    "conceptId": "c5a-2012-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q5(a) — product/service",
+    "questionText": "and identify the product/service it produces.",
+    "questionTextSha256": "2dffba234e184402f9853cb2b6195748c64e4fa5a0a0ebdabc553c46ea7cab3c",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/33"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/3"
+      }
+    ],
+    "originalReadingNote": "Name of enterprise and product/service have separate marks."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5b.1",
+    "cardId": "lcvp-2012-cl-c5b",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Identify two agencies",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C5b",
+      "sourceRef": "C5b.1",
+      "cardSuffix": "c5b"
+    },
+    "conceptId": "c5b-2012-source",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 2,
+    "questionRef": "2012 CL Section C Q5(b)",
+    "questionText": "Identify two agencies which provide support for business start-ups.",
+    "questionTextSha256": "0a976b3fdaa3cd588595eaec8dfe0a79649bc4f40955b066f40cb2be0272a9bc",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/34"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/4"
+      }
+    ],
+    "originalReadingNote": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency."
+  },
+  {
+    "sourceAskId": "lcvp:2012:cl:main:C5b.2",
+    "cardId": "lcvp-2012-cl-c5b-2",
+    "method": "Explicit Codex review of the dated source census, boundary record, printed ask and card scope; not an ordinal inference.",
+    "reviewFocus": "Support from each agency",
+    "choiceEvidence": {
+      "file": "explicit-multi-ask-choices.json",
+      "group": "2012-main C5b",
+      "sourceRef": "C5b.2",
+      "cardSuffix": "c5b-2"
+    },
+    "conceptId": "c5b-2012-source-second-ask",
+    "sourceIdentity": {
+      "subject": "lcvp",
+      "year": 2012,
+      "level": "cl",
+      "language": "ev",
+      "sitting": "main"
+    },
+    "marks": 4,
+    "questionRef": "2012 CL Section C Q5(b) — type of support",
+    "questionText": "Outline the type of support offered by each of these agencies.",
+    "questionTextSha256": "aa0371e4308260e30f57aa2217f19d4f492adce67c944eae2a4fcd0f36f812c6",
+    "paper": {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2012/LC462CLP000EV.pdf",
+      "sha256": "26f7d6e54302fa61029046dd8183634ff3c62120b34a16a656dfb06a592e76e9",
+      "pageCountFromReadingRecord": 32
+    },
+    "scheme": {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2012/LC462CLP000EV.pdf",
+      "sha256": "02b7bb8646d5f7450f2cec19b624f056a6980e420323695770da737a223c5e2b",
+      "pageCountFromReadingRecord": 20
+    },
+    "paperPhysicalPages": [
+      26
+    ],
+    "schemePhysicalPages": [
+      16
+    ],
+    "originalReadingEvidence": [
+      {
+        "copy": "inputs/fe1373025fd78f9f-first-reading-frozen.json",
+        "sha256": "fe1373025fd78f9fd0a5616e9196263ac16476d5a2b5e98a9e63856c7e788747",
+        "pointer": "/items/34"
+      },
+      {
+        "copy": "inputs/02cc27b713521098-2012-main-reading.json",
+        "sha256": "02cc27b7135210983b90daab79a0b29aade182b94c20fdea849ffbca7a099bbc",
+        "pointer": "/separateMarkedAsks/4"
+      }
+    ],
+    "originalReadingNote": "Name two agencies, then outline support; scheme gives 1m and 2 @ 1m per agency."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-30T11:30:01.016164+00:00",
+  "base": "dcb7ceae160fa24cdcf0999ecaac7b440a116821",
+  "year": 2022,
+  "sitting": "main",
+  "sourceAsks": 49,
+  "newCards": 4,
+  "retainedCorrections": 5,
+  "newFilings": 4,
+  "filingOnlyChanges": 1,
+  "paperFileid": "LC462CLP000EV",
+  "approvedGroups": 5,
+  "existingIdentitiesPreserved": true,
+  "approvedGroupTotalMarksPreserved": true,
+  "checksPending": true
+}
