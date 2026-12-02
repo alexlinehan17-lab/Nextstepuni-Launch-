@@ -152,6 +152,11 @@ try {
     await scheme.scrollIntoViewIfNeeded();
     await page.screenshot({ path: resolve(output, `${name}-answer.png`), animations: 'disabled' });
     await scheme.screenshot({ path: resolve(output, `${name}-full-answer.png`), animations: 'disabled' });
+    const numericGroups = scheme.getByRole('group');
+    if (await numericGroups.count()) {
+      await numericGroups.last().scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-answer-bottom.png`), animations: 'disabled' });
+    }
     const assessmentChecks = [];
     const criteria = card.rows.flatMap(row => row.parts
       ? row.parts.map(part => ({ ...part, groupLabel: `Marks for ${part.verbatim} · ${row.verbatim}` }))
@@ -177,6 +182,7 @@ try {
       }
       assert.equal(total, card.totalMarks);
       await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
+      await page.screenshot({ path: resolve(output, `${name}-selected-answer-viewport.png`), animations: 'disabled' });
     }
     const openRows = card.rows.filter(row => row.kind === 'anyN' && row.openList && row.group);
     for (const [index, row] of openRows.entries()) {

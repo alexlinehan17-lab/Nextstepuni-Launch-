@@ -22,15 +22,12 @@
   "currentDesignCheckedThrough": "f4b78e9c97aa65422bcac959a1e6b4997b1d5430",
   "currentDesignNote": "Only other-subject card/figure data changed after edcab801f in the inspected MarkBank/App/global-style/model paths; approved frame source is unchanged.",
   "currentRunBatches": [
-    "repairs",
-    "new",
-    "guidance",
-    "paragraph2026"
+    "responses"
   ],
-  "currentRunLayoutCases": 80,
+  "currentRunLayoutCases": 44,
   "priorCompletedRun": 46766945787,
-  "releaseDeckProvenanceHead": "f3b611736033370e83c821ccdca096ad18a221ae",
-  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects\u2019 figures.",
+  "releaseDeckProvenanceHead": "b74642364d87d06cc7142f246db00670fc2babcf",
+  "releaseDeckProvenanceReason": "Run required markBankDeck.test.ts against the exact release head with all asset files; local sparse checkout deliberately omits other subjects’ figures.",
   "priorCompletedBrowserRun": 46773935085,
   "priorCompletedHigherBrowserRun": 46776450868,
   "selectorRepair": "The actual printed-question Enlarge button is labelled Enlarge: Printed question; previous selector incorrectly requested Figure. No app behavior changed.",
@@ -52,5 +49,12 @@
     "appTypes": "pass",
     "scopedLint": "pass",
     "fullTestTypes": "sparse checkout lacks unrelated inputs/functions dependencies; not claimed"
-  }
+  },
+  "responsesHead": "b74642364d87d06cc7142f246db00670fc2babcf",
+  "responsesGeneratedInputSha256": "3eb421cce44f4120799b0071f64040bf33ea0725dc4062d098626e433de8c88f",
+  "priorCompleted80ModeRun": 46784048312,
+  "knownPendingSharedFindings": [
+    "Criterion-parts untouched header displays 0m of total before any selection.",
+    "Criterion-only numeric assessment retains point-checkbox instruction copy."
+  ]
 }
