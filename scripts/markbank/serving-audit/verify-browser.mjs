@@ -55,7 +55,8 @@ try {
         settings.darkMode = dark; localStorage.setItem(key, JSON.stringify(settings));
       }
     }, [JSON.stringify({ subjectId: deck.subjectId, level: deck.level }), theme ? theme === 'dark' : null]);
-    await page.evaluate(() => { document.querySelector('iframe').contentWindow.location.reload(); });
+    // A fresh load of the tool, awaited: reading the page before the old one has gone would read the last deck.
+    await frame.goto(`${origin}/?view=innovation-zone&tool=mark-bank`);
     await frame.locator('main.mb-library[aria-busy="false"][data-page="home"]').waitFor();
     if (await tour.isVisible()) await tour.getByRole('button', { name: 'Skip', exact: true }).click();
     if (theme) await frame.evaluate(dark => document.documentElement.classList.toggle('dark', dark), theme === 'dark');
