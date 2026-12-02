@@ -1,6 +1,5 @@
 /* global document, window */
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
@@ -16,14 +15,8 @@ const arabic=JSON.parse(await readFile(folder+'arabic-preservation-proposal.json
 const allAuthored=[...JSON.parse(await readFile('scripts/markbank/authored/lcvp.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/russian-reviewed.json','utf8')),...JSON.parse(await readFile('scripts/markbank/authored/arabic.json','utf8'))];
 let cases=allAuthored.filter(c=>lcvp[c.id]||russian[c.id]||arabic.includes(c.id));
 assert.equal(cases.length,Object.keys(lcvp).length+Object.keys(russian).length+arabic.length);
-let scope=null;
-if(process.env.REVIEW_SCOPE==='arabic-footers'){
- scope=JSON.parse(await readFile('scripts/markbank/serving-audit/boundary-recheck-scope.json','utf8'));
- assert.equal(cases.length,scope.allCases);
- const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
- for(const c of cases){const hash=createHash('sha256').update(JSON.stringify(canonical(c))).digest('hex');assert.equal(hash,scope.currentHashes[c.id],c.id);if(!scope.recheckIds.includes(c.id))assert.equal(hash,scope.baselineUnchangedHashes[c.id],c.id);}
- cases=cases.filter(c=>scope.recheckIds.includes(c.id));assert.equal(cases.length,6);
-}
+assert.equal(cases.length,555);
+let activeCard=null;
 
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','--host','127.0.0.1','--port','5271','--strictPort'],{stdio:['ignore','pipe','pipe']});
 let serverOutput='';for(const stream of [server.stdout,server.stderr])stream.on('data',d=>serverOutput=(serverOutput+d).slice(-6000));
@@ -43,8 +36,13 @@ try {
   return route.fulfill({contentType:'text/html',body:`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe src="/?${params.toString().replaceAll('&','&amp;')}" title="Mark Bank source review" data-demo-account="true" data-app-preview="desktop"></iframe></body></html>`});
  });
  for(const card of cases){
+  activeCard=card.id;
   await page.goto(`${origin}/__serving-card?id=${encodeURIComponent(card.id)}`);
   const frame=await(await page.locator('iframe').elementHandle()).contentFrame();await frame.getByTestId('mark-bank-question-pane').waitFor();
+  const pane=frame.getByTestId('mark-bank-question-pane');
+  const citation=pane.locator('.mb-p-cite .ui-readout').first();
+  if(await citation.count())assert.equal((await citation.textContent()).trim(),card.questionRef,`${card.id}: printed citation`);
+  else assert.ok((await pane.textContent()).includes(card.questionRef.replace(/^\d{4}\s+(HL|OL|FL)\s+/,'')),`${card.id}: printed citation`);
   await frame.evaluate(dark=>document.documentElement.classList.toggle('dark',dark),theme==='dark');
   const geometry=await frame.evaluate(()=>({width:window.innerWidth,scroll:document.documentElement.scrollWidth}));assert.ok(geometry.scroll<=geometry.width+1,`${card.id}: overflow`);
   await frame.getByTestId('mark-bank-question-pane').locator('img').evaluateAll(async images=>{for(const image of images){if(!image.complete)await new Promise((resolve,reject)=>{image.addEventListener('load',resolve,{once:true});image.addEventListener('error',reject,{once:true});});if(!image.naturalWidth)throw new Error('Required question image did not load');}});
@@ -72,5 +70,5 @@ try {
  assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
 }catch(error){errors.push(error.stack);if(page)await page.screenshot({path:resolve(destination,'failure.png'),animations:'disabled'});throw error;
 }finally{
- await writeFile(resolve(destination,'boundary-browser.json'),JSON.stringify({scope,results,errors,writes,pdfEvidence,serverOutput},null,2)+'\n');await browser.close();server.kill('SIGTERM');
+ await writeFile(resolve(destination,'boundary-browser.json'),JSON.stringify({activeCard,totalCases:cases.length,results,errors,writes,pdfEvidence,serverOutput},null,2)+'\n');await browser.close();server.kill('SIGTERM');
 }

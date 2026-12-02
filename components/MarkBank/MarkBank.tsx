@@ -1,5 +1,5 @@
 import { markBankCurriculumMenu, cardsForMenuTopic } from './curriculumMenu';
-import { consumeInitialPracticeLink } from './markBankDeepLink';
+import { consumeInitialPracticeLink, readInitialPracticeLink } from './markBankDeepLink';
 import { linkOpenedInPlace } from '../../utils/inPlaceLink';
 import { listSavedQuestions, syncSavedQuestions, toggleSavedQuestion } from './savedQuestions';
 import { useOptionalNavigation } from '../../contexts/NavigationContext';
@@ -153,7 +153,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   );
   // A Topic Atlas question's "Practise these parts" link opens its own deck (markBankDeepLink).
   const [practiceLink] = useState(() => {
-    const link = consumeInitialPracticeLink();
+    const link = readInitialPracticeLink();
     const subject = link && SUBJECTS.find(s => s.id === link.subjectId);
     const linkLevel = link && levelsFor(link.subjectId).find(l => l === link.level);
     // The deck choice is rebuilt from the deck's own subject and level values, never copied from the URL.
@@ -300,13 +300,15 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
 
   const practiceLinkUsed = useRef(false);
   useEffect(() => {
-    if (!practiceLink || practiceLinkUsed.current || cardsLoading || subjectId !== practiceLink.subjectId || level !== practiceLink.level) return;
-    practiceLinkUsed.current = true;
+    if (!practiceLink || practiceLinkUsed.current || cardsLoading || cardsError || subjectId !== practiceLink.subjectId || level !== practiceLink.level) return;
     const byId = new Map(cards.map(card => [card.id, card]));
     const queue = practiceLink.ids.map(id => byId.get(id)).filter((card): card is SecCard => Boolean(card));
+    if (!queue.length) return;
+    practiceLinkUsed.current = true;
+    consumeInitialPracticeLink();
     // Opened by a link pressed in the Topic Atlas inside the app: closing the practice returns there.
-    if (queue.length) setScreen(practiceLink.inPlace ? { name: 'session', cards: queue, byLink: true } : { name: 'session', cards: queue });
-  }, [practiceLink, cards, cardsLoading, subjectId, level]);
+    setScreen(practiceLink.inPlace ? { name: 'session', cards: queue, byLink: true } : { name: 'session', cards: queue });
+  }, [practiceLink, cards, cardsLoading, cardsError, subjectId, level]);
 
   const memories = deck.cards;
   const retention = retentionFor(now(), deck.examTs);

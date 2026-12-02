@@ -2575,7 +2575,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     );
     return selected ? { ...baseAssessmentCard, rows: selected.rows } : baseAssessmentCard;
   }, [answerVariantId, baseAssessmentCard]);
-  const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
+  const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id, assessmentCard.questionRef) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
   // A held task (isConfidenceReviewCard) is reviewed against its guidance with
