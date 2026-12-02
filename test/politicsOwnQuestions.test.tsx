@@ -158,6 +158,44 @@ describe('Politics own questions, original context and published assessment', ()
     expect(screen.getAllByText('Not placed')).toHaveLength(5);
   });
 
+  it.each([false, true])('submits only a complete Politics band assessment, study=%s', study => {
+    const card = get('politics-2020-hl-q4');
+    const parts = card.rubric.allocation!.parts;
+    for (const [values, available, scored] of [
+      [[], 0, 0], [[0], 0, 0], [[10], 0, 0],
+      [[0, 0, 0, 0, 0, 0], 100, 0], [[6, 12, 12, 9, 9, 12], 100, 60], [[10, 20, 20, 15, 15, 20], 100, 100],
+    ] as [number[], number, number][]) {
+      const onGrade = vi.fn(), onFinish = vi.fn();
+      render(<SessionScreen cards={[card]} subjectLabel="Politics and Society" onGrade={onGrade} onFinish={onFinish} onExit={vi.fn()}
+        studyReview={study ? { banner: null, topicTitle: () => 'Politics and Society', onCue: vi.fn(), onResponse: vi.fn() } : undefined} />);
+      fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+      values.forEach((value, index) => {
+        const part = parts[index], band = part.bands!.find(item => item.marks.includes(value))!;
+        fireEvent.click(within(screen.getByRole('region', { name: part.label })).getByRole('button', { name: `Claim ${value} marks for ${band.label}` }));
+      });
+      if (study && available === 0) expect(screen.getByText('Assessment not finished. You can continue without assessed marks.')).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: study ? 'See review summary' : 'Got it' }));
+      const grade = study ? available === 0 ? 'shaky' : scored === 100 ? 'got' : scored === 0 ? 'missed' : 'shaky' : 'got';
+      const result = { cardId: card.id, grade, marksClaimed: scored, marksAvailable: available };
+      expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+      expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+      cleanup();
+    }
+  });
+
+  it('reports an embedded Politics assessment only after every band is explicitly placed', () => {
+    const card = get('politics-2020-hl-q4'), onAssessment = vi.fn();
+    render(<SessionScreen cards={[card]} subjectLabel="Politics and Society" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} embedded={{ onAssessment }} />);
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    card.rubric.allocation!.parts.forEach((part, index) => {
+      const band = part.bands!.find(item => item.marks.includes(part.max))!;
+      fireEvent.click(within(screen.getByRole('region', { name: part.label })).getByRole('button', { name: `Claim ${part.max} marks for ${band.label}` }));
+      expect(onAssessment.mock.lastCall![0]).toMatchObject(index < 5
+        ? { marksClaimed: 0, marksAvailable: 0, touched: false }
+        : { marksClaimed: 100, marksAvailable: 100, touched: true });
+    });
+  });
+
   it('reflows PDF wraps while keeping the essay quote, byline and response requirements separate', () => {
     expect(get('politics-2026-hl-q3-a').questionText.split('\n\n')).toHaveLength(3);
     expect(get('politics-2026-hl-q3-a').questionText).toContain('”\nIrish Examiner, 13 March 2025');

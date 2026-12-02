@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T19:37:48.006417+00:00",
+  "parent": "8c86381c8c1d8d6617b21915fbb077521734815d",
+  "scope": "Politics band assessments only; complete-account allocation behavior from8c remains unchanged. No question/source/criteria/maxima/card objects changed.",
+  "finding": "UI distinguished unplaced from explicitzero, but normal/study/embedded callbacks still reported partial/zero subtotals against the whole publishedtotal.",
+  "fix": "Until every published band is explicitly placed, preserve manual grade with0/0 numeric reporting. Study uses existing unscored Shaky default plus honest unfinishedcopy. Embedded remains untouchedfalse. Completedallzero retains0/100; completed60and100retain100available.",
+  "checks": {
+    "tests": 346,
+    "suites": 9,
+    "configuredApplicationAndTestTypes": "PASS",
+    "configuredScopedLint": "PASS",
+    "actualSubmitCases": 12,
+    "embeddedPartialUntilAllSix": "PASS",
+    "all623CardIdentitiesAnd618OtherObjectsPreserved": "PASS",
+    "publishedAllocationPredecessorCallbacks": "PASS"
+  },
+  "logs": [
+    {
+      "path": "/tmp/markbank-politics-callback-tests.log",
+      "sha256": "b2a774a5fdd8a9119412da961b68cd3e7ce6fdca663140d0a8e4dac163e75175"
+    },
+    {
+      "path": "/tmp/markbank-politics-callback-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-politics-callback-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "approvedDesign": "Narrow equivalent Politics-onlyport queued in QA26229830; no styles/frame copied. Browser/currentmain/livepending."
+}

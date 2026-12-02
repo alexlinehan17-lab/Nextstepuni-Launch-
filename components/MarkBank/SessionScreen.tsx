@@ -2788,27 +2788,28 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       const value = claims[partClaimId(row.id, part.id)];
       return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
     })));
+  const politicsAssessmentPending = Boolean(assessmentCard && isRubricCard(assessmentCard)
+    && assessmentCard.rubric.system === 'politics' && !politicsPlacementComplete(assessmentCard.rubric, rubricScores));
+  const assessmentIncomplete = allocationPlacementPending || politicsAssessmentPending;
   const reportAssessment = embedded?.onAssessment;
   useEffect(() => {
     if (!reportAssessment || !card) return;
     reportAssessment({
-      cardId: card.id, grade: suggested, marksClaimed: allocationPlacementPending ? 0 : got,
-      marksAvailable: allocationPlacementPending ? 0 : reportableTotal(card), touched: schemeInteracted && !allocationPlacementPending,
+      cardId: card.id, grade: suggested, marksClaimed: assessmentIncomplete ? 0 : got,
+      marksAvailable: assessmentIncomplete ? 0 : reportableTotal(card), touched: schemeInteracted && !assessmentIncomplete,
     });
-  }, [reportAssessment, card, suggested, got, schemeInteracted, allocationPlacementPending]);
+  }, [reportAssessment, card, suggested, got, schemeInteracted, assessmentIncomplete]);
   /* A History essay is placed in two halves, paragraph by paragraph and then
      as a whole. Until the whole answer is placed on an OE band its marks are a
      running total, and a grade suggested from them preselected "Missed it"
      after two paragraphs. Every other rubric is placed in one go. */
   /* A translation is marked unit by unit: a grade suggested before every unit
      is marked would read the unmarked units as wrong. */
-  const placementPending = allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
+  const placementPending = assessmentIncomplete || Boolean(assessmentCard && isRubricCard(assessmentCard)
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
     || (assessmentCard.rubric.system === 'translation'
-      && !translationPlacementComplete(assessmentCard.rubric, rubricScores))
-    || (assessmentCard.rubric.system === 'politics'
-      && !politicsPlacementComplete(assessmentCard.rubric, rubricScores))));
+      && !translationPlacementComplete(assessmentCard.rubric, rubricScores))));
   const rubricLabel = assessmentCard && isRubricCard(assessmentCard)
     ? assessmentCard.rubric.system === 'pclm' ? 'PCLM'
       : assessmentCard.rubric.system === 'irish' ? 'Irish rubric'
@@ -2942,7 +2943,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card || mediaBlocked) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: allocationPlacementPending ? 0 : got, marksAvailable: referenceAnswer || allocationPlacementPending ? 0 : total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: assessmentIncomplete ? 0 : got, marksAvailable: referenceAnswer || assessmentIncomplete ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -2955,8 +2956,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       return {
         cardId: member.id,
         grade,
-        marksClaimed: allocationPlacementPending ? 0 : memberGot,
-        marksAvailable: allocationPlacementPending ? 0 : reportableTotal(member),
+        marksClaimed: assessmentIncomplete ? 0 : memberGot,
+        marksAvailable: assessmentIncomplete ? 0 : reportableTotal(member),
       } satisfies SessionCardResult;
     });
     let words: string | void;
@@ -3005,7 +3006,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (position + 1 >= nextQueue.length) onFinish(nextResults);
     else setPosition(position + 1);
   }, [
-    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, allocationPlacementPending,
+    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, assessmentIncomplete,
     rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
@@ -3868,10 +3869,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? allocationPlacementPending ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? assessmentIncomplete ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <Button variant="outline" onClick={() => advanceStudy()}>Skip question</Button>}
-          {revealed && (!mediaBlocked || revisit) && <Button className="sq-primary" onClick={() => revisit ? advanceStudy() : commit(allocationPlacementPending ? 'shaky' : suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <Button className="sq-primary" onClick={() => revisit ? advanceStudy() : commit(assessmentIncomplete ? 'shaky' : suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </Button>}
         </div>
