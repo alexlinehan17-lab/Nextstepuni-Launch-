@@ -39,6 +39,9 @@ jobs:
       - name: Verify dependency depth guard
         run: node --test scripts/braces-security.test.mjs
 
+      - name: Verify archive tool compatibility and containment
+        run: node --test scripts/tar-consumers.test.mjs
+
       - name: Lint
         run: npm run lint
 
