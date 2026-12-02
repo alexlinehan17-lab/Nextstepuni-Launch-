@@ -1,0 +1,17 @@
+{
+  "scope": "Numeric-only and mixed marking directions; untouched shared-grid aggregate",
+  "base": "316f27b4494450eff91061dd5670eaa7091fcecb",
+  "auditSource": "1b9ab8a39fbeb27d5db82712fb530e9ba3246d26",
+  "changes": [
+    "Numeric-only cards use Choose your marks and Select full marks.",
+    "Mixed point/numeric cards explain both controls; point-only wording is retained.",
+    "Untouched valid grid total is a dash. Explicit0 and all published positive awards retain existing scoring."
+  ],
+  "preservation": "No card, authoring, generated deck, curriculum, scoring function or stylesheet is changed.",
+  "validation": {
+    "local": "290passed,1existing skipped across9files including required3; configured testtypes and scopedlint PASS",
+    "log": "/tmp/markbank-numeric-guidance-validation.log",
+    "approvedFrame": "fd2ea592aa4e272da67166e42dea0b7e35f0a018 / run46842242343 pending actual inspection",
+    "release": "Latest-head remote checks, current-main comparison and live verification remain. No QA/design branch may merge."
+  }
+}

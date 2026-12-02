@@ -47,7 +47,7 @@ describe('Construction 2013 Q4 sketch and annotation credit', () => {
       expect(button).toHaveAttribute('aria-pressed', 'true');
       expect(screen.getByText(`You claimed ${award} of ${card.totalMarks} marks`, { exact: false })).toBeInTheDocument();
     }
-    fireEvent.click(screen.getByRole('button', { name: 'Select all — I had them all' }));
+    fireEvent.click(screen.getByRole('button', { name: /^Select (?:full marks|all — I had them all)$/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: card.totalMarks, marksAvailable: card.totalMarks });
   });

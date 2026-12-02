@@ -48,7 +48,7 @@ const card = (o: Partial<SecQuestionCard>): SecQuestionCard => ({
 } as SecQuestionCard);
 
 /** Reveal, press `select`, then "Got it": what the screen recorded. */
-const selectAndGrade = (c: SecQuestionCard, select: string | RegExp = 'Select all — I had them all') => {
+const selectAndGrade = (c: SecQuestionCard, select: string | RegExp = /^Select (?:full marks|all — I had them all)$/) => {
   const onGrade = vi.fn<(result: SessionCardResult) => void>();
   render(<SessionScreen cards={[c]} subjectLabel="Mark Bank" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
     signalRenderedMediaReady();
