@@ -1,0 +1,40 @@
+{
+  "base": "0c9e6fef93bdbd661910874ec645a01f45ad2278",
+  "incomingMain": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "merge": "ebd7d1ff",
+  "duplicateBindingCleanup": "60a65a3b",
+  "checkedScope": "Merged Arabic source/release evidence; all prior audit runtime/renderer/types/builder/corrections/bindings byte-exact.",
+  "canonical": "Arabic372/drop0; no generated runtime change",
+  "checks": {
+    "tests": 201,
+    "suites": 5,
+    "configuredTestTypes": "PASS",
+    "bindingMapKeys": "unique"
+  },
+  "byteExactFiles": [
+    "components/MarkBank/cards/arabic/higher.ts",
+    "components/MarkBank/cards/arabic/ordinary.ts",
+    "components/MarkBank/SessionScreen.tsx",
+    "types/markBank.ts",
+    "scripts/markbank/build-deck.mjs",
+    "scripts/markbank/card-corrections.json",
+    "scripts/markbank/card-source-bindings.json"
+  ],
+  "conflicts": "Three duplicate reader/solution insertions resolved to preserve existing audit behavior; scheme readers still reveal-only and listening sources stay filtered.",
+  "mergeFinding": "Auto-merge duplicated the identical Arabic top-level binding key. Restored byte-exact pre-merge canonical union and checked unique keys. Effective card bindings never changed.",
+  "separatePreexistingFinding": "Strict inspection also found two agsci-2025-hl-q1a correction keys already present before this merge. Later effective entry retains reviewed question crop and pooled5+1 scoring; earlier shadowed entry also contains an original-scheme reader. Source-backed consolidation is a separate follow-up; this receipt does not claim correction-map uniqueness.",
+  "logs": {
+    "build": {
+      "path": "/tmp/markbank-audit-6f719-build.log",
+      "sha256": "12972c70faacb44f594a7838f6c651222b92403390e48017d8859cf17e562af5"
+    },
+    "tests": {
+      "path": "/tmp/markbank-audit-6f719-tests.log",
+      "sha256": "2f2717e215d30b2b10c6b78fcb20d72ac2892c550b23785e29d373d2fde0e674"
+    },
+    "types": {
+      "path": "/tmp/markbank-audit-6f719-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    }
+  }
+}
