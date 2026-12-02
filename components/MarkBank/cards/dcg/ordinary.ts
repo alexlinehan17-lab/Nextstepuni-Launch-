@@ -6388,22 +6388,100 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2018 OL Section A Q4(a)",
     stem: "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.",
     questionText: "Complete the end view.",
-    tariffModel: {"kind":"fixed","notation":"(17)"}, totalMarks: 17,
+    tariffModel: {"kind":"fixed","notation":"(15)"}, totalMarks: 15,
     rows: [
-    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8 },
+    { id: "dcg-2018-ol-a4a-r1", kind: "point", verbatim: "Projections from plan", marks: 8, contextNote: "The 2 presentation marks belong to the complete Q4, not to this standalone 15-mark part (a)." },
     { id: "dcg-2018-ol-a4a-r2", kind: "point", verbatim: "Points defined in end view", marks: 3 },
     { id: "dcg-2018-ol-a4a-r3", kind: "point", verbatim: "Complete visible end", marks: 2 },
     { id: "dcg-2018-ol-a4a-r4", kind: "point", verbatim: "Complete end view….(incl. hidden detail)", marks: 2 },
-    { id: "dcg-2018-ol-a4a-r5", kind: "point", verbatim: "Presentation", marks: 2, contextNote: "The scheme prices Presentation on the whole question, not on one part: claim it once, here, for the finished drawing." },
     ],
-    questionFigure: {
-          "candId": "dcg-2018-OL-paper-secA-q4-art",
-          "src": "/exam-figures/dcg/markbank/dcg-2018-OL-paper-secA-q4-art.png",
-          "srcHash": "98f1ac238f2f6e355f4341ad74dfd0a1",
-          "alt": "Question A-4 as printed. A photograph of a hexagonal concertina, beside the elevation of the instrument on the XY line, its plan at an angle below, and a partially completed end view, with red projection arcs between the views.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2018 Ordinary Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (a) · end view · question and drawing",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.51217464,
+                            0.52019002,
+                            0.9697733,
+                            0.58907363
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.5138539,
+                            0.6175772,
+                            0.97481108,
+                            0.92755344
+                      ]
+                }
+          ],
+          "sourceFileid": "LC562GLP014EV",
+          "displayInline": true,
+          "transcripts": {
+                "2": "The image below shows a concertina. The instrument is hexagonal in cross-section. The plan, elevation and the partially completed end view of the instrument are also shown.\n\n(a) Complete the end view."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Part (a) · end view · marking guidance",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.11760358,
+                                  0.52019002,
+                                  0.92066803,
+                                  0.65320665
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC562GLP000EV",
+                "displayInline": false,
+                "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+                "kind": "source-scheme",
+                "documentKind": "scheme",
+                "label": "OFFICIAL SOLUTION",
+                "title": "Part (a) · end view · official drawing",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.61321867,
+                                  0.03325416,
+                                  0.92066803,
+                                  0.17220903
+                            ],
+                            "rotate": 90
+                      }
+                ],
+                "sourceFileid": "LC562GLP000EV",
+                "displayInline": true,
+                "attribution": "SEC Design and Communication Graphics 2018 Ordinary Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The completed end view from the original solution; the given plan and elevation remain with the question."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

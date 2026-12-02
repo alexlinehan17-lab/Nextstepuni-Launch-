@@ -244,7 +244,7 @@
   },
   "dcg": {
     "cards": 1284,
-    "contentHash": "5c9495ca47f289d4",
+    "contentHash": "5ffc5613cac34da1",
     "coveragePct": 100.0,
     "covered": 1083,
     "excluded": 0,
@@ -514,7 +514,7 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "5c88a0bb71db4b0e",
+    "contentHash": "bf19e092f4a1a487",
     "coveragePct": 100.0,
     "covered": 819,
     "excluded": 0,
@@ -664,7 +664,7 @@
   },
   "politics-and-society": {
     "cards": 623,
-    "contentHash": "f946d3de64a000fe",
+    "contentHash": "a6a317d1f82b9b96",
     "coveragePct": 100.0,
     "covered": 623,
     "excluded": 0,

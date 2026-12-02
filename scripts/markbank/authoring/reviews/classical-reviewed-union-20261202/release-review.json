@@ -1,0 +1,116 @@
+{
+  "at": "2026-12-02T23:13:45.243478+00:00",
+  "currentMain": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "acceptedAdditionSource": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
+  "acceptedRepairSource": "906ea667581b8d7b5072714dedde89b2d982e48a",
+  "totalCards": 686,
+  "addedCards": 42,
+  "repairedCards": 28,
+  "unchangedPriorCompleteCards": 616,
+  "levels": {
+    "higher": 309,
+    "ordinary": 377
+  },
+  "generatedFiles": "Rebuilt with canonical deck/Atlas/showcase/coverage builders; generated conflicts never hand-merged.",
+  "sharedConflictResolution": "Retains both accepted published-allocation and main Politics pending-assessment guards in callbacks, stored results, study review and pending grade UI. Twenty focused suites include both contracts.",
+  "localValidation": {
+    "tests": 665,
+    "suites": 20,
+    "applicationTypes": "PASS",
+    "configuredTestTypes": "PASS",
+    "scopedLint": "PASS",
+    "exitLog": [
+      {
+        "at": "2026-12-02T23:00:20.782326+00:00",
+        "step": "test-types",
+        "exitCode": 2
+      },
+      {
+        "at": "2026-12-02T23:06:44.818714+00:00",
+        "step": "deck",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:06:46.610376+00:00",
+        "step": "atlas",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:06:47.712988+00:00",
+        "step": "showcase",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:06:48.484461+00:00",
+        "step": "baseline",
+        "exitCode": 120
+      },
+      {
+        "at": "2026-12-02T23:07:12.411382+00:00",
+        "step": "atlas-presence",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:08:32.956448+00:00",
+        "step": "tests",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:09:17.143430+00:00",
+        "step": "application-types",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:10:23.208506+00:00",
+        "step": "test-types",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T23:10:24.251820+00:00",
+        "step": "lint",
+        "exitCode": 0
+      }
+    ]
+  },
+  "visualReceipts": [
+    {
+      "scope": "ordinary-fourteen",
+      "run": 46942005781,
+      "receipt": "ordinary-fourteen-visual-review.json",
+      "sha256": "6864154a7c0f097c56d2c8cd5826e53422683904dfa081c824a0bc22c0c1c4f3",
+      "verdict": "PASS_SCOPED_APPROVED_DESIGN"
+    },
+    {
+      "scope": "plato-eight",
+      "run": 46950547860,
+      "receipt": "plato-eight-visual-review.json",
+      "sha256": "86bdfb0b66a38b3434a2924803698726bb8328d358351db7cf9ef71d373af59f",
+      "verdict": "PASS_SCOPED_APPROVED_DESIGN"
+    },
+    {
+      "scope": "roman-fourteen",
+      "run": 46958497339,
+      "receipt": "roman-fourteen-visual-review.json",
+      "sha256": "6f7b006843179627f87e667cff835d0e07df9f20acb4250d0955bc65751ccbdb",
+      "verdict": "PASS_ROMAN_APPROVED_DESIGN_SCOPE"
+    },
+    {
+      "scope": "28-authorized-repairs",
+      "run": 46860961615,
+      "receipt": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/visual/review.json",
+      "sha256": "e8b2e8a71bf35b51651c136e8a6ea42a076fc8d009f920cb7616174d11091c2a",
+      "verdict": "PASS named approved-design source/wording/scoring scopes"
+    }
+  ],
+  "remaining": [
+    "Athens final24-case browser acceptance and actual current-frame screenshots",
+    "Shared same-heading Practice fix #503 accepted and in main",
+    "Latest-head required CI",
+    "Serialized merge/deploy/public verification"
+  ],
+  "releaseAccepted": false,
+  "neverMerge": [
+    "codex/classical-design-qa-20261201",
+    "#432"
+  ]
+}

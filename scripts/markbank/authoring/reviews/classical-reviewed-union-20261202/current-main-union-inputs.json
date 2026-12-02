@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T22:45:52.597963+00:00",
+  "main": "d035d854aa86ca4ea223fa2be41b0b92b8cedcf2",
+  "source": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
+  "mainCards": 644,
+  "sourceCards": 686,
+  "added": 42,
+  "repairs": 28,
+  "unchangedMainCompleteObjects": 616,
+  "sourceMainPreimagesExact": true,
+  "allMainIdsPreserved": true,
+  "allMainAtlasFilingsExact": true,
+  "state": "merge resolution inputs only; generated outputs and tests pending",
+  "resolvedInputShape": "Filings are a five-key envelope; comparisons apply within asks and groups. Initial conservative equality assertion stopped before changing it."
+}

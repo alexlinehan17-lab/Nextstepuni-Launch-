@@ -6,7 +6,7 @@
  * (cards/politics-and-society/answers.ts): a band part holds the mark the
  * student placed on it, a rows part holds a claim per row.
  */
-import type { PoliticsAllocation, PoliticsPart } from '../../types/markBank';
+import type { PoliticsAllocation, PoliticsPart, PoliticsRubric } from '../../types/markBank';
 
 export type PoliticsScores = Partial<Record<string, number>>;
 
@@ -37,3 +37,9 @@ export const politicsPartMarks = (part: PoliticsPart, scores: PoliticsScores): n
 
 export const politicsAllocationMarks = (allocation: PoliticsAllocation, scores: PoliticsScores): number =>
   allocation.parts.reduce((sum, part) => sum + politicsPartMarks(part, scores), 0);
+
+/** Unplaced bands are pending, not an awarded zero in a completed assessment. */
+export const politicsPlacementComplete = (rubric: PoliticsRubric, scores: PoliticsScores): boolean =>
+  rubric.allocation ? rubric.allocation.parts.every(part => !part.bands
+    || part.bands.some(band => band.marks.includes(scores[politicsPartScoreId(part.id)] as number)))
+    : rubric.criteria.every(criterion => criterion.permittedMarks.includes(scores[`politics:${criterion.id}`] as number));

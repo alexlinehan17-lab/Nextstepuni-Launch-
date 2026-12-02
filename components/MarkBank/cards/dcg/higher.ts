@@ -8809,19 +8809,117 @@ export const CARDS: SecCard[] = [
     section: "C", questionRef: "2017 HL Section C Q5(a) — LCD Mount Bracket",
     stem: "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.",
     questionText: "Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity.",
+    practiceFocus: "LCD Mount Bracket only — 3 marks. Use the printed assembly and dimensions as context.",
     tariffModel: {"kind":"fixed","notation":"(3)"}, totalMarks: 3,
     rows: [
     { id: "dcg-2017-hl-c5a-7-r1", kind: "point", verbatim: "Hinged Portion", marks: 1 },
     { id: "dcg-2017-hl-c5a-7-r2", kind: "point", verbatim: "Vertical ‘Face Plate’ portion", marks: 2 },
     ],
-    questionFigure: {
-          "candId": "dcg-2017-HL-paper-secC-q5-art",
-          "src": "/exam-figures/dcg/markbank/dcg-2017-HL-paper-secC-q5-art.png",
-          "srcHash": "2475a3f98a0e48a6ddbe0d3a0d51190c",
-          "alt": "Question C-5, Assemblies, as printed. The option banner, a photograph of a monitor on a stand, Fig. C-5: dimensioned details of the eight numbered parts of a desk monitor stand with the section line A-A on the base, a partially exploded 3D graphic, and the parts list naming Base, Vertical Hinge Post, Parallel Arms, Top Cranked Arm, LCD Mount Bracket, Vertical Hinge Pin, Parallel Arm Pin and LCD Mount Pin with their quantities.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2017 Higher Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "LCD Mount Bracket · question and drawing",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.06720205,
+                            0.08907363,
+                            0.95426906,
+                            0.29572447
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.05040153,
+                            0.36603325,
+                            0.95426906,
+                            0.78741093
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.05040153,
+                            0.78741093,
+                            0.66866036,
+                            0.94180523
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.67034041,
+                            0.78741093,
+                            0.9458688,
+                            0.94774347
+                      ]
+                }
+          ],
+          "sourceFileid": "LC562ALP015EV",
+          "displayInline": true,
+          "transcripts": {
+                "9": "Details of a Desk Monitor Stand are shown in Fig. C-5. The parts list is given below together with a partially exploded 3D graphic of the stand and its constituent parts.\n\n(a) Draw a full-size sectional elevation on A-A, showing the parts fully assembled, with the Parallel Arms horizontal and the LCD Mount Bracket vertical. (Unless otherwise stated, fillets are 6mm and chamfers 1×1mm. Some dimensions have been removed for clarity and any omitted dimensions may be estimated.) Note: All assembly fits are loose, push or friction fit as required. Springs, which are required for the device to operate, have been omitted for clarity."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2017 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "LCD Mount Bracket · marking guidance",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.17304527,
+                                  0.65320665,
+                                  0.92066803,
+                                  0.72090261
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC562ALP000EV",
+                "displayInline": false,
+                "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+                "kind": "source-scheme",
+                "documentKind": "scheme",
+                "label": "OFFICIAL SOLUTION",
+                "title": "LCD Mount Bracket · official drawing",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.09576292,
+                                  0.06769596,
+                                  0.62497903,
+                                  0.22565321
+                            ],
+                            "rotate": 90
+                      }
+                ],
+                "sourceFileid": "LC562ALP000EV",
+                "displayInline": true,
+                "attribution": "SEC Design and Communication Graphics 2017 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The LCD Mount Bracket in the original sectional elevation. Assess its hinged portion (1 mark) and vertical face plate (2 marks)."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -15879,14 +15977,110 @@ export const CARDS: SecCard[] = [
     { id: "dcg-2024-hl-c2d-r3", kind: "point", verbatim: "Establish widths in plan", marks: 4 },
     { id: "dcg-2024-hl-c2d-r4", kind: "criterion", verbatim: "Draw required curvature ………(any = 1)", marks: 3, permittedMarks: [0,1,3] },
     ],
-    questionFigure: {
-          "candId": "dcg-2024-HL-paper-secC-q2-art",
-          "src": "/exam-figures/dcg/markbank/dcg-2024-HL-paper-secC-q2-art.png",
-          "srcHash": "ba8ca14bd37bb1d5021104068c8fd0ce",
-          "alt": "Question C-2, Structural Forms, as printed. A photograph of a golfer hitting into a domed practice net, beside Fig. C-2: at the left the elevation, an R750 arched outline 1000 and 550 high and 1100 wide, with the hyperbolic paraboloid surface ABCD drawn inside it as a blue diamond through A at the top, D and B at the sides and C at the foot, ruled with green elements; at the right the end view with A at the top, D and B coincident, C at the lower right and the point P at the left on the XY line, dimensioned 300, 300, 450 and 200.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Design and Communication Graphics 2024 Higher Level — © State Examinations Commission"
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "ORIGINAL QUESTION",
+          "title": "Part (d) · curvature through D and B · question and drawing",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.08064246,
+                            0.08313539,
+                            0.59473811,
+                            0.21140143
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.62161893,
+                            0.08313539,
+                            0.93746855,
+                            0.30285036
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.12768389,
+                            0.35391924,
+                            0.91562788,
+                            0.39311164
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.08232251,
+                            0.39786223,
+                            0.92570819,
+                            0.82541568
+                      ]
+                }
+          ],
+          "sourceFileid": "LC562ALP039EV",
+          "displayInline": true,
+          "transcripts": {
+                "6": "The image on the right shows a golf practice net. The shape of the net is based on a hyperbolic paraboloid. The projections of a similar practice net are shown in Fig. C-2 below. The surface of the net is formed by extending the hyperbolic paraboloid surface ABCD.\n\n(d) Show the curvature of the surface when intersected by a horizontal cutting plane passing through points D and B."
+          },
+          "transcriptInitiallyOpen": true,
+          "attribution": "SEC Design and Communication Graphics 2024 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The original question and the shared drawing needed for this task."
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Part (d) · curvature through D and B · marking guidance",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.11760358,
+                                  0.53562945,
+                                  0.91898798,
+                                  0.66152019
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC562ALP000EV",
+                "displayInline": false,
+                "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance for the assessed part."
+          },
+          {
+                "kind": "source-scheme",
+                "documentKind": "scheme",
+                "label": "OFFICIAL SOLUTION",
+                "title": "Part (d) · curvature through D and B · official drawing",
+                "pages": [
+                      21
+                ],
+                "regions": [
+                      {
+                            "p": 21,
+                            "r": [
+                                  0.09263658,
+                                  0.06720205,
+                                  0.95961995,
+                                  0.9492289
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC562ALP000EV",
+                "displayInline": true,
+                "attribution": "SEC Design and Communication Graphics 2024 Higher Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The original curvature construction through D and B, with the shared projections needed to establish it. Assess part (d), worth 12 marks."
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

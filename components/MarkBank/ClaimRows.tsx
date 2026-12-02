@@ -34,6 +34,8 @@ export const ClaimRow: React.FC<{
   claimed: boolean;
   /** The step a stepped row sits on, 0 when unclaimed. */
   value?: number;
+  /** A band has not been assessed yet; zero must remain an explicit choice. */
+  unplaced?: boolean;
   /** A line under the answer: a scheme fact about the row, never an example. */
   note?: string;
   tag?: string;
@@ -41,7 +43,7 @@ export const ClaimRow: React.FC<{
   disabled?: boolean;
   onToggle: () => void;
   onStep?: (step: number) => void;
-}> = ({ text, marks, steps, disabledSteps, claimed, value = 0, note, tag, tone = 'full', disabled, onToggle, onStep }) => {
+}> = ({ text, marks, steps, disabledSteps, claimed, value = 0, unplaced = false, note, tag, tone = 'full', disabled, onToggle, onStep }) => {
   if (steps && onStep) {
     return (
       <div className="mb-claim-row mb-claim-row--stepped" data-claimed={claimed} data-tone={tone}>
@@ -56,11 +58,11 @@ export const ClaimRow: React.FC<{
               key={step}
               type="button"
               disabled={disabled || (disabledSteps?.includes(step) && value !== step)}
-              aria-pressed={value === step}
-              aria-label={`${value === step ? 'Clear' : 'Claim'} ${step} marks for ${text}`}
+              aria-pressed={!unplaced && value === step}
+              aria-label={`${!unplaced && value === step ? 'Clear' : 'Claim'} ${step} marks for ${text}`}
               onClick={() => onStep(step)}
             >
-              {value === step && <Tick />}{step}m
+              {!unplaced && value === step && <Tick />}{step}m
             </button>
           ))}
         </span>
