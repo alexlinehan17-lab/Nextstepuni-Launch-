@@ -1079,6 +1079,7 @@ const App: React.FC = () => {
           streakCount={streakCelebration ?? 0}
           isOpen={streakCelebration !== null}
           onDismiss={() => setStreakCelebration(null)}
+          avatar={settings.avatar || user?.avatar}
           weekDays={(() => {
             const today = new Date();
             const currentDayIdx = today.getDay() === 0 ? 6 : today.getDay() - 1;

@@ -310,9 +310,6 @@
   "components/StrategicAdvantageModule.tsx": {
    "dropdown": 1
   },
-  "components/StreakCelebration.tsx": {
-   "button": 1
-  },
   "components/StudentHomeContent.tsx": {
    "button": 2,
    "dropdown": 1
@@ -509,7 +506,7 @@
   },
   "components/onboarding/DesktopSetup.tsx": {
    "button": 19,
-   "dropdown": 2,
+   "dropdown": 1,
    "pop-up": 1
   },
   "components/onboarding/GradeOptions.tsx": {
@@ -517,7 +514,7 @@
   },
   "components/onboarding/SetupFlow.tsx": {
    "button": 19,
-   "dropdown": 2,
+   "dropdown": 1,
    "pop-up": 1
   },
   "components/onboarding/SetupSoundToggle.tsx": {

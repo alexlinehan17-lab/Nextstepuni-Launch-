@@ -283,10 +283,6 @@
   "components/ShortcutsOverlay.tsx": {
    "hex": 3
   },
-  "components/StreakCelebration.tsx": {
-   "hex": 2,
-   "tailwind [#…]": 10
-  },
   "components/StudyDebrief.tsx": {
    "hex": 2,
    "tailwind [#…]": 11
