@@ -253,6 +253,14 @@ try {
     const scheme = frame.locator('.mb-scheme-reveal');
     await scheme.waitFor();
     if (batch === 'ordinary2024Guidance') assert.ok(!(await scheme.innerText()).includes('Zero marks awarded.'), `${name}: no examiner legend presented as a current score`);
+    if (batch === 'ordinary2024Guidance') {
+      assert.equal(await frame.getByRole('button', { name: 'Select full marks', exact: true }).count(), 1, `${name}: numeric bulk action names marks`);
+      assert.equal(await frame.getByRole('button', { name: 'Select all — I had them all', exact: true }).count(), 0);
+      const explanation = await frame.locator('#mark-bank-grade-guidance').innerText();
+      assert.ok(explanation.includes('No marks selected yet.'), `${name}: numeric untouched footer`);
+      const words = await frame.locator('body').innerText();
+      assert.ok(!words.includes('Tap every point that appeared'), `${name}: no point-only instructions on numeric card`);
+    }
     if (card.rows.some(row => row.parts)) {
       assert.equal(await scheme.getByText(/^0m of \d+m$/).count(), 0, `${name}: grouped header is untouched`);
       for (const row of card.rows.filter(row => row.parts)) assert.ok(await scheme.getByText(`${row.marks}m available`, { exact: true }).count(), `${name}: part marks are available until assessed`);

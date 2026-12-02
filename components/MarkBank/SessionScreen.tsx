@@ -2618,6 +2618,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const atlasLink = useMemo(() => (assessmentCard ? atlasLinkForCard(assessmentCard.id) : null), [assessmentCard]);
   const wholeResponseAssessment = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.tariffModel.kind === 'questionTotal');
+  const assessmentRows = assessmentCard && isPointCard(assessmentCard)
+    ? assessmentCard.rows.filter(row => !isNoticeRow(row, assessmentCard.rows)) : [];
+  const hasMarkChoices = assessmentRows.some(row => Boolean(row.permittedMarks));
+  const marksOnly = hasMarkChoices && assessmentRows.every(row => Boolean(row.permittedMarks));
   const referenceAnswer = wholeResponseAssessment && isPointCard(assessmentCard)
     && 'answerPresentation' in assessmentCard && assessmentCard.answerPresentation === 'reference';
   // A held task (isConfidenceReviewCard) is reviewed against its guidance with
@@ -3507,7 +3511,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           borderBottom: `1px solid ${MUTED_BORDER}`,
                         }}
                       >
-                        Select all — I had them all
+                        {marksOnly ? 'Select full marks' : 'Select all — I had them all'}
                       </button>
                     )}
                   </div>
@@ -3545,13 +3549,21 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       <div className="mb-scheme-intro" hidden={Boolean(embedded) && !wholeResponseAssessment} style={{ margin: '0 0 14px', padding: '0 0 13px', borderBottom: `1px solid ${HAIRLINE_2}` }}>
                         <p style={{ margin: 0, font: `600 18px/1.3 ${SERIF}`, color: INK }}>
                           {wholeResponseAssessment
-                            ? 'Check your complete response.' : 'Select the points you actually got.'}
+                            ? 'Check your complete response.'
+                            : marksOnly ? 'Choose your marks.'
+                            : hasMarkChoices ? 'Mark your answer.' : 'Select the points you actually got.'}
                         </p>
                         <p style={{ margin: '5px 0 0', font: `400 12px/1.5 ${SANS}`, color: MUTED }}>
                           {wholeResponseAssessment
                             ? 'Compare your answer with the guidance and examples below. Tick each part you completed, then choose your grade for the full response.'
-                            : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'
-                            : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}
+                            : hasMarkChoices
+                              ? `${marksOnly
+                                ? 'Compare your answer with the published guidance, then choose the marks for each part.'
+                                : 'Select the points that appeared in your answer and use the published guidance to choose marks for the remaining parts.'} ${studyReview
+                                ? 'Then continue to the next question.'
+                                : 'This gives you a mark-based suggestion; you can still choose your own grade below.'}`
+                              : studyReview ? 'Tap every point that appeared in your answer, then continue to the next question.'
+                              : 'Tap every point that appeared in your answer. This gives you a mark-based suggestion; you can still choose your own grade below.'}
                         </p>
                       </div>
 
@@ -3863,7 +3875,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         ? <>No {rubricLabel} placement selected yet. Use the SEC grid above for a mark-based suggestion, or choose your own grade now.</>
                         : confidenceReview
                           ? <>Compare your response with the scheme, then choose how securely you answered. Marks are not calculated for this task.</>
-                          : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
+                          : hasMarkChoices
+                            ? <>{marksOnly ? 'No marks selected yet.' : 'Nothing selected yet.'} Use the guidance above for a mark-based suggestion, or choose your own grade now.</>
+                            : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
                       : isRubricCard(assessmentCard)
                         ? placementPending
                           ? assessmentCard.rubric.system === 'translation'
