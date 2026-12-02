@@ -70,7 +70,7 @@
         "O3",
         "O4"
       ],
-      "next": "Required-media save guard and untouched-versus-zero controls pass focused tests/types/lint; approved-frame visual review pending. Continue Classical anyN/openList bounded other-answer claims and published analytical criteria; retain held allocations as unscored practice."
+      "next": "Media guard/untouched-zero pushed1a8cc940; approved-frame20 tests/types pass. Browser46776825336 passes24 Agricultural Science cases, then test-only media locator failure; corrected rerun prepared. Classical bounded other-answer/paragraph fixes pass287 core,13 focused,26 existing route/language tests, configuredtypes/lint. Approved-frame review pending; authoring retains source-specific analytical criteria."
     },
     {
       "id": "final-verification",
@@ -94,8 +94,11 @@
     "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",
     "construction": "0d819c96 four-card source handoff delivered; follow-up dfca60d7 fixes complete-Q3 mirror with full original guide/60marks. Initial377tests and follow-up369tests/types/lint/replay pass. Reader regenerates on restored final source; design/live pending.",
     "maths": "e1a55b68 source handoff delivered: two question/four scheme-reader boundaries, required graph/values/units rules, whole FoundationQ6 retained.5188IDs/5184unchanged,294tests/types/lint/replay pass. Final reader/design/live pending.",
-    "appliedMaths": "16 question boundaries and five solution boundaries independently source-reviewed; 1581 IDs/order preserved, 1565 full objects unchanged, native Irish fields/Atlas rows unchanged. 367/368 first checks passed; existing historical-hash test updated to reader dual-hash proof, final rerun queued. Wider release is not accepted; 2015 Q2(ii/iii/iv) broad readers need follow-up."
+    "appliedMaths": "Source5228f4d6+23e5887c+703c6a25 delivered:19 own-question/eight own-answer boundaries.1581 IDs,1562 full objects unchanged; native Irish fields/marks/Atlas preserved.368 initial +357 follow-up tests, source replay and zero-open/orphan reconciliation pass. Reader final restored-input/approved-design/main/live checks pending."
   },
-  "approvedFrameRunnerEvidence": "agricultural-science-design-review.json",
+  "approvedFrameRunnerEvidence": [
+    "agricultural-science-design-review.json",
+    "shared-assessment-review.json"
+  ],
   "sharedAssessmentEvidence": "shared-assessment-review.json"
 }

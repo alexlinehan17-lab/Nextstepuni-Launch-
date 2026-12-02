@@ -413,15 +413,22 @@ export const showsRowMarks = (card: SecCard) =>
 /** A menu's saved picks that still name distinct, published options, at most
  *  the number the examiner marks. A duplicated or stale saved index never
  *  counts twice or manufactures credit. */
-const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = []) =>
-  [...new Set(picks)]
-    .filter(option => Number.isInteger(option) && option >= 0 && option < group.options.length);
-const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = []) =>
-  validOptionIndices(group, picks).slice(0, group.claimMax);
+// Negative indices are explicit other-answer slots, never an extension of
+// the scheme's example list. Differently priced named options require their
+// own reviewed award; openList alone cannot invent a price for those.
+const otherAnswerSlots = (row?: MarkRow): number => row?.kind === 'anyN' && row.openList
+  && !row.exactTermRequired && row.group && !row.group.optionMarks && !row.group.optionOf
+  ? row.group.claimMax : 0;
+const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
+  [...new Set(picks)].filter(option => Number.isInteger(option)
+    && ((option >= 0 && option < group.options.length)
+      || (option < 0 && option >= -otherAnswerSlots(row))));
+const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
+  validOptionIndices(group, picks, row).slice(0, group.claimMax);
 
 /** How many of a menu row's options the student has picked; 0 for any other row. */
 const menuPicks = (row: MarkRow, picks: Record<string, number[]>, id: string) =>
-  row.kind === 'anyN' && row.group ? selectedOptionIndices(row.group, picks[id]).length : 0;
+  row.kind === 'anyN' && row.group ? selectedOptionIndices(row.group, picks[id], row).length : 0;
 
 /**
  * Which mutually exclusive answer route the student has committed to, if any.
@@ -476,7 +483,7 @@ export function marksClaimed(
       // capped at its own price where it carries one (ladderGroupMarks): a
       // "1 mark only" option in a "3 + 1" menu earns 1 alone, and 3 + 1 with a
       // full answer. Without option prices it is the first steps, as before.
-      const selected = selectedOptionIndices(r.group, picks[id]);
+      const selected = selectedOptionIndices(r.group, picks[id], r);
       // A published answer-language or extraneous-material rule adjusts each
       // chosen answer on its own (Japanese, Russian), at its step in the
       // allocation. Cards without one score exactly as before.
@@ -487,11 +494,11 @@ export function marksClaimed(
             * answerCreditMultiplier(card, claims, id, option), 0);
       }
       if (r.group.perOptionSteps) {
-        return n + ladderGroupMarks({ ...r.group, perOptionSteps: r.group.perOptionSteps }, validOptionIndices(r.group, picks[id]));
+        return n + ladderGroupMarks({ ...r.group, perOptionSteps: r.group.perOptionSteps }, validOptionIndices(r.group, picks[id], r));
       }
       // Options priced one by one: every answer once, at the best of it claimed.
       const optionMarks = r.group.optionMarks;
-      if (optionMarks) return n + optionGroupMarks({ ...r.group, optionMarks }, validOptionIndices(r.group, picks[id]));
+      if (optionMarks) return n + optionGroupMarks({ ...r.group, optionMarks }, validOptionIndices(r.group, picks[id], r));
       // Distinct published options only: a duplicated saved index never pays twice.
       return n + claimedMarks(r.group, selected.length);
     }
@@ -943,9 +950,14 @@ const MarkRowView: React.FC<{
   // of them no way to say so.
   if (row.kind === 'anyN' && row.group) {
     const g = row.group;
-    const chosen = Math.min(picks.length, g.claimMax);
+    const others = otherAnswerSlots(row);
+    const options = [
+      ...g.options.map((text, optionIndex) => ({ text, optionIndex })),
+      ...Array.from({ length: others }, (_, index) => ({ text: `Other valid answer ${index + 1}`, optionIndex: -index - 1 })),
+    ];
+    const chosen = selectedOptionIndices(g, picks, row).length;
     const atCap = chosen >= g.claimMax;
-    const requiresAll = g.claimMax === g.options.length;
+    const requiresAll = !others && g.claimMax === g.options.length;
     const label = menuLabel(row);
     return (
       <MotionDiv
@@ -978,7 +990,7 @@ const MarkRowView: React.FC<{
                 card) has no value per option, and printed "undefined marks
                 each" on 34 shipped cards; it states the choice alone and the
                 card's footnote says how the marks are given. */}
-            {anyNHeading(g)}
+            {anyNHeading(others ? { ...g, options: options.map(option => option.text) } : g)}
           </span>
           {showMarks && (
             <span style={{
@@ -992,7 +1004,7 @@ const MarkRowView: React.FC<{
           )}
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 5 }}>
-          {g.options.map((option, oi) => {
+          {options.map(({ text: option, optionIndex: oi }) => {
             const on = picks.includes(oi);
             // A question marked "7 + 7 + 6" for three answers is carried as one
             // menu per ANSWER POSITION, each listing everything the examiner
@@ -1000,12 +1012,15 @@ const MarkRowView: React.FC<{
             // item you picked. Nothing stopped the same item being ticked in
             // two of those menus, which banked one answer twice and told the
             // student they had scored marks the examiner never gave.
-            const usedAlready = !on && takenElsewhere?.has(option);
+            const usedAlready = oi >= 0 && !on && takenElsewhere?.has(option);
             // A menu on a route the student did not take is locked like a
             // row is: its picks would score nothing (routes.ts).
             const disabled = blocked || (!on && (atCap || Boolean(usedAlready)));
             return (
               <React.Fragment key={oi}>
+              {oi === -1 && <p style={{ margin: '8px 0 4px', color: MUTED, font: `400 12px/1.45 ${SANS}` }}>
+                The scheme also accepts other valid answers. Count each different answer once.
+              </p>}
               <button
                 type="button"
                 onClick={() => onPick(id, oi)}
@@ -2695,6 +2710,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       };
       copyLanguageClaim(id);
       r.group?.options.forEach((_, optionIndex) => copyLanguageClaim(id, optionIndex));
+      for (let other = 1; other <= otherAnswerSlots(r); other++) copyLanguageClaim(id, -other);
       for (const part of r.parts ?? []) {
         const partId = partClaimId(id, part.id);
         out[partId] = claimOf(partId);

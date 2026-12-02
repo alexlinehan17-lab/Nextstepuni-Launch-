@@ -1,0 +1,25 @@
+{
+  "scope": [
+    "S9/T1 open illustrative any-N answers",
+    "S5/S16 Classical source paragraph breaks"
+  ],
+  "behavior": [
+    "Explicit other-answer slots share the published claim limit and equal/descending allocation with listed examples.",
+    "Existing named example indices remain unchanged; negative indices identify bounded other-answer slots. Duplicate, fractional, stale and out-of-range values cannot earn extra marks.",
+    "Exact-term and individually priced lists receive no inferred other-answer awards.",
+    "Other answers commit their route and retain source-authorized answer-language adjustments.",
+    "Classical source-verified line breaks now retain the same paragraph treatment as History and Music."
+  ],
+  "sourceOwnership": "Classical authoring retains all card wording, allocation/source reviews, source-specific analytical labels and paragraph data edits.",
+  "analyticalContract": "Existing fixed criterion rows with permittedMarks represent source-authorized full-range9+8+8 and10+10 awards; this patch does not change those cards or invent their criteria.",
+  "checks": {
+    "initialSixSuites": "287 tests pass; initial type failure was unsupported test-only selector option, corrected.",
+    "focusedFinal": "13 tests pass, including source-authorized language reduction on an unlisted answer; configured types and lint pass.",
+    "typesAndLint": "pass",
+    "existingRouteAndLanguageSuites": "26 tests/four files pass"
+  },
+  "pending": [
+    "Approved-frame source-specific phone/laptop/light/dark review",
+    "Final-main checks, merge and live verification"
+  ]
+}

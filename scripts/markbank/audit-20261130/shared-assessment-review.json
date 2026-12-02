@@ -39,5 +39,14 @@
   "limits": [
     "No new recording is hosted by this patch; hosting remains with the serving lane.",
     "Component checks do not certify every listening source or all audit issues."
-  ]
+  ],
+  "approvedFrame": {
+    "commit": "94ca81d39e7932615b53223eaa829d9f05cbbfcf",
+    "designCommit": "35d642236",
+    "focusedTests": 20,
+    "testTypes": "pass",
+    "browserRun": 46776825336,
+    "browserStatus": "24 Agricultural Science cases pass, including explicit-zero/unpriced-copy checks; first synthetic media case stopped on incorrect exact answer-button locator. Locator corrected; rerun pending.",
+    "mediaFixtureLimit": "Synthetic native media failure/recovery cases exercise runtime behavior; they do not certify an examination recording."
+  }
 }
