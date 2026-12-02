@@ -625,10 +625,6 @@
    "hex": 7,
    "rgb(": 1
   },
-  "components/ui/SystemState.tsx": {
-   "hex": 1,
-   "tailwind [#…]": 5
-  },
   "components/ui/controls.css": {
    "hex": 17
   },
