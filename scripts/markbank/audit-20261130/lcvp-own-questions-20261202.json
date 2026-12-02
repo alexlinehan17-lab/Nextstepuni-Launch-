@@ -1,0 +1,1516 @@
+{
+  "reviewedAt": "2026-12-02T17:16:52.493895+00:00",
+  "liveBeforeMain": "/assets/main-DNSnUARf.js",
+  "sourcePagesActuallyInspected": 14,
+  "ownCropsActuallyInspected": 12,
+  "allEightPublishedPdfsMatchOriginals": true,
+  "cards": [
+    {
+      "cardId": "lcvp-2020-cl-b1",
+      "authoredBefore": {
+        "id": "lcvp-2020-cl-b1",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "following-terms-6-marks-i-mentor",
+        "level": "common",
+        "year": 2020,
+        "section": "B",
+        "questionRef": "2020 CL Section B Q1",
+        "questionText": "Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill",
+        "stem": "Climate Entrepreneur In June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI). While sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings. Jim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems. Jim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business. Jim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with. Jim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "definitions",
+            "kind": "criterion",
+            "verbatim": "Explain three of the following terms",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "contextNote": "Choose THREE of FOUR original terms,1+1each; all four labels/models remain available. Complete original models: Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office. | Bookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process. | Sole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed. | Upskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2020 allocation; conflicting quotas explicitly held"
+        },
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL SOURCE",
+          "title": "Climate Entrepreneur — complete case study",
+          "pages": [
+            9
+          ],
+          "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context.",
+          "regions": [
+            {
+              "p": 9,
+              "r": [
+                0,
+                0.064679,
+                1,
+                0.894465
+              ]
+            }
+          ]
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original question",
+            "pages": [
+              10
+            ],
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context.",
+            "regions": [
+              {
+                "p": 10,
+                "r": [
+                  0,
+                  0.104926,
+                  1,
+                  0.899097
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "liveBeforeSha256": "553962c42439ff0ef4937ed990f0f439c67c0bffc4650799d410986d33407d8f",
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+        "set": {
+          "stem": null,
+          "sourceMaterial": {
+            "kind": "source-text",
+            "label": "CASE STUDY",
+            "title": "Climate Entrepreneur — complete case study",
+            "pages": [
+              9
+            ],
+            "regions": [
+              {
+                "p": 9,
+                "r": [
+                  0.08400256,
+                  0.11995249,
+                  0.91562788,
+                  0.89667458
+                ]
+              }
+            ],
+            "sourceFileid": "LC462CLP000EV",
+            "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+            "presentationNote": "The original printed material required for this question.",
+            "transcripts": {
+              "9": "Climate Entrepreneur\n\nIn June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts of the climate emergency on Ireland’s environment, society, economic and natural resources. Jim, a resident of Ballyglas, recently attended a meeting of his Local Community Group which has recently joined the Sustainable Energy Community Network and is working on an Energy Master Plan in partnership with Sustainable Energy Authority Ireland (SEAI).\n\nWhile sitting at this meeting, Jim realised that there were business opportunities involved in increasing the energy efficiency in homes. He learned that a key aim of the Climate Action Plan is to reduce Ireland’s dependency on fossil fuels. To achieve this, the installation of oil boilers will be banned by 2022 and gas boilers by 2025. In order to move from fossil fuels to renewable energy heating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be retrofitted into existing buildings.\n\nJim has worked as a qualified plumber for the last ten years. He enjoyed the job security that came with being an employee but has always aspired to setting up his own business one day. He believes he has the necessary skills to become an entrepreneur. After the meeting, he researched the new air to water heat pumps. He researched their sources, costs and installation criteria. He discovered he would need to upskill himself in order to meet the SEAI criteria to register as someone who can install heat pumps. He visited a house that had recently installed an air to water heat pump and spoke with the owners regarding their experience of this heating system. He met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI workshop on renewable energy heating systems.\n\nJim made an appointment with the Local Enterprise Office to discuss the risks, challenges and benefits of setting up his own company. He was assigned a business mentor who discussed the different options for establishing himself as a sole-trader, a partnership or setting up a public limited company. He learned about professional indemnity; employers insurance; health and safety legislation. They discussed location, staff requirements and promoting his business.\n\nJim’s mentor made him realise that preparation is the single most important thing he could do to ensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local Enterprise Office Start Your Own Business programme. This programme guides potential entrepreneurs through the various aspects of business planning. In particular, Jim should attend the module dealing with basic bookkeeping as this is something he is not familiar with.\n\nJim decided he was willing to take a risk and launched Jim’s Green Heating. He invested his personal savings in the business along with securing a small business loan from his local bank. Initially, he decided that he would set up as a sole-trader with a view to expansion if the business grows."
+            },
+            "transcriptInitiallyOpen": true
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "PRINTED QUESTION",
+              "title": "The printed question",
+              "pages": [
+                10
+              ],
+              "regions": [
+                {
+                  "p": 10,
+                  "r": [
+                    0.08400256,
+                    0.10213777,
+                    0.91562788,
+                    0.18171021
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2020 Common Level — © State Examinations Commission.",
+              "presentationNote": "The original printed material required for this question."
+            },
+            {
+              "kind": "marking-scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "The original marking guidance for this question",
+              "pages": [
+                7
+              ],
+              "regions": [
+                {
+                  "p": 7,
+                  "r": [
+                    0.08400256,
+                    0.11995249,
+                    0.91562788,
+                    0.84085511
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2020 Common Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this question.",
+              "documentKind": "scheme"
+            }
+          ],
+          "rows": [
+            {
+              "id": "definitions",
+              "kind": "criterion",
+              "verbatim": "Explain three of the following terms",
+              "marks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "contextNote": "Mentor: A mentor is a person who provides advice, guidance and support to a person while they are setting up and running their business. Where the knowledge, skills, insights and entrepreneurial capability of experienced business practitioners is matched with small business owner/managers who need practical and strategic one to one advice and guidance. The mentor contributes independent, informed observations and advice to aid decision making over a period of time. A free, trusted confidante. A mentor may be provided by the Local Enterprise Office.\n\nBookkeeping: It involves recording on a daily basis the financial transactions of the business. Transactions (debits and credits) include purchases, sales, receipts, and payments by an individual person or an organisation/corporation. Bookkeeping is the term used to refer to the preparation of accounts for a business. It is part of the accounting process.\n\nSole trader: A sole trader is a person who owns and runs their own business. Sole trader refers to the legal structure of the business, rather than the number of employees. As such, while a business registered as a sole trader might only consist of the owner, it might also consist of the owner and additional employees. They keep all the profits (if any). They make all the decisions but have unlimited liability, which means they could lose everything they have invested in the business, including personal assets if the business fails to succeed.\n\nUpskill: To learn new skills or to teach workers new skills. It focuses more on improving/updating worker’s skills so they can work within the same job. Upskilling requires an employee to enhance their value to his/her organisation by improving their current skill set.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 2,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "cropNames": [
+        "2020-case",
+        "2020-own-question",
+        "2020-own-scheme"
+      ]
+    },
+    {
+      "cardId": "lcvp-2021-cl-c6d",
+      "authoredBefore": {
+        "id": "lcvp-2021-cl-c6d",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-0",
+        "conceptId": "challenges-facing-organisation-result-poor-leadership",
+        "level": "common",
+        "year": 2021,
+        "section": "C",
+        "questionRef": "2021 CL Section C Q6(d)",
+        "questionText": "Describe three challenges facing an organisation as a result of poor leadership.",
+        "stem": "Effective leadership is essential for organisations to be successful.",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "criterion",
+            "verbatim": "Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1)",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "contextNote": "Choose any 3 distinct responses across the full pool. Original allocation: Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1) Each response follows the printed component ladder; do not count the same expansion twice.  Complete original guidance: 1. Loss of profits/decline in turnover/less successful/unmet targets. | 2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews online. | 3. Workers are not happy/poor morale/high staff turnover/poor industrial relations/absenteeism. | 4. Staff are demotivated/less productive/don’t know their roles. | 5. Lack of direction – employees are not aware of the goals of the company and the plans for the future. | 6. Lack of transparency and trust in the leadership leading to lack of respect. | 7. Lack of authority – inability to make decisions. | 8. Lack of communication within the workplace meaning jobs don’t get done. | 9. Lack of creativity/innovation.",
+            "parts": [
+              {
+                "id": "response-1",
+                "verbatim": "Response 1",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-2",
+                "verbatim": "Response 2",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "id": "response-3",
+                "verbatim": "Response 3",
+                "marks": 3,
+                "permittedMarks": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2021 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            35
+          ],
+          "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        }
+      },
+      "liveBeforeSha256": "47315e589624cbfe3497b0614c9bffc25c5cfacbe394722e9198dd4fb461ad58",
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+        "set": {
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "PRINTED QUESTION",
+            "title": "The printed question and necessary context",
+            "pages": [
+              33,
+              35
+            ],
+            "regions": [
+              {
+                "p": 33,
+                "r": [
+                  0.08400256,
+                  0.09976247,
+                  0.91562788,
+                  0.12351544
+                ]
+              },
+              {
+                "p": 35,
+                "r": [
+                  0.08400256,
+                  0.06413302,
+                  0.91562788,
+                  0.10332542
+                ]
+              }
+            ],
+            "sourceFileid": "LC462CLP000EV",
+            "attribution": "SEC LCVP Link Modules 2021 Common Level — © State Examinations Commission.",
+            "presentationNote": "The original printed material required for this question."
+          },
+          "rows": [
+            {
+              "id": "responses",
+              "kind": "criterion",
+              "verbatim": "Describe three challenges facing an organisation as a result of poor leadership. Three valid challenges 3 x 3marks (1+1+1)",
+              "marks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "contextNote": "1. Loss of profits/decline in turnover/less successful/unmet targets.\n\n2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews online.\n\n3. Workers are not happy/poor morale/high staff turnover/poor industrial relations/absenteeism.\n\n4. Staff are demotivated/less productive/don’t know their roles.\n\n5. Lack of direction – employees are not aware of the goals of the company and the plans for the future.\n\n6. Lack of transparency and trust in the leadership leading to lack of respect.\n\n7. Lack of authority – inability to make decisions.\n\n8. Lack of communication within the workplace meaning jobs don’t get done.\n\n9. Lack of creativity/innovation.",
+              "parts": [
+                {
+                  "id": "response-1",
+                  "verbatim": "Response 1",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-2",
+                  "verbatim": "Response 2",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "id": "response-3",
+                  "verbatim": "Response 3",
+                  "marks": 3,
+                  "permittedMarks": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            }
+          ],
+          "additionalSourceMaterials": [
+            {
+              "kind": "marking-scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "The original marking guidance for this question",
+              "pages": [
+                21
+              ],
+              "regions": [
+                {
+                  "p": 21,
+                  "r": [
+                    0.08400256,
+                    0.04750594,
+                    0.91562788,
+                    0.33491686
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2021 Common Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this question.",
+              "documentKind": "scheme"
+            }
+          ]
+        }
+      },
+      "cropNames": [
+        "2021-shared-stem",
+        "2021-own-question",
+        "2021-own-scheme"
+      ]
+    },
+    {
+      "cardId": "lcvp-2023-cl-a6",
+      "authoredBefore": {
+        "id": "lcvp-2023-cl-a6",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-0-3",
+        "conceptId": "will-odhran-ensure-molly-s-work",
+        "level": "common",
+        "year": 2023,
+        "section": "A",
+        "questionRef": "2023 CL Section A Q6",
+        "questionText": "How will Odhran ensure that Molly’s work placement is meaningful? Give reasons for your answers.",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "historical-award",
+            "kind": "point",
+            "verbatim": "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3. 6 marks Three valid reasons 2 x 3 marks (0/3)",
+            "marks": null,
+            "contextNote": "The final scheme awarded SIX marks to ALL candidates for a misplaced question. This historical award is not an answer-dependent practice tariff. The same block also prints Three valid reasons beside 2 x 3 marks (0/3). Compare your complete answer with the marking guidance. This practice question is unscored."
+          },
+          {
+            "id": "model-1",
+            "kind": "point",
+            "verbatim": "Sending on Job spec/ Job description/what the work involves",
+            "marks": null
+          },
+          {
+            "id": "model-2",
+            "kind": "point",
+            "verbatim": "Schedule for the week",
+            "marks": null
+          },
+          {
+            "id": "model-3",
+            "kind": "point",
+            "verbatim": "Training given in a variety of tasks",
+            "marks": null
+          },
+          {
+            "id": "model-4",
+            "kind": "point",
+            "verbatim": "Health and safety/PPE",
+            "marks": null
+          },
+          {
+            "id": "model-5",
+            "kind": "point",
+            "verbatim": "Respecting employment legislation/no discrimination/treat the student as a full-time employee",
+            "marks": null
+          },
+          {
+            "id": "model-6",
+            "kind": "point",
+            "verbatim": "Appoints a mentor to answer any questions she has/ provides feedback",
+            "marks": null
+          },
+          {
+            "id": "model-7",
+            "kind": "point",
+            "verbatim": "Time to interview people in the job/gather information on career path",
+            "marks": null
+          },
+          {
+            "id": "model-8",
+            "kind": "point",
+            "verbatim": "Provide a variety of tasks to broaden the experience",
+            "marks": null
+          }
+        ],
+        "tariffModel": {
+          "kind": "questionTotal",
+          "notation": "Original 2023 allocation; historical universal award retained for A6"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2023 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2023 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original Career Investigation sequence with its sound before answering. Follow the original printed viewing instructions. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "liveBeforeSha256": "0fa13a8d1f780c7ddffe8a42f6ee52c8bfe3c270eff8cdc65c20973d3f4fddf9",
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+        "set": {
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "PRINTED QUESTION",
+            "title": "The printed question",
+            "pages": [
+              6
+            ],
+            "regions": [
+              {
+                "p": 6,
+                "r": [
+                  0.08400256,
+                  0.08194774,
+                  0.91562788,
+                  0.12470309
+                ]
+              }
+            ],
+            "sourceFileid": "LC462CLP000EV",
+            "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+            "presentationNote": "The original printed material required for this question."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "VIEWING INSTRUCTIONS",
+              "title": "The original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "regions": [
+                {
+                  "p": 3,
+                  "r": [
+                    0.08400256,
+                    0.13539192,
+                    0.91562788,
+                    0.26009501
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2023 Common Level — © State Examinations Commission.",
+              "presentationNote": "The original printed material required for this question."
+            },
+            {
+              "kind": "marking-scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "The original marking guidance for this question",
+              "pages": [
+                5
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.08398844,
+                    0.06532687,
+                    0.91547402,
+                    0.34563855
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2023 Common Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this question.",
+              "documentKind": "scheme"
+            }
+          ],
+          "rows": [
+            {
+              "id": "historical-award",
+              "kind": "point",
+              "verbatim": "Award 6 marks to all candidates due to the incorrect positioning of this question under the heading for Part 2 rather than for Part 3.\n\n6 marks\nThree valid reasons\n2 x 3 marks (0/3)",
+              "marks": null,
+              "contextNote": "Everyone received six marks in the original exam because this question was misplaced. Compare your answer with the original guidance. This practice question is unscored."
+            },
+            {
+              "id": "model-1",
+              "kind": "point",
+              "verbatim": "Sending on Job spec/ Job description/what the work involves",
+              "marks": null
+            },
+            {
+              "id": "model-2",
+              "kind": "point",
+              "verbatim": "Schedule for the week",
+              "marks": null
+            },
+            {
+              "id": "model-3",
+              "kind": "point",
+              "verbatim": "Training given in a variety of tasks",
+              "marks": null
+            },
+            {
+              "id": "model-4",
+              "kind": "point",
+              "verbatim": "Health and safety/PPE",
+              "marks": null
+            },
+            {
+              "id": "model-5",
+              "kind": "point",
+              "verbatim": "Respecting employment legislation/no discrimination/treat the student as a full-time employee",
+              "marks": null
+            },
+            {
+              "id": "model-6",
+              "kind": "point",
+              "verbatim": "Appoints a mentor to answer any questions she has/ provides feedback",
+              "marks": null
+            },
+            {
+              "id": "model-7",
+              "kind": "point",
+              "verbatim": "Time to interview people in the job/gather information on career path",
+              "marks": null
+            },
+            {
+              "id": "model-8",
+              "kind": "point",
+              "verbatim": "Provide a variety of tasks to broaden the experience",
+              "marks": null
+            }
+          ],
+          "answerPresentation": "reference"
+        }
+      },
+      "cropNames": [
+        "2023-own-question",
+        "2023-viewing-instructions",
+        "2023-own-scheme"
+      ]
+    },
+    {
+      "cardId": "lcvp-2026-cl-a6",
+      "authoredBefore": {
+        "id": "lcvp-2026-cl-a6",
+        "subjectId": "lcvp",
+        "topicId": "lcvp-link-modules-1-1",
+        "conceptId": "a6",
+        "level": "common",
+        "year": 2026,
+        "section": "A",
+        "questionRef": "2026 CL Section A Q6",
+        "questionText": "Why does Aisling consult with staff?",
+        "stem": "",
+        "figureKey": "",
+        "labelKey": [],
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "responses",
+            "kind": "anyN",
+            "verbatim": "Why does Aisling consult with staff? 6 marks 3@2m",
+            "marks": 6,
+            "openList": true,
+            "group": {
+              "claimMax": 3,
+              "perOption": 2,
+              "options": [
+                "They are making the goods / meeting the customers / keeping things running day to day",
+                "It helps build trust between her and her employees / makes the business more efficient",
+                "It encourages problem solving / to get solutions / to make the best decisions / brings new ideas / incentives on commission",
+                "It keeps everyone motivated/allows all employees to feel an important part of the business",
+                "When making changes / keeps everyone on the same page / in line"
+              ]
+            },
+            "contextNote": "Choose any 3 distinct responses across the complete original pool. Each response receives 2 or 0 marks; no other partial marks are specified."
+          }
+        ],
+        "tariffModel": {
+          "kind": "fixed",
+          "notation": "Original 2026 allocation; complete source guidance retained"
+        },
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "OFFICIAL SOURCE",
+          "title": "Original question",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+          "presentationNote": "Read the complete original source and question in context."
+        },
+        "videoMaterial": {
+          "kind": "source-video",
+          "label": "OFFICIAL VIDEO",
+          "title": "2026 LCVP audiovisual examination",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC462CLP031EV.mov",
+          "secFileid": "LC462CLP031EV.mov",
+          "attribution": "State Examinations Commission — original 2026 Common Level English audiovisual recording.",
+          "presentationNote": "Watch the original sequence with its sound before answering. The paper allows three minutes to read Section A, then the complete sequence, its three parts, and the complete sequence again. Use the original source link if embedded playback is unavailable."
+        },
+        "additionalSourceMaterials": [
+          {
+            "kind": "source-question",
+            "label": "OFFICIAL SOURCE",
+            "title": "Original audiovisual instructions",
+            "pages": [
+              3
+            ],
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "Read the complete original source and question in context."
+          }
+        ]
+      },
+      "liveBeforeSha256": "d3c2b60fc45ccfb6f312460ee563bacd5c7bfdbe309543ea9223e968b588d7e9",
+      "correction": {
+        "reason": "Original paper and scheme visually inspected. Keep only the own task, required shared context and original guidance. Restore readable original paragraphs and remove authoring-only prose; preserve every published allocation and card identity.",
+        "set": {
+          "sourceMaterial": {
+            "kind": "source-question",
+            "label": "PRINTED QUESTION",
+            "title": "The printed question",
+            "pages": [
+              6
+            ],
+            "regions": [
+              {
+                "p": 6,
+                "r": [
+                  0.08400256,
+                  0.06413302,
+                  0.91562788,
+                  0.09026128
+                ]
+              }
+            ],
+            "sourceFileid": "LC462CLP000EV",
+            "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+            "presentationNote": "The original printed material required for this question."
+          },
+          "additionalSourceMaterials": [
+            {
+              "kind": "source-question",
+              "label": "VIEWING INSTRUCTIONS",
+              "title": "The original audiovisual instructions",
+              "pages": [
+                3
+              ],
+              "regions": [
+                {
+                  "p": 3,
+                  "r": [
+                    0.08400256,
+                    0.11163895,
+                    0.91562788,
+                    0.25059382
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2026 Common Level — © State Examinations Commission.",
+              "presentationNote": "The original printed material required for this question."
+            },
+            {
+              "kind": "marking-scheme",
+              "label": "ORIGINAL MARKING GUIDANCE",
+              "title": "The original marking guidance for this question",
+              "pages": [
+                5
+              ],
+              "regions": [
+                {
+                  "p": 5,
+                  "r": [
+                    0.12094336,
+                    0.06057583,
+                    0.91547402,
+                    0.2826872
+                  ]
+                }
+              ],
+              "sourceFileid": "LC462CLP000EV",
+              "attribution": "SEC LCVP Link Modules 2026 Common Level marking scheme — © State Examinations Commission.",
+              "presentationNote": "The original marking guidance for this question.",
+              "documentKind": "scheme"
+            }
+          ]
+        }
+      },
+      "cropNames": [
+        "2026-own-question",
+        "2026-viewing-instructions",
+        "2026-own-scheme"
+      ]
+    }
+  ],
+  "runtimeAccepted": true,
+  "visualAccepted": false,
+  "live": false,
+  "videoNote": "2026 verified hosted original has correct full-source fingerprint and exact public metadata range; native playback unverified.2023 official video remains an explicit separate media check. No video identity/address changed.",
+  "regions": [
+    {
+      "name": "2020-case",
+      "year": 2020,
+      "kind": "exampapers",
+      "page": 9,
+      "rect": [
+        50,
+        101,
+        545,
+        755
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.08400256,
+          0.11995249,
+          0.91562788,
+          0.89667458
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-case.png",
+      "imageSha256": "fedb87ff4c3dc45f0f4ca0a2bda95c7f39644b6c7a619a62b9cc335d66fae021",
+      "dpi": 144,
+      "text": "Climate Entrepreneur \nIn June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts \nof the climate emergency on Ireland’s environment, society, economic and natural resources.  Jim, \na resident of Ballyglas, recently attended a meeting of his Local Community Group which has \nrecently joined the Sustainable Energy Community Network and is working on an Energy Master \nPlan in partnership with Sustainable Energy Authority Ireland (SEAI).  \nWhile sitting at this meeting, Jim realised that there were business opportunities involved in \nincreasing the energy efficiency in homes.  He learned that a key aim of the Climate Action Plan is \nto reduce Ireland’s dependency on fossil fuels.  To achieve this, the installation of oil boilers will be \nbanned by 2022 and gas boilers by 2025.  In order to move from fossil fuels to renewable energy \nheating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be \nretrofitted into existing buildings.  \nJim has worked as a qualified plumber for the last ten years.  He enjoyed the job security that \ncame with being an employee but has always aspired to setting up his own business one day.  He \nbelieves he has the necessary skills to become an entrepreneur.  After the meeting, he researched \nthe new air to water heat pumps.  He researched their sources, costs and installation criteria.  He \ndiscovered he would need to upskill himself in order to meet the SEAI criteria to register as \nsomeone who can install heat pumps.  He visited a house that had recently installed an air to \nwater heat pump and spoke with the owners regarding their experience of this heating system.  \nHe met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI \nworkshop on renewable energy heating systems.   \nJim made an appointment with the Local Enterprise Office to discuss the risks, challenges and \nbenefits of setting up his own company.  He was assigned a business mentor who discussed the \ndifferent options for establishing himself as a sole-trader, a partnership or setting up a public \nlimited company.  He learned about professional indemnity; employers insurance; health and \nsafety legislation.  They discussed location, staff requirements and promoting his business. \nJim’s mentor made him realise that preparation is the single most important thing he could do to \nensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local \nEnterprise Office Start Your Own Business programme.  This programme guides potential \nentrepreneurs through the various aspects of business planning.  In particular, Jim should attend \nthe module dealing with basic bookkeeping as this is something he is not familiar with.   \nJim decided he was willing to take a risk and launched Jim’s Green Heating.  He invested his \npersonal savings in the business along with securing a small business loan from his local bank.  \nInitially, he decided that he would set up as a sole-trader with a view to expansion if the business \ngrows. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2020-own-question",
+      "year": 2020,
+      "kind": "exampapers",
+      "page": 10,
+      "rect": [
+        50,
+        86,
+        545,
+        153
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.08400256,
+          0.10213777,
+          0.91562788,
+          0.18171021
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-own-question.png",
+      "imageSha256": "501f573a7080b495215dba517c7b38486bb9f02949ad9e6ab6a2ccef1f93dcb1",
+      "dpi": 144,
+      "text": "Q.1 Explain three of the following terms.  \n \n \n \n \n             (6 marks) \n \n \n(i)  mentor \n \n \n \n \n \n(iii) sole trader \n \n(ii) bookkeeping \n \n \n \n \n(iv) upskill \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2020-own-scheme",
+      "year": 2020,
+      "kind": "markingschemes",
+      "page": 7,
+      "rect": [
+        50,
+        101,
+        545,
+        708
+      ],
+      "region": {
+        "p": 7,
+        "r": [
+          0.08400256,
+          0.11995249,
+          0.91562788,
+          0.84085511
+        ]
+      },
+      "source": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-own-scheme.png",
+      "imageSha256": "3313047827ccdb4d13259a018c80e6c5f035f67e732d4441725cdace57060472",
+      "dpi": 144,
+      "text": "Q.1  Explain three of the following terms  \n \n               \n \nThree valid answers    \n \n \n \n \n \n \n            3 x 2 marks (1+1) \n \nMentor:  \nA mentor is a person who provides advice, guidance and support to a person while \nthey are setting up and running their business. \n \nWhere the knowledge, skills, insights and entrepreneurial capability of experienced \nbusiness practitioners is matched with small business owner/managers who need \npractical and strategic one to one advice and guidance. \nThe mentor contributes independent, informed observations and advice to aid \ndecision making over a period of time. \nA free, trusted confidante.  \nA mentor may be provided by the Local Enterprise Office. \n \n \n \n \nBookkeeping: It involves recording on a daily basis the financial transactions of the business. \n \n \nTransactions (debits and credits) include purchases, sales, receipts, and payments \n \n \nby an individual person or an organisation/corporation. \n \n \nBookkeeping is the term used to refer to the preparation of accounts for a business. \n \n \nIt is part of the accounting process. \n \n \n \nSole trader: \nA sole trader is a person who owns and runs their own business. \n \nSole trader refers to the legal structure of the business, rather than the \nnumber of employees. \n \nAs such, while a business registered as a sole trader might only consist of the \nowner, it might also consist of the owner and additional employees. \n \nThey keep all the profits (if any). \n \nThey make all the decisions but have unlimited liability, which means they \ncould lose everything they have invested in the business, including personal \nassets if the business fails to succeed.   \n \n \n \nUpskill: \nTo learn new skills or to teach workers new skills. \nIt focuses more on improving/updating worker’s skills so they can work within the \n \nsame job.  \nUpskilling requires an employee to enhance their value to his/her organisation by \nimproving their current skill set. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2021-shared-stem",
+      "year": 2021,
+      "kind": "exampapers",
+      "page": 33,
+      "rect": [
+        50,
+        84,
+        545,
+        104
+      ],
+      "region": {
+        "p": 33,
+        "r": [
+          0.08400256,
+          0.09976247,
+          0.91562788,
+          0.12351544
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-shared-stem.png",
+      "imageSha256": "af761e563d92fa980cb6ec3c68f278a42b1cf732b79c8095d5d825cd5335eb18",
+      "dpi": 144,
+      "text": "Effective leadership is essential for organisations to be successful. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2021-own-question",
+      "year": 2021,
+      "kind": "exampapers",
+      "page": 35,
+      "rect": [
+        50,
+        54,
+        545,
+        87
+      ],
+      "region": {
+        "p": 35,
+        "r": [
+          0.08400256,
+          0.06413302,
+          0.91562788,
+          0.10332542
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-own-question.png",
+      "imageSha256": "b0e7e2feff7a8deec7b72d77ee665498612521accb791b2a9f40ebd92642ec50",
+      "dpi": 144,
+      "text": "(d) \nDescribe three challenges facing an organisation as a result of poor leadership. \n \n \n \n \n \n \n \n \n \n \n \n \n \n (9 marks) \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2021-own-scheme",
+      "year": 2021,
+      "kind": "markingschemes",
+      "page": 21,
+      "rect": [
+        50,
+        40,
+        545,
+        282
+      ],
+      "region": {
+        "p": 21,
+        "r": [
+          0.08400256,
+          0.04750594,
+          0.91562788,
+          0.33491686
+        ]
+      },
+      "source": "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+      "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-own-scheme.png",
+      "imageSha256": "0a9a873f980a7a3e128482f84229b01dc0e8355b3cd4a14008424f1cb144bcf7",
+      "dpi": 144,
+      "text": "(d)\nDescribe three challenges facing an organisation as a result of poor leadership.\nThree valid challenges          \n3 x 3marks (1+1+1) \n1. Loss of profits/decline in turnover/less successful/unmet targets.\n2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews \nonline.\n3. Workers are not happy/poor morale/high staff turnover/poor industrial\nrelations/absenteeism.\n4. Staff are demotivated/less productive/don’t know their roles.\n5. Lack of direction – employees are not aware of the goals of the company and the plans \nfor the future.\n6. Lack of transparency and trust in the leadership leading to lack of respect.\n7. Lack of authority – inability to make decisions.\n8. Lack of communication within the workplace meaning jobs don’t get done.\n9. Lack of creativity/innovation. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2023-own-question",
+      "year": 2023,
+      "kind": "exampapers",
+      "page": 6,
+      "rect": [
+        50,
+        69,
+        545,
+        105
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.08400256,
+          0.08194774,
+          0.91562788,
+          0.12470309
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-own-question.png",
+      "imageSha256": "4cdb2476179031f3b46b7a95db30fa5198682e02b703d13fff7c02cd8db31024",
+      "dpi": 144,
+      "text": "Q.6  How will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.              \n \n \n \n \n \n(6 marks) \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2023-viewing-instructions",
+      "year": 2023,
+      "kind": "exampapers",
+      "page": 3,
+      "rect": [
+        50,
+        114,
+        545,
+        219
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.08400256,
+          0.13539192,
+          0.91562788,
+          0.26009501
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-viewing-instructions.png",
+      "imageSha256": "4d76ad0ab246bb5747642771b6f8c2a4ed437494e6bc561e785f6a7ef31c1ada",
+      "dpi": 144,
+      "text": " \nYou will have three minutes to read the questions in Section A. \n \nYou will be shown a DVD with a Career Investigation as the theme. \n \nYou will see the DVD three times. \no The first showing will include the whole sequence. \no It will then be shown in three parts.  After each part is shown, you will be given time to \nwrite your answers in the appropriate section of the answer book. \no You will then see the entire DVD sequence again. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2023-own-scheme",
+      "year": 2023,
+      "kind": "markingschemes",
+      "page": 5,
+      "rect": [
+        50,
+        55,
+        545,
+        291
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.08398844,
+          0.06532687,
+          0.91547402,
+          0.34563855
+        ]
+      },
+      "source": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-own-scheme.png",
+      "imageSha256": "9fb7fcf0a861d95313424212bf860dc70260948ae81c71097dd15aa42dbb38f2",
+      "dpi": 144,
+      "text": "Q.6  \nHow will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.  \n \nAward 6 marks to all candidates due to the incorrect positioning of this question under the heading \nfor Part 2 rather than for Part 3.         \n \n  \n \n \n \n \n \n \n \n \n6 marks  \n \nThree valid reasons   \n \n \n \n \n \n \n2 x 3 marks (0/3) \n \n1. Sending on Job spec/ Job description/what the work involves \n2. Schedule for the week \n3. Training given in a variety of tasks \n4. Health and safety/PPE \n5. Respecting employment legislation/no discrimination/treat the student as a full-time employee \n6. Appoints a mentor to answer any questions she has/ provides feedback \n7. Time to interview people in the job/gather information on career path \n8.  Provide a variety of tasks to broaden the experience \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2026-own-question",
+      "year": 2026,
+      "kind": "exampapers",
+      "page": 6,
+      "rect": [
+        50,
+        54,
+        545,
+        76
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.08400256,
+          0.06413302,
+          0.91562788,
+          0.09026128
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-own-question.png",
+      "imageSha256": "bb6331c754860ca1adf6bd899d9d2086fcc3d4eb2791fb003184038cdd0f0dba",
+      "dpi": 144,
+      "text": "Q.6  Why does Aisling consult with staff? \n(6 marks) \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2026-viewing-instructions",
+      "year": 2026,
+      "kind": "exampapers",
+      "page": 3,
+      "rect": [
+        50,
+        94,
+        545,
+        211
+      ],
+      "region": {
+        "p": 3,
+        "r": [
+          0.08400256,
+          0.11163895,
+          0.91562788,
+          0.25059382
+        ]
+      },
+      "source": "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-viewing-instructions.png",
+      "imageSha256": "e32d0c9ab172b45c54281791d6a3e1b4f5a9bdb290577721ad22bca1f4788437",
+      "dpi": 144,
+      "text": " \nYou will have three minutes to read the questions in Section A. \n \nYou will be shown a DVD with A Local Business as the theme. \n \nYou will see the sequence three times. \no The first showing will include the whole sequence. \no It will then be shown in three parts.  After each part is shown, you will be given time to \nwrite your answers in the appropriate section of the answer book. \no You will then see the entire DVD sequence again. \n",
+      "actuallyInspected": true
+    },
+    {
+      "name": "2026-own-scheme",
+      "year": 2026,
+      "kind": "markingschemes",
+      "page": 5,
+      "rect": [
+        72,
+        51,
+        545,
+        238
+      ],
+      "region": {
+        "p": 5,
+        "r": [
+          0.12094336,
+          0.06057583,
+          0.91547402,
+          0.2826872
+        ]
+      },
+      "source": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-own-scheme.png",
+      "imageSha256": "8499a1552caa3c54c4b4206efaf0b6e7a19308b4f30251b540b03906dcbf9dab",
+      "dpi": 144,
+      "text": "Q.6  \nWhy does Aisling consult with staff? \n \n \n \n6 marks  \n \n \n \n \n \n \n \n \n \n \n3@2m \n \n1. They are making the goods / meeting the customers / keeping things running day      \n     to day \n2. It helps build trust between her and her employees / makes the business more      \n     efficient \n3. It encourages problem solving / to get solutions / to make the best decisions /     \n     brings new ideas / incentives on commission \n4. It keeps everyone motivated/allows all employees to feel an important part of      \n     the business \n5. When making changes / keeps everyone on the same page / in line \n",
+      "actuallyInspected": true
+    }
+  ],
+  "publishedOriginals": [
+    {
+      "year": 2020,
+      "kind": "exampapers",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2020%2Fpaper%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 486980,
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2020,
+      "kind": "markingschemes",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2020%2Fscheme%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 445308,
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2021,
+      "kind": "exampapers",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2021%2Fpaper%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 633771,
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2021,
+      "kind": "markingschemes",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2021%2Fscheme%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 1615488,
+      "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2023,
+      "kind": "exampapers",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2023%2Fpaper%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 562897,
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2023,
+      "kind": "markingschemes",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2023%2Fscheme%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 550437,
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2026,
+      "kind": "exampapers",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2026%2Fpaper%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 486785,
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "matchesOriginal": true
+    },
+    {
+      "year": 2026,
+      "kind": "markingschemes",
+      "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Flink-modules%2F2026%2Fscheme%2FLC462CLP000EV.pdf?alt=media",
+      "status": 200,
+      "bytes": 520597,
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "matchesOriginal": true
+    }
+  ],
+  "sourcePages": [
+    {
+      "year": 2020,
+      "kind": "exampapers",
+      "page": 9,
+      "source": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-exampapers-09.png",
+      "imageSha256": "ed590900c22c58e9dc17142ea4fbc5d430d9c5e8997f45d701876e2789d5a3fc",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2020 \n9 \n \nLink Modules Examination \n \n \n \nClimate Entrepreneur \nIn June 2019, the Government of Ireland launched the Climate Action Plan to address the impacts \nof the climate emergency on Ireland’s environment, society, economic and natural resources.  Jim, \na resident of Ballyglas, recently attended a meeting of his Local Community Group which has \nrecently joined the Sustainable Energy Community Network and is working on an Energy Master \nPlan in partnership with Sustainable Energy Authority Ireland (SEAI).  \nWhile sitting at this meeting, Jim realised that there were business opportunities involved in \nincreasing the energy efficiency in homes.  He learned that a key aim of the Climate Action Plan is \nto reduce Ireland’s dependency on fossil fuels.  To achieve this, the installation of oil boilers will be \nbanned by 2022 and gas boilers by 2025.  In order to move from fossil fuels to renewable energy \nheating systems, 600,000 heat pumps will be installed by 2030, of which 400,000 will be \nretrofitted into existing buildings.  \nJim has worked as a qualified plumber for the last ten years.  He enjoyed the job security that \ncame with being an employee but has always aspired to setting up his own business one day.  He \nbelieves he has the necessary skills to become an entrepreneur.  After the meeting, he researched \nthe new air to water heat pumps.  He researched their sources, costs and installation criteria.  He \ndiscovered he would need to upskill himself in order to meet the SEAI criteria to register as \nsomeone who can install heat pumps.  He visited a house that had recently installed an air to \nwater heat pump and spoke with the owners regarding their experience of this heating system.  \nHe met with a Technical Advisor from SEAI who recommended that Jim would attend a SEAI \nworkshop on renewable energy heating systems.   \nJim made an appointment with the Local Enterprise Office to discuss the risks, challenges and \nbenefits of setting up his own company.  He was assigned a business mentor who discussed the \ndifferent options for establishing himself as a sole-trader, a partnership or setting up a public \nlimited company.  He learned about professional indemnity; employers insurance; health and \nsafety legislation.  They discussed location, staff requirements and promoting his business. \nJim’s mentor made him realise that preparation is the single most important thing he could do to \nensure his business gets off the ground. His mentor suggested that Jim should sign up to the Local \nEnterprise Office Start Your Own Business programme.  This programme guides potential \nentrepreneurs through the various aspects of business planning.  In particular, Jim should attend \nthe module dealing with basic bookkeeping as this is something he is not familiar with.   \nJim decided he was willing to take a risk and launched Jim’s Green Heating.  He invested his \npersonal savings in the business along with securing a small business loan from his local bank.  \nInitially, he decided that he would set up as a sole-trader with a view to expansion if the business \ngrows. \n \n  Section B                                           Case Study                                          30 marks \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2020,
+      "kind": "exampapers",
+      "page": 10,
+      "source": "paper-trail-corpus/exampapers/2020/LC462CLP000EV.pdf",
+      "sha256": "2834437686d332ead96ce729989f46b8018dd2b3348914b5e55c45a9beeeef37",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-exampapers-10.png",
+      "imageSha256": "ecde6339225e66306642ec0e8e3e9412be76d266625f9eb15fc4544acd640180",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2020 \n10 \n \nLink Modules Examination \n \nAnswer all three questions.  \n \nQ.1 Explain three of the following terms.  \n \n \n \n \n             (6 marks) \n \n \n(i)  mentor \n \n \n \n \n \n(iii) sole trader \n \n(ii) bookkeeping \n \n \n \n \n(iv) upskill \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2020,
+      "kind": "markingschemes",
+      "page": 7,
+      "source": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-markingschemes-07.png",
+      "imageSha256": "bb34eebc33406234f28094b40510222efc1464bd9b8e7e455f623b98b86f26c7",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": " \n7 \n  \n   Section B  \n \n \n       Case Study \n \n \n \n      30 marks \n \n \n \nQ.1  Explain three of the following terms  \n \n               \n \nThree valid answers    \n \n \n \n \n \n \n            3 x 2 marks (1+1) \n \nMentor:  \nA mentor is a person who provides advice, guidance and support to a person while \nthey are setting up and running their business. \n \nWhere the knowledge, skills, insights and entrepreneurial capability of experienced \nbusiness practitioners is matched with small business owner/managers who need \npractical and strategic one to one advice and guidance. \nThe mentor contributes independent, informed observations and advice to aid \ndecision making over a period of time. \nA free, trusted confidante.  \nA mentor may be provided by the Local Enterprise Office. \n \n \n \n \nBookkeeping: It involves recording on a daily basis the financial transactions of the business. \n \n \nTransactions (debits and credits) include purchases, sales, receipts, and payments \n \n \nby an individual person or an organisation/corporation. \n \n \nBookkeeping is the term used to refer to the preparation of accounts for a business. \n \n \nIt is part of the accounting process. \n \n \n \nSole trader: \nA sole trader is a person who owns and runs their own business. \n \nSole trader refers to the legal structure of the business, rather than the \nnumber of employees. \n \nAs such, while a business registered as a sole trader might only consist of the \nowner, it might also consist of the owner and additional employees. \n \nThey keep all the profits (if any). \n \nThey make all the decisions but have unlimited liability, which means they \ncould lose everything they have invested in the business, including personal \nassets if the business fails to succeed.   \n \n \n \nUpskill: \nTo learn new skills or to teach workers new skills. \nIt focuses more on improving/updating worker’s skills so they can work within the \n \nsame job.  \nUpskilling requires an employee to enhance their value to his/her organisation by \nimproving their current skill set. \n \n \n \n \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2020,
+      "kind": "markingschemes",
+      "page": 8,
+      "source": "paper-trail-corpus/markingschemes/2020/LC462CLP000EV.pdf",
+      "sha256": "64a81c98ffb5ac3bd511c23e4f0215c8c5a06430c7332496123d8adcd9cf90c4",
+      "image": "/tmp/markbank-lcvp-source-20261202/2020-markingschemes-08.png",
+      "imageSha256": "07a03b4914771787053a0f99d50cd406f13a2b39923bf67f0fc29d88460788db",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": " \n8 \nQ.2  \n(i) Describe three key pieces of essential research Jim carried out when considering \nsetting up his own business.    \n \nThree valid answers    \n \n \n \n \n \n \n            3 x 2 marks (1+1) \n \n1. Jim researched the new air to water heat pumps, he researched the sources, costs and \ninstallation criteria of the heat pumps. \n2. He visited a house that had installed one of the new pumps so that he could see it.  \n3. He spoke with the home owners about their experience of the pumps. \n4. He met with a Technical Advisor from SEAI/meeting/discussion with LEO. \n \n \n \nQ.2  (ii) Describe three ways Jim could promote his business and give an advantage of each \nmethod chosen. \n \n     \n \nThree valid answers    \n \n \n \n \n \n \n            3 x 2 marks (1+1) \n \n1. Create a memorable brand image & logo  \nthis will get the business noticed/instantly  \n \n \n \n \n \n \n \nrecognisable. \n \n2. Create a website   \n \n \n \npeople will be able to read about his service. \n \n3. Use social media apps/blogpost  \n \nwhich brings the business to younger people. \n \n4. Have a special offer/introductory offer  \nsecure some initial customers.  \n \n5.  Set up an email  \n \n \n \nemail potential customers with offers/details. \n \n6.  Visit trade shows  \n \n \n \nallows for public to view the product and get \n \n \n \n \n \n \n \n \ninformation. \n \n7.  Social media contest/giveaways  \n \neasy way to connect with customers \n \n8.  Host an event  \n \n \n \n \npeople will see the product and have an  \n \n \n \n \n \n \n \n \nopportunity to speak with a representative \n \n9.  Local sponsorship \n \n \n \nlocal people will become more aware of his  \n \n \n \n \n \n \nbusiness/more likely to support his business. \n \n10.  Flyers and posters and noticeboards  \n \ncheap, easy, quick, seen in the local area. \n \n11.   Etc. \n \nQ.3 \n(i) Describe the importance to the success of the business of three of the topics discussed   \n                  by Jim with the mentor, other than promoting his own business. \n \nThree valid answers    \n \n \n \n \n \n \n            3 x 2 marks (1+1) \n \nSole trader or PLC: Jim needs to know the advantages and disadvantages of each option.   \nHe needs to be aware that as a sole trader he would be held personally liable for the company’s \ndebts/PLC has the advantage of limited liability for the company’s debts.   \nIt is easier to set up as a sole trader compared to setting up as a PLC where it is more complicated. \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2021,
+      "kind": "exampapers",
+      "page": 34,
+      "source": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-exampapers-34.png",
+      "imageSha256": "d4a3b32a6eeac49abaa4279425351d9e9df9b91336be2854ce1b2080085a9f92",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2021  \n34 \nLink Modules Examination  \n(c) \nDescribe four ways an organisation can ensure its employees remain motivated. \n \n  \n \n \n \n \n \n \n \n \n \n \n (8 marks) \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2021,
+      "kind": "exampapers",
+      "page": 35,
+      "source": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-exampapers-35.png",
+      "imageSha256": "9baa3824390356edbe3f7609a2e4213a48528568559b5fb1af17063159bf9c99",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2021  \n35 \nLink Modules Examination  \n(d) \nDescribe three challenges facing an organisation as a result of poor leadership. \n \n \n \n \n \n \n \n \n \n \n \n \n \n (9 marks) \n \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2021,
+      "kind": "markingschemes",
+      "page": 21,
+      "source": "paper-trail-corpus/markingschemes/2021/LC462CLP000EV.pdf",
+      "sha256": "3ac15fb1ca2dc4c37401c3f5d9472323c51d07e04e285bd16905469efe37ca98",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-markingschemes-21.png",
+      "imageSha256": "43f09adb6109076a67cb45f0d1629c5f4340b182ec26e1afbf51e330007799c2",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "21 \n(d)\nDescribe three challenges facing an organisation as a result of poor leadership.\nThree valid challenges          \n3 x 3marks (1+1+1) \n1. Loss of profits/decline in turnover/less successful/unmet targets.\n2. Reputation is affected/loss of customers/bad experience/contact media/bad reviews \nonline.\n3. Workers are not happy/poor morale/high staff turnover/poor industrial\nrelations/absenteeism.\n4. Staff are demotivated/less productive/don’t know their roles.\n5. Lack of direction – employees are not aware of the goals of the company and the plans \nfor the future.\n6. Lack of transparency and trust in the leadership leading to lack of respect.\n7. Lack of authority – inability to make decisions.\n8. Lack of communication within the workplace meaning jobs don’t get done.\n9. Lack of creativity/innovation. \nQ. 7  A business wants to expand into online sales.\n(a)\nGive two reasons why a business would move to selling online?\nTwo valid reasons  \n               2 + 2 marks \n1. Can be set up in a short amount of time\n2. Low set-up cost\n3. Low operation costs\n4. Reach new customers/increase customer base\n5. Quick and efficient selling\n6. Potential for rapid growth\n7. State of the Economy - Covid-19 effect\n8. Competitors moving online\n9. Increase profits\n10. Ease stress \n(b)\nOutline the supports available to business owners wishing to develop their business.\nThree valid answers \n             3 x 2 marks (1+1) \n1. Mentoring\n \nservices\n2. Offers grants/loans\n3. Gives\n \nadvice\n4. Training\n \ncourses\n5. Grants for feasibility studies\n6. Provide premises\n7. Capital grants for equipment\n8. Networking \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "kind": "exampapers",
+      "page": 3,
+      "source": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-exampapers-03.png",
+      "imageSha256": "ed764324d4ddf34cf6bcee611970d281b2411ec5fc0cdb302e102c6a5e8c43a3",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2023  \n3 \nLink Modules Examination  \n \n \n \n \n \nYou will have three minutes to read the questions in Section A. \n \nYou will be shown a DVD with a Career Investigation as the theme. \n \nYou will see the DVD three times. \no The first showing will include the whole sequence. \no It will then be shown in three parts.  After each part is shown, you will be given time to \nwrite your answers in the appropriate section of the answer book. \no You will then see the entire DVD sequence again. \n \nAnswer all eight questions on the pages that follow.  This page may be used for notes.  \n \n \n \n \n  Section A                                         Audio Visual                                        30 marks \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "kind": "exampapers",
+      "page": 6,
+      "source": "paper-trail-corpus/exampapers/2023/LC462CLP000EV.pdf",
+      "sha256": "b14f72edc63c2909a24bc0dc116c823cf8910ddb17e00eccf7afb1cbcf26b492",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-exampapers-06.png",
+      "imageSha256": "e756eca9fa67676978b698fd8c7dd3ba5ffb9017bc284435c8e4dac2898bc9b1",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2023  \n6 \nLink Modules Examination  \n \nQ.6  How will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.              \n \n \n \n \n \n(6 marks) \n \n \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2023,
+      "kind": "markingschemes",
+      "page": 5,
+      "source": "paper-trail-corpus/markingschemes/2023/LC462CLP000EV.pdf",
+      "sha256": "6e8b6ebb225d2da4f49034a547c37310bc2b775772f81c7b663636508d5aaa67",
+      "image": "/tmp/markbank-lcvp-source-20261202/2023-markingschemes-05.png",
+      "imageSha256": "f7b6ae0b8becab1518ea6442d90697a6a4aa14e1dcdfcc4f8eb8b11e0a9765ad",
+      "size": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "text": "4 \n \n \nQ.6  \nHow will Odhran ensure that Molly’s work placement is meaningful? \nGive reasons for your answers.  \n \nAward 6 marks to all candidates due to the incorrect positioning of this question under the heading \nfor Part 2 rather than for Part 3.         \n \n  \n \n \n \n \n \n \n \n \n6 marks  \n \nThree valid reasons   \n \n \n \n \n \n \n2 x 3 marks (0/3) \n \n1. Sending on Job spec/ Job description/what the work involves \n2. Schedule for the week \n3. Training given in a variety of tasks \n4. Health and safety/PPE \n5. Respecting employment legislation/no discrimination/treat the student as a full-time employee \n6. Appoints a mentor to answer any questions she has/ provides feedback \n7. Time to interview people in the job/gather information on career path \n8.  Provide a variety of tasks to broaden the experience \n \n \nQ.7 \nExplain two reasons why interpersonal skills are so important in the workplace. \n \n  \n \n \n \n \n \n \n \n \n6 marks \n \n  \n \n \n \n \n \n \n \n \n2 x 3 marks (1 +1 + 1) \nTwo valid reasons \n1.  Clients - Core part of the job when meeting clients so they will listen to your feedback \nBeing able to negotiate and offer alternatives if something is not in budget is a big part of the job \n2.  Co Workers – as part of a team clear communication is essential so everyone is on the same \npage/problems can be aired and resolved quickly \n \n \nAny relevant stakeholder in the work place \n \nQ.8  \nHow does Meitheal Ltd benefit from a diverse workforce? \n \n \n \n \n \n    \n \n \n \n \n \n \n \n \n \n6 marks  \nThree valid answers/no repetition of expansions \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n3 x 2 marks (1+1) \n \n  \n \n \n \n \n \n \n \n \n \nState + benefit \n \n1. Attract good workers who will stay with the company/reduces cost of training staff/less \nemployee turnover \n2. People from different backgrounds will have a different outlook and viewpoint/aids decision \nmaking \n3. Employees share/learn from each other/ new up-to-date techniques and approaches/learn new \nskills/mentoring/languages /company providing the best possible service to its customers \n4. Reputation could improve and benefit a business/Competitive advantage/better public image \n5. Happier employees/more creative/more productive \n6. Greater understanding of customers/improved customer satisfaction/customers will \nrecommend the business to other potential customers \n7. Different work attitudes will have a positive effect on others/ attract new customers \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2026,
+      "kind": "exampapers",
+      "page": 3,
+      "source": "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-exampapers-03.png",
+      "imageSha256": "f943e62b979219674e430e1543e9eb6e07edf979ed1f04d3b28f3372d153c232",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2026  \n3 \nLink Modules Examination  \n \n \n \nYou will have three minutes to read the questions in Section A. \n \nYou will be shown a DVD with A Local Business as the theme. \n \nYou will see the sequence three times. \no The first showing will include the whole sequence. \no It will then be shown in three parts.  After each part is shown, you will be given time to \nwrite your answers in the appropriate section of the answer book. \no You will then see the entire DVD sequence again. \nAnswer all eight questions on the pages that follow. This page may be used for notes. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSection A \nAudio Visual \n30 marks \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2026,
+      "kind": "exampapers",
+      "page": 6,
+      "source": "paper-trail-corpus/exampapers/2026/LC462CLP000EV.pdf",
+      "sha256": "c1b319abcee8521b3c272f87b0230768a9e5082dc2526958b16df1203e35bd50",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-exampapers-06.png",
+      "imageSha256": "83169a6e5a15cdbf26b2fdb80a0671a1d02009da5e4e5251ba88e3415fb01fd8",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2026  \n6 \nLink Modules Examination  \nQ.6  Why does Aisling consult with staff? \n(6 marks) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2026,
+      "kind": "markingschemes",
+      "page": 5,
+      "source": "paper-trail-corpus/markingschemes/2026/LC462CLP000EV.pdf",
+      "sha256": "49251a890b2998d216ed02dacf5edd657c0918984a19f09a4db4f5a7579efb4e",
+      "image": "/tmp/markbank-lcvp-source-20261202/2026-markingschemes-05.png",
+      "imageSha256": "d76a0157a1f366a6ba29f273119b8049fdca5cdb699e3f1ba342f5d65dcae071",
+      "size": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "text": "4 \n \nQ.6  \nWhy does Aisling consult with staff? \n \n \n \n6 marks  \n \n \n \n \n \n \n \n \n \n \n3@2m \n \n1. They are making the goods / meeting the customers / keeping things running day      \n     to day \n2. It helps build trust between her and her employees / makes the business more      \n     efficient \n3. It encourages problem solving / to get solutions / to make the best decisions /     \n     brings new ideas / incentives on commission \n4. It keeps everyone motivated/allows all employees to feel an important part of      \n     the business \n5. When making changes / keeps everyone on the same page / in line \n \n \nQ.7  \nWhy does Aisling prefer not to make staff redundant? \n \n6 marks  \n                                                                                                                          \n3@2m (1+1) \n \n 1. Hiring/training staff is expensive/time-consuming / \n     when the economy improves she doesn’t have to retrain staff \n2. Hurts morale and productivity of those still working in the business / high staff  \n     turnover is unproductive \n3. Encourages loyalty among staff / her turnover of staff is very low / she has had     \n     the same staff for years \n4. Don’t lose staff as they are an asset to the business / new staff take time to settle      \n    in \n \n \n \n \n \n \n \n \n \n \n \n \nQ.8  \nDescribe the factors that contribute to the success of a business.       6 marks  \n \n \n \n \n \n \n \n \n \n         \n      3@2m (1+1) \nNo repetition of expansions \n \n1. Managing finance / not living outside your means, applies this to her business as \nwell / money put aside to fall back on \n2. Good quality product/service / USP / good aftersales service \n3. Interest in your project / passions \n4. Good staff relations /staff wellbeing / investing in your people/staff, changing \nwork practices before making people redundant / staff’s ability to work as a \nteam \n5. Customer loyalty / support from the community \n6. Resilience / Ability to adapt / innovation \n7. Open communication \n8. Marketing/sales \n9. Proper planning / having a good business plan and reviewing it regularly \n10. Winning awards / getting recognition from the industry you operate in \n11. Good management / ability to motivate employees / to diversify if needed \n12. Etc. \n \n \n \n \n \n",
+      "actuallyInspected": true
+    },
+    {
+      "year": 2021,
+      "kind": "exampapers",
+      "page": 33,
+      "source": "paper-trail-corpus/exampapers/2021/LC462CLP000EV.pdf",
+      "sha256": "483769937547e57f5de2e552b0b850efb929cb1cfc3bf67fdc421665b6ea6445",
+      "image": "/tmp/markbank-lcvp-source-20261202/2021-exampapers-33.png",
+      "imageSha256": "84db7d560ff5a69312f1cdd9fe28d1163cf92753eacc0e1663f707408ce6ce27",
+      "size": [
+        595.219970703125,
+        842.0
+      ],
+      "text": "Leaving Certificate Vocational Programme 2021  \n33 \nLink Modules Examination  \nQ.6  \n25 marks \n \nEffective leadership is essential for organisations to be successful. \n \n(a) \nWhy do organisations need a leader?  \n \n \n \n \n \n (4 marks) \n \n \n \n \n(b) \nOutline the personal characteristics that make leaders effective.                                   \n (4 marks) \n \n  \n \n \n               \n \n",
+      "actuallyInspected": true
+    }
+  ],
+  "videoSourceReplay": {
+    "source": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/tmp/pdfs/lcvp-review/2026-main/LC462CLP031EV.mov",
+    "fullOriginalSha256": "a53c8a8f51e7c4f6817c4528c99ad5fb0d9a6b1f87e7acc5e01b15a563d3eeaa",
+    "originalBytes": 458947916,
+    "hostedRangeStatus": 206,
+    "hostedMetadataMatchesOriginal": true,
+    "videoCodec": "avc1",
+    "audioCodec": "mp4a",
+    "fullPlaybackVerified": false,
+    "nativeGate": "CUA browser host unavailable and Chrome cgWindowNotFound at17:08; no sign-in or alternate UI access attempted."
+  },
+  "runtimeAcceptanceScope": "499 unique local checks across 15 suites; types/lint/source replay/canonical rebuild. Media unit events are simulations; actual playback and approved design remain pending."
+}

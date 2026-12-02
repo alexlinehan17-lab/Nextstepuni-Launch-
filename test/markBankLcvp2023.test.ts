@@ -40,7 +40,7 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(c.rows.every(r => r.marks == null && !r.parts?.length && !r.group)).toBe(true);
     expect(c.rows[0].verbatim).toContain('Award 6 marks to all candidates');
     expect(c.rows[0].verbatim).toContain('Part 2 rather than for Part 3.');
-    expect(c.rows[0].verbatim).toContain('Three valid reasons 2 x 3 marks (0/3)');
+    expect(c.rows[0].verbatim.replace(/\s+/g, ' ')).toContain('Three valid reasons 2 x 3 marks (0/3)');
     expect(c.rows[0].contextNote).toContain('This practice question is unscored');
     expect(c.rows[1].verbatim).toContain('Sending on Job spec');
     expect(c.rows[8].verbatim).toContain('broaden the experience');
