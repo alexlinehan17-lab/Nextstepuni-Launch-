@@ -1,6 +1,6 @@
 # All 25 audit categories and CARD-STANDARD section 11
 
-Source review for six 2026 Higher responses: Q2(a) Feature/Temple, Q3(a)/(b), Q4(a) Speaker/Addressee. Four final regions were visually inspected. The first two-card checkpoint passed 336 checks; the extension checks are running after exact reference and visual figure-order repairs. All 516 base objects and joins must remain unchanged. These are source/test dispositions, not release acceptance. Independent review, current approved-design review and live verification remain pending.
+Source review for six 2026 Higher responses: Q2(a) Feature/Temple, Q3(a)/(b), Q4(a) Speaker/Addressee. Four final regions were visually inspected. The first two-card checkpoint passed 336 checks; the current-main extension passes 342 checks, configured test types and lint after exact reference and visual figure-order repairs. All 516 base objects and joins must remain unchanged. These are source/test dispositions, not release acceptance. Independent review, current approved-design review and live verification remain pending.
 
 | Category | Source disposition and remaining check |
 | --- | --- |
@@ -25,13 +25,15 @@ Source review for six 2026 Higher responses: Q2(a) Feature/Temple, Q3(a)/(b), Q4
 | O2 — Accounting apostrophe copy | Aeneas’ and god’s apostrophes are exact from the paper. |
 | O3 — Readable revealed answers | Short answer rows retain the correct matching descriptions; visual readability remains pending. |
 | O4 — Remove app-added question underlining | No app-added underlining. |
-| T1 — Pooled and whole-question scoring scope | Fixed whole-task totals 2 and 4 reconcile with two/four independent one-mark responses. All four and sixteen Q3 zero/partial/full score combinations pass; each of four identification responses uses only its explicit 0/full fixed allocation. Final extension checks pending. |
+| T1 — Pooled and whole-question scoring scope | Fixed whole-task totals 2 and 4 reconcile with two/four independent one-mark responses. All four and sixteen Q3 zero/partial/full score combinations pass; each of four identification responses uses only its explicit 0/full fixed allocation. All 342 extension checks pass. |
 | T2 — Position plus matching reason | This is direct description/name matching, with one published mark for each association, not a position-plus-reason tariff. |
 | T3 — Inferred or provisional allocations | No inferred or provisional mark. The paper’s Q3 total is not divided; both scheme subpart allocations are explicit. |
 | T4 — Invalid numeric mark options | Only fixed one-mark claims. All 4 and 16 claim combinations pass against the printed maxima. |
 
 Section 11: the card holds only its own question. Image C is required by both tasks; Q3(b) retains its own whole matching table. Adjacent (a)/(c), answer areas, page furniture and unrelated scheme entries do not enter either card. All four final regions were visually inspected before their corresponding cards were written.
 
-The printed instruction is typed once, followed by its table through the existing non-solution figure slot. Image C is inline above it. The table excludes the repeated instruction and never replaces typed prompt/stem. Both headings and all empty cells remain in original print. The approved-design screenshots exposed the previous table-before-command ordering; it is being corrected, not accepted.
+The printed instruction is typed once, followed by its table through the existing non-solution figure slot. Image C is inline above it. The table excludes the repeated instruction and never replaces typed prompt/stem. Both headings and all empty cells remain in original print. The approved-design screenshots exposed the previous table-before-command ordering; its repaired order passes automated geometry and four-mode screenshot inspection in run 46773935085; final scrolling/panning acceptance remains pending.
 
 Section 11 extension: each Q2/Q4 card contains its own exact clause only. The other identification ask and Q2(b)/(c), Q4(b), answer boxes and unrelated scheme entries are absent. Image B and the full Odyssey passage are necessary shared context and remain complete. All four final regions were visually checked. Sources, marks, topic filing and zero/full controls have individual test coverage; release dispositions above remain pending where stated.
+
+2 December follow-up: all six question, selected-answer and original-reader four-mode comparisons from run46773935085 inspected. Exact published scores and selection reset pass. See approved-design-second-pass.json for the scoped findings; no full visual acceptance until tall-source scrolling, phone grid panning and shared S5/S16 paragraph breaks are resolved. All25categories and section11 remain required.

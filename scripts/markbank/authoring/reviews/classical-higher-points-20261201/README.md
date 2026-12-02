@@ -37,13 +37,20 @@ Q3(b) changes only the displayed figures as specified above. The four further
 cards are new. No #462 or #467 card data is silently included in this branch.
 `verify.mjs` proves these full-object boundaries before refreshing any count pin.
 
-The extension builds 522 cards (246 Higher, 276 Ordinary), with zero dropped or
-unplaced. Full checks are running after the visual placement repair. The first
-extension run passed 341 of 342 checks; the remaining check rejected four
-unsupported reference suffixes. Those were corrected to the established suffix
-grammar, not waived. Its original failure log is retained. The next run includes
-all fixed-point zero/full cases, all four/sixteen Q3 score combinations, source
-boundaries, preservation, coverage, curriculum and Atlas checks, types and lint.
+The current-main extension builds 522 cards (246 Higher, 276 Ordinary), with
+zero dropped or unplaced. All 342 checks across six files, configured test types
+and lint pass. The first extension run passed 341 of 342 checks; the remaining
+check rejected four unsupported reference suffixes. Those were corrected to
+the established suffix grammar, not waived. The original failure is retained.
+The required full-deck provenance test is queued on exact release 3044ca28b,
+using a complete CI asset checkout rather than the intentionally sparse local tree.
+
+Approved-design run 46773935085 passed all 24 cases with zero browser errors
+or writes. Its 184 screenshots and 18 four-mode comparisons are retained in the
+shared REVIEW directory. `approved-design-second-pass.json` records actual
+visual inspection. The repaired table order and selected answers pass that
+inspection; tall source/task scrolling, phone grid panning and shared paragraph
+separation remain explicit follow-ups before final visual acceptance.
 
 Coverage is a parser measurement, not subject completion. The baseline uses the
 current 66-entry, 2,599-leaf scope; its open leaves and census flags remain
