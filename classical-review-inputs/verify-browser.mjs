@@ -215,11 +215,19 @@ try {
     await trigger.click();
     const dialog = frame.locator('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
     const sourceCount = source.pages.length;
-    const waitForSources = () => frame.waitForFunction(count => {
+    const pageRegions = source.pages.map((p, index) => !source.regions?.length ? [{ p }]
+      : Array.isArray(source.regions[0]) ? [{ p, r: source.regions[index] }]
+      : source.regions.filter(region => region.p === p));
+    const expectedRenders = pageRegions.map(regions => regions.length);
+    assert.ok(expectedRenders.every(count => count > 0), `${name}: every source page has its own regions`);
+    const waitForSources = () => frame.waitForFunction(counts => {
       const dialog = document.querySelector('[role="dialog"][aria-labelledby="mb-source-reader-title"]');
-      const renders = [...(dialog?.querySelectorAll('canvas[role="img"], .mb-source-reader-paper img') ?? [])];
-      return renders.length === count && renders.every(el => el.width > 0 && el.height > 0 && (el.tagName !== 'IMG' || el.complete));
-    }, sourceCount, { timeout: 90000 });
+      const slides = [...(dialog?.querySelectorAll('.mb-source-reader-slide') ?? [])];
+      return slides.length === counts.length && slides.every((slide, index) => {
+        const renders = [...slide.querySelectorAll('canvas[role="img"], .mb-source-reader-paper img')];
+        return renders.length === counts[index] && renders.every(el => el.width > 0 && el.height > 0 && (el.tagName !== 'IMG' || el.complete));
+      });
+    }, expectedRenders, { timeout: 90000 });
     await waitForSources();
     assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0, `${name}: source rendered`);
     const renderedPages = await dialog.locator('canvas[role="img"], .mb-source-reader-paper img').evaluateAll(elements => elements.map(element => ({
@@ -232,7 +240,7 @@ try {
     const readerBottom = await readerPan.evaluate(el => { el.scrollTop = el.scrollHeight; return { top: el.scrollTop, maximum: el.scrollHeight - el.clientHeight }; });
     assert.ok(Math.abs(readerBottom.top - readerBottom.maximum) <= 1, `${name}: complete source bottom reachable`);
     await page.screenshot({ path: resolve(output, `${name}-${prefix}-bottom.png`), animations: 'disabled' });
-    const readerPages = [];
+    const readerPages = [], renderedRegions = [];
     const goToSource = async index => {
       if (sourceCount > 1) {
         await dialog.getByRole('button', { name: `Go to source page ${index + 1}`, exact: true }).click();
@@ -245,6 +253,19 @@ try {
     };
     for (let index = 0; index < sourceCount; index++) {
       const pan = await goToSource(index);
+      const fragments = pan.locator('canvas[role="img"], .mb-source-reader-paper img');
+      assert.equal(await fragments.count(), expectedRenders[index], `${name}: all page ${index + 1} fragments`);
+      for (let fragment = 0; fragment < expectedRenders[index]; fragment++) {
+        const item = fragments.nth(fragment);
+        await item.scrollIntoViewIfNeeded();
+        const dimensions = await item.evaluate(el => ({ width: el.getBoundingClientRect().width, height: el.getBoundingClientRect().height, bitmapWidth: el.width, bitmapHeight: el.height }));
+        const region = pageRegions[index][fragment];
+        if (batch === 'ordinaryGuidance2010' && source.kind !== 'source-illustration' && region.r && region.r[2] - region.r[0] < .12) {
+          assert.ok(dimensions.height <= (region.r[3] - region.r[1]) * 842 * 3, `${name}: narrow source text remains at a readable scale, never fitted into a giant glyph`);
+        }
+        await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}-region-${fragment + 1}.png`), animations: 'disabled' });
+        renderedRegions.push({ page: source.pages[index], fragment, region, dimensions });
+      }
       if (sourceCount > 1) {
         await pan.evaluate(el => { el.scrollTop = 0; el.scrollLeft = 0; });
         await page.screenshot({ path: resolve(output, `${name}-${prefix}-page-${index + 1}.png`), animations: 'disabled' });
@@ -271,7 +292,7 @@ try {
     }
     await dialog.locator('.mb-source-reader-close').click();
 
-      return { source, renderedPages, readerBottom, readerPages };
+      return { source, renderedPages, readerBottom, readerPages, expectedRenders, renderedRegions };
     };
     const sourceButton = source => frame.locator('.mb-source-material-trigger').filter({ hasText: source.label });
     const isScheme = source => source.documentKind === 'scheme' || ['marking-scheme', 'source-scheme'].includes(source.kind);
@@ -279,7 +300,7 @@ try {
     for (const source of additional.filter(isScheme)) {
       assert.equal(await sourceButton(source).count(), 0, `${name}: marking guidance absent before reveal`);
     }
-    const { renderedPages, readerBottom, readerPages } = await readSource(card.sourceMaterial, 'reader', frame.locator('.mb-source-material-trigger').first());
+    const { renderedPages, readerBottom, readerPages, expectedRenders, renderedRegions } = await readSource(card.sourceMaterial, 'reader', frame.locator('.mb-source-material-trigger').first());
     const additionalReaders = [];
     for (const [index, source] of additional.filter(source => !isScheme(source)).entries()) {
       assert.equal(await sourceButton(source).count(), 1, `${name}: unique own illustration reader`);
@@ -528,7 +549,7 @@ try {
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
     }
     const themeEnd = await readTheme();
-    results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
+    results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, expectedRenders, renderedRegions, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks });
     console.log(`CLASSICAL ${name}: exact question, real source reader and marking scheme opened`);
   }
   assert.equal(results.length, cases.length * 4);

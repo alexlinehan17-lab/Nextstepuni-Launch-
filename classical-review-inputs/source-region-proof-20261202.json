@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-02T17:44:11.138851+00:00",
+  "failedRun": 46933134791,
+  "artifact": 15636545467,
+  "artifactSha256": "381da8e309a2206759ea184a786808a74c012fc0eb18bd643ecd3397b623b924",
+  "observedFailure": "Horseback own5mark region enlarged900pxwide/1968pxhigh; actual failure.png inspection. Harness simultaneously miscounted pages as canvases.",
+  "correctedAssertions": [
+    "Require every region on each source page to render with nonzero dimensions.",
+    "Capture and record each source fragment separately.",
+    "At100percent, assert narrow nonfigure source regions do not grow beyond3times native A4height.",
+    "Retain existing timeout, full page/zoom/panning/complete-guidance and persisted-theme assertions."
+  ],
+  "applicationSourceAndStylesChanged": false,
+  "sharedReaderCorrectionPending": true,
+  "visualAccepted": false,
+  "neverMergeQA": true
+}
