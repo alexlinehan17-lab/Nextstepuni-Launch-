@@ -27,8 +27,19 @@ for (const subject of subjects) {
 const modelPath = 'components/PaperTrail/atlasModel.ts';
 assert.deepEqual(await readFile(resolve(source, modelPath)), await readFile(resolve(approved, modelPath)));
 
+// The pinned design predates the reviewed Classical additions. Transplant
+// exact generated outputs and their existing assets; never synthesize cards
+// or edit generated counts. Only the reviewed subjects are accepted below.
+const classicalFiles = git(source, 'ls-tree', '-r', '--name-only', 'HEAD', '--',
+  'components/MarkBank/cards/classical-studies', 'public/exam-figures/classical-studies').split('\n').filter(Boolean);
+const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json', 'components/MarkBank/cards/sizes.json'];
+const expectedDataChanges = additionalData.filter(path => {
+  try { return git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`); }
+  catch { return false; } // A new copied asset is untracked in the isolated checkout.
+});
 const copied = {};
 for (const path of [
+  ...additionalData,
   ...subjects.map(subject => `data/atlasModel/${subject}.json`),
   'test/fixtures/atlasCoveredParentRows.json',
   'test/fixtures/atlasCoveredParentNavigation.json',
@@ -79,11 +90,11 @@ const focus = beforeFocus.replace(originalFocus, repairedFocus);
 await writeFile(resolve(approved, focusPath), focus);
 
 const changedTracked = git(approved, 'diff', '--name-only').split('\n').filter(Boolean).sort();
-const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), componentPath, cssPath, focusPath].sort();
-assert.deepEqual(changedTracked, expectedTracked, 'Only five exact models, the bounded row adaptation and the identical focus repair change tracked design files');
+const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), ...expectedDataChanges, componentPath, cssPath, focusPath].sort();
+assert.deepEqual(changedTracked, expectedTracked, 'Only exact reviewed data, the bounded Practice/row adaptation and identical focus repair change tracked files');
 const report = {
   at: new Date().toISOString(), sourceHead: git(source, 'rev-parse', 'HEAD'), approvedDesign: designCommit,
-  cardTrees, copied, unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
+  cardTrees, copied, exactCurrentClassicalTree: git(source, 'rev-parse', 'HEAD:components/MarkBank/cards/classical-studies'), unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
   changedTracked, componentBefore: hash(beforeComponent), componentAfter: hash(component),
   cssBefore: hash(beforeCss), cssAfter: hash(css), focusBefore: hash(beforeFocus), focusAfter: hash(focus),
   adaptation: 'One test selector, equivalent responsive grid and identical idempotent topic filter setup and exact own-card Practice action; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',
