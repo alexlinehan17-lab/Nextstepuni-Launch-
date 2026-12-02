@@ -86,6 +86,27 @@ try {
       await page.screenshot({ path: resolve(output, `${name}-source-${card.sourceMaterial.pages[i]}-bottom.png`), animations: 'disabled' });
       pages.push({ page: card.sourceMaterial.pages[i], bottom });
     }
+    if (width === 390) {
+      const zoom = dialog.getByRole('button', { name: 'Zoom in', exact: true });
+      while (await zoom.isEnabled()) await zoom.click();
+      await frame.waitForFunction(() => [...document.querySelectorAll('[role="dialog"][aria-labelledby="mb-source-reader-title"] canvas[role="img"]')].every(el => el.width >= 700));
+      for (let i = 0; i < 3; i++) {
+        await dialog.getByRole('button', { name: `Go to source page ${i + 1}`, exact: true }).click();
+        await frame.waitForFunction(index => { const t = document.querySelector('.mb-source-reader-track'); return t && Math.abs(t.scrollLeft - index * t.clientWidth) <= 1; }, i);
+        const pan = dialog.locator('.mb-source-reader-page-pan').nth(i);
+        for (const edge of ['left-top', 'right-bottom']) {
+          const position = await pan.evaluate((el, edge) => {
+            el.scrollTop = edge === 'left-top' ? 0 : el.scrollHeight;
+            el.scrollLeft = edge === 'left-top' ? 0 : el.scrollWidth;
+            return { x: el.scrollLeft, y: el.scrollTop, maxX: el.scrollWidth - el.clientWidth, maxY: el.scrollHeight - el.clientHeight };
+          }, edge);
+          assert.ok(Math.abs(position.x - (edge === 'left-top' ? 0 : position.maxX)) <= 1);
+          assert.ok(Math.abs(position.y - (edge === 'left-top' ? 0 : position.maxY)) <= 1);
+          await page.screenshot({ path: resolve(output, `${name}-source-${card.sourceMaterial.pages[i]}-200-${edge}.png`), animations: 'disabled' });
+          pages.push({ page: card.sourceMaterial.pages[i], zoom: 2, edge, position });
+        }
+      }
+    }
     await dialog.locator('.mb-source-reader-close').click();
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
     const scheme = frame.locator('.mb-scheme-reveal');
@@ -96,8 +117,15 @@ try {
       assert.ok(normal(await section.innerText()).includes(criterion.label));
       assert.ok(normal(await section.innerText()).includes('/ 15'));
       for (const band of criterion.bands) for (const text of band.guidance) assert.ok(normal(await section.innerText()).includes(normal(text)));
-      await section.scrollIntoViewIfNeeded();
-      await page.screenshot({ path: resolve(output, `${name}-scheme-${criterion.id}.png`), animations: 'disabled' });
+      await section.locator('h4').scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-scheme-${criterion.id}-heading.png`), animations: 'disabled' });
+      const bands = section.locator('.mb-french-band');
+      for (let n = 0; n < await bands.count(); n++) {
+        await bands.nth(n).scrollIntoViewIfNeeded();
+        await page.screenshot({ path: resolve(output, `${name}-scheme-${criterion.id}-band-${n + 1}.png`), animations: 'disabled' });
+      }
+      await section.locator('.mb-french-score').scrollIntoViewIfNeeded();
+      await page.screenshot({ path: resolve(output, `${name}-scheme-${criterion.id}-controls.png`), animations: 'disabled' });
     }
     results.push({ name, rendered, pages, unchangedCriterionMaximums: [15, 15] });
     console.log(`PASS ${name}`);
