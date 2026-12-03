@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T19:21:34.225659+00:00",
+  "at": "2026-12-03T19:28:20.354034+00:00",
   "status": "PORTABLE_SOURCE_CHECKPOINT_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
   "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
   "packets": [
@@ -70,15 +70,15 @@
     {
       "topic": "roman-art",
       "tasks": 14,
-      "sourceProposalSha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28",
+      "sourceProposalSha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635",
       "sourceOnly": true,
       "independentSourceReview": "Pending concrete independent reconciliation",
       "runtimeImported": false
     }
   ],
   "proposedTasks": 78,
-  "sourceArtifacts": 801,
-  "sourceManifestSha256": "00e6e61573ee096c810b5fefb8d76d4cf7b50431e2571d9122f91ad9bcfb656c",
+  "sourceArtifacts": 802,
+  "sourceManifestSha256": "2f3a251c3d8f17fb717d79180651a4be7a24a55bc66f429a838c093228402750",
   "sourceOnly": true,
   "noSubjectCompletionClaim": true,
   "remaining": [
@@ -95,5 +95,11 @@
     "checkpointSha256": "93a3eb69f385a8ac14f89c6186c58b63016c7f08a290baa6d8e13104fcbef330",
     "sourceManifestSha256": "f8605fa184c6608a1dbb3556c63ada7c9c3d7a91c338db95e7f9f2ee6143ae12",
     "all692PriorArtifactsPreservedByteExact": true
+  },
+  "formattingSuccessor": {
+    "priorHead": "670c5ce0ad900238e49c787c63baa679d9cc6b33",
+    "receipt": "roman-art/source-proposal-spacing-correction.json",
+    "sha256": "1dae89528704d136f0557ec319f554dd4066a0e43d3a99f01832f99060401146",
+    "change": "One source header/paragraph boundary restored. All normalized words/marks and other13 whole Roman Art proposals exact; no source/assessment decision change."
   }
 }

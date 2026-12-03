@@ -17,6 +17,9 @@ for b in B:
  stem=re.sub(r'^\('+roman+r'\)\s*','',norm(R['t10'+roman+'-stem']['text']))
  source=R[ident+'-scheme']['text'];source=re.sub(r'^\s*\('+roman+r'\)\s*','',source);source=re.sub(r'^\s*\('+letter+r'\s*\)\s*','',source).strip()
  guidance='\n\n'.join(norm(p) for p in re.split(r'\n[ \t]*\n+',source) if p.strip());assert norm(guidance)==norm(source)
+ if ident=='t10iiic':
+  header=re.fullmatch(r'(20\s+marks\s+7,\s*7,\s*6\.)(\s+)(.*)',guidance,re.S);assert header
+  guidance=norm(header[1])+'\n\n'+norm(header[3]);assert norm(guidance)==norm(source)
  if ident=='t10ia':
   names=re.findall(r'([a-e]\s*=\s*[^\n]+)',source);assert len(names)==5
   rows=[{'id':'label-'+str(chr(97+i)),'kind':'point','verbatim':norm(t),'marks':3} for i,t in enumerate(names)];rows[0]['contextNote']=general

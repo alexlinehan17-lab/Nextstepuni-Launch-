@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T19:27:31.233017+00:00",
+  "status": "PASS_SOURCE_HEADER_PARAGRAPH_SPACING_ONLY",
+  "id": "clas-2011-hl-t10iiic",
+  "beforeProposalSha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28",
+  "afterProposalSha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635",
+  "priorReviewPacketSha256": "9c2ee9fd9c086e849b5947fa42843eee577c17a93c2ad0937bc31de464cd93ec",
+  "beforeGuidance": "20 marks 7, 7, 6. The emperor’s carefully groomed hair (‘reeking with pomade’) and beard and manicured hands show vanity. His snow white skin and weak arms, and flaccid feeble face reveal effeminacy. The Herculean depiction of him with club and lion skin proclaim the emperor’s fondness for cruelty and violence even sadism. The overall impression is of a vain, effeminate and sadistic ruler.",
+  "afterGuidance": "20 marks 7, 7, 6.\n\nThe emperor’s carefully groomed hair (‘reeking with pomade’) and beard and manicured hands show vanity. His snow white skin and weak arms, and flaccid feeble face reveal effeminacy. The Herculean depiction of him with club and lion skin proclaim the emperor’s fondness for cruelty and violence even sadism. The overall impression is of a vain, effeminate and sadistic ruler.",
+  "allNormalizedSourceWordsAndMarksExact": true,
+  "other13WholeProposalsExact": true,
+  "allOtherChangedCardFieldsExact": true,
+  "sourceRegionsAndBoundaryFilingsAndAssessmentContractsUnchanged": true,
+  "priorImmutableCheckpoint": "670c5ce0ad900238e49c787c63baa679d9cc6b33",
+  "remaining": "Independent source, shared control eligibility, own runtime/UI/live gates remain."
+}

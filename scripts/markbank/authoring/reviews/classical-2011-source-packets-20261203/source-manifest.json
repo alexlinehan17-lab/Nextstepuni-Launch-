@@ -3482,7 +3482,7 @@
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/cards-source-proposal.json",
     "file": "roman-art/cards-source-proposal.json",
-    "sha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28"
+    "sha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/general-valid-points.png",
@@ -3607,7 +3607,7 @@
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/prepare-proposals.py",
     "file": "roman-art/prepare-proposals.py",
-    "sha256": "66fd4936a1b7da1b00c96eabd3f29f1f7942b7d5d68c3f5d8276e78770fdbfaf"
+    "sha256": "82de21fb024fa7f66a8f24c737482ca27391cd72dfb43bf13c3fc4098ab5d51a"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/prepare-regions.py",
@@ -3622,7 +3622,7 @@
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/review-packet.json",
     "file": "roman-art/review-packet.json",
-    "sha256": "9c2ee9fd9c086e849b5947fa42843eee577c17a93c2ad0937bc31de464cd93ec"
+    "sha256": "d4fa3eae65adcff38bac3055ca7d69c952fbc541cbce0477e6afb49f394023b9"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-03.png",
@@ -4003,5 +4003,10 @@
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivc-scheme.txt",
     "file": "roman-art/t10ivc-scheme.txt",
     "sha256": "831bb5da943f485e3ca122e33772f887ac47e14afcc17de9836b2e3a4c0badad"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-proposal-spacing-correction.json",
+    "file": "roman-art/source-proposal-spacing-correction.json",
+    "sha256": "1dae89528704d136f0557ec319f554dd4066a0e43d3a99f01832f99060401146"
   }
 ]
