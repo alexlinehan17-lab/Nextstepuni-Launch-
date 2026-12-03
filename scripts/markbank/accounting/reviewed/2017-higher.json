@@ -781,6 +781,15 @@
         {
           "p": 9,
           "r": [
+            0.33769028,
+            0.09026128,
+            0.7980243,
+            0.11045131
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
             0.08064246,
             0.24228029,
             0.92066803,
@@ -789,9 +798,9 @@
         }
       ],
       "sourceBoundaryReview": {
-        "receipt": "2017-hl-q5b-own-source-boundaries-20261203.json",
-        "sha256": "008cf1689607f84180a645e94237cf743b8ed2d1a782ab7f429f92be9092a409",
-        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+        "receipt": "accounting-reviewed-release-20261203/source-successor/two-source-findings.json",
+        "sha256": "597fd2e0e1192c02354234490d968294e5413b49f48ca1a6bd0e68da745f8f92",
+        "scope": "Successor to preserved own boundary receipt: independent missing input and original arithmetic discrepancy reconciled; published question, guidance and allocations unchanged."
       }
     },
     {

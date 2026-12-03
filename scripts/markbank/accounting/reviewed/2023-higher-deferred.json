@@ -1325,7 +1325,7 @@
       ],
       "focus": null,
       "boundaryReason": "One complete budget with all six months required.",
-      "allocationEvidence": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024.",
+      "allocationEvidence": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024. Source discrepancies: January net cash is printed as (€150,560), but €47,040 less €203,600 is (€156,560), consistent with the closing balance. February total payments is printed as €110,570; the listed payments sum to €110,870, consistent with net cash of (€4,310). Original figures and all 58 marks are retained; the February payments total has no separate mark.",
       "paperRegions": [
         {
           "p": 20,
@@ -1338,9 +1338,9 @@
         }
       ],
       "sourceBoundaryReview": {
-        "receipt": "2023-hl-deferred-q9a-own-source-boundaries-20261203.json",
-        "sha256": "c7b3d9cd889e67b814e7951c64bbfbb791dc07d061303c2295bba8a6a0fb76bd",
-        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+        "receipt": "accounting-reviewed-release-20261203/source-successor/additional-source-note-findings.json",
+        "sha256": "355db05e80402cc4d2f05c99c1fb81f4f5e4d473d4676da5025a7d9bc02a488f",
+        "scope": "Successor source-discrepancy explanations only; original question, crops, complete guidance and published allocations preserved."
       }
     },
     {

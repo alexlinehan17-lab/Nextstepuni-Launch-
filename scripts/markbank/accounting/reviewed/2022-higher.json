@@ -1303,7 +1303,7 @@
       ],
       "focus": null,
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "The SEC scheme allocates 35 marks to this task.",
+      "allocationEvidence": "The SEC scheme allocates 35 marks to this task. Source discrepancy: W1 prints a 6/12 multiplier for €47,000 at 12.5%, which would give €2,937.50. Its stated €5,875 follows the paper’s full-year depreciation rule. The original workings, €7,375 total depreciation and published marks are retained.",
       "paperRegions": [
         {
           "p": 14,
@@ -1334,9 +1334,9 @@
         }
       ],
       "sourceBoundaryReview": {
-        "receipt": "2022-hl-q7b-own-source-boundaries-20261203.json",
-        "sha256": "46ed5ffbfb96fac4d83bd3609b5209ca5111d18efa1d68875f8e41cdc2c174d3",
-        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+        "receipt": "accounting-reviewed-release-20261203/source-successor/additional-source-note-findings.json",
+        "sha256": "355db05e80402cc4d2f05c99c1fb81f4f5e4d473d4676da5025a7d9bc02a488f",
+        "scope": "Successor source-discrepancy explanations only; original question, crops, complete guidance and published allocations preserved."
       }
     },
     {

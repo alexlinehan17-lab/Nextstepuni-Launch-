@@ -11447,7 +11447,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 40 marks to this task.",
+      "allocationNote": "The SEC scheme allocates 40 marks to this task. Source discrepancy: the scheme prints an annual shortfall of €5,620, but its stated interest of €12,800 less dividends of €7,280 is €5,520. The published wording and eight-mark Dividend Policy allocation are retained.",
       "reviewedAt": "2026-10-07"
     },
     {
@@ -22768,6 +22768,15 @@
             0.11045131,
             0.96938952,
             0.84441805
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.33769028,
+            0.09026128,
+            0.7980243,
+            0.11045131
           ]
         },
         {
@@ -40178,7 +40187,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 35 marks to this task.",
+      "allocationNote": "The SEC scheme allocates 35 marks to this task. Source discrepancy: W1 prints a 6/12 multiplier for €47,000 at 12.5%, which would give €2,937.50. Its stated €5,875 follows the paper’s full-year depreciation rule. The original workings, €7,375 total depreciation and published marks are retained.",
       "reviewedAt": "2026-10-07"
     },
     {
@@ -43759,7 +43768,7 @@
         }
       ],
       "taskFocus": null,
-      "allocationNote": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024.",
+      "allocationNote": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024. Source discrepancies: January net cash is printed as (€150,560), but €47,040 less €203,600 is (€156,560), consistent with the closing balance. February total payments is printed as €110,570; the listed payments sum to €110,870, consistent with net cash of (€4,310). Original figures and all 58 marks are retained; the February payments total has no separate mark.",
       "reviewedAt": "2026-11-20",
       "sitting": "deferred"
     },

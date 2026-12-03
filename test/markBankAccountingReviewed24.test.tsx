@@ -5,7 +5,7 @@ import SessionScreen, { rubricMarks } from '../components/MarkBank/SessionScreen
 import { accountingRowScoreId } from '../components/MarkBank/AccountingAssessment';
 import { accountingCardsForLevel } from '../components/MarkBank/cards/accounting/factory';
 import confirmed from '../scripts/markbank/audit-20261130/accounting-confirmed.json';
-import fixture from '../scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/narrow/reviewed-qa-manifest.json';
+import fixture from '../scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/expected-runtime-cards.json';
 import type { AccountingRubric, SecRubricCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
@@ -15,7 +15,7 @@ const cards = [...accountingCardsForLevel('higher'), ...accountingCardsForLevel(
   .filter(card => fixture.reviewIds.includes(card.id)) as Card[];
 
 describe('the 24 source-reviewed Accounting tasks in the current production components', () => {
-  it('covers exactly the frozen approved-frame fixtures', () => {
+  it('covers exactly the frozen source successor fixtures', () => {
     expect(cards.map(card => card.id).sort()).toEqual([...fixture.reviewIds].sort());
     expect(cards).toHaveLength(24);
     for (const card of cards) {

@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-03T21:12:39.933305+00:00",
+  "initialFailure": "Expected authored fixture used reviewed-input name allocationEvidence instead of compiled name allocationNote; canonical compiler output was correct.",
+  "correction": "Changed only external expected fixture key; no product source or assertion relaxed.",
+  "failedExpectationSha256": "5ffba72288c703fb2c94787768780c0e4f2ce5f3f3ea2979b7e5396f7953339d"
+}
