@@ -1,0 +1,21 @@
+[
+  {
+    "kind": "paper",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+    "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+    "pages": [
+      16,
+      19
+    ]
+  },
+  {
+    "kind": "scheme",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+    "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+    "pages": [
+      3,
+      11,
+      12
+    ]
+  }
+]
