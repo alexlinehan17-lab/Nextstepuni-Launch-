@@ -1,0 +1,45 @@
+{
+  "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
+  "sourceCommit": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "frame": {
+    "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+    "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+    "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+    "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+    "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+    "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+    "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+    "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+    "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+    "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+    "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+    "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+    "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+    "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+    "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+    "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986"
+  },
+  "source": {
+    "components/MarkBank/SessionScreen.tsx": "6fb366f830f30e9ac1fc556e5930ddb7e48361bc3b62e49ececc9e16433a77bc",
+    "types/markBank.ts": "77ca0deeed70906cd7e07dbade079acbb3d66d064529df68f159dc419e091fb6",
+    "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
+    "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
+    "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f"
+  },
+  "application": {
+    "components/MarkBank/SessionScreen.tsx": "58f015c78c481624d347a3aa26d96070bd783d198937e53190abba7ab120b16b",
+    "types/markBank.ts": "5171e9ff84fd87d3fdd3516b2959287ea605c1fcc96641d58e52deffaab04c57",
+    "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32"
+  },
+  "cardsSha256": "dd6fc357632b51ebd1203657eddde1676dec3c8bf703c0c979b7752827c289d4",
+  "sourceFixtureSha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+  "scope": "Five exact canonical proposals; four conditional50 and one unchanged30. Real approved Session and source readers, normal/Study, no account writes. QA branch must never merge."
+}

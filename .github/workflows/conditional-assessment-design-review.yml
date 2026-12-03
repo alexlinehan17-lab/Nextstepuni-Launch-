@@ -1,0 +1,38 @@
+name: Conditional assessment approved review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/markbank-conditional-design-qa-20261203]
+jobs:
+  conditional-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: git fetch origin 61112f0197da9e75e0c52bb97b62501f8e733b96 --depth=1
+      - name: Check scoring inside the approved component
+        run: npx --no-install vitest run test/conditionalAssessment.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx --maxWorkers=1
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/conditional-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/conditional-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify own conditions, source readers and callback states in four approved modes
+        run: node conditional-review-inputs/verify.mjs
+        env:
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/conditional-browser/node_modules/playwright/index.mjs
+          CONDITIONAL_BROWSER_OUTPUT: ${{ runner.temp }}/conditional-assessment
+      - name: Retain actual views and callbacks
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: conditional-approved-assessment
+          path: ${{ runner.temp }}/conditional-assessment
+          retention-days: 7

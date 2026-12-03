@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
 export type TariffModel =
   | { kind: 'fixed' }
@@ -646,6 +647,14 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-published limits that depend on addressing the whole question.
+   * Confirmations carry no marks. Changing one requires fresh placement of
+   * every affected row, never a silent clamp of the previous assessment. */
+  conditionalMarks?: {
+    requirements: Array<{ id: string; label: string }>;
+    sourceText: string;
+    rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;
+  };
   /** Source-reviewed examples for a whole-response assessment. These rows are
    * reading material, not required parts or individually claimable answers. */
   answerPresentation?: 'reference';
@@ -2249,6 +2258,7 @@ export function rowPartsReconcile(row: MarkRow): boolean {
 }
 
 export function tariffReconciles(card: SecCard): boolean {
+  if (isPointCard(card) && conditionalMarksFault(card)) return false;
   if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5
     || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length
     || !card.extraneousMaterialRule.schemePages.every(page => Number.isInteger(page) && page > 0)
