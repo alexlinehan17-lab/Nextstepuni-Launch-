@@ -304,8 +304,15 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
     // the previous screen instead of the new screen's header.
     const settledReset = window.setTimeout(() => {
       resetAuthScroll();
-      // Keep the form and its controls in view after changing steps.
+      // Keep the form and its controls in view after changing steps: bring the form to the top only when the
+      // screen cuts something off. When all that lies below the glass is the page's own bottom padding there
+      // is nothing to bring into view, and scrolling anyway hides the wordmark and "For schools" (in the
+      // iPhone app the insets make this page 64pt taller than the screen, so it always did: 3 Dec 2026).
       const scrollTarget = view === 'register' ? authViewRef.current?.closest('.auth-live-card') : authViewRef.current;
+      const scrollRoot = document.scrollingElement ?? document.documentElement;
+      const page = authViewRef.current?.closest('.auth-live');
+      const ownBottomPadding = page ? Number.parseFloat(getComputedStyle(page).paddingBottom) || 0 : 0;
+      if (scrollRoot.scrollHeight - scrollRoot.clientHeight <= ownBottomPadding + 1) return;
       if (typeof scrollTarget?.scrollIntoView === 'function') {
         scrollTarget.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'auto' });
       }
