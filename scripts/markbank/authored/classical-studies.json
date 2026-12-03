@@ -43238,5 +43238,1251 @@
       }
     ],
     "notes": "Source-only concrete draft; independent final-object/runtime/approved-design acceptance pending. All source words and paragraphs retained; no runtime authoring."
+  },
+  {
+    "id": "clas-2023-ol-q1b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-3-0",
+    "conceptId": "detail-chosen-image-helped-goddess-part",
+    "questionRef": "2023 OL Q1(b)",
+    "questionText": "Explain how one detail from your chosen image helped you identify the goddess in part (a).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "One detail with a brief explanation of how it helped identify the goddess. 3 marks for detail, 2 mark for explanation.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "parts": [
+          {
+            "id": "detail",
+            "verbatim": "detail",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "explanation",
+            "verbatim": "explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09,
+            0.189,
+            0.92,
+            0.21
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0.09,
+            0.339,
+            0.92,
+            0.36
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Images A, B and C",
+        "title": "Images A, B and C",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "p": 1,
+            "r": [
+              0.12,
+              0.403,
+              0.87,
+              0.901
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.17,
+              0.258,
+              0.84,
+              0.297
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Image A, Image B, and Image C are sculptures of three different goddesses.\n\nImage chosen in part (a): one of Images A, B or C, with the goddess identified.",
+    "questionFigureKey": "classical-studies-2023-ol-guidance-images-a-b-c",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "clas-2023-ol-q1d",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-3-0",
+    "conceptId": "think-greek-roman-goddesses-powerful-male",
+    "questionRef": "2023 OL Q1(d)",
+    "questionText": "Do you think Greek / Roman goddesses are as powerful as male gods? Explain your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "May agree or disagree.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "opinion",
+            "verbatim": "opinion",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "explanation",
+            "verbatim": "explanation",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "An opinion with a clear explanation, supported by evidence. 3 marks for opinion. 6 marks for explanation, banded.\n\nFull: 6\n\nPartial: 4-5\n\nVery Basic: 1-3"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.09,
+            0.739,
+            0.92,
+            0.76
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.17,
+              0.417,
+              0.84,
+              0.536
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q4b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "military-event-campaigns-alexander-great-julius",
+    "questionRef": "2023 OL Q4(b)",
+    "questionText": "Name one military event from the campaigns of Alexander the Great or Julius Caesar.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 4,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Any valid military event named. 4 marks.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.09,
+            0.067,
+            0.92,
+            0.105
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.17,
+              0.706,
+              0.84,
+              0.729
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q4d",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "military-event-named-part-considered-key",
+    "questionRef": "2023 OL Q4(d)",
+    "questionText": "Why is the military event named in part (b) considered a key moment of this military campaign? Give reasons for your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 8,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Reasons with explanation, supported by evidence. 8 marks, banded.\n\nFull (at least two reasons): 7-8\n\nPartial (at least one reason): 4-6\n\nVery Basic: 1-3",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.09,
+            0.38,
+            0.92,
+            0.419
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.17,
+              0.769,
+              0.84,
+              0.84
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Event from part (b): a military event from the campaigns of Alexander the Great or Julius Caesar."
+  },
+  {
+    "id": "clas-2023-ol-q5b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "choose-image-image-shown-image",
+    "questionRef": "2023 OL Q5(b)",
+    "questionText": "Choose Image H or Image I and describe what is shown in the image.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "A description of event shown in Image H or I. Description may include reference to part (a), discussion of event, and/or details from the image. 12 marks.\n\nFull: 11-12\n\nPartial: 7-10\n\nVery Basic: 1-6",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.09,
+            0.091,
+            0.92,
+            0.113
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.09,
+            0.385,
+            0.92,
+            0.405
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Images H and I",
+        "title": "Images H and I",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.068,
+              0.125,
+              0.946,
+              0.9
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.17,
+              0.244,
+              0.84,
+              0.349
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Image H shows a funeral in ancient Greece. Image I shows a funeral in ancient Rome.",
+    "questionFigureKey": "classical-studies-2023-ol-guidance-images-h-i",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "clas-2023-ol-q7c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-1-3",
+    "conceptId": "opinion-types-public-entertainment-ireland-today",
+    "questionRef": "2023 OL Q7(c)",
+    "questionText": "In your opinion, are the types of public entertainment in Ireland today like the ones in ancient Greece or Rome? Give reasons for your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "An opinion, with clear explanation, supported by evidence.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "opinion",
+            "verbatim": "opinion",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "explanation",
+            "verbatim": "explanation",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "2 marks for opinion. 7 marks for explanation, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.09,
+            0.648,
+            0.92,
+            0.688
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.17,
+              0.323,
+              0.84,
+              0.426
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "additionalTopicIds": [
+      "classical-studies-1-1"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q8b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-0-4",
+    "conceptId": "actions-shown-image-tell-character-aeneas",
+    "questionRef": "2023 OL Q8(b)",
+    "questionText": "What do the actions shown in Image M tell us about the character of Aeneas? Support your answer with details from Image M.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Any valid point in relation to Aeneas’ character that is shown in Image M. 12 marks, banded.\n\nFull: 11-12\n\nPartial: 7-10\n\nVery Basic: 1-6",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.09,
+            0.091,
+            0.92,
+            0.113
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.09,
+            0.33,
+            0.92,
+            0.37
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "Image M",
+        "title": "Image M",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.12,
+              0.508,
+              0.8,
+              0.896
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.17,
+              0.53,
+              0.84,
+              0.617
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Image M shows Aeneas and his family escaping Troy.",
+    "questionFigureKey": "classical-studies-2023-ol-guidance-image-m",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "clas-2023-ol-q8c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-0-4",
+    "conceptId": "moments-influenced-aeneas-decision-escape-troy",
+    "questionRef": "2023 OL Q8(c)",
+    "questionText": "Describe two moments that influenced Aeneas’ decision to escape from Troy.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Description/ account/ summary of any two moments that influenced Aeneas’ decision, 1-5 marks for each moment.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "moment-1",
+            "verbatim": "Moment 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "moment-2",
+            "verbatim": "Moment 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.09,
+            0.533,
+            0.92,
+            0.555
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.17,
+              0.626,
+              0.84,
+              0.665
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q9b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-0-3",
+    "conceptId": "own-words-happening-either-text-text",
+    "questionRef": "2023 OL Q9(b)",
+    "questionText": "Describe in your own words what is happening in either Text A or Text B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 7,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "A clear, accurate description of either text in their own words.",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "contextNote": "7 marks, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.09,
+            0.091,
+            0.92,
+            0.335
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.09,
+            0.567,
+            0.92,
+            0.588
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.17,
+              0.801,
+              0.84,
+              0.888
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\nText A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!”\n\nText B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q10b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "agree-horace-views-live-well-support",
+    "questionRef": "2023 OL Q10(b)",
+    "questionText": "Do you agree with Horace’s views on how to live well? Support your answer with examples from at least one poem in Horace’s Odes and Epodes.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Accept any valid opinion, with clear explanation, supported by evidence. 2 marks for opinion. 10 marks for explanation, banded.\n\nFull: 9-10\n\nPartial: 6-8\n\nVery Basic: 1-5\n\nIndicative material for explanation and/ or evidence\n\nKnowledge of Horace’s views\n\nKnowledge of text in Horace’s poems (including Text A/Text B)\n\nDiscussion of their own views/experiences.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "opinion",
+            "verbatim": "opinion",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "explanation",
+            "verbatim": "explanation",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.09,
+            0.091,
+            0.92,
+            0.223
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.09,
+            0.447,
+            0.92,
+            0.487
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.17,
+              0.419,
+              0.84,
+              0.601
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Read Text A and Text B below, which are taken from two different poems by Horace.\n\nText A: A quotation from Ode 2.10 “Appear brave and in good spirits during difficult times.”\n\nText B: A quotation from Ode 1.36 “Now is the time to drink wine and drum the earth with our lively dancing.”"
+  },
+  {
+    "id": "clas-2023-ol-q15",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2023,
+    "section": "B",
+    "topicId": "classical-studies-2-3",
+    "conceptId": "alexander-great-julius-caesar-attitude-towards",
+    "questionRef": "2023 OL Q15",
+    "questionText": "Discuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered. Support your answer with examples of how the conquered were treated.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 50,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "development",
+        "kind": "criterion",
+        "verbatim": "Development of material required to fully answer the question",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "contextNote": "Development of Material (30 marks)\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 for a well-developed point\n\n8-10 for a developed point\n\n5-7 marks for a basic point\n\n1-4 marks for a very basic point\n\nZero — Zero marks awarded."
+      },
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "Overall quality of the answer",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "contextNote": "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n11-20: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 11b-16\n\n41-50 Very Good/ Full Demonstrates good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 Good/ Partial Demonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 Basic Demonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 Very Basic Demonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question",
+      "pages": [
+        21
+      ],
+      "regions": [
+        {
+          "p": 21,
+          "r": [
+            0.09,
+            0.641,
+            0.92,
+            0.706
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          12,
+          13
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.208,
+              0.086,
+              0.88,
+              0.199
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.208,
+              0.4,
+              0.8,
+              0.672
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.208,
+              0.674,
+              0.8,
+              0.913
+            ]
+          },
+          {
+            "p": 13,
+            "r": [
+              0.071,
+              0.11,
+              0.934,
+              0.521
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
   }
 ]

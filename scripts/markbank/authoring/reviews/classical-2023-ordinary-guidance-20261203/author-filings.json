@@ -1,0 +1,95 @@
+[
+  {
+    "id": "clas-2023-ol-q1b",
+    "topicId": "classical-studies-3-0",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-mythology"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q1d",
+    "topicId": "classical-studies-3-0",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-mythology"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q4b",
+    "topicId": "classical-studies-2-1",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-power-and-identity"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q4d",
+    "topicId": "classical-studies-2-1",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-power-and-identity"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q5b",
+    "topicId": "classical-studies-3-2",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-funerary-practices"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q7c",
+    "topicId": "classical-studies-1-3",
+    "additionalTopicIds": [
+      "classical-studies-1-1"
+    ],
+    "headings": [
+      "classical-studies-ordinary-greek-drama",
+      "classical-studies-ordinary-roman-spectacle"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q8b",
+    "topicId": "classical-studies-0-4",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-world-of-heroes"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q8c",
+    "topicId": "classical-studies-0-4",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-world-of-heroes"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q9b",
+    "topicId": "classical-studies-0-3",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ],
+    "headings": [
+      "classical-studies-ordinary-world-of-heroes"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q10b",
+    "topicId": "classical-studies-3-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-philosophy"
+    ]
+  },
+  {
+    "id": "clas-2023-ol-q15",
+    "topicId": "classical-studies-2-3",
+    "headings": [
+      "classical-studies-ordinary-power-and-identity"
+    ],
+    "reason": "Attitudes and treatment of conquered foreign peoples; exact canonical content heading."
+  }
+]

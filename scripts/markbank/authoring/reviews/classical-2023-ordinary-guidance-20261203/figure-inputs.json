@@ -1,0 +1,26 @@
+{
+  "classical-studies-2023-ol-guidance-images-a-b-c": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-images-a-b-c.png",
+    "alt": "Images A, B and C: the three original sculptures of goddesses.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+    "md5": "a589b5745a35555675083475964b545d",
+    "reviewSource": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-a-b-c.png",
+    "sha256": "98c89d7216b2454c24e30c1b7aae080c4d2b7b9e9903c26eb559d06e5d4d1b5b"
+  },
+  "classical-studies-2023-ol-guidance-images-h-i": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-images-h-i.png",
+    "alt": "Images H and I: the complete Greek and Roman funeral images.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+    "md5": "124c6d5f9ba80ebfafe335329956d70d",
+    "reviewSource": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-h-i.png",
+    "sha256": "85b0f76e75aad8bea3c0d72b8aa6192365b1ba4869a2ab4a57d1739db9f5add9"
+  },
+  "classical-studies-2023-ol-guidance-image-m": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-image-m.png",
+    "alt": "Image M: the complete original painting of Aeneas and his family escaping Troy.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission.",
+    "md5": "bbcb35297b39af85dadc86f5f61e8457",
+    "reviewSource": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/image-m.png",
+    "sha256": "7fa55e127bc0ad96bd6f0ca782468ad1fd985c65a96eae183937ac9bb18fbff7"
+  }
+}

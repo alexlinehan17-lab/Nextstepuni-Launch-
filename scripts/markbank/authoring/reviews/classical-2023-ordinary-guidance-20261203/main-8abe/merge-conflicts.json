@@ -1,0 +1,20 @@
+{
+  "main": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "previousHead": "18ae57b211912030d0c9f2eace7c37fb2547cb71",
+  "paths": [
+    "components/MarkBank/SessionScreen.tsx",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/MarkBank/figures-classical-studies.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/classical2010HigherAthens.test.tsx",
+    "test/listeningStudioMarkBank.test.tsx",
+    "test/markBankCardPreservation.test.ts",
+    "test/markBankPublishedAllocations.test.tsx",
+    "test/numericAssessmentCompleteness.test.tsx"
+  ]
+}

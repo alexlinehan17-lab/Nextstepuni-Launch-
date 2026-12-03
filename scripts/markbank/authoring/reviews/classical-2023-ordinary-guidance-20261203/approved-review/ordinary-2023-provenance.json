@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-03T08:39:43.732400+00:00",
+  "sourceHead": "5379b6b43fb996867980ddf0e54af437bb98ea69",
+  "sourceAuthorHead": "dc2cd53885844dbce32f6add2ef49ad5dbb35389",
+  "approvedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "cc4d7ae99749b7692e7b44151e40f253a7a4b0c33f80609a6d30c44a262d956b",
+    "components/MarkBank/cards/sizes.json": "43369b5bce3b80ed98c609807dc88be300bf438dfe5309a2bce917b046364c99",
+    "components/MarkBank/figures-classical-studies.json": "f27d42c62cf2ff191c05dcabefe6ad54eb48984ac4e4e32896c9064ec41c2f3b",
+    "data/atlasModel/classical-studies.json": "9f1e72f33570ca8ef8ff1a7e882b33f2bdcd64da11d06f8ca93b7394d84a2da3",
+    "data/atlasModel/headings.json": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb",
+    "public/exam-figures/classical-studies/2023/ordinary/guidance-images-a-b-c.png": "98c89d7216b2454c24e30c1b7aae080c4d2b7b9e9903c26eb559d06e5d4d1b5b",
+    "public/exam-figures/classical-studies/2023/ordinary/guidance-images-h-i.png": "85b0f76e75aad8bea3c0d72b8aa6192365b1ba4869a2ab4a57d1739db9f5add9",
+    "public/exam-figures/classical-studies/2023/ordinary/guidance-image-m.png": "7fa55e127bc0ad96bd6f0ca782468ad1fd985c65a96eae183937ac9bb18fbff7"
+  },
+  "allCards": 697,
+  "newCases": 11,
+  "modes": 44,
+  "sourceAcceptance": "independent-review/q9-canonical-successor-review.json",
+  "readerAndStem": "Refreshed exact current approved design; no style or new behavior invented.",
+  "sharedNumericBehavior": "Same approved SessionScreen as acceptedbc4d36ac0; exact final504 source behavior replay retained.",
+  "neverMergeQA": true,
+  "visualAccepted": false
+}

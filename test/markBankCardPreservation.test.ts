@@ -2905,8 +2905,15 @@ const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY]
   .map(card => card.id));
 // Original2022 scheme separately prices scansion6 and metre4; old IDs remain.
 const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
+// Keep the previous377 Ordinary identities frozen; pin the eleven new tasks separately.
+const classical2023OrdinaryAdditionIds = new Set([
+  'clas-2023-ol-q1b', 'clas-2023-ol-q1d', 'clas-2023-ol-q4b', 'clas-2023-ol-q4d',
+  'clas-2023-ol-q5b', 'clas-2023-ol-q7c', 'clas-2023-ol-q8b', 'clas-2023-ol-q8c',
+  'clas-2023-ol-q9b', 'clas-2023-ol-q10b', 'clas-2023-ol-q15',
+]);
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
+  if (name === 'classical-studies:ordinary') return ids.filter(id => !classical2023OrdinaryAdditionIds.has(id));
   if (name === 'ancient-greek:higher') return ids.filter(id => !ancientGreekAuditAdditionIds.has(id));
   if (name === 'latin:higher' || name === 'ancient-greek:ordinary') return ids.filter(id => !treatmentAdditionIds.has(id));
   if (name.startsWith('history:')) return ids.filter(id => !historyEssayIds.has(id));
@@ -2999,6 +3006,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
 };
 const liveFrozenCount = (name: string, cards: readonly { id: string }[]) =>
   name === 'lcvp:common' ? cards.filter(card => !lcvpAdditionIds.has(card.id)).length
+    : name === 'classical-studies:ordinary' ? cards.filter(card => !classical2023OrdinaryAdditionIds.has(card.id)).length
     : name.startsWith('russian:') ? cards.filter(card => russianFrozen.has(card.id)).length
     : name.startsWith('maths:') ? cards.filter(card => mathsFrozen.has(card.id)).length
     : name.startsWith('japanese:') ? cards.filter(card => !japaneseAdditionIds.has(card.id)).length
@@ -3034,6 +3042,11 @@ const peAdditions = {
 } as const;
 
 describe('Mark Bank card preservation', () => {
+  it('pins the eleven 2023 Ordinary additions beside all377 previous Classical identities', () => {
+    expect(CLAS_ORDINARY.filter(card => classical2023OrdinaryAdditionIds.has(card.id)).map(card => card.id).sort())
+      .toEqual([...classical2023OrdinaryAdditionIds].sort());
+    expect(CLAS_ORDINARY).toHaveLength(388);
+  });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {
     const added = LCVP_COMMON.filter(card => lcvpAdditionIds.has(card.id));
     expect(added.map(card => card.id).sort()).toEqual([...lcvpAdditionIds].sort());
@@ -3855,6 +3868,7 @@ describe('Mark Bank card preservation', () => {
         || name.startsWith('chemistry:') || name.startsWith('history:')
         || name.startsWith('maths:') || name.startsWith('physics:')
         || name.startsWith('home-economics:') || name.startsWith('japanese:') || name.startsWith('lcvp:')
+        || name === 'classical-studies:ordinary'
         ? frozenIds(name, cards).length - cards.length : 0;
     const artNet = artAdded('higher') + artAdded('ordinary') - artAliasIds.length;
     const agriNet = agriAdditionIds.size - agriAliasIds.length;
@@ -3864,7 +3878,7 @@ describe('Mark Bank card preservation', () => {
       + appliedMathsDeferredTotal + peDeferredTotal + 170);
     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
       .toBe(24_087 + frenchAdditionIds.size + businessAdditionIds.size + technologyAddedCount + dcgAddedCount
-        + russianAdditionIds.size + 170
+        + russianAdditionIds.size + 170 + classical2023OrdinaryAdditionIds.size
         + economicsAdditionIds.size - economicsAliasIds.length + artNet + agriNet
         + constructionAdditionIds.size - constructionAliasIds.length
         + geographyAdditionIds.size - geographyAliasedIds.length

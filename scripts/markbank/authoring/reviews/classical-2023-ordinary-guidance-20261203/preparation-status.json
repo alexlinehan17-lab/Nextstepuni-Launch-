@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T00:19:26.512504+00:00",
+  "status": "Isolated canonical draft inputs written; independent source/filing review, numeric fix and approved four-mode review pending",
+  "cards": 11,
+  "newMarks": 138,
+  "base": "39b6925cd",
+  "existingCards": 686,
+  "sourceImageCount": 33,
+  "runtimeAuthored": false,
+  "releaseAccepted": false,
+  "q15Successor": "Only adds an explicit combined50 scope label before the complete unchanged overall descriptor text; original draft retained.",
+  "authoredDraftWritten": true,
+  "runtimeGenerated": false
+}

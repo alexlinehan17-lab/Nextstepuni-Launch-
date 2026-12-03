@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T08:26:52.095540+00:00",
+  "status": "CANONICAL_LABEL_CLARIFICATION",
+  "originalReceiptSha256": "360ab026d905fe3bb94869c4070b4abebd2437fcd62043cc1e72b6b5d61cce9b",
+  "originalReceiptRetained": true,
+  "correction": "The original receipt/message misidentified canonical0-2 as Odyssey. Direct curriculum.ts inspection confirms0-2 HeroicNarratives,0-3 Homer'sOdyssey,0-4 Virgil'sAeneid.",
+  "requiredSuccessor": {
+    "cardId": "clas-2023-ol-q9b",
+    "topicId": "classical-studies-0-3",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ],
+    "sameAtlasHeading": "classical-studies-ordinary-world-of-heroes"
+  },
+  "reason": "The two explicit named original extracts warrant their precise canonical links. Generic HeroicNarratives was broad rather than an incorrect literary identification; no source wording/scoring/choice change required.",
+  "otherSourceReviewFindingsUnchanged": true
+}

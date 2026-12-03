@@ -1,0 +1,166 @@
+{
+  "at": "2026-12-02T23:54:01.926349+00:00",
+  "sourcePagesActuallyInspected": 16,
+  "pages": [
+    {
+      "role": "paper",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-03.png",
+      "imageSha256": "865034916d9b9aeda9b4bf8f3444bc2646af264e951f01c651cb838c529eae40",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 7,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-07.png",
+      "imageSha256": "1dd7f183a9f627f9763809be4ae06a8a44c05d7683d92c8b59e7a14caa9e6d13",
+      "actuallyInspected": true,
+      "note": "This fresh original page render was actually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 8,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-08.png",
+      "imageSha256": "d4092fdc6e5c2877e3c952a7e79d052ecd4a76f1e9a0ac1824d8807680a043ef",
+      "actuallyInspected": true,
+      "note": "This fresh original page render was actually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 10,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-10.png",
+      "imageSha256": "59a9e05cbf5f42e931fe52ef080a81063235ff3c594c040402313c36d4502142",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-11.png",
+      "imageSha256": "fa6dc6c4c7b6b2356808393e64d535f029e22fe8cec1c91483dbc856f81f630a",
+      "actuallyInspected": true,
+      "note": "This fresh original page render was actually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-12.png",
+      "imageSha256": "d319bd51e4e49c20b5971b872a783662097133f7c2fa31b3a87bc72bf114de49",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "paper",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-14.png",
+      "imageSha256": "82f5a7f4659a49915df80d0c628ce73c9eb87867e95b28ec977bfa7433ccf3cf",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "illustrations",
+      "pdfPage": 1,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+      "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/illustrations-01.png",
+      "imageSha256": "83cec5e3d06c4c547f2e7d8a3baf718a8f0bd686b1ae4a888e0f208569d00353",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "illustrations",
+      "pdfPage": 4,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+      "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-04.png",
+      "imageSha256": "64e05d910201fb97a3d524946ce4f3f69f56d5a47273cc7b7ab95753bb292111",
+      "actuallyInspected": true,
+      "note": "This fresh original page render was actually viewed."
+    },
+    {
+      "role": "illustrations",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+      "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/illustrations-06.png",
+      "imageSha256": "9a52844a94267f147058e4f5555f192cc5cf3fbf1b4a0471828bfc2991e51cde",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-03.png",
+      "imageSha256": "2523069dc6e5bc8b02108428bc26ac01c3ed9843a28993fc2c21dbcfbcf66385",
+      "actuallyInspected": true,
+      "note": "This fresh original page render was actually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 6,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-06.png",
+      "imageSha256": "1c0bf19c332fbfe5f43cd6bc797ce4655d4f6d8d2bf405e6362c73802c0e2f84",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 7,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-07.png",
+      "imageSha256": "a2df651ecc4b295a29476dfae10574c2e2ab023b3c316a27872f8b394a4f0ec0",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 8,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-08.png",
+      "imageSha256": "916edc4c1154920a7d21c1b9aadcad928352e5060df417d3b2c534afa331dcf1",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 9,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-09.png",
+      "imageSha256": "9d884414bd824c5c1ecb1c25ea429563b51871d968b317cb0474840ba2ec3937",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 10,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "actualInspectedImagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-10.png",
+      "imageSha256": "e4003cc0a44e7245f2339a7fe2d19ece566464d8fbca84b9c961340d852b7d05",
+      "actuallyInspected": true,
+      "note": "This exact image was viewed this turn. Original page identity and entire PDF hash checked; the separate higher-DPI transport render is not claimed individually viewed."
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "previousRun": 47070899810,
+  "run": 47086444719,
+  "scope": "Supplemental representative review after exact approvedCSS restoration. Previous accepted source/MarkBank captures reused only by identicalSHA; new/changed selected captures require actual inspection. AllownAsk and ownPractice captures selected.",
+  "rawCaptures": 1464,
+  "distinctRawCaptures": 869,
+  "selectedRawCaptures": 350,
+  "sameAsPreviouslyInspected": 268,
+  "newOrChangedSelectedRaw": 82,
+  "newOrChangedSelectedDistinct": 69,
+  "unchangedSelected": [
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q10b-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-incomplete-first-allocation-30.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-incomplete-first-allocation-30.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-explicit-zero-group-2.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-incomplete-first-allocation-30.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-scheme-reader-1-page-2-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-incomplete-first-allocation-30.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q15-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-incomplete-first-allocation-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-incomplete-first-allocation-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-incomplete-first-allocation-0.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-incomplete-first-allocation-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1b-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q1d-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-complete-partial-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-explicit-zero-group-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q4b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q4d-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q5b-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-own-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q7c-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-figure-1-zoomed.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-illustration-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8b-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q8c-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-stem-chunk-2.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-stem-chunk-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-stem-chunk-4.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-stem-chunk-2.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-stem-chunk-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-stem-chunk-4.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-atlas-outward-link.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-atlas-parts-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-atlas-returned-practice.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-reader-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-scheme-reader-1-page-1-region-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-stem-chunk-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-stem-chunk-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-stem-chunk-4.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-full-question.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-question-ask-visible.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-reader.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-scheme-reader-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-selected-answer-viewport.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-stem-chunk-1.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-stem-chunk-2.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-stem-chunk-3.png",
+    "ordinary2023Guidance/clas-2023-ol-q9b-390-light-stem-chunk-4.png"
+  ],
+  "groups": {
+    "9c8b019f5e5979dfba281910aa42de9ce91ea8beb7383b0b999eb1cfea848ea4": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-atlas-parts-practice.png"
+    ],
+    "5ef90ec5d5e692807f2d63b33ec99f1f934a79e2fdd9064169706eaab0ef87e3": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-reader.png"
+    ],
+    "b73260832412c703f3ebddbcd62c1fefcc19d71bc88d1392e4ff26b6e840d4fb": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-selected-answer-viewport.png"
+    ],
+    "ef1eb544381dc3fea8463fc2c4cc1fdcca4f088374b1f23a914f6f73ca233623": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-atlas-parts-practice.png"
+    ],
+    "6b851bafc6d268e69d8a126a49542d12def4e36226cafcb18e6850a8aafd2cd6": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-reader-page-1-region-1.png"
+    ],
+    "ead1d9aaf71fe0b39d0232e619e208ef253eb44d08f4a5c5e2ac98adc7e649fc": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-atlas-parts-practice.png"
+    ],
+    "aebaa0c5b27bd9f263318bfa390d9fb81719d230e866e254f57aaf54c59e9e3e": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-390-light-atlas-parts-practice.png"
+    ],
+    "1642c302f1c5fc8d1c34d24106ab1b19921a9243a370756ee8b6c4db85d06ced": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-390-light-full-question.png"
+    ],
+    "06d085e048721d923611030309adf24db5d293505efb6dccbcd035c49943d3fd": [
+      "ordinary2023Guidance/clas-2023-ol-q10b-390-light-question-ask-visible.png"
+    ],
+    "81c95a404b09f138e188390535cced74ee3678e7f2ea007dd155debdf4a81e9a": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-atlas-parts-practice.png"
+    ],
+    "24d2147a71f8ff5a7657e3d5b8d4417cb804205fa046c91b75e41cdbf312dc94": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-complete-partial-group-1.png"
+    ],
+    "55715c65320a912ed44c4ff9ef032f4c67c8d8f90907f4b1110a3d9d8e7d5d0b": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-explicit-zero-group-2.png"
+    ],
+    "51c44566f575851726390f53e42bb59d1bfecc4052403c8e2cd4134d50f110f8": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-reader.png"
+    ],
+    "4523a7ea3bbcbfe525a1eb65f0263f68741d9e9c30bb8d7058a6bf5c7dd4c03a": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-scheme-reader-1.png"
+    ],
+    "16b9935fd749c04f6b8aa98b32f874da1dcdc3e1267b4ed15698d215488d0056": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-atlas-returned-practice.png"
+    ],
+    "6673c43ae953a9a2105426478a58c001505b9c4c4fcf6b12d0587c72580d1c51": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-complete-partial-group-1.png"
+    ],
+    "b93ca3770347d55e7399d46057b614592534350179ba92ae925c49605eacf7c6": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-explicit-zero-group-1.png"
+    ],
+    "385e0c9938a9cbf36e775a8e8062388292a9d7a90fe4779f97ff687a56d8235f": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-explicit-zero-group-2.png"
+    ],
+    "d96247b65b8f206738983c7a6f21f4c33b07b163e409046e18e5b2f43ce7ae69": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-reader-page-1-region-1.png"
+    ],
+    "abb3fafee2e1daf3c7f1c490801aa50fea5d1e618978041f5781bfe9d3718683": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-1-region-1.png"
+    ],
+    "1a6e1cc1f884a6d89918572ee303aba42139a07a37eb584562f2b1be5cbf6c5c": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-1-region-3.png"
+    ],
+    "69434a575add74dc0425e7339211eec4a0177111a7881edb2e892a00e06cd3b5": [
+      "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-2-region-1.png"
+    ],
+    "5a642bd3d7022fe51bd09772d76d9f70e68328157ebb25ee7824b11b3ff3ddb2": [
+      "ordinary2023Guidance/clas-2023-ol-q15-390-dark-incomplete-first-allocation-0.png"
+    ],
+    "4fbc773728df17233788e744ff833ea9760c0f2c9f356f215f38314806688d26": [
+      "ordinary2023Guidance/clas-2023-ol-q15-390-light-atlas-parts-practice.png"
+    ],
+    "4c659472f1d206ef5e8cec12a0326e50295d6113b4a12b61b2046d7df34db434": [
+      "ordinary2023Guidance/clas-2023-ol-q15-390-light-complete-partial-group-1.png"
+    ],
+    "78fc044087034484fd43b0aa1da83f6df4acdcb19eba1b2592dd43d9d0eb2e80": [
+      "ordinary2023Guidance/clas-2023-ol-q15-390-light-explicit-zero-group-1.png"
+    ],
+    "5023a4b118b06aa3a6a05b130dd3817757670966a12e091dca8605120d9361cf": [
+      "ordinary2023Guidance/clas-2023-ol-q15-390-light-explicit-zero-group-2.png"
+    ],
+    "97d6eaf8e9ee8e5c8a14f9e7f55c780c8c106ebd11106e60422831cf762ea385": [
+      "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-atlas-parts-practice.png"
+    ],
+    "62b5a3925cb484d062080becc99d99d0471cdcce8e74d4bb7d7312217002d3b6": [
+      "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-incomplete-first-allocation-3.png"
+    ],
+    "42ca120b429d63c0d790f4525bce6c5d5b9532aea8a73902c1e34df0540621e1": [
+      "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-atlas-parts-practice.png"
+    ],
+    "5ddf6467d19b582a7baabe9ddbd062f997e10e034ec722e0caa92025e56b96a9": [
+      "ordinary2023Guidance/clas-2023-ol-q1b-390-light-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q1d-390-light-atlas-parts-practice.png"
+    ],
+    "32be39cc52c880bbfe616aa7c4da1699c7d9b1a6e879446129d032128194c5ef": [
+      "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-reader.png"
+    ],
+    "44f38a5f076003725e5a175ac298f948ef97370e2ca096bdd7d547db6ebbeea7": [
+      "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-atlas-parts-practice.png"
+    ],
+    "6ebb66b11436afc636ddbc3763303ff58fd7ca97d5bdc89e96eba520124d0d31": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q4d-1280-dark-atlas-parts-practice.png"
+    ],
+    "3a33d23c817acda6db3b6ab476f8181e4535f7f4d0e8cfc8c5240ef4f04037fd": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-complete-partial-group-1.png"
+    ],
+    "bf3f4004413c6a1d6626ccdc42f11449995e8b7b692c7b1eb500f2250e559649": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-explicit-zero-group-1.png"
+    ],
+    "a7ed513f6017277ad0c7312c2de9f71b51adf9a1ce73574aa7121a8e70dafe60": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-atlas-parts-practice.png"
+    ],
+    "0cbf7713fc988f92d4f5a9d5efc9a4ac780d1d294b4e4fe1174154dad35628ed": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-atlas-parts-practice.png"
+    ],
+    "64a1a5c0f95109ff7a4efcd5a808745a4faa2c2bbd6cd4da67b73ac8afd620b1": [
+      "ordinary2023Guidance/clas-2023-ol-q4b-390-light-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q4d-390-light-atlas-parts-practice.png"
+    ],
+    "e58c088a827e1ea33c41da378f36eace171b3b5c16523b705099eb0797d30dd1": [
+      "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-reader-page-1-region-1.png"
+    ],
+    "a9a1f31cade527e8b45dc1e8f535bbe1d138c75f29196ee967cdab3d25650767": [
+      "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-full-question.png"
+    ],
+    "196fc82ff2488e936eb1d6b53e147addddb1680e14be1c7d44e5c95e169446a4": [
+      "ordinary2023Guidance/clas-2023-ol-q4d-390-light-full-question.png"
+    ],
+    "b4e014fd155aeea0dc08af41a860c96fe025e596d15aa7e7f1b17de98d6cb718": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-atlas-parts-practice.png"
+    ],
+    "5457fe72c660bc792bb8bb9edd366679845945819a87d770d172aba1c7464bd0": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-atlas-parts-practice.png"
+    ],
+    "6eca9e63dbeb4542cbaa5b83db612052ef9db7a35759c2a496e25460cd4aa865": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-atlas-parts-practice.png"
+    ],
+    "196a3d316fccf1025a014ab0cf3762b82246dffe27a9feaf1ab1b8c0ec1c5dbe": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-full-question.png"
+    ],
+    "cec1036030ae058b7a0ef61fd8a81050a6f7028ebdd276aa5ddbb3f0a7991b21": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-question-ask-visible.png"
+    ],
+    "bf4ff626754d752f6266bb321cab170a00cc73a52826cbaa52b5bf989627ab61": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-light-atlas-parts-practice.png"
+    ],
+    "42bd026554e2c036380a182ca4d0648a494b711a03ef31bbf56ce7cc6775b40e": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-light-full-question.png"
+    ],
+    "b9df54afaf31150895b35ccc1129f7caa19db651d3bbf5e49622d9a903006f53": [
+      "ordinary2023Guidance/clas-2023-ol-q5b-390-light-question-ask-visible.png"
+    ],
+    "c6fc4c43f6235ed6e1d3f12a52531f9c91d8e186ec0be73b2d96102d5ebacc4c": [
+      "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-atlas-own-ask-visible.png",
+      "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-atlas-parts-practice.png"
+    ],
+    "7ef8131cc2258acfd1b7474afb714fe407c1f9304c84d9d57b8a507acb9acea2": [
+      "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-reader.png"
+    ],
+    "bdde968afafec382206ff59734fd613c0a030cfbf925e1b5bd67838238b23d13": [
+      "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-own-ask-visible.png",
+      "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-parts-practice.png"
+    ],
+    "7312426c53619479cb1f2a0c22736c00e92a529d76052c5370f360e56fb8f31e": [
+      "ordinary2023Guidance/clas-2023-ol-q7c-390-light-atlas-own-ask-visible.png",
+      "ordinary2023Guidance/clas-2023-ol-q7c-390-light-atlas-parts-practice.png"
+    ],
+    "9fd03eb830f2fb7602bcfc75f876d76265deef42e9be16ee4244c6a25c8a5f73": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q8c-1280-dark-atlas-parts-practice.png"
+    ],
+    "31f1739ace397f8d0b457792f9ccb1844885313f0702739c8c909ebd89fb9642": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-reader.png"
+    ],
+    "3c223ccb70a9a51a63b8d9fcb50ef0829fe30459401341262f80a6fb99bd23a5": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q8c-1280-light-atlas-parts-practice.png"
+    ],
+    "309a8ba10a858813b3dfccec311d74931c293c8e6bd8f6b85b0ab66c2c569f48": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-question-ask-visible.png"
+    ],
+    "9506f68a204a3e8b39ab641c080e9ef80b32675d73776155a11a743e589a45e8": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-scheme-reader-1-page-1-region-1.png"
+    ],
+    "dbd45c0cf037d1c86aa5cd49757e80830d98e4891ebc5a64ce08076f2d0a27e2": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-selected-answer-viewport.png"
+    ],
+    "b8f8780184feb91a6232aa9f2d368be0b724077bc4503eaab62685c78e12c894": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q8c-390-dark-atlas-parts-practice.png"
+    ],
+    "588a734d882721b9637169c698b0d57b78eef95ea95283d417f978daee6fd16c": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-390-light-atlas-parts-practice.png",
+      "ordinary2023Guidance/clas-2023-ol-q8c-390-light-atlas-parts-practice.png"
+    ],
+    "7aa48bbf57e50588e989747fec33056eaab2eac777f8373f36f88432bef12a49": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-390-light-full-question.png"
+    ],
+    "dbdde6dc486df77dc0e0c0df33d1320f72db494e05c02158932be216dc3ab288": [
+      "ordinary2023Guidance/clas-2023-ol-q8b-390-light-question-ask-visible.png"
+    ],
+    "dc01106d910de89ed67f99999535a963ca3b7654eb8288373c8fffed9dec76aa": [
+      "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-atlas-parts-practice.png"
+    ],
+    "88d220c22776640ed15e63d98f2153d0a3a7e8dc95b6ab78c54cc249e2d02853": [
+      "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-stem-chunk-1.png"
+    ],
+    "b9cf542f02a7a35b0aa28e07e11f091de12802b178634fce9d5907474bab10d3": [
+      "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-stem-chunk-1.png"
+    ],
+    "123a6438b1c919ce9f359ba2fd68f578767e5c59e75a915d20a8f8492d9b1a43": [
+      "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-stem-chunk-2.png"
+    ],
+    "939d395919ed9c938d619449dee4a2d914bbd109f0360dd00939d3742d742d36": [
+      "ordinary2023Guidance/clas-2023-ol-q9b-390-light-atlas-parts-practice.png"
+    ]
+  },
+  "sheets": [
+    {
+      "path": "inspection/390-01.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q10b-390-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q10b-390-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q10b-390-light-full-question.png",
+        "ordinary2023Guidance/clas-2023-ol-q10b-390-light-question-ask-visible.png"
+      ],
+      "sha256": "937ef161adcf5e070d913ac54041bd642eada76e3d1745f5d282bcf7995bc152",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-02.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-390-dark-incomplete-first-allocation-0.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-390-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-390-light-complete-partial-group-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-390-light-explicit-zero-group-1.png"
+      ],
+      "sha256": "38c6c35faa9e311cbdecbce6ca2ace9624a2d0bfa39f6d18e1534af381b33a8f",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-03.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-390-light-explicit-zero-group-2.png",
+        "ordinary2023Guidance/clas-2023-ol-q1b-390-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q4b-390-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q4b-390-light-atlas-parts-practice.png"
+      ],
+      "sha256": "a92c25385f735f9991fbe67cd3a5670fa7e472436d055ece0219206544881b64",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-04.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q4d-390-dark-full-question.png",
+        "ordinary2023Guidance/clas-2023-ol-q4d-390-light-full-question.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-full-question.png"
+      ],
+      "sha256": "97bd836647c34f53491717905083e6ce898ded07d88137755316be4d66a0a250",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-05.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-dark-question-ask-visible.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-light-full-question.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-390-light-question-ask-visible.png"
+      ],
+      "sha256": "c141f1c8d3df3f07806c04898ff9bf80be333af44d8a031b8cf22b84cf38fd64",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-06.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-own-ask-visible.png",
+        "ordinary2023Guidance/clas-2023-ol-q7c-390-light-atlas-own-ask-visible.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-390-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-390-light-atlas-parts-practice.png"
+      ],
+      "sha256": "3ec91174d2edbbb02b8d41d7e28fe95e117a94b7f560d93f0e11aec8d4e0cc85",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/390-07.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q8b-390-light-full-question.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-390-light-question-ask-visible.png",
+        "ordinary2023Guidance/clas-2023-ol-q9b-390-dark-stem-chunk-2.png",
+        "ordinary2023Guidance/clas-2023-ol-q9b-390-light-atlas-parts-practice.png"
+      ],
+      "sha256": "eeb858990c6bcca9970af41e0d9bdb6d485f5a208e7e9e200fbac133c780b54a",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-01.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-reader.png"
+      ],
+      "sha256": "9fd99475b29da27d61934627d7b7c05f585d0706b9ef5b3ac93835f446600d2c",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-02.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q10b-1280-dark-selected-answer-viewport.png",
+        "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-atlas-parts-practice.png"
+      ],
+      "sha256": "e070ec35043ec567983b0908129eff1408c1b5b3854d4340d1793a31a105f124",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-03.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q10b-1280-light-reader-page-1-region-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-atlas-parts-practice.png"
+      ],
+      "sha256": "ad6622ac8d26faaf5fe7ebcd8d56ead1d886f3c8973a3c4a4c60d67336fa35ea",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-04.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-complete-partial-group-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-explicit-zero-group-2.png"
+      ],
+      "sha256": "dc2f704a4478daab40c6c7df3a5d7dc8201c09f8acbeb031b8f583da8fdea8a2",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-05.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-reader.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-dark-scheme-reader-1.png"
+      ],
+      "sha256": "959fd39f5565e6c8fbea6e62c76eba4ed4f6f9b248e19cbb75b6ed2f5bd07123",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-06.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-atlas-returned-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-complete-partial-group-1.png"
+      ],
+      "sha256": "a5bf8bae461fda2988b61c9749d8bfc6585a7dde7b4dbcc09b1928c6b0897deb",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-07.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-explicit-zero-group-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-explicit-zero-group-2.png"
+      ],
+      "sha256": "022716d55136e106488294b7468a2ca2483f5d952beaf1da293cf497eb7ae335",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-08.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-reader-page-1-region-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-1-region-1.png"
+      ],
+      "sha256": "c08b713de7f533b442abbc42e6e67f129249099475744437929d4bec70c93f12",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-09.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-1-region-3.png",
+        "ordinary2023Guidance/clas-2023-ol-q15-1280-light-scheme-reader-1-page-2-region-1.png"
+      ],
+      "sha256": "e0b995b8f53608086a18c5ef2ce1c89c9121b9f605431e41083dcc311c2b7735",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-10.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q1b-1280-dark-incomplete-first-allocation-3.png"
+      ],
+      "sha256": "c60cdbd94875db9ad52e0e7bf0053d52a1e50ae9ec7af1d7f5578a99478ff8be",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-11.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q1b-1280-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q1d-1280-dark-reader.png"
+      ],
+      "sha256": "1313bf2e7a19aa893c8cb7d7833ba046b5d549d81179edc37ddccda8c731a91b",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-12.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q1d-1280-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-atlas-parts-practice.png"
+      ],
+      "sha256": "c4aa79753753625e2f4f960bada85b84e3f2909685e0793a4fe500b8570f153a",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-13.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-complete-partial-group-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q4b-1280-dark-explicit-zero-group-1.png"
+      ],
+      "sha256": "7042d7c5b7b185531363e399aa4d83b6447f55aa175a4329235b1ec004e3bb37",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-14.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q4b-1280-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q4d-1280-light-reader-page-1-region-1.png"
+      ],
+      "sha256": "d330eb881ab48892e609e54dafb100a0e0e8ff5784139928b8a15f96aba39883",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-15.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q5b-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q5b-1280-light-atlas-parts-practice.png"
+      ],
+      "sha256": "4c34630f94a3dbdc08b56d1f54d0315210610e072a6aa48af13d1402e474bf48",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-16.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-atlas-own-ask-visible.png",
+        "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-reader.png"
+      ],
+      "sha256": "1b7de2bef50ca15fcd9c4cd3f8e47cdf0e18c351d60a8f1133909046313a3fc4",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-17.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-dark-reader.png"
+      ],
+      "sha256": "288acaef233e1de15c315f2da107714e1b06fceb03e70a0de6cbdbceb7f180ad",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-18.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-question-ask-visible.png"
+      ],
+      "sha256": "d77bc4e9088742ffb1c0e429b5a3c53e4f33b06d88401055187bb41981b27a89",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-19.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Guidance/clas-2023-ol-q8b-1280-light-selected-answer-viewport.png"
+      ],
+      "sha256": "4861d1eb78f043e1d3ed6ccda00a6e4a4ab500ec69a3f88b07985b3647f0b3bc",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-20.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Guidance/clas-2023-ol-q9b-1280-dark-stem-chunk-1.png"
+      ],
+      "sha256": "043411ab87ab8fc44ad144ecfa0d7ce9341b446e47b5ebd65db0e510d9129d88",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    },
+    {
+      "path": "inspection/1280-21.png",
+      "inputs": [
+        "ordinary2023Guidance/clas-2023-ol-q9b-1280-light-stem-chunk-1.png"
+      ],
+      "sha256": "5f8f99dece2224f3e089a4a0cee3d8b51316520141d6e3925dc5caed9f2580ef",
+      "actuallyInspected": true,
+      "finding": "Currentapproved Atlas/Practice, printed/source-reader text and numericstates readable. Element full-question screenshots are supplementary; actual scrolled ask/reader captures establish completevisibility."
+    }
+  ],
+  "rawCapturesRepresentedByInspectedHashes": 830,
+  "distinctCapturesRepresentedByInspectedHashes": 331
+}

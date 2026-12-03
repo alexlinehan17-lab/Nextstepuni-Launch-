@@ -1,0 +1,100 @@
+{
+  "at": "2026-12-03T10:42:52.412755+00:00",
+  "status": "SHARED_ATLAS_ROW_RESTORATION_VISUAL_PASS",
+  "qaHead": "51ef3d7e40d920d420c7fc0ce7dd82d4540ba058",
+  "run": 47086444719,
+  "artifacts": [
+    15710545425,
+    15708758959
+  ],
+  "approvedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "all26CurrentFrameFilesExact": true,
+  "exactApprovedAtlasCssSha256": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb",
+  "batches": [
+    {
+      "batch": "ordinary2023Guidance",
+      "cases": 44,
+      "resultsSha256": "a7c463b7a6df17f75389a7f840b745e8ebfc2e1edf50609a732478a068d165c4",
+      "zipSha256": "ba7f9efd8e729da620014255e80168ba4ff6e1c4ab5dd84a4e62b986c1dc4715",
+      "pngCount": 1464,
+      "distinctPngHashes": 869,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "batch": "ordinary2023Labels",
+      "cases": 8,
+      "resultsSha256": "8984687d9cd8467aaa9649b9d2929760ddb03c1433f40bef810391815319410b",
+      "zipSha256": "b7ed71dd926861901a6f59b92707edf8b2058eb297cf9b385322dcedcc4a4222",
+      "pngCount": 308,
+      "distinctPngHashes": 211,
+      "errors": 0,
+      "writes": 0
+    }
+  ],
+  "actuallyViewedOriginalCaptures": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-guidance-approved/ordinary2023Guidance/clas-2023-ol-q7c-390-light-atlas-parts-practice.png",
+      "sha256": "7312426c53619479cb1f2a0c22736c00e92a529d76052c5370f360e56fb8f31e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-guidance-approved/ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-parts-practice.png",
+      "sha256": "bdde968afafec382206ff59734fd613c0a030cfbf925e1b5bd67838238b23d13"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-guidance-approved/ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-own-ask-visible.png",
+      "sha256": "c2fd0d454fc1265f5b4a56f4fd0ae00b8590897af8b8989c16314bf056547d79"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-guidance-approved/ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-atlas-own-ask-visible.png",
+      "sha256": "c6fc4c43f6235ed6e1d3f12a52531f9c91d8e186ec0be73b2d96102d5ebacc4c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-own-ask-visible.png",
+      "sha256": "d5e2de6ca7f43a7cc2df946ab96f3cf1275f48be23c5ea741e32b67235030775"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-own-ask-visible.png",
+      "sha256": "14fd4174ae0337ddda204374e2956a507f4a23919242b66f05849d04855f2b24"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-own-ask-visible.png",
+      "sha256": "f0d1793eb2a7627d2d75b2a1ff93eb674cc057d0e0d0586be703f98742674d47"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-own-ask-visible.png",
+      "sha256": "3d49aa5cd9f66818ce46c0468e760ea9fb93624f59034289493ae805d268f73d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-own-ask-visible.png",
+      "sha256": "51c5c7464e74a0f7052d0b0a7efd68644666a9eefd96c0b2e71fa0361545a78b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-own-ask-visible.png",
+      "sha256": "53108ff1f6300c3e339aa495855c103621656fdc24fb3fc81ca6fc98ac55ae61"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-own-ask-visible.png",
+      "sha256": "a9a96a3b000eb360212b94a8e7c4b3fcdeceace689709116f5a5db19b01c85df"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-own-ask-visible.png",
+      "sha256": "59dad2342ffa03e69e1f526c09282aaf02cd770d0c1534f16c257804470e0211"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-parts-practice.png",
+      "sha256": "4e9ae5dce9739c38b4413421412a5f4a5f51a5bb9f62075d46bc4d343b25b6a3"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical51-labels-approved/ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-parts-practice.png",
+      "sha256": "861ab56522e849942bb44b40bfd66b7e830e052a3d8b505d0baa73b90195638a"
+    }
+  ],
+  "scopedCases": 12,
+  "scope": "Shared filed-parts row only: both diagram alternatives plus Q7c, each phone/laptop light/dark. Current original question/reference/marks and own-topic Practice links readable; phone row full342px, no horizontal overflow. All52 browser cases passed, but this selected review is not whole-artifact visual acceptance.",
+  "captureCaveat": "The two q11aii phone own-ask-visible PNGs were taken before vertical scrolling settled and do not show the ask. Their later actual atlas-parts-practice viewport PNGs were independently viewed and DO show the complete reference, own question, marks and Practice button above footer. Acceptance uses those actual views, not DOM text or filename claims. Future harness should assert vertical visibility after scroll.",
+  "kept": "Approved shell, type, token gaps, monochrome controls, exact diagrams including printed purple ImageZ band, original wording and source-return actions.",
+  "wholeCardVisualOwner": "Classical author retains all question/source-reader/marking acceptance and whole new artifact reconciliation.",
+  "physicalDeviceOrNative": false,
+  "productionOrLiveAccepted": false
+}

@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-03T08:26:30.053540+00:00",
+  "status": "Accepted exact canonical metadata successor; all source/scoring and other objects unchanged",
+  "cardId": "clas-2023-ol-q9b",
+  "reviewerFinding": "Printed choice permits Odyssey Book5 or Aeneid Book1; prior metadata did not expose both precise text nodes.",
+  "canonicalNamesVerifiedIn": "curriculum.ts resolved unchanged through curriculumRegistry.ts for Classical2023",
+  "before": {
+    "topicId": "classical-studies-0-2",
+    "title": "Heroic Narratives",
+    "additionalTopicIds": []
+  },
+  "after": {
+    "topicId": "classical-studies-0-3",
+    "title": "Homer\u2019s Odyssey",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ],
+    "additionalTitles": [
+      "Virgil\u2019s Aeneid (Books1\u20136)"
+    ]
+  },
+  "reason": "The reviewer\u2019s shorthand named0-2 Odyssey, but the canonical registry names Odyssey0-3. Use both precise printed text choices symmetrically; retain one7mark task and the same WorldofHeroes display heading.",
+  "displayHeadingUnchanged": true,
+  "questionAndSourceAndScoringUnchanged": true,
+  "oldCardsChanged": 0,
+  "originalsRetained": [
+    "cards-before-q9-filing-successor.json",
+    "author-filings-before-q9-successor.json"
+  ],
+  "independentSuccessorConfirmation": {
+    "status": "SOURCE_CONTRACT_AND_FILINGS_PASS",
+    "receipt": "independent-review/q9-canonical-successor-review.json",
+    "sha256": "06028550d6c791d2b963f286008d3854c9e8a19d8f844598e65f11747c4c274c"
+  }
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "key": "q15-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.641,
+      0.92,
+      0.706
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-question.png",
+    "imageSha256": "8df4dda5335ef007e82bc886f17aa7decc5fdf4ca47f54aeb72aa28fad93fa3a",
+    "visuallyChecked": true,
+    "text": "Question 15 \n \n \n \n \n \n \n \n \n \n(50 marks) \nDiscuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered.  \nSupport your answer with examples of how the conquered were treated.  \n"
+  },
+  {
+    "key": "q15-allocation",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.086,
+      0.88,
+      0.199
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-allocation.png",
+    "imageSha256": "b03b07aa6fa39e3cd6ff861aad711618137028ca25568095a346c4ca5913b808",
+    "visuallyChecked": true,
+    "text": "Each of these questions has the same marking scheme, which is \ndivided between two components:  \n•\nDevelopment of material required to fully answer the\nquestion (30 marks)\n•\nOverall quality of the answer (20 marks)\n50  \n"
+  },
+  {
+    "key": "q15-development",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.4,
+      0.8,
+      0.672
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-development.png",
+    "imageSha256": "018b0ee7033937c19b1af983a1408ee284a6aab2ff8f577d6d0bc0bfd06b8c53",
+    "visuallyChecked": true,
+    "text": "Development of Material (30 marks) \n•\nFeatures of a unit of development: candidate makes relevant\npoint, includes relevant evidence to support the point\n(knowledge/understanding) and makes development of the\npoint (analysis/elaboration/discussion).\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n• Each unit of development is marked based on the level of\ndevelopment:\n11-15 for a well-developed point\n8-10 for a developed point\n5-7 marks for a basic point\n1-4 marks for a very basic point\n"
+  },
+  {
+    "key": "q15-quality",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.674,
+      0.8,
+      0.913
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-quality.png",
+    "imageSha256": "961b277e76f14884615e2f90828d7665d2cfd8fcd3e1934087e1c2c7ec798ce5",
+    "visuallyChecked": true,
+    "text": "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding\nof associated material\n \n11-20: Good Quality\n•\nFocuses on the question; points are structured and\nsupported by relevant and accurate evidence.\n1-10: Low Quality\n•\nLimited engagement with the question; attempt to\nmake points, but there is a lack of evidence/examples\nto support points made; relies mostly on narrative.\n"
+  },
+  {
+    "key": "overall-descriptors",
+    "role": "scheme",
+    "pdfPage": 13,
+    "region": [
+      0.071,
+      0.11,
+      0.934,
+      0.521
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/overall-descriptors.png",
+    "imageSha256": "9db276259856ece17c47b450e7e22b8170970de4d0d7803afab09f1a508e7255",
+    "visuallyChecked": true,
+    "text": "Marks \nDescriptors for overall marks awarded to Questions 11b-16 \n41-50\nVery Good/ \nFull \nDemonstrates good knowledge of the material, but not all is relevant. \nSelects very good evidence to support their points.  \nAddresses the question asked, but not always in a sustained and coherent manner. \nMost ideas and/or points are purposeful and relevant.  \n31-40\nGood/  \nPartial \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points.  \nSome aspects of the question are not addressed.  \nSome ideas and/or points are purposeful and relevant.  \n21-30\nBasic \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects evidence, though does not adequately support points or opinions. \nMany aspects of the question are not addressed.  \nFew ideas and/or points are purposeful and relevant.  \n1-20\nVery Basic \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support points. \nMost or all aspects of the question are not addressed.  \nMost or all ideas and/or points lack purpose and relevance.  \n"
+  }
+]

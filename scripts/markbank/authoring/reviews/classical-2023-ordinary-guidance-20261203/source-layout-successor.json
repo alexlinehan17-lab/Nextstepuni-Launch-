@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-03T00:21:06.218541+00:00",
+  "changes": [
+    {
+      "id": "clas-2023-ol-q1d",
+      "beforeFullGuidance": "May agree or disagree. An opinion with a clear explanation, supported by evidence. 3 marks for opinion. 6 marks for explanation, banded.\n\nFull: 6\n\nPartial: 4-5\n\nVery Basic: 1-3",
+      "afterVerbatim": "May agree or disagree.",
+      "afterContextNote": "An opinion with a clear explanation, supported by evidence. 3 marks for opinion. 6 marks for explanation, banded.\n\nFull: 6\n\nPartial: 4-5\n\nVery Basic: 1-3",
+      "allWordsAndOrderPreserved": true,
+      "reason": "Extracted narrow total column interrupts original prose; preserve sentence plus complete unpriced continuation using existing source-backed fields."
+    },
+    {
+      "id": "clas-2023-ol-q7c",
+      "beforeFullGuidance": "An opinion, with clear explanation, supported by evidence. 2 marks for opinion. 7 marks for explanation, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4",
+      "afterVerbatim": "An opinion, with clear explanation, supported by evidence.",
+      "afterContextNote": "2 marks for opinion. 7 marks for explanation, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4",
+      "allWordsAndOrderPreserved": true,
+      "reason": "Extracted narrow total column interrupts original prose; preserve sentence plus complete unpriced continuation using existing source-backed fields."
+    },
+    {
+      "id": "clas-2023-ol-q9b",
+      "beforeFullGuidance": "A clear, accurate description of either text in their own words. 7 marks, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4",
+      "afterVerbatim": "A clear, accurate description of either text in their own words.",
+      "afterContextNote": "7 marks, banded.\n\nFull: 7\n\nPartial: 5-6\n\nVery Basic: 1-4",
+      "allWordsAndOrderPreserved": true,
+      "reason": "Extracted narrow total column interrupts original prose; preserve sentence plus complete unpriced continuation using existing source-backed fields."
+    }
+  ],
+  "sharedCodeChanged": false,
+  "originalProposalRetained": true,
+  "releaseAccepted": false
+}

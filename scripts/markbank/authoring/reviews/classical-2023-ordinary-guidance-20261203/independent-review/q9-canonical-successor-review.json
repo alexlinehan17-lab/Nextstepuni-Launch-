@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-03T08:30:06.486834+00:00",
+  "status": "SOURCE_CONTRACT_AND_FILINGS_PASS",
+  "cards": 11,
+  "marks": 138,
+  "priorSourceReceiptSha256": "360ab026d905fe3bb94869c4070b4abebd2437fcd62043cc1e72b6b5d61cce9b",
+  "clarificationReceiptSha256": "5ecec657565f0c70261a9aaa12ba4013a3167abc1574cd0a516cef8841e50571",
+  "currentCardsSha256": "8924bd9f60de97f41cc64ee9b789bddec92547fbf04c580df40525f6280aeb8b",
+  "authorFilingsSha256": "fe486fc3e8495d2d2c70e325e84b947f040aa6dbb7472df7ff686b619f07f349",
+  "authorSuccessorSha256": "f929de9809d70fc86dff3c546a09da14492cbaddf758d37308e858520636fa5d",
+  "changes": [
+    {
+      "id": "clas-2023-ol-q9b",
+      "fields": [
+        "additionalTopicIds",
+        "topicId"
+      ],
+      "before": {
+        "topicId": "classical-studies-0-2",
+        "additionalTopicIds": null
+      },
+      "after": {
+        "topicId": "classical-studies-0-3",
+        "additionalTopicIds": [
+          "classical-studies-0-4"
+        ]
+      }
+    }
+  ],
+  "exactAllOtherTenCards": true,
+  "exactQ9QuestionContextScoreSourceFiguresAndIdentity": true,
+  "sameWorldOfHeroesHeading": true,
+  "sourceEvidence": "19actual fullpages +33actualregions, all3originalPDFhashes,25source-category dispositions retained from source-review.json",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false,
+  "remainingGates": [
+    "canonical generated replay/preservation",
+    "approved44-mode device/theme visual and assessment acceptance",
+    "integrated latest-head CI",
+    "serialized deployment and full live readback"
+  ]
+}

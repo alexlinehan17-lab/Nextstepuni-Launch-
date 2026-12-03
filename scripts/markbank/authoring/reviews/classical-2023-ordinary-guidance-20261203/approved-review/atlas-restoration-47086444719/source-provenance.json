@@ -1,0 +1,31 @@
+{
+  "qaHead": "51ef3d7e40d920d420c7fc0ce7dd82d4540ba058",
+  "sourceCommit": "343cb010651712398ecfead3da25f67f7c745b84",
+  "ownerHead": "c18594abb917f5c41eba4f0499d5013c032b8a4a",
+  "all11CompleteAuthoredObjectsExact": true,
+  "ids": [
+    "clas-2023-ol-q10b",
+    "clas-2023-ol-q15",
+    "clas-2023-ol-q1b",
+    "clas-2023-ol-q1d",
+    "clas-2023-ol-q4b",
+    "clas-2023-ol-q4d",
+    "clas-2023-ol-q5b",
+    "clas-2023-ol-q7c",
+    "clas-2023-ol-q8b",
+    "clas-2023-ol-q8c",
+    "clas-2023-ol-q9b"
+  ],
+  "exactSourceOverlays": {
+    "components/MarkBank/cards/classical-studies/higher.ts": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50",
+    "components/MarkBank/cards/sizes.json": "eac7def6a66d2e9f8f6f7af21861a1537a7f7e69b30bb7722a5a78f4a7578148",
+    "components/MarkBank/figures-classical-studies.json": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+    "data/atlasModel/classical-studies.json": "e12d9efe0aaeb693207fec822ca0e8d733ac788e310af8f04ab3a81a28e76461",
+    "data/atlasModel/headings.json": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb",
+    "public/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png": "6c0aa9314d5b2c4ee778eb3ce838c3acca9990cc80788d748a92b4f9668d2795",
+    "public/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png": "8c19fd548a0dc2eab83bedcbd39712fc5efad2efd10d010c584a64513b1d5d25"
+  },
+  "scope": "699-card QA runtime overlay exactlymatches pinnedsource343cb. Its11 authored507objects exactlymatch current507owner; other2diagram509additions are independentaccepteddata."
+}
