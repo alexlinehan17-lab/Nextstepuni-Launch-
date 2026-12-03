@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T11:15:39.789992+00:00",
+  "scope": "Three remaining2025 stimulus tasks: Higher whole7, Higher9c, Ordinary3c; source contracts only",
+  "sourcePages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/source-pages.json",
+  "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/source-inputs.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "Read own original pages and freeze independent boundaries/canonical filings/marks before author file. Reconcile one wholeQ7 choice and aggregate14 cap, Q9c confusion3 options, and OL3c9+3 variable slots. Then shared-owner exact supported contract. No runtime import or broad source completion claim.",
+  "runtimeImported": false,
+  "additionalRepairReview": {
+    "sourcePages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/additional-repair-source-pages.json",
+    "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/additional-repair-source-inputs.json",
+    "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/additional-repair-boundaries-filings-frozen.json",
+    "instructions": "Independently read original paper/scheme/illustrations and freeze two repair boundaries/filings/scoring before author or existing objects. Preserve first three task review separately. Exact five proposals/regions next."
+  },
+  "exactProposals": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/cards-source-proposal.json",
+  "exactProposalSha256": "e0d88a45b1622bfa0bab5fd5d88be4b720a7471bd3a7b831a7bfa46a017ed6e7",
+  "exactQuestionChecks": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/exact-question-checks.json",
+  "nativeRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/regions.json",
+  "audit25": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/audit-25-source-checks.json",
+  "filingSuccessor": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/author-filings.json",
+  "runtimeGates": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/runtime-gates.json",
+  "exactReviewRequest": "Fiveproposals nowready; all17fullpages and18regions actuallyviewed. Independentlycheck completequestions/guidance/sourcebindings,allowedbands,anyorder andnames/descriptionspairing. Genericcriterionpartsproposed; specialpublishedAllocations:true isNOTused becauseitscontractrequires3fullintegerranges. No runtimeimport."
+}

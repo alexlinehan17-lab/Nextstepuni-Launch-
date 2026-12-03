@@ -1,0 +1,140 @@
+{
+  "at": "2026-12-03T11:21:20.636118+00:00",
+  "status": "INDEPENDENT_ORIGINAL_SOURCE_FREEZE_BEFORE_AUTHOR_OR_EXISTING_REPAIR_CANDIDATES",
+  "basis": "Actually viewed all ten original full-page images; original PDFs hashchecked. Only source-inputs and review-packet read before freeze; canonical labels known from prior independent curriculum read. No author or legacy repair-candidate file read.",
+  "sourceInputs": [
+    {
+      "kind": "higher-paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+      "pages": [
+        9,
+        12
+      ]
+    },
+    {
+      "kind": "higher-scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pages": [
+        3,
+        8,
+        9
+      ]
+    },
+    {
+      "kind": "higher-images",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+      "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "ordinary-paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "kind": "ordinary-scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "pages": [
+        6,
+        7
+      ]
+    }
+  ],
+  "actuallyViewedOriginalPages": [
+    {
+      "file": "higher-images-04.png",
+      "sha256": "3b107c2b1fdc54402290ba86bbf6fda052ac433f98646f9b4aa67da6d3b7e6a7"
+    },
+    {
+      "file": "higher-images-05.png",
+      "sha256": "106143d24152c5d39f56d06728e93279700b4ecc28f02df5cfb19e44e2c89e5d"
+    },
+    {
+      "file": "higher-paper-09.png",
+      "sha256": "974a528b6cc4861e5b40d235cee0fb68c58fe06b2e7dc8ea1dee053aec34623f"
+    },
+    {
+      "file": "higher-paper-12.png",
+      "sha256": "2d20d4ebba3a661e1415616cf438a3f5b1b132b21fd4ab9ced940c8409b288ad"
+    },
+    {
+      "file": "higher-scheme-03.png",
+      "sha256": "5b8bf633f3c55789d4ffe7221da8bf9b6b480518194d36ba1076ecb155acee42"
+    },
+    {
+      "file": "higher-scheme-08.png",
+      "sha256": "02b70be7887e01af62ebc78f5666e4e9ed5c7a313c8df3d0c0d7439371b6c7ab"
+    },
+    {
+      "file": "higher-scheme-09.png",
+      "sha256": "555b4676b063904965f6166d0d00af8d4effb383dad4ec485947c436e80f7aaa"
+    },
+    {
+      "file": "ordinary-paper-05.png",
+      "sha256": "1371e4601c4fcc8f97f1e7c224e04beaa1741c2d1055370d68bc80b54342c266"
+    },
+    {
+      "file": "ordinary-scheme-06.png",
+      "sha256": "4686b2d2da0dbc5cd8d6a3bdc22102216008ff62a2cf5ae0ffc54eb0c87c6558"
+    },
+    {
+      "file": "ordinary-scheme-07.png",
+      "sha256": "940b90cb12ba3019d76851f526e95e8a9aa3fa613cb76a11c7ed25bd0ed1e546"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "2025-higher-whole7",
+      "topicIds": [
+        "classical-studies-2-1"
+      ],
+      "headings": [
+        "Power and Identity"
+      ],
+      "wholeMarks": 20,
+      "boundary": "One whole choose(a)OR(b) task, same military/political strategy topic and same20scheme. Both alternatives, all common map introduction and three response slots remain together.",
+      "requiredContext": "Complete E/F maps from image booklet page4, labels and all legends including Macedonia336BCE/Alexander323BCE, Roman pre-Caesar territory/client states/Caesar44BCE. No image redrawing or cropped legend.",
+      "scoring": "Any three strategies; quality explanation of WHAT strategy and WHY strategic/important.7+7+6 in anyorder. At least one example of each political/military, which need not be distinct: one strategy can coverboth. If either type absent, whole maximum14. Fixed20 denominator.",
+      "publishedRange": "Exact scheme says1\u20136or7 marks for each strategy and labels full6or7,partial4,basic2. Preserve both the range sentence and descriptor anchors; shared owner must explicitly reconcile supported numeric options/any-order weighting rather than silently narrowing the range or assigning points to factual examples.",
+      "conditionalGate": "Whole-cap14 when either type missing is aggregatecap, distinct from Higher essay unit-count rule. Unpriced political/military checks can both be true for same strategy; changes invalidate affected awards. No invented answer pool."
+    },
+    {
+      "id": "2025-higher9c",
+      "topicIds": [
+        "classical-studies-3-2"
+      ],
+      "headings": [
+        "Funerary Practices"
+      ],
+      "wholeMarks": 6,
+      "boundary": "Own(c)question: why women specific roles in ancient Greek OR Roman funeral practices, explain. Not wholeQ9twenty, not9a gifts or9b image inference.",
+      "context": "Keep own exact wording and source identity. OriginalGimage and common introduction may remain as source context but do not change(c)into(b) or add obligatory gifts/image analysis.",
+      "scoring": "One developed point;6full/4partial/2basic pluszero. Maximum3 if Greek and Roman roles/practices confused.",
+      "conditionalGate": "Published cap3 needs source-bound permitted conditional award and reassessment; ordinary uncapped0/2/4/6 alone cannot express it, unrestricted0\u20136 would invent1/5. Shared adjudication contract needed; do not silently clamp stale score."
+    },
+    {
+      "id": "2025-ordinary3c",
+      "topicIds": [
+        "classical-studies-3-2"
+      ],
+      "headings": [
+        "Funerary Practices"
+      ],
+      "wholeMarks": 12,
+      "boundary": "One(c)task with TWO response slots: mention two ways ancient Greek and Roman funerary practices similar to today. Own12 notwholeQ3thirty; no split sibling cards for same weighted task.",
+      "scoring": "9+3banded in anyorder, one valid point for each. Nine-slot full9/partial4/zero;three-slot full3/partial1/zero. Better-weighted award must follow qualifying response rather than its written position.",
+      "context": "Preserve both response slots and any-order instruction. No invented factualanswerpool; no image dependency on sibling3a or indicative3bexamples."
+    }
+  ],
+  "releaseAccepted": false,
+  "runtimeAccepted": false
+}

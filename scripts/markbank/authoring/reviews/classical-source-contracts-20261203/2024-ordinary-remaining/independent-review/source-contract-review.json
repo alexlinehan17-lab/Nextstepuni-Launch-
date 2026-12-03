@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-03T10:33:34.068526+00:00",
+  "status": "FOUR_BOUNDARIES_AND_SCORING_SOURCE_CONTRACT_PASS_Q10A_FILING_CLARIFICATION_REQUESTED",
+  "independentFreezeSha256": "b633135cdd9c9abd7968fa9a05d976250ad0d255741cc734d03de11747cab977",
+  "authorFreezeSha256": "46224dd6f92a61038eb25284171ee9b46a3158507066d62427dd8581b6dbe2a2",
+  "actuallyViewedFullPages": 8,
+  "originalPacketPageHashesVerified": true,
+  "additionalOriginalPage": {
+    "role": "scheme",
+    "pdfPage": 10,
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2024-ordinary-independent-20261203/scheme-10.png",
+    "sha256": "9d05d83bcc03a358d3aa58d95d6d164c8a6a00c16818135816b189a6007adef8"
+  },
+  "boundaryAgreement": "All four practice tasks agree: retained stable10a choose-one pool10; two separately priced10b leader tasks10 each; whole13=50. No invented four-country or five-man combination cards.",
+  "scoringAgreement": "All agree. Q10a exact0\u201310 criterion with1\u20135/6\u201310 bands. Q10b has separately printed1\u20136 and1\u20134 per leader and two slots each; each numeric criterion includes explicitzero, no first-correct claim or invented factual answer pool. Q13 uses own2024 development30/quality20 and quality Low1\u201314, Good15\u201320; incomplete requires at most ONE development unit<=15 plus quality<=14, fixed50 denominator.",
+  "confirmedRepair": {
+    "id": "clas-2024-ol-q10a",
+    "beforeSha256": "4441754f62b241bce214a8fe282cecba16bc8d3394b45f835dd374debcf00667",
+    "findings": [
+      "Wrong total20; original schemePDF9 allocates10.",
+      "Rows r-2/r-3/r-4 and notes import Question11a architectural terms/20mark allocation, independently confirmed on original schemePDF10.",
+      "Existing statement is present in stem; retain exact statement and five names, repair only incorrect scope/guidance/filing.",
+      "Keep stable ID and conceptId; author topic0-0 covers literary heroes/leaders better than old exclusiveOdyssey0-3."
+    ]
+  },
+  "acceptedFilings": [
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "marks": 10,
+      "boundary": "two Alexander examples, one task containing published6+4 variable-credit slots",
+      "topicId": "classical-studies-2-3",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Own separately practicable leader task with published6+4 total; targets conquered people, not military tactics."
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "marks": 10,
+      "boundary": "two Caesar examples, one task containing published6+4 variable-credit slots",
+      "topicId": "classical-studies-2-3",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Other separately practicable leader task with published6+4 total; retain exact both-leader shared instruction plus own printed slots. Never four independent single-example cards."
+    },
+    {
+      "id": "clas-2024-ol-q13",
+      "marks": 50,
+      "boundary": "whole dependent(a)+(b)response with common30development+20quality, no invented subpart prices",
+      "topicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "reason": "Women\u2019s two funerary responsibilities plus funerary importance; both required for higher development/quality."
+    }
+  ],
+  "q10aFiling": {
+    "independentAndAuthorAgree": [
+      "classical-studies-0-0",
+      "classical-studies-1-2"
+    ],
+    "proposedHeadings": [
+      "classical-studies-ordinary-world-of-heroes",
+      "classical-studies-ordinary-greek-drama"
+    ],
+    "question": "A preserved finite choose-one pool names both heroic and tragic characters, unlike open2023Higher12. Both readers propose two discovery headings for whole pool. CARD-STANDARD9 says second heading only where own answer needs both. Audit please confirm explicit finite choice-pool treatment, or settle one heading, before runtime filing; no silent taxonomy rule change.",
+    "sourceProposalsMayProceed": true
+  },
+  "runtimeGates": [
+    "Audit shared conditional schema must use per-sitting lower quality14 for2024, not2023Low10. Preserve ONE-unit meaning and no double count.",
+    "Own-part requirements must cover both responsibilities and explanation; reset/reassess incompatible stored awards on confirmation changes, no full-mark bypass.",
+    "Exact proposals and own source regions still need independent review; canonical preservation and approved visual/runtime/live acceptance remain."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

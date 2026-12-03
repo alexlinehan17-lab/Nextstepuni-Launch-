@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-03T09:16:55.169115+00:00",
+  "status": "SOURCE_BOUNDARIES_FILINGS_AND_CONTRACT_ACCEPTED_TEXT_SUCCESSOR_REQUIRED",
+  "proposalSha256": "e692afb3e66d9d1b529d35a9132d54b0ead90bf902bd41752c9527b5a33dd5ab",
+  "authorFreezeSha256": "10097480ddb89a288d2865c1bff11b8a35188fa11ee56416b18a88571b20b54f",
+  "blindFreezeSha256": "1b7415b37ebd7aa98efbb0dd8df1b5679c58e03b72ae2014cb49775c11440db2",
+  "tasks": 5,
+  "marks": 230,
+  "fullPagesActuallyViewed": 5,
+  "regionsActuallyViewed": 10,
+  "regions": [
+    {
+      "key": "q11b-question",
+      "imageSha256": "27211829ce437d4b5194fa198c475bcf8064fc3e9a960adadf7d85c7080bb956",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "q12-question",
+      "imageSha256": "8bc47d191fd44a9efd5d17285c57c355ad80e4fdff5c85fa1bb86f50d7fb09d8",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "q13-question",
+      "imageSha256": "935cd91fe4eaae86892f45c26c2f7b6a74bb8bdc8eb066e1834aae9e8b74c4b6",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "q14-question",
+      "imageSha256": "6c9cc8e18a3b7141d1773ddd91fd45e31828bba2388c1c7bac5db064d4c62dff",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "q16-question",
+      "imageSha256": "f89a34fd43cf044787dfabb078e39df3ffc92a06922fa9c3aecf489ef09dc7fe",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "q11b-guidance",
+      "imageSha256": "dd922e0c87f4b189c19073066fd08c2ec88d6d946a5bebf79dc78b7dab5f73f9",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "extended-allocation-conditions",
+      "imageSha256": "b985cf0304db04b0fb74f32f0729241ddfe9ba0ed3d64e699b4c2d4dd586ad65",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "extended-development",
+      "imageSha256": "5c1bf180108f827a328306e1304d59d41ee80457f4b420b431c66a4827684e31",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "extended-quality",
+      "imageSha256": "39d71f145d3e6cc4e6ee677015e1d49f8ae2ca96ee91af88b785cf07557d4488",
+      "actualInspection": "PASS complete source scope"
+    },
+    {
+      "key": "overall-descriptors",
+      "imageSha256": "be7753c2abbffbec44b7f822af250891dae3613880e7b0e2b4c54e909aae835a",
+      "actualInspection": "PASS complete source scope"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "affected": [
+        "clas-2023-ol-q12",
+        "clas-2023-ol-q13",
+        "clas-2023-ol-q14",
+        "clas-2023-ol-q16"
+      ],
+      "issue": "Development context currently ends the material-transfer sentence with an orphaned table-total50: \"not counted twice. 50\". This is PDF table reading order, not part of that instruction.",
+      "required": "Remove the misplaced inline50 from the sentence while retaining exact sentence wording, explicit whole-question total50 and original allocation crop. Do not remove or change published marks."
+    },
+    {
+      "id": "F2",
+      "affected": [
+        "clas-2023-ol-q12",
+        "clas-2023-ol-q13",
+        "clas-2023-ol-q14",
+        "clas-2023-ol-q16"
+      ],
+      "issue": "Whole-response1\u201350 descriptor table is appended inside the20mark quality row without a plain distinction between combined whole-response marks and the quality component.",
+      "required": "Retain the complete original descriptor text but explicitly label it as guidance for the combined50mark answer, not the20mark quality component. The earlier accepted Q15 treatment provides the same precedent."
+    },
+    {
+      "id": "F3",
+      "affected": [
+        "clas-2023-ol-q11b"
+      ],
+      "issue": "The original50point descriptor table includes11b despite its part-specific10+20=30 allocation. The source conflict is recorded only in reviewer metadata; the student reader currently has no explanation.",
+      "required": "Preserve both source blocks, add a clear attributed source-discrepancy explanation that the local11(b) allocation is30, and keep numeric maxima10/20 with no rescaling or31\u201350 award. Retain the original duplicated11bii typo."
+    }
+  ],
+  "conditionalContract": {
+    "status": "SOURCE_FAITHFUL_CONDITIONAL_CONTRACT_ACCEPTED_FOR_OWNER_IMPLEMENTATION",
+    "questions": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "beforeBothPartsAddressed": {
+      "developmentMax": 15,
+      "qualityMax": 10,
+      "developmentMeaning": "Assess ONE relevant development unit only (point, evidence and development), not the sum of several units capped at15.15 is a ceiling, not automatic credit or an assigned part tariff."
+    },
+    "afterBothPartsAddressed": {
+      "developmentMax": 30,
+      "qualityMax": 20
+    },
+    "controls": "Two explicit unpriced confirmations may represent the source requirement; retain exact own(a)/(b) tasks. No fixed-unit split is mandated by the scheme: indicative15+15/10+10+10/8+8+7+7 structures must remain flexible guidance.",
+    "transfer": "Relevant material may transfer between parts once, never counted twice.",
+    "reassessment": "If a part confirmation is removed, stale scores must not survive beyond the applicable bounds or silently clamp. Development must again be assessed on one unit; clear/revalidate any stored aggregate award whose basis no longer applies. Explicit0 remains a completed award; blank remains unassessed.",
+    "q11b": "Separate10+20=30 controls from local scheme11 remain valid; original table13 contradiction must be explained and never rescaled.",
+    "acceptanceExamples": [
+      "Neither/only(a)/only(b): no second-unit credit; maxima15/10",
+      "Both addressed: permit30/20; no part receives an invented25",
+      "Remove confirmation after30/20: no hidden excess and no silent automatic25 total",
+      "Two smaller development units cannot be combined merely because their sum is<=15 while a part is absent",
+      "Blank versus explicit0, partial versus fully assessed, normal/Study/embedded callbacks",
+      "Q16(b) confirmation means BOTH temples as printed; Q12 opinion includes text reference",
+      "All previous cards/IDs/filings/fullobjects preserved outside accepted scope"
+    ]
+  },
+  "categories": [
+    {
+      "id": "S1",
+      "independentSourceDisposition": "Two original PDFs and all region hashes verified; exact source identity; no recording dependency.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "independentSourceDisposition": "Five full pages and ten complete own regions actually inspected; reader/app opening checks remain.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "independentSourceDisposition": "Complete exact original printed tasks and schemes readable in provided regions. Device rendering still pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "independentSourceDisposition": "All dependent parts, named works/buildings, own opinion and textual-evidence requirements retained.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "independentSourceDisposition": "All five whole-task boundaries agree independently. Q11b three alternatives stay one same-grid/two-topic choice; no open-choice fan-out.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "independentSourceDisposition": "No gaps or omitted wordbank; exact open prompts.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "independentSourceDisposition": "Part(i)/(ii)/(iii), OR separators and(a)/(b) hierarchy retained; no necessary writing-grid data omitted.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "independentSourceDisposition": "No invented facts or answer lists; source supplies a self-assessment allocation and development definition.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "independentSourceDisposition": "Unpriced both-part conditions and material-transfer/no-double-count guidance retained; no repeated selectable pool.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "independentSourceDisposition": "F1 requires correction of the extracted margin50; F3 requires student-facing source conflict explanation. Preserve real source typos.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "independentSourceDisposition": "Q11b30 and four50 totals match local scheme; no per-part25+25 or rescaled50to30 invented.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "independentSourceDisposition": "No scheme drawing; all applicable original prose and descriptor table included.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "independentSourceDisposition": "All published lower/upper development and quality bands retained; source-faithful conditional contract accepted separately from runtime.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "independentSourceDisposition": "Whole extended responses, flexible units. F2 must distinguish combined50 descriptors from20quality. Q11b source conflict remains explicit.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "independentSourceDisposition": "Every own prompt paired with appropriate local allocation and all applicable general guidance; transfer counted only once.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "independentSourceDisposition": "Exact original full passages and paragraph boundaries preserved; approved four-mode scrolling/readability remain pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "independentSourceDisposition": "No mathematics task or substitution.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "independentSourceDisposition": "Names, apostrophes, slash alternatives and original bullets preserved; app glyph checks pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "independentSourceDisposition": "No Accounting apostrophe issue; named authors retain exact source punctuation.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "independentSourceDisposition": "Text and components complete in proposal; actual approved readability not yet accepted.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "independentSourceDisposition": "No new authored underline; retain source emphasis.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "independentSourceDisposition": "Shared whole50 allocation requires both parts,30+20 not per-part prices; Q11b one30 choice.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "independentSourceDisposition": "Both-part requirement is contextual rather than position/reason pairing; two unpriced confirmations may encode it.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "independentSourceDisposition": "15cap is max of ONE source-defined unit, not an inferred per-part mark. Q11b conflict never yields invented31\u201350 award.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "independentSourceDisposition": "Explicit numeric placements including0, one-unit/missing-part bounds and changed-condition stale-score handling must be verified before release.",
+      "releaseAccepted": false
+    }
+  ],
+  "headingsAndCanonicalTopicsAgree": true,
+  "remaining": [
+    "Three bounded text/scoping corrections with unchanged source boundaries and markings",
+    "Shared-owner implementation and source-faithful regression checks",
+    "Canonical/full-object preservation, approved-design four-mode review and latest-head/live acceptance"
+  ],
+  "scope": "Source review only. No authored/runtime edit, application acceptance, deployment or device claim."
+}

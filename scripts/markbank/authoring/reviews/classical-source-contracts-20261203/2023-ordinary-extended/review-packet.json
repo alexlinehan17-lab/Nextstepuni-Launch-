@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-03T09:07:44.286000+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_SHARED_CONTRACT_REQUIRED",
+  "steps": [
+    "Read full original paper18/21 and scheme11/12/13; freeze independent own headings and task boundaries before author-filings-frozen.json or cards-source-proposal.json.",
+    "Inspect ten exact original regions; reconcile all source, boundary and filing decisions.",
+    "Review conditionalScoringProposal and q11bSourceConflict in frozen author file; provide source-faithful scoring contract before implementation."
+  ],
+  "cardsSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+  "authorFreezeSha256": "10097480ddb89a288d2865c1bff11b8a35188fa11ee56416b18a88571b20b54f",
+  "regionsSha256": "0aaf7ffe9573e7a2d5c892aa0fc87a873e02bf9886185c7af147d76e25a1ba47",
+  "requiredContract": {
+    "questions": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "evidence": "SchemePDF12 states bothparts required for morethanoneunit and qualityaboveLow10. Unitsindicative15+15/10+10+10/8+8+7+7; singleunitmax15.",
+    "ownerReviewRequired": true,
+    "proposal": "Two unpriced explicit confirmations for addressing ownparts(a)and(b). If either is unconfirmed, development award capped15and quality10; bothconfirmed unlock published30and20. Completeoriginalbothparts/no-double-count guidance alwaysvisible. Numericawards must beexplicitinclzero; partialassessmentunscored. Confirm whether15max is sufficient faithful rendering of singledevelopmentunit versusseparateunitcontrols; noimplementationyet."
+  },
+  "sourceConflict": {
+    "ownScheme": "PDF11 explicitly10development+20quality=30, oneunit; bands8\u201310/5\u20137/1\u20134, quality11\u201320/1\u201310",
+    "sharedOverall": "PDF13 headingincludes11b but prints50pointbands; preserveasoriginalreference, neverrescale/substitute orallow31\u201350award. Ownerdispositionrequired.",
+    "additionalExactTypo": "Scheme11 repeats11bii in its parenthetic list; preserve original wording."
+  },
+  "runtimeChanged": false,
+  "releaseAccepted": false,
+  "audit": "audit-25-source-checks.json",
+  "successor": "peer-text-successor.json"
+}

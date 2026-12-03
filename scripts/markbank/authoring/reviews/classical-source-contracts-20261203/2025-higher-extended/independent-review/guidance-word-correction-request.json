@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T11:19:19.920205+00:00",
+  "status": "BOUNDARIES_AND_SIX_EXACT_QUESTIONS_PASS_GUIDANCE_CORRECTION_REQUIRED",
+  "proposalSha256": "fba0e5b910de4b8a1feacdb314bf4e8a6eb3af00d01e639a92602bbfdeb87762",
+  "independentFreezeSha256": "bc3f156654dfff2401d6b5ea23f083943048f02a0cc384fb64a1486d2064b738",
+  "fullPagesActuallyViewed": 6,
+  "regionsActuallyViewed": 14,
+  "all14PDFRegionsIndependentlyExtractedAndMatched": true,
+  "allSixBoundariesAndCanonicalTopicSetsAgreeWithAuthor": true,
+  "allSixQuestionTextsMarksAndSourceRegionBindingsPass": true,
+  "guidanceDifference": {
+    "allSixCards": true,
+    "location": "quality.contextNote combined80 H6\u20138 /1\u201339 descriptor",
+    "originalPDF12": "Selects few/no evidence to support their points and discussion.",
+    "proposal": "Selects few/no evidence to support of their points and discussion.",
+    "requiredRepair": "Remove the extra of from all six copies; preserve all other wording.",
+    "sourcePDFSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "originalImageSha256": "d64a6acfafc4492209d004bcf662668b8c240d740e6d0ceaea877659e81a0fcb"
+  },
+  "otherScoring": "2025 development15/13\u201314/11\u201312/3\u201310 and quality18\u201320/13\u201317/1\u201312; four15+20, Q12 incomplete maxTHREE positiveunits plusquality12 fixed80; unchanged pending shared runtime.",
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

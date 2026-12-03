@@ -1,0 +1,174 @@
+{
+  "at": "2026-12-03T12:51:24.606463+00:00",
+  "parentIntegrated": "98972c028e4600d82d1c6a8679a00a1f1d22e8f3",
+  "mainIntegratedOnce": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+  "previousAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa",
+  "canonicalCards": 718,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 743,
+    "excluded": 22,
+    "open": 1834,
+    "existingCensusFlags": 1072,
+    "staleExclusions": [
+      "2025 HL Q2(c)",
+      "2025 HL Q3(b)",
+      "2025 HL Q5(a)",
+      "2025 HL Q5(b)"
+    ]
+  },
+  "tests": {
+    "passed": 770,
+    "suites": 24,
+    "skippedInFullRun": 1,
+    "atlasPresenceSeparatePassed": 1,
+    "atlasPresenceFilteredOut": 5
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "unchangedAcceptedInputs": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "c4fb34f0bd133c80565be13f15f0f19e2baf382a022f44c0c25b84a96b7f9897",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "0972de6438f207b4fb1c64aae2c86d7f1159ca1d47fade9e5592a22fee1b1739",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "862a0a2ae729d4c404abb6e1b368cab678b81472d8bfa55e8a48293f4554a6aa",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "42e70817647a8e045fb6a4f678f7de2d0f344b978e1f0d3e343a51301086f725",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "2de7dbb487a3eed2933371a6bc3c7a5d0dd017a8c29ff46490bd086a6f2b0952",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "6fb366f830f30e9ac1fc556e5930ddb7e48361bc3b62e49ececc9e16433a77bc",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "3298990dac48f79344ad24df01b5a5e30027660175671198180007a34a42ab29",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "test/fixtures/classicalConditionalAssessment2023.json",
+      "sha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "test/classicalSourceApproved2023To2025.test.tsx",
+      "sha256": "d354fa5baed84b9e53d08ad528c074c879fa2a9b53ecbd94044f7e0768b34995",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    },
+    {
+      "path": "test/conditionalAssessment.test.tsx",
+      "sha256": "9c10ede3676d61aac43da43c91fcd0ca7a27c5c9d1b91f1be92b9c243cacbe62",
+      "exactAcceptedHead": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa"
+    }
+  ],
+  "incomingAgriculturalProof": [
+    {
+      "path": "components/MarkBank/cards/agricultural-science/higher.ts",
+      "sha256": "ae0135b499eb5b4476835479dfb2feff19fe0e6e6c36555abe399e1e6431f97a",
+      "indexExactMain": true,
+      "sparseAbsent": false
+    },
+    {
+      "path": "scripts/markbank/authored/agricultural-science.json",
+      "sha256": "cfc6cee5d397f4b8d03eaaa0f237e48909944bfacf11382ca19de1d843c96917",
+      "indexExactMain": true,
+      "sparseAbsent": true
+    }
+  ],
+  "baselineExit120": "Expected existing incomplete subject reconciliation; counts explicit above. No completion claimed.",
+  "initialDiskGuardStop": "Retained in disk-guard-initial-stop.json; stopped before fixtures or heavy work. Resumed unchanged runner above 8 GiB after owner disk recovery. No guard relaxation or evidence deletion.",
+  "rawLogs": [
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "4bb92f3123eda3384aa8fe9311d093848f58a091201ccbb16ac89a5030268b06"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "ebefbe40041168eb59cc733668e2db64d8e02d33321dc787a49c4498d5d981fb"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "2296802f92271fdfc7baa74a849275eab6d720434e6316296b8989046233c052"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "45704536bb487c12d960dd9d642fe232f1adc9b2029a2c796aa466b57ea1d356"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "341c737265b399f771901116866b06b6ff04d884738b4a407aa5e96b573a0431"
+    }
+  ],
+  "independentPredecessorReceipts": {
+    "classical-next20-reference-independent-runtime-delta-20261203.json": "0407659d34b359bb23fabaa7391469365a61888605c9aa8a86d31cc915ab8bf7",
+    "classical512-4a13-independent-commit-binding-20261203.json": "a53bb8b6de2920eb700d921f5101c366bb2cc66bc185c084e171553af6b9acf7",
+    "classical512-e2a7-independent-artifact-binding-20261203.json": "bfd878dec0b578d8b4af34b9816e4f1199831e9e1e8ed8d4199a37e7f8744845",
+    "classical512-e2a7-independent-approved-review-20261203.json": "c96ead6090c06fb2ba31ec387e41bb497e84a67e92ee91eba44d9eb324a04d5e"
+  },
+  "visual": {
+    "qaHead": "e2a70e8a2dfee4b9cdb81e427fe7c4edb54af7c8",
+    "run": 47103851408,
+    "casesPassed": 104,
+    "ordinaryWhole": "PASS58_NATIVE_SHEETS_AND410_EXACT_PREVIOUSLY_REVIEWED_IMAGES",
+    "ordinaryManifestSha256": "b62255f18c6e1cca9c85d53c2f4d0a463755ddb3b3e8d64fb568c56feb5d5883",
+    "higherWhole": "OPEN",
+    "independentBoundedPeer": "PASS39_ORIGINAL_CAPTURES_DOES_NOT_REPLACE_OWNER_WHOLE_REVIEW"
+  },
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for 506 live acceptance and 507/509; whole Higher visual and final independent successor binding remain open."
+}

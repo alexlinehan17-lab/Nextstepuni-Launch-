@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-03T10:24:52.627379+00:00",
+  "scope": "2024Ordinary remaining Q10b and Q13 plus independently found existing Q10a contamination/total repair",
+  "originalPages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/source-pages.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "Read original pages and freeze independent boundaries/headings before opening author freeze or existing defective object. Reconcile one whole20 Q10b versus two leader10 tasks under CARD-STANDARD5, numeric6+4 assignment, Q10a choose-one shared grid/two discovery headings, and own2024Q13quality14 cap.",
+  "existingDefect": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q10a-existing-authored.json",
+  "runtimeImported": false,
+  "exactProposals": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/cards-source-proposal.json",
+  "sourceProposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "sourceRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/regions.json",
+  "audit25": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/audit-25-source-checks.json",
+  "questionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/question-text-verification.json",
+  "runtimeGates": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/runtime-gates.json",
+  "componentLabelSuccessor": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-component-label-successor.json",
+  "exactProposalSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+  "instructionsForSuccessor": "Independently verify only four row labels now quote Alexander/Caesar as printed in schemePDF9. Exact question slots,6+4 each,fullguidance andallotherfields unchanged. Originalaccepted3c932 retained; no compiler/source validation bypass."
+}

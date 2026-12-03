@@ -1,0 +1,284 @@
+{
+  "at": "2026-12-03T11:44:17.258769+00:00",
+  "status": "PASS_EXACT_FIVE_SOURCE_PROPOSALS_RUNTIME_PAIRING_ANYORDER_CONDITIONS_PENDING",
+  "proposalSha256": "e0d88a45b1622bfa0bab5fd5d88be4b720a7471bd3a7b831a7bfa46a017ed6e7",
+  "independentOriginalFreezes": [
+    {
+      "file": "independent-boundaries-filings-frozen.json",
+      "sha256": "188def8289f67b4ba7114d203a83d8b7f25e7dc345ad979d4d2af06d633b86ce"
+    },
+    {
+      "file": "additional-repair-independent-freeze.json",
+      "sha256": "f41c71a36ecf9c62e7c387cf7b0f1898f8d7b1b7f3f300fee54be76914d79aca"
+    }
+  ],
+  "originalFullPagesActuallyViewed": 17,
+  "regionsActuallyViewed": [
+    {
+      "key": "hl7-question",
+      "imageSha256": "b8adb779c85749865fab7c298e23eeff8b4e18330085fb1281e2609cd1e4e5fb"
+    },
+    {
+      "key": "hl7-maps",
+      "imageSha256": "053b885ec09308c27fd696e43ea7242211e0679aee28e7aaac125b4a4d9ef2e4"
+    },
+    {
+      "key": "hl7-guidance",
+      "imageSha256": "c7b18167578b4630fddf6854e54ade0ca40cd9b4a6040d32b1ea51233bca97a4"
+    },
+    {
+      "key": "hl9c-question",
+      "imageSha256": "5665ec06b37321c10132e39d4af96729177d8a03b3ebff04b78a64de39706192"
+    },
+    {
+      "key": "hl9c-guidance",
+      "imageSha256": "186e53368540bcbc806fe9b32bd1d1f1363468de002d7fdbbc6baf36e71c4220"
+    },
+    {
+      "key": "ol3c-question",
+      "imageSha256": "9e10b4cc8feada10cefea298bf035094e4fff97288815825044738270e5adc99"
+    },
+    {
+      "key": "ol3c-guidance",
+      "imageSha256": "371d2cba323d7932ffd253395be1c8fb81d81888adf8b9b1c6a9c67552a61e25"
+    },
+    {
+      "key": "hl10b-common",
+      "imageSha256": "916c6c7a3ef98cdbad67b515f952382bd9246e3ea1279b2ec1f17804654bddf7"
+    },
+    {
+      "key": "hl10b-question",
+      "imageSha256": "5fc9eb6c7b95270faba3a27bc37323233ee8bc4a90bb51f4bf911e0d9d7a234d"
+    },
+    {
+      "key": "hl10b-optional-drawing",
+      "imageSha256": "2d85b29b54dd25c3e830f82281b2839166975fad15ace22dd00b308a16533910"
+    },
+    {
+      "key": "hl10b-image-h",
+      "imageSha256": "46def94330e5aab178aa77bc55bd9073fde92d143388e526cafda7b8d33bbf82"
+    },
+    {
+      "key": "hl10b-guidance",
+      "imageSha256": "9653ded3a83ddc4a3ecbf1c1cb8088b44ee1bab141b26d656a2d6ca7710bc60b"
+    },
+    {
+      "key": "ol6-question",
+      "imageSha256": "91584e217b36152895752d10a7eadc7a77f784d1221095193638465cafe23b3b"
+    },
+    {
+      "key": "ol6-maps",
+      "imageSha256": "4737328e9db72cf5b0b047cd357b5a14f0e14628c65cab698b868f3f5586d27b"
+    },
+    {
+      "key": "ol6-guidance",
+      "imageSha256": "8abc2221aed9584edbd0f8d3120e80b4e790cc64b80ecf42d4bbcc5ce32ff88d"
+    },
+    {
+      "key": "ol6-indicative-material",
+      "imageSha256": "801091199fa6b28b3d7bae60aac48b166832162281499ff943893616f1f8a3d9"
+    },
+    {
+      "key": "higher-zero",
+      "imageSha256": "18895891333a006b4fca42d8454db80dfac0226ae1da897467ff7c241c20cdc1"
+    },
+    {
+      "key": "ordinary-zero",
+      "imageSha256": "70410584ccff3c0e6934969e1491b2e747eddd8987094d81a52118310328127e"
+    }
+  ],
+  "independentPDFExtractionMatches": 18,
+  "checks": [
+    {
+      "id": "clas-2025-hl-q7",
+      "marks": 20,
+      "exactQuestionAndGuidance": true,
+      "exactSourceBindings": true,
+      "numericComponentSumsMatch": true,
+      "canonicalTopicId": "classical-studies-2-1",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "sha256": "e8528215fb294ee41aaaffd37de4d8495a75a02b9b31347ae8ab21ae9b92b86c"
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "marks": 6,
+      "exactQuestionAndGuidance": true,
+      "exactSourceBindings": true,
+      "numericComponentSumsMatch": true,
+      "canonicalTopicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-higher-funerary-practices"
+      ],
+      "sha256": "fbbafa27006a60212e0fb5d9d45876fc68b63d0f3238b394b0f8493193e01b14"
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "marks": 12,
+      "exactQuestionAndGuidance": true,
+      "exactSourceBindings": true,
+      "numericComponentSumsMatch": true,
+      "canonicalTopicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "sha256": "ad56f6351940a3b425ddc53a7580ff36e35b62306a7e4ca68d6b50c06e44c17a"
+    },
+    {
+      "id": "clas-2025-hl-q10b",
+      "marks": 18,
+      "exactQuestionAndGuidance": true,
+      "exactSourceBindings": true,
+      "numericComponentSumsMatch": true,
+      "canonicalTopicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-higher-temples"
+      ],
+      "sha256": "bc067a5ba189b06de4e901a78c424f211117bcb7b5bc15023f74d02c2d3a3795"
+    },
+    {
+      "id": "clas-2025-ol-q6",
+      "marks": 30,
+      "exactQuestionAndGuidance": true,
+      "exactSourceBindings": true,
+      "numericComponentSumsMatch": true,
+      "canonicalTopicId": "classical-studies-2-1",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "sha256": "8ea62269fecc0677162dd91f416575cc820e8e42df227058c423dd7d17336e3e"
+    }
+  ],
+  "tableTextHandling": "OL3c/OL6 printed left and right columns read in full, only moving plus delimiter between complete columns; all words/punctuation otherwise exact ignoring whitespace.",
+  "headingCorrection": "Author filing successor now uses exact higher-temples; original guessed slug retained only in originalfreeze evidence.",
+  "numericScope": "Source component intervals/discretebands and complete sums match published allocations. This does not certify current generic-controls semantics.",
+  "requiredRuntimeGates": [
+    {
+      "id": "clas-2025-hl-q7",
+      "gate": "Shared aggregate14 cap when political OR military absent, even though7+7+6 permits20. One strategy may satisfy both; unpriced source-bound confirmations, reassessment on change, no full-mark bypass. Parts retain all source range integers; assessment order cannot force written answer order."
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "gate": "Shared conditional permitted0/2/3 when Greek/Roman roles confused, normal0/2/4/6; source cap alone is not unrestricted0..6. Fixed6 denominator; condition changes invalidate/reassess, never silently clamp prior awards."
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "gate": "Existing generic criterion parts, not special publishedAllocations:true (which requires three full-integer parts). Source9+3 anyorder, no source band widening. Need approved review that allocation may be applied to either original response."
+    },
+    {
+      "id": "clas-2025-hl-q10b",
+      "gate": "Eight source name/description components require four unambiguous response pairs, weighted5/5/4/4 in any order. IDs feature-1..4 are assessment allocation positions, NOT paper slot constraints. Independent source/component review and current shared UI must establish readable pairing before import; do not invent facts or silently tie higher weights to first written responses."
+    },
+    {
+      "id": "clas-2025-ol-q6",
+      "gate": "Existing generic criterion parts, not special publishedAllocations:true. Keep both full indicative paragraphs as unpriced guidance and20+10 source bands. Need approved review of anyorder/choice/fullmaps; do not import Higher aggregate condition."
+    }
+  ],
+  "pairingDecision": "HL10b eight numeric components must remain four unambiguous name/description pairs. Higher weights may be assigned to any qualifying written response; IDs feature1..4 are allocationpositions. Shared UI/source-bound contract and approved interaction evidence must establish that mapping before import. Same anyorder proof appliesHL7,OL3c,OL6.",
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "sourceDisposition": "Six original2025 paper/scheme/illustration PDFs hash-pinned; correctlevel/fileids for allfive tasks. Noaudio/video. Live source availability remains later."
+    },
+    {
+      "id": "S2",
+      "sourceDisposition": "All17 fullpages and18 exactnative regions actually inspected; ownquestion/guidance/zero/illustration bindings identify each task. OptionalHL10b drawingpage14 retained."
+    },
+    {
+      "id": "S3",
+      "sourceDisposition": "Fulloriginal maps E/F andI/J preserve labels and all legends; originalImageH retains completebuilding. Native region content verified; approved phone/laptop readability stillpending."
+    },
+    {
+      "id": "S4",
+      "sourceDisposition": "HL7 andOL6 carry both map introductions, completechooseone alternatives andmaps. HL10b carriesImageHintroduction plusoptionaldiagramspace. HL9c andOL3c are self-contained; no sibling image-analysis requirement imported."
+    },
+    {
+      "id": "S5",
+      "sourceDisposition": "WholeHL7 chooseone20 andOL6chooseone30, one sharedtopic/grid perpaper. HL9c own6, OL3c own12, HL10bown18. Keepthree/two/four originalresponse slots; never publish combinations or separatecardsperresponse."
+    },
+    {
+      "id": "S6",
+      "sourceDisposition": "No gap-fill orwordbank. Full printed prompts preserved exactly."
+    },
+    {
+      "id": "S7",
+      "sourceDisposition": "HL10b retains four name/description pairs and optionaldrawing area; maps retain legends. Both OLtables preserve higher/lower weightingbands; no column interleaving orpriceforfactualexamples."
+    },
+    {
+      "id": "S8",
+      "sourceDisposition": "HL7three independently assessed strategy allocations7+7+6;OL3c9+3;HL10b names1+descriptions4/4/3/3;OL6 strategies20+10,allinanyorder. HL9c one developedpoint6. Never forcehigherweight to firstwrittenresponse."
+    },
+    {
+      "id": "S9",
+      "sourceDisposition": "Fullguidance appears once percomplete response; OL6both full indicativeparagraphs remainunpriced. No made-upfactual pools forHL7/HL9c/OL3c/HL10b. Publishedcomponentlabels and originalbands retained."
+    },
+    {
+      "id": "S10",
+      "sourceDisposition": "Runtimegates and reviewinstructions stayoutside studentcontent. Exact source typos Aleast/address and sourcepunctuation kept. No authornotes or arbitraryrole requirements inquestions."
+    },
+    {
+      "id": "S11",
+      "sourceDisposition": "Published ownmarks20/6/12/18/30. OriginalwholeprintedQ9/Q3/Q10totals do not replaceownpart marks. OL6strategyoptions share30,not60. HL7cap14 does not change20denominator."
+    },
+    {
+      "id": "S12",
+      "sourceDisposition": "No schemeanswerdrawing here. ImageH is questionstimulus, visiblebefore reveal; optionalcandidate drawing is permitted, notnewmandatoryanswer. No fabricatedsolutionimage."
+    },
+    {
+      "id": "S13",
+      "sourceDisposition": "Explicit sourcezero, allnumericranges/bands preserved. HL7normal0..7/0..7/0..6 pluswholecap14;HL9c normal0/2/4/6, confused0/2/3 subjecttosharedcontract. OLsourcebands never widened."
+    },
+    {
+      "id": "S14",
+      "sourceDisposition": "No modelessay or inventedsampleanswers. OL6publishedindicativeAlexander/Caesarparagraphs completeandunpriced; openstrategy/featureexamples remainopen."
+    },
+    {
+      "id": "S15",
+      "sourceDisposition": "Five ownquestiontext checks matchoriginalregions words/punctuation ignoringwhitespace. TwoexistingIDs/concepts retained. CorrectHL10b irrelevantSectionBrow andcanonical2-0 to3-1; fulloldobjects retainedforevidence."
+    },
+    {
+      "id": "S16",
+      "sourceDisposition": "Longmap pairs andOL6indicativeparagraphs requireapprovedfourmode scroll/readersreview. Native sourceinspection isnotproductvisualacceptance."
+    },
+    {
+      "id": "MATHS",
+      "sourceDisposition": "No Mathscontent/formula change. Sourceimages areoriginal PDFregions,notredrawn."
+    },
+    {
+      "id": "O1",
+      "sourceDisposition": "No unsupportedvector glyphs; originalcurlyapostrophes, slashforms,bullets,ORandnumberedslots preserved."
+    },
+    {
+      "id": "O2",
+      "sourceDisposition": "NoAccountingcontent. Originalapostrophes andhyphens preserved; whitespace-onlytextcomparison doesnot changelexicalpunctuation."
+    },
+    {
+      "id": "O3",
+      "sourceDisposition": "Generic criterioncomponents arecandidate structureonly. Fourname/descriptionpairs andvariableweightresponses mustremain unambiguous inapprovedphone/laptop light/dark beforeimport."
+    },
+    {
+      "id": "O4",
+      "sourceDisposition": "No app-addedunderline,decorativeaccentrail,newframeorcustomCSS. Originalemphasis onlyinoriginalsourceimages; approvedsharedframe required."
+    },
+    {
+      "id": "T1",
+      "sourceDisposition": "Whole7aggregatecap14 is distinctfromessayunitcount; one strategycan coverboth political/military. OL6doesnot inheritHLcondition. Both anyorderallocations preservedwithout forcingwrittenorder."
+    },
+    {
+      "id": "T2",
+      "sourceDisposition": "Architecture namesanddescriptions remain fourpairedresponses, independently priced1plus4/4/3/3. Eight partsmustshowwhichname/descriptionbelongtogether; no name×descriptioncombinations."
+    },
+    {
+      "id": "T3",
+      "sourceDisposition": "Allallocations published. Native originals andownfreezes,independentfirstthreeboundaryreceipt. Originaladditionalheadingguess correctedviaauthoritativeheadinginventoryinsuccessor; fullcanonical3-1 unchanged. Exactfiveproposalreviewpending."
+    },
+    {
+      "id": "T4",
+      "sourceDisposition": "OL3cparts0/4/9 plus0/1/3;OL6parts0/5/15/20 plus0/5/10;HL10b name0/1,descriptions0..4/0..3. HL7conditionalaggregate14 andHL9cconditional3 requireexplicit supported sharedmetadata,reassessment,pending/zero,no bulkfullbypass beforeimport."
+    }
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

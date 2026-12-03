@@ -1,0 +1,8 @@
+{
+  "status": "SOURCE_PROPOSALS_ONLY",
+  "sourceProposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "q10a": "SETTLED by Audit third reader20004bf1: primary0-0+additional1-2 describes explicit named finitechoice families; one unchanged10mark card, nottwo answers. Originalfreeze andsourceproposal unchanged.",
+  "q13": "Shared implementation must support at most ONE development unit<=15 and quality<=14 until both own parts addressed. Fixed50. No sum of smaller units, no double count, no autoaward, explicitzero versus blank, invalidate/reassess on changed confirmations, no full-mark bypass.",
+  "all": "Independent complete source proposal acceptance, canonical preservation with explicitQ10a exception, approved four-mode ownAtlas/Practice/reader/scoring review, finalmain/CI/live.",
+  "runtimeImported": false
+}

@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-03T11:49:07.684036+00:00",
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "sourceEvidenceCommit": "74481bcb0c7778980bebe7a1de16ed31853ed4aa",
+  "cards": 16,
+  "additions": 15,
+  "authorizedRepairIDs": [
+    "clas-2024-ol-q10a"
+  ],
+  "sourceBundles": [
+    {
+      "packet": "2023-ordinary-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-ordinary-extended/cards-source-proposal.json",
+      "proposalSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-ordinary-extended/independent-review/text-successor-review.json",
+      "independentReceiptSha256": "94d8e25ac4b14ecf3229414d68a3b9d4aef5a3e53d2d2f42c0cffbf7a9ad1c19",
+      "selectedIDs": [
+        "clas-2023-ol-q11b"
+      ]
+    },
+    {
+      "packet": "2023-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-higher-extended/independent-review/exact-source-proposal-review.json",
+      "independentReceiptSha256": "36f64e6efecaf315ced4126f34781248bc5700511fbbbe306c31a4163e29169e",
+      "selectedIDs": [
+        "clas-2023-hl-q11b",
+        "clas-2023-hl-q12",
+        "clas-2023-hl-q15"
+      ]
+    },
+    {
+      "packet": "2024-ordinary-remaining",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/cards-source-proposal.json",
+      "proposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/independent-review/exact-source-proposal-review.json",
+      "independentReceiptSha256": "3a04e397302ec24678a5dfbe868e832a665ba34e7e507d46a5cac797e17126d7",
+      "selectedIDs": [
+        "clas-2024-ol-q10a",
+        "clas-2024-ol-q10b-alexander",
+        "clas-2024-ol-q10b-caesar"
+      ]
+    },
+    {
+      "packet": "2024-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "125af0f98032eb5b1fde4f40aa6d0f8f080841d4d1164be5cb8963ff03e5dd58",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-higher-extended/independent-review/exact-source-proposal-review.json",
+      "independentReceiptSha256": "e15fc5e194bfd0975a1516841164d3bd8acbb78d4c9d5ec03556108c13aa7361",
+      "selectedIDs": [
+        "clas-2024-hl-q11b",
+        "clas-2024-hl-q12",
+        "clas-2024-hl-q13",
+        "clas-2024-hl-q15"
+      ]
+    },
+    {
+      "packet": "2025-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-higher-extended/independent-review/exact-source-proposal-review.json",
+      "independentReceiptSha256": "80a164fac7f08fe24e98d73e3936de27bc06e173265c091cc66bf9b0cde1e90a",
+      "selectedIDs": [
+        "clas-2025-hl-q11b",
+        "clas-2025-hl-q13",
+        "clas-2025-hl-q14",
+        "clas-2025-hl-q15",
+        "clas-2025-hl-q16"
+      ]
+    }
+  ],
+  "allSelectedCompleteObjectsExactAcceptedProposals": true,
+  "cardsSha256": "a54246aa5800d06357c91da3bccf33dd9764ed2596848077770f2695733784f8",
+  "noConditionalMetadataImported": true,
+  "conditionalTasksRemainInSourceOnlyPackets": true,
+  "sourceTextApprovalDoesNotImplyRuntimeOrVisualAcceptance": true
+}

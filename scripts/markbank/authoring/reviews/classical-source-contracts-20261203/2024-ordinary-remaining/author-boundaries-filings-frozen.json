@@ -1,0 +1,63 @@
+{
+  "frozenAt": "2026-12-03T10:24:52.627379+00:00",
+  "basis": "Own reading of seven original full pages before independent reader decisions. Existing defective q10a authored object was inspected to diagnose repair, so author is not blind to that predecessor. New-task filings based on originals/current canonical catalogue.",
+  "tasks": [
+    {
+      "id": "clas-2024-ol-q10a",
+      "change": "repair existing stable ID/concept",
+      "marks": 10,
+      "boundary": "one choose-one response retaining all five named men and one common published10mark grid",
+      "topicId": "classical-studies-0-0",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-world-of-heroes",
+        "classical-studies-ordinary-greek-drama"
+      ],
+      "reason": "Judges literary heroes/leaders and prescribed tragic characters through power; not exclusively Odyssey. Shared grid and full choice retained under both relevant discovery headings. Independent review must reconcile choice/topic treatment before runtime.",
+      "requiredRepairs": [
+        "restore published10 not20",
+        "remove Q11a architecture contamination",
+        "retain statement/all five names",
+        "one numeric0..10 criterion and complete exact guidance"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "marks": 10,
+      "boundary": "two Alexander examples, one task containing published6+4 variable-credit slots",
+      "topicId": "classical-studies-2-3",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Own separately practicable leader task with published6+4 total; targets conquered people, not military tactics."
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "marks": 10,
+      "boundary": "two Caesar examples, one task containing published6+4 variable-credit slots",
+      "topicId": "classical-studies-2-3",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Other separately practicable leader task with published6+4 total; retain exact both-leader shared instruction plus own printed slots. Never four independent single-example cards."
+    },
+    {
+      "id": "clas-2024-ol-q13",
+      "marks": 50,
+      "boundary": "whole dependent(a)+(b)response with common30development+20quality, no invented subpart prices",
+      "topicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "reason": "Women\u2019s two funerary responsibilities plus funerary importance; both required for higher development/quality."
+    }
+  ],
+  "scoringContract": {
+    "q10b": "Source pays1\u20136 and1\u20134 for each leader, based on selection/relevant examples/detail; explicit0 via annotation. No complete printed factual answer list, preserve guidance rather than invent examples. Independent confirm how6+4 associates with two printed slots.",
+    "q13": "Own2024scheme: incomplete full question permits ONE development unit0\u201315 and quality0\u201314. Both addressed allows30/20; development bands11\u201315,8\u201310,1\u20137; qualityGood15\u201320/Low1\u201314. Do not copy2023quality10 cap or old1\u20134/5\u20137 bands. Transfer never twice; safe reassessment on change."
+  },
+  "runtimeImported": false,
+  "independentAccepted": false
+}

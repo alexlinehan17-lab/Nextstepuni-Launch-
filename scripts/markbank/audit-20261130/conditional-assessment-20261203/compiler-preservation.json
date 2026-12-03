@@ -1,0 +1,22 @@
+{
+  "baseline": "55cd9fb95fa6fb01781bf38c746915d27e8714dd",
+  "compiler": "/Users/alexlinehan/Nextstepuni-MarkBank-Conditional-Compiler-20261203",
+  "existingFullObjectsAndOrderExact": 686,
+  "addedTestFixtures": 5,
+  "conditionalFixtures": 4,
+  "ownQ11bMarks": 30,
+  "modules": [
+    {
+      "file": "components/MarkBank/cards/classical-studies/higher.ts",
+      "beforeSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+      "afterSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34"
+    },
+    {
+      "file": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "beforeSha256": "c7b725c438868ba371d985f3a30e97168196e4186d2658be15aedc4d86f8ea59",
+      "afterSha256": "62feb4a4b3811b211948848a13fc4b7d015bbe6d9f72764265168eeddbf3205c"
+    }
+  ],
+  "fixtureSha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+  "note": "Isolated compiler exercise only. No subject authored or generated production files changed."
+}

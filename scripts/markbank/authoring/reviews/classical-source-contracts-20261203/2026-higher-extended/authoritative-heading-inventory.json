@@ -1,0 +1,47 @@
+[
+  {
+    "id": "classical-studies-higher-funerary-practices",
+    "level": "higher",
+    "title": "Funerary Practices"
+  },
+  {
+    "id": "classical-studies-higher-greek-drama",
+    "level": "higher",
+    "title": "Greek Drama"
+  },
+  {
+    "id": "classical-studies-higher-mythology",
+    "level": "higher",
+    "title": "Mythology"
+  },
+  {
+    "id": "classical-studies-higher-philosophy",
+    "level": "higher",
+    "title": "Philosophy"
+  },
+  {
+    "id": "classical-studies-higher-power-and-identity",
+    "level": "higher",
+    "title": "Power and Identity"
+  },
+  {
+    "id": "classical-studies-higher-roman-spectacle",
+    "level": "higher",
+    "title": "Roman Spectacle"
+  },
+  {
+    "id": "classical-studies-higher-temples",
+    "level": "higher",
+    "title": "Temples"
+  },
+  {
+    "id": "classical-studies-higher-world-of-heroes",
+    "level": "higher",
+    "title": "World of Heroes"
+  },
+  {
+    "id": "classical-studies-higher-art-and-material-culture",
+    "level": "higher",
+    "title": "Art and material culture"
+  }
+]

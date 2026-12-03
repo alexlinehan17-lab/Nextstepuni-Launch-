@@ -1,0 +1,17 @@
+{
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "sourceSelectionSha256": "d31a060e3cfac2862584dab3aa64c374b3e7fbbbc660213b481bff21718202f1",
+  "authoredBefore": 699,
+  "authoredAfter": 714,
+  "exactPriorObjectsAndOrder": 698,
+  "authorizedRepairIDs": [
+    "clas-2024-ol-q10a"
+  ],
+  "exactAcceptedNewObjects": 15,
+  "previousFilingsPreserved": 698,
+  "excludedSourceAsksResolved": 22,
+  "runtimeAccepted": false,
+  "approvedVisualAccepted": false,
+  "liveAccepted": false,
+  "written": false
+}
