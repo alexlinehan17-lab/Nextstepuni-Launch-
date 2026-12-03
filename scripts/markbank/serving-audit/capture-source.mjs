@@ -30,11 +30,17 @@ try {
         const written = cards.filter(c => !c.audioMaterial);
         const menu = markBankCurriculumMenu(subjectId, level, '2027-06-09', written);
         const topics = new Set(menu.strands.flatMap(g => g.topics.map(t => t.id)));
-        const studio = new Set(listeningSittings(cards).flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
+        const sittings = listeningSittings(cards);
+        const studio = new Set(sittings.flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
         decks.push({ subjectId, level, title: SUBJECTS.find(s => s.id === subjectId).title,
           advertisedCount: deckSize(subjectId, level), loadedCount: cards.length,
           writtenCount: written.length, listeningCount: cards.length - written.length,
           fallbackMenu: !menu.model,
+          routeHashes: {
+            menu: hash(menu.strands),
+            filings: hash(written.map(c => ({ id: c.id, topicIds: menuTopicIds(c, menu) }))),
+            studio: hash(sittings),
+          },
           missingFromMenu: written.filter(c => !menuTopicIds(c, menu).some(id => topics.has(id))).map(c => c.id),
           missingFromStudio: cards.filter(c => c.audioMaterial && (!LISTENING_SUBJECT_IDS.includes(subjectId) || !studio.has(c.id))).map(c => c.id),
           cards: cards.map(c => ({ id: c.id, conceptId: c.conceptId, subjectId: c.subjectId,

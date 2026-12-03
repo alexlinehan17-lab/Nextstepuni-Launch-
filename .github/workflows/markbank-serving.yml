@@ -22,6 +22,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Reject incomplete approved-design provenance
+        run: node --test scripts/markbank/serving-audit/approved-provenance.test.mjs
       - name: Verify every card route and asynchronous library opening
         run: npx --no-install vitest run test/atlasQuestionAliases.test.tsx test/markBankServing.test.ts test/markBankLibraryArrival.test.tsx test/studyQuizPlan.test.ts test/vaultDeepLink.test.ts test/topicPracticeLaunch.test.tsx test/askThePapers.test.tsx test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts --maxWorkers=1
       - name: Compare actual source loaders with production
