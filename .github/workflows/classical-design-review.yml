@@ -6,13 +6,13 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  reviewed-source-sixteen:
+  reviewed-athens2011:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
       fail-fast: false
       matrix:
-        level: [ordinary]
+        level: [higher]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -23,21 +23,21 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify own published numeric and conditional controls
-        run: npx --no-install vitest run test/classicalSourceApprovedSixteen.test.tsx test/conditionalUnitCountYears.test.tsx test/classical2025OrdinaryTopicFiling.test.ts --maxWorkers=1
+        run: npx --no-install vitest run test/classical2011HigherAthens.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Review exact cards in the approved frame and complete settled source readers
-        run: node classical-sixteen-review-inputs/verify.mjs
+        run: node classical-athens2011-review-inputs/verify.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_SIXTEEN_OUTPUT: ${{ runner.temp }}/classical-sixteen-${{ matrix.level }}
-          CLASSICAL_SIXTEEN_LEVEL: ${{ matrix.level }}
+          CLASSICAL_ATHENS2011_OUTPUT: ${{ runner.temp }}/classical-athens2011-${{ matrix.level }}
+          CLASSICAL_ATHENS2011_LEVEL: ${{ matrix.level }}
       - name: Retain every actual viewport and assessment check
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-approved-sixteen-${{ matrix.level }}
-          path: ${{ runner.temp }}/classical-sixteen-${{ matrix.level }}
+          name: classical-approved-athens2011-${{ matrix.level }}
+          path: ${{ runner.temp }}/classical-athens2011-${{ matrix.level }}
           retention-days: 7
