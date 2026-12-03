@@ -19,10 +19,11 @@
     },
     {
       "packet": "2024-ordinary-remaining",
-      "proposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+      "proposalSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
       "cards": 4,
-      "files": 39,
-      "runtimeImported": false
+      "files": 42,
+      "runtimeImported": false,
+      "independentExactSourceReceiptSha256": "d2e09be4df1385216acd34099e953690cd0342eb108ea507373db5eda87c05b2"
     },
     {
       "packet": "2024-higher-extended",
@@ -766,10 +767,16 @@
       "bytes": 1783
     },
     {
-      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/cards-source-proposal.json",
-      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/cards-source-proposal.json",
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/cards-before-scheme-component-label-successor.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/cards-before-scheme-component-label-successor.json",
       "sha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
       "bytes": 16241
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/cards-source-proposal.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/cards-source-proposal.json",
+      "sha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+      "bytes": 16233
     },
     {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/combined-descriptors.png",
@@ -788,6 +795,12 @@
       "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/independent-review/exact-source-proposal-review.json",
       "sha256": "3a04e397302ec24678a5dfbe868e832a665ba34e7e507d46a5cac797e17126d7",
       "bytes": 16156
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2024-ordinary-independent-20261203/scheme-component-label-successor-independent.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/independent-review/scheme-component-label-successor-independent.json",
+      "sha256": "d2e09be4df1385216acd34099e953690cd0342eb108ea507373db5eda87c05b2",
+      "bytes": 2009
     },
     {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/independent-review/source-contract-review.json",
@@ -882,8 +895,8 @@
     {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/review-packet.json",
       "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/review-packet.json",
-      "sha256": "b5172490b07dbf49dbbdd01cf15c8b5d404afdd6107d7e35a5e6e70d1a930483",
-      "bytes": 1907
+      "sha256": "bacf03def52d059b366031bcfb42310eb7268eed51312db76f1cb7eb803e32b7",
+      "bytes": 2455
     },
     {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/runtime-gates-before-filing-ruling.json",
@@ -920,6 +933,12 @@
       "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/scheme-12.png",
       "sha256": "547bfcd09ac93764872e240efe8f24dd0e93d4df7150e62b55f73c7a6291413f",
       "bytes": 117694
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-component-label-successor.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/scheme-component-label-successor.json",
+      "sha256": "15a74bba94f83a4cd567adbc8d51a320b24b51e16f2e03b02c78922c2d02e77f",
+      "bytes": 1455
     },
     {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/source-inputs.json",
@@ -1229,5 +1248,5 @@
     }
   ],
   "originalPdfCount": 10,
-  "updatedAt": "2026-12-03T11:30:58.959189+00:00"
+  "updatedAt": "2026-12-03T12:01:02.543999+00:00"
 }

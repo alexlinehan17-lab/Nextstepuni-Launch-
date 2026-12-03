@@ -118,7 +118,7 @@
       {
         "id": "example-1",
         "kind": "criterion",
-        "verbatim": "Alexander 1",
+        "verbatim": "Alexander",
         "marks": 6,
         "permittedMarks": [
           0,
@@ -134,7 +134,7 @@
       {
         "id": "example-2",
         "kind": "criterion",
-        "verbatim": "Alexander 2",
+        "verbatim": "Alexander",
         "marks": 4,
         "permittedMarks": [
           0,
@@ -242,7 +242,7 @@
       {
         "id": "example-1",
         "kind": "criterion",
-        "verbatim": "Caesar 1",
+        "verbatim": "Caesar",
         "marks": 6,
         "permittedMarks": [
           0,
@@ -258,7 +258,7 @@
       {
         "id": "example-2",
         "kind": "criterion",
-        "verbatim": "Caesar 2",
+        "verbatim": "Caesar",
         "marks": 4,
         "permittedMarks": [
           0,

@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T11:56:49.732464+00:00",
+  "status": "PASS_EXACT_FOUR_LABEL_CORRECTION_SOURCE_ONLY",
+  "predecessorSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "successorSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+  "predecessorSourceAcceptanceSha256": "3a04e397302ec24678a5dfbe868e832a665ba34e7e507d46a5cac797e17126d7",
+  "changes": [
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "field": "rows[0].verbatim",
+      "before": "Alexander 1",
+      "after": "Alexander"
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "field": "rows[1].verbatim",
+      "before": "Alexander 2",
+      "after": "Alexander"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "field": "rows[0].verbatim",
+      "before": "Caesar 1",
+      "after": "Caesar"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "field": "rows[1].verbatim",
+      "before": "Caesar 2",
+      "after": "Caesar"
+    }
+  ],
+  "exactDelta": "Only four rows[].verbatim values changed; all question text, slots, marks, permitted values, IDs, filings and source bindings unchanged. Both whole10 chosen-leader responses still use6+4, combinedpaper20.",
+  "sourceEvidence": {
+    "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+    "pdfPage": 9,
+    "region": [
+      0.135,
+      0.497,
+      0.9,
+      0.555
+    ],
+    "imageSha256": "2cf62c1b5d8b423151ed8d8037a15bc4fddcb107903389d85083a1d18eeaca65",
+    "text": "(b) 20 marks, 1-6 marks and 1-4 marks for Alexander; 1-6 marks and 1-4 marks for Caesar \n• based on selection of relevant examples and level of detail given  \n"
+  },
+  "reviewScope": "Native source was actually inspected in original acceptance; independently re-extracted original PDF region now. No new visual or runtime acceptance.",
+  "next": "Canonical rebuild/drop0 and full preservation; readable two response components in approved four-mode review; latest-main CI and live proof."
+}
