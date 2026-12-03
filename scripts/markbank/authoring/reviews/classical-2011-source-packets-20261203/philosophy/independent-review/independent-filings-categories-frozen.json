@@ -1,0 +1,383 @@
+{
+  "at": "2026-12-03T19:47:42.949511+00:00",
+  "status": "INDEPENDENT_FILINGS_AND_25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "0e7f452a278b8645ec14e9df0f7219e2615f34d675ef8a7a1c687eab17905922",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t9ia",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9ii",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "canonicalTopicId": "classical-studies-legacy-9",
+      "discoveryHeadings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Own assessed philosopher/ethicalpoliticalargument,Platocharacter andRepublic. ExplicitoriginalTopic9; not mythnarrative merelybecausepoliticalallegorycalledmyth."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011HL mainquestion000 andscheme000 originals, no recording orPaperX dependency."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own questionPDF6/scheme16and17/general3, positive endpoint regions andfullhorizontaltext."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Nine originalquestions andsharedstem clearlylegible; approvedapp zoom/readability stillneeded."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Neutral magnificent-myth/IdealState referents; printed child-education banning stem stays withalliii. No siblingassessedcommands or schemeanswers incontext."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Nine separatelypricedtasks; three subparts ofi, wholeii,threeiii,twoiv; fouroptional50questions."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid; explicit vectors9/8/8,5/5,17/17/16,5/5/5,7/7/6,8/7,12/12/11 preserved."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Agree OR disagree supportedfromtext. iii(c)atleasttwo reasons,iv(b)atleastone. No all-examplemustscore rule."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full own guidance/answer pools; no prices for namedmetals,traits,stories oropinions."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exact commandandminimumreason text; originalImpression/Threedevelopedpoints labels. No authornotes."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Maxima25/10/15/50/15/20/15/35/15 sum200practice,notwholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No realdiagramdependency; Socratespainting isanalogy inanswer,notmissingillustration."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Alltasks publishedguidance; wholeic15Impression andivb15 criterionhave no allocatedchildprices,notunscored."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Full myth,common-good,personalengagement,Platocharacter,textbasedstorypool,feasibilityquote retained."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "All ownschemeparagraphs completeincluding specificreferences,alternativesandgeneralother-valid-points."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Complete longguidance/controls mustbe reachablephone/laptop; no truncationacceptedfromPDFonly."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Originalquotes/apostrophes,Republic/LifeofDion names andsentencewording preserved."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccountingcontent."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Actualoriginalcropreadability checked; apprevealedanswer pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No appadded decorativeunderlining; original meaningful emphasisretained."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own totals only; wholeii50 explicit,othersnotinheritedparent50."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No inventedstance/reason prices. iii(c)8/7two-reasonallocationliteral;iv(b)one goodreasonwithinwhole15."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Sevenliteralallocationvectors; two whole15criteria notinferredallocation. Three developedpointsdescriptorneedsownsharedcontrolproof."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Own zero/partial/full numeric/permittedcontrols stillrequiredinapproved normal/Study allfourviewports/modes."
+    }
+  ],
+  "actualOwnCrops": 20,
+  "actualOwnNativeSheets": [
+    {
+      "image": "own-native-questions.png",
+      "sha256": "d3241d4ef7665eacc461d3ca7689c21d136cc7eaa3e1a8c4223cb57f53dbf189",
+      "placements": [
+        {
+          "key": "t9ia-question",
+          "x": 8,
+          "y": 26,
+          "width": 1066,
+          "height": 29
+        },
+        {
+          "key": "t9ib-question",
+          "x": 8,
+          "y": 81,
+          "width": 1066,
+          "height": 26
+        },
+        {
+          "key": "t9ic-question",
+          "x": 8,
+          "y": 133,
+          "width": 1066,
+          "height": 26
+        },
+        {
+          "key": "t9ii-question",
+          "x": 8,
+          "y": 185,
+          "width": 1066,
+          "height": 30
+        },
+        {
+          "key": "t9iiia-question",
+          "x": 8,
+          "y": 241,
+          "width": 1066,
+          "height": 28
+        },
+        {
+          "key": "t9iiib-question",
+          "x": 8,
+          "y": 295,
+          "width": 1066,
+          "height": 26
+        },
+        {
+          "key": "t9iiic-question",
+          "x": 8,
+          "y": 347,
+          "width": 1066,
+          "height": 28
+        },
+        {
+          "key": "t9iva-question",
+          "x": 8,
+          "y": 401,
+          "width": 1066,
+          "height": 28
+        },
+        {
+          "key": "t9ivb-question",
+          "x": 8,
+          "y": 455,
+          "width": 1066,
+          "height": 28
+        },
+        {
+          "key": "shared-child-education-stem",
+          "x": 8,
+          "y": 509,
+          "width": 1066,
+          "height": 30
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+      "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+    },
+    {
+      "image": "own-native-scheme1.png",
+      "sha256": "74cda057201c914a967930a8501a79cd201523478f5bef22ff415735927e19d1",
+      "placements": [
+        {
+          "key": "t9ia-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 956,
+          "height": 214
+        },
+        {
+          "key": "t9ib-scheme",
+          "x": 8,
+          "y": 266,
+          "width": 956,
+          "height": 160
+        },
+        {
+          "key": "t9ic-scheme",
+          "x": 8,
+          "y": 452,
+          "width": 956,
+          "height": 136
+        },
+        {
+          "key": "t9ii-scheme",
+          "x": 8,
+          "y": 614,
+          "width": 956,
+          "height": 136
+        },
+        {
+          "key": "t9iiia-scheme",
+          "x": 8,
+          "y": 776,
+          "width": 956,
+          "height": 212
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+      "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+    },
+    {
+      "image": "own-native-scheme2.png",
+      "sha256": "8ff9aa2e2d4e6b713c95ba620e77526bd2acb2cc2c7f4770fad5bc2170c49a13",
+      "placements": [
+        {
+          "key": "t9iiib-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 956,
+          "height": 162
+        },
+        {
+          "key": "t9iiic-scheme",
+          "x": 8,
+          "y": 214,
+          "width": 956,
+          "height": 110
+        },
+        {
+          "key": "t9iva-scheme",
+          "x": 8,
+          "y": 350,
+          "width": 956,
+          "height": 214
+        },
+        {
+          "key": "t9ivb-scheme",
+          "x": 8,
+          "y": 590,
+          "width": 956,
+          "height": 108
+        },
+        {
+          "key": "general-other-valid-points",
+          "x": 8,
+          "y": 724,
+          "width": 956,
+          "height": 68
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T19:47:42.949511+00:00",
+      "finding": "Complete own question/stem or full original marking guidance legible. Seven allocation vectors and two undivided15markcriteria retained. No adjacentTopic10 or oldhollowcasting text."
+    }
+  ],
+  "limits": "Independent source assessment only. No currentper-questionmap consulted. No author/runtime/UI/live accepted yet."
+}

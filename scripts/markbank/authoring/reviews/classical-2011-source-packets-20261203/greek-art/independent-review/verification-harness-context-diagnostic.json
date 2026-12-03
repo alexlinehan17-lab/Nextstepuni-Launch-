@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T19:43:25.470127+00:00",
+  "status": "INITIAL_REVIEW_HARNESS_ASSUMPTION_REJECTED",
+  "initialHelperSha256": "94a322d247f9d93de2d805ef57c7083e6e82224682b113714cb88ce8d3b168b1",
+  "finding": "contextEvidenceRegions records provenance of neutral A/D references, not sibling assessed commands to render. The initial equality assertion incorrectly required those sibling commands. Use only printed theatre/stele stems as rendered contexts and independently require exact neutral A/D reference strings. No author or product files changed.",
+  "successorFinding": "Printed theatre/stele stem is recorded in both questionRegions and contextEvidenceRegions; the authored card separates stem from questionText. Compare own assessed question alone; compare printed stem separately; de-duplicate expected reference union while keeping exact actual references."
+}

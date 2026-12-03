@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T19:28:20.354034+00:00",
+  "at": "2026-12-03T19:52:25.747373+00:00",
   "status": "PORTABLE_SOURCE_CHECKPOINT_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
   "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
   "packets": [
@@ -56,7 +56,7 @@
       "tasks": 17,
       "sourceProposalSha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
       "sourceOnly": true,
-      "independentSourceReview": "Pending concrete independent reconciliation",
+      "independentSourceReview": "Source/filings reconciled; concrete charioteer whole-response tier supplement pending peer acceptance; twelve discovery gaps and own controls/UI/runtime/live remain.",
       "runtimeImported": false
     },
     {
@@ -64,7 +64,7 @@
       "tasks": 9,
       "sourceProposalSha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe",
       "sourceOnly": true,
-      "independentSourceReview": "Pending concrete independent reconciliation",
+      "independentSourceReview": "All nine source/filing contracts reconciled; own assessment/UI/runtime/live remain.",
       "runtimeImported": false
     },
     {
@@ -77,15 +77,15 @@
     }
   ],
   "proposedTasks": 78,
-  "sourceArtifacts": 802,
-  "sourceManifestSha256": "2f3a251c3d8f17fb717d79180651a4be7a24a55bc66f429a838c093228402750",
+  "sourceArtifacts": 854,
+  "sourceManifestSha256": "1c517599759aeb677847fa1c0ba27a75154b56025324b173d661b5b75e02188a",
   "sourceOnly": true,
   "noSubjectCompletionClaim": true,
   "remaining": [
     "Exact descriptor/five-allocation controls require shared-owner implementation and acceptance. Current314 approval covers only four Athens fixtures, outside these packets.",
     "Republic Catullus andsixAugustanpoetry andtwelveGreekart discovery headings need shared taxonomy resolution.",
     "Epic voyages notation12,12,12,14(4+3/4+3) andminor-pointcredit assessment contract held.",
-    "Greekart Charioteer0/2/3/5 remainsprovisional until independentsemanticreconciliation.",
+    "Greek Art charioteer whole-response0/2/3/5 contract supplement remains proposed until independent reconciliation; original proposal and contracts snapshot preserved.",
     "Every imported task requires canonical/runtime/approved-design/latestmainCI andserializedowner+peerlive.",
     "Roman Art fourteen source proposals, comparison discovery tags and five urban/art discovery gaps require independent source review. No2011paper/runtimecompletionclaim."
   ],
@@ -101,5 +101,12 @@
     "receipt": "roman-art/source-proposal-spacing-correction.json",
     "sha256": "1dae89528704d136f0557ec319f554dd4066a0e43d3a99f01832f99060401146",
     "change": "One source header/paragraph boundary restored. All normalized words/marks and other13 whole Roman Art proposals exact; no source/assessment decision change."
+  },
+  "evidenceSuccessor": {
+    "priorHead": "75b1c43da51ff70cead2597122673a64ad49d60f",
+    "all802PriorArtifactsPreservedByteExact": true,
+    "addedArtifacts": 52,
+    "scope": "Greek Art and Philosophy independent review; proposed charioteer whole-response tier supplement; complete Higher original-page sweep and control inventory; explicit Ordinary wrong-document source hold. No new runtime cards or shared code.",
+    "ordinarySourceHold": "Corpus marking-scheme file is actually a question paper. Correct Ordinary scheme not recovered; no Ordinary task boundary/filing/proposal/import acceptance."
   }
 }

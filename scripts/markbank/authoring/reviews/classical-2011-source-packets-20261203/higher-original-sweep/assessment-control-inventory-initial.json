@@ -1,0 +1,4694 @@
+{
+  "at": "2026-12-03T19:26:43.417Z",
+  "status": "SOURCE_CONTROL_INVENTORY_NOT_ACCEPTANCE",
+  "helper": {
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203/utils/markBankPublishedAllocations.mjs",
+    "sha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+    "acceptedImplementation": "31472fa911ddff66b4f76e8c5f96884cc948c650"
+  },
+  "inputs": [
+    {
+      "topic": "athens",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/cards-source-proposal.json",
+      "sha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+      "tasks": 6
+    },
+    {
+      "topic": "alexander",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/cards-source-proposal.json",
+      "sha256": "5c555808e5035b2674a196ae1a780b9d7c6c0db9cdf4f48a73d30ca6ca6d9554",
+      "tasks": 7
+    },
+    {
+      "topic": "republic",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/cards-source-proposal.json",
+      "sha256": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb",
+      "tasks": 7
+    },
+    {
+      "topic": "historians",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/cards-source-proposal.json",
+      "sha256": "4b74a2adccbfdd6e3056bb55878700894a12f3d836a27261cb45496176e37b50",
+      "tasks": 6
+    },
+    {
+      "topic": "drama",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/cards-source-proposal.json",
+      "sha256": "9fc259be5eeefc0d6010b9fa15f13e5f848edc4c9aacfc566fa448525ced2168",
+      "tasks": 5
+    },
+    {
+      "topic": "epic",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/cards-source-proposal.json",
+      "sha256": "7e569376cb81c1880548702846355b290e0407eb632f5a0e95b7a59de354c544",
+      "tasks": 6
+    },
+    {
+      "topic": "augustan",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/cards-source-proposal.json",
+      "sha256": "257c38550af9dc02897215e1a65f2046818e88ee441d93221906f2adb295c29d",
+      "tasks": 7
+    },
+    {
+      "topic": "greek-art",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/cards-source-proposal.json",
+      "sha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
+      "tasks": 17
+    },
+    {
+      "topic": "philosophy",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/cards-source-proposal.json",
+      "sha256": "c3775098eee2692f85b114830717cbe39b27c6f099ce920919467016b1e70afe",
+      "tasks": 9
+    },
+    {
+      "topic": "roman-art",
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/cards-source-proposal.json",
+      "sha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28",
+      "tasks": 14
+    }
+  ],
+  "counts": {
+    "cards": 84,
+    "publishedAllocationCards": 64,
+    "currentHelperRecognizes": 47,
+    "currentHelperRejects": 17,
+    "wholeReference": 4,
+    "wholeCriterion": 8,
+    "fixedPointRows": 8
+  },
+  "cards": [
+    {
+      "id": "clas-2011-hl-t1ia",
+      "topic": "athens",
+      "totalMarks": 35,
+      "questionSha256": "1f9d9f586f0047531942857f07f12bf9b040b876a4d6f59a5144cd5391dc7fab",
+      "wholeSourceProposalSha256": "1ccaedb9342c0b3fc0697ee54b1c05da34841fc8739194889a9a4275abe764d4",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 35,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "firstGuidanceLine": "35 marks 12, 12, 11.",
+          "fullGuidanceSha256": "9c43cae35bb2c54da7706012870035128c22a7358174ed1181c1887e3f9cd9ff",
+          "publishedAllocations": true,
+          "allocationVector": [
+            12,
+            12,
+            11
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t1ib",
+      "topic": "athens",
+      "totalMarks": 15,
+      "questionSha256": "13f344bc23ef6b57878a805c2b16d3a4f328940edb83c548284308b7de3d7544",
+      "wholeSourceProposalSha256": "e08f1cc320172b0ff26943c21df68922b66c6855d41737cd3b3052aa6bb12dee",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8,7.",
+          "fullGuidanceSha256": "f2a385be025b1345dbff86eebb8be1c155fcd9a05c30e696c8fbd9a7885694ef",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t1iia",
+      "topic": "athens",
+      "totalMarks": 40,
+      "questionSha256": "8e7d22fa5a088a41b984d072ec319c3f128fbf2422e8b2b87978d8af9e7b6210",
+      "wholeSourceProposalSha256": "7489ecaf0fa12585f60af344372a2d8c9e3d0f2bcb89ca9da210392e3edec56f",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "line-up",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "Line-up",
+          "fullGuidanceSha256": "880ea8288473406005fc4dd81d4de3a7da05432c2ac8c6c3e5ce84d200354d5f",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "progress",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "Progress",
+          "fullGuidanceSha256": "4664827f8e89019280ba99cd889f9ea31eaeecf6fc1bb7541c4a0e546685599f",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "conclusion",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "Conclusion",
+          "fullGuidanceSha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t1iib",
+      "topic": "athens",
+      "totalMarks": 10,
+      "questionSha256": "c73cb5e6660d5a5cff5fa537c8b99ee43867465c7e95bf5b37710c281fb031bd",
+      "wholeSourceProposalSha256": "1a2e189871ed034a1d26b776dfd961abf73c0a5ac320f3a1a57421d047294c4f",
+      "answerPresentation": "reference",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "controlFamily": "whole-question-reference",
+      "rows": [
+        {
+          "id": "guidance",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "10 marks.",
+          "fullGuidanceSha256": "6a69fe57789b3f04c34975f40341ce844724692f1c696db8183c5ad0c04a03bf",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "other-valid-points",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "N.B Candidates may make valid points other than those listed in these notes",
+          "fullGuidanceSha256": "bdd6bf1f275f8cfb04d33606e7438354fc13078ca25ab9cde3d6b05f14ea72ae",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t1iii",
+      "topic": "athens",
+      "totalMarks": 50,
+      "questionSha256": "a5c8ea20747abc911b86ff8c16188d7e222517e2ff9b5cb0072a91b2b70735ab",
+      "wholeSourceProposalSha256": "293d4034af28b9966e693ad31f37ad42823592d26306e968af1c9711b250d72f",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 13,13,12,12.",
+          "fullGuidanceSha256": "65cf6c3e9c1abc6f7df6bd72da82e0c0266a6b7f05b8b6ad1e10969b251da83f",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t1iv",
+      "topic": "athens",
+      "totalMarks": 50,
+      "questionSha256": "d53c8f318d0d992b1ac6207f2a4f9f71ebb7dcb4f8e5d6aec77caf1945515f26",
+      "wholeSourceProposalSha256": "cd32749080d761665d072fdc518249169ec01f803a15d1f287cbe9ae1a8df21f",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 17, 17, 16.",
+          "fullGuidanceSha256": "8899b38d84e5b9acb1483c05b8953d57e330cf1ad6b026e2d85732d71981bd1c",
+          "publishedAllocations": true,
+          "allocationVector": [
+            17,
+            17,
+            16
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Six accepted source fixtures in combined516; release still pending."
+    },
+    {
+      "id": "clas-2011-hl-t2i",
+      "topic": "alexander",
+      "totalMarks": 50,
+      "questionSha256": "0e4bc7cef02c066fa4657fc28a8e6433989148fb64647c4be52c3014060488e5",
+      "wholeSourceProposalSha256": "182db25d1f2b4c79bd3e1db2d37f937572e0809f08b21d3efd2e72e604d628ef",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 13, 13, 12, 12.",
+          "fullGuidanceSha256": "9d0dc4eac07aae00a64401f3f34788154d74bc949f5be17e6413547084076187",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "topic": "alexander",
+      "totalMarks": 30,
+      "questionSha256": "b103f658b01ccd9a1a068fc320b7edce7ab1583a9cb64c92ce2f395a8af1b9e3",
+      "wholeSourceProposalSha256": "6a381c25053ee67f10f56e3f8c291989bacd9793ecad9583243d96350c0ec17c",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "firstGuidanceLine": "30 marks 10, 10, 10",
+          "fullGuidanceSha256": "dc0d0525d83c0fec3d37a99bd750d47628b1af91c152069c8d968aa60a6b734c",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "topic": "alexander",
+      "totalMarks": 20,
+      "questionSha256": "983ddd3610c54a66d6a1442a927886ed5dbd966f8c533c2ba23885557db89276",
+      "wholeSourceProposalSha256": "f8164e7ae6c2e678208a32b02ea0079f62e4adfc8b3e9b54a46dde9ec371c9e7",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 10 , 10",
+          "fullGuidanceSha256": "7cd9dce44395b33158676c269feedb05c0eba50213a33a1f30ab87cf11f3bd36",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "topic": "alexander",
+      "totalMarks": 10,
+      "questionSha256": "f3f492e5f7d1ead2a2a27146bcb6ad21b966b5568bbfbd8608ada1b4a9aa3901",
+      "wholeSourceProposalSha256": "c668e1330cb56d73c8b05094c13708cc00b821c7431ef2982151902c5894f425",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "developed-point",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "One developed point",
+          "fullGuidanceSha256": "f3d30abcd56afd5d0f58f0ded2dc04bd79dcbf9f8d5b87ff3e513f5b60a0d87b",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "topic": "alexander",
+      "totalMarks": 40,
+      "questionSha256": "3a7e89252dd7a440f0dc3740ffbc77f32124bd9be7d1f7877fb1a3c4f4d00fc5",
+      "wholeSourceProposalSha256": "e3b78e435fec54b68fa6e78b3591028c8742d56cc3e737b0d97c5702bcbb1d15",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 40,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "firstGuidanceLine": "40 marks 14,13,13.",
+          "fullGuidanceSha256": "fb5c9dd4ee67f65f8f6582059a7cfdca4ffa542588821e51a337994746b9e8f2",
+          "publishedAllocations": true,
+          "allocationVector": [
+            14,
+            13,
+            13
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "topic": "alexander",
+      "totalMarks": 20,
+      "questionSha256": "3161f26334254adb9232b04f5504b88566cb829333ede50cd41006eb37d88e94",
+      "wholeSourceProposalSha256": "da9fc5d7e20a489febfa184f597157eaac424f8b8e41e770b8504c45a2a5ea23",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6",
+          "fullGuidanceSha256": "5fb99b6743a88f8eebb1cecd907332cee9f4974bcc137d6b315a34dfb7515f40",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "topic": "alexander",
+      "totalMarks": 30,
+      "questionSha256": "05d2eca95a73a93c4280403dbd8f45fd9b1306197aa6a589e5c0b613b24ad4d2",
+      "wholeSourceProposalSha256": "06ec2ab7329e15278f8fbd6a9f39ba2c3884d80d99ec595775eb332463fc463b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "firstGuidanceLine": "30 marks 10, 10, 10",
+          "fullGuidanceSha256": "547d3ca4facf4051b62b6c72f1a61f28c95d8a68a07b6840d025065dc4f089ba",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3ia",
+      "topic": "republic",
+      "totalMarks": 30,
+      "questionSha256": "81edbe5b82b450763c884c51f8505094071ee99b53ce7ed7f7c342ddd58fe50e",
+      "wholeSourceProposalSha256": "7128aba40328c81adf60c91b12fef7252b9b811362460f7ca330ae473ddd3701",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "firstGuidanceLine": "30 marks 10, 10, 10",
+          "fullGuidanceSha256": "a0455b882bc122a567bc5931b9f27495afd60600a251f6d83ae99eb75a17a985",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3ib",
+      "topic": "republic",
+      "totalMarks": 20,
+      "questionSha256": "3b32a1555829d00c183e553dd379413d32d1304a01bbee3dbfa2e19d38051d80",
+      "wholeSourceProposalSha256": "cab05f463bc00d0df8f2df805e3641ea793475b767bbdd1738cb0ac3dd814b14",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7,7,6.",
+          "fullGuidanceSha256": "14f47baf4a34a5eb8738884b31e25d6bd088d9cf642e27a834d19382c3020b80",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3ii",
+      "topic": "republic",
+      "totalMarks": 50,
+      "questionSha256": "d7bda2d525e1bd335cea0a895638f0d2068391d6fa93505b1e46363b29dd4a0d",
+      "wholeSourceProposalSha256": "725507fd294822d7264d59cd24d23cd4b17f335cd540c0683e0d99dc808451fe",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 15, 15, 10, 10",
+          "fullGuidanceSha256": "3144baa5a0096ebe9285fba86c22af52420a8b401b7aa01309cc82db6befcfdd",
+          "publishedAllocations": true,
+          "allocationVector": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3iiia",
+      "topic": "republic",
+      "totalMarks": 15,
+      "questionSha256": "6a050375c27cd2e35b4a8d9fbe0b4e3e311e75a4189a6cb53485ea23eab9c44a",
+      "wholeSourceProposalSha256": "d8d09d835b7bc9a8bb794e90feefced2f775e7a9eb19e4d0c4313986e812e71b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8,7",
+          "fullGuidanceSha256": "1326cb42b3ea7c29b273c610d8e2c1a6b11f94b8dddee63e3fd91d1d5ca99263",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3iiib",
+      "topic": "republic",
+      "totalMarks": 25,
+      "questionSha256": "d0e96d455a08e4c563effa763cefed6add3da3ab550eeed264f803ad953ffe60",
+      "wholeSourceProposalSha256": "32982f5731c7bce28e7ee1c1f125d3ee0778fe30d60cc4dbdf207e88c7d6b287",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9, 8, 8",
+          "fullGuidanceSha256": "8ed3f9d595b25b6da81fcf81a53976773f0e8609a30c141204862b8ce46274b2",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3iiic",
+      "topic": "republic",
+      "totalMarks": 10,
+      "questionSha256": "5fc82b49b3c635c8f363bebff894fcaad9c953274091fa002d07d57572ca02ea",
+      "wholeSourceProposalSha256": "831b72b270c9e35c76c2d521a0078ce55c198726581058a8e66cdb5cecd2a6ea",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "10 marks 5, 5.",
+          "fullGuidanceSha256": "82d947027fef58d06f0a6db12ebdaaffdaddfb8dfe33635813a207ee7f5d1b26",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t3iv",
+      "topic": "republic",
+      "totalMarks": 50,
+      "questionSha256": "ffde2eb8667de833d48a41a9a6b7732f69842ca8c0a701d81b40d1111b9856b3",
+      "wholeSourceProposalSha256": "16106de1ddd2bbb8073a7dcf8ff576701904a97c1d30f19fd7c8a003e2905128",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 13, 13, 12, 12.",
+          "fullGuidanceSha256": "fc64a5d38b3ee57ae5a065dff81cf0aa459e52a2824e02e7530a9c86de892632",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4ia",
+      "topic": "historians",
+      "totalMarks": 35,
+      "questionSha256": "c955d85f03879c552772d45ebc4daf160e9dfda6e35a8bd3b725ff51567d91fc",
+      "wholeSourceProposalSha256": "6a27beb8d70bf40c825499072bfe312784c0272aa4e0b16d581cc1211fbe32b9",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 35,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "firstGuidanceLine": "35 marks Three developed points 12,12,11.",
+          "fullGuidanceSha256": "097407d4186207a609d813796c1d25d04857b6cb55484d07cb73c0c0e2d86f8d",
+          "publishedAllocations": true,
+          "allocationVector": [
+            12,
+            12,
+            11
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "topic": "historians",
+      "totalMarks": 15,
+      "questionSha256": "52510d81ee0f00cbb4ef3eab755208c96b7f4e172c9252c46dcd9d3b839468e4",
+      "wholeSourceProposalSha256": "97a3d310b05b56214920960853ac9ccd27f866e877b270cdab60fca3f768aa97",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "057fcb718555d671e26371531cebacf96bccdded67bbf1293383421a27a63174",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4ii",
+      "topic": "historians",
+      "totalMarks": 50,
+      "questionSha256": "504ed75448dec644904e9f87b9280fc2c28dfdd185d7288ce8ec904556ea2d68",
+      "wholeSourceProposalSha256": "ec295d4bfa7b94d331b87b8b4c1e6b997f83cd22265613991db3cd9771717033",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 10, 10, 10, 10, 10. At least three reasons for candidates’ choice of the better emperor and at least one point on the other emperor",
+          "fullGuidanceSha256": "5e1c242d02627e511dba1a24e5904ad624411484648a166f32324a7337d00daa",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4iiia",
+      "topic": "historians",
+      "totalMarks": 40,
+      "questionSha256": "78c87f0313d149a44104bbb3fabf1fbf08bdfe35a2f8be99bc12b186fad669d7",
+      "wholeSourceProposalSha256": "edc9d975cfb15bbe724dd51ee9546e9f10f9e89ce92766293d664c7f6807fd04",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 40,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "firstGuidanceLine": "40 marks Four points, at least one on each emperor. 10,10,10,10.",
+          "fullGuidanceSha256": "ef6596b6d48a1333956b143d00a9558d7ffc1483c59e5576eb1018f250957379",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "topic": "historians",
+      "totalMarks": 10,
+      "questionSha256": "28e5abd9968a7c54184ad24fb92d171113921e524b7a0d44bb28211f636846d4",
+      "wholeSourceProposalSha256": "61dac43e5e2e3c82de6aa90c4ea39e0ffb55ebb5459e41853b3508c9513b9187",
+      "answerPresentation": "reference",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "controlFamily": "whole-question-reference",
+      "rows": [
+        {
+          "id": "guidance",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "10 marks",
+          "fullGuidanceSha256": "61e0837bed23ad15c4418bd8a5a75002292696353fd0640908d46128b08700f4",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "other-valid-points",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "N.B Candidates may make valid points other than those listed in these notes",
+          "fullGuidanceSha256": "bdd6bf1f275f8cfb04d33606e7438354fc13078ca25ab9cde3d6b05f14ea72ae",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t4iv",
+      "topic": "historians",
+      "totalMarks": 50,
+      "questionSha256": "23f3127114a0eeaf251d8e77f8b98f25aa5eb1cb3b116a5ab0e8feaa7fc9c08a",
+      "wholeSourceProposalSha256": "8ccb78e73e772b9c8dcbf6d342009e72601ec35a3d515415a4a6abb49d7dbff5",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks. Four developed points 13,13,12,12.",
+          "fullGuidanceSha256": "04f9c18a6b967572099127d2b286b3e23a6092d4f935f67c3eb1718eb6155b0d",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t5ia",
+      "topic": "drama",
+      "totalMarks": 20,
+      "questionSha256": "eaa60f9c577561101f5e440a8b9b7d61efa565a1d7d95ad6c30da7660c50d4f8",
+      "wholeSourceProposalSha256": "27d21cd40ca42fba33f409148d1e265631e9c9e7350780131c707214fd465f69",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 10, 10 Two developed points",
+          "fullGuidanceSha256": "70df0e709a3a7f1cfa1413f55c7bb0213c2da9b2ffe1eb8680ff181ac5a40add",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "topic": "drama",
+      "totalMarks": 30,
+      "questionSha256": "a1c83a197690589e6493314b33da813e23294b6e4f4e37e9d6aba1f0e85417fc",
+      "wholeSourceProposalSha256": "5ec7ad4902a1723f3cf6a567525df213780e9c40fd49022ec5848a24ea13ff3f",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "firstGuidanceLine": "30 marks 10, 10, 10",
+          "fullGuidanceSha256": "ec5f63ca21caf93c4c153ddd9604fc099421cb3600ab406c361ec93c3a299da7",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t5ii",
+      "topic": "drama",
+      "totalMarks": 50,
+      "questionSha256": "0837d87a02832b4a50c87d11efd815de8ac214aa6d85a972c1a8d977b482d3d6",
+      "wholeSourceProposalSha256": "524f2a82f173f5c2f7c18897e2be52c0b46547a6f7f37a502cc52243158a786b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks. Three developed points 18, 17, 15",
+          "fullGuidanceSha256": "bc252695412d3784bcaee3b7114a1dbdbede7eed795ac19c91497e9eb0c07761",
+          "publishedAllocations": true,
+          "allocationVector": [
+            18,
+            17,
+            15
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "topic": "drama",
+      "totalMarks": 50,
+      "questionSha256": "82a876707de4d2b8374b61c7adc6bbd6fd42ec707493b3553d0fdbbc980c92d5",
+      "wholeSourceProposalSha256": "bb56ede351865535283157694e3acc61203f922fc90b447b36b562ac78073742",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks 13,13,12,12.",
+          "fullGuidanceSha256": "1cd880b3cccb821f51ed1fd81b75e07bc1f612ed0bb96e19ba789535b31f2d36",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t5iv",
+      "topic": "drama",
+      "totalMarks": 50,
+      "questionSha256": "7e6e994f85c87f8b11c9fc601ebcb69d8bf49639c41e3323abd0e71f2bdd3368",
+      "wholeSourceProposalSha256": "ee60b832cf121854bfa7d271c9b4603b3aad3a8cac84d52e3cd9751542af63fe",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks Three developed points 17, 17, 16",
+          "fullGuidanceSha256": "a42734c91d0c4976e811a7071ad8d106a64828037ee2762f148caa3ecee91873",
+          "publishedAllocations": true,
+          "allocationVector": [
+            17,
+            17,
+            16
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6ia",
+      "topic": "epic",
+      "totalMarks": 30,
+      "questionSha256": "385018f688d0914833bfff41d6fe39e169057b112c2e4939e5b3f11469a0f65b",
+      "wholeSourceProposalSha256": "d1ca2973d3467fd6262fe31e9856fcce338167f5c8bfcaf241f18bd544fcff71",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 30,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "firstGuidanceLine": "30 marks 10, 10, 10",
+          "fullGuidanceSha256": "73291381d9aa1cd6c3e86c71188169be11bf599e1921de2fa266494e8bc2e4df",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "topic": "epic",
+      "totalMarks": 20,
+      "questionSha256": "6e89e6c45bb9ac26ce1f4773591bb92c89534f0dcd74682f7560ffd8fcbdb0c4",
+      "wholeSourceProposalSha256": "62aff41457657cce170419b0fa08e3b5bc6e4ac9486a0168425eef9d26fc4532",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 10, 10",
+          "fullGuidanceSha256": "72265b9fcab56d44340cc8af00519ab6f9dd670bb24adde9d918d27129dcbcc2",
+          "publishedAllocations": true,
+          "allocationVector": [
+            10,
+            10
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "topic": "epic",
+      "totalMarks": 25,
+      "questionSha256": "f8df11e62e254efb8b80cc61efc39130ed2daafe699aa307d50e0baf44ad06e1",
+      "wholeSourceProposalSha256": "63766a2d857a813f50a944a7fc4a04e3cc889bb464a2bf8e4f40dfaec5185037",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9, 8, 8",
+          "fullGuidanceSha256": "5354113800f7d3104017c0162516aeccd1705f92673119aea2d74dcd14a0b465",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6iib",
+      "topic": "epic",
+      "totalMarks": 25,
+      "questionSha256": "28533e816973d5d940e410e1804509a29dbccfc31879086af51a371631a45563",
+      "wholeSourceProposalSha256": "2ed93146c3ef3b816be532571892432cd66d9e8ca794f3601659bfb22ea52828",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks Three developed points 9,8,8.",
+          "fullGuidanceSha256": "4da56562a0326d40348eea128c1b476b6f30f45bb8737c62f6fdb18ffd870eda",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6iii",
+      "topic": "epic",
+      "totalMarks": 50,
+      "questionSha256": "1e08e44ce938f7357699d8c60882142adb0a55cc9798b513cfd04f15dbdf4fed",
+      "wholeSourceProposalSha256": "d1a1d5dd8ec4714b39cf17207234f80b1959bdd0e6f5cd97d25157f0ea729d31",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks Four well-developed points 12,12,12, 14 (4+3/4+3); the accumulation of minor points will also merit marks.",
+          "fullGuidanceSha256": "09f506fddafe0e23f88c4c28e657d76098d20cb1c6fcbb329359fd0cfae52615",
+          "publishedAllocations": true,
+          "allocationVector": [
+            12,
+            12,
+            12,
+            14
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t6iv",
+      "topic": "epic",
+      "totalMarks": 50,
+      "questionSha256": "3d95ceafa97c5e093ed53155af4e9cc526d153f869e2bc00b021409cbecafb6f",
+      "wholeSourceProposalSha256": "933bd096ff40f12cfa0c6c7ca901d1ba77b79a1f21dd737fb317130b2937c04f",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks Four features 13,13,12,12.",
+          "fullGuidanceSha256": "272b63cafde29cabd1b2139b795b8d4b6fd5f116d58e9778fa8e929da77a4f07",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7ia",
+      "topic": "augustan",
+      "totalMarks": 35,
+      "questionSha256": "b4c23c878113d111141d0f8ae3c87597997d97ade72f026662eee77fa9172461",
+      "wholeSourceProposalSha256": "0936d7d2944d266de85475a79ac085f00beec631f78d20dd016dd4dd8693e70d",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 35,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "firstGuidanceLine": "35 marks Three poems 12,12,11.",
+          "fullGuidanceSha256": "61388699ea630fbbb78774877401eecac3d4740973a93a5706669cad6c017165",
+          "publishedAllocations": true,
+          "allocationVector": [
+            12,
+            12,
+            11
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "topic": "augustan",
+      "totalMarks": 15,
+      "questionSha256": "8797709972882a8b9e0c987b30b8347d0544b25c1034a378f3e572c07a0bff01",
+      "wholeSourceProposalSha256": "fd18cb612479ef919dc0c6aa8688f3a45571cc5d29ac306c8be58f42ff13e7a4",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "e1c16930afb830e8c97d5cf1dd5e24151bb4117d5b8ab62ccd5dde3fb3196e10",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7ii",
+      "topic": "augustan",
+      "totalMarks": 50,
+      "questionSha256": "35ab385c7953d49b1c57bfe4a48d6d957d3ee77cc883ca4802d6ec650a403af9",
+      "wholeSourceProposalSha256": "8c5fbd3c08809f4ac2d591beb5a40b1f8ab350719f0471348d0beb7117e5fac9",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks. Four developed points 13, 13, 12, 12.",
+          "fullGuidanceSha256": "c67081aeb57d77b09b5e4059573c90ce43a97c3b82ace7865a6fbab08c98e01c",
+          "publishedAllocations": true,
+          "allocationVector": [
+            13,
+            13,
+            12,
+            12
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "topic": "augustan",
+      "totalMarks": 35,
+      "questionSha256": "ce247a412769d9b8ec47aca5e6027860cb14c82cbcb328d795141291201e5850",
+      "wholeSourceProposalSha256": "388c64cc942da77d888872f06de7e206226d97e87baf7b02fd6fa331bf0cd299",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 35,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "firstGuidanceLine": "35 marks Four points 9,9,9,8.",
+          "fullGuidanceSha256": "ece890dad24998c449c29b8b707ed7a03aa15512b388372f078dc03e05d79240",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            9,
+            9,
+            8
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "topic": "augustan",
+      "totalMarks": 15,
+      "questionSha256": "695c1e7d82c92e707acf8af5a6522dfaaac203347102c82c8bad444f66bf9809",
+      "wholeSourceProposalSha256": "1d75bf65a661292e1c9b5663015e55659c4f4a133ee15bfa44056a855cc4b505",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "1abbb457bc29c894900a5d3b85a01ba93cd0cd8371aa6907fe656b5ee46d67ec",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "topic": "augustan",
+      "totalMarks": 25,
+      "questionSha256": "fe5af32a2871df65472e496e6233483c6404687273d65cf2cb3b578b92570054",
+      "wholeSourceProposalSha256": "5db13fdeb11751f4deb7d1c4ecb1b8bb06fc16b7d13fe6fe3bc74316c1795e2b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9, 8, 8",
+          "fullGuidanceSha256": "29b275497de159f9646e1bc57d071ecb4c9a7637d6f81f17a11d4d99d592d3a7",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "topic": "augustan",
+      "totalMarks": 25,
+      "questionSha256": "aa678d49bef54d6227c0599dd3957b2610e9878edff6d4167e1d89ac7757289d",
+      "wholeSourceProposalSha256": "88583c67a5732eae5d651b27bc5fa5ba1fe14cc12a96004983cbdf0a9abf0796",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9, 8, 8",
+          "fullGuidanceSha256": "46455c93c94626ceed1247aebc2ca22404b6437119e4a5c25f7feb5dfec9e170",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ia",
+      "topic": "greek-art",
+      "totalMarks": 10,
+      "questionSha256": "1c244f584f5aca29ddad6f4502c5af429273a803b8d34035b134aa9a4ddfc4b1",
+      "wholeSourceProposalSha256": "079b36a9f9d29b78a4a54f5577c8f2bc06edc0a15865445aacacd6c874dfa04b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "type",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Lekythos (5)",
+          "fullGuidanceSha256": "51eb7900d824e495781d584062c0e87f5096597cddf4ba5df0cea91ef8290feb",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "function",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "used for storing oil (also a grave offering) (5).",
+          "fullGuidanceSha256": "a9f45556abdb76c2aaa749b5f208da4b1ad33ae1305b509843b65410c7ce94b8",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "4e13b1e85eaec9523020950f40a8099f9896acd13d92b5f88d05f31fe13c1ce2",
+      "wholeSourceProposalSha256": "0aa4c80d21b3ba25f5e9cb925dbca5badef2e256a10564dc8eb3359e3e15bc13",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Amasis was the painter of the vase. The Amasis Painter. (5 marks)",
+          "fullGuidanceSha256": "7f427576ed4bd67fcf0594202b8c64e1c4dede73b74d0dcefd3a6c61e0f56e78",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "topic": "greek-art",
+      "totalMarks": 15,
+      "questionSha256": "3f56d08baf7c7adfce5bf0b71ee0a7c76351cfd48d5e7df3603a6e37bf4b1b89",
+      "wholeSourceProposalSha256": "f0af0330f837938d48d01969850897c83a9ce47a135964dee8256baa04f1b932",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 5, 5, 5",
+          "fullGuidanceSha256": "5d4e61264cd083f0abce91c5dc4164d3481c4364f8fac97208f9d22b8417c53d",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "topic": "greek-art",
+      "totalMarks": 20,
+      "questionSha256": "97e825fcf923879b75af0ea9671f1742e92f57c2dbae78ef0a28b55b745f4a47",
+      "wholeSourceProposalSha256": "5de90c325f2e02191b3cf59c575eef6b6a1b97b437bc59792664113b87816267",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6",
+          "fullGuidanceSha256": "5f44a466c626d1f9ba15d4836ab75e7bc43a068dc9f8f87f04b014b3ca331869",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "78ee56e2504732776b7d381da120226992add1d15e7ce6128b1a9acc0725d0c6",
+      "wholeSourceProposalSha256": "98cd06326482ea73448e2a070f8913fd3041421beeb98eb649a328e5a7e4e9da",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Epidauros. (5 marks)",
+          "fullGuidanceSha256": "9e4788a6665dc28c1315ca69493a6a9192a55c69227e59f7b9277290d2899ea8",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "b17a35c52984cb5fd0b14409e3f988036068223910165ed89fc086407ad02112",
+      "wholeSourceProposalSha256": "225858c31a129e0d979e96477a8c54336e403de930cbaab7cd32fcaaf5ad370b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 5,
+          "permittedMarks": [
+            0,
+            3,
+            5
+          ],
+          "firstGuidanceLine": "Polykleitos the Younger. (5 marks) Polykleitos (3 marks)",
+          "fullGuidanceSha256": "9479718e9ef930708f36e20b00dbbc84e7711f7df3a47d46b18022dac847183c",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "topic": "greek-art",
+      "totalMarks": 20,
+      "questionSha256": "e58ac37e47e07d54eff9dbd2ec4c0a8d13d8cb1e0a7b9b74b91398b87f21a410",
+      "wholeSourceProposalSha256": "dfb72ae33f99c05dd2875bcf546db061acb50064f1df690dab05421edc2a700c",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "skene",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Skene: stage building with podium and changing area;",
+          "fullGuidanceSha256": "7c09f40f4a596bc2e8f8b58ba78d9a4d9dce7c9406c797ed19ac97b3220f7667",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "orchestra",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "orchestra: circular area in front of the skene;",
+          "fullGuidanceSha256": "8b65fb7a394f0638cae8781c7726b4a7315eeb6da5feaa362fa148af34333039",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "parodos",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "parodos: two entrance passages with doorways through which the audience and chorus entered;",
+          "fullGuidanceSha256": "fa8a8245b89ac8c976192dc20685bed4e049b54b9ea7d083698b6432489c31cf",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "theatron",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "theatron: the viewing area in the theatre.",
+          "fullGuidanceSha256": "a23bcaa281b344f7c06e29331b384e7862e5328eb5c56c5a129dc11b52079c61",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "topic": "greek-art",
+      "totalMarks": 20,
+      "questionSha256": "8be56dac92213b278d7a90565c3a7e5093845c81fb3a2e9ab336e54b34b03431",
+      "wholeSourceProposalSha256": "4f4cad43900bc2551fce471e9ce4c766f3dba8423d05b44cd1e18974e4483b30",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks Three developed points 7, 7, 6",
+          "fullGuidanceSha256": "430568340f49ce841149efb951394b9dba24809b5770f3889c1b41a8343b14fb",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "a9b9acf509f7a41cf874fcff0c71dcff5258b4eae4ff9444ab6366abcc6a19c4",
+      "wholeSourceProposalSha256": "e2bab4fd7987b38f5c222fbb747550f1033504e3c29a49eb2efdc5928d52f28d",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "A stele was a grave monument. (5 marks)",
+          "fullGuidanceSha256": "fb41ece1191f97141f0494efee6e95b54b6f294ad621c3abeff6dfe6aabd9f24",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "topic": "greek-art",
+      "totalMarks": 25,
+      "questionSha256": "9dc5b5815a32281bcab1ccd248ad62cefbee86bf8aeebfbd96c69b5e13c7f678",
+      "wholeSourceProposalSha256": "155e3f375ad75c5bb2cdb6c8bcff5d58a4dcfcae1d8fa3631b1ac61d5c0ff5ea",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9,8,8.",
+          "fullGuidanceSha256": "80b5967c5a8a233ae226fdb1d20c936c16563f40b216cb011b9a1e3cb2e9b32a",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "20cc229aa08eedb42ea65c6a375336a6d70f269def80fc4b0f2d059c84b008bb",
+      "wholeSourceProposalSha256": "32aba7bad2f4496cbe6884080058577421dea2f2d870670994cee8b8c24c57eb",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 5,
+          "permittedMarks": [
+            0,
+            2,
+            5
+          ],
+          "firstGuidanceLine": "5 marks",
+          "fullGuidanceSha256": "167687e0de3414a6b48cb66756231b8faa9a4d12ea6db6dfa5b06116645d24ae",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "topic": "greek-art",
+      "totalMarks": 15,
+      "questionSha256": "676a2e0ff581985b80e6ae643109c432ff0055c1440c5a2e0b188932d4a7236b",
+      "wholeSourceProposalSha256": "5cf63ef9d0a3912a8858825eaa5f3cab01ed2f79a779905ed8d6cd6cb4ff9870",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 5, 5, 5",
+          "fullGuidanceSha256": "fa8f80526aa23fccb963be796f36e2bf872259c87815d6cbade59d36d4df2942",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "196c91bf3018071ca119355637b3a62e0e5f2eeefb656c844e49c785d3f8c489",
+      "wholeSourceProposalSha256": "c24463450844a8885fa5dece3f8a5f92ae67d7ca628f0c6e525309babab9e459",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 5,
+          "permittedMarks": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "firstGuidanceLine": "The bronze charioteer (3) at Delphi. Charioteer = 2; (5 marks)",
+          "fullGuidanceSha256": "12752a5fc4d798e727df27d3f66396ca80d4258aba7540a819649f187ae913c8",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "fca6ca2691c27bc82f69187cc41db4edc633d873b6528206a3a63aef060e026b",
+      "wholeSourceProposalSha256": "27a5fdd8b576b5aeb7158e558c62258d3a2fbce11f73f19e8a47b3b70f772aec",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Its purpose was to commemorate a victory in a chariot race. Richter says ‘erected as a votive offering after a race’. (5 marks)",
+          "fullGuidanceSha256": "4dfcbafc1e779baa90633e6207ff59118e6a99cd8df2ef0afdfeb5c01d013c79",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "topic": "greek-art",
+      "totalMarks": 5,
+      "questionSha256": "ae09c263fa547c74d60920ec4b887f9896aae963384f876701ba8a609704df5e",
+      "wholeSourceProposalSha256": "8fcf8f83644706654f599cc6733ebc7acf77286c82eacb65cc5a4717a22f76b9",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 5,
+          "permittedMarks": [
+            0,
+            2,
+            5
+          ],
+          "firstGuidanceLine": "It belongs to the Early Classical period of Greek sculpture 480-450 BC. Two marks for just “classical”. (5 marks)",
+          "fullGuidanceSha256": "c553fb2507f958152981eb15f545b6ba4ebdfbf8742d3095ecb5f8a5d7773ef6",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "topic": "greek-art",
+      "totalMarks": 20,
+      "questionSha256": "98f9779f25e98e5ebb20ef118e9378297dc45135944594a996585c375a400bab",
+      "wholeSourceProposalSha256": "562ef0e782cef94380f398a9702b58d23293842d0f31517e8a52f54bb04a17c8",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6",
+          "fullGuidanceSha256": "3a687d8727bb1cd646fca4663d6d5d98e609a9027dbe8574ee0a876a0ec0a683",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "topic": "greek-art",
+      "totalMarks": 15,
+      "questionSha256": "51267c0578ca163f113147023428659314a5c887cc9189886af3afd1af45223b",
+      "wholeSourceProposalSha256": "b8faa586978c99576d9506fdbb952534c64352f4e280bf3402414f158240683d",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 5, 5, 5",
+          "fullGuidanceSha256": "3b9a010eeff90a1ad1893215ddd3a1b0dd338c700ab8bbfaaada3d6d2a6c68f1",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9ia",
+      "topic": "philosophy",
+      "totalMarks": 25,
+      "questionSha256": "11ef0e19e779345b31b4546c031914303044f4a3ef332b4859cbc235e99c90b3",
+      "wholeSourceProposalSha256": "ba1b1f440004c061b5080076b9d75eef4f5a8ccaf4cf0d5fd1b6095cff45c6e0",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 25,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "firstGuidanceLine": "25 marks 9, 8, 8",
+          "fullGuidanceSha256": "dbb5fb5dfbf004aac59b67c80543b85d8c2dc1b744169f7c2a202538f44cbef3",
+          "publishedAllocations": true,
+          "allocationVector": [
+            9,
+            8,
+            8
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9ib",
+      "topic": "philosophy",
+      "totalMarks": 10,
+      "questionSha256": "a4a3f087abce2a13f5d0985ee24d40e0f5bb5a5fa9825d2fcc2547a2a52ca7d2",
+      "wholeSourceProposalSha256": "875018f07f53f81d4dc65a9540d5d13c229cf7ef66055f4eb3eb30b57b0941ee",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "10 marks 5, 5",
+          "fullGuidanceSha256": "98f7217d093cefebd580cb7aed600b70213408d6c175ae5b027b28e3b4d2251f",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9ic",
+      "topic": "philosophy",
+      "totalMarks": 15,
+      "questionSha256": "71cf13631323928f07af295a7f969a2644820bb4c6265b5c736d608ea1e4e669",
+      "wholeSourceProposalSha256": "eb2f77fc8022907c99987c1aacdf836625df4646ec1093939c82a9fb5ca09851",
+      "answerPresentation": "reference",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "controlFamily": "whole-question-reference",
+      "rows": [
+        {
+          "id": "guidance",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "15 marks Impression",
+          "fullGuidanceSha256": "643150d8a7494358fb2bc4f17327465033b98dda515632c7e6b07b71d14eb58a",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "other-valid-points",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "N.B Candidates may make valid points other than those listed in these notes",
+          "fullGuidanceSha256": "bdd6bf1f275f8cfb04d33606e7438354fc13078ca25ab9cde3d6b05f14ea72ae",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9ii",
+      "topic": "philosophy",
+      "totalMarks": 50,
+      "questionSha256": "2b0ad09539f3329c42187a3bd65a9edf8f83d2080080f959bb72444deb07744e",
+      "wholeSourceProposalSha256": "67a754ad33562d4041d5e32294662e6520bfc4fee91d224231546d17400b10c3",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 50,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "firstGuidanceLine": "50 marks Three developed points. 17,17,16.",
+          "fullGuidanceSha256": "581ae5bdd21eaa284c28ab99d2deac6ceba85e0134d010dbe4e0db0865fcaf70",
+          "publishedAllocations": true,
+          "allocationVector": [
+            17,
+            17,
+            16
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9iiia",
+      "topic": "philosophy",
+      "totalMarks": 15,
+      "questionSha256": "3704aa397cc664bf0ad3a35b585a3cb4912777f79445dda7bc11e8136dec6f72",
+      "wholeSourceProposalSha256": "043d6f5563309b240ae21de01e9f33b94a30b6671f92ed580b457e4f1779e751",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 5,5,5",
+          "fullGuidanceSha256": "f6fb8290a3f91431fd5b6bc575d44bd019edd9d23880a75d79a32f6dbba88c55",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9iiib",
+      "topic": "philosophy",
+      "totalMarks": 20,
+      "questionSha256": "2cc9b4e0109e991e89efe9008917ba580f1fc1a3bbf237c7becd74876592e6a0",
+      "wholeSourceProposalSha256": "66dfb78eff3bc97f1b7ff302dd627adf13e13d2277af4049db4d3dc46475e546",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6",
+          "fullGuidanceSha256": "d15e9ee23c65afa591ebfa97d1147a226498f382f66ea34c0b6fde25b5163390",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9iiic",
+      "topic": "philosophy",
+      "totalMarks": 15,
+      "questionSha256": "32bc542c59d2a6191eb1dad947a44a35417544d83dd453972ab1d641a03a5e72",
+      "wholeSourceProposalSha256": "ec86c964cddabbe73f1e39afed0fa207bc3c96ee637d78ef8910954c5d6f31fe",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "bb20dbb0f76f4e54c161ab3dec15fd39583eb0dae407ad597b087372ae5175b4",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9iva",
+      "topic": "philosophy",
+      "totalMarks": 35,
+      "questionSha256": "6fe401d99f62531ba78391ba95f72a7eaf6f42f9d653ed36a44b6c2d990685d7",
+      "wholeSourceProposalSha256": "dbc62737cbf64e1e6643f4b2e1212407c93d14f015d3237d27b5ca00b215a7c6",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 35,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ],
+          "firstGuidanceLine": "35 marks 12, 12, 11",
+          "fullGuidanceSha256": "9c70e9c006c64cf80d6c05648f77b93421c6f912de1476f2d094f71fe559e1cd",
+          "publishedAllocations": true,
+          "allocationVector": [
+            12,
+            12,
+            11
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t9ivb",
+      "topic": "philosophy",
+      "totalMarks": 15,
+      "questionSha256": "cad55fe7df2438737c61ca290a1be34d67ff65b36bd069a7213e2b212b23e6fe",
+      "wholeSourceProposalSha256": "630583d9579e5bc91bab7cf1a4d85849ca737553af948615e009c4404994ffef",
+      "answerPresentation": "reference",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "controlFamily": "whole-question-reference",
+      "rows": [
+        {
+          "id": "guidance",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "15 marks",
+          "fullGuidanceSha256": "6620a3ac8a98c70da6771ec89e7de7dab8a2e40a8ae4459b3eb8e9b57cdd5cc8",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "other-valid-points",
+          "kind": "point",
+          "marks": null,
+          "permittedMarks": null,
+          "firstGuidanceLine": "N.B Candidates may make valid points other than those listed in these notes",
+          "fullGuidanceSha256": "bdd6bf1f275f8cfb04d33606e7438354fc13078ca25ab9cde3d6b05f14ea72ae",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10ia",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "1c6f0d897f4c8c8ffdc359b85aa93959b1806e3f7f1f8fad926d3a44687fd9bf",
+      "wholeSourceProposalSha256": "53f36f5e8a45d62cf8576f974f2e7a1f1df24d7605415ceecb3ddd06847fe66d",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "label-a",
+          "kind": "point",
+          "marks": 3,
+          "permittedMarks": null,
+          "firstGuidanceLine": "a = forum",
+          "fullGuidanceSha256": "f449cbc4c5fd10f399111f7a79a7f93a5ce415cecbf0647c7b70d1068b557e1e",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "label-b",
+          "kind": "point",
+          "marks": 3,
+          "permittedMarks": null,
+          "firstGuidanceLine": "b = market",
+          "fullGuidanceSha256": "1c5370a2d6b8a1202b36f7c6f4ef1c50ce9869464650aa1067616b981341d4b4",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "label-c",
+          "kind": "point",
+          "marks": 3,
+          "permittedMarks": null,
+          "firstGuidanceLine": "c = Temple of the Lares",
+          "fullGuidanceSha256": "c104e9ff3a801bb1bf72b5c727a1d035ccc4ddb9b8fd83cbed4ac7873bbe69f9",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "label-d",
+          "kind": "point",
+          "marks": 3,
+          "permittedMarks": null,
+          "firstGuidanceLine": "d = basilica/town hall",
+          "fullGuidanceSha256": "c20a039a880b214934b64a9f788ceaeb8367dffb7d64976455c2952eb4837f11",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        },
+        {
+          "id": "label-e",
+          "kind": "point",
+          "marks": 3,
+          "permittedMarks": null,
+          "firstGuidanceLine": "e = Temple of Apollo",
+          "fullGuidanceSha256": "8c75274d30d2f49cdb91b630b0a4473afe10adbd8297251ea928131d8e249d0d",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "9fa8b5af1090e136f39e70bb89ec317d285340eaead4c7ffa879162ce2258d4a",
+      "wholeSourceProposalSha256": "752045eafcbb54d98639689c1be87a95d64b21a56bd6b1e765000972359d4b02",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "0b472da9cd40b4eba38c94f4d66112dd521cd9c1ed058341e493c03c6ebe0962",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10ic",
+      "topic": "roman-art",
+      "totalMarks": 20,
+      "questionSha256": "bc45096b5fb9a5f841cb513bcf385120f5ddd0b0030a6ba37ca5744e9751702e",
+      "wholeSourceProposalSha256": "43cd4ee3df6e3487b7600dd9c9740bb9c34569a9f94979808344edcfde66884b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6 Three developed points",
+          "fullGuidanceSha256": "debe5af463cbbb75ac04d5d142b01af86ba278a91d570c38dd8a357569201f69",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iia",
+      "topic": "roman-art",
+      "totalMarks": 5,
+      "questionSha256": "5c2ab467f715d5d5790abdc1343ff5a093512ef24fc60b7cfb8baa74285d0442",
+      "wholeSourceProposalSha256": "67c1d937d4e4ab2e4e284f5b0717add367c0efbe61906c29eb84746046fd60a4",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 5,
+          "permittedMarks": [
+            0,
+            2,
+            5
+          ],
+          "firstGuidanceLine": "The Scaenae frons. 5 marks Any reference to the stage/auditorium 2 marks",
+          "fullGuidanceSha256": "76bf95f2d4702bab6ef3c6737c267c66207f67375a24272b729ab8a93cf65433",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iib",
+      "topic": "roman-art",
+      "totalMarks": 20,
+      "questionSha256": "6713767a205dd5f0f6810021aa810f28cfc1eb4751cb0d8833d44530763dceeb",
+      "wholeSourceProposalSha256": "c59fd18ce50cfa82387bfb97c0d34d2e439f5be0ed497c306069cd8b3695df11",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 5, 5, 5, 5",
+          "fullGuidanceSha256": "0b7014c88e291b5b845ef58b41b69f7c837aaf53213a070494e9d1a2d10be937",
+          "publishedAllocations": true,
+          "allocationVector": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iic",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "66b298e86160bd10e261fe2a89e4710bd385025ded46acd2261b66f3df0c4c87",
+      "wholeSourceProposalSha256": "b3aebf1d4c37a21d4c781889066abf2d21c48b03a0ace5d268410469b74a57e8",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "c59c31c1736215cc81264c2d308f405cd7a18cbc89ca40b54b657d2cca522336",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iid",
+      "topic": "roman-art",
+      "totalMarks": 10,
+      "questionSha256": "a68e029c56f2e96d2563711851669442964bc2c201339a35171b704b0c611cb5",
+      "wholeSourceProposalSha256": "18791a089ecb38a0b781812002821a33aa883308ac003fff3f27559e7998d791",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "10 marks 7, 3",
+          "fullGuidanceSha256": "e437082ace27a6378e63863a3ba2837df555f34a12753563754f1bf7e645d180",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            3
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iiia",
+      "topic": "roman-art",
+      "totalMarks": 5,
+      "questionSha256": "e7a23285ad7ba1342ab12a4b3736f0d0c2759866bed7d3b7a0ba81c5b898f8d7",
+      "wholeSourceProposalSha256": "d43100ce60bb86aa59a315b13302a9cea348d592168c766cced4168aecc95189",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "fixed-point-rows",
+      "rows": [
+        {
+          "id": "identity",
+          "kind": "point",
+          "marks": 5,
+          "permittedMarks": null,
+          "firstGuidanceLine": "Commodus. 5 marks",
+          "fullGuidanceSha256": "01e3bb5e3d6aebed78093f27655b6d9cb8661bbfc5b337aebeec02566f4861b7",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iiib",
+      "topic": "roman-art",
+      "totalMarks": 10,
+      "questionSha256": "0cb08ff4d995583df07765b943faf52779e77cf0f11a821ac23a83a7e218bdbe",
+      "wholeSourceProposalSha256": "2da2a2b90949ab6ed0f637f29bb7c3628c35aae694f2de792a0da96e1cd9f40b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "whole-criterion",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "firstGuidanceLine": "10 marks One developed point",
+          "fullGuidanceSha256": "e866ec4dc7bb667e3299b544b43ab56999bbb5dbcdbedc19caabb3ed59c288fd",
+          "publishedAllocations": false,
+          "allocationVector": null,
+          "currentHelperRecognizes": null
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iiic",
+      "topic": "roman-art",
+      "totalMarks": 20,
+      "questionSha256": "ff43987dc703910ae40f5932becd42e2ba1cc08c0f3e83663fa60c9125b70c43",
+      "wholeSourceProposalSha256": "4127d75fb0edf3dc27b692983a39a745cd43a83ada75854988a661c2f15788ee",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6. The emperor’s carefully groomed hair (‘reeking with pomade’) and beard and manicured hands show vanity. His snow white skin and weak arms, and flaccid feeble face reveal effeminacy. The Herculean depiction of him with club and lion skin proclaim the emperor’s fondness for cruelty and violence even sadism. The overall impression is of a vain, effeminate and sadistic ruler.",
+          "fullGuidanceSha256": "f3c4831e04ecf8332f0abe8bffa0ad4b8d00690f091e00692202b743c8005b51",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": false
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iiid",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "387bf31ff8f42cbdc29b2f22855b5ebe0599a3a1a3a4c634a614c27cf2c0621b",
+      "wholeSourceProposalSha256": "8bff4a978122fa849d82ebd1529adb1c896ef7f80e82b88effb566e139c26143",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "5822bc8d0b81d36c4c468d4ba64a86b22fff38a00691ccec98aab9c01cbcc893",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "4c83aaaeb28189fe35b1a59cde30cbf1d11ac7963e393f717362da57332cea19",
+      "wholeSourceProposalSha256": "44229a237920cebc3e348e90ab8fb878f7a9235ca2e15b73ac4f6416b2f38d0e",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8,7",
+          "fullGuidanceSha256": "3a1c50ff7b81b529509e32500d7ea7a6ec9696de11633bde1026b66587892e2b",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "topic": "roman-art",
+      "totalMarks": 15,
+      "questionSha256": "0d9cf8da7157cf0b300a3ecba2aff9616561bb6327753f7a13e38fada42d05ca",
+      "wholeSourceProposalSha256": "ec233fa8d0d7f9b09c06f6f59662bd9e0bff05a3a54ea6fe9daf5d255a2c97fc",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 15,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "firstGuidanceLine": "15 marks 8, 7",
+          "fullGuidanceSha256": "3b540d912d8e47fe0a6e5df039d79da3759e875d727f4232d22b2fb09f258f10",
+          "publishedAllocations": true,
+          "allocationVector": [
+            8,
+            7
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "topic": "roman-art",
+      "totalMarks": 20,
+      "questionSha256": "57b2fd6946e260592ba2d8a2929ec099787041d5aa0cee01756e29256cba3ee3",
+      "wholeSourceProposalSha256": "f75ed24d533928b81b1fb5e42099bef01933f24bd3073acd0a91c9570616f79b",
+      "answerPresentation": null,
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "controlFamily": "published-allocations",
+      "rows": [
+        {
+          "id": "response",
+          "kind": "criterion",
+          "marks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "firstGuidanceLine": "20 marks 7, 7, 6",
+          "fullGuidanceSha256": "d2347277c95da02bc07211324c0b567ae765d22dae17e07f1095d713c21c1589",
+          "publishedAllocations": true,
+          "allocationVector": [
+            7,
+            7,
+            6
+          ],
+          "currentHelperRecognizes": true
+        }
+      ],
+      "scope": "Source proposal only; structural helper recognition is not source, shared-control, runtime or approved-design acceptance."
+    }
+  ],
+  "limitations": [
+    "Only the six Athens fixtures have the source/control/approved-design acceptance carried in combined516.",
+    "Recognized numeric grammar does not establish semantic or UI acceptance of another card.",
+    "Rejected variants must not be silently rewritten, coerced to another tariff or imported with unsupported controls.",
+    "Epic voyage notation and five-part/descriptor cases require exact source-backed shared-owner decisions.",
+    "No canonical/application/generated mutation and no independent or live acceptance claimed."
+  ]
+}

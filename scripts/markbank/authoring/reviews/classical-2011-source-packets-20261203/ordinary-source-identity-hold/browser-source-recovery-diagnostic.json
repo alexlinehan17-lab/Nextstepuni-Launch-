@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-03T19:50:14.287889+00:00",
+  "status": "PUBLIC_DOWNLOAD_UI_UNAVAILABLE_SOURCE_IDENTITY_HOLD_REMAINS",
+  "publicPage": "https://www.leaving-cert-grinds.com/exampapers/classical-studies",
+  "requestedItem": "2011 Ordinary Level Marking Scheme, displayed158KB",
+  "attemptedMechanism": "CUA in-app browser public download",
+  "observedFailure": "The browser access host is unavailable",
+  "downloadPerformed": false,
+  "validSchemeRecovered": false,
+  "noAuthenticationBypass": true,
+  "noCorpusMutation": true
+}
