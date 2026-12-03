@@ -1,0 +1,29 @@
+{
+  "main": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "canonical686BeforeExact": true,
+  "elevenNewCardsExactAccepted": true,
+  "previousFilingsExact": true,
+  "threeSourceFiguresExactAccepted": true,
+  "acceptedCanonicalInputs": [
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "components/MarkBank/figures-classical-studies.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "exactMainSharedFiles": [
+    "components/MarkBank/SessionScreen.tsx",
+    "test/classical2010HigherAthens.test.tsx",
+    "test/listeningStudioMarkBank.test.tsx",
+    "test/markBankPublishedAllocations.test.tsx",
+    "test/numericAssessmentCompleteness.test.tsx",
+    "scripts/markbank/build-deck.mjs",
+    "types/markBank.ts"
+  ],
+  "generatedRebuildPending": [
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/markbank/coverage-baseline.json"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "initialFailure": "Pre-commit worktree inventory included missing files beneath removed temporary sparse aliases. The initial shell sequence lacked fail-fast and continued to commit the explicitly staged, tested files.",
+  "verifiedSuccessor": "Compared committed tree against current main; every changed path is expected. All missing alias files have identical index/HEAD/main blobs and were never staged for deletion. Restored skip-worktree flags for only those paths. Subsequent mutation wrappers use set -e.",
+  "missingTemporaryAliasFiles": 3443,
+  "affectedRuntimeOrSource": false,
+  "testsRequiredAgain": false
+}

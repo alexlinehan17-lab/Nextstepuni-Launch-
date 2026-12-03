@@ -1,0 +1,20 @@
+{
+  "status": "GUIDANCE_VISUAL_PASS",
+  "completedAt": "2026-12-03T09:04:05.283657+00:00",
+  "qaHead": "f318949ebea3b349ea265ed5b717e58f137c6891",
+  "run": 47069746105,
+  "sourceHead": "5379b6b43fb996867980ddf0e54af437bb98ea69",
+  "approvedFrame": "55f6b224",
+  "cases": 44,
+  "rawCaptures": 128,
+  "distinctOriginalsActuallyInspected": 103,
+  "byteIdenticalDuplicates": 25,
+  "nativePixelSheetsActuallyInspected": 39,
+  "manifestSha256": "b32e3dbb11397ac07a6ad2b8aec3cacd7cb8f935960f81c076daedb26c3aa627",
+  "findings": [
+    "All printed marking words and context continuations readable across actual scrolled captures in both widths/themes.",
+    "Q15 development/quality allocation and all combined-50 descriptors remain explicit.",
+    "Untouched controls and fixed grade footer readable; no horizontal overflow or obscured guidance."
+  ],
+  "scope": "Guidance screenshots and successful 44-case guidance runner only; browser navigation/scoring/source-reader acceptance remains pending."
+}

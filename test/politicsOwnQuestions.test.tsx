@@ -192,7 +192,7 @@ describe('Politics own questions, original context and published assessment', ()
       const band = part.bands!.find(item => item.marks.includes(part.max))!;
       fireEvent.click(within(screen.getByRole('region', { name: part.label })).getByRole('button', { name: `Claim ${part.max} marks for ${band.label}` }));
       expect(onAssessment.mock.lastCall![0]).toMatchObject(index < 5
-        ? { marksClaimed: 0, marksAvailable: 0, touched: false }
+        ? { marksClaimed: 0, marksAvailable: 0, touched: true, assessmentPending: true }
         : { marksClaimed: 100, marksAvailable: 100, touched: true });
     });
   });
