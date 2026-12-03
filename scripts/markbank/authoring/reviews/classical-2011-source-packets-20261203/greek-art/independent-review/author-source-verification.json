@@ -1,0 +1,994 @@
+{
+  "status": "SOURCE_PROVENANCE_AND_NATIVE_PIXELS_CHECKED_PENDING_FINAL_RECONCILIATION",
+  "at": "2026-12-03T19:44:03.172017+00:00",
+  "pins": {
+    "cards-source-proposal.json": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
+    "assessment-contracts.json": "ee72f6b84fcf4fd66cfa62e307748c5227f2d5feb0a6d6c8f7c4a5c6bd250a3f",
+    "regions.json": "6aba09bd425c3b31032db87de2fff596b77f8ee03de81b87c9a7fc6cf04c952e"
+  },
+  "originals": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+  },
+  "regions": [
+    {
+      "key": "t8ia-question",
+      "imageSha256": "4deaedbec3a10ee18f698330e52b1ef5e5438e0731f8f4469a8f58556c9becac",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ib-question",
+      "imageSha256": "9ec17857224624a6afbc6874e6a1ca8062195e4537998c0059d4b5b20b920bd3",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ic-question",
+      "imageSha256": "81641d2ef7ad597110a281cb7fdd50c7da0c27bf1d6098c1bd2c8f36051cc185",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8id-question",
+      "imageSha256": "680ab18336c8d1c09e91851d7afcd0720a00b01fe808385526d2de416439e71e",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iia-question",
+      "imageSha256": "689a5780755be3351f31dc3e058cc235d2ebcbf8d4321d1c398bec446e53948f",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iib-question",
+      "imageSha256": "de4d0ac733aed90387ea8f437581009ff14b482e19a34461b869abf30aab9b17",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iic-question",
+      "imageSha256": "e2632868f8bd600195267b39451e3f7af9c61c1500bec2d711f98a7118ca2653",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iid-question",
+      "imageSha256": "9b82eb5cd29d9ecf59f052e5472d1e24513b7fc4ec222c543d51b21e61a88d57",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiia-question",
+      "imageSha256": "908635808fa114bd58ce9a265f56fc288cd6659209a414eb1a807ea3b72478d6",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiib-question",
+      "imageSha256": "5c33e741ec3620af37e0f8d1b8d0d56295ed595f5028d5945de204de929c9d14",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiic-question",
+      "imageSha256": "1a773ace3f44b94cd145c13a93b5d498231544ab75ebe41e6c79db830a24f8d3",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiid-question",
+      "imageSha256": "99e3f3559d4a6592f99e6bbff51d1877e3b6c572970323910e399c0dc6977b2f",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iva-question",
+      "imageSha256": "8c6739aa4f848d51c04fcc3ac9410a3784d2b1c01edce1c7698293f2cb7acf6e",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivb-question",
+      "imageSha256": "38522f608adef90421102846944654dff4c0bd4ee6022bb75e534019c4e58fdc",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivc-question",
+      "imageSha256": "1d12c06091454fca96275f3ae61ee37ee0e2dbf30bb916e4dc5a20fa13246f96",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivd-question",
+      "imageSha256": "c1c76d2218106347c1c526cdd88a11fa93605c7f871cdf3f20a46b2a7b850d34",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ive-question",
+      "imageSha256": "1a69036246257c5b04eb6e375a436e17576b008fe447f94136d334837a89efb1",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "theatre-stem",
+      "imageSha256": "5d1e5511c532d8fa2d71fd07d5e69458fc1aabb6ffa8f8848a16959277d67e32",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "stele-stem",
+      "imageSha256": "6de2a955075bd18b596b76b6a9d77a26bbc964147581d018946862fe272206e0",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ia-scheme",
+      "imageSha256": "18be5a7b3879ecc223cabae69aeb2f25febc164da501778371a0cf995ff7db53",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ib-scheme",
+      "imageSha256": "ff7596b18b6d4e97f1776feab314e3bc8aa9e1c74748ceb32173d029d4e5a465",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ic-scheme",
+      "imageSha256": "ddfbf892e3a0efa8c7d63b9110688d25fa96b4dc7442c5956788a8f59da67dbc",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8id-scheme",
+      "imageSha256": "7ca9b4938a0e4ae4e51e92ad5038c90ee2afb2f87b0db15ddf16bef8f716d752",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iia-scheme",
+      "imageSha256": "32e1628588d52c1fffc44eae253d85803a2fdf6f32a919b75e6407a9ad05a9ef",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iib-scheme",
+      "imageSha256": "c7ba03624e901b13c03f0d9168e7afc3e8a3cd5acbd891d1524b0119f2b610f7",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iic-scheme",
+      "imageSha256": "b9edaab462605cb7ffd2a92833feffb17fe284e646feb33e2eeee7b360a44a50",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iid-scheme",
+      "imageSha256": "3d323556b15d69a16a8f7c036f66f8423de3d3e8543cedf5c2f24641df7ddfdd",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiia-scheme",
+      "imageSha256": "cc9162a156894ae80ebff1c479dd26d2637f7ca3da1259ac2bb43e9072099b47",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiib-scheme",
+      "imageSha256": "7e08813eb81478929f079452299e42671bad33aff76b5b7e8c1c1936b8d4f851",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiic-scheme",
+      "imageSha256": "4745a8727b392c1795818c045811100ca938734eff91b61466f19a4e9a7f4bf1",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iiid-scheme",
+      "imageSha256": "d5b443f47cb6f4daa38e7ea3e07959e21ef5dd955f8c0ff9b7a36fa8ed41a7ea",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8iva-scheme",
+      "imageSha256": "d54e354b54063c9b7c6942666a415d151d0912ee44ae85193a2640ec93d7d547",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivb-scheme",
+      "imageSha256": "2c27504a7069cdf9f5782434e820ffa52b2d4295f5af8189ef0082696b272eaf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivc-scheme",
+      "imageSha256": "6049e7ea89023b85e17d0a882a721e39fe1a3966bc91fd9b6aa3a7db1cda7d23",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ivd-scheme",
+      "imageSha256": "fbe297f62c5a524767d11fac30c8a0dfc684add75c347ca49972d080a67f25d6",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ive-1-scheme",
+      "imageSha256": "3f04ce4eee775203464cc68f41f094bc4e086247e80f4ea1c98ef24fd872075a",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "t8ive-2-scheme",
+      "imageSha256": "77d3ebc38d838e84f2de4d398bcc6e24dc9f83b9acb83a6c4cb97285ccf6c555",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "photograph-A",
+      "imageSha256": "a74e148362f7632ea3a5d31cf8958c37bd009dad06837013dd1ef4f69f93c388",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "photograph-B",
+      "imageSha256": "0d1aa0addbe839e96bee1f5921e901327853f2ff08360099b7694fcde9e89aa2",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "photograph-C",
+      "imageSha256": "1817f113f1092fde1de365054a8d8d94ce9f7392bb546c7193936cf5d97b0a6f",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    },
+    {
+      "key": "photograph-D",
+      "imageSha256": "0886917b6636bca3c7e1e332f2c57399662d69a1dccc487b281f759089721eca",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "normalizedTextExact": true,
+      "freshOriginalPixelsExact": true
+    }
+  ],
+  "actualNativeSheets": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/questions-01.png",
+      "sha256": "40a30de3cac5449c57caf180034a2aadccbe889381312725e90e6d29c568c964",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "t8ia-question",
+          "x": 0,
+          "y": 30,
+          "width": 1155,
+          "height": 38
+        },
+        {
+          "key": "t8ib-question",
+          "x": 0,
+          "y": 98,
+          "width": 1098,
+          "height": 38
+        },
+        {
+          "key": "t8ic-question",
+          "x": 0,
+          "y": 166,
+          "width": 1098,
+          "height": 39
+        },
+        {
+          "key": "t8id-question",
+          "x": 0,
+          "y": 235,
+          "width": 1098,
+          "height": 38
+        },
+        {
+          "key": "t8iia-question",
+          "x": 0,
+          "y": 303,
+          "width": 1098,
+          "height": 38
+        },
+        {
+          "key": "t8iib-question",
+          "x": 0,
+          "y": 371,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "t8iic-question",
+          "x": 0,
+          "y": 441,
+          "width": 1098,
+          "height": 41
+        },
+        {
+          "key": "t8iid-question",
+          "x": 0,
+          "y": 512,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "t8iiia-question",
+          "x": 0,
+          "y": 582,
+          "width": 1098,
+          "height": 41
+        },
+        {
+          "key": "t8iiib-question",
+          "x": 0,
+          "y": 653,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "t8iiic-question",
+          "x": 0,
+          "y": 723,
+          "width": 1098,
+          "height": 41
+        },
+        {
+          "key": "t8iiid-question",
+          "x": 0,
+          "y": 794,
+          "width": 1098,
+          "height": 38
+        },
+        {
+          "key": "t8iva-question",
+          "x": 0,
+          "y": 862,
+          "width": 1155,
+          "height": 41
+        },
+        {
+          "key": "t8ivb-question",
+          "x": 0,
+          "y": 933,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "t8ivc-question",
+          "x": 0,
+          "y": 1003,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "t8ivd-question",
+          "x": 0,
+          "y": 1073,
+          "width": 1098,
+          "height": 41
+        },
+        {
+          "key": "t8ive-question",
+          "x": 0,
+          "y": 1144,
+          "width": 1098,
+          "height": 40
+        },
+        {
+          "key": "theatre-stem",
+          "x": 0,
+          "y": 1214,
+          "width": 1155,
+          "height": 41
+        },
+        {
+          "key": "stele-stem",
+          "x": 0,
+          "y": 1285,
+          "width": 1155,
+          "height": 39
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/guidance-01.png",
+      "sha256": "be4dfcd4c694751accf50465a1b04d17e2e52ee98fa1ba061e27b4fdcf86d8c5",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "general-valid-points",
+          "x": 0,
+          "y": 30,
+          "width": 907,
+          "height": 82
+        },
+        {
+          "key": "t8ia-scheme",
+          "x": 0,
+          "y": 142,
+          "width": 907,
+          "height": 43
+        },
+        {
+          "key": "t8ib-scheme",
+          "x": 0,
+          "y": 215,
+          "width": 907,
+          "height": 43
+        },
+        {
+          "key": "t8ic-scheme",
+          "x": 0,
+          "y": 288,
+          "width": 907,
+          "height": 212
+        },
+        {
+          "key": "t8id-scheme",
+          "x": 0,
+          "y": 530,
+          "width": 907,
+          "height": 157
+        },
+        {
+          "key": "t8iia-scheme",
+          "x": 0,
+          "y": 717,
+          "width": 907,
+          "height": 42
+        },
+        {
+          "key": "t8iib-scheme",
+          "x": 0,
+          "y": 789,
+          "width": 907,
+          "height": 43
+        },
+        {
+          "key": "t8iic-scheme",
+          "x": 0,
+          "y": 862,
+          "width": 907,
+          "height": 157
+        },
+        {
+          "key": "t8iid-scheme",
+          "x": 0,
+          "y": 1049,
+          "width": 907,
+          "height": 271
+        },
+        {
+          "key": "t8iiia-scheme",
+          "x": 0,
+          "y": 1350,
+          "width": 907,
+          "height": 43
+        },
+        {
+          "key": "t8iiib-scheme",
+          "x": 0,
+          "y": 1423,
+          "width": 907,
+          "height": 212
+        },
+        {
+          "key": "t8iiic-scheme",
+          "x": 0,
+          "y": 1665,
+          "width": 907,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/guidance-02.png",
+      "sha256": "100cf864d2d4983c697b390c389c7471a0e3a414b0cdd5606880c06729519d32",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "t8iiid-scheme",
+          "x": 0,
+          "y": 30,
+          "width": 907,
+          "height": 271
+        },
+        {
+          "key": "t8iva-scheme",
+          "x": 0,
+          "y": 331,
+          "width": 907,
+          "height": 45
+        },
+        {
+          "key": "t8ivb-scheme",
+          "x": 0,
+          "y": 406,
+          "width": 907,
+          "height": 72
+        },
+        {
+          "key": "t8ivc-scheme",
+          "x": 0,
+          "y": 508,
+          "width": 907,
+          "height": 71
+        },
+        {
+          "key": "t8ivd-scheme",
+          "x": 0,
+          "y": 609,
+          "width": 907,
+          "height": 157
+        },
+        {
+          "key": "t8ive-1-scheme",
+          "x": 0,
+          "y": 796,
+          "width": 907,
+          "height": 186
+        },
+        {
+          "key": "t8ive-2-scheme",
+          "x": 0,
+          "y": 1012,
+          "width": 907,
+          "height": 100
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-01.png",
+      "sha256": "a8c958847ba678a50ebb71a95132e3c13080d3da979130986eafe9efe003e3ac",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photograph-A",
+          "x": 0,
+          "y": 30,
+          "width": 900,
+          "height": 962
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-02.png",
+      "sha256": "323868b760e459529edebbf8d98c93aa70d8606c4f65737e5c69ea90961733a0",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photograph-B",
+          "x": 0,
+          "y": 30,
+          "width": 1127,
+          "height": 628
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-03.png",
+      "sha256": "27e0945ac20925553262d2c25276e5a42260d7f85852df33dbf2e96e80253dfc",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photograph-C",
+          "x": 0,
+          "y": 30,
+          "width": 414,
+          "height": 1460
+        }
+      ]
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-04.png",
+      "sha256": "1ee167f2cc2aa3bd3d066222e51aa347f763954288d570cf51837309efa84ec0",
+      "actuallyViewedByPeer": true,
+      "allOriginalCropPixelsPresentUnscaled": true,
+      "placements": [
+        {
+          "key": "photograph-D",
+          "x": 0,
+          "y": 30,
+          "width": 595,
+          "height": 1086
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t8ia",
+      "marks": 10,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ia-question",
+        "photograph-A",
+        "t8ia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "fixedParts",
+      "sourceValues": [
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ib-question",
+        "photograph-A",
+        "t8ib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ic-question",
+        "photograph-A",
+        "t8ic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8id-question",
+        "t8id-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iia-question",
+        "photograph-B",
+        "t8iia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iib-question",
+        "photograph-B",
+        "t8iib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        3,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iic-question",
+        "photograph-B",
+        "t8iic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "fixedParts",
+      "sourceValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "theatre-stem",
+        "t8iid-question",
+        "photograph-B",
+        "t8iid-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiia-question",
+        "photograph-C",
+        "t8iiia-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": [
+        "classical-studies-higher-funerary-practices"
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "marks": 25,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiib-question",
+        "photograph-C",
+        "t8iiib-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        9,
+        8,
+        8
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiic-question",
+        "photograph-C",
+        "t8iiic-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        2,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "stele-stem",
+        "t8iiid-question",
+        "photograph-C",
+        "t8iiid-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8iva-question",
+        "photograph-D",
+        "t8iva-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTierReconciliationRequired",
+      "sourceValues": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivb-question",
+        "photograph-D",
+        "t8ivb-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "binaryCriterion",
+      "sourceValues": [],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "marks": 5,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivc-question",
+        "photograph-D",
+        "t8ivc-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "printedTier",
+      "sourceValues": [
+        0,
+        2,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "marks": 20,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ivd-question",
+        "photograph-D",
+        "t8ivd-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        7,
+        7,
+        6
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "marks": 15,
+      "exactQuestionText": true,
+      "originalRegionReferences": [
+        "t8ive-question",
+        "t8ive-1-scheme",
+        "t8ive-2-scheme",
+        "general-valid-points"
+      ],
+      "sourceScoringKind": "flexibleAllocation",
+      "sourceValues": [
+        5,
+        5,
+        5
+      ],
+      "canonicalTopic": "classical-studies-legacy-8",
+      "discoveryHeadings": []
+    }
+  ],
+  "schemeTextMismatches": [],
+  "practiceMarks": 200,
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "liveAccepted": false
+}

@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-03T19:16:22.380142+00:00",
+  "status": "AUTHOR_TOPIC10_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "6bcf9de29267a5816bb623fe9aee2615b817f50304a0364f118c902b8ef0e569",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "filings": [
+    {
+      "id": "clas-2011-hl-t10ia",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ic",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Roman entertainment/leisure or Roman theatre architecture and its audience facilities are directly assessed."
+    },
+    {
+      "id": "clas-2011-hl-t10iia",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Roman entertainment/leisure or Roman theatre architecture and its audience facilities are directly assessed."
+    },
+    {
+      "id": "clas-2011-hl-t10iib",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Roman entertainment/leisure or Roman theatre architecture and its audience facilities are directly assessed."
+    },
+    {
+      "id": "clas-2011-hl-t10iic",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle",
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Explicit comparison of Greek and Roman theatre architecture, both directly assessed; propose both relevant discovery headings."
+    },
+    {
+      "id": "clas-2011-hl-t10iid",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Roman entertainment/leisure or Roman theatre architecture and its audience facilities are directly assessed."
+    },
+    {
+      "id": "clas-2011-hl-t10iiia",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Identification or interpretation of imperial portrait identity, character and self-presentation, including explicit comparison of Commodus with Augustus."
+    },
+    {
+      "id": "clas-2011-hl-t10iiib",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Identification or interpretation of imperial portrait identity, character and self-presentation, including explicit comparison of Commodus with Augustus."
+    },
+    {
+      "id": "clas-2011-hl-t10iiic",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Identification or interpretation of imperial portrait identity, character and self-presentation, including explicit comparison of Commodus with Augustus."
+    },
+    {
+      "id": "clas-2011-hl-t10iiid",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Identification or interpretation of imperial portrait identity, character and self-presentation, including explicit comparison of Commodus with Augustus."
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "topicId": "classical-studies-legacy-10",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology."
+    }
+  ]
+}

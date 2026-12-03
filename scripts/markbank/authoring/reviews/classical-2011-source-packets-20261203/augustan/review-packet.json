@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T18:10:44.071753+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 7,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "257c38550af9dc02897215e1a65f2046818e88ee441d93221906f2adb295c29d",
+  "sourceRegionsSha256": "6d5eb3e4a18b77dc008d8287070fc1de8c0974e5ac0a702aee1206224ece0fee",
+  "authorBoundaryFreezeSha256": "45b36a1c2196f8307ffd5431e7d51630967e25b398c99d40c7c0225d3bc60c8a",
+  "authorFilingFreezeSha256": "d1a9261f0325b22750f31381256f3700efb852d669d788e10775f2d88a2fe735",
+  "allocationContractsSha256": "45a3dc734a337e062992337cbaad267ecbf73e905961dfc4f9eb0b1877053273",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Literal Three poems/Four points/Four developed points and minimum text-count contracts require independent source and shared-owner acceptance. Six poetry discovery filings unresolved. No runtime import."
+}

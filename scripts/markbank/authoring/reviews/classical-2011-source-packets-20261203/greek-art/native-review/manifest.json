@@ -1,0 +1,114 @@
+[
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/questions-01.png",
+    "sha256": "40a30de3cac5449c57caf180034a2aadccbe889381312725e90e6d29c568c964",
+    "regions": [
+      "t8ia-question",
+      "t8ib-question",
+      "t8ic-question",
+      "t8id-question",
+      "t8iia-question",
+      "t8iib-question",
+      "t8iic-question",
+      "t8iid-question",
+      "t8iiia-question",
+      "t8iiib-question",
+      "t8iiic-question",
+      "t8iiid-question",
+      "t8iva-question",
+      "t8ivb-question",
+      "t8ivc-question",
+      "t8ivd-question",
+      "t8ive-question",
+      "theatre-stem",
+      "stele-stem"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.287869+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/guidance-01.png",
+    "sha256": "be4dfcd4c694751accf50465a1b04d17e2e52ee98fa1ba061e27b4fdcf86d8c5",
+    "regions": [
+      "general-valid-points",
+      "t8ia-scheme",
+      "t8ib-scheme",
+      "t8ic-scheme",
+      "t8id-scheme",
+      "t8iia-scheme",
+      "t8iib-scheme",
+      "t8iic-scheme",
+      "t8iid-scheme",
+      "t8iiia-scheme",
+      "t8iiib-scheme",
+      "t8iiic-scheme"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.288117+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/guidance-02.png",
+    "sha256": "100cf864d2d4983c697b390c389c7471a0e3a414b0cdd5606880c06729519d32",
+    "regions": [
+      "t8iiid-scheme",
+      "t8iva-scheme",
+      "t8ivb-scheme",
+      "t8ivc-scheme",
+      "t8ivd-scheme",
+      "t8ive-1-scheme",
+      "t8ive-2-scheme"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.288228+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-01.png",
+    "sha256": "a8c958847ba678a50ebb71a95132e3c13080d3da979130986eafe9efe003e3ac",
+    "regions": [
+      "photograph-A"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.288611+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-02.png",
+    "sha256": "323868b760e459529edebbf8d98c93aa70d8606c4f65737e5c69ea90961733a0",
+    "regions": [
+      "photograph-B"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.289137+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-03.png",
+    "sha256": "27e0945ac20925553262d2c25276e5a42260d7f85852df33dbf2e96e80253dfc",
+    "regions": [
+      "photograph-C"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.289371+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  },
+  {
+    "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/native-review/figures-04.png",
+    "sha256": "1ee167f2cc2aa3bd3d066222e51aa347f763954288d570cf51837309efa84ec0",
+    "regions": [
+      "photograph-D"
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T18:21:51.289778+00:00",
+    "finding": "All native source pixels inspected without scaling. Full question text/own guidance/labelled photograph visible. Partial values and both hollow-casting continuation segments complete."
+  }
+]

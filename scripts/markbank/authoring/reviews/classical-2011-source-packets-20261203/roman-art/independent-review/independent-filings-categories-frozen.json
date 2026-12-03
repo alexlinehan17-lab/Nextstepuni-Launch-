@@ -1,0 +1,614 @@
+{
+  "at": "2026-12-03T20:01:25.782986+00:00",
+  "status": "INDEPENDENT_FILINGS_AND_25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "c499bda9971f2992e6dd42248c8ae24d01b451d71848c92cc857ac947467991f",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t10ia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Urbanplan/developmentorRomanpaintingcomposition/style/quality hasnoappropriatecurrentheading; incidentaltemplelabels orDionysosimage do not makewholearttaskTemples/Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Urbanplan/developmentorRomanpaintingcomposition/style/quality hasnoappropriatecurrentheading; incidentaltemplelabels orDionysosimage do not makewholearttaskTemples/Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanperformances/leisure/theatreownassessment; comparisonalsoexplicitGreektheatre."
+    },
+    {
+      "id": "clas-2011-hl-t10iia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanperformances/leisure/theatreownassessment; comparisonalsoexplicitGreektheatre."
+    },
+    {
+      "id": "clas-2011-hl-t10iib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanperformances/leisure/theatreownassessment; comparisonalsoexplicitGreektheatre."
+    },
+    {
+      "id": "clas-2011-hl-t10iic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle",
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanperformances/leisure/theatreownassessment; comparisonalsoexplicitGreektheatre."
+    },
+    {
+      "id": "clas-2011-hl-t10iid",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanperformances/leisure/theatreownassessment; comparisonalsoexplicitGreektheatre."
+    },
+    {
+      "id": "clas-2011-hl-t10iiia",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanimperialportraitidentification/selfpresentation/character/contrast; mythologicalattributes serveimperialidentity."
+    },
+    {
+      "id": "clas-2011-hl-t10iiib",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanimperialportraitidentification/selfpresentation/character/contrast; mythologicalattributes serveimperialidentity."
+    },
+    {
+      "id": "clas-2011-hl-t10iiic",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanimperialportraitidentification/selfpresentation/character/contrast; mythologicalattributes serveimperialidentity."
+    },
+    {
+      "id": "clas-2011-hl-t10iiid",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Romanimperialportraitidentification/selfpresentation/character/contrast; mythologicalattributes serveimperialidentity."
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Urbanplan/developmentorRomanpaintingcomposition/style/quality hasnoappropriatecurrentheading; incidentaltemplelabels orDionysosimage do not makewholearttaskTemples/Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Urbanplan/developmentorRomanpaintingcomposition/style/quality hasnoappropriatecurrentheading; incidentaltemplelabels orDionysosimage do not makewholearttaskTemples/Mythology."
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "discoveryHeadings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Urbanplan/developmentorRomanpaintingcomposition/style/quality hasnoappropriatecurrentheading; incidentaltemplelabels orDionysosimage do not makewholearttaskTemples/Mythology."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Three exact2011HL originals:main000,scheme000,PaperX004; no recording."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own question6/scheme17\u201319/general3/PaperX4\u20135; correct positiveXYXY and complete original imagebounds."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own14questions/fullstems readable; tightlyspacedparts requireactualfinalcrops."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Shared EplanPompeii,FOrange,GunnamedRomanEmperor,HHerculaneum statements. PreserveWheeler/Woodfordquotes; noansweridentity leaked."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Fourteen independentlypricedparts,4optional50questions;5maplabelsrequiredone15card."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Fivelettera\u2013emappings each3,fullplan/scale/north/shading. Publishedvectors stayfulloriginalorder."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Agree/disagree/combination allowed inivc; atleastthreepaintings,Hoptional,allfor/againstguidance retained."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Namedmapitems fixed3each; flexiblearchitecture/portrait/artarguments notfixedkeywordcheckboxes."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Exactminimumthreepaintings,One/Three developedpoints andsourcequalifications. Noauthornotesstudentflow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Totals15/15/20/5/20/15/10/5/10/20/15/15/15/20 total200practice not300paper."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "Original E/F/G/H questionfigures beforeattempt; no solutiondiagram invented."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Everytask haspublishedmarks/guidance. Whole10One developedpoint no inventedchildprices orfalseunscoredlabel."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Fullcapitaldetails/comparebothGreekRoman/CommodusAugustus/paintingstyle andall8argumentexamples."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "FullWheelerandWoodfordquotes,iiicallocationheader separatefromparagraph,icgladiatorending retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Completeplanlabels/fullportrait/painting andlongivc guidance readableviaapprovedzoom/layout. Allcontrols reachable."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "OriginalGreekterms/scaenae frons,quotes,sourcehistoricalwording,bulletlists and19thsuperscript retained."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccountingcontent."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Ownsource38cropsactuallyviewed; apprevealedviews remainrequired."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No decorativeunderlines orsourceemphasisremoval."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own taskmaxima only; 5mapitems3eachsum15. No parent50 substitutions."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No separatelypricedopinion,stance ornamedtraits inferred. 7/3awningallocationliteral,whole10Herculesclaimnotbinaryonefact."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Tenliteral flexiblevectors plusfixed5x3,whole10,Commodus0/5 andScaenae0/2/5; no inventedpartials."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Exact sourceScaenae0/2/5 versusCommodus0/5 controls; zero/partial/full,pending,normal/Study approvedfourmode testsstillneeded."
+    }
+  ],
+  "actualOwnCrops": 38,
+  "actualOwnNativeSheets": [
+    {
+      "image": "own-native-questions.png",
+      "sha256": "fbbfe84b8dac948d59926ebbfed9981173a76d0c507a51276ab023a2009522b8",
+      "placements": [
+        {
+          "key": "t10ia-question",
+          "x": 8,
+          "y": 26,
+          "width": 1127,
+          "height": 28
+        },
+        {
+          "key": "t10ib-question",
+          "x": 8,
+          "y": 80,
+          "width": 1127,
+          "height": 52
+        },
+        {
+          "key": "t10ic-question",
+          "x": 8,
+          "y": 158,
+          "width": 1127,
+          "height": 28
+        },
+        {
+          "key": "t10iia-question",
+          "x": 8,
+          "y": 212,
+          "width": 1127,
+          "height": 26
+        },
+        {
+          "key": "t10iib-question",
+          "x": 8,
+          "y": 264,
+          "width": 1127,
+          "height": 27
+        },
+        {
+          "key": "t10iic-question",
+          "x": 8,
+          "y": 317,
+          "width": 1127,
+          "height": 26
+        },
+        {
+          "key": "t10iid-question",
+          "x": 8,
+          "y": 369,
+          "width": 1127,
+          "height": 53
+        },
+        {
+          "key": "t10iiia-question",
+          "x": 8,
+          "y": 448,
+          "width": 1127,
+          "height": 29
+        },
+        {
+          "key": "t10iiib-question",
+          "x": 8,
+          "y": 503,
+          "width": 1127,
+          "height": 26
+        },
+        {
+          "key": "t10iiic-question",
+          "x": 8,
+          "y": 555,
+          "width": 1127,
+          "height": 27
+        },
+        {
+          "key": "t10iiid-question",
+          "x": 8,
+          "y": 608,
+          "width": 1127,
+          "height": 29
+        },
+        {
+          "key": "t10iva-question",
+          "x": 8,
+          "y": 663,
+          "width": 1127,
+          "height": 29
+        },
+        {
+          "key": "t10ivb-question",
+          "x": 8,
+          "y": 718,
+          "width": 1127,
+          "height": 51
+        },
+        {
+          "key": "t10ivc-question",
+          "x": 8,
+          "y": 795,
+          "width": 1127,
+          "height": 55
+        },
+        {
+          "key": "shared-E-stem",
+          "x": 8,
+          "y": 876,
+          "width": 1127,
+          "height": 34
+        },
+        {
+          "key": "shared-F-stem",
+          "x": 8,
+          "y": 936,
+          "width": 1127,
+          "height": 30
+        },
+        {
+          "key": "shared-G-stem",
+          "x": 8,
+          "y": 992,
+          "width": 1127,
+          "height": 32
+        },
+        {
+          "key": "shared-H-stem",
+          "x": 8,
+          "y": 1050,
+          "width": 1127,
+          "height": 32
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-scheme1.png",
+      "sha256": "694bb8ad07c961ef597cb054acab19edfc2e7e0ccadea433e314a5755256ad8d",
+      "placements": [
+        {
+          "key": "t10ia-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 956,
+          "height": 162
+        },
+        {
+          "key": "t10ib-scheme",
+          "x": 8,
+          "y": 214,
+          "width": 956,
+          "height": 214
+        },
+        {
+          "key": "t10ic-scheme",
+          "x": 8,
+          "y": 454,
+          "width": 956,
+          "height": 164
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-scheme2.png",
+      "sha256": "3893d72c3f827a7e1450897293bae4384174e11fbbef5c142fdd7cf4edc786a6",
+      "placements": [
+        {
+          "key": "t10iia-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 956,
+          "height": 34
+        },
+        {
+          "key": "t10iib-scheme",
+          "x": 8,
+          "y": 86,
+          "width": 956,
+          "height": 162
+        },
+        {
+          "key": "t10iic-scheme",
+          "x": 8,
+          "y": 274,
+          "width": 956,
+          "height": 188
+        },
+        {
+          "key": "t10iid-scheme",
+          "x": 8,
+          "y": 488,
+          "width": 956,
+          "height": 136
+        },
+        {
+          "key": "t10iiia-scheme",
+          "x": 8,
+          "y": 650,
+          "width": 956,
+          "height": 34
+        },
+        {
+          "key": "t10iiib-scheme",
+          "x": 8,
+          "y": 710,
+          "width": 956,
+          "height": 136
+        },
+        {
+          "key": "t10iiic-scheme",
+          "x": 8,
+          "y": 872,
+          "width": 956,
+          "height": 188
+        },
+        {
+          "key": "t10iiid-scheme",
+          "x": 8,
+          "y": 1086,
+          "width": 956,
+          "height": 214
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-scheme3.png",
+      "sha256": "0cc9a905bb15a16cd23586dc87eddbb1526fffc6f34e8810608df7d3ad83ab14",
+      "placements": [
+        {
+          "key": "t10iva-scheme",
+          "x": 8,
+          "y": 26,
+          "width": 956,
+          "height": 138
+        },
+        {
+          "key": "t10ivb-scheme",
+          "x": 8,
+          "y": 190,
+          "width": 956,
+          "height": 240
+        },
+        {
+          "key": "t10ivc-scheme",
+          "x": 8,
+          "y": 456,
+          "width": 956,
+          "height": 692
+        },
+        {
+          "key": "general-other-valid-points",
+          "x": 8,
+          "y": 1174,
+          "width": 956,
+          "height": 68
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-paperx-E.png",
+      "sha256": "015bb3fa139b0d2dd8fc631cc88c4d5d64d58b0ba859b4320c6c5004f322c4e6",
+      "placements": [
+        {
+          "key": "paperx-E",
+          "x": 8,
+          "y": 26,
+          "width": 1080,
+          "height": 688
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-paperx-F.png",
+      "sha256": "6ce09408412c733348a98623632bc2878eab27cf031bce6b0059a0b278b3937b",
+      "placements": [
+        {
+          "key": "paperx-F",
+          "x": 8,
+          "y": 26,
+          "width": 1040,
+          "height": 608
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-paperx-G.png",
+      "sha256": "09b065d8072b8d797be7ded3c95dbac0ca95a62fd33032752cde7b1bc2561091",
+      "placements": [
+        {
+          "key": "paperx-G",
+          "x": 8,
+          "y": 26,
+          "width": 458,
+          "height": 548
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-paperx-H.png",
+      "sha256": "b7372663edfdde9f7585b9ce955d8e4bbc3d9fb593abf734a83dbff8ad227809",
+      "placements": [
+        {
+          "key": "paperx-H",
+          "x": 8,
+          "y": 26,
+          "width": 906,
+          "height": 620
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    },
+    {
+      "image": "own-native-paperx-attribution.png",
+      "sha256": "6c7c8d79270e1d3751f06e52a5966e2b318f00e50389d55b0576980724e3fe9d",
+      "placements": [
+        {
+          "key": "paperx-attribution",
+          "x": 8,
+          "y": 26,
+          "width": 1100,
+          "height": 64
+        }
+      ],
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+      "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+    }
+  ],
+  "limits": "Independent source-only. No currentper-questionmap consulted. No author/runtime/UI/live accepted yet."
+}

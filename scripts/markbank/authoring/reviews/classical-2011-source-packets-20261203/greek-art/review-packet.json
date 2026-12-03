@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T18:21:51.339636+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 17,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
+  "sourceRegionsSha256": "6aba09bd425c3b31032db87de2fff596b77f8ee03de81b87c9a7fc6cf04c952e",
+  "authorBoundaryFreezeSha256": "b3fd6279e50720c043e967d78e5cf9e37cb07a23528f5947586fe911d27eaa49",
+  "authorFilingFreezeSha256": "f44c8a39bc3cc7e1fb066bc6d9cf27b5d311b05e1e6f88bc2a4aff35504045f1",
+  "allocationContractsSha256": "ee72f6b84fcf4fd66cfa62e307748c5227f2d5feb0a6d6c8f7c4a5c6bd250a3f",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Discrete source partials including charioteer semantics, seven flexible allocations/descriptor, four fixed nameddefinitions and separatePaperX inline rendering need independent source/sharedcontrol/ownQA acceptance. Twelve discoveryfilings unresolved."
+}

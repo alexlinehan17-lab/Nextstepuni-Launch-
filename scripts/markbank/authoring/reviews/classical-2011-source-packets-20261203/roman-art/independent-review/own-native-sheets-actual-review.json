@@ -1,0 +1,358 @@
+[
+  {
+    "image": "own-native-questions.png",
+    "sha256": "fbbfe84b8dac948d59926ebbfed9981173a76d0c507a51276ab023a2009522b8",
+    "placements": [
+      {
+        "key": "t10ia-question",
+        "x": 8,
+        "y": 26,
+        "width": 1127,
+        "height": 28
+      },
+      {
+        "key": "t10ib-question",
+        "x": 8,
+        "y": 80,
+        "width": 1127,
+        "height": 52
+      },
+      {
+        "key": "t10ic-question",
+        "x": 8,
+        "y": 158,
+        "width": 1127,
+        "height": 28
+      },
+      {
+        "key": "t10iia-question",
+        "x": 8,
+        "y": 212,
+        "width": 1127,
+        "height": 26
+      },
+      {
+        "key": "t10iib-question",
+        "x": 8,
+        "y": 264,
+        "width": 1127,
+        "height": 27
+      },
+      {
+        "key": "t10iic-question",
+        "x": 8,
+        "y": 317,
+        "width": 1127,
+        "height": 26
+      },
+      {
+        "key": "t10iid-question",
+        "x": 8,
+        "y": 369,
+        "width": 1127,
+        "height": 53
+      },
+      {
+        "key": "t10iiia-question",
+        "x": 8,
+        "y": 448,
+        "width": 1127,
+        "height": 29
+      },
+      {
+        "key": "t10iiib-question",
+        "x": 8,
+        "y": 503,
+        "width": 1127,
+        "height": 26
+      },
+      {
+        "key": "t10iiic-question",
+        "x": 8,
+        "y": 555,
+        "width": 1127,
+        "height": 27
+      },
+      {
+        "key": "t10iiid-question",
+        "x": 8,
+        "y": 608,
+        "width": 1127,
+        "height": 29
+      },
+      {
+        "key": "t10iva-question",
+        "x": 8,
+        "y": 663,
+        "width": 1127,
+        "height": 29
+      },
+      {
+        "key": "t10ivb-question",
+        "x": 8,
+        "y": 718,
+        "width": 1127,
+        "height": 51
+      },
+      {
+        "key": "t10ivc-question",
+        "x": 8,
+        "y": 795,
+        "width": 1127,
+        "height": 55
+      },
+      {
+        "key": "shared-E-stem",
+        "x": 8,
+        "y": 876,
+        "width": 1127,
+        "height": 34
+      },
+      {
+        "key": "shared-F-stem",
+        "x": 8,
+        "y": 936,
+        "width": 1127,
+        "height": 30
+      },
+      {
+        "key": "shared-G-stem",
+        "x": 8,
+        "y": 992,
+        "width": 1127,
+        "height": 32
+      },
+      {
+        "key": "shared-H-stem",
+        "x": 8,
+        "y": 1050,
+        "width": 1127,
+        "height": 32
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-scheme1.png",
+    "sha256": "694bb8ad07c961ef597cb054acab19edfc2e7e0ccadea433e314a5755256ad8d",
+    "placements": [
+      {
+        "key": "t10ia-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 956,
+        "height": 162
+      },
+      {
+        "key": "t10ib-scheme",
+        "x": 8,
+        "y": 214,
+        "width": 956,
+        "height": 214
+      },
+      {
+        "key": "t10ic-scheme",
+        "x": 8,
+        "y": 454,
+        "width": 956,
+        "height": 164
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-scheme2.png",
+    "sha256": "3893d72c3f827a7e1450897293bae4384174e11fbbef5c142fdd7cf4edc786a6",
+    "placements": [
+      {
+        "key": "t10iia-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 956,
+        "height": 34
+      },
+      {
+        "key": "t10iib-scheme",
+        "x": 8,
+        "y": 86,
+        "width": 956,
+        "height": 162
+      },
+      {
+        "key": "t10iic-scheme",
+        "x": 8,
+        "y": 274,
+        "width": 956,
+        "height": 188
+      },
+      {
+        "key": "t10iid-scheme",
+        "x": 8,
+        "y": 488,
+        "width": 956,
+        "height": 136
+      },
+      {
+        "key": "t10iiia-scheme",
+        "x": 8,
+        "y": 650,
+        "width": 956,
+        "height": 34
+      },
+      {
+        "key": "t10iiib-scheme",
+        "x": 8,
+        "y": 710,
+        "width": 956,
+        "height": 136
+      },
+      {
+        "key": "t10iiic-scheme",
+        "x": 8,
+        "y": 872,
+        "width": 956,
+        "height": 188
+      },
+      {
+        "key": "t10iiid-scheme",
+        "x": 8,
+        "y": 1086,
+        "width": 956,
+        "height": 214
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-scheme3.png",
+    "sha256": "0cc9a905bb15a16cd23586dc87eddbb1526fffc6f34e8810608df7d3ad83ab14",
+    "placements": [
+      {
+        "key": "t10iva-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 956,
+        "height": 138
+      },
+      {
+        "key": "t10ivb-scheme",
+        "x": 8,
+        "y": 190,
+        "width": 956,
+        "height": 240
+      },
+      {
+        "key": "t10ivc-scheme",
+        "x": 8,
+        "y": 456,
+        "width": 956,
+        "height": 692
+      },
+      {
+        "key": "general-other-valid-points",
+        "x": 8,
+        "y": 1174,
+        "width": 956,
+        "height": 68
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-paperx-E.png",
+    "sha256": "015bb3fa139b0d2dd8fc631cc88c4d5d64d58b0ba859b4320c6c5004f322c4e6",
+    "placements": [
+      {
+        "key": "paperx-E",
+        "x": 8,
+        "y": 26,
+        "width": 1080,
+        "height": 688
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-paperx-F.png",
+    "sha256": "6ce09408412c733348a98623632bc2878eab27cf031bce6b0059a0b278b3937b",
+    "placements": [
+      {
+        "key": "paperx-F",
+        "x": 8,
+        "y": 26,
+        "width": 1040,
+        "height": 608
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-paperx-G.png",
+    "sha256": "09b065d8072b8d797be7ded3c95dbac0ca95a62fd33032752cde7b1bc2561091",
+    "placements": [
+      {
+        "key": "paperx-G",
+        "x": 8,
+        "y": 26,
+        "width": 458,
+        "height": 548
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-paperx-H.png",
+    "sha256": "b7372663edfdde9f7585b9ce955d8e4bbc3d9fb593abf734a83dbff8ad227809",
+    "placements": [
+      {
+        "key": "paperx-H",
+        "x": 8,
+        "y": 26,
+        "width": 906,
+        "height": 620
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  },
+  {
+    "image": "own-native-paperx-attribution.png",
+    "sha256": "6c7c8d79270e1d3751f06e52a5966e2b318f00e50389d55b0576980724e3fe9d",
+    "placements": [
+      {
+        "key": "paperx-attribution",
+        "x": 8,
+        "y": 26,
+        "width": 1100,
+        "height": 64
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-03T20:01:25.782986+00:00",
+    "finding": "All own text, marks, quoted commands, full guidance/alternatives and original labelled images visible. Tiny preceding-line ink on a few tightly spaced own question crops does not omit any own words; no author/product crop acceptance inferred."
+  }
+]

@@ -1,0 +1,539 @@
+{
+  "at": "2026-12-03T18:33:52.235921+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "570ab40f0188c33b564fbead52c99bedbae08db25d42887466148b740d785299",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t8ia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Greek theatrical performance space: own location/architect/parts/staging task. Greek Drama fits; this is not a temple."
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Greek theatrical performance space: own location/architect/parts/staging task. Greek Drama fits; this is not a temple."
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Greek theatrical performance space: own location/architect/parts/staging task. Greek Drama fits; this is not a temple."
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Greek theatrical performance space: own location/architect/parts/staging task. Greek Drama fits; this is not a temple."
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-funerary-practices"
+      ],
+      "discoveryStatus": "SOURCE_SUPPORTED",
+      "reason": "Own assessed function of stele as grave monument: Funerary Practices."
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "canonicalReason": "Printed2011 Topic8 Art and Architecture in Greek Society under ten-topic syllabus.",
+      "discoveryHeadings": [],
+      "discoveryStatus": "UNRESOLVED_TAXONOMY_GAP_DO_NOT_FORCE_OR_DROP",
+      "reason": "Own task assesses Greek visual art, artist, period, form, technique, sculpture or votive purpose. No suitable heading among eight. Incidental grave, myth, victory or offering does not justify a misleading funerary/mythology/power heading."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Question000 and PaperX004 are distinct original PDFs. PaperX hash8edf verified, not missing blank mainpaper appendix. Public routes later required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Nine full original pages and42 own crops viewed. Questions5; scheme14/15/16;general3; PaperX1/2/3/5. Correct A/B/C/D labels and attribution; D has two original image objects retained as wholephoto."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions legible. Approved phone/laptop inline photograph and text proof still required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Shared B Greek-theatre and C stele statements retained. A vase and D statue dependent parts need neutral labelled photograph identity without sibling commands or answer identities. General BlackFigure/hollowcasting questions self-contained."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Seventeen separately priced tasks; i(a) whole10 contains explicit two5 components and ii(c) whole20 contains four required5 definitions. No artificial choice combinations or sourceexample tasks."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid; original5+5,4x5,flexible allocations and partial-credit notation retained literally."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Scene AND artistic quality with at leastone qualitycomment. Stele THREE features from full pool. Full source alternatives and general valid-other-points; no forced allfeatures."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete whole guidance. Four named theatre definitions each5 are explicitly priced; flexible art descriptions are not named-feature checkbox prices."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep exact artistic/period/technique commands and original spelling Parados versus scheme parodos. No answer identity leaked through neutral source context."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Seventeen totals200practice across four optional50 questions, not wholepaper300. Explicit maxima/printedpartialtiers preserved, no invented intermediate values."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "Original photographs are necessary question stimuli before attempt, with provenance. Marking guidance follows attempt. No new student drawing task invented."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All tasks have published guidance. Charioteer literal2/3/5 must be reconciled as whole-response tiers, not additive generic2+bronze3 or unprinted standaloneDelphi2."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Full artistic-quality commentary, historical-period partialvalues, all sculpture details and hollowcasting process retained. No keyword automatic credit."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Hollowcasting15-to16 continuation ends with cooling/finishing. Ownphoto C completeSphinx/base and D completebody. Fullcopyright attribution retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Tall C and D and wide B must remain readable/zoomable in approved phone/laptop source handling. Full guidance and all scoring controls must be reachable."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no Maths-specific issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Exact original images, labels and wording; no cosmetic redraw or source correction."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All42 own source crops actually legible; app figure/answer/control proof remains required."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful emphasis omitted; original boldPhotograph labels retained, no decorativeunderline."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own card totals preserved, including5-mark partialcredit cases andwhole20 definitions; no parent50 substitution."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No unsupported fact decomposition. Vase type/function5each and fourdefinitions5each explicit; no inferredscene10/quality5 orDelphi2 split."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Four partialcredit cases: architect0/3/5, steleperiod0/2/5, statueidentity0/2/3/5 provisionalwholetiers, statueperiod0/2/5. Flexible publishedvectors remainmanualwhole-response allocations with fullguidance."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full and numeric choices need actual approved normal/Study phone/laptop light/dark checks; explicitprintedtiers must not degrade tobinaryorallowunpublishedscores."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t8ia-question-page5-own-original.png",
+      "sha256": "056b9f9e2fe066c904a7bb029d0a8b96a03084a54ffbb1dfb9c36c84757f573d",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ia-scheme-page14-own-original.png",
+      "sha256": "87f667b3655de44be693f0b070e214842f6e369a3f46767a7584921c84b445d7",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ib-question-page5-own-original.png",
+      "sha256": "16664c49cdd70def17e754d02f976157f38f8a064ff2238fe1481c54540fde22",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ib-scheme-page14-own-original.png",
+      "sha256": "98876d63c3c52c364f36a3df888b71d7bd8d1ddd0023d530352dcf943ed1b42b",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ic-question-page5-own-original.png",
+      "sha256": "f93366a96edfbc51457f7055e57f2d5a851db1f00f65ac059cbb3a040015e21f",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ic-scheme-page14-own-original.png",
+      "sha256": "ff2578bcbc4e5dc0e8006f52059c572ab491985ead4002066d0cc5422a2f671f",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8id-question-page5-own-original.png",
+      "sha256": "29e7db4faf90deca507e88804a7a983d4bba012751e446016e38f63d503eb3dd",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8id-scheme-page14-own-original.png",
+      "sha256": "47ec0e57d1663c5616f0152ad51ad4cc493f881ca849f430b2f4e71fe352c9c7",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iia-question-page5-own-original.png",
+      "sha256": "257058cb9e0c42ead1370624fdc565424558e6a29ccd07a8055d92d30ea31b3a",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iia-scheme-page14-own-original.png",
+      "sha256": "ab21005bd971fdb212ddca1aca863054a8d2ffceaa23ab61e258bf8507125b5e",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iib-question-page5-own-original.png",
+      "sha256": "5a73459709517702b825409d4aa54a5eb3817b23372de6d7336bf1a4ac1eb355",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iib-scheme-page14-own-original.png",
+      "sha256": "0997eab53b4987a4a4e50aebfaf202c983ea6f003012f370fd7c5c4bd98f5ead",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iic-question-page5-own-original.png",
+      "sha256": "863a6f3d5d4ce5749e69226be7cc5594fb08b22a51f2cdfe62aa6a38a8911551",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iic-scheme-page14-own-original.png",
+      "sha256": "fb4cc474b319f94768e1d70aef5b920ca628f70c1a4c9b152692ecdc81e3a622",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iid-question-page5-own-original.png",
+      "sha256": "5e0230a7864f37be9534fc500001094a68b79bd6a9447ec478e1995b6726b9c5",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iid-scheme-page14-own-original.png",
+      "sha256": "8c541dc5e58af66063b6a33a36709f9300297cfc0a7d35a790660fe74939c93c",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiia-question-page5-own-original.png",
+      "sha256": "43f1851d1783196114a46d175fce55a16f10d91acbb03e0cc9e0fb725cbc9834",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiia-scheme-page15-own-original.png",
+      "sha256": "d56c6cc70cd69b2a15799bb6ea57dd45ce9493e7ab048336c81964ec93aeaf0d",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiib-question-page5-own-original.png",
+      "sha256": "bcb1fa58d8825960a2d9028a3b938765a54736b09e844fdac5def9e7c6d1419f",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiib-scheme-page15-own-original.png",
+      "sha256": "6b7b5386886bc91f67cf977a6c37c122b9b894b5d7b929c890a837a1ca223702",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiic-question-page5-own-original.png",
+      "sha256": "6e401c4310c351783a4989636fc991b4a99fbd895e02fe5133e26c863afd6bd4",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiic-scheme-page15-own-original.png",
+      "sha256": "7520b479ba428cc09860c4e9d0371f62709339c293260e98555ed29651ff56bd",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiid-question-page5-own-original.png",
+      "sha256": "075e9fea3cfcb9b365123187444ddee8aa7346a20f365593d5cd2468a0532b05",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iiid-scheme-page15-own-original.png",
+      "sha256": "6e9207b63b7e12311c8eb9b775833c1a28477ba380d541501e16ef1aeec61a75",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iva-question-page5-own-original.png",
+      "sha256": "875d8e780999c359e8b017387baaf215b6759ed4f231bea8415facc80bb4ac1a",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8iva-scheme-page15-own-original.png",
+      "sha256": "5e37af80d21dbe61463d7bee7cd3e85f09b93e5addbafca4f78be63b5e8bc385",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivb-question-page5-own-original.png",
+      "sha256": "12c68b4d19f1436deda89eeeeb327a34784f5aa6212b1dfa8c2e8ea111bbd493",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivb-scheme-page15-own-original.png",
+      "sha256": "bca4424410a6f4b9ad16f2e98c9d108ceb0cfe7f0cc18461948c4137351f8542",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivc-question-page5-own-original.png",
+      "sha256": "9c576958c4638d2a5d76b9385cc4f014e0c9d21d26dfc24e760eaf3832dc3ef3",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivc-scheme-page15-own-original.png",
+      "sha256": "974034c0cdfe80fa690f3c568d4de0fabf980682a7c1ce07bd463048e03c50a1",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivd-question-page5-own-original.png",
+      "sha256": "5db2fc4b17391f887b37d8f78315dca66afdf610115fe2302b4fe4fb5a4be529",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ivd-scheme-page15-own-original.png",
+      "sha256": "a3d64e2190262e8be613effef78c41d9cc6e0214ddc9bd728e59a14c516d847b",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ive-question-page5-own-original.png",
+      "sha256": "b8afb7b2b43cefd7b293cb84615dff753a271608315a921be1cd3bd02e160727",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ive-scheme-page15-own-original.png",
+      "sha256": "6675f5c7fba3f53b0b7f54593c9201ffe9a547c492d7b596b395c8fd821daa80",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "t8ive-scheme-page16-own-original.png",
+      "sha256": "f113d27ad8124be0b8fb4e13bfff8b8ea253b83823ec3256d892187a744be62b",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "shared-theatre-stem-own-original.png",
+      "sha256": "3eadd3e9f95aa3c10df2f11c85349fc2be35dea6f4bfb460dba2c191f88d60c8",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "shared-stele-stem-own-original.png",
+      "sha256": "cb336b694f54ef20b0d329f208862ca6cba9ac03bae498c6b581e5f3d523b31d",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "paperx-A-own-original.png",
+      "sha256": "392c221361aca645841606c3b81d9d333ab36470827d75ee9439ff9e3fa7a5f9",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "paperx-B-own-original.png",
+      "sha256": "052b2ff9817638cfff6d7fe093dfab7858e83c5f06d044870632b469b0cb225a",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "paperx-C-own-original.png",
+      "sha256": "7e6f448d5de831d6a3bb52bce170085ca19ec66f64e5add68100bd6517ca7e6f",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "paperx-D-own-original.png",
+      "sha256": "8b6c2b48dd5a95bf759631749c69b286d94fc43ab0601a4ff1a303a8f53c5339",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    },
+    {
+      "image": "paperx-attribution-own-original.png",
+      "sha256": "42603a010730f484229698470852f5a298fd4353e72e7cdae5a77e760f35bd72",
+      "actuallyViewed": true,
+      "finding": "Complete own text/marks or original labelled photograph. No neighbouring assessed command. C full top-to-base and D both original image halves retained; attribution complete. Hollowcasting continuation complete."
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate17 tasks, PaperX004 dependency, partial-credit notation and proposed taxonomy gaps visible in STATUS summaries; no blindness claim. Question5/scheme14/general3 already actually viewed during Topic7; other full source pages first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No author packet/current per-question map read. Twelve discovery gaps need sharedtaxonomy resolution, no forcing/dropping. Charioteer tier interpretation needs concrete reconciliation. All ownruntime/approvedUI/latestmainCI/live gates remain."
+}

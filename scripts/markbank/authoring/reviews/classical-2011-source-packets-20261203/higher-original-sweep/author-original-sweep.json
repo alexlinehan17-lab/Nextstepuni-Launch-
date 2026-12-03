@@ -1,0 +1,573 @@
+{
+  "at": "2026-12-03T19:25:07.328791+00:00",
+  "status": "AUTHOR_ORIGINAL_PAGE_SWEEP_COMPLETE_NOT_INDEPENDENT_OR_RUNTIME_COMPLETION",
+  "scope": "2011 Higher only: every physical page of original main paper, marking scheme and Paper X actually inspected across separately pinned topic reviews and five final frontmatter/trailing pages. This is original visual evidence, not a parser/card-count completeness claim.",
+  "originalDocuments": [
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "physicalPages": 8
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "physicalPages": 20
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "physicalPages": 8
+    }
+  ],
+  "actualPhysicalPages": 36,
+  "pages": [
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 1,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/paper-01.png",
+      "imageSha256": "c30a0c1d1fc3119336d0bed9b11adbbd6667067cc9bae99bf790a63a4e8a8fa7",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/source-pages.json",
+      "evidenceSha256": "7a677e5d8a340b8a15179834257aa091eff02a51e68a452aed0167bc8915b8a6"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 2,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/paper-02.png",
+      "imageSha256": "8cbfc0f9ef4ed94de3c2164567fc0a842e40f5f38d3bd00402761b6afe4d74a5",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/source-pages.json",
+      "evidenceSha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 3,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/paper-03.png",
+      "imageSha256": "9809650b0a6a4ba2b5c029fa2644c4b53d864c420bf73971bfe9ec56a9cf03f2",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/source-pages.json",
+      "evidenceSha256": "d8ea485fff9fb2b69d3de865302a21023098837e3a76b733c9459187232c181b"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 4,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/paper-04.png",
+      "imageSha256": "6a9db8c22b5644ed9bf2f6e84fdfd1ecaae9b255fb071e3498e5c2691dae0aa3",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/source-pages.json",
+      "evidenceSha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 5,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/paper-05.png",
+      "imageSha256": "88b9e8823ecacfa060511a82ca7b4a6294ef9bdb8169c310440418d0813d8e57",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/source-pages.json",
+      "evidenceSha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 6,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/paper-06.png",
+      "imageSha256": "361ef849eded59c4b32f65d85bedd442f48b01754cd88039b0266f8480302733",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/source-pages.json",
+      "evidenceSha256": "aecfa38d65f90ff22ecfee36e3c71a833f49cac41f7680689a0d3f9cea998fa0"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 7,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-07.png",
+      "imageSha256": "1265cb0c23c3ffb20ff57976f469d0e51c53fe965f755e76190a4954a53b982f",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 8,
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-08.png",
+      "imageSha256": "f945ae887c08b541b0c37de10f445302e0af9819c260b4d286b3f45ab2a27849",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 1,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-x-01.png",
+      "imageSha256": "0c4f3d6198b91fd7b69dff12f21a35b16e9a56e80bbf07191b589a6a48cb31ee",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 2,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-x-02.png",
+      "imageSha256": "0fef893430208b7e160561df92e161f8651548963bc1851492f5bff28c7a7a61",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 3,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-x-03.png",
+      "imageSha256": "2be88a99bb1ca0d9d01ed4b1fa28ab2096a5440aaa905d50d00bf8e7cd56550c",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 4,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-04.png",
+      "imageSha256": "bebbd3902d1154d36d2aefbaccd0d320463328e04f26a9893d2de7715c955aa3",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+      "evidenceSha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 5,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/paper-x-05.png",
+      "imageSha256": "ce5bd0418f9bdd89940b0e23778b4fa7203ea6adbfd01da9b16bab97273a782f",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 6,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-06.png",
+      "imageSha256": "4afa60bb0f8a25f8ecde0ee5de2380d09e03766e31152992925ca4c37b276402",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "evidenceSha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 7,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-07.png",
+      "imageSha256": "d379e339f6c1ff51b7d45d3ee9d409db9843d7b5f130948e43cf4ccc5ebcaf6c",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "evidenceSha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    },
+    {
+      "document": "exampapers",
+      "fileid": "LC008ALP004EV",
+      "pdfPage": 8,
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-08.png",
+      "imageSha256": "c6d87143ed9a7f63b909adde6f363b6e8ef83ad867212361222e5cdf8b32b332",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "evidenceSha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 1,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/markingschemes-LC008ALP000EV-01.png",
+      "imageSha256": "e1c73f732a7d4d2a055dd67f1d0035d0e95fcaa5e751a509f0a38883a1a80e8a",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "evidenceSha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 2,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/markingschemes-LC008ALP000EV-02.png",
+      "imageSha256": "bf50df3b6a3d2df790129a515f21f6d5dbaee48f271f34d108ce3063a30077a6",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "evidenceSha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 3,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/source-pages.json",
+      "evidenceSha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 4,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/scheme-04.png",
+      "imageSha256": "48bb8f167b42a318517b7cbda2f245496b0f915d6012bbf5b5ea0b4ce56e8deb",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/source-pages.json",
+      "evidenceSha256": "7a677e5d8a340b8a15179834257aa091eff02a51e68a452aed0167bc8915b8a6"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 5,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-05.png",
+      "imageSha256": "c59d514f0cb130e323c6b34ba4b6be3ba6e528875c8619c9e4a316d8d01f55f0",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/source-pages.json",
+      "evidenceSha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 6,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/scheme-06.png",
+      "imageSha256": "f283f802dcdc48c40676c8240f35b55269e3de2983d995730ce99f50aa123766",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/source-pages.json",
+      "evidenceSha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 7,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/scheme-07.png",
+      "imageSha256": "f39ad06a4518f8c836b4416193a8785dfcb495f5a543323c353cb20dba713b02",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/source-pages.json",
+      "evidenceSha256": "07b5904cd0e08d6a8eb1abe703e250100432c500b2073f925c261ad9889131fb"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 8,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/scheme-08.png",
+      "imageSha256": "c968f414ee81771611a5e31fc4efe1ca488d741f8f4e3618f6e4a778bfafbdad",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/source-pages.json",
+      "evidenceSha256": "d8ea485fff9fb2b69d3de865302a21023098837e3a76b733c9459187232c181b"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 9,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-09.png",
+      "imageSha256": "a134c969056299b7033526d392424e43fcb519c8f54222570fd61ab6d98a177e",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/source-pages.json",
+      "evidenceSha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 10,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-10.png",
+      "imageSha256": "21c5a83054d979602c415e38a627f70dc683ebd2d5d451552dd79a7222b9f95d",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/source-pages.json",
+      "evidenceSha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 11,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/scheme-11.png",
+      "imageSha256": "f51dd73e24b31abb0a92782909d6102346c6b95b4c88b88a71d036772b380aaf",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/source-pages.json",
+      "evidenceSha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 12,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-12.png",
+      "imageSha256": "19dba8e12b0b2d4b12f604b727e87f043af82998bf19aa249702771a18aa52d3",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/source-pages.json",
+      "evidenceSha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 13,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-13.png",
+      "imageSha256": "043f288d84a4708d8751e4059e6efe28915ab07089b1c073c661f5535c8d56b7",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/source-pages.json",
+      "evidenceSha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 14,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-14.png",
+      "imageSha256": "f65a14ddee47d465c7cac2ad23d487161fc25e90c138e171ce512c7c1d6da9ea",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/source-pages.json",
+      "evidenceSha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 15,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/scheme-15.png",
+      "imageSha256": "641396d8494d381dd3936bb2c529af26ca2f3f60136c023aec906cf8a7f41b5b",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 16,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/scheme-16.png",
+      "imageSha256": "046c5a52096f8cd5bbda6e2f28474d4afd9bbd4dbbde311cdba99ea6414a4a13",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "evidenceSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 17,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/scheme-17.png",
+      "imageSha256": "de64be45ac7b2a28c55fb22cbe59249a1278576f79aaa0f82737468805dcf9e2",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/source-pages.json",
+      "evidenceSha256": "aecfa38d65f90ff22ecfee36e3c71a833f49cac41f7680689a0d3f9cea998fa0"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 18,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-18.png",
+      "imageSha256": "a6756496a87e6cd874be5234024a630d92ef1878fd4e5edd7945f6ff941937ae",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+      "evidenceSha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 19,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-19.png",
+      "imageSha256": "1bd6e2c8520efcde648c667a7a4b0fbf081471fbce453606a86cba753980ab42",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+      "evidenceSha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+    },
+    {
+      "document": "markingschemes",
+      "fileid": "LC008ALP000EV",
+      "pdfPage": 20,
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-20.png",
+      "imageSha256": "a553bdebaeee6d03ef8f96a97898c60702b6c470d50bb626559b95944fcdb30c",
+      "actuallyViewed": true,
+      "actualInspectionEvidence": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+      "evidenceSha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+    }
+  ],
+  "inspectionManifests": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/source-pages.json",
+      "sha256": "4a55cb6e8bac0d910578c96f039bfb00ad04aa76e000b319244070c0581f512e"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/source-pages.json",
+      "sha256": "7a677e5d8a340b8a15179834257aa091eff02a51e68a452aed0167bc8915b8a6"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/source-pages.json",
+      "sha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/source-pages.json",
+      "sha256": "a1b2f6667227c17b3f95a8eba14f6e138ed92a320084cc478b03656696bfc453"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/source-pages.json",
+      "sha256": "e603ba2143e914efae8a26aa957eb8f14677a1fb7b8f4385d974020240bc0c27"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/source-pages.json",
+      "sha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/source-pages.json",
+      "sha256": "d8ea485fff9fb2b69d3de865302a21023098837e3a76b733c9459187232c181b"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/source-pages.json",
+      "sha256": "aecfa38d65f90ff22ecfee36e3c71a833f49cac41f7680689a0d3f9cea998fa0"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/source-pages.json",
+      "sha256": "07b5904cd0e08d6a8eb1abe703e250100432c500b2073f925c261ad9889131fb"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+      "sha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/additional-pages.json",
+      "sha256": "2c34d39f7a158f7fe76325fcaabaf6bc31b00ff282a72446687fbd52b607e49c"
+    }
+  ],
+  "boundaryPackets": [
+    {
+      "packet": "classical-2011-higher-alexander-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/author-boundaries-frozen.json",
+      "sha256": "8c2a807a41b9a9a7c16e05120cd0b3745f2e1b4cf628e2a674d6aa4acc72d9a9",
+      "proposedTasks": 7,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-athens-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/author-boundaries-frozen.json",
+      "sha256": "4027878d0d562279c13b2f0f8753d6cc3f5282bdf97ae20ecd9d312bb7eb43c9",
+      "proposedTasks": 6,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-augustan-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/author-boundaries-frozen.json",
+      "sha256": "45b36a1c2196f8307ffd5431e7d51630967e25b398c99d40c7c0225d3bc60c8a",
+      "proposedTasks": 7,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-drama-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/author-boundaries-frozen.json",
+      "sha256": "66c179260ceb7ab66381bfae7d4cbf77443523228fdbd4d1646f3f55ed409a4f",
+      "proposedTasks": 5,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-epic-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/author-boundaries-frozen.json",
+      "sha256": "feae3f3272fd056094ecb974049243c765afd8fb1103d725bb05ea68f8d133b2",
+      "proposedTasks": 6,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-greek-art-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b3fd6279e50720c043e967d78e5cf9e37cb07a23528f5947586fe911d27eaa49",
+      "proposedTasks": 17,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-historians-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/author-boundaries-frozen.json",
+      "sha256": "ec034c4fc1abd0be3a171e3957d1726a3c8afd85dba796902eb955d210de5694",
+      "proposedTasks": 6,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-philosophy-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/author-boundaries-frozen.json",
+      "sha256": "fe6b5a22d91c5a59ab5dc6344d1d8321f893bdb4009fca3d2d73ee51331329f9",
+      "proposedTasks": 9,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-republic-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033",
+      "proposedTasks": 7,
+      "optionalPracticeMarks": 200
+    },
+    {
+      "packet": "classical-2011-higher-roman-art-next-20261203",
+      "boundaryFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-boundaries-frozen.json",
+      "sha256": "6bcf9de29267a5816bb623fe9aee2615b817f50304a0364f118c902b8ef0e569",
+      "proposedTasks": 14,
+      "optionalPracticeMarks": 200
+    }
+  ],
+  "candidateTaskInventoryOnly": 84,
+  "printedPaperRules": {
+    "wholePaperMarks": 300,
+    "marksPerQuestion": 50,
+    "topics": 10,
+    "groups": {
+      "I": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "II": [
+        5,
+        6,
+        7
+      ],
+      "III": [
+        8,
+        9,
+        10
+      ]
+    },
+    "chosenTopics": 4,
+    "selection": "One topic from each group; fourth from any group. Six questions from four topics: two questions from two chosen topics and one from each remaining topic.",
+    "paperX": "Photographs required for Topics8 and10."
+  },
+  "additionalPageFindings": "Scheme1 is Higher2011 cover, scheme2 blank; PaperX6/7/8 marked BLANK PAGE. No new task or marking guidance.",
+  "remaining": [
+    "Independent GreekArt/Philosophy/RomanArt reconciliation and source interpretation holds.",
+    "Shared assessment contracts and unresolved taxonomy.",
+    "Canonical import, exact prior-card preservation, own current-approved-design phone/laptop light/dark review, latest CI and serialized owner/peer live gates.",
+    "No claim that 2011 Higher, the2011sitting, Classical Studies or any other subject is complete."
+  ]
+}

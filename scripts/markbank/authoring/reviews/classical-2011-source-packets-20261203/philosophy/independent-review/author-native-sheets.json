@@ -1,0 +1,186 @@
+[
+  {
+    "image": "author-native-questions.png",
+    "sha256": "47423ef8b83b6528aafe786dba551b846c99192c0793b1b0592d43f9a2b0bdb1",
+    "placements": [
+      {
+        "key": "t9ia-question",
+        "x": 8,
+        "y": 26,
+        "width": 1155,
+        "height": 33,
+        "sourceImageSha256": "45875ec7beb9cf89b70149ecbfa302ce5c3022b822e18d5345323df144a26441"
+      },
+      {
+        "key": "t9ib-question",
+        "x": 8,
+        "y": 85,
+        "width": 1098,
+        "height": 29,
+        "sourceImageSha256": "b1d290d843ab5701a4b90c1c92fedd2cd8c7968efe3215d87971e037662a0422"
+      },
+      {
+        "key": "t9ic-question",
+        "x": 8,
+        "y": 140,
+        "width": 1098,
+        "height": 33,
+        "sourceImageSha256": "ff1c5bd71bae25921ba4da2aa774c7fd54e6dd61a90ae37a64dab54e8e3adb0b"
+      },
+      {
+        "key": "t9ii-question",
+        "x": 8,
+        "y": 199,
+        "width": 1155,
+        "height": 39,
+        "sourceImageSha256": "93a620601e08c20e3a5df0c9985931ed6607bc70308a0fb3f41b33deefbfa3ae"
+      },
+      {
+        "key": "t9iiia-question",
+        "x": 8,
+        "y": 264,
+        "width": 1098,
+        "height": 33,
+        "sourceImageSha256": "3c1701de051fa49afba1de7c7e7fe700f4c397bd7a0dc89184674b1252731f89"
+      },
+      {
+        "key": "t9iiib-question",
+        "x": 8,
+        "y": 323,
+        "width": 1098,
+        "height": 29,
+        "sourceImageSha256": "5076d429df688b686b0e6836e53e297ee20c25f885e088fc11d7ea102def49fa"
+      },
+      {
+        "key": "t9iiic-question",
+        "x": 8,
+        "y": 378,
+        "width": 1098,
+        "height": 33,
+        "sourceImageSha256": "da0c67ede5d0889cb89d31050de610560ccda1ab2a701010ad13a9e6e7ef1366"
+      },
+      {
+        "key": "t9iva-question",
+        "x": 8,
+        "y": 437,
+        "width": 1155,
+        "height": 34,
+        "sourceImageSha256": "edf19c6f44b1e9e441aa8d2f3bb337f1b7ef0abaa81a4be38bb2890b728b92f5"
+      },
+      {
+        "key": "t9ivb-question",
+        "x": 8,
+        "y": 497,
+        "width": 1098,
+        "height": 34,
+        "sourceImageSha256": "6eff43afbba643fc81c064b68e9dc437a9712c7400aa5bbe26151b069b7bbab1"
+      },
+      {
+        "key": "education-stem",
+        "x": 8,
+        "y": 557,
+        "width": 1155,
+        "height": 38,
+        "sourceImageSha256": "96e0c98e2d983ec148d3ae5c4a4a38adb36eb735fd0b9b72803e21ceb2c9a706"
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": false
+  },
+  {
+    "image": "author-native-scheme1.png",
+    "sha256": "e3eda040b740b3fe39a9963cb4b50672768622e39a7cb4681c144d8165732396",
+    "placements": [
+      {
+        "key": "t9ia-scheme",
+        "x": 8,
+        "y": 26,
+        "width": 907,
+        "height": 243,
+        "sourceImageSha256": "768976d523588ce8dbd9068b3b4d20e7027a019ba1630fe7d92353e509863615"
+      },
+      {
+        "key": "t9ib-scheme",
+        "x": 8,
+        "y": 295,
+        "width": 907,
+        "height": 186,
+        "sourceImageSha256": "59f57652255cff1667639e01cd92783ba8d7593a0b41d8197bb2e6a8a57dc10f"
+      },
+      {
+        "key": "t9ic-scheme",
+        "x": 8,
+        "y": 507,
+        "width": 907,
+        "height": 157,
+        "sourceImageSha256": "449cb7f80f2c6e99f765b815ed34643f81927a70c3a80b6a008d74cffbf46e1e"
+      },
+      {
+        "key": "t9ii-scheme",
+        "x": 8,
+        "y": 690,
+        "width": 907,
+        "height": 157,
+        "sourceImageSha256": "02d9a46d0829c5f2469e98298efe2e3f0088d93ad771eb993fd848d8244376b4"
+      },
+      {
+        "key": "t9iiia-scheme",
+        "x": 8,
+        "y": 873,
+        "width": 907,
+        "height": 241,
+        "sourceImageSha256": "fddc00466a0931791105c840940b97cc699679a9b4ea9c0ec496cc6a30a7b691"
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": false
+  },
+  {
+    "image": "author-native-scheme2.png",
+    "sha256": "52b5d92d04717ba3e870a2c9e401053915b2d5691d849c5ffdaa3c7d03da8e77",
+    "placements": [
+      {
+        "key": "general-valid-points",
+        "x": 8,
+        "y": 26,
+        "width": 907,
+        "height": 82,
+        "sourceImageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e"
+      },
+      {
+        "key": "t9iiib-scheme",
+        "x": 8,
+        "y": 134,
+        "width": 907,
+        "height": 185,
+        "sourceImageSha256": "5bdc697d11055fc93a02621a60673324af5e28dd18e22db041be7198eb5c0e0f"
+      },
+      {
+        "key": "t9iiic-scheme",
+        "x": 8,
+        "y": 345,
+        "width": 907,
+        "height": 128,
+        "sourceImageSha256": "73625c2eaf2f16e3298407557aa2cad2b4c8711bb2a196889f6d541dd9abcdea"
+      },
+      {
+        "key": "t9iva-scheme",
+        "x": 8,
+        "y": 499,
+        "width": 907,
+        "height": 243,
+        "sourceImageSha256": "d2d96cfd7665bc11bf2e3d77338796ac664cedd75bcaa2d39d607e8b9cd00b3f"
+      },
+      {
+        "key": "t9ivb-scheme",
+        "x": 8,
+        "y": 768,
+        "width": 907,
+        "height": 128,
+        "sourceImageSha256": "021ca454c0d6943a93616f4aa2bf59ff565f54213450a93d51855d9a3889a2c4"
+      }
+    ],
+    "nativePixelsNoScaling": true,
+    "actuallyViewed": false
+  }
+]

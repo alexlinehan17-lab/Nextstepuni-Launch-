@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T20:16:09.828058+00:00",
+  "status": "EXACT_SHARED_ELIGIBILITY_REHASHED_OWN_ACCEPTANCE_PENDING",
+  "receiptSha256": "add2ae73a73a69e6d0b3c407f4af13fec2e6e13242d6a012072572b197ef8396",
+  "sourceFixturePeerPins": 45,
+  "helperAndSessionPins": 2,
+  "verifierSha256": "3ebb31e3011887381a0a6d0c285ab249a25896a9fb909c6b0ddd75cb64b90480",
+  "sourceFixtures": 28,
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "decision": "These exact frozen fixtures fit existing control families without a shared-code extension. They may enter an isolated canonical preparation and own QA branch after release priority; no shared source/component change is requested or approved by this receipt.",
+  "semanticConditions": [
+    "All24 allocation cards retain the complete original guidance before neutral allocation controls, every published maximum, all required analysis/opinion/coverage instructions, and the general allowance for other valid points. Intermediate integers are manual self-assessments, never SEC-published bands or named-example prices.",
+    "Aornos(a) retains the one developed-point criterion, complete source context and manual0..10 placement. The source peer explicitly accepts this proposed assessment interpretation; no invented partial-band descriptions.",
+    "Tacitus/Livia10, myth-opinion15 and Ideal-State-opinion15 remain whole-question references with exact totals, complete opinion/explanation/Impression guidance and manual final grade. No child prices, binary one-fact awards, numeric award fabrication or false unscored label."
+  ],
+  "remaining": [
+    "Own exact28 component tests for untouched/pending, deliberate zero, each allocation partial/full, invalid values and restore/save behavior. References require own completion behavior and no accidental numerical claim.",
+    "Own approved normal and Study phone/laptop light/dark review of all content, source-reader regions/tails, accessible controls and callback/persistence behavior.",
+    "Canonical import, exact whole-object/source/filing preservation, generated rebuild, current-main integration and latest required CI.",
+    "Serialized deployment followed by both owner and independent live verification."
+  ]
+}

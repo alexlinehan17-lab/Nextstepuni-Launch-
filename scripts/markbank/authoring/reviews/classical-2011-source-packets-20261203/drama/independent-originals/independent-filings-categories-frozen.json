@@ -1,0 +1,258 @@
+{
+  "at": "2026-12-03T18:08:23.361199+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "5005d71012e22503c957cfcbdae1dec88335430f3e691b32ff8f94da58d362f4",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t5ia",
+      "canonicalTopicId": "classical-studies-legacy-5",
+      "canonicalReason": "Printed2011 Topic5 Greek Drama under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Interpretation of Thebans assessment of Oedipus in Sophocles tragedy: GreekDrama, not historical leadership."
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "canonicalTopicId": "classical-studies-legacy-5",
+      "canonicalReason": "Printed2011 Topic5 Greek Drama under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Evaluation of Oedipus tragic character/downfall with play evidence: GreekDrama, not philosophy merely because opinion."
+    },
+    {
+      "id": "clas-2011-hl-t5ii",
+      "canonicalTopicId": "classical-studies-legacy-5",
+      "canonicalReason": "Printed2011 Topic5 Greek Drama under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "War advice through characters AND chorus in Aristophanes Frogs: dramatic interpretation, not a standalone historical-policy question."
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "canonicalTopicId": "classical-studies-legacy-5",
+      "canonicalReason": "Printed2011 Topic5 Greek Drama under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Analysis of Jason through encounters in Euripides Medea: GreekDrama rather than general mythology or epic heroes."
+    },
+    {
+      "id": "clas-2011-hl-t5iv",
+      "canonicalTopicId": "classical-studies-legacy-5",
+      "canonicalReason": "Printed2011 Topic5 Greek Drama under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Characters views of humanity in Aeschylus PrometheusBound: GreekDrama. Gods andmortality do not make a separate mythology/funerary question."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher original PDFs verified; no recording/video. Later public-route checks required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "QuestionPDF4; schemePDF9/10/11;generalPDF3. Twelve own crops actually inspected. Shared Oedipus quote andPrometheus continuation preserved."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions legible; actual approved phone/laptop proof remainsrequired."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Both Oedipus tasks retain sharedquotation/Sophocles/playattribution; no sibling command copied. Prometheus ownquotation/attribution retained; Frogs warsetting andbothsourceelements retained."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Five own20/30/50/50/50 tasks. Scheme repeats(iii) onPrometheus afterJason; preserve sourceimage but map owncard to paper(iv) usingmatchingplay/guidance. No fabricated choicecards."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gapfill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid. Original allocation/descriptor order staysliteral, including Two developed points after10,10 andThree developed points before18,17,15 or17,17,16."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Oedipus(b) agreement,disagreement ormixture andwell-argued fate-only answer valid. Frogs BOTH characters/chorus; Jason at leastFOUR aspects withencounterevidence; Prometheus majoritycharacters/fullrange, possibleIo. Not closedlists."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Five whole-response assessment tasks withcomplete guidance, no namedexample prices ortraitcheckboxes."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Preserve evaluativecommands, playreferences, quotations andfullqualifications. No source-maintenance explanation placedinstudentflow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact20/30/50/50/50; vectors10+10,10+10+10,18+17+15,13+13+12+12,17+17+16.200practice total notwholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No drawingdependency; full textual scheme revealedafterattempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Allfive havepublishedguidance/maxima, nofalseunscoredlabel orkeywordmodelanswercredit."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Full interpretiveguidance, notnarrativeonly; quotations/references forOedipus,Jason andPrometheus whereprinted. Alternative fateargument retained."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Each correctplay/task sourcecomplete. PrometheusPDF10/11 continuationincludesmortality/references/Io. No adjacentTopic4/6 material."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long Frogs/Jason/Prometheus guidance and18maximumcontrol need readable approvedUI andcompletescroll coverage."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; noMaths-specificdiagram issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original punctuation/ellipsis/playitalics visible inoriginals, no inventedquoteorrewriting."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All12 own sourcecrops readable; finalappanswer/controlviews pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningfulunderlining omitted ordecorativeunderlineintroduced."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own20/30 totals notparent50. Three50 tasks separatelyassessed with publishedvectors."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Support/explanation requirements do notcreate unprintedopinion/reason splits ordependencyprices."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Flexible publishedwhole-response allocations only; developed-point wording retained exactly. No factprices, mandatorynamedqualities orcombinationcards."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Pending/zero/partial/full andinteger ranges up to18 require actual approvednormal/Study phone/laptop light/dark checks aftersharedcontrolacceptance."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t5ia-question-page4-own-original.png",
+      "sha256": "cbf211b73d2f1974a12675d2e5eb8107dc1a65878c0cd6653d557c62a11de719",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5ia-scheme-page9-own-original.png",
+      "sha256": "2fdbf7a4faa1ec83a7595bd6b82e3386b0f3f3e288109b00ef767684f2429f37",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5ib-question-page4-own-original.png",
+      "sha256": "30c11f54427bb52ea82804eb81e6870da2821227991d95eeb93d7a4b360ef8df",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5ib-scheme-page10-own-original.png",
+      "sha256": "566bb7cc6e7ffabb7bc4a484ff7e524466656da06b8ffad2fe39ae8a4e8d1418",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5ii-question-page4-own-original.png",
+      "sha256": "e973e48835647fe8f7f97016381fa2acb2d94127a335371867c9dc52cacc15c6",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5ii-scheme-page10-own-original.png",
+      "sha256": "dd9cf8a66b9daf83aef03b485e36f155a0df4e9020c5ad08ae115313e70c7e4e",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5iii-question-page4-own-original.png",
+      "sha256": "c9c8b837a6b5369a819779a9c94f333dc873916301677b8e9c73b31f30bcf579",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5iii-scheme-page10-own-original.png",
+      "sha256": "ffcdb13b601c5b22b3d49486ae1916b60cd0e467ba5509702ae4e5c8c77b8513",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5iv-question-page4-own-original.png",
+      "sha256": "693b59b60f39256d7a7cc72e3f358e8d7c76004a9ce1e7cdbe450952b1f6e7b0",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5iv-scheme-page10-own-original.png",
+      "sha256": "09a2bda383e7fd198a271f62b796bbae7598ce32d824822ae3ec69a8d1c283cc",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "t5iv-scheme-page11-own-original.png",
+      "sha256": "4661d6de31c439e79d5a0d237ae4e309d962e18de0f93b0cbe053acb43d96de3",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Shared Oedipus quote required forbothparts; Prometheus continuation ordered acrossPDF10/11 andprintedduplicate(iii) retained."
+    },
+    {
+      "image": "shared-oedipus-quotation-own-original.png",
+      "sha256": "d0b9f9b54fdafb37ead773ac812ffcf6e0036bb1a72a72aa86cb6ac1e30ac2bb",
+      "actuallyViewed": true,
+      "finding": "Complete shared Sophocles/Oedipus quotation and attribution, needed for both20/30mark tasks."
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, duplicated scheme label and proposed filings were visible in STATUS summaries; no blindness claim. Scheme9/general3 already actually viewed in Topic4 review. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No author packet/current per-question map read. Descriptor control extension and concrete runtime/approvedvisual/finalmainCI/live stillrequired."
+}

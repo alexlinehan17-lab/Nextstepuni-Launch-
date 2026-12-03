@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-03T20:09:33.255771+00:00",
+  "status": "SOURCE_AND_FILINGS_RECONCILED_RUNTIME_UI_LIVE_PENDING",
+  "independentReceipt": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-roman-art-independent-20261203/independent-source-reconciliation.json",
+    "sha256": "4b18a1572b935d5eeebb1fd37c9708213ceb13eb9a9c47d4bd444ef4d86a1c03"
+  },
+  "rehashes": {
+    "receiptDependencies": 11,
+    "originalPdfs": 3,
+    "ownCrops": 38,
+    "peerBoundaryImages": 38,
+    "peerNativeSheets": 14
+  },
+  "findings": "All14 exact questions, full guidance/stems and70 source references reconcile; legacy10, five RomanSpectacle including GreekDrama comparison, four PowerIdentity and five unresolved discovery gaps. Five map labels are3marks each, whole15. No new actual-image inspection claim here; previous author/peer actual reviews retained.",
+  "knownO1UiGate": {
+    "id": "clas-2011-hl-t10ivc",
+    "rawPdfBulletCodePoint": "U+F0B7",
+    "count": 8,
+    "sourcePixels": "Eight proper printed bullets visible in source",
+    "required": "Original raw extracted text preserved. Text rendering must correctly show eight bullets or map the PDF glyph to ordinary Unicode bullets while retaining all words and source crops; verify every list item and both pro/con headings in own approved UI. No claim current renderer passes."
+  },
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "remaining": [
+    "Ten exact flexible allocations require own component and approved normal/Study phone/laptop light/dark tests; suffixThree developedpoints and four-slotallocation are not blanket approved by four-Athens314.",
+    "Source-explicit fivefixed3markmaplabels, discrete0/2/5identity, binary5Commodus andwhole10manualcriterion require exact independent controls and own UI proof.",
+    "Resolve five discoverytaxonomy gaps through authorized shared work. Preserve explicitGreek/Romandoublefiling.",
+    "Full maplabels/north/shading/scale andallphotographs, wholequote/listguidance andnumericcontrols readable inapprovedUI. H isoptionalexampleinivc andcannotbe forced asoneofminimumthreepaintings.",
+    "Whole runtime objects/order/routing/source links, originalpublicassets, latestCI andowner/independentlive checks."
+  ],
+  "rehashDiagnostic": "Initial own metadata reader assumed all peer sheets use image key; author-native sheet records use file. Corrected reader supports the two recorded schemas. No source/peer/product mutation."
+}

@@ -1,0 +1,91 @@
+{
+  "status": "PASS_SOURCE_MANUAL_WHOLE_RESPONSE_TIER_CONTRACT_ONLY",
+  "at": "2026-12-03T20:05:00.871053+00:00",
+  "id": "clas-2011-hl-t8iva",
+  "resolves": "Only t8iva semantic source-contract hold in104a02. Original receipt and proposed source files remain unchanged. Runtime/UI/live acceptance still false.",
+  "sourceInterpretation": "Matches earlier independent original reading: one manual whole response; genericCharioteer2, bronzeCharioteer3, completeidentifiedstatue5; zero requires explicit judgement, pending is separate. Exact source literal/fullguidance remains visible; equivalent wording judged manually. No separatelypricedDelphi2, additive2+3 or keyword automatic credit.",
+  "allowedMarks": [
+    0,
+    2,
+    3,
+    5
+  ],
+  "concreteContractSha256": "7c745178631c359e68c59fbf87049627ea33e9b312d9689c3bbe914e8eecf781",
+  "concreteContractPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/charioteer-whole-response-contract.json",
+  "fullRequiredChecks": [
+    {
+      "sequence": [
+        null,
+        2,
+        3,
+        5,
+        0,
+        null
+      ],
+      "expectedTotals": [
+        null,
+        2,
+        3,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "sequence": [
+        3,
+        2
+      ],
+      "expectedTotals": [
+        3,
+        2
+      ],
+      "reason": "Replacement; never additive5."
+    },
+    {
+      "rejectNumericValues": [
+        1,
+        4,
+        -1,
+        6,
+        2.5
+      ]
+    },
+    {
+      "unpricedComponent": "Delphi alone",
+      "reason": "No invented separate2mark control or automatic credit."
+    },
+    {
+      "statePersistence": "After selection and save/return in normal and Study, preserve exactly one selected whole value; reset returns to pending."
+    }
+  ],
+  "originalCropSha256": "d54e354b54063c9b7c6942666a415d151d0912ee44ae85193a2640ec93d7d547",
+  "originalPdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+  "actualOriginalVisualEvidence": "Previously viewed originalPDF15,own t8iva sourcecrop andauthornativeguidance02; originalpixels reverified incc14. No new UI claim.",
+  "remaining": "Implement/prove exact replacement/rejection/pending/persistence behaviour and own approved normal/Study phone/laptop light/dark source/control/save-return checks, whole runtime/routes/latestCI/live. Twelve discoverytaxonomy gaps remain.",
+  "runtimeAccepted": false,
+  "uiAccepted": false,
+  "liveAccepted": false,
+  "pins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/charioteer-whole-response-contract.json",
+      "sha256": "7c745178631c359e68c59fbf87049627ea33e9b312d9689c3bbe914e8eecf781"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/independent-source-reconciliation.json",
+      "sha256": "104a02d31c8d1007bfeef92b90018049d775a196a739b30236e3b17f997f9b07"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/original-boundaries-frozen.json",
+      "sha256": "570ab40f0188c33b564fbead52c99bedbae08db25d42887466148b740d785299"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-greek-art-independent-20261203/author-source-verification.json",
+      "sha256": "cc14cdd863782cffb6699a1703b21947e534b0d68913772c3a46e04d76f0f16a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iva-scheme.png",
+      "sha256": "d54e354b54063c9b7c6942666a415d151d0912ee44ae85193a2640ec93d7d547"
+    }
+  ]
+}

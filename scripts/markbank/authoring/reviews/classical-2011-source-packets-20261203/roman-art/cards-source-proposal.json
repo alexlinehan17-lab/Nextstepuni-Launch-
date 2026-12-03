@@ -1,0 +1,2244 @@
+[
+  {
+    "id": "clas-2011-hl-t10ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10ia",
+    "questionRef": "2011 HL Topic 10(i) Q(a)",
+    "questionText": "(a) Identify the features shown at a, b, c, d, e.",
+    "stem": "Photograph E on Paper X shows the plan of the town of Pompeii.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "label-a",
+        "kind": "point",
+        "verbatim": "a = forum",
+        "marks": 3,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      },
+      {
+        "id": "label-b",
+        "kind": "point",
+        "verbatim": "b = market",
+        "marks": 3
+      },
+      {
+        "id": "label-c",
+        "kind": "point",
+        "verbatim": "c = Temple of the Lares",
+        "marks": 3
+      },
+      {
+        "id": "label-d",
+        "kind": "point",
+        "verbatim": "d = basilica/town hall",
+        "marks": 3
+      },
+      {
+        "id": "label-e",
+        "kind": "point",
+        "verbatim": "e = Temple of Apollo",
+        "marks": 3
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.35866983,
+            1.0,
+            0.37767221
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.38954869,
+            1.0,
+            0.40605701
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH E",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.02375297,
+              0.9458688,
+              0.43349169
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.56439394,
+              0.83986928,
+              0.66666667
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10ib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10ib",
+    "questionRef": "2011 HL Topic 10(i) Q(b)",
+    "questionText": "(b) Using the plan, explain how Pompeii developed from the earlier settlement into the Roman town on the plan.",
+    "stem": "Photograph E on Paper X shows the plan of the town of Pompeii.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nOriginal Oscan town in the shaded area did not have typical grid pattern of Roman Towns and was haphazard in its development as can be seen in the south of the town. The later Roman town has the typical grid lay out. Two straight main streets intersected at right angles; rectilinear streets; insulae; older nucleus was retained as a peripheral unit. Possible reference to Hippodamean plan. Candidates may refer to the coastal location.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.35866983,
+            1.0,
+            0.37767221
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.40611639,
+            1.0,
+            0.43598575
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH E",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.02375297,
+              0.9458688,
+              0.43349169
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.6780303,
+              0.83986928,
+              0.81313131
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10ic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10ic",
+    "questionRef": "2011 HL Topic 10(i) Q(c)",
+    "questionText": "(c) What forms of entertainment and leisure activities were available to Pompeii’s inhabitants?",
+    "stem": "Photograph E on Paper X shows the plan of the town of Pompeii.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6 Three developed points\n\nExaminers will expect candidates to refer to presence of large theatre and small theatre, amphitheatre, palaestra and three bath houses. They may describe briefly the facilities in the baths, the drama in the theatre, music and poetry in the odeon and the beast-hunts and gladiator fights in the amphitheatre.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.35866983,
+            1.0,
+            0.37767221
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.43604513,
+            1.0,
+            0.45249406
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH E",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.02375297,
+              0.9458688,
+              0.43349169
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.16666667,
+              0.82449495,
+              0.83986928,
+              0.9280303
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iia",
+    "questionRef": "2011 HL Topic 10(ii) Q(a)",
+    "questionText": "(a) What part of the theatre is shown here?",
+    "stem": "Photograph F on Paper X shows the theatre at Orange.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "The Scaenae frons. 5 marks Any reference to the stage/auditorium 2 marks",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          5
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.47862233,
+            1.0,
+            0.49608076
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.49619952,
+            1.0,
+            0.51110451
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH F",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.51543943,
+              0.91394783,
+              0.88004751
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.09090909,
+              0.83986928,
+              0.11363636
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iib",
+    "questionRef": "2011 HL Topic 10(ii) Q(b)",
+    "questionText": "(b) In what ways is the theatre at Orange a typical Roman theatre?",
+    "stem": "Photograph F on Paper X shows the theatre at Orange.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 5, 5, 5, 5\n\nD-shape with high scaenae frons joined to the seating area; scaenae frons with architectural decoration (doors, colonnaded niches with statues); semi-circular cavea divided by radial walkways and divided into summa, media and ima sections; horseshoe shaped orchestra; raised, roofed stage.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "id": "allocation-4",
+            "verbatim": "5",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.47862233,
+            1.0,
+            0.49608076
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.5111639,
+            1.0,
+            0.52618765
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH F",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.51543943,
+              0.91394783,
+              0.88004751
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.12373737,
+              0.83986928,
+              0.22727273
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iic",
+    "questionRef": "2011 HL Topic 10(ii) Q(c)",
+    "questionText": "(c) What are the main differences between Greek theatres and Roman theatres?",
+    "stem": "Photograph F on Paper X shows the theatre at Orange.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nGreek theatres were more open, Roman theatres were more enclosed and intimate; the high scaenae frons joining to the seating area meant that, in a Roman theatre, the audience was cut off from the outside world; the grand scaenae frons was a Roman creation. The Greek orchestra was a full circle, the Roman orchestra was horseshoe shaped.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.47862233,
+            1.0,
+            0.49608076
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.52624703,
+            1.0,
+            0.5412114
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH F",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.51543943,
+              0.91394783,
+              0.88004751
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.23737374,
+              0.83986928,
+              0.35732323
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iid",
+    "questionRef": "2011 HL Topic 10(ii) Q(d)",
+    "questionText": "(d) “A large theatre could, when necessary, be sheltered by awnings.” (Wheeler). What evidence is there for the existence of awnings in Roman theatres?",
+    "stem": "Photograph F on Paper X shows the theatre at Orange.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks 7, 3\n\nThere are holes in front of some seats which appear to have been for fastening of ropes for awnings. In some theatres (including Orange), there are masonry corbels at the top of the building which seem to have been for carrying masts for the awning.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.47862233,
+            1.0,
+            0.49608076
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.54133017,
+            1.0,
+            0.57244656
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH F",
+        "title": "The photograph from Paper X",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.04032123,
+              0.51543943,
+              0.91394783,
+              0.88004751
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.36742424,
+              0.83986928,
+              0.45580808
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iiia",
+    "questionRef": "2011 HL Topic 10(iii) Q(a)",
+    "questionText": "(a) Identify the emperor.",
+    "stem": "Photograph G on Paper X shows a bust of a Roman Emperor.",
+    "totalMarks": 5,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "identity",
+        "kind": "point",
+        "verbatim": "Commodus. 5 marks",
+        "marks": 5,
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.59857482,
+            1.0,
+            0.61876485
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.62945368,
+            1.0,
+            0.64637767
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH G",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.28224859,
+              0.07244656,
+              0.67034041,
+              0.40023753
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.48232323,
+              0.83986928,
+              0.50378788
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iiib",
+    "questionRef": "2011 HL Topic 10(iii) Q(b)",
+    "questionText": "(b) Why was the emperor depicted wearing a lion skin and bearing a club?",
+    "stem": "Photograph G on Paper X shows a bust of a Roman Emperor.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "10 marks One developed point\n\nEmperor is depicted as the hero Hercules who wore the Nemean Lion skin and who always carried a club. This is how he wanted to be seen; vanity. Candidate may refer to Commodus allegedly clubbing beggars to death.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.59857482,
+            1.0,
+            0.61876485
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.64643705,
+            1.0,
+            0.66140143
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH G",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.28224859,
+              0.07244656,
+              0.67034041,
+              0.40023753
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.51515152,
+              0.83986928,
+              0.60227273
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iiic",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iiic",
+    "questionRef": "2011 HL Topic 10(iii) Q(c)",
+    "questionText": "(c) What aspects of the emperor’s character are revealed in the bust?",
+    "stem": "Photograph G on Paper X shows a bust of a Roman Emperor.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6.\n\nThe emperor’s carefully groomed hair (‘reeking with pomade’) and beard and manicured hands show vanity. His snow white skin and weak arms, and flaccid feeble face reveal effeminacy. The Herculean depiction of him with club and lion skin proclaim the emperor’s fondness for cruelty and violence even sadism. The overall impression is of a vain, effeminate and sadistic ruler.",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.59857482,
+            1.0,
+            0.61876485
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.66146081,
+            1.0,
+            0.67642518
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH G",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.28224859,
+              0.07244656,
+              0.67034041,
+              0.40023753
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.61489899,
+              0.83986928,
+              0.73484848
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iiid",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iiid",
+    "questionRef": "2011 HL Topic 10(iii) Q(d)",
+    "questionText": "(d) How is this portrait different to the depiction of the Emperor Augustus on the Ara Pacis?",
+    "stem": "Photograph G on Paper X shows a bust of a Roman Emperor.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nIn contrast to Commodus’ heroic depiction showing his vanity, Augustus is difficult to pick out from the frieze on the Ara Pacis. He is “primus inter pares” and there is no sense in which he is promoting his own personality ahead of the others depicted. He is wreathed and veiled. A good example of the “quiet good manners and undemonstrative confidence” of the Augustan age. Commodus’ portrait is a good example of the later “personality cult” of the Roman emperor.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.59857482,
+            1.0,
+            0.61876485
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.67648456,
+            1.0,
+            0.69239905
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH G",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.28224859,
+              0.07244656,
+              0.67034041,
+              0.40023753
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          18,
+          3
+        ],
+        "regions": [
+          {
+            "p": 18,
+            "r": [
+              0.16666667,
+              0.74494949,
+              0.83986928,
+              0.88131313
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10iva",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10iva",
+    "questionRef": "2011 HL Topic 10(iv) Q(a)",
+    "questionText": "(a) Describe what is happening in this painting.",
+    "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8,7\n\nThree women and a small girl are bringing offerings and paying homage to the seated god Dionysos. One of the women is crowning the deity ( who appears indifferent) with a wreath.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.71971496,
+            1.0,
+            0.73871734
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.74940618,
+            1.0,
+            0.7665677
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH H",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.04032123,
+              0.46555819,
+              0.8047445,
+              0.83491686
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          19,
+          3
+        ],
+        "regions": [
+          {
+            "p": 19,
+            "r": [
+              0.16666667,
+              0.09090909,
+              0.83986928,
+              0.17929293
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10ivb",
+    "questionRef": "2011 HL Topic 10(iv) Q(b)",
+    "questionText": "(b) In your opinion, what does Wheeler mean when he writes of “the highly impressionistic style” of this painting?",
+    "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "15 marks 8, 7\n\nThe painting is executed with very loose brush-strokes. There are no details picked out at all, the whole scene is lightly done with the artist depicting light and shade with broad, simple strokes. There is an absence of close detail but a greater attention is paid to colour and light. This can be seen in the painting of the costumes worn by the figures, the vagueness of the background, the use of contrasting colours with white highlights this. Even the facial features of the god and the women are barely indicated. The painting is very reminiscent of the Impressionistic movement in 19th century painting.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "8",
+            "marks": 8,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.71971496,
+            1.0,
+            0.73871734
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.76662708,
+            1.0,
+            0.7966152
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH H",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.04032123,
+              0.46555819,
+              0.8047445,
+              0.83491686
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          19,
+          3
+        ],
+        "regions": [
+          {
+            "p": 19,
+            "r": [
+              0.16666667,
+              0.18813131,
+              0.83986928,
+              0.34217172
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2011-hl-t10ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2011,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "2011-higher-roman-art-t10ivc",
+    "questionRef": "2011 HL Topic 10(iv) Q(c)",
+    "questionText": "(c) Roman painting, taken as a whole, “is second rate.” (Woodford) From your study of Roman painting would you agree with this statement?",
+    "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "20 marks 7, 7, 6\n\nCandidates may agree or disagree with this statement, or a combination thereof. They should refer to at least three individual paintings (possibly including the painting in Photograph H) in order to back up their position.\n\nArguments they might use in favour:  Paintings are attractive, but not particularly original or brilliant – much copying of Greek originals. Many are charming but not striking (e.g. Dionysus painting; Trojan Horse)  A lot of repetition of similar themes and even compositions – very conservative and not very original (e.g. all the scenes of shrines and landscapes).  Some poor technical draughtsmanship (e.g. Achilles painting)  Many of the best paintings are of very mundane, ordinary scenes (gardens; still-life). Arguments they might use against the statement:  The most ordinary subject matter is transformed into something of beauty by loving attention to light and shade, texture and colour (especially the still life paintings of the apples in a glass bowl or the seafood).  Fine command of perspective and depth (Garden of Livia; Trojan Horse; Stabiae landscape).  The evidence of impressionism 2,000 years before it was “invented” (in the Dionysus and Trojan Horse paintings).  Exquisite nature of the detail in domestic paintings (landscapes; still life and theatre paintings; Garden of Livia)",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "7",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "allocation-3",
+            "verbatim": "6",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "contextNote": "N.B Candidates may make valid points other than those listed in these notes"
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.05880179,
+            0.71971496,
+            1.0,
+            0.73871734
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.10248312,
+            0.79667458,
+            1.0,
+            0.82779097
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "PHOTOGRAPH H",
+        "title": "The photograph from Paper X",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.04032123,
+              0.46555819,
+              0.8047445,
+              0.83491686
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004EV",
+        "attribution": "Photographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. Reproduced in SEC Leaving Certificate Classical Studies 2011 Higher Level Paper X.",
+        "presentationNote": "The original photograph accompanying this question.",
+        "displayInline": true
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          19,
+          3
+        ],
+        "regions": [
+          {
+            "p": 19,
+            "r": [
+              0.16666667,
+              0.3510101,
+              0.83986928,
+              0.79040404
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.16666667,
+              0.08964646,
+              0.83986928,
+              0.13636364
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+        "presentationNote": "The original marking guidance and general instruction for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  }
+]

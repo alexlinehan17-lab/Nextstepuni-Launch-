@@ -1,0 +1,100 @@
+{
+  "at": "2026-12-03T18:09:01.398391+00:00",
+  "status": "AUTHOR_TOPIC7_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "45b36a1c2196f8307ffd5431e7d51630967e25b398c99d40c7c0225d3bc60c8a",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "sourceExposureQualification": "All five original pages actually viewed, two inherited byte-exact. Adjacent Topic6/8 original content visible. No Topic7 authored/runtime/per-question filing or peer consulted. Existing eight discovery labels known from prior topics; no blind claim.",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t7ia",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Literary attitude to love in Propertius, no suitable label among eight."
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Humour in Propertius lyric poetry, no suitable label among eight."
+    },
+    {
+      "id": "clas-2011-hl-t7ii",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "status": "SOURCE_SUPPORTED",
+      "reason": "Livy’s admired qualities construct early Roman civic identity through historical exemplars; Power and Identity fits the assessed task."
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Narrative of Horace’s literary journey, not epic heroes or Roman spectacle. No suitable label among eight."
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Literary character of Horace in the Journey, not political power or generic philosophy. No suitable label among eight."
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Ovid’s poetic misery in exile; banishment context does not convert own literary task into politics. No suitable label among eight."
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "topicId": "classical-studies-legacy-7",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Comparison of Ovid poetic moods; illustrative myth or moral themes do not override the comparative literary task. No suitable label among eight."
+    }
+  ]
+}

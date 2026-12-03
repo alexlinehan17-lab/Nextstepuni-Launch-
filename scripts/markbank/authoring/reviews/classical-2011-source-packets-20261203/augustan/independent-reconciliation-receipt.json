@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-03T18:38:04.235905+00:00",
+  "sourceAcceptanceSha256": "0a7ac19a9a2855aeaf375ccf4df48cafa9ec7316b87e0e1b5cc43ea52fd51fc5",
+  "authorCropsRehashed": 17,
+  "peerOwnCropsRehashed": 16,
+  "all25SourceDispositionsRead": true,
+  "remaining": "Source-only. No runtime import or UI/live acceptance; six discovery gaps explicit. All tasks still require owncanonical/runtime/approvedUI/latestmainCI/live."
+}

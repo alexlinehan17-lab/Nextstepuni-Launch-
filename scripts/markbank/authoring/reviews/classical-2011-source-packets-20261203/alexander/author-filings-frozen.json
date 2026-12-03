@@ -1,0 +1,106 @@
+{
+  "at": "2026-12-03T17:22:52.651128+00:00",
+  "status": "AUTHOR_FILINGS_FROZEN_BEFORE_INDEPENDENT_COMPARISON_OR_TOPIC2_CURRENT_MAP",
+  "basis": "Original2011 task asks, full marking guidance and canonical legacy registry. Only standalone discovery topic IDs/labels were inspected; no Topic2 authored/runtime/current per-question map used. Prior Topic1/crossyear exposure was disclosed separately.",
+  "boundaryFreezeSha256": "8c2a807a41b9a9a7c16e05120cd0b3745f2e1b4cf628e2a674d6aa4acc72d9a9",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "filings": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "The task assesses the historical Alexander character and exercise of power through dealings with real women, not gods or heroic myth. Legacy Alexander topic; discovery Power and Identity is the closest supported heading."
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "An evidence-based evaluation of the historical Darius military leadership in Arrian; not a philosophy exercise merely because an opinion is requested. Legacy Alexander and Power and Identity."
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Historical capture and death of Darius in the contest for empire; it does not ask about funerary customs or the afterlife. Legacy Alexander and Power and Identity."
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Aornos importance for Alexander conquest, resistance and reputation. Heracles is illustrative in the scheme; the assessed task is military/political significance, not mythology."
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Specific military challenges and Alexander command at Aornos; legacy Alexander and Power and Identity. Neutral Rock of Aornos context required without sibling importance command."
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Historical military strategy and tactics in the Hydaspes crossing; legacy Alexander and Power and Identity."
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "topicId": "classical-studies-legacy-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Analysis of Alexander victory over Porus, tactical choices and opponent limitations; legacy Alexander and Power and Identity."
+    }
+  ]
+}

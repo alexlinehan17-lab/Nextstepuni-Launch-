@@ -1,0 +1,456 @@
+{
+  "at": "2026-12-03T20:11:11.568081+00:00",
+  "status": "SOURCE_GAP_INVENTORY_AND_LABEL_PROPOSAL_FOR_SHARED_TAXONOMY_OWNER_NOT_APPROVAL",
+  "scope": "24 explicitly unresolved 2011 Higher discovery filings; exact original task identity preserved. No current card maps or shared registry mutated.",
+  "candidateLabelCounts": {
+    "Greek Art and Architecture": 12,
+    "Roman Art and Architecture": 5,
+    "Roman Poetry": 7
+  },
+  "candidateLabelScope": {
+    "Roman Poetry": "Literary interpretation of Catullus, Propertius, Horace and Ovid. Livy remains under its source-supported existing Power and Identity heading.",
+    "Greek Art and Architecture": "Greek vase identity/function/painter/scene/technique, sculptural description/period/features/statue purpose and casting. Existing Greek Drama and Funerary tasks remain supported as frozen.",
+    "Roman Art and Architecture": "Pompeii plan/urban development and Roman painting scene/style/evaluation. Existing Roman Spectacle, Power and Identity and explicit Greek/Roman theatre double filing remain as frozen."
+  },
+  "sourcePins": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/author-filings-frozen.json",
+      "sha256": "3113b7a020adc8c981be6aba35951bd051f359e2ce4d7ad8ea387c2c7e1c7f5e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/cards-source-proposal.json",
+      "sha256": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/assessment-contracts.json",
+      "sha256": "cb095c6141cf90fe07eacf5de253af42f359f3163d5587b3a9a16faecc469204"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/author-filings-frozen.json",
+      "sha256": "d1a9261f0325b22750f31381256f3700efb852d669d788e10775f2d88a2fe735"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/cards-source-proposal.json",
+      "sha256": "257c38550af9dc02897215e1a65f2046818e88ee441d93221906f2adb295c29d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/assessment-contracts.json",
+      "sha256": "45a3dc734a337e062992337cbaad267ecbf73e905961dfc4f9eb0b1877053273"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/author-boundaries-frozen.json",
+      "sha256": "45b36a1c2196f8307ffd5431e7d51630967e25b398c99d40c7c0225d3bc60c8a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/author-filings-frozen.json",
+      "sha256": "f44c8a39bc3cc7e1fb066bc6d9cf27b5d311b05e1e6f88bc2a4aff35504045f1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/cards-source-proposal.json",
+      "sha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/assessment-contracts.json",
+      "sha256": "ee72f6b84fcf4fd66cfa62e307748c5227f2d5feb0a6d6c8f7c4a5c6bd250a3f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/author-boundaries-frozen.json",
+      "sha256": "b3fd6279e50720c043e967d78e5cf9e37cb07a23528f5947586fe911d27eaa49"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-filings-frozen.json",
+      "sha256": "4e4c651acec3d4babb5ed70b6bb783f7492e3a4bfdf6735d7b1f3c6b9d4cd182"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/cards-source-proposal.json",
+      "sha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/assessment-contracts.json",
+      "sha256": "324c029ebc2343422ddb3de59c67a9abd51405d9130c73d29f9bbaf73e18a308"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-boundaries-frozen.json",
+      "sha256": "6bcf9de29267a5816bb623fe9aee2615b817f50304a0364f118c902b8ef0e569"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t3ii",
+      "topic": "republic",
+      "canonicalTopicId": "classical-studies-legacy-3",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 3(ii)",
+      "questionText": "From your reading of the prescribed poems of Catullus, discuss his treatment of the themes of love and loss.",
+      "stem": null,
+      "totalMarks": 50,
+      "frozenReason": "Canonical legacy Topic3 is certain. The actual task is literary discussion of love and loss across Catullus poems. None of the eight discovery labels directly describes lyric poetry; incidental brother grave does not make this funerary practice, and no philosophical argument or epic hero is requested. Do not silently force a misleading heading. Independent taxonomy reconciliation needed before runtime import.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7ia",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(i) Q(a)",
+      "questionText": "(a) From reading the poems of Propertius on your course what did you learn of his attitude to love?",
+      "stem": null,
+      "totalMarks": 35,
+      "frozenReason": "Literary attitude to love in Propertius, no suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(i) Q(b)",
+      "questionText": "(b) What evidence do you find in Propertius\u2019 poetry of a sense of humour? Support your answer with reference to the prescribed poems.",
+      "stem": null,
+      "totalMarks": 15,
+      "frozenReason": "Humour in Propertius lyric poetry, no suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(iii) Q(a)",
+      "questionText": "(a) Describe what happened to Horace on The Journey to Brundisium.",
+      "stem": null,
+      "totalMarks": 35,
+      "frozenReason": "Narrative of Horace\u2019s literary journey, not epic heroes or Roman spectacle. No suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(iii) Q(b)",
+      "questionText": "(b) What does this poem reveal about the character of Horace?",
+      "stem": "Context: The poem is Horace\u2019s The Journey to Brundisium.",
+      "totalMarks": 15,
+      "frozenReason": "Literary character of Horace in the Journey, not political power or generic philosophy. No suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(iv) Q(a)",
+      "questionText": "(a) How does Ovid describe his own misery?",
+      "stem": "Ovid\u2019s Misery in Exile was written after he was banished to the Black Sea in AD 8.",
+      "totalMarks": 25,
+      "frozenReason": "Ovid\u2019s poetic misery in exile; banishment context does not convert own literary task into politics. No suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "topic": "augustan",
+      "canonicalTopicId": "classical-studies-legacy-7",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 7(iv) Q(b)",
+      "questionText": "(b) Compare Ovid\u2019s mood in this poem to his mood in his other poems on your course.",
+      "stem": "Ovid\u2019s Misery in Exile was written after he was banished to the Black Sea in AD 8.",
+      "totalMarks": 25,
+      "frozenReason": "Comparison of Ovid poetic moods; illustrative myth or moral themes do not override the comparative literary task. No suitable label among eight.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Poetry",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ia",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(i) Q(a)",
+      "questionText": "(a) Identify the type of vase shown in Photograph A on Paper X and say what its function was.",
+      "stem": null,
+      "totalMarks": 10,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(i) Q(b)",
+      "questionText": "(b) Name the painter of this vase.",
+      "stem": "Context: The vase is shown in Photograph A on Paper X.",
+      "totalMarks": 5,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(i) Q(c)",
+      "questionText": "(c) Describe the scene depicted on the vase and comment on its artistic quality.",
+      "stem": "Context: The vase is shown in Photograph A on Paper X.",
+      "totalMarks": 15,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(i) Q(d)",
+      "questionText": "(d) Briefly outline the technique used in the production of Black Figure vases.",
+      "stem": null,
+      "totalMarks": 20,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iii) Q(b)",
+      "questionText": "(b) Give a full description of this piece.",
+      "stem": "Photograph C on Paper X shows a stele.",
+      "totalMarks": 25,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iii) Q(c)",
+      "questionText": "(c) Name the period of Greek sculpture to which this stele belongs.",
+      "stem": "Photograph C on Paper X shows a stele.",
+      "totalMarks": 5,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iii) Q(d)",
+      "questionText": "(d) What are the features of this stele that are typical of its period?",
+      "stem": "Photograph C on Paper X shows a stele.",
+      "totalMarks": 15,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iv) Q(a)",
+      "questionText": "(a) Identify the statue shown in Photograph D on Paper X.",
+      "stem": null,
+      "totalMarks": 5,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iv) Q(b)",
+      "questionText": "(b) What was its purpose?",
+      "stem": "Context: The statue is shown in Photograph D on Paper X.",
+      "totalMarks": 5,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iv) Q(c)",
+      "questionText": "(c) To which period of Greek sculpture does this statue belong?",
+      "stem": "Context: The statue is shown in Photograph D on Paper X.",
+      "totalMarks": 5,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iv) Q(d)",
+      "questionText": "(d) What features of this statue are typical of its period?",
+      "stem": "Context: The statue is shown in Photograph D on Paper X.",
+      "totalMarks": 20,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "topic": "greek-art",
+      "canonicalTopicId": "classical-studies-legacy-8",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 8(iv) Q(e)",
+      "questionText": "(e) Describe the method of \u201chollow casting\u201d used in making bronze statues.",
+      "stem": null,
+      "totalMarks": 15,
+      "frozenReason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task.",
+      "candidateDiscoveryLabelForSharedReview": "Greek Art and Architecture",
+      "existingSourceFigures": [],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t10ia",
+      "topic": "roman-art",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 10(i) Q(a)",
+      "questionText": "(a) Identify the features shown at a, b, c, d, e.",
+      "stem": "Photograph E on Paper X shows the plan of the town of Pompeii.",
+      "totalMarks": 15,
+      "frozenReason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "topic": "roman-art",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 10(i) Q(b)",
+      "questionText": "(b) Using the plan, explain how Pompeii developed from the earlier settlement into the Roman town on the plan.",
+      "stem": "Photograph E on Paper X shows the plan of the town of Pompeii.",
+      "totalMarks": 15,
+      "frozenReason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "topic": "roman-art",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 10(iv) Q(a)",
+      "questionText": "(a) Describe what is happening in this painting.",
+      "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+      "totalMarks": 15,
+      "frozenReason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "topic": "roman-art",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 10(iv) Q(b)",
+      "questionText": "(b) In your opinion, what does Wheeler mean when he writes of \u201cthe highly impressionistic style\u201d of this painting?",
+      "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+      "totalMarks": 15,
+      "frozenReason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "topic": "roman-art",
+      "canonicalTopicId": "classical-studies-legacy-10",
+      "currentFrozenHeadings": [],
+      "questionRef": "2011 HL Topic 10(iv) Q(c)",
+      "questionText": "(c) Roman painting, taken as a whole, \u201cis second rate.\u201d (Woodford) From your study of Roman painting would you agree with this statement?",
+      "stem": "Photograph H on Paper X shows a wall painting from Herculaneum.",
+      "totalMarks": 20,
+      "frozenReason": "Urban planning/topographic identification or Roman painting description/style/evaluation lacks a suitable existing discovery heading. Do not force mixed city labels into Temples or art-scene description into Mythology.",
+      "candidateDiscoveryLabelForSharedReview": "Roman Art and Architecture",
+      "existingSourceFigures": [
+        "LC008ALP004EV"
+      ],
+      "runtimeImported": false
+    }
+  ],
+  "decisionNeeded": "Shared taxonomy owner should decide whether these source tasks require new discovery headings or another explicitly accurate supported route. Proposed labels are not minted registry IDs, approved UX, or an instruction to refile existing cards. Never force them into unrelated existing headings or drop them.",
+  "remaining": [
+    "Independent taxonomy decision against current shared catalog and historical/current-syllabus navigation",
+    "Appropriate shared registry/route implementation and preservation checks",
+    "Own assessment/UI/source-image/runtime/latestCI/live gates still apply independently"
+  ],
+  "priority": "Combined516 production and both live closures first; no additional deployment requested."
+}

@@ -1,0 +1,259 @@
+{
+  "at": "2026-12-03T18:17:01.231054+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC8_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "39ea1c5b8340105b981cb26c881960020870df376ab8a0242315edafe0e33741",
+  "sourceExposure": "Paper5 andscheme14 firstseen adjacentTopic7 originals; ownscheme15/16 andPaperX1/2/3/5 actuallyviewed. Mainpaper7/8 verifiedblank, notfigures. AdjacentTopic9 andRomanPaperXG/H visibleoriginalonly. NoTopic8 authored/runtime/per-questionfilings orpeer consulted.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "paperX": {
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+    "photographs": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 3
+    },
+    "attribution": "Photographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press."
+  },
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t8ia",
+      "ref": "Topic 8(i) Q(a)",
+      "marks": 10,
+      "assessmentKind": "twoExplicitPoints",
+      "publishedValues": [
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Type lekythos5 and function oil-storage (also grave offering)5; do not require both function alternatives.",
+      "necessaryPhotograph": "A",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ib",
+      "ref": "Topic 8(i) Q(b)",
+      "marks": 5,
+      "assessmentKind": "point",
+      "publishedValues": [
+        5
+      ],
+      "assessmentBoundaryReason": "Amasis / The Amasis Painter, exact accepted alternative names.",
+      "necessaryPhotograph": "A",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ic",
+      "ref": "Topic 8(i) Q(c)",
+      "marks": 15,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Describe full wedding scene AND at least one artistic-quality comment; all original guidance retained.",
+      "necessaryPhotograph": "A",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8id",
+      "ref": "Topic 8(i) Q(d)",
+      "marks": 20,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Black Figure technique: full original clay/wash/silhouette/incision/accessory-colour guidance. No dependency on A required.",
+      "necessaryPhotograph": "",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iia",
+      "ref": "Topic 8(ii) Q(a)",
+      "marks": 5,
+      "assessmentKind": "point",
+      "publishedValues": [
+        5
+      ],
+      "assessmentBoundaryReason": "Location Epidauros.",
+      "necessaryPhotograph": "B",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iib",
+      "ref": "Topic 8(ii) Q(b)",
+      "marks": 5,
+      "assessmentKind": "publishedPartialCredit",
+      "publishedValues": [
+        0,
+        3,
+        5
+      ],
+      "assessmentBoundaryReason": "Polykleitos the Younger5; Polykleitos3; no invented1/2/4.",
+      "necessaryPhotograph": "B",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iic",
+      "ref": "Topic 8(ii) Q(c)",
+      "marks": 20,
+      "assessmentKind": "fourNamedDefinitions",
+      "publishedValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Skene/Orchestra/Parados/Theatron each5; retain original spelling Parados in question, parodos in scheme. Each full meaning; no inferred partial substeps.",
+      "necessaryPhotograph": "B",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iid",
+      "ref": "Topic 8(ii) Q(d)",
+      "marks": 20,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Three developed points; full theatre-staging/capacity/sight/acoustics/seating/long-use guidance.",
+      "necessaryPhotograph": "B",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iiia",
+      "ref": "Topic 8(iii) Q(a)",
+      "marks": 5,
+      "assessmentKind": "point",
+      "publishedValues": [
+        5
+      ],
+      "assessmentBoundaryReason": "Stele as grave monument.",
+      "necessaryPhotograph": "C",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iiib",
+      "ref": "Topic 8(iii) Q(b)",
+      "marks": 25,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Full sculptural description, sphinx/capital/finial/relief/height/youth/girl/pomegranate/aryballos retained.",
+      "necessaryPhotograph": "C",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iiic",
+      "ref": "Topic 8(iii) Q(c)",
+      "marks": 5,
+      "assessmentKind": "publishedPartialCredit",
+      "publishedValues": [
+        0,
+        2,
+        5
+      ],
+      "assessmentBoundaryReason": "Middle Archaic period580-535BC full5; just archaic2. No invented1/3/4.",
+      "necessaryPhotograph": "C",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iiid",
+      "ref": "Topic 8(iii) Q(d)",
+      "marks": 15,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Three of all indicative period features; one response, no feature-combination cards.",
+      "necessaryPhotograph": "C",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8iva",
+      "ref": "Topic 8(iv) Q(a)",
+      "marks": 5,
+      "assessmentKind": "partialCreditInterpretationPending",
+      "publishedValues": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "assessmentBoundaryReason": "Literal: The bronze charioteer(3)atDelphi. Charioteer=2; total5. Preserve source and reconcile full/partial semantic contract independently; no invented separatelypricedDelphi rule.",
+      "necessaryPhotograph": "D",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ivb",
+      "ref": "Topic 8(iv) Q(b)",
+      "marks": 5,
+      "assessmentKind": "point",
+      "publishedValues": [
+        5
+      ],
+      "assessmentBoundaryReason": "Commemorate chariot-race victory / votive offering after a race, source alternatives.",
+      "necessaryPhotograph": "D",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ivc",
+      "ref": "Topic 8(iv) Q(c)",
+      "marks": 5,
+      "assessmentKind": "publishedPartialCredit",
+      "publishedValues": [
+        0,
+        2,
+        5
+      ],
+      "assessmentBoundaryReason": "Early Classical480-450BC full5; just classical2. No invented1/3/4.",
+      "necessaryPhotograph": "D",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ivd",
+      "ref": "Topic 8(iv) Q(d)",
+      "marks": 20,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "assessmentBoundaryReason": "Full period-characteristic guidance, hollow-castbronze/anatomy/expression/drapery/suspendedmotion.",
+      "necessaryPhotograph": "D",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    },
+    {
+      "proposedId": "clas-2011-hl-t8ive",
+      "ref": "Topic 8(iv) Q(e)",
+      "marks": 15,
+      "assessmentKind": "publishedAllocations",
+      "publishedValues": [
+        5,
+        5,
+        5
+      ],
+      "assessmentBoundaryReason": "Complete hollowcasting method spansscheme15-to16. Alloy andfinishing continuation essential; no image dependency required.",
+      "necessaryPhotograph": "",
+      "context": "Full own printed shared stem for B/C; neutral Photograph A/D identity where sibling demonstratives need it. Never disclose answer names before attempt."
+    }
+  ],
+  "selection": "Seventeen separatelypriced tasks, no choice-combination expansion; requiredfourtheatreterms remain one20marktask. Three-feature/point pools remain one task with full original guidance.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "independentDecisionsRequired": [
+    "Charioteer literalpartial2/3/full5 semantic relation.",
+    "Figure-dependentsource display and fileidentity must be verified.",
+    "Discovery taxonomy gaps must be resolved from each own ask."
+  ]
+}
