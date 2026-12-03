@@ -1,0 +1,25 @@
+{
+  "status": "BROWSER_VISUAL_PASS",
+  "completedAt": "2026-12-03T09:47:02.790272+00:00",
+  "qaHead": "cbab2aaf470775548f3ebfb1ee05ec6375daac9d",
+  "run": 47070899810,
+  "sourceHead": "5379b6b43fb996867980ddf0e54af437bb98ea69",
+  "approvedFrame": "55f6b224",
+  "cases": 44,
+  "rawCaptures": 1460,
+  "distinctRawCaptures": 881,
+  "nativePixelSheetsActuallyInspected": 111,
+  "explicitContactInputs": 310,
+  "distinctOriginalsActuallyInspected": 306,
+  "rawCapturesRepresentedByInspectedHashes": 781,
+  "manifestSha256": "7d96417b5182a2b041d2b37b980ce064fa5d903ca931b1fc33f01b09007627f0",
+  "resultsSha256": "98ffff1d5cb474b18e5a662f3c25607f1aabdbaf191af3d7bc175b9f848884fa",
+  "findings": [
+    "All eleven cards checked at1280/390 in light/dark: own question, full prompt evidence, selected assessment, question reader and scheme reader.",
+    "Long Q9 extracts additionally inspected in sixteen overlapping real viewport captures; all required text reachable.",
+    "Published allocations, zero versus pending, permitted marks, figures and exact Topic Atlas/Practice routes passed the44-case automated run.",
+    "Full marking guidance separately accepted across all44 modes and103distinct captures.",
+    "No browser errors or writes in isolated review."
+  ],
+  "scope": "Representative manual browser review with all44 automated cases, not a claim that all881distinct browser captures were manually viewed. No authenticated session or live deployment claim. Full-question element screenshots are supplemental; sticky-layer overlap is not complete-visibility proof."
+}
