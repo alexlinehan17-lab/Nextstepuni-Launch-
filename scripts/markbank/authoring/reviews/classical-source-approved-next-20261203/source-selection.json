@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-03T12:13:19.555735+00:00",
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "sourceEvidenceCommit": "8c09a641c6831360e4d3d5a9f86c36df40517999",
+  "cards": 20,
+  "additions": 19,
+  "authorizedRepairIDs": [
+    "clas-2024-ol-q10a"
+  ],
+  "sourceBundles": [
+    {
+      "packet": "2023-ordinary-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-ordinary-extended/cards-source-proposal.json",
+      "proposalSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-ordinary-extended/independent-review/text-successor-review.json",
+      "independentReceiptSha256": "94d8e25ac4b14ecf3229414d68a3b9d4aef5a3e53d2d2f42c0cffbf7a9ad1c19",
+      "selectedIDs": [
+        "clas-2023-ol-q11b",
+        "clas-2023-ol-q12",
+        "clas-2023-ol-q13",
+        "clas-2023-ol-q14",
+        "clas-2023-ol-q16"
+      ]
+    },
+    {
+      "packet": "2023-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "af65c8e59ef3eeb1304e3c02664abd47d73c5eac0314ea3307efe0ec83cb5a27",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/classical-higher-reference-successors-independent-20261203.json",
+      "independentReceiptSha256": "0beaa4d60a1c77f446b4db31976609b794bcf956dd77b34856b7709bb8a84992",
+      "selectedIDs": [
+        "clas-2023-hl-q11b",
+        "clas-2023-hl-q12",
+        "clas-2023-hl-q15"
+      ],
+      "predecessorAcceptance": {
+        "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2023-higher-extended/independent-review/exact-source-proposal-review.json",
+        "sha256": "36f64e6efecaf315ced4126f34781248bc5700511fbbbe306c31a4163e29169e"
+      },
+      "receiptCheckYear": 2023
+    },
+    {
+      "packet": "2024-ordinary-remaining",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/cards-source-proposal.json",
+      "proposalSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-ordinary-remaining/independent-review/scheme-component-label-successor-independent.json",
+      "independentReceiptSha256": "d2e09be4df1385216acd34099e953690cd0342eb108ea507373db5eda87c05b2",
+      "selectedIDs": [
+        "clas-2024-ol-q10a",
+        "clas-2024-ol-q10b-alexander",
+        "clas-2024-ol-q10b-caesar"
+      ]
+    },
+    {
+      "packet": "2024-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "cfaefc6b306b6df9f8d8810768efa410c862cd29980055721fd3ede3c29f8cb9",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/classical-higher-reference-successors-independent-20261203.json",
+      "independentReceiptSha256": "0beaa4d60a1c77f446b4db31976609b794bcf956dd77b34856b7709bb8a84992",
+      "selectedIDs": [
+        "clas-2024-hl-q11b",
+        "clas-2024-hl-q12",
+        "clas-2024-hl-q13",
+        "clas-2024-hl-q15"
+      ],
+      "predecessorAcceptance": {
+        "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2024-higher-extended/independent-review/exact-source-proposal-review.json",
+        "sha256": "e15fc5e194bfd0975a1516841164d3bd8acbb78d4c9d5ec03556108c13aa7361"
+      },
+      "receiptCheckYear": 2024
+    },
+    {
+      "packet": "2025-higher-extended",
+      "proposalPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-higher-extended/cards-source-proposal.json",
+      "proposalSha256": "17312d5b4cac1f341f2b875f9b1e0ef827221496e6e48837e2a0270193ac2795",
+      "independentReceiptPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/classical-higher-reference-successors-independent-20261203.json",
+      "independentReceiptSha256": "0beaa4d60a1c77f446b4db31976609b794bcf956dd77b34856b7709bb8a84992",
+      "selectedIDs": [
+        "clas-2025-hl-q11b",
+        "clas-2025-hl-q13",
+        "clas-2025-hl-q14",
+        "clas-2025-hl-q15",
+        "clas-2025-hl-q16"
+      ],
+      "predecessorAcceptance": {
+        "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-higher-extended/independent-review/exact-source-proposal-review.json",
+        "sha256": "80a164fac7f08fe24e98d73e3936de27bc06e173265c091cc66bf9b0cde1e90a"
+      },
+      "receiptCheckYear": 2025
+    }
+  ],
+  "allSelectedCompleteObjectsExactAcceptedProposals": false,
+  "cardsSha256": "0030b39fc6e9dddac8e86545c0e60061e0fdc9209362f8c5c13ee4fbc14daa04",
+  "conditionalTasksRemainInSourceOnlyPackets": false,
+  "sourceTextApprovalDoesNotImplyRuntimeOrVisualAcceptance": true,
+  "conditionalFixture": {
+    "path": "test/fixtures/classicalConditionalAssessment2023.json",
+    "sha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+    "implementationCommit": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce",
+    "visualEvidenceCommit": "f92da4604",
+    "onlyConditionalMetadataAdded": true
+  },
+  "unsupportedHigherAnd2024OrdinaryConditionalTasksRemainSourceOnly": true,
+  "allSourceFieldsExactWithOnlyAcceptedConditionalMetadataAdded": true
+}

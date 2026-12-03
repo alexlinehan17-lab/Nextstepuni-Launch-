@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-03T12:02:15.652442+00:00",
+  "status": "OWN_PREVIOUS_DRAFT_EXACTLY_REPRODUCED_BEFORE_EXPANSION",
+  "files": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "previousDraftSha256": "23f3eb02a09c3ded65d8a9e534357cd9dca91ad2c56bf2c1fd7a6fdeba9bbee1",
+      "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "previousDraftSha256": "50aa54fe10a34c87ab3861042401773ffcf10aeaac1351b1720026d6cceb9dec",
+      "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "scripts/markbank/authoring/exclusions/classical-studies.json",
+      "previousDraftSha256": "efc20e81ef4397e5afd1244a43e5bd0d57ad237e2d15d003a46fc80691e76bf0",
+      "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    }
+  ]
+}

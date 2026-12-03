@@ -1,0 +1,433 @@
+{
+  "at": "2026-12-03T12:18:22.450638+00:00",
+  "headBeforeCommit": "68f3a203096677a22f5dc42dd9c050b9f4a2de6c",
+  "noStagedDeletes": true,
+  "files": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "status": "M",
+      "indexBlob": "aa0107fe2057c2e3911adcf680ac92fdfc514e51",
+      "workingSha256": "0972de6438f207b4fb1c64aae2c86d7f1159ca1d47fade9e5592a22fee1b1739"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "status": "M",
+      "indexBlob": "226d0620b62a927860a0c57beed9abde15892639",
+      "workingSha256": "862a0a2ae729d4c404abb6e1b368cab678b81472d8bfa55e8a48293f4554a6aa"
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "status": "M",
+      "indexBlob": "a4762420193c32f0c99c5d2cf761d8c1384577e5",
+      "workingSha256": "0820968e69532e06226d3bee556c0469b81876f1aa99c846a21a9ab22349d29d"
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "status": "M",
+      "indexBlob": "c3b69c8a02304c37189114a1433525d4a4c67ecf",
+      "workingSha256": "1c74159d60701f30c0508cf7576cf72772b7852324ef95cdf1f298b21ec98a00"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "status": "M",
+      "indexBlob": "c8187caef9695bc27ad3a9565808717b069900e4",
+      "workingSha256": "42e70817647a8e045fb6a4f678f7de2d0f344b978e1f0d3e343a51301086f725"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "status": "M",
+      "indexBlob": "73a46ab581058266419862bad4451685f7d4f8d1",
+      "workingSha256": "2de7dbb487a3eed2933371a6bc3c7a5d0dd017a8c29ff46490bd086a6f2b0952"
+    },
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "status": "M",
+      "indexBlob": "cc1d5182de6af5f909b2cd80d034ffd8fd85c8d2",
+      "workingSha256": "c4fb34f0bd133c80565be13f15f0f19e2baf382a022f44c0c25b84a96b7f9897"
+    },
+    {
+      "path": "scripts/markbank/authoring/classical_source_approved_next_20261203.py",
+      "status": "A",
+      "indexBlob": "637e76a2e4b960d3510d71254c1b2468d647d601",
+      "workingSha256": "3db2ab0cf94b727e5a8e23a30d7605ec3f5ff289f8623d0761e948f9d856ad3d"
+    },
+    {
+      "path": "scripts/markbank/authoring/exclusions/classical-studies.json",
+      "status": "M",
+      "indexBlob": "0248ee6c540daf562756c27300249bc71eff2ce0",
+      "workingSha256": "bc6176321e81b15c5ea1d19d6b2e0a5a6f5517cfb84241ce6f3c15b5b037831b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/README.md",
+      "status": "A",
+      "indexBlob": "de31e066e3548c8b1fd8ba6bce286efaf736d38a",
+      "workingSha256": "75a8adb8275d90bc85f9cb9bda7f2c94acf23e8436052bc94ad102ce2ff0ddad"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/authoring-proof.json",
+      "status": "A",
+      "indexBlob": "06af7dc4b28fff2eac1abe28d4f28e9707fb69dc",
+      "workingSha256": "4dc88f9365ba8d1a0e6589dca2157623b31226f233e49561688d57427c0a60b8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/authorized-repair-predecessor.json",
+      "status": "A",
+      "indexBlob": "b5b8fbcaee38a774fad6b9b03c5ff9dc8dcbba34",
+      "workingSha256": "97c653d7b6e6d6977b211ffc5cf958cc55fac516058d8cdc529ecb53784ca15f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/cards-before-reference-format-successor.json",
+      "status": "A",
+      "indexBlob": "825e8563505ec5193683b92ad0db42f19fd42a29",
+      "workingSha256": "16327ac01682bdf4945982eb03b79ede7f0975d63e70799f1358a9a3b631e175"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/cards.json",
+      "status": "A",
+      "indexBlob": "ed8238cf71b7f4cbc1bf4f95471a83c8dba2e532",
+      "workingSha256": "0030b39fc6e9dddac8e86545c0e60061e0fdc9209362f8c5c13ee4fbc14daa04"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/atlas.log",
+      "status": "A",
+      "indexBlob": "c255a49bda775d19b2c60c055634f9e04ad5274f",
+      "workingSha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/build.py",
+      "status": "A",
+      "indexBlob": "5f96e1ec31ac887fb29ba1164bafa8c33f09bdb0",
+      "workingSha256": "74d3a409e1d21ec823e9c9b3549d258a4f01c35c314d563ecc040fbad3ad2bf3"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/check-exits.jsonl",
+      "status": "A",
+      "indexBlob": "3b53471ce4878a081583a11c9a3dcb76a17f4615",
+      "workingSha256": "e36d6bc98ac5624f1efe411b14b9491182113daf90c967228bd43508cc807310"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/deck.log",
+      "status": "A",
+      "indexBlob": "e0a04f1ff06acc06857e9f840dc89109525b5efa",
+      "workingSha256": "3ba6f769a500594dc7ea7c99f2e6586c79900cd95f374bb4c63e7f5ae90feb9c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/failed-run-sparse-restoration.json",
+      "status": "A",
+      "indexBlob": "40085b7433f5e1d864013fa05a243476b2658ed5",
+      "workingSha256": "4b178ab72495e7ee42c6f5f320ad8925b5de721eeab40605e6de38d855c00b7a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/runtime-fixtures-union.json",
+      "status": "A",
+      "indexBlob": "291c36e9624c917bb8a9f59f1e6f4ded43ec8127",
+      "workingSha256": "95cf4a37cc772c50f39a91f1265b86f69fa4158aa41b166493793c0f953addb8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/showcase.log",
+      "status": "A",
+      "indexBlob": "416bd071e23e40761c3bf5fa49331c98f9625a72",
+      "workingSha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/sparse-alias-restoration.json",
+      "status": "A",
+      "indexBlob": "8b2aabcdee677d31f7b79caa57f662073ecd262f",
+      "workingSha256": "32f546be2ef8e5e12fc03ce6d42091bec4785d66d5ba8a7ef6e005f6a09292d4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/types-lint.py",
+      "status": "A",
+      "indexBlob": "589068e6bce551462f87abc98c1eefcf59d53ebc",
+      "workingSha256": "edc4e91c45dc9ffad7cc5db3e7564eee747129be0278b70830d9316e471877a5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-application-types.log",
+      "status": "A",
+      "indexBlob": "8be68ee5687f0dca4d8b504c4a3f36d9fa01d60c",
+      "workingSha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-atlas-presence.log",
+      "status": "A",
+      "indexBlob": "3b7390503bb5fae4b942a40d7faf786a2ff087ac",
+      "workingSha256": "d79a43b2d01ea4f8b3f2ecdb4844fb9f4a6a786c535e937bf6d9bbe3e42e3da2"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-atlas.log",
+      "status": "A",
+      "indexBlob": "c255a49bda775d19b2c60c055634f9e04ad5274f",
+      "workingSha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-baseline.log",
+      "status": "A",
+      "indexBlob": "466c738bb5fb96ac469400bae7e03883b8be0f65",
+      "workingSha256": "c763648a7daf3bf6131997961f7b5d72bf749653300932e20509d02a8493d419"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-check-exits.jsonl",
+      "status": "A",
+      "indexBlob": "f718b3bfc9982b0c3fcab42c23b18952f03bba4b",
+      "workingSha256": "71b62d882a403d098d179f8c3e49d2489a8014be905ac9b098e87e76ac98dfe5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-deck.log",
+      "status": "A",
+      "indexBlob": "e0a04f1ff06acc06857e9f840dc89109525b5efa",
+      "workingSha256": "3ba6f769a500594dc7ea7c99f2e6586c79900cd95f374bb4c63e7f5ae90feb9c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-full-object-proof.log",
+      "status": "A",
+      "indexBlob": "139f4fa7fa0b856e95afbccdc5f9a95ea69cd9c6",
+      "workingSha256": "7c666018803e7a68e691c4e7cf5f0bd5cb0e2781cdcfd4a9a911c8f424d406e8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-lint.log",
+      "status": "A",
+      "indexBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "workingSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-measurement.json",
+      "status": "A",
+      "indexBlob": "ed7e1b91d7eea4055915eb4f64f2d062303393ca",
+      "workingSha256": "3b2d37292f4f7ab5ea0e6f1362b93dd80afd2e72f266b48feea36f07c6d131b5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-showcase.log",
+      "status": "A",
+      "indexBlob": "416bd071e23e40761c3bf5fa49331c98f9625a72",
+      "workingSha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-test-types.log",
+      "status": "A",
+      "indexBlob": "e2047beb60f825f42acafe73a3bc2c4b5b5342ee",
+      "workingSha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/union-tests.log",
+      "status": "A",
+      "indexBlob": "16d4534df410c5a31aa7204800c14f8d29026554",
+      "workingSha256": "b283960a731dc9726a2780527d0ac40b4b2fd33869a92eaf56ad00e4f8c1ba45"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/current/verify-final.py",
+      "status": "A",
+      "indexBlob": "4273aacc9ac29976dbd6c8ed6c45147d2f85d280",
+      "workingSha256": "2a04225e92ffb69309a639a0b296cb807203067c2e733d8be4963bb53a27d08a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-dropped-slot-labels/atlas.log",
+      "status": "A",
+      "indexBlob": "ee71a4c7e2aa60a8b7b89ae13f739a3e83874d38",
+      "workingSha256": "879360cb4901822f0f2f8120f932d327ceacf3a72fd5847e1e9e9f1f5d69963a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-dropped-slot-labels/check-exits.jsonl",
+      "status": "A",
+      "indexBlob": "802a4510c2f8ff314a75971ec0e6d7a8e85665eb",
+      "workingSha256": "e3a8363c999eb2c5c23a68ae33769b1e16eb1560f55a5baa5e7fff6e9e74b319"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-dropped-slot-labels/deck.log",
+      "status": "A",
+      "indexBlob": "e3e4ce08df83b5505f63a013d5b8a7074f52a80f",
+      "workingSha256": "38e8fc47b797439ec0a39b6a2f7a0e9bbcf7cd72c95ee21d54c8266188b34b7d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-application-types.log",
+      "status": "A",
+      "indexBlob": "8be68ee5687f0dca4d8b504c4a3f36d9fa01d60c",
+      "workingSha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-atlas-presence.log",
+      "status": "A",
+      "indexBlob": "151aa629bb0e439788d629953701f4c4655f46fd",
+      "workingSha256": "16eee9c6564bdcacee5bdf773a2fafa36872281fc229811322ebfb730a16265e"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-atlas.log",
+      "status": "A",
+      "indexBlob": "c255a49bda775d19b2c60c055634f9e04ad5274f",
+      "workingSha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-baseline.log",
+      "status": "A",
+      "indexBlob": "466c738bb5fb96ac469400bae7e03883b8be0f65",
+      "workingSha256": "c763648a7daf3bf6131997961f7b5d72bf749653300932e20509d02a8493d419"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-check-exits.jsonl",
+      "status": "A",
+      "indexBlob": "67b35459a4b0086b5edffe4ed971cff1bf588c7d",
+      "workingSha256": "ca721636bf636b8974761b07ccba073403bd28644321a56829c1932030c2e776"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-deck.log",
+      "status": "A",
+      "indexBlob": "e0a04f1ff06acc06857e9f840dc89109525b5efa",
+      "workingSha256": "3ba6f769a500594dc7ea7c99f2e6586c79900cd95f374bb4c63e7f5ae90feb9c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-full-object-proof.log",
+      "status": "A",
+      "indexBlob": "4bb7a1cbb1d1f1b76a9ca2a5dcfb6899c2751bcf",
+      "workingSha256": "1ea81b775b1bef1bd473e1ae198af1237d5d6f38b89d8544ac327eaf648dca0c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-lint.log",
+      "status": "A",
+      "indexBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "workingSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-measurement.json",
+      "status": "A",
+      "indexBlob": "ed7e1b91d7eea4055915eb4f64f2d062303393ca",
+      "workingSha256": "3b2d37292f4f7ab5ea0e6f1362b93dd80afd2e72f266b48feea36f07c6d131b5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-showcase.log",
+      "status": "A",
+      "indexBlob": "416bd071e23e40761c3bf5fa49331c98f9625a72",
+      "workingSha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-test-types.log",
+      "status": "A",
+      "indexBlob": "e2047beb60f825f42acafe73a3bc2c4b5b5342ee",
+      "workingSha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/checks/initial-reference-grammar-failure/union-tests.log",
+      "status": "A",
+      "indexBlob": "c8b9d95bd9af66d2e6d4b31e8b86c9a30a6ac7c5",
+      "workingSha256": "331f87e990b255132ae0de5c59ee6688a9da8a6f3d39c29793ea9fa8e6cf7789"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/filings.json",
+      "status": "A",
+      "indexBlob": "6c92d1a9e2a3e85d42c53ee7ec8e9acc34122a34",
+      "workingSha256": "79054f5f03a7daae5a83dc2f967250f1197d980c1526b3ae064583a17202aecf"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/independent-review/classical-higher-reference-successors-independent-20261203.json",
+      "status": "A",
+      "indexBlob": "1ae12f3fe3332c2b60e223ae627a031b8841bfdd",
+      "workingSha256": "0beaa4d60a1c77f446b4db31976609b794bcf956dd77b34856b7709bb8a84992"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/independent-review/classical-next20-independent-runtime-delta-20261203.json",
+      "status": "A",
+      "indexBlob": "ac243188ff23ac15e34c78da201e5330228377af",
+      "workingSha256": "7ff486e4f94e7ca2ea8dd7c6db51ad9f21574c61991bc3c842be944e1c2da762"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/authoring-proof.json",
+      "status": "A",
+      "indexBlob": "66c7de5b42810430c0c7cfe6aeb078f4666e2653",
+      "workingSha256": "139a4e1efc574e2e1d582269a10dc128ecf98534796cd9d881e7f81ce155bcde"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/cards.json",
+      "status": "A",
+      "indexBlob": "3c51f91e7893e7f7a6600b9d36b643efa55db62d",
+      "workingSha256": "a54246aa5800d06357c91da3bccf33dd9764ed2596848077770f2695733784f8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/classical-studies.json",
+      "status": "A",
+      "indexBlob": "783d3c102bcc355aa61ac15940eebfda97cf8250",
+      "workingSha256": "efc20e81ef4397e5afd1244a43e5bd0d57ad237e2d15d003a46fc80691e76bf0"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/filings.json",
+      "status": "A",
+      "indexBlob": "c524178279a289d57c98a6090c949296fb701066",
+      "workingSha256": "50fdde966b74e4b9f2ac5a1203b4fb91e9c8952f0e613f72d05800e5fffe0419"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/migration-proof.json",
+      "status": "A",
+      "indexBlob": "84383e01611d6d096637f3a09f913142e1e3fc57",
+      "workingSha256": "1a1ee1bec5fc92f89fcef71fc54a541fa558b8fe63d7cfcd704c8d25e779f1a1"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/initial-sixteen-task-draft/source-selection.json",
+      "status": "A",
+      "indexBlob": "5ca680e2db4541acc3f307ec7081dcf28297963a",
+      "workingSha256": "d31a060e3cfac2862584dab3aa64c374b3e7fbbbc660213b481bff21718202f1"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/local-acceptance.json",
+      "status": "A",
+      "indexBlob": "e8654ab79ae0f1bc2d5608281fc0cb9d29b932e3",
+      "workingSha256": "d1dd42e8784ed60f81be12bee12460279daec0a0664b54ea80fa47766e48fce9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+      "status": "A",
+      "indexBlob": "139f4fa7fa0b856e95afbccdc5f9a95ea69cd9c6",
+      "workingSha256": "7c666018803e7a68e691c4e7cf5f0bd5cb0e2781cdcfd4a9a911c8f424d406e8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/reference-successor-migration.json",
+      "status": "A",
+      "indexBlob": "68507241b66a52f4d0f94617b3ab69fd25ad6c6d",
+      "workingSha256": "e97a541292149998733f7646fa2bf12c8f281fa343eab80bca3ef15cef8a0eb0"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/resolved-exclusions.json",
+      "status": "A",
+      "indexBlob": "dabe6e44767ec1bfb5a58e65956d72940147edc6",
+      "workingSha256": "e345582818d8f07ff70de46abcd99106b298fdd1e71d0e46b25ae603d0ab0cd9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/source-selection-before-reference-format-successor.json",
+      "status": "A",
+      "indexBlob": "b991c2f55eb883e0b19d803e02f32ef4765f2fad",
+      "workingSha256": "63d8b159a49334806ccbd255223261925fa14a6d4d892394307a5bfa0cc6bfc0"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/source-selection.json",
+      "status": "A",
+      "indexBlob": "c5b06a225d00c8a5a70178932b26250f1315cbee",
+      "workingSha256": "7252232c89d416b55dcf0387ab6a2fcfc4cfaf51b3275abda687301f2801a1a4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/verify-preservation.cjs",
+      "status": "A",
+      "indexBlob": "3eee9fb9504d5c9da3b292b52746f67f3f4291ec",
+      "workingSha256": "689effcf31c304f2e4b72febb0611f5cc6cd0b4544007d80104c208ec5a65814"
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "status": "M",
+      "indexBlob": "0d804da3a521f362c94e830210d9d8248f246717",
+      "workingSha256": "b3acbe14861b61f25a56fd970b08f2d0e567604126908006e3420f97a72ce58a"
+    },
+    {
+      "path": "test/classicalSourceApproved2023To2025.test.tsx",
+      "status": "A",
+      "indexBlob": "5e27f38edc97b160c035565525407c15514a1766",
+      "workingSha256": "d354fa5baed84b9e53d08ad528c074c879fa2a9b53ecbd94044f7e0768b34995"
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "status": "M",
+      "indexBlob": "c19bac01ad5642edc6230e7b3bc11f892ec808ba",
+      "workingSha256": "df5b99ba1db04bac3796c3d619ef0e25a3a8e5f042644d6fff24a421686d5af0"
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "status": "M",
+      "indexBlob": "af02e427b15307a701bac4f921d5920273dc49b9",
+      "workingSha256": "a40f0ba95c0494fab6e24979f4b5242bdc1bf2218eb867a3d22ce7b73b44e03c"
+    }
+  ]
+}

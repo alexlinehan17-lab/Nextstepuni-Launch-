@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-03T12:13:19.555735+00:00",
+  "independentReceiptSha256": "0beaa4d60a1c77f446b4db31976609b794bcf956dd77b34856b7709bb8a84992",
+  "onlyChanges": [
+    {
+      "id": "clas-2023-hl-q11b",
+      "field": "questionRef",
+      "before": "2023 HL Q11b",
+      "after": "2023 HL Q11(b)"
+    },
+    {
+      "id": "clas-2024-hl-q11b",
+      "field": "questionRef",
+      "before": "2024 HL Q11b",
+      "after": "2024 HL Q11(b)"
+    },
+    {
+      "id": "clas-2025-hl-q11b",
+      "field": "questionRef",
+      "before": "2025 HL Q11b",
+      "after": "2025 HL Q11(b)"
+    }
+  ],
+  "allOtherAuthoredFieldsAndOrderUnchanged": true,
+  "authoredCards": 718,
+  "runtimeSuccessorPending": true
+}
