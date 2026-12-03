@@ -1,6 +1,6 @@
 {
   "at": "2026-12-03T00:32:02.843654+00:00",
-  "status": "Draft source successor: exact Q15 foreign-peoples canonical node corrected; remote canonical regeneration and final validation pending",
+  "status": "Draft source successor: precise Q15 canonical filing rebuilt through canonical generators; final local validation PASS; independent/source/approved review pending",
   "sourceCards": 11,
   "oldCardsFullyPreserved": 686,
   "sourceSourceChecks": "3 originalPDFs,23 fullpages,33 finalregions actually inspected; original packet hashes retained",
@@ -15,15 +15,18 @@
       "orphans": 0,
       "unparsed": 0
     },
-    "tests": "455 across6suites PASS, combining original4passed and focused2passed; original failures retained",
+    "tests": "455 across6suites PASS on the corrected canonical filing",
     "applicationTypes": "PASS",
-    "testTypes": "Pending rerun after question-kind narrowing and exact functions dependency link",
-    "lint": "PENDING",
-    "generatedObjectProof": "Pending off-Mac; old authored/runtime bytes and filings already pass exact append-only proof"
+    "testTypes": "PASS",
+    "lint": "PASS",
+    "generatedObjectProof": "PASS: every prior686 complete authored/runtime object and order unchanged; every new source field/figure exact; no other decks changed",
+    "correctedQ15CanonicalNode": "classical-studies-2-3, Attitudes Towards Foreign Peoples",
+    "logs": "logs/q15-canonical-final"
   },
-  "remoteChecks": "PENDING",
+  "remoteChecks": "Remote setup failed first on missing pinnedPyMuPDF, then on local-only paper-extract fixtures. No remote generated files imported. Mac AC power restored; exact verified local fixtures and canonical builders completed successfully.",
   "releaseAccepted": false,
   "sharedNumericCorrection": "Audit-owned, pending integration",
   "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass.",
-  "latestSuccessor": "q15-filing-successor.json"
+  "latestSuccessor": "q15-filing-successor.json",
+  "updatedAt": "2026-12-03T08:18:33.846830+00:00"
 }

@@ -1,0 +1,10 @@
+{"at": "2026-12-03T08:13:08.524906+00:00", "step": "deck", "exitCode": 0}
+{"at": "2026-12-03T08:13:10.273092+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-03T08:13:11.300590+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-03T08:13:12.077268+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-03T08:13:35.318086+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-03T08:13:36.609815+00:00", "step": "full-object-proof", "exitCode": 0}
+{"at": "2026-12-03T08:14:38.155937+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-03T08:15:22.583535+00:00", "step": "application-types", "exitCode": 0}
+{"at": "2026-12-03T08:16:33.463677+00:00", "step": "test-types", "exitCode": 0}
+{"at": "2026-12-03T08:16:34.141625+00:00", "step": "lint", "exitCode": 0}

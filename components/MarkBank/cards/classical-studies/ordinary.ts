@@ -12377,7 +12377,7 @@ export const CARDS: SecCard[] = [
     year: 2023, level: "ordinary",
     paperFileid: "LC008GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
-    id: "clas-2023-ol-q15", topicId: "classical-studies-2-1", conceptId: "alexander-great-julius-caesar-attitude-towards",
+    id: "clas-2023-ol-q15", topicId: "classical-studies-2-3", conceptId: "alexander-great-julius-caesar-attitude-towards",
     section: "B", questionRef: "2023 OL Q15",
     questionText: "Discuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered. Support your answer with examples of how the conquered were treated.",
     tariffModel: {"kind":"fixed"}, totalMarks: 50,
