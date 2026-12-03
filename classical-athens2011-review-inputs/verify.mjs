@@ -158,7 +158,8 @@ try {
       const controls = async state => {
         for (let i=0;i<3;i++) {await groups.nth(i).scrollIntoViewIfNeeded();await capture(`${name}-${state}-control-${i}`);}
       };
-      assert.match(await guidance.innerText(), /assessment is not finished|Assessment not finished/);
+      assert.match(await guidance.innerText(), flow === 'normal' ? /^No marks selected yet\./ : /^Assessment not finished\./);
+      assert.equal(await groups.locator('button[aria-pressed="true"]').count(), 0);
       await guidance.scrollIntoViewIfNeeded();await capture(`${name}-untouched-pending`);
       for (let i=0;i<3;i++) {
         const values=await groups.nth(i).getByRole('button').evaluateAll(nodes=>nodes.map(node=>Number(node.getAttribute('aria-label')?.match(/^Award (\d+) marks/)?.[1])));
