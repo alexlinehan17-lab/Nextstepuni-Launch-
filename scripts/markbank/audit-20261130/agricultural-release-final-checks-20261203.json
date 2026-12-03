@@ -1,0 +1,237 @@
+{
+  "at": "2026-12-03T11:08:10.113964+00:00",
+  "status": "PASS_FINAL_LOCAL_CHECKS",
+  "integrationHead": "d59e4c70dfbd09d95381f7c16f78572fab90a370",
+  "integratedMain": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "mainIntegratedOnce": true,
+  "tests": 509,
+  "suites": 7,
+  "firstRun": {
+    "passed": 500,
+    "failed": 9,
+    "cause": "Sparse-checkout source-map files absent after main integration; no app/test assertion changed."
+  },
+  "successor": {
+    "suite": "markBankAgriculturalScienceCompletion",
+    "passed": 65,
+    "failed": 0,
+    "fixtureRestoration": [
+      {
+        "path": "public/paper-answers/2010/LC024ALP000EV.pdf.json",
+        "sha256": "3835d6845dddf6c700afbdb27959f12b362de0fe8f58a6fe678b42109e7eb669"
+      },
+      {
+        "path": "public/paper-answers/2010/LC024GLP000EV.pdf.json",
+        "sha256": "930bf4063e8060dcf64ac71ce940de7a4eca2869599ee87ade107102051b05cc"
+      },
+      {
+        "path": "public/paper-answers/2010/LC024GLP000IV.pdf.json",
+        "sha256": "3b400832d831a339b6ce5b7d094aead46b5288537a7dbfc49122cb948424f2b0"
+      },
+      {
+        "path": "public/paper-answers/2011/LC024ALP000EV.pdf.json",
+        "sha256": "b913e327de19970b8d711356b09cf53e3a4b7165ecbfc66cb082207d82a26665"
+      },
+      {
+        "path": "public/paper-answers/2011/LC024ALP000IV.pdf.json",
+        "sha256": "c0495d1554f3556b8d6832748be568faab97fb5565c7e8ead44a1fbb8f986193"
+      },
+      {
+        "path": "public/paper-answers/2011/LC024GLP000EV.pdf.json",
+        "sha256": "fc3266bdb5e5742f8eacecc4d422d5b8b40fed87cc1ad4fa5f799d6d182145e0"
+      },
+      {
+        "path": "public/paper-answers/2011/LC024GLP000IV.pdf.json",
+        "sha256": "38b69c08ee107c41ab62d2def83354f0b66f8d460a7faefd8c68e39309195436"
+      },
+      {
+        "path": "public/paper-answers/2012/LC024ALP000EV.pdf.json",
+        "sha256": "18161fef4cb0950eabc1c216f286d57c55fa692d48a67957eb7b90e762047f54"
+      },
+      {
+        "path": "public/paper-answers/2012/LC024GLP000EV.pdf.json",
+        "sha256": "e0b6b7996608d6d4cbd87a2081b7ce544b8e88d319b05fdad8ef0666711b8a86"
+      },
+      {
+        "path": "public/paper-answers/2013/LC024ALP000EV.pdf.json",
+        "sha256": "af5487965fc7a0107c961158c395be0b145193a52816f6dcbeb585cabba543cc"
+      },
+      {
+        "path": "public/paper-answers/2013/LC024GLP000EV.pdf.json",
+        "sha256": "7239dbb9498db2abdc3ea7b3f3ec2e9f1b65189549bc1f1effd07bd1c0f187f3"
+      },
+      {
+        "path": "public/paper-answers/2014/LC024ALP000EV.pdf.json",
+        "sha256": "b25c0dad87109b2db664ac846813108a472c43060f647b48fc8a83fc2829b2fa"
+      },
+      {
+        "path": "public/paper-answers/2014/LC024GLP000EV.pdf.json",
+        "sha256": "fb9f22c6fb46314e35643e7daa3c3750e57f6025a3042421d2698f845791cd61"
+      },
+      {
+        "path": "public/paper-answers/2015/LC024ALP000EV.pdf.json",
+        "sha256": "b516e9849b8aaca5a72f169994838a42de4c6669f95994348e8504fd6ae8cdb8"
+      },
+      {
+        "path": "public/paper-answers/2015/LC024GLP000EV.pdf.json",
+        "sha256": "464449a52b2bbc74ec7f097eafa114ab93f735ec1ab5b64ec72be34f864c68a4"
+      },
+      {
+        "path": "public/paper-answers/2016/LC024ALP000EV.pdf.json",
+        "sha256": "17d293ea1752e97b5c7f8d14b439cd5f4fecf27e188c87f501560e2377e0064d"
+      },
+      {
+        "path": "public/paper-answers/2016/LC024GLP000EV.pdf.json",
+        "sha256": "d6f505bba16023f27835e5f55794ec2ca709b468980ef763f4e2359db70a7424"
+      },
+      {
+        "path": "public/paper-answers/2017/LC024ALP000EV.pdf.json",
+        "sha256": "2f6f1e7008d5b19aa2754f684ed36e6c46e1a549e7470198051679f58b90650b"
+      },
+      {
+        "path": "public/paper-answers/2017/LC024GLP000EV.pdf.json",
+        "sha256": "5be599cf25223db070b8de37bda06788afb8dff98021150ac6f5608b9b347863"
+      },
+      {
+        "path": "public/paper-answers/2018/LC024ALP000EV.pdf.json",
+        "sha256": "175acfebd36cbaec7046019e35e9fe2297ac8872fc586cba789fcea2f95abbc5"
+      },
+      {
+        "path": "public/paper-answers/2018/LC024GLP000EV.pdf.json",
+        "sha256": "9020b3ebcd3e3669f05d923e2d8ae4725c1933f1d99d1e27afbb53b648c25ce9"
+      },
+      {
+        "path": "public/paper-answers/2019/LC024ALP000EV.pdf.json",
+        "sha256": "8095afc19c3cc809b6819de84f8933bc05d05de565d616630eb688dbab4927a1"
+      },
+      {
+        "path": "public/paper-answers/2019/LC024GLP000EV.pdf.json",
+        "sha256": "d8a3992361e8f90c0aef5e4a95fed0278e2d6212bea50489e9c075b33c5d3572"
+      },
+      {
+        "path": "public/paper-answers/2020/LC024ALP000EV.pdf.json",
+        "sha256": "4a3fc09328d61e3a38fd9073ed0379e1d4db818e6e08496f10d1bb830f23c0c6"
+      },
+      {
+        "path": "public/paper-answers/2020/LC024GLP000EV.pdf.json",
+        "sha256": "48c724296bb25acf9066456f555bab3a909dbf4fb944b3fb60fd820bcc16d084"
+      },
+      {
+        "path": "public/paper-answers/2021/LC024ALP000EV.pdf.json",
+        "sha256": "04c90e5cce233946d91653c2f722b80cb7795bfaa904bee2b7fbeeb2e785e499"
+      },
+      {
+        "path": "public/paper-answers/2021/LC024GLP000EV.pdf.json",
+        "sha256": "3d0231ade9f1757a9d8aa263a6a38fe45cbb71ea56ad041d9b790875a2b32670"
+      },
+      {
+        "path": "public/paper-answers/2022/LC024ALP000EV.pdf.json",
+        "sha256": "cb17b26e88b93b7e92495c7700a43827bed3bc681fe00fe58ffb7af3d36e32da"
+      },
+      {
+        "path": "public/paper-answers/2022/LC024GLP000EV.pdf.json",
+        "sha256": "b397e51485c888a0749444aeecaeb33501bf52ec972565d35b0daf3b50cbf10e"
+      },
+      {
+        "path": "public/paper-answers/2023/LC024ALP000EV-deferred.pdf.json",
+        "sha256": "07aa557f01c760ab183aaaefd9961348b3ab7d9dda1ac21da3d92e553b974c72"
+      },
+      {
+        "path": "public/paper-answers/2023/LC024ALP000EV.pdf.json",
+        "sha256": "7e95143edfb8df0aa732f84357bf2f52b631846289bbd4055bbfc32f06755d33"
+      },
+      {
+        "path": "public/paper-answers/2023/LC024GLP000EV.pdf.json",
+        "sha256": "1bee94ea22cfadfdba31b475dc13449133024dcd07f4c5d9f11e1ec6af7ddd36"
+      },
+      {
+        "path": "public/paper-answers/2024/LC024ALP000EV.pdf.json",
+        "sha256": "751e6748e60b13330745d62d529d48831953365a596183e2dbfe64bd5aeed5b8"
+      },
+      {
+        "path": "public/paper-answers/2024/LC024GLP000EV.pdf.json",
+        "sha256": "6aafe6545a1aa640cc0376d82997bfa09cdb9e08663c3a793467754d16826207"
+      },
+      {
+        "path": "public/paper-answers/2025/LC024ALP000EV.pdf.json",
+        "sha256": "cf0c22e66d2747a07e8cceb4a65a18171ab0d8a0ddce32aa4b8bfb3ba93dd954"
+      },
+      {
+        "path": "public/paper-answers/2025/LC024GLP000EV.pdf.json",
+        "sha256": "59c4b066b79d8b14397503e6ed757fb48c815253c75fd6e9043d4a8dad80e135"
+      },
+      {
+        "path": "public/paper-answers/2026/LC024ALP000EV.pdf.json",
+        "sha256": "194fa6eab0d6cb3394a95a59d29856152a4102b06421905f6248f2d70d6b9b2b"
+      },
+      {
+        "path": "public/paper-answers/2026/LC024GLP000EV.pdf.json",
+        "sha256": "baf60ac48960477170ba0961591fd0cf41c92e0f621e413a6ac99adcb2532b88"
+      }
+    ],
+    "restorationSha256": "b2716d048daf74c000e8547a95adb2dd43b9b84ca56b8851e69de90aa6b6894f"
+  },
+  "checks": [
+    "canonical rebuild, no drops, generated bytes unchanged",
+    "2549 full objects: eight exact approved changes,2541 unchanged, all IDs/order exact",
+    "8GiB application types",
+    "12GiB test types",
+    "scoped eslint",
+    "verifier syntax",
+    "diff check"
+  ],
+  "logs": [
+    {
+      "check": "canonical",
+      "path": "/tmp/markbank-agricultural-final-canonical-20261203.log",
+      "sha256": "f5cb0f98aae76fac0cc04c60be08a4b01fc2fe93b244383137b0dc8f3fa3ea77"
+    },
+    {
+      "check": "generated-diff",
+      "path": "/tmp/markbank-agricultural-final-generated-diff-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "preservation",
+      "path": "/tmp/markbank-agricultural-final-preservation-20261203.log",
+      "sha256": "b046e4af206f53b7a5709bc372abe1f3a679b8534ad301a87ff5921222bae8f4"
+    },
+    {
+      "check": "tests",
+      "path": "/tmp/markbank-agricultural-final-tests-20261203.log",
+      "sha256": "82dbde72e2ffc937d3b30bbadd9a802a7a58bf14ee5cc3884b7512ee5aef36dc"
+    },
+    {
+      "check": "completion-successor",
+      "path": "/tmp/markbank-agricultural-final-completion-successor-20261203.log",
+      "sha256": "33234248d9f7f729353b22ce016bd1f94debf5c17b92cec0a29e4d102b76edbe"
+    },
+    {
+      "check": "app-types",
+      "path": "/tmp/markbank-agricultural-final-app-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "check": "test-types",
+      "path": "/tmp/markbank-agricultural-final-test-types-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "check": "lint",
+      "path": "/tmp/markbank-agricultural-final-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "verifier-syntax",
+      "path": "/tmp/markbank-agricultural-final-verifier-syntax-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "check": "diff",
+      "path": "/tmp/markbank-agricultural-final-diff-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "live": false,
+  "latestRequiredCi": "PENDING push of evidence commit"
+}

@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-03T00:34:22.815Z",
-  "base": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "at": "2026-12-03T11:02:35.286Z",
+  "base": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
   "approvedVisualAcceptance": {
     "status": "PASS_SCOPED_APPROVED_DESIGN",
     "receipt": "scripts/markbank/audit-20261130/agricultural-release-visual-20261203.json",
