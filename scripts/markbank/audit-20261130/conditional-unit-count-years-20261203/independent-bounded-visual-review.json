@@ -1,0 +1,127 @@
+{
+  "at": "2026-12-03T13:46:16.398082+00:00",
+  "status": "PASS_BOUNDED_ACTUAL_APPROVED_VISUAL_REVIEW",
+  "qa": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "source": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+  "run": 47116788351,
+  "artifactId": 15726397927,
+  "artifactSha256": "9803b9596a3273dd01139b91f1e144d3ef7759db751022b83ca8f220b5c6b3d2",
+  "sourceReceiptSha256": "6296f9e4697939e88491acaa0c19c83750fa9a086f534fb66c6d5e4a7ce4e9b9",
+  "artifactBindingSha256": "c2a98e4c0279b184f0138ca75517bb96e2b59d821fcb14889044e7faa6581194",
+  "cases": 32,
+  "allImageHashesVerified": 1182,
+  "errors": 0,
+  "writes": 0,
+  "actuallyViewedOriginals": [
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-question-0.png",
+      "sha256": "eef519ba953c3d0d784e4bce85b1cfed3e1678c6ba45b74f9bebc18ad0c18e7d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-question-1.png",
+      "sha256": "5ef2548ef5baf2c14dc511248447e54064b5b6abd29bb1be6df5fc4766f170c0",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-three-low-units-block-fourth.png",
+      "sha256": "1a143317473b781d5ba677b1455b962c62a4ea9b41635fbd5bb6d096f921ed30",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-reassigned-three-units-57-control-4.png",
+      "sha256": "5ee7d5fd2222af971270a4128e6a88635dc1529037e91108008eedffa3684b8f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-both-full-80-control-4.png",
+      "sha256": "aa63d3898bb4670dde7bc314203e7a5906396432314090e765c46fe079f05a80",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-changed-pending.png",
+      "sha256": "5e39560c4a52019c25cca1202c30b9d8eb8268fa7eb1adf87a18f2ada081a33b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q16-390-light-study-reassigned-three-units-55-control-4.png",
+      "sha256": "3ee5e4cee785ff17a55f00d39e594d7171ddd736db8eaf869ba981c7348f0dbc",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q16-390-light-study-explicit-zero-control-4.png",
+      "sha256": "3c588f6b79206ed53e3bb6d62b96701eb65ca9acda9497b5b53fad059aa2a8d7",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q14-1280-dark-normal-question-0.png",
+      "sha256": "c6c164d200e5c71155818ffb9ffa603f33e5b5000c976af2101c7e05d838b10f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q14-1280-dark-normal-one-confirmation.png",
+      "sha256": "588f56d9e389759dcc0343faa09242ff4ea9f57d1bb726bbddc946f3ca20194a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-hl-q15-1280-light-study-reassigned-three-units-55-control-4.png",
+      "sha256": "b7346d9fbcc7922d7a94054627dfff87b9221839247dd330d52e70dabcebfa78",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-hl-q15-1280-light-study-both-full-80-control-4.png",
+      "sha256": "6171a5f4fcbee0f73ded38b9c780e8b759b35a15269ba7449fce485bde42cded",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-hl-q15-1280-light-study-changed-pending.png",
+      "sha256": "977f7a16c8dace5c134a5c7482ea4d34fb89c130a8081342d246a085fdddd4aa",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q16-390-light-normal-question-0.png",
+      "sha256": "ced8bce2805b3911202e0ebea6f2747fc96bbe24f2836ec698effb47a639cdaf",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q16-390-light-normal-question-1.png",
+      "sha256": "1e40cb766692ace971ebd1d69ff3ea679bd8ca26cd781f044868ab4012ee882f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "d3b6ab84b43129509539d2f0b31d8b6afe2576db24fa66d4e6f90fd3c140ee17",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-hl-q12-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "7498137037745526b0588b0fd9e3d22606ca9ef98af1a44f673458b22c9146ff",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-hl-q15-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "b9246871ac6986e0b97cdb829e21ef98d699dea9a9d7e66e083a4d790bcc7bfa",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2024-hl-q14-1280-dark-normal-reassigned-three-units-55-control-4.png",
+      "sha256": "3124c464b971d56b57b4b866ddf23964560a87e1e90893c27f4c0c5f7a362f18",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-hl-q15-1280-light-study-explicit-zero-control-4.png",
+      "sha256": "de665331b2daf5176109d5d1cbe6e02092f954aa58e39971e281ee9a8a9a7cec",
+      "actuallyViewed": true
+    }
+  ],
+  "observations": [
+    "All four original tasks represented; both screen widths, light/dark and normal/Study states represented in the bounded selection.",
+    "2025 original full civilised/barbarian task and any-four-strands choice remain complete. Three low positive awards block fourth; explicit reassignment supports57/80 with quality12; both confirmed requirements support80/80.",
+    "2024 Q14 retains full god/goddess and Horace wording, one confirmation remains unfinished, quality10 caps incomplete assessment at55/80. Q16 full Tacitus quotation and modern Irish comparison are present on phone. Study55/80 and explicit0/80 remain distinct.",
+    "2026 Q15 preserves Parthenon OR Pantheon and significance of the same selected temple. Study55/80,80/80 and0/80 are coherent; changed confirmation clears affected awards and reports unfinished assessment.",
+    "Own 2025/2026 original source reader endings at200percent remain reachable; inspected final guidance includes the original complete ending sentences.",
+    "Neutral borders and ink selections remain visible; no decorative side accent, clipped action controls or confirmed visual defect in inspected captures."
+  ],
+  "scope": "Twenty actual original images inspected; this is bounded peer review, not owner whole1182-image acceptance. All1182 image hashes and32-case geometry/source/application/frame replay independently verified separately. No production import, live/account/native/persistence claim.",
+  "remaining": "Owner whole own-year visual review and authoritative next-batch import/CI/live gates. Do not import into512."
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T13:45:17.817393+00:00",
+  "status": "ARTIFACT_SOURCE_FRAME_AND_BOUNDED_REPLAY_PASS_VISUAL_PENDING",
+  "qa": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "source": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+  "artifactSha256": "9803b9596a3273dd01139b91f1e144d3ef7759db751022b83ca8f220b5c6b3d2",
+  "resultsSha256": "b09d0e978f6eb44e889b9a984a2cf6becad621a1b836bb039eed02b09afe4fc7",
+  "approvedFrameFiles": 23,
+  "replayedHunks": 17,
+  "sourceFixtures": 4,
+  "cases": 32,
+  "imageHashesVerified": 1182,
+  "errors": 0,
+  "writes": 0,
+  "geometryAllPass": true,
+  "scope": "Four2024\u20132026Higher fixtures exact07cc, prior source/PDF binding separately retained. Actual source/application stays120698. No full visual, production import or live acceptance inferred."
+}
