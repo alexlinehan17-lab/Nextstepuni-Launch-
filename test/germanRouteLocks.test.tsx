@@ -38,6 +38,18 @@ const button = (text: string) => screen.getAllByRole('button')
   .find(b => b.getAttribute('aria-pressed') !== null && (b.textContent?.includes(text)
     || (b.getAttribute('aria-label') ?? '').startsWith(`Award 1 marks for ${text} · `))) as HTMLButtonElement;
 
+// These common fields sit outside all three Family routes. A deliberate zero
+// completes their assessment without claiming an answer on a locked route.
+const assessCommon2012Fields = () => {
+  expect(guidance()).toContain('Your assessment is not finished');
+  for (const label of [
+    'Hannover · Live in', 'In a semi-detached house · Live in',
+    'They saw a dolphin · What made them change their way of life?',
+    'suffocate on a plastic bag · What made them change their way of life?',
+    'on a documentary/on TV · What made them change their way of life?',
+  ]) fireEvent.click(screen.getByRole('button', { name: `Award 0 marks for ${label}` }));
+};
+
 /** card id, route b's claim, one claim on route a, route b's marks, the condition quoted. */
 const ROUTED: Array<[string, string, string, number, string]> = [
   ['de-2021-hl-t2-2-b', 'everything', '… their day', 2, '“if only answer given”'],
@@ -66,6 +78,7 @@ describe('German route locks: route b ticked, route a locked', () => {
     reveal();
     fireEvent.click(button(routeB));
     expect(button(routeB)).toHaveAttribute('aria-pressed', 'true');
+    if (id === 'de-2012-ol-t2-1') assessCommon2012Fields();
     expect(guidance()).toContain(`You claimed ${marks} of ${c.totalMarks} marks`);
     const a = button(routeA);
     expect(a).toBeDisabled();
@@ -91,6 +104,7 @@ describe('German route locks: route b ticked, route a locked', () => {
     reveal();
     fireEvent.click(button('Family — 3 (people)'));
     expect(button('Family — 3 (people)')).toHaveAttribute('aria-pressed', 'true');
+    assessCommon2012Fields();
     expect(guidance()).toContain(`You claimed 3 of ${c.totalMarks} marks`);
     for (const other of ['Father/Husband/ Richard', 'Family — Parents', 'Family — Daughter']) {
       for (const b of screen.getAllByRole('button').filter(x => x.getAttribute('aria-pressed') !== null

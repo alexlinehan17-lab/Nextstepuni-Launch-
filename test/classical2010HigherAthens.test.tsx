@@ -129,7 +129,7 @@ describe('2010 Higher Athens keeps each own task and its complete published guid
     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} embedded={{ onAssessment }} />);
     expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
     chooseAllocation(0, 6);
-    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: true, assessmentPending: true });
     chooseAllocation(1, 8); chooseAllocation(2, 7);
     expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 21, marksAvailable: 35, touched: true });
   });
