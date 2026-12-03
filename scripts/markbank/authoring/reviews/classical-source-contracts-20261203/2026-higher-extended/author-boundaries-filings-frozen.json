@@ -1,0 +1,103 @@
+{
+  "frozenAt": "2026-12-03T11:40:27.732756+00:00",
+  "basis": "Own reading of seven complete original2026 pages; no2026legacy per-question assignments read for this packet. Earlier-year shared scoring issues known. Independent peer must freeze before reading this file.",
+  "tasks": [
+    {
+      "id": "clas-2026-hl-q11b",
+      "topicId": "classical-studies-0-3",
+      "additionalTopicIds": [
+        "classical-studies-0-4"
+      ],
+      "headings": [
+        "classical-studies-higher-odyssey",
+        "classical-studies-higher-aeneid"
+      ],
+      "coversAsks": 3,
+      "questionText": "(b) Answer one of the following questions.\n\n(i) Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid.\n\nOR\n\n(ii) Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.\n\nOR\n\n(iii) Evaluate the role of suffering in Virgil’s Aeneid.",
+      "stem": "Answer the questions which follow.\n\n‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’\n\n- Zeus, the Odyssey",
+      "boundary": "Propose one whole printed choose-one80 task with all three alternatives and common Zeus context. First two permit Odyssey and/or Aeneid, third Aeneid. Do not expand and/or into fixed combinations. File under both canonical epic nodes with full options; independent reviewer must reconcile the possible narrower Aeneid-only option boundary before import. Same80 grid for all.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    },
+    {
+      "id": "clas-2026-hl-q12",
+      "topicId": "classical-studies-3-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "coversAsks": 1,
+      "questionText": "Discuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living well. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes.",
+      "boundary": "One whole80 response. At leasttwo poems is an open evidence requirement, not a finite choice pool or separatepricedpart.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    },
+    {
+      "id": "clas-2026-hl-q13",
+      "topicId": "classical-studies-1-0",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "coversAsks": 1,
+      "questionText": "Assess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of ancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’ Philoctetes.",
+      "boundary": "One whole80 response. Both dramaticdevice andsocialreflection plus examples fromeitherprescribedtragedy. No combinations orperexamplecards.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    },
+    {
+      "id": "clas-2026-hl-q14",
+      "topicId": "classical-studies-2-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "coversAsks": 1,
+      "questionText": "Compare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support your answer with analysis of examples from your studied texts.",
+      "boundary": "One whole80 comparative response, bothrulers/peoples retained. Canonicalattitudes towardforeignpeoples, notmilitarytactics. Notprinted subdivisionsa/b; no unsupportedunitcountpenalty beyondsourcequalityrequirements.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "topicId": "classical-studies-3-1",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-temples"
+      ],
+      "coversAsks": 2,
+      "questionText": "Answer (a) and (b).\n\n(a) Describe the layout and design of the Parthenon or the Pantheon using architectural terms.\n\n(b) Explain the significance that the temple described in part (a) had for its society.",
+      "boundary": "One whole80 response includingboth unpricedparts. Parthenon/Pantheon samegrid/topic remainonechoice. Bothpartsrefer tosamechosentemple. Missingpart triggersmaximumTHREEpositiveunits plusquality10; fixed80.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    },
+    {
+      "id": "clas-2026-hl-q16",
+      "topicId": "classical-studies-1-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "coversAsks": 1,
+      "questionText": "The people that once bestowed commands, consulships, legions and all else, now meddle no more and long eagerly for just two things – bread and circuses.\n\nJuvenal, Satire 10\n\nDiscuss the political and social importance of spectacle to Roman society, based on your study of the Colosseum and the Circus Maximus.",
+      "boundary": "One whole80 response withfullJuvenalquote andbothColosseum/CircusMaximus. Keep politicalandsocialimportance, no splitbuildingsorpoints.",
+      "year": 2026,
+      "level": "higher",
+      "totalMarks": 80
+    }
+  ],
+  "commonScoring": "80=4x15development+20quality. Development0or3–15 with14–15/12–13/10–11/3–9 bands; quality0–20 with16–20High/11–15Good/1–10Low. Unit example permits continuation ofpreviouspoint. Fullsixcombined80bands retained.",
+  "conditionalOnly": [
+    "clas-2026-hl-q15"
+  ],
+  "conditionalRule": "SubdividedQuestion15 requiresbothaandb forfourthpositiveunit orqualityabove10. At mostTHREEpositiveunits andquality10 ifincomplete; noaggregate45proxy. Materialmaycount towardeitherpartifrelevantbutnot twice.",
+  "sourceTextNote": "The2026H6–8combined80descriptor actually prints Selects few/no evidence to support of their points and discussion. Preserve thissourcewording; do not copy the2025wordcorrection.",
+  "runtimeImported": false
+}

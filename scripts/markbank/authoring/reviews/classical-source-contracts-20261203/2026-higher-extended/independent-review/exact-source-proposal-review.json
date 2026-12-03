@@ -1,0 +1,268 @@
+{
+  "at": "2026-12-03T11:52:55.174637+00:00",
+  "status": "PASS_EXACT_SIX_SOURCE_PROPOSALS_2026_HIGHER_RUNTIME_PENDING",
+  "proposalSha256": "8441e851a0ced9f2b2b58cae33daab8a4fdff2d42229020062da3f015fe9cfde",
+  "independentFreezeSha256": "4b033bef2df75a4bcb1da34d1ef54fa6833ad1648a7cee827cccef8a4f21341a",
+  "independence": "Read source-inputs, source-pages, regions and actual seven full page images plus fourteen native regions only. No proposal, author filing, author boundary freeze or legacy row read for this packet. Status request named Q11b/Q15 and World of Heroes heading before independent review; this exposure disclosed. Semantic filings below derived from original prompts; exact canonical taxonomy IDs to be reconciled after freeze.",
+  "filingReconciliationSha256": "8930c98f6bf8a29823a71a7d4e140b5fed06f2cad9650ee575de64f755993f1f",
+  "filingReconciliation": [
+    {
+      "q": "12",
+      "from": "Power and Identity: Horace / living well (provisional semantic label)",
+      "to": "classical-studies-3-3 / Philosophy",
+      "reason": "The actual taxonomy explicitly puts Horace Odes/Epodes and living well in Philosophy of Mortality and Living Well. Exact source prompt carpe diem fits this node, not power."
+    },
+    {
+      "q": "14",
+      "from": "classical-studies-2-1 / political and military exploits (provisional)",
+      "to": "classical-studies-2-3 / Attitudes Towards Foreign Peoples",
+      "reason": "Actual taxonomy supplies a more precise category for the prompt treatment of Persians/Gauls. The assessed task compares treatment of foreign peoples, not campaign strategies."
+    }
+  ],
+  "q11bBoundary": "Accept one whole choose-one80 task. Alternatives i/ii allow Odyssey and/or Aeneid, iii Aeneid only; keep all three source alternatives together with common Zeus quotation, one fixed80 grid and both canonical text nodes under actual World of Heroes. A narrower third option does not force combinations or duplicate scoring. Do not prescribe both books in each answer.",
+  "fullPagesActuallyViewed": 7,
+  "regionsActuallyViewed": [
+    {
+      "key": "q11b-quotation",
+      "imageSha256": "31775c546d2c199e418b2aa9bf56cc8f0d4cc69ddddd874140b1d84b5befc0f8"
+    },
+    {
+      "key": "q11b-question",
+      "imageSha256": "f8fe74c4e191d3b63d9a54b6c75bd74a47e254e70725b75ab56161cc8fec3b94"
+    },
+    {
+      "key": "optional-allocation",
+      "imageSha256": "b1558019ac938938e50a5c4c42cb7e7e27a9fa62c53a69ad929f62795ed7d372"
+    },
+    {
+      "key": "q12-question",
+      "imageSha256": "4da950154742cff667f2e68462b81edf96ad25496d228c526c2b63c7f5176597"
+    },
+    {
+      "key": "q13-question",
+      "imageSha256": "b44b9a4120e95be544a2ab6f1bf111afe870144ea37697cfe7dd5d3c8e0c29ea"
+    },
+    {
+      "key": "q14-question",
+      "imageSha256": "66d91cc15fe562bd1f256879939e620670ad2e41f8dd26c854048dc05ac160da"
+    },
+    {
+      "key": "q15-question",
+      "imageSha256": "7c70fc2d1833face5e01f2de984745b267102de5f91c8d4076393ce4ac95939c"
+    },
+    {
+      "key": "q16-question",
+      "imageSha256": "a483da492dd4d50462887d70cbeac8fdcb572533875daae45bd5c9d53cf39cf1"
+    },
+    {
+      "key": "allocation-conditions",
+      "imageSha256": "685ab79aa2959f0c5d7959aecf4ca8e4c913ea62fad830c62c8dc6e861d74e43"
+    },
+    {
+      "key": "development",
+      "imageSha256": "a9a4857a543969259b15df79906546c838656aec5d550d7c752003b6b9745439"
+    },
+    {
+      "key": "quality",
+      "imageSha256": "1e3420f9159ae33f0a8328b2429e1171ec63435acc692678baa63d5f50da24b4"
+    },
+    {
+      "key": "unit-example",
+      "imageSha256": "913cfedcd05bf3a0fec10c7ab71f5881679c141cea15bb4c8896bef5b7368b72"
+    },
+    {
+      "key": "combined-descriptors",
+      "imageSha256": "ad9c92bc7b47dbf437e67edf9a36a783a73afd03bdf5a3be66fe48a8d5bf4e3d"
+    },
+    {
+      "key": "zero-annotation",
+      "imageSha256": "c2dba6b9ca3acd22db97f8099d8bcfbf354fff8cb2473e9d250c3426464d5cc1"
+    }
+  ],
+  "independentPDFExtractionMatchesAll14Regions": true,
+  "checks": [
+    {
+      "id": "clas-2026-hl-q11b",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "89eac6a99ba98412eb47c61156724e37905c8f31eda69669b92a2c7f8266a99b"
+    },
+    {
+      "id": "clas-2026-hl-q12",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "341aa81f976d1291039c315d3580c5a2b2672c4d47f079140e628c068d605fe3"
+    },
+    {
+      "id": "clas-2026-hl-q13",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "b838f5eb310beff500b471b62627f1159b32200f286cc93aa63e242e0d27b934"
+    },
+    {
+      "id": "clas-2026-hl-q14",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "253dc7752d9b5d89d2f29a22a59184a565d512a64110bf87d98dad634f4a4e3a"
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "7e088385f564de59600d032b198456562c1110cba75c41ae141c8b130702167a"
+    },
+    {
+      "id": "clas-2026-hl-q16",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndReconciledFilingsExact": true,
+      "cardSha256": "7a24d879f2023c9a6cf7d385827d03325367899b62f5f82a5660c21a2c012f46"
+    }
+  ],
+  "guidanceReadAndVerified": [
+    "Own2026 bands14–15/12–13/10–11/3–9 and16–20/11–15/1–10, explicit zero,4x15+20.",
+    "Complete development, quality and combined80descriptor words/punctuation verified against PDF region text; only whitespace/bullet layout normalized. This source actually includes support of, structured in Good Quality, irrelevant details and at most/basic.",
+    "Four-unit continuation example retains previous-point extension OR new point; not four different compulsory themes.",
+    "Full common Zeus quotation and three original alternatives11b; wholeHorace task12; completePhiloctetes line13; foreign-peoples comparison14; same selected temple in both15parts; completeJuvenal quote and both spectacle buildings16."
+  ],
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "sourceDisposition": "Original 2026 Higher paper and scheme file IDs, pages and PDF hashes are pinned. No recording or video. Public source links remain a runtime/live check.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S2",
+      "sourceDisposition": "Seven complete pages and fourteen exact regions actually inspected. The first Q13 crop clipped the final Philoctetes line; its predecessor is retained and a wider, actually inspected successor includes the full line.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S3",
+      "sourceDisposition": "No required illustration for these six essay tasks. Complete original text remains available in source readers; approved phone/laptop readability is still required.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S4",
+      "sourceDisposition": "Q11b retains the complete common Zeus quotation and all three alternatives. Q16 retains the complete Juvenal quotation. Q12 requires at least two poems; Q13 both dimensions of the Chorus; Q14 both rulers/peoples; Q15 both parts for the same selected temple.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S5",
+      "sourceDisposition": "Six whole 80-mark tasks are proposed. Q11b is one full choose-one pool, with and/or permissions unchanged. Its narrower Aeneid-only option remains an explicit independent boundary-review question. No combinations of texts, poems or temples are generated.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S6",
+      "sourceDisposition": "No gap-fill or word bank. All original prompts retained.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S7",
+      "sourceDisposition": "The original four-unit continuation example and all six combined-80 descriptor rows are retained; they are guidance, not separately priced factual answers.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S8",
+      "sourceDisposition": "Four independent development units of 15 plus overall quality of 20. The example expressly allows further development of a previous point; four distinct themes are not required.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S9",
+      "sourceDisposition": "Full conditions, development and continuation example in the first unit; exact development guidance for each further unit; quality guidance plus the clearly labelled combined-total descriptors. No invented answer pool.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S10",
+      "sourceDisposition": "Runtime gates and author review notes remain outside student content. Original source spelling and punctuation remain, including the actual 2026 support of wording.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S11",
+      "sourceDisposition": "Whole 80 = 60 development + 20 quality. Q11 whole-paper 120 and Section B 200 remain distinct from Q11b own 80. The five optional questions are alternatives, never a 400-mark required task.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S12",
+      "sourceDisposition": "No marking-scheme solution drawing. Original guidance table and continuation example remain available as source material.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S13",
+      "sourceDisposition": "Explicit zero plus development 3–15, bands 14–15/12–13/10–11/3–9; quality 1–20, bands 16–20/11–15/1–10. Q15 incomplete: at most three positive development units plus quality10, fixed80.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S14",
+      "sourceDisposition": "All common extended-answer guidance, the four-unit example and combined80 descriptors are included. No model essays or factual examples are invented.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S15",
+      "sourceDisposition": "All six question texts independently compared with own original-region words and punctuation, ignoring only whitespace and the separately represented 80-mark label. Native source binding inspection complete; independent peer exact review pending.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S16",
+      "sourceDisposition": "Long quotations, alternatives and complete guidance require approved phone/laptop light/dark scrolling and source-reader checks before import acceptance.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "MATHS",
+      "sourceDisposition": "No Maths content or formulas. Original print remains available.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O1",
+      "sourceDisposition": "Original apostrophes, slash forms, literal OR, and/or and dash in the Juvenal quotation retained. No unsupported vectors.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O2",
+      "sourceDisposition": "No Accounting content. Original apostrophes in author/text names and possessives retained.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O3",
+      "sourceDisposition": "All five numeric rows, full guidance and source readers need approved four-mode review. No visual acceptance claimed from original-source inspection.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O4",
+      "sourceDisposition": "No app-added underlining, new frame or decorative accent rail. Original emphasis remains in original printed material.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T1",
+      "sourceDisposition": "Q15 maximum THREE units is a count of positive development awards, not a 45-mark aggregate spread over four positive units. No unsupported application of this subdivided-question condition to Q14.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T2",
+      "sourceDisposition": "Q15 requirements are unpriced confirmations of its own two parts, not a new mark allocation. Changes must invalidate incompatible assessments and require reassessment.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T3",
+      "sourceDisposition": "Published4x15+20 is explicit. Original source decisions frozen before peer review. The inventory-verified filing successor corrects guessed Odyssey/Aeneid heading slugs to World of Heroes without changing canonical0-3/0-4.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T4",
+      "sourceDisposition": "Unit permitted values exactly0,3–15; quality0–20. IncompleteQ15 at mostTHREE positiveunits/quality10; fixed80. Shared owner must test pending versus explicit zero, condition changes, and full-mark bypass.",
+      "scope": "Source review only"
+    }
+  ],
+  "requiredBeforeRuntime": [
+    "Q15 incomplete requires at mostTHREE positive development units AND quality10, fixed80. Four lower positive units under45 must be rejected; no aggregate-only proxy.",
+    "Source-bound unpriced ownpart confirmations, reassessment afterchanges, explicitzero versuspending, no full-mark bypass, supported shared metadata.",
+    "Exact compiler/preservation, ownAtlas/Practice, approved phone/laptop light/dark guidance/readers/scoring, latest-main CI and serialized liveproof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}
