@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-03T13:29:11.584265+00:00",
+  "status": "STOPPED_BEFORE_FIXTURES_OR_HEAVY_WORK",
+  "message": "Initial guard assertion free >=8GiB failed. df and os available-space measurements subsequently inspected; no deletion or guard relaxation.",
+  "subsequentShutilFreeBytes": 13486374912
+}
