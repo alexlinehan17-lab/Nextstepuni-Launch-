@@ -1,0 +1,334 @@
+{
+  "previousRun": 47080134970,
+  "run": 47086444719,
+  "scope": "Supplemental representative review after exact approvedCSS restoration. Previous accepted source/MarkBank captures reused only by identicalSHA; new/changed selected captures require actual inspection. AllownAsk captures selected.",
+  "rawCaptures": 308,
+  "distinctRawCaptures": 211,
+  "selectedRawCaptures": 120,
+  "sameAsPreviouslyInspected": 84,
+  "newOrChangedSelectedRaw": 36,
+  "newOrChangedSelectedDistinct": 33,
+  "unchangedSelected": [
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-own-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-parts-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-page-1-region-3.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-own-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-parts-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-10-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-20-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-zero.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-page-1-region-3.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-selected-answer-viewport.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-left.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-right.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-zero.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-region-3.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-selected-answer-viewport.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-left.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-right.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-10-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-20-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-zero.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-3.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-selected-answer-viewport.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-own-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-parts-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-1.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-own-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-parts-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-10-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-20-of-20.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-zero.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-1.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-selected-answer-viewport.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-left.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-right.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-zero.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-last-figure-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question-ask-visible.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-region-1.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-selected-answer-viewport.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-returned-practice.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-enlarged.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-left.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-right.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-region-1.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-region-2.png",
+    "ordinary2023Labels/clas-2023-ol-q11aii-390-light-selected-answer-viewport.png"
+  ],
+  "groups": {
+    "4f58dee2a91155021ad9bc4bfe6e26ad078812cd4e0333d78a39528e981efcb2": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-outward-link.png",
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-zero.png"
+    ],
+    "9d99efacd4f3802a2e8954c789597d4a294f9c7185dadf97051a2eaa27645cf9": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-10-of-20.png"
+    ],
+    "5685b1caac6319f21308df14d536bd61b843f7ee942f6e0254fee899f84f67b0": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-20-of-20.png"
+    ],
+    "804b2d46bf32cd00d9777c46441ca2838ef2ce89ac1c0f991b660537fe3dd3ee": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-ask-visible.png"
+    ],
+    "64a20db1bea512f96c4942d53fe5e474ebb691e80b6c885154c407fbe64d4463": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-page-1-region-2.png"
+    ],
+    "597401bd7a130826d89a6321a65ff808366227ca25552b9db519bc7879e54a65": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer-viewport.png"
+    ],
+    "ef1a43bb450e1673b3a72809e4787a8a264564e536dbb506a404c49884c9a405": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-outward-link.png"
+    ],
+    "692a6df758de157ff8b7625cbc2eaeeeeb6893a6b340f26ee4278940e0c5d402": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-outward-link.png"
+    ],
+    "14fd4174ae0337ddda204374e2956a507f4a23919242b66f05849d04855f2b24": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-own-ask-visible.png",
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-parts-practice.png"
+    ],
+    "495940a1a0817a4c825a2866f4d236bd1f3e91ebaeb955d6168f72e6bc9c36f1": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-10-of-20.png"
+    ],
+    "8cd24d916d9850ef2fe0a554f2c4b88a00773aa6d1ed71beb2dcdc9ba8fba1dc": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-20-of-20.png"
+    ],
+    "7da4f108ef35b84b21a9bb8277e418ac2bac9b5005f3497d9beb106c8e63651f": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-outward-link.png"
+    ],
+    "d5e2de6ca7f43a7cc2df946ab96f3cf1275f48be23c5ea741e32b67235030775": [
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-own-ask-visible.png",
+      "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-parts-practice.png"
+    ],
+    "77d2e2dfa0c33e52b4658836d54eb35ada4f8647280f03c8a25dc900b5dcd8f1": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-outward-link.png"
+    ],
+    "f0d263b76326e6add3d40c42166563b83e45dcffa069593da52946843d22d4fe": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-10-of-20.png"
+    ],
+    "8af7cc28994b8892c3dc648493717bb5e6edf6db9c4665d904d1b6212462c29b": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-20-of-20.png"
+    ],
+    "5369252139b28630d158dd88db7c53b0ab825ef556be8420704f7f5f1aec01a1": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-zero.png"
+    ],
+    "46be71dc6aee058c1e276c8039a60000edcac4545c128964b1f023f654f99e76": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-2.png"
+    ],
+    "b387a3d0c92c2d424dbde6625708d49373d3bb77d59dad3f59a281c0b3a99070": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-selected-answer-viewport.png"
+    ],
+    "a3f9c6c4fcd31cbf3b582d464b70fb02f14fb5e54918a1c4cc7adc4bf10b6973": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-outward-link.png"
+    ],
+    "1f1ccbd1563c61014452dabbd1d35eb12c5b7aae9c2f6e153ef96ee312581fb3": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-outward-link.png"
+    ],
+    "53108ff1f6300c3e339aa495855c103621656fdc24fb3fc81ca6fc98ac55ae61": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-own-ask-visible.png"
+    ],
+    "861ab56522e849942bb44b40bfd66b7e830e052a3d8b505d0baa73b90195638a": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-parts-practice.png"
+    ],
+    "4db1fffbbd9ebb603fbd9d343d8853bc74eecfe38dd8ab426b4724b67723a1e4": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-10-of-20.png"
+    ],
+    "4d09b5e410cdc0a753f29c733f8301000c3435eb95904d5a09c1a382c89952d6": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-20-of-20.png"
+    ],
+    "13a7875f06d4e416ef6c763c683d6a0e62c7a47d15870e2e7f96449372086447": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-outward-link.png"
+    ],
+    "51c5c7464e74a0f7052d0b0a7efd68644666a9eefd96c0b2e71fa0361545a78b": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-own-ask-visible.png"
+    ],
+    "4e9ae5dce9739c38b4413421412a5f4a5f51a5bb9f62075d46bc4d343b25b6a3": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-parts-practice.png"
+    ],
+    "a223c49fb96d2a91d279049c24badf60715416c8128b5b36ce3572ebd411405f": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-10-of-20.png"
+    ],
+    "22ebca13bb4b4a8cb1e057c1b535263db493187d4feac1026970ee29a7f70da5": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-20-of-20.png"
+    ],
+    "8448136813514b56a9b8b235ae8b27c79fd670f5e0ce566edc8ea9cdfdf5d870": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-zero.png"
+    ],
+    "cc845ee4d4678166fd2519230b7fea3a52db1899d2c99918bf6e58d377e7c842": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-last-figure-visible.png"
+    ],
+    "9b32197ceb6f6eb2114c89c84146805167f832a42178d5b5632079d5de4df2fb": [
+      "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question-ask-visible.png"
+    ]
+  },
+  "sheets": [
+    {
+      "path": "inspection/390-01.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-outward-link.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-own-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-20-of-20.png"
+      ],
+      "sha256": "f9afb6d6a25d71d8353cc6f498bc701b3e5d46c43ba8a12faae14d62e381098b",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/390-02.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-outward-link.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-own-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-outward-link.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-own-ask-visible.png"
+      ],
+      "sha256": "c32b58cd70bd3d406caddcc71441a3ecf3c586643be6cf60962c6452439f8c29",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/390-03.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-outward-link.png"
+      ],
+      "sha256": "f9e1aecf118f6a0c706ac045f56f006234769e17158a782a37a52fb64248882b",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/390-04.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-own-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-20-of-20.png"
+      ],
+      "sha256": "4fdad5cc358a34726a228f4e458718facacbf85ea5d1b4627e463a112015c6ac",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/390-05.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-zero.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question-ask-visible.png"
+      ],
+      "sha256": "bfbf32fe2d2acbb82d6323a352f608b7e415805ba48ac9f71ec75467edba4499",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-01.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-outward-link.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-10-of-20.png"
+      ],
+      "sha256": "d3e299839ac3ae57c3dc3f58abcd104c528b9541325a780023583f09f3a2f010",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-02.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-ask-visible.png"
+      ],
+      "sha256": "5a312bd922add6a31546672f40b68ff31ae14c2201a663c00d8e039a34aca952",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-03.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer-viewport.png"
+      ],
+      "sha256": "3437a43cfd6b5fb142a6f43f748a1297be5b109c39940578720798f1102e53aa",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-04.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-outward-link.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-outward-link.png"
+      ],
+      "sha256": "eee28d3e8f11e12771ebd7243e0ce7878f6b037f9ebd1ebe741f519632daa838",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-05.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-20-of-20.png"
+      ],
+      "sha256": "5c01873f0370d5d7346105d554fe3ccbf1c95f023f69a916148338373a3c2348",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-06.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-zero.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-2.png"
+      ],
+      "sha256": "87532e05881ee73a326bb39e9d8dc102580d545612b373ec7660e8feea8f080f",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    },
+    {
+      "path": "inspection/1280-07.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-selected-answer-viewport.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-outward-link.png"
+      ],
+      "sha256": "6361b09cd22f9266a8d9dff2426d8ffe33b6d27e4e6c231c1bee1f10cd2e447a",
+      "actuallyInspected": true,
+      "finding": "Own ask and reference readable in restored approved row. MarkBank labels/zero10/20/source readable. ImageZ purple band remains exactoriginal."
+    }
+  ],
+  "rawCapturesRepresentedByInspectedHashes": 207,
+  "distinctCapturesRepresentedByInspectedHashes": 114
+}

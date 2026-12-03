@@ -1,0 +1,175 @@
+{
+  "status": "APPROVED_DESIGN_REPRESENTATIVE_VISUAL_PASS",
+  "at": "2026-12-03T10:40:50.610719+00:00",
+  "qaHead": "51ef3d7e40d920d420c7fc0ce7dd82d4540ba058",
+  "run": 47086444719,
+  "browserCases": 8,
+  "componentTests": 4,
+  "frameFiles": 26,
+  "frameReference": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "sourceChange": false,
+  "rawCaptures": 308,
+  "distinctCaptures": 211,
+  "newDistinctActuallyViewed": 33,
+  "nativeSheetsActuallyViewed": 12,
+  "selectedIdenticalToPreviouslyInspected": 84,
+  "rawRepresentedByActualInspectionHashes": 207,
+  "distinctRepresentedByActualInspectionHashes": 114,
+  "geometry": [
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-own-ask-geometry.json",
+      "sha256": "eb451579b5b08f2918b28272ba7a84ef5ac889ee30828cb6b2fbb639f6d30d71",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11ai",
+          "width": 275.765625,
+          "left": 919.453125,
+          "right": 1195.21875,
+          "height": 63,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 363.453125,
+          "text": "Write the names of the four architectural elements labelled in Image Y."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-own-ask-geometry.json",
+      "sha256": "eb451579b5b08f2918b28272ba7a84ef5ac889ee30828cb6b2fbb639f6d30d71",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11ai",
+          "width": 275.765625,
+          "left": 919.453125,
+          "right": 1195.21875,
+          "height": 63,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 363.453125,
+          "text": "Write the names of the four architectural elements labelled in Image Y."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-own-ask-geometry.json",
+      "sha256": "6e85cc21e761c5be3f1279df7faf20e904d43767146748d9df647f6e2300f6aa",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11ai",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 42,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 305.21875,
+          "text": "Write the names of the four architectural elements labelled in Image Y."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-own-ask-geometry.json",
+      "sha256": "6e85cc21e761c5be3f1279df7faf20e904d43767146748d9df647f6e2300f6aa",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11ai",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 42,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 305.21875,
+          "text": "Write the names of the four architectural elements labelled in Image Y."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-own-ask-geometry.json",
+      "sha256": "4822fddfb6956b41becf3e85a8927743d9e68bed4fe5df8cd173d1be7b022eae",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11aii",
+          "width": 350.109375,
+          "left": 845.109375,
+          "right": 1195.21875,
+          "height": 42,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 289.109375,
+          "text": "Write the names of the four architectural elements labelled in Image Z."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-own-ask-geometry.json",
+      "sha256": "4822fddfb6956b41becf3e85a8927743d9e68bed4fe5df8cd173d1be7b022eae",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11aii",
+          "width": 350.109375,
+          "left": 845.109375,
+          "right": 1195.21875,
+          "height": 42,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 289.109375,
+          "text": "Write the names of the four architectural elements labelled in Image Z."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-own-ask-geometry.json",
+      "sha256": "f35249efd435fad0f8d65149e861e457906c6cd6bce99716740b58c6cca9d437",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11aii",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 42,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 305.21875,
+          "text": "Write the names of the four architectural elements labelled in Image Z."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-own-ask-geometry.json",
+      "sha256": "f35249efd435fad0f8d65149e861e457906c6cd6bce99716740b58c6cca9d437",
+      "values": [
+        {
+          "id": "clas-2023-ol-q11aii",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 42,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 305.21875,
+          "text": "Write the names of the four architectural elements labelled in Image Z."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "ExactapprovedAtlasCSS restoration resolves recorded phone width failure. Ownprompt fullwidth342px on390; no rowoverflow.",
+    "Both question/image choices, source readers, pan/zoom and0/10/20 marking retained.",
+    "Two ImageZ own-ask-visible captures precede ownask in viewport; the actual adjacent atlas-parts-practice captures show the complete ownask and Practice control in both phone themes and were actually viewed. Capture filename alone is not visibility proof."
+  ],
+  "notClaimed": [
+    "All otherdistinctcaptures manuallyinspected",
+    "LatestmainCI or live/native acceptance"
+  ],
+  "previousReceiptSha256": "616da5925e09ab37476b805da7da1ea8dad872329bf3bfa696e4d7be27935ed6",
+  "visualManifestSha256": "5aa8edee3454dc85bcdca21839eed829a134a9d53dd8bfb05a15a610b9327869"
+}
