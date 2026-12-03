@@ -1,0 +1,8 @@
+{"at": "2026-12-02T11:04:06.451784+00:00", "step": "build", "exitCode": 0}
+{"at": "2026-12-02T11:04:09.089926+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-02T11:04:10.403831+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-02T11:04:10.823994+00:00", "step": "source", "exitCode": 0}
+{"at": "2026-12-02T11:05:33.877294+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-02T11:06:40.031211+00:00", "step": "types", "exitCode": 0}
+{"at": "2026-12-02T11:07:50.460827+00:00", "step": "incoming-main-proof", "exitCode": 1, "cause": "Sparse checkout omitted unchanged incoming Lithuanian map files; canonical/source/tests/types had passed. Exact merged-index bytes restored.", "restoredPaths": ["public/paper-answers/2024/LC550ALP000EV.pdf.json", "public/paper-answers/2024/LC550ALP000IV.pdf.json", "public/paper-answers/2025/LC550ALP000EV.pdf.json", "public/paper-answers/2025/LC550ALP000IV.pdf.json", "public/paper-topic-answers/2024/LC550ALP000EV.pdf.json", "public/paper-topic-answers/2024/LC550ALP000IV.pdf.json", "public/paper-topic-answers/2025/LC550ALP000EV.pdf.json", "public/paper-topic-answers/2025/LC550ALP000IV.pdf.json"]}
+{"at": "2026-12-02T11:08:45.407237+00:00", "step": "incoming-main-proof-retry", "exitCode": 0, "result": "All35incomingmainfiles exact after eight sparse map files restored; all516acceptedobjects/joins exact."}

@@ -32,7 +32,7 @@ export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
     if (Number.isFinite(only)) return price(only);
   }
   const one = group.claimMax === 1;
-  const choice = one ? 'One of these'
+  const choice = group.responseSlotsOnly ? `${group.claimMax} valid ${one ? 'point' : 'points'}` : one ? 'One of these'
     : group.claimMax === group.options.length ? `All ${group.claimMax} of these` : `Any ${group.claimMax} of these`;
   // Options priced one by one (a full answer and the part of it the scheme
   // also credits): the menu pays the best one claimed, at its own marks. A
@@ -65,7 +65,10 @@ const GENERIC_MENU_LABEL = /^(?:The answers the scheme accepts|Any \d+ of the an
 export function menuLabel(row: Pick<MarkRow, 'verbatim' | 'group'>): string | null {
   const label = row.verbatim.trim();
   const options = (row.group?.options ?? []).map(option => option.trim());
-  if (!label || !options.length) return null;
+  if (!label) return null;
+  // An explicitly open task may print only the requirement, with no example
+  // answers. Its complete guidance is still needed above the response slots.
+  if (!options.length) return row.group?.unlistedAnswersOnly || row.group?.responseSlotsOnly ? label : null;
   if (options.includes(label)) return null;
   if (label.startsWith(options[0].slice(0, 30))) return null;
   if (GENERIC_MENU_LABEL.test(label)) return null;

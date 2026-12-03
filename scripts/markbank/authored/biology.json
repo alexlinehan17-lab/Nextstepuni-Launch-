@@ -2245,7 +2245,39 @@
   ],
   "notes": "Reviewed 2026-10-12 against the paper and scheme; ledger bio_review_2025_hl.py.",
   "year": 2025,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-question",
+   "displayInline": true,
+   "label": "2025 HL Q13(c)(iii)",
+   "title": "Question and required context",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.1344040924996134,
+      0.4513064133016627,
+      0.9156278801536164,
+      0.47007125890736345
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.1814455248744781,
+      0.5546318289786223,
+      0.7593831226228158,
+      0.6104513064133017
+     ]
+    }
+   ],
+   "sourceFileid": "LC025ALP040EV.pdf",
+   "attribution": "© State Examinations Commission",
+   "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+  }
  },
  {
   "id": "bio-2025-hl-q13-c-iv",
@@ -31069,22 +31101,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "Explain the term diploid.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Two copies of each chromosome (in the nucleus) or chromosomes in pairs or two sets of chromosomes",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(d) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q3-f",
@@ -31096,22 +31134,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "Outline one function of mitosis in humans.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Growth or repair tissue or replace tissue (cells)",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(f) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q3-g",
@@ -31123,22 +31167,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "Give one example of a human cell not produced by mitosis.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Sperm or egg or gamete or sex cell",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(g) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q4-e",
@@ -38977,22 +39027,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "Name the stage of mitosis shown in the diagram.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Anaphase",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(a) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q3-b-fig",
@@ -39004,22 +39060,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis. (a) Name the stage of mitosis shown in the diagram.",
   "questionText": "Justify your answer at part (a) above.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Spindle (or X) shortening or spindle contracting or chromosomes pulled apart or chromosomes moving to the poles",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(b) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q3-c-fig",
@@ -39031,16 +39093,16 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "Identify the part labelled X in the diagram.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Spindle",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
@@ -39053,7 +39115,13 @@
     "meaning": "Spindle",
     "askedInThisQuestion": true
    }
-  ]
+  ],
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(c) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q3-e-fig",
@@ -39065,22 +39133,28 @@
   "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
   "questionText": "What is the diploid number of this cell?",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "6(3) + 2"
+   "kind": "questionTotal"
   },
-  "totalMarks": 3,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Four",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q3: 6(3) + 2."
    }
   ],
   "notes": "Reviewed 2026-10-13 against the paper and scheme; ledger bio_review_2021_hl.py.",
   "year": 2021,
   "level": "higher",
-  "figureKey": "biology-2021-hl-q3-mitosis"
+  "figureKey": "biology-2021-hl-q3-mitosis",
+  "unpricedSection": {
+   "label": "Q3",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q3(e) only. The published allocation is shared across Q3."
  },
  {
   "id": "bio-2021-hl-q14-b-i-fig",
@@ -70578,22 +70652,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Cheek cell",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(a) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-b",
@@ -70605,22 +70685,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Amoeba",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(b) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-c",
@@ -70632,22 +70718,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Root hair",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(c) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-d",
@@ -70659,22 +70751,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Red blood cell",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(d) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-e",
@@ -70686,22 +70784,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Xylem",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(e) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-f",
@@ -70713,22 +70817,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Sperm",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(f) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q5-g",
@@ -70740,22 +70850,28 @@
   "stem": "A selection of different cells is shown below.",
   "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "7+7+2+4(1)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 7,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Neuron",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
    }
   ],
   "notes": "Each lettered box under a drawing is its own part; the drawing it names is shown in the question's own print. Reviewed 2026-10-14 against the paper and scheme; ledger bio_review_2020_ol.py.",
   "year": 2020,
   "level": "ordinary",
-  "questionFigureKey": "biology-2020-ol-q5-cells"
+  "questionFigureKey": "biology-2020-ol-q5-cells",
+  "unpricedSection": {
+   "label": "Q5",
+   "totalMarks": 20,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q5(g) only. The published allocation is shared across Q5."
  },
  {
   "id": "bio-2020-ol-q6-a",
@@ -96533,20 +96649,20 @@
   "questionRef": "2017 HL Q12(b)(i)",
   "questionText": "In the context of natural selection, explain how numbers in a population remain relatively constant despite the production of many offspring.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "3(4) + 3(3) + 3(2)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 12,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Competition or struggle for scarce resources",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
    },
    {
     "id": "r2",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Best adapted (best suited) survive or non-suited don’t survive",
     "marks": null
    },
@@ -96559,7 +96675,13 @@
   ],
   "notes": "Reviewed 2026-10-24 against the paper and scheme; ledger bio_review_2017_hl.py.",
   "year": 2017,
-  "level": "higher"
+  "level": "higher",
+  "unpricedSection": {
+   "label": "Q12(b)(i) and (ii)",
+   "totalMarks": 27,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q12(b)(i) only. The published allocation is shared across Q12(b)(i) and (ii)."
  },
  {
   "id": "bio-2017-hl-q12-b-ii",
@@ -96570,16 +96692,16 @@
   "questionRef": "2017 HL Q12(b)(ii)",
   "questionText": "The son of a haemophiliac father was not haemophiliac. Explain in detail how this situation might have arisen.",
   "tariffModel": {
-   "kind": "orderedSplit",
-   "notation": "3(4) + 3(3) + 3(2)"
+   "kind": "questionTotal"
   },
-  "totalMarks": 24,
+  "totalMarks": 0,
   "rows": [
    {
     "id": "r1",
     "kind": "point",
     "verbatim": "Haemophilia gene recessive and sex-linked",
-    "marks": null
+    "marks": null,
+    "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
    },
    {
     "id": "r2",
@@ -96589,7 +96711,7 @@
    },
    {
     "id": "r3",
-    "kind": "alt",
+    "kind": "point",
     "verbatim": "Mother — XNXN or XNXn",
     "marks": null
    },
@@ -96615,7 +96737,13 @@
   ],
   "notes": "Six printed answers, six responses on the ladder. The scheme sets the Y's dash as a small raised glyph, which the text layer reads as \"_\" (\"XnY_\", \"Y_\"). Reviewed 2026-10-24 against the paper and scheme; ledger bio_review_2017_hl.py.",
   "year": 2017,
-  "level": "higher"
+  "level": "higher",
+  "unpricedSection": {
+   "label": "Q12(b)(i) and (ii)",
+   "totalMarks": 27,
+   "allocationSource": "scheme"
+  },
+  "practiceFocus": "Q12(b)(ii) only. The published allocation is shared across Q12(b)(i) and (ii)."
  },
  {
   "id": "bio-2017-hl-q12-c-i",

@@ -1,0 +1,15 @@
+{
+  "generatedCards": 516,
+  "authoredCards": 516,
+  "sevenAuditRepairsReproduced": true,
+  "preExistingManualDifferencesPreserved": [
+    "clas-2023-hl-q1b",
+    "clas-2023-hl-q8b",
+    "clas-2023-hl-q9b",
+    "clas-2024-ol-q1c",
+    "clas-2025-ol-q10c"
+  ],
+  "manifestNotReplaced": true,
+  "cropVisualCheckPending": false,
+  "threeRegionsVisuallyChecked": true
+}

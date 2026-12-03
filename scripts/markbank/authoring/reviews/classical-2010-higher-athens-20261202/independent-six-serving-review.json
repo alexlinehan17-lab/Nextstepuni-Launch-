@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-02T19:21:55.129817+00:00",
+  "status": "SIX_CONCRETE_SOURCE_OBJECTS_ACCEPTED_RUNTIME_CALLBACK_SUCCESSOR_REQUIRED",
+  "draftSha256": "b7e41ab8b7bb3837ec9a405d2f00c4edb1c4886e70e4694b88d9a6ddf62f62e4",
+  "sourceProofSha256": "0a0883c27ad4f8bd45619a0efb3d98465659c2f195b0c062615c13e981b44913",
+  "priorFiveSha256": "fd0aef39b83f4849b11fdd484f7591ba091bcabd6c804be42f7b7eedb29737ab",
+  "previousFiveFullObjectsExact": true,
+  "newCard": "clas-2010-hl-t1iia",
+  "cards": 6,
+  "optionalPracticeMarks": 200,
+  "ownReaderBindings": 23,
+  "newCardOwnReaderBindings": 4,
+  "exactQuestionFullGuidanceWordsAndParagraphs": true,
+  "fiveOriginalEventsAndCombinedUnequalQualification": true,
+  "allocationContract": "Exact neutral12/12/11 permitted integer user-assessment values, with full original guidance and general instruction as unpriced context. No named event prices or invented intermediate descriptors.",
+  "filings": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own evaluation of Athenian democratic government and its conduct of war."
+    },
+    {
+      "id": "clas-2010-hl-t1iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Assesses the role of the named Athenian statesman/general Alcibiades in the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own reasoned evaluation of the named Athenian statesman and his political/military actions; either stance allowed."
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own account of the named Battle of Amphipolis and its military events."
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own political consequences of the named battle for the course of the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Explicit official historical-writing/source-analysis dimension of Power and Identity, independently adjudicated after initial blind gap; retains2010legacy1."
+    }
+  ],
+  "sourceVisualEvidence": "Replayed17unchanged accepted crops/2PDFhashes and source-region text; previous independent source images actually viewed. No fresh runtime screenshot acceptance.",
+  "requiredSuccessor": "Hold runtime acceptance until checked isolated successor to1d3 fixes both normal and studyReview manual-grade incomplete numeric reporting. Untouched/partial must stay0/0 unassessed; explicit completed0/0/0 reports0/35.",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

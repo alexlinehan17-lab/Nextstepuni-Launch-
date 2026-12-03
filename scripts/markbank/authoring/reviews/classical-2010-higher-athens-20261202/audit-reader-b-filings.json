@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-02T18:08:31.375571+00:00",
+  "reader": "Codex audit B",
+  "readerAReadBeforeFreeze": false,
+  "filings": [
+    {
+      "id": "t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "The own task evaluates democratic government and Assembly decision-making in war, a direct exercise of political power."
+    },
+    {
+      "id": "t1iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "The own task asks the political and military role of the named statesman and general Alcibiades."
+    },
+    {
+      "id": "t1iib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "The own task evaluates the character and conduct of the named political/military leader Alcibiades."
+    },
+    {
+      "id": "t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "The own task is the battle and the positions, movements and deaths of the two named military leaders."
+    },
+    {
+      "id": "t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "The own task asks the political and military effects of the battle and deaths of the two leaders on the war/peace settlement."
+    },
+    {
+      "id": "t1iv",
+      "heading": null,
+      "legacyTopic": "1",
+      "reason": "The own task evaluates historical writing, source method and narrative qualities, not the political/military events themselves. No current eight-heading historiography label fits; keep a canonical gap rather than file by the book subject."
+    }
+  ]
+}

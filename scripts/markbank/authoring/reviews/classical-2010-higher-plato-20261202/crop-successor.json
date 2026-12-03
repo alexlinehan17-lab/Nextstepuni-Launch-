@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-02T17:22:10.032247+00:00",
+  "initialPreflight": "FAIL: overlap-only crop began above prior line bounding-box bottom, PDF text extraction included isolated p and g descenders; initial visual inspection did not identify these tiny fragments.",
+  "initialDraftSha256": "837ca90cd8b2623e83628f0acaad8e5c86c90324f45947197db01890bd376bc0",
+  "successorDraftSha256": "73cd18ec4818607b532533787d65ec6b1a6515e0403ae2130e6c663449917e71",
+  "onlyChange": "Tighten shared overlap top boundary .8465\u2192.8478 into measured white gap. Remove exactly preceding p g extraction fragments from one guidance row; original printed overlap instruction unchanged. All8questions/totals/other rows and7otherfullobjects exact.",
+  "originalCrop": {
+    "name": "shared-overlap-instruction",
+    "file": "shared-overlap-instruction.png",
+    "source": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+    "sourceSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+    "page": 17,
+    "region": [
+      0.18,
+      0.8465,
+      0.9,
+      0.866
+    ],
+    "sha256": "2b1691ba10797a25e54a109056679d89242fec618a45931dcd482404584d5e04",
+    "actuallyViewed": true,
+    "viewedAt": "2026-12-02T17:20:03.824474+00:00",
+    "finding": "Complete own source fragment with clean white-space boundary; no neighbouring ask or answer. Named context excludes prior task verb. Shared overlap instruction includes no other answer."
+  },
+  "successorCrop": {
+    "name": "shared-overlap-instruction",
+    "file": "shared-overlap-instruction.png",
+    "source": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+    "sourceSha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead",
+    "page": 17,
+    "region": [
+      0.18,
+      0.8478,
+      0.9,
+      0.866
+    ],
+    "sha256": "d2a66d12da2b20d49c073348a6b4159cd34bb89c009ac5b520cb34c5a7ef0594",
+    "actuallyViewed": false,
+    "viewedAt": "2026-12-02T17:20:03.824474+00:00",
+    "finding": "Complete own source fragment with clean white-space boundary; no neighbouring ask or answer. Named context excludes prior task verb. Shared overlap instruction includes no other answer."
+  },
+  "initialMatcherAndDiagnosticImportFailureRetained": true,
+  "guardChanged": false,
+  "actualSuccessorInspectionPending": false,
+  "actualSuccessorInspectionAt": "2026-12-02T17:22:37.283332+00:00",
+  "canonicalRowMatches": 17,
+  "canonicalPreflight": "PASS"
+}

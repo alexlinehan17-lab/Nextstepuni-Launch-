@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-02T19:31:38.618536+00:00",
+  "status": "INDEPENDENT_CODE_AND_OWNER_REGRESSION_EVIDENCE_ACCEPTS_CALLBACK_SUCCESSOR",
+  "commits": [
+    "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+    "8c86381c8c1d8d6617b21915fbb077521734815d"
+  ],
+  "sourceAndMaximaUnchanged": true,
+  "exactFileHashesReplayed": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "9baa964038af7a8808ecdb98172f1164ab477d33eb6ebfa78190a9978193ba3e"
+    },
+    {
+      "path": "test/markBankPublishedAllocations.test.tsx",
+      "sha256": "915e1731a79d16d99f2351a967879df0f0dc48d12d21ab5995cc6defe0e28364"
+    }
+  ],
+  "resolvedFinding": "All normal/study/embedded numeric reporting now stays0/0 until explicit complete placement; deliberate completedzero stays0/35. Manual grade preserved; study default and unfinished explanation explicit.",
+  "actualOwnerRegressionLogs": [
+    {
+      "path": "/tmp/markbank-allocations-callback-tests2.log",
+      "bytes": 257,
+      "sha256": "e745285a810732fb0ff9e8749afbde47173e778c9dcbac916f4ecea844bd16c4",
+      "tail": "\n RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130\n\n\n Test Files  8 passed (8)\n      Tests  318 passed (318)\n   Start at  19:17:10\n   Duration  58.67s (transform 15.87s, setup 193ms, import 14.93s, tests 41.14s, environment 1.96s)\n\n"
+    },
+    {
+      "path": "/tmp/markbank-allocations-callback-types2.log",
+      "bytes": 143,
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "tail": "\n> nextstepuni-app@0.0.0 typecheck:test\n> node --max-old-space-size=12288 ./node_modules/typescript/lib/tsc.js --noEmit -p tsconfig.test.json\n\n"
+    },
+    {
+      "path": "/tmp/markbank-allocations-callback-lint2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tail": ""
+    }
+  ],
+  "independentExecution": false,
+  "scope": "Independent exact-code and retained actual-test-log replay. Owner concrete canonical/runtime/current approved design/full preservation remain required.",
+  "runtimeConcreteAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

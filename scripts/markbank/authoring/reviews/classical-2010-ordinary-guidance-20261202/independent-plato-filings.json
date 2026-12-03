@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-02T15:42:49.462916+00:00",
+  "status": "FROZEN_BLIND_FILINGS",
+  "readerAFilingsRead": false,
+  "draftObjectsRead": false,
+  "contractsSha256": "785d93890e582d6a83b0cd088e2cd2693f568947b963301bcedd5a6256689f59",
+  "filings": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "marks": 25,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9ib",
+      "marks": 10,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "marks": 15,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9iia",
+      "marks": 30,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "marks": 20,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "marks": 20,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "marks": 30,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "marks": 35,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "marks": 15,
+      "heading": "classical-studies-ordinary-philosophy",
+      "retainedLegacyTopic": "classical-studies-legacy-9",
+      "reason": "This asks about the arguments or illustrative devices in Plato’s account of Socrates, including his ideal state; its subject is philosophy. The myth/simile are philosophical teaching devices, and the war/democracy questions concern his hypothetical state rather than a historical campaign or imperial identity."
+    }
+  ],
+  "scope": "Canonical umbrella filing only; preserve2010legacy specification. This does not claim current prescribed-text eligibility or approve assessment/runtime."
+}

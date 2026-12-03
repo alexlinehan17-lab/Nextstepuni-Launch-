@@ -1,0 +1,40 @@
+name: Biology audit release preservation
+permissions:
+  contents: read
+on:
+  pull_request:
+    paths:
+      - 'components/MarkBank/cards/biology/**'
+      - 'scripts/markbank/authored/biology.json'
+      - 'scripts/markbank/audit-20261130/biology-*.json'
+      - 'scripts/markbank/audit-20261130/verify-biology-release.mjs'
+      - '.github/workflows/biology-audit-release.yml'
+jobs:
+  biology-preservation:
+    if: github.head_ref == 'codex/markbank-biology-release-20261202'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Rebuild both Biology decks from canonical inputs
+        run: |
+          node scripts/markbank/build-deck.mjs scripts/markbank/authored/biology.json
+          git diff --exit-code -- components/MarkBank/cards
+      - name: Preserve every identity and unrelated card against the PR base
+        run: node scripts/markbank/audit-20261130/verify-biology-release.mjs
+        env:
+          AUDIT_RELEASE_BASE: ${{ github.event.pull_request.base.sha }}
+      - name: Upload full-object preservation evidence
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: biology-release-preservation
+          path: scripts/markbank/audit-20261130/biology-release-preservation-20261202.json
+          if-no-files-found: error
+          retention-days: 7

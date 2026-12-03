@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-02T17:47:31.098899+00:00",
+  "reviewer": "Codex audit independent source/assessment review",
+  "packetSha256": "1bffb454def096af4fcbdf9e344223a788219edb68f4a9a8f0170b3a91da142c",
+  "contractsSha256": "85c3b976882024e3a8cb4ea26305374beef8f8e6ac9e10d7bdbe394af4001e2c",
+  "ownCropsSha256": "132e35e1d13fa14857c2d0fbdfb02b0b714d15eaf644e6ed87067a25af546d86",
+  "pdfsReplayed": 3,
+  "cropHashesReplayed": 38,
+  "completeQuestionAndGuidanceMatches": 14,
+  "actuallyViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ia-review.png",
+      "sha256": "ebb18f1fc37412e01b871e9962fddef0dafd76e4486ecea88e7abcafdc9846ba"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ib-review.png",
+      "sha256": "c6a2ab4ea9fb1e69e71b1f45f2d5463b46a4e93a45af2bf42050bd20fb7f6166"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ic-review.png",
+      "sha256": "3d56bbd6766d299c8b2589da255bca0ca88896c5256d2ce7c4ea6c4fb2401f83"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iia-review.png",
+      "sha256": "843fe3f4742c065db2a3101f8ef485adeb6b345b05a1df891e17d25a17f945f1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iib-review.png",
+      "sha256": "bb102284b55a125c0750686073b82ae07ba6ed0978c1915a4d2bace0d8808e5a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iic-review.png",
+      "sha256": "27afbe112a38391cd163bff930ed4969e14f504910a33c7e88d1975c8e1c8527"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iiia-review.png",
+      "sha256": "8e65c6708117cd6650f0db1e35b3ceaa2cbc38358aff0c30ebe8334ebf798644"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iiib-review.png",
+      "sha256": "8176af7e0dec4be3cba6dc3e0c8666a0cefba011880d540ff4793c9f39436415"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iiic-review.png",
+      "sha256": "3ed6a711a92892f2f3274c5bd7177eff55661407432f0ea180516ddc0799e346"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iiid-review.png",
+      "sha256": "217fc4a5ef1161432fa929d61022e04af525502b273030625bcaabc4ca7efaff"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10iva-review.png",
+      "sha256": "e858855a46508807ef9c20a4c787b6e599e41dec81c5538fcdc73690e7080be6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ivb-review.png",
+      "sha256": "04e0c825541f9f570861d6ef9cc0dfeb3bf941d8b97835a7fe957e8a1a9858c5"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ivc-review.png",
+      "sha256": "09585291af68065df56b396f9efcb654e7740e6b5dd22e8fc2cebc74c94b8dd2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/t10ivd-review.png",
+      "sha256": "b88308c12629c1072d402e4d52c4efb3f9ba5f99d34629e9ab0c5aaeafbab27f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/photograph-e.png",
+      "sha256": "b08859b68a9ecf83a05ce05d2c2c7cf2a289730f23512d330426cd546a928142"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/photograph-f.png",
+      "sha256": "440b03b1b59a9ece15bd79754664f956c0888e453ed35ad480177cc3e1b608aa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/photograph-g.png",
+      "sha256": "cc00ea27f2388485c4458bbf8032cb2f25cedd786a0c47d31f40416fbaffa0fa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/photograph-h.png",
+      "sha256": "a270c3bb239a9a5c43646793a433a55a9f7311596519630baf4de530438aeadb"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/original-roman-credit.png",
+      "sha256": "1fdf4c8cc57addf3fd20be1159562dc2f765aa68f0c707cc7636ee3d0292eb31"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/general-valid-points.png",
+      "sha256": "871c5aeb28a9191f853c321e92d10062628fe3d8aabdf1b977d9921b9cb7c84c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/scheme-20.png",
+      "sha256": "a8e9f8c1cc8a70b20ebf1320b3af7b7fca973212be7f98cf84fee042644040c4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/paper-06.png",
+      "sha256": "912a98254671f9b09fb8a2d992877fd6bae90f6642c69da055ffb9dbe6379bda"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/scheme-19.png",
+      "sha256": "5559a990d9e8dd5470fc685daaff46d02d2c2eb1c33e66419db09d049b7cf4a2"
+    }
+  ],
+  "sourceVerdict": "All14 own questions/complete own guidance and necessary shared context accepted; all four full figures preserved, E excludes neighbouring D. Original outer2of4x50=100;14optional asks sum200.",
+  "assessment": {
+    "t10ia": "One15-mark matching task under CARD-STANDARD10c; five required lettered identifications B/C/D/E/F at3 each, never anyN or5new cards.",
+    "t10ib": "8+7 first/subsequent valid feature awards; complete open illustrative list, with qualifiers preserved.",
+    "t10ic": "7+7+6 for three significant features; reviewed3091 no-listed-example response contract appropriate only with full original Wheeler instruction and valid-other rule visible.",
+    "t10iia": "Fixed5 Hadrian.",
+    "t10iib": "Three5-mark features; preserve deep porch with rows of pillars as one compound feature and complete main/additional original list.",
+    "t10iic": "Published8+8+7+7 preserved; complete conditional affirmative guidance plus general valid-other instruction. Concrete runtime proposal remains required: do not present these as a mandatory agreement or invent a negative model answer, fragment the compound dome/opening/ceiling wording into independently priced terms, or substitute whole-total reference to avoid the allocation.",
+    "t10iiia": "Fixed5 Trajan’s Column.",
+    "t10iiib": "Fixed5 conquest of Dacia.",
+    "t10iiic": "Whole25 reference, description/function may be treated together; no invented split.",
+    "t10iiid": "Whole15 reference with complete two-sentence perspective guidance.",
+    "t10iva": "Fixed5 fourth style; preserve ordinal.",
+    "t10ivb": "Three10-mark features with complete original open list; keep related visual phrase intact.",
+    "t10ivc": "Single5-mark complete explanation lighten AND enlarge, no invented2+3.",
+    "t10ivd": "Whole10 reference; name OR clear identification plus knowledge, no finite painting pool or sentence prices."
+  },
+  "filing": {
+    "readerBFrozenBeforeA": true,
+    "readerBSha256": "4fc73b1795b433f392ed073574df319cf6d3d68ecf88a2a3a4cf63b1746040ae",
+    "readerASha256": "c36eeb69d0c5ac6fc64e1373da9c8b4e246e4d1eff4a461869266a8e64f1a055",
+    "blindAgreement": 13,
+    "blindDisagreements": [
+      {
+        "id": "t10iia",
+        "readerB": "classical-studies-higher-temples",
+        "readerA": "classical-studies-higher-power-and-identity"
+      }
+    ],
+    "adjudication": {
+      "id": "t10iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "reason": "On re-reading the exact own ask, the assessed answer is explicitly the emperor responsible, not a feature or evaluation of the temple. The Pantheon is necessary context; the word emperor makes historical identity the task. This reconsideration is recorded after comparison rather than rewriting the frozen blind filing."
+    },
+    "currentHeadingGaps": 9,
+    "gapsAreNotExclusions": true
+  },
+  "runtimeAuthored": false,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

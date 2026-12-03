@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-12-01T22:06:44.545Z",
+  "base": "152d69fa5b3d8483aa0db73fa73e26761b33b7ff",
+  "authoredCards": 516,
+  "runtimeCards": 516,
+  "changedIds": [
+    "clas-2021-ol-t8iia",
+    "clas-2021-ol-t8iib",
+    "clas-2021-ol-t8iic",
+    "clas-2021-ol-t8iid",
+    "clas-2022-hl-t10ivc",
+    "clas-2022-ol-t3ivb",
+    "clas-2023-hl-q10b"
+  ],
+  "unchangedFromPriorHead": 509,
+  "unchangedFromMain": 488,
+  "sourcePages": 15,
+  "exactAuthoredAndServedObjectsVerified": true,
+  "identitiesTotalsAndAtlasPreserved": true,
+  "fingerprints": [
+    {
+      "id": "clas-2022-hl-t10ivc",
+      "auditBaselineFingerprint": "fd80fda027e5d105afdde53f228592fe9261abdbd2a0e1f33021a8913eccdd8c",
+      "priorHeadFingerprint": "5514686ec5ae1f36a54b0651b1dcfc4cd5cf792b8b1bf8e17c306969822f0181",
+      "repairedFingerprint": "4be372a2aea28b62e002d8af6768c949f25581fbb6db535e4d4b5be30d1698ad"
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "auditBaselineFingerprint": "a3070a52530475fc7ccc987c32a4ac7e5e6aa571fc98de78d0cee7f6133001ce",
+      "priorHeadFingerprint": "3dfa739de633c55a732489d82b0002e575437cc93c9f00c9b99b1ff83ad0b24b",
+      "repairedFingerprint": "451226a76c6a9e085c12239d82a6cd1ec74614b7151e22124ae8cf3d1f88c4f6"
+    },
+    {
+      "id": "clas-2021-ol-t8iia",
+      "auditBaselineFingerprint": "f470e7f92b006af6b7b8d052ab65f20de241a79646c90dcaf48dece4b1b7cab9",
+      "priorHeadFingerprint": "2b655214691065d04b41c494157f64672f76caa53fac5fbaca65ab3a1e07eee2",
+      "repairedFingerprint": "ef290fd049f597e1e55badabf44c0a3804e56115db1c3658d8a432e8ebf018b6"
+    },
+    {
+      "id": "clas-2021-ol-t8iib",
+      "auditBaselineFingerprint": "8abf26f573a370e62745b540b6ab0f72df00a86661d31535870606fa18b1e325",
+      "priorHeadFingerprint": "8b73c701c89bd398f3f8732308e21ec56a619fbfbe8120ba35319ebf0b65af67",
+      "repairedFingerprint": "53c4cba49003860a53d019f4631e3f49fccd3b3d7e26e54042dd455cd1d3aade"
+    },
+    {
+      "id": "clas-2021-ol-t8iic",
+      "auditBaselineFingerprint": "5bcadce18a79295615e8055f6aeefcdb7f5fd4d518a0bfb2e7d935530709bb29",
+      "priorHeadFingerprint": "20ebce77d853bf844798104abec1ea52ef73168a4a6289455a15fd81abd9b076",
+      "repairedFingerprint": "d8d0e59016964ae5b6f32c1c07c495172dfe5d007cd678dba52c0987e1272b66"
+    },
+    {
+      "id": "clas-2021-ol-t8iid",
+      "auditBaselineFingerprint": "b6bd3cd39f2a02e1addcbc9a2214ebfdeeaec1d38e124ac1ff2d65e7f8afeb28",
+      "priorHeadFingerprint": "67f2b8d67e3c4e875dd8f4b70b609f261f7e0dfb618a5bdfb21dc3806e0ecb5e",
+      "repairedFingerprint": "44334502d7336d83eddfab103a989a464baf45b09f4f3a45605235a25736c845"
+    },
+    {
+      "id": "clas-2022-ol-t3ivb",
+      "auditBaselineFingerprint": "14656707898c69f6b3c5660635b0e8a03d37428d75e7e888cbd384c30b591c51",
+      "priorHeadFingerprint": "e8012732a7dc7603bfda3783a59eb0f27e149bf27acb23276e154231e4239821",
+      "repairedFingerprint": "74d0b16829a8808f5b146236b82ca30fa3423362a63f16a78d7d44e536e8d18d"
+    }
+  ],
+  "previousContentHash": "bd00ac45a662bb5d",
+  "newContentHash": "aaec9460b3157233",
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}

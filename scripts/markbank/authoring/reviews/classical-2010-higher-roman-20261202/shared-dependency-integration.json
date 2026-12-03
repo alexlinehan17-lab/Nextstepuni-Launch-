@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-02T18:43:43.019808+00:00",
+  "ownerBase": "1d69e6f20c4483810f0d9d6a0f907b3263fc04db",
+  "responseContractSource": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+  "responseContractLocalReplay": "9e25b1532346f7ee495e075a00a682d3fd50764d",
+  "importConflictResolution": "Added only isResponseSlotsOnlyGroup to the existing helper import; unrelated sourceBindingRegions/AncientGreek imports wait for495/main integration. All substantive shared hunks retained.",
+  "sharedHeadingSource": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "exactSourceFiles": {
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb",
+    "test/classicalStudiesExamTopics.test.ts": "657c81fda878a1c36c04e8555c86c6fea49368511f61fee20196ec5152fdde3b",
+    "scripts/markbank/serving-audit/classical-art-heading-20261202.json": "2443d85d700f089af563707157af3ea312cc8a8fd92634cb04d4660bf3ce5e74"
+  },
+  "filingGroups": "Append only Higher/Ordinary art IDs; all666existing askfilings exact.",
+  "generatedModelsNotCopied": true,
+  "runtimeChecksPending": true
+}

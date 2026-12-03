@@ -120,7 +120,7 @@ describe('required recording availability', () => {
     expect(onGrade).not.toHaveBeenCalled();
     fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(screen.getByRole('button', { name: 'Save 1 of 15 to Mark Bank' }));
-    expect(onGrade).toHaveBeenCalledOnce();
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: 'mus-2025-hl-l-q5-a-a', grade: 'got', marksClaimed: 1, marksAvailable: 1 });
     expect(within(screen.getByRole('status')).getByText(/Saved to Mark Bank: 1 part/)).toBeInTheDocument();
   });
 });

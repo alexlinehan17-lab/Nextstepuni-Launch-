@@ -155,13 +155,23 @@ const byPrintedOrder = (a: SecCard, b: SecCard) => {
   return 0;
 };
 
+/** The way from a question into Mark Bank practice on exactly its own cards. In the app the practice opens in place,
+ *  and Back returns to this topic (openInPlace.ts). */
+const PracticeLink: React.FC<{ cardIds: string[] }> = ({ cardIds }) => {
+  const openInPlace = useOpenInPlace();
+  return (
+    <a {...inPlaceLinkProps(markBankLinkForCards(cardIds), openInPlace)} className="ui-part ui-btn ta-parts-practise">
+      <span>Practise {cardIds.length === 1 ? 'this part' : `these ${cardIds.length} parts`} in the Mark Bank</span>
+      <Arrow meaning="forward" size={20} />
+    </a>
+  );
+};
+
 /** The parts of a printed question filed under one heading (atlasModel.ts), lifted from their Mark Bank cards. */
 const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpenTopic?: (id: string) => void }> = ({ sibling, topicId, onOpenTopic }) => {
   const asks = useMemo(() => asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n), [sibling]);
   const here = useMemo(() => asks.filter(a => a.topics.some(t => t.id === topicId)), [asks, topicId]);
   const [cards, setCards] = useState<SecCard[] | null>(null);
-  // In the app the practice opens in place, and Back returns to this topic (openInPlace.ts).
-  const openInPlace = useOpenInPlace();
   useEffect(() => {
     let cancelled = false;
     const ids = new Set(here.map(a => a.cardId));
@@ -221,11 +231,7 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
           ))}
         </div>
       )}
-      <a {...inPlaceLinkProps(markBankLinkForCards(here.map(a => a.cardId)), openInPlace)}
-        className="ui-part ui-btn ta-parts-practise">
-        <span>Practise {here.length === 1 ? 'this part' : `these ${here.length} parts`} in the Mark Bank</span>
-        <Arrow meaning="forward" size={20} />
-      </a>
+      <PracticeLink cardIds={here.map(a => a.cardId)} />
     </div>
   );
 };
@@ -234,12 +240,16 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   // The single model: when this question's parts sit under several headings, the card leads with the parts filed
   // under this one and keeps the whole printed question one tap away. So does an older row that lists a question
   // again (a question alias): its cards are filed on the question it stands for.
-  const splitParts = useMemo(() => {
-    if (!topicId || !isModelSubject(sibling.subjectId)) return false;
+  const practice = useMemo(() => {
+    if (!topicId || !isModelSubject(sibling.subjectId)) return { cardIds: [], splitParts: false };
     const asks = asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n);
-    const here = asks.filter(a => a.topics.some(t => t.id === topicId)).length;
-    return here > 0 && (here < asks.length || isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n));
+    const here = asks.filter(a => a.topics.some(t => t.id === topicId));
+    return {
+      cardIds: here.map(a => a.cardId),
+      splitParts: here.length > 0 && (here.length < asks.length || isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n)),
+    };
   }, [sibling, topicId]);
+  const { splitParts } = practice;
   const [wholeOpen, setWholeOpen] = useState(false);
   const [visible, setVisible] = useState(false);
   const [state, setState] = useState<CardState>({ s: 'idle' });
@@ -341,7 +351,10 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
       icon={saved ? <Check className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" focusable="false" />
         : <Plus className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" focusable="false" />} />
   );
-  const parts = splitParts && topicId ? <div className="ta-paper"><PartsOnThisTopic sibling={sibling} topicId={topicId} onOpenTopic={onOpenTopic} /></div> : null;
+  // Parts under several headings: the parts filed here lead. Every part under this heading: the printed question stays
+  // whole, with its choice and marks, and one link opens exactly its own cards in the Mark Bank.
+  const parts = splitParts && topicId ? <div className="ta-paper"><PartsOnThisTopic sibling={sibling} topicId={topicId} onOpenTopic={onOpenTopic} /></div>
+    : practice.cardIds.length > 0 ? <PracticeLink cardIds={practice.cardIds} /> : null;
   // How the marks are given (the Marking Lens): today's words, on the page in ink.
   const lensBlock = lens ? (
     <div className="ta-lens">

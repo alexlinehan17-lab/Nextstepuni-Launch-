@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-02T18:04:49.284326+00:00",
+  "reason": "Actual source-sheet inspection found the trailing comma only partly included in the named-context crop. Include its complete glyph, no additional word or task.",
+  "before": {
+    "name": "alcibiades-named-context",
+    "file": "alcibiades-named-context.png",
+    "source": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+    "sourceSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "page": 2,
+    "region": [
+      0.49095771898601365,
+      0.20792700050335883,
+      0.8438613309729489,
+      0.22436268481619284
+    ],
+    "sha256": "333d79a5803d413d8c300dffa685c1c2aced7a054539c5551a2318eed557b884",
+    "actuallyViewed": false
+  },
+  "after": {
+    "name": "alcibiades-named-context",
+    "file": "alcibiades-named-context.png",
+    "source": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+    "sourceSha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26",
+    "page": 2,
+    "region": [
+      0.49095771898601365,
+      0.20792700050335883,
+      0.8484841377494288,
+      0.22436268481619284
+    ],
+    "sha256": "fef960e6f5941a498cb29e90167a8a77b7c761f2d6e4cceee065c350c0e89ec4",
+    "actuallyViewed": false
+  },
+  "questionGuidanceAndMarksUnchanged": true,
+  "actualSuccessorInspectionPending": false,
+  "successorActuallyViewedAt": "2026-12-02T18:05:52.104171+00:00",
+  "finding": "Complete comma now visible, no following word or adjacent question."
+}

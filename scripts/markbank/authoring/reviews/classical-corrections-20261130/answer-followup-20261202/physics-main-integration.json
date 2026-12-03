@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T14:31:07.999684+00:00",
+  "main": "1a91cba0c743cc22c38bbfaba1e614e944b6ccdc",
+  "prior": "5e49c525caeda3bcfd4466378278a0b509095ca4",
+  "head": "3867af273903aeedb0ec120f2c7c77372d8b5358",
+  "status": "PASS",
+  "incomingFilesExactMain": 22,
+  "acceptedClassicalFilesByteExact": [
+    "scripts/markbank/authored/classical-studies.json",
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json"
+  ],
+  "baselineOtherSubjectsExactMain": true,
+  "newInlineDisplayOptInAbsentOnEveryClassicalSource": true,
+  "sharedReaderRegressionTestsIncluded": true,
+  "visualAcceptanceScope": "Previously inspected accepted Classical cards and approved frame; new inline path remains unused, no assertion that all shared code is visually unchanged.",
+  "uniquePassingTests": 640,
+  "suites": 27,
+  "initialTests": {
+    "passed": 639,
+    "failed": 1,
+    "cause": "136missinglocalDCGanchors; restored exactHEAD without runtimechanges",
+    "rerun": "Full107-testdeck suite passed; initial log retained"
+  },
+  "logs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-additions-release-20261202/repairs-physics-integration",
+  "twoSpecificTotalsApproval": "pending Alex"
+}

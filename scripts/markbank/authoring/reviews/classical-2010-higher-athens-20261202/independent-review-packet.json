@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-02T18:05:52.104171+00:00",
+  "scope": "Six 2010Higher Athens at War source contracts/200optional marks. Four whole-reference candidates and two explicit-allocation tasks requiring review; no runtime authored.",
+  "originals": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008ALP000EV.pdf",
+      "pages": [
+        2
+      ],
+      "sha256": "f738bcfa805e9936bdac88ddb227e69a5850370e179f41bcecc913386f485d26"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008ALP000EV.pdf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "sha256": "3cec7aac6123dc0fd43db03b5ce51bad4ef7d9034f37350db393db50200acead"
+    }
+  ],
+  "ownCrops": "own-crops.json",
+  "ownCropsSha256": "079220fc118e5c37c4dee662330033745121ed613b75979898415964ee5e83e2",
+  "sourceSheets": [
+    "t1i-review.png",
+    "t1iia-review.png",
+    "t1iib-review.png",
+    "t1iiia-review.png",
+    "t1iiib-review.png",
+    "t1iv-review.png"
+  ],
+  "generalInstruction": "general-valid-points.png",
+  "contracts": "assessment-contracts.json",
+  "contractsSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7",
+  "readerA": "reader-a-filings.json",
+  "readerASha256": "1f40a95e9e32691e267e0f6655b3729dbb7c45302614d811bd55d4ffb5daf643",
+  "readerAInstruction": "Freeze independent headings before opening author file. Do not force a current heading where the own task does not fit.",
+  "requiredChecks": [
+    "Six own questions,17unique crops,23prospective readerbindings; two answers continue across scheme pages. Preserve complete paragraphs/lists/qualifiers, not neighbouring source questions.",
+    "Questioni retains full government premise and both sides; no required equal treatment or invented prices.",
+    "ii(a)35at12+12+11 requires all five listed events, with second/third/fourth allowed to flow together. Never any3of5. Please assess the new shared response-slot contract when ready, preserving this complete requirement.",
+    "ii(b)15at8+7 permits either stance with evidence; no mandatory positive/negative balance or arbitrary phrase prices.",
+    "iii(a)35whole connected account, positions/movements/deaths; iii(b)15whole political consequence. Named BattleofAmphipolis context without neighbouring ask or answer.",
+    "iv50whole includes quoted question and full two-page historiography guidance. General valid-other instruction on every task. Faithful canonical filing required.",
+    "All25audit categories/section11; current approved design/runtime/live checks remain separate.",
+    "Named-context initialpartialcomma retained; successor includes entirecomma, no additional word or ask. All6final sheets andgeneral instruction actually viewed."
+  ],
+  "runtimeAuthored": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

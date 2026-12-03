@@ -1,0 +1,247 @@
+{
+  "reviewedAt": "2026-12-02T10:25:32.086Z",
+  "head": "534a24e3cd67ea1e873d36ab79cd478f42ee8ff0",
+  "base": "a35fae4f4e05c6d58790833fef37286d6f1a0c3e",
+  "scope": "19 answer follow-ups within existing28 repair IDs; independent source and whole-object comparison only",
+  "cards": 516,
+  "unchangedFullObjects": 497,
+  "changedIds": [
+    "clas-2021-ol-t8iib",
+    "clas-2021-ol-t8iic",
+    "clas-2023-hl-q10a",
+    "clas-2023-hl-q10c",
+    "clas-2023-hl-q9a",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-ol-q10d"
+  ],
+  "runtime": {
+    "cards": 516,
+    "changed": 19,
+    "allOtherFullObjectsExact": true
+  },
+  "sources": [
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+      "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+      "pdfPage": 3,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-03.png",
+      "imageSha256": "8b9a2cff49f011f54f771170d6e4637b3a82f47c91d8ad221fd13a6a0b06dc6f",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-03.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+      "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+      "pdfPage": 24,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-24.png",
+      "imageSha256": "4b3df8cd27d31c5b9f8c3262961b0cea68c162ca1d7fb75d435066ec8d446fed",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-24.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "pdfSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+      "pdfPage": 3,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-03.png",
+      "imageSha256": "20618b9466aad2ea3424a17523afaf93334352cd843d33d52690f3e33250cc16",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-03.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "pdfSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+      "pdfPage": 10,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-10.png",
+      "imageSha256": "7b036d847b264b3c9ef7c0ce621f688167161eeb16c936e9af0449474cca0382",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-10.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "pdfSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+      "pdfPage": 11,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-11.png",
+      "imageSha256": "6c0fd2f1136db83e6dd9d05689459fdc8310aa9a2d0b077e2aa2bfb3b68b7885",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-hl-scheme-11.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "pdfSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "pdfPage": 3,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-03.png",
+      "imageSha256": "20618b9466aad2ea3424a17523afaf93334352cd843d33d52690f3e33250cc16",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-03.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "pdfSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "pdfPage": 9,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-09.png",
+      "imageSha256": "9d884414bd824c5c1ecb1c25ea429563b51871d968b317cb0474840ba2ec3937",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-09.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "pdfSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+      "pdfPage": 10,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-10.png",
+      "imageSha256": "e4003cc0a44e7245f2339a7fe2d19ece566464d8fbca84b9c961340d852b7d05",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2023-ol-scheme-10.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "pdfSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "pdfPage": 3,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2024-ol-scheme-03.png",
+      "imageSha256": "7cc3539076adb601888bdea046e62721c16ad72796572c54e5eca981b3ed6637",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2024-ol-scheme-03.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "pdfSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "pdfPage": 8,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2024-ol-scheme-08.png",
+      "imageSha256": "21b4900dd19b9bf9567c59f4cec2d844e4b5a2db220e484b8e1694a68a056f58",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2024-ol-scheme-08.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "pdfSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPage": 6,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-06.png",
+      "imageSha256": "f3936cf1a3f03f6b86de7c6ef3a98f8bb84f89da307bd14cd23baf30923f75ae",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-06.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "pdfSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPage": 7,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-07.png",
+      "imageSha256": "5aae0f4e675ac6446eff9bb324bf3212b9e0b9fc28482ea073605d6e88c09793",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-07.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "pdfSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPage": 8,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-08.png",
+      "imageSha256": "02b70be7887e01af62ebc78f5666e4e9ed5c7a313c8df3d0c0d7439371b6c7ab",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-08.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "pdfSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPage": 9,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-09.png",
+      "imageSha256": "555b4676b063904965f6166d0d00af8d4effb383dad4ec485947c436e80f7aaa",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-09.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+      "pdfSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+      "pdfPage": 10,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-10.png",
+      "imageSha256": "b76e291a51047697cbeace978b8a2913b4aba3a70ec2e50cd4ae49b86e248b70",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-hl-scheme-10.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "pdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "pdfPage": 3,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-ol-scheme-03.png",
+      "imageSha256": "5b8bf633f3c55789d4ffe7221da8bf9b6b480518194d36ba1076ecb155acee42",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-ol-scheme-03.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "pdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "pdfPage": 11,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-ol-scheme-11.png",
+      "imageSha256": "80721d47e25819c9b6426ab41506d7d62f9dd6ffd2b10393fade854321ee1e01",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2025-ol-scheme-11.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    },
+    {
+      "pdf": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+      "pdfSha256": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+      "pdfPage": 23,
+      "image": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-23.png",
+      "imageSha256": "4062b2012afdfdba5beb4ff442321883847c2cdbe9573040b5fca304bf466571",
+      "text": "scripts/markbank/authoring/reviews/classical-corrections-20261130/answer-followup-20261202/2021-ol-scheme-23.txt",
+      "actuallyViewed": true,
+      "reviewer": "Serving: actual image inspection in this turn, before receipt timestamp"
+    }
+  ],
+  "originalPdfCount": 6,
+  "sourceQuestionWordingAndGeometryUnchanged": true,
+  "unchangedFiles": [
+    "scripts/atlas-model/filings/classical-studies.json",
+    "data/atlasModel/classical-studies.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "newTotalDeltas": [
+    {
+      "id": "clas-2023-ol-q9a",
+      "before": 4,
+      "after": 10
+    }
+  ],
+  "scoringFindings": [
+    "Printed point allocations, holistic bands and sparse permitted awards match the18 inspected scheme pages.",
+    "2023OLQ9(a)10=4emotion+3TextAphrase+3TextBphrase.",
+    "2025HLQ6(b) yes/no alone awards1; permitted0,1,4,6,8.",
+    "2025HLQ11(a)(i) retains all five descriptor bands and25 total.",
+    "2023HLQ9(b)2+2+3 and2025OLQ10(c)2\u20135 are explicitly printed, unchanged.",
+    "2021OL optional sketch is guidance, not an independent scored answer."
+  ],
+  "authoringNoteFinding": {
+    "id": "clas-2025-hl-q11aii",
+    "field": "notes",
+    "issue": "Preserved old note falsely says card carries paper40 despite actual15. Correct to explain40 comprises25+15. Runtime rows/total are correct; notes not emitted in runtime."
+  },
+  "acceptedSourceAndScoring": true,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false,
+  "remaining": "Owner final-main/requiredCI/approved exact-source visual and recorded scheme-only total-release decision remain. No owner checkout mutations."
+}

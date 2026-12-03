@@ -1,0 +1,101 @@
+[
+  {
+    "id": "clas-2010-ol-t9ia",
+    "ownSourceNames": [
+      "t9ia-question",
+      "t9ia-scheme"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 25,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9ib",
+    "ownSourceNames": [
+      "t9ib-question",
+      "t9ib-scheme",
+      "myth-named-context"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 10,
+    "publishedScoringContract": "one fixed10markpoint",
+    "sharedReferencePrerequisitePending": false
+  },
+  {
+    "id": "clas-2010-ol-t9ic",
+    "ownSourceNames": [
+      "t9ic-question",
+      "t9ic-scheme",
+      "myth-named-context"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 15,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9iib",
+    "ownSourceNames": [
+      "t9iib-question",
+      "t9iib-scheme"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 20,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9iiia",
+    "ownSourceNames": [
+      "t9iiia-question",
+      "t9iiia-scheme"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 20,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9iiib",
+    "ownSourceNames": [
+      "t9iiib-question",
+      "t9iiib-scheme"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 30,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9iva",
+    "ownSourceNames": [
+      "t9iva-question",
+      "t9iva-scheme"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 35,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  },
+  {
+    "id": "clas-2010-ol-t9ivb",
+    "ownSourceNames": [
+      "t9ivb-question",
+      "t9ivb-scheme",
+      "simile-named-context"
+    ],
+    "sourceProof": "../own-crops.json",
+    "originalGeneralInstruction": "../../general-valid-other-points.png",
+    "printedMarks": 15,
+    "publishedScoringContract": "whole-total reference with unpriced completeguidance; confidence0/0",
+    "sharedReferencePrerequisitePending": true
+  }
+]

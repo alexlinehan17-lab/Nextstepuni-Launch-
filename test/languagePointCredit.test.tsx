@@ -23,7 +23,7 @@ const fixture = (multiplier: 0 | 0.5 = 0.5): SecQuestionCard => ({
 });
 
 describe('source-defined language credit on point answers', () => {
-  it('labels and grades only the named response-language condition from the source', () => {
+  it.each([undefined, 0, 1])('preserves the source language condition with second numeric award %s', secondAward => {
     const card = fixture();
     card.answerLanguageRule = { ...card.answerLanguageRule!, penalizedLanguage: 'English' };
     const onGrade = vi.fn();
@@ -32,8 +32,11 @@ describe('source-defined language credit on point answers', () => {
     fireEvent.click(screen.getByRole('button', { name: /First fixture answer/ }));
     fireEvent.click(screen.getByRole('checkbox', { name: 'First fixture answer answered in English' }));
     expect(screen.queryByRole('checkbox', { name: /answered in another language/ })).not.toBeInTheDocument();
+    expect(screen.getByText(/Your assessment is not finished/)).toBeInTheDocument();
+    if (secondAward !== undefined) fireEvent.click(screen.getByRole('button', { name: `Award ${secondAward} marks for Second fixture answer` }));
     fireEvent.click(screen.getByRole('button', { name: 'Shaky' }));
-    expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ marksClaimed: 0.5 }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'shaky',
+      marksClaimed: secondAward === undefined ? 0 : 0.5 + secondAward, marksAvailable: secondAward === undefined ? 0 : 4 });
   });
 
   it('grades the actual Japanese two-reason task without inventing model answers', () => {

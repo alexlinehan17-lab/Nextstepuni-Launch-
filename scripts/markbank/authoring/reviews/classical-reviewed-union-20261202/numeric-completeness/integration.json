@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-03T08:16:21.046453+00:00",
+  "ownerCommit": "3721e24dc4844ae59f4eb1e41e17f33787237206",
+  "integratedCommit": "c3c73a00a",
+  "sessionSha256": "c623d460e08d3653bf4949fbb8199ac1d3109439a1362e3b823633ed4dd8e29b",
+  "realGeneratedCardProbe": {
+    "id": "clas-2023-hl-q10b",
+    "before": "4 failures,4 controls passed",
+    "after": "All8 normal/Study cases PASS with actual final generated card"
+  },
+  "tests": {
+    "distinct": 716,
+    "suites": 24,
+    "qualification": "First run715PASS/1allocation-copy precedence failure; original test retained. Specific published-allocation wording now precedes generic numeric guidance; focused59PASS includes that exact assertion and all final-card/shared numeric/Studio callbacks. No repeated tests counted twice."
+  },
+  "applicationTypes": "PASS",
+  "configuredTestTypes": "PASS",
+  "scopedLint": "PASS",
+  "logsOriginalSha256": {
+    "union-tests-before-copy-priority.log": "d07759ab9eba4b3731fd80cdcbfc2a833ebb7cc0935110c8bc13408f273dd39b",
+    "union-tests.log": "a436ec27f69eb838a56132f3ae145a3ca5d595a581a2ecf1bd18923f5ab51f8f",
+    "union-application-types.log": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+    "union-test-types.log": "2f54efff1427a7af7b36a797d8700cfcf249498656beecb184589ec70980d52e",
+    "union-lint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "union-check-exits.jsonl": "e05968d55aace9ed9f33c58534bfbda4802be88e1f96da5b135e5a4c4af89d3e"
+  },
+  "resolution": "Keep explicit published allocation guard plus numeric completeness and Politics guard; preserve published-allocation wording, manual grades, explicit zero, all card data and styles.",
+  "approvedVisualReview": "PASS_SCOPED_APPROVED_NUMERIC_ASSESSMENT: approved-visual-review.json;32cases/40distinctoriginals inspected/64exactduplicates",
+  "sourceDataChanged": false,
+  "releaseAccepted": false
+}

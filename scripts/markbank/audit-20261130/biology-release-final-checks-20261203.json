@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-03T10:24:28.305335+00:00",
+  "status": "PASS_FINAL_LOCAL_INTEGRATION",
+  "testedHead": "690cdfe94d91dafb96d81c2a2f42e956bb060b13",
+  "integratedMain": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "canonicalGeneratedDiff": "empty",
+  "preservation": {
+    "total": 6597,
+    "changed": 18,
+    "unchangedFullObjects": 6579,
+    "idsAndOrder": "exact"
+  },
+  "tests": {
+    "suites": 10,
+    "passed": 650,
+    "failed": 0
+  },
+  "applicationTypes": "PASS (8 GiB)",
+  "testTypes": "PASS (12 GiB; exact tracked sparse fixtures restored)",
+  "scopedLint": "PASS",
+  "nodeSyntax": [
+    "scripts/markbank/build-deck.mjs",
+    "scripts/markbank/audit-20261130/verify-biology-release.mjs"
+  ],
+  "diffCheck": "PASS",
+  "logs": [
+    {
+      "path": "/tmp/markbank-biology-final-canonical-20261203.log",
+      "sha256": "33a1dac730bffbf37b0e5ec0c54e42c717f01f9524539fb0a676e20df82f225a"
+    },
+    {
+      "path": "/tmp/markbank-biology-final-preservation-20261203.log",
+      "sha256": "303e3d47ef4e5f1690f1eab90dc9d601dbd3a9f79c30c26409cf90f3030028e7"
+    },
+    {
+      "path": "/tmp/markbank-biology-final-tests-20261203.log",
+      "sha256": "a8afa74c7f348e5fe7bbf770d5c5da16d28f5fca62b723635b1f9ff3964072eb"
+    },
+    {
+      "path": "/tmp/markbank-biology-final-app-types-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/markbank-biology-final-test-types-successor-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-biology-final-lint-successor-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "retainedFailures": [
+    {
+      "log": "/tmp/markbank-biology-final-test-types-20261203.log",
+      "cause": "Two unchanged tracked test fixtures omitted by sparse checkout; restored exact HEAD bytes before successful successor."
+    },
+    {
+      "log": "/tmp/markbank-biology-final-lint-20261203.log",
+      "cause": "Invocation named nonexistent utils/markBankUnpriced.mjs; corrected explicit file list before successful successor."
+    }
+  ],
+  "remoteAndLive": "Required latest-head CI and serialized deployment/live proof remain pending."
+}

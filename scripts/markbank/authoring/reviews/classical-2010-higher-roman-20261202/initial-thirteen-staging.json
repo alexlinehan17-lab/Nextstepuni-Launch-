@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T18:10:16.125910+00:00",
+  "base": "5ecc6f42d6cbabac7d8ae2df0aa8704025ffa3a3",
+  "acceptedSourceCards": 13,
+  "optionalPracticeMarks": 170,
+  "readerBindings": 64,
+  "priorCards": 666,
+  "candidateTotal": 679,
+  "rejectedPantheonProposalOmitted": true,
+  "awaitingSharedHeadingCommitAndIndependentFinalFilings": true,
+  "authoredJsonChanged": false,
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

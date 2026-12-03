@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T22:46:36.202542+00:00",
+  "verdict": "PASS_GUIDANCE_SCROLL_SCOPE",
+  "run": 46981903274,
+  "qaHead": "b6f3aa3588363c34f4992d09649c064ddb947789",
+  "source": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "cases": 56,
+  "chunksAutomaticallyUnobscured": 296,
+  "errors": [],
+  "writes": [],
+  "actuallyInspectedSheets": 35,
+  "distinctRawFiles": 114,
+  "distinctRawHashes": 102,
+  "scope": "Every one of35 unscaled focused sheets actually viewed, comprising each14card final guidance in allfourmodes and all distinct guidance viewports for matching Palmyra, Pantheon options and Fourth Style options. Original raw complete views retained. Automatic checks cover every row/option/slot chunk; no claim all296raw views individually inspected.",
+  "findings": [
+    "Final matching F row, all seven Pantheon options, all five Fourth Style options and all alternate answer slots are reachable above fixed footer.",
+    "Original published 8/7,7/7/6,5/5/5,8/8/7/7,10/10/10 scoring presentations remain with complete corresponding guidance.",
+    "Whole reference responses show complete guidance without claim boxes or calculated marks.",
+    "Light/dark contrast, controls and approved frame remain readable; no grade submitted."
+  ],
+  "remaining": [
+    "Original question/scheme/figure reader and Atlas capture inspection before full Roman visual acceptance",
+    "Athens route fix and24-mode rerun",
+    "Current-main combined release generation/tests/CI/live"
+  ],
+  "inventorySha256": "f178b4f3791ed5c448e9bc099b5e1a1e6f1e95ea45b38c88f3e0e7147772d123",
+  "resultsSha256": "d0e81fe110ab3ec608a194898dfdc09bffab3b1cf04c09628533ec561569a4c9"
+}

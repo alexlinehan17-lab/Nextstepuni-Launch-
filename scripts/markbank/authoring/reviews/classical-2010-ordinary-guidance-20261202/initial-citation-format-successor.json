@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-02T17:01:18.631691+00:00",
+  "predecessorSha256": "1e25f95cf42101efa0d9a1369dc86f86d603700300bf0124531628ed8ce5fa03",
+  "successorSha256": "501a95b7ea1d610c54a4cd8904433e8d044424aac4baae931e50300465f07430",
+  "reason": "Use the established Classical citation grammar TopicN(roman)Q(letter); original year/level/topic/part and clause suffix unchanged. Reconcile parser already resolved the original spelling, but mandatory independent grammar check caught missingQmarker. No parser/assertion relaxation.",
+  "changes": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "from": "2010 OL Topic 9(i)(a)",
+      "to": "2010 OL Topic 9(i) Q(a)"
+    },
+    {
+      "id": "clas-2010-ol-t9ib",
+      "from": "2010 OL Topic 9(i)(b)",
+      "to": "2010 OL Topic 9(i) Q(b)"
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "from": "2010 OL Topic 9(i)(c)",
+      "to": "2010 OL Topic 9(i) Q(c)"
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "from": "2010 OL Topic 9(ii)(b)",
+      "to": "2010 OL Topic 9(ii) Q(b)"
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "from": "2010 OL Topic 9(iii)(a)",
+      "to": "2010 OL Topic 9(iii) Q(a)"
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "from": "2010 OL Topic 9(iii)(b)",
+      "to": "2010 OL Topic 9(iii) Q(b)"
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "from": "2010 OL Topic 9(iv)(a)",
+      "to": "2010 OL Topic 9(iv) Q(a)"
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "from": "2010 OL Topic 9(iv)(b)",
+      "to": "2010 OL Topic 9(iv) Q(b)"
+    },
+    {
+      "id": "clas-2010-ol-t10ib",
+      "from": "2010 OL Topic 10(i)(b)",
+      "to": "2010 OL Topic 10(i) Q(b)"
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "from": "2010 OL Topic 10(i)(c)",
+      "to": "2010 OL Topic 10(i) Q(c)"
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "from": "2010 OL Topic 10(ii)(c)",
+      "to": "2010 OL Topic 10(ii) Q(c)"
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-chariot",
+      "from": "2010 OL Topic 10(iv)(b) — central figure in the chariot",
+      "to": "2010 OL Topic 10(iv) Q(b) — central figure in the chariot"
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-horseback",
+      "from": "2010 OL Topic 10(iv)(b) — man on horseback near the tree",
+      "to": "2010 OL Topic 10(iv) Q(b) — man on horseback near the tree"
+    },
+    {
+      "id": "clas-2010-ol-t10iiic",
+      "from": "2010 OL Topic 10(iii)(c)",
+      "to": "2010 OL Topic 10(iii) Q(c)"
+    }
+  ],
+  "sourceQuestionAnswersTotalsAndRegionsUnchanged": true
+}

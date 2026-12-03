@@ -1,0 +1,49 @@
+{
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "previousCorrectionHead": "0d75519602583de363ca9ef83ecf29295804a486",
+  "authoredCards": 516,
+  "changedAuthoredCardsFromPreviousHead": [
+    "clas-2024-ol-q8c"
+  ],
+  "changedRuntimeCardsFromPreviousHead": [
+    "clas-2024-ol-q8c"
+  ],
+  "otherCardsUnchangedFromPreviousHead": 515,
+  "changedAuthoredCardsFromMain": [
+    "clas-2023-hl-q10a",
+    "clas-2023-hl-q10b",
+    "clas-2023-hl-q10c",
+    "clas-2023-hl-q9a",
+    "clas-2023-hl-q9b",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2024-ol-q8c",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-ol-q10a",
+    "clas-2025-ol-q10c",
+    "clas-2025-ol-q10d"
+  ],
+  "unchangedCardsFromMain": 494,
+  "preExistingGeneratorVsAuthoredDifferencesPreserved": [
+    "clas-2023-hl-q1b",
+    "clas-2023-hl-q8b",
+    "clas-2023-hl-q9b",
+    "clas-2024-ol-q1c",
+    "clas-2025-ol-q10c"
+  ],
+  "previousContentHash": "2b32006008ef72ea",
+  "newContentHash": "bd00ac45a662bb5d",
+  "marksAndAnswerRowsUnchangedForCrito": true,
+  "questionPageBindingUnchangedForCrito": true,
+  "notACompletenessClaim": true
+}

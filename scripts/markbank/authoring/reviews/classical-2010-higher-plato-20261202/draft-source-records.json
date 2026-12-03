@@ -1,0 +1,103 @@
+[
+  {
+    "id": "clas-2010-hl-t9ia",
+    "questionSourceNames": [
+      "t9ia-question"
+    ],
+    "schemeSourceNames": [
+      "t9ia-scheme",
+      "shared-overlap-instruction",
+      "general-valid-points"
+    ],
+    "printedMarks": 35,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9ib",
+    "questionSourceNames": [
+      "republic-named-context",
+      "t9ib-question"
+    ],
+    "schemeSourceNames": [
+      "t9ib-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 15,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iia",
+    "questionSourceNames": [
+      "t9iia-question"
+    ],
+    "schemeSourceNames": [
+      "t9iia-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 20,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iib",
+    "questionSourceNames": [
+      "cave-named-context",
+      "t9iib-question"
+    ],
+    "schemeSourceNames": [
+      "t9iib-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 20,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iic",
+    "questionSourceNames": [
+      "cave-named-context",
+      "t9iic-question"
+    ],
+    "schemeSourceNames": [
+      "t9iic-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 10,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iiia",
+    "questionSourceNames": [
+      "t9iiia-question"
+    ],
+    "schemeSourceNames": [
+      "t9iiia-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 25,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iiib",
+    "questionSourceNames": [
+      "women-named-context",
+      "t9iiib-question"
+    ],
+    "schemeSourceNames": [
+      "t9iiib-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 25,
+    "wholeResponseReference": true
+  },
+  {
+    "id": "clas-2010-hl-t9iv",
+    "questionSourceNames": [
+      "t9iv-question"
+    ],
+    "schemeSourceNames": [
+      "t9iv-scheme",
+      "general-valid-points"
+    ],
+    "printedMarks": 50,
+    "wholeResponseReference": true
+  }
+]

@@ -1,0 +1,359 @@
+{
+  "auditBaseline": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "readAt": "2026-12-01",
+  "catalogCategoriesRead": 25,
+  "issueExamplesRead": 203,
+  "inputs": [
+    {
+      "path": "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/HANDOFF.md",
+      "sha256": "02efa2a995c483559f5b50ba1e785e52749f7e133f91a88631f8dca1f431445f"
+    },
+    {
+      "path": "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/catalog.json",
+      "sha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe"
+    },
+    {
+      "path": "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/issues.json",
+      "sha256": "a8100e355a73d2d12251bd1006920c578362fdc4cba1ca7397eef113b3125d81"
+    },
+    {
+      "path": "/Users/alexlinehan/NextStepUni-MarkBank-Second-Opinion-20261130/dist/handoff/manifest.json",
+      "sha256": "926f46db98787e4b60c3f2f7b70db1f749140127e37760fbacb3abf4b45f1477"
+    }
+  ],
+  "records": [
+    {
+      "category": "S2",
+      "id": "clas-2021-ol-t8iia",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(a)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "f470e7f92b006af6b7b8d052ab65f20de241a79646c90dcaf48dece4b1b7cab9",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-illustration",
+          "sourceFileid": "LC008GLP004EV",
+          "sourceYear": "2021",
+          "pages": [
+            1
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "S2",
+      "id": "clas-2021-ol-t8iib",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(b)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "8abf26f573a370e62745b540b6ab0f72df00a86661d31535870606fa18b1e325",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-illustration",
+          "sourceFileid": "LC008GLP004EV",
+          "sourceYear": "2021",
+          "pages": [
+            1
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "S2",
+      "id": "clas-2021-ol-t8iic",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(c)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "5bcadce18a79295615e8055f6aeefcdb7f5fd4d518a0bfb2e7d935530709bb29",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-illustration",
+          "sourceFileid": "LC008GLP004EV",
+          "sourceYear": "2021",
+          "pages": [
+            1
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "S2",
+      "id": "clas-2021-ol-t8iid",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(d)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "b6bd3cd39f2a02e1addcbc9a2214ebfdeeaec1d38e124ac1ff2d65e7f8afeb28",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-illustration",
+          "sourceFileid": "LC008GLP004EV",
+          "sourceYear": "2021",
+          "pages": [
+            1
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        },
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-3",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S2",
+      "id": "clas-2022-hl-t10ivc",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2022 HL Topic 10(iv) Q(c)",
+      "year": 2022,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "fd80fda027e5d105afdde53f228592fe9261abdbd2a0e1f33021a8913eccdd8c",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-illustration",
+          "sourceFileid": "LC008ALP004EV",
+          "sourceYear": "2022",
+          "pages": [
+            7
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "S2",
+      "id": "clas-2023-hl-q10b",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2023 HL Q10(b)",
+      "year": 2023,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "a3070a52530475fc7ccc987c32a4ac7e5e6aa571fc98de78d0cee7f6133001ce",
+      "status": "candidate",
+      "triggers": [
+        {
+          "field": "sourceMaterial",
+          "bucket": "no-anchor",
+          "kind": "source-text",
+          "sourceFileid": "LC008ALP000EV",
+          "sourceYear": "2023",
+          "pages": [
+            12
+          ],
+          "anchor": null,
+          "anchorY": null,
+          "detector": "s2",
+          "status": "candidate"
+        }
+      ]
+    },
+    {
+      "category": "S4",
+      "id": "clas-2021-ol-t8iid",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(d)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "b6bd3cd39f2a02e1addcbc9a2214ebfdeeaec1d38e124ac1ff2d65e7f8afeb28",
+      "status": "review_example",
+      "triggers": [
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-3",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S4",
+      "id": "clas-2022-hl-t10ivc",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2022 HL Topic 10(iv) Q(c)",
+      "year": 2022,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "fd80fda027e5d105afdde53f228592fe9261abdbd2a0e1f33021a8913eccdd8c",
+      "status": "review_example",
+      "triggers": [
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-1",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S4",
+      "id": "clas-2022-ol-t3ivb",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2022 OL Topic 3(iv) Q(b)",
+      "year": 2022,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "14656707898c69f6b3c5660635b0e8a03d37428d75e7e888cbd384c30b591c51",
+      "status": "review_example",
+      "triggers": [
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-4",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S4",
+      "id": "clas-2023-hl-q10b",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2023 HL Q10(b)",
+      "year": 2023,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "a3070a52530475fc7ccc987c32a4ac7e5e6aa571fc98de78d0cee7f6133001ce",
+      "status": "review_example",
+      "triggers": [
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-2",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S5",
+      "id": "clas-2022-hl-t10ivc",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2022 HL Topic 10(iv) Q(c)",
+      "year": 2022,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "fd80fda027e5d105afdde53f228592fe9261abdbd2a0e1f33021a8913eccdd8c",
+      "status": "candidate",
+      "triggers": [
+        {
+          "shape": "furniture",
+          "text": "iece? Give reasons for your answer. _____________________________________________________ Do not hand this up. This document will not be returned to the State Examinations Commission.",
+          "detector": "s5",
+          "status": "candidate"
+        },
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-1",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    },
+    {
+      "category": "S15",
+      "id": "clas-2021-ol-t8iid",
+      "subject": "classical-studies",
+      "level": "ordinary",
+      "question_ref": "2021 OL Topic 8(ii) Q(d)",
+      "year": 2021,
+      "source_module": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "paper_fileid": "LC008GLP000EV",
+      "fingerprint": "b6bd3cd39f2a02e1addcbc9a2214ebfdeeaec1d38e124ac1ff2d65e7f8afeb28",
+      "status": "proposal_regression",
+      "triggers": [
+        {
+          "status": "proposal_regression",
+          "review_index": 90,
+          "reason": "Source-checked review example.",
+          "fix": "Apply the category recipe and exact published scheme."
+        }
+      ]
+    },
+    {
+      "category": "S15",
+      "id": "clas-2022-hl-t10ivc",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2022 HL Topic 10(iv) Q(c)",
+      "year": 2022,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "fd80fda027e5d105afdde53f228592fe9261abdbd2a0e1f33021a8913eccdd8c",
+      "status": "proposal_regression",
+      "triggers": [
+        {
+          "status": "proposal_regression",
+          "review_index": 88,
+          "reason": "Source-checked review example.",
+          "fix": "Apply the category recipe and exact published scheme."
+        }
+      ]
+    },
+    {
+      "category": "S15",
+      "id": "clas-2023-hl-q10b",
+      "subject": "classical-studies",
+      "level": "higher",
+      "question_ref": "2023 HL Q10(b)",
+      "year": 2023,
+      "source_module": "components/MarkBank/cards/classical-studies/higher.ts",
+      "paper_fileid": "LC008ALP000EV",
+      "fingerprint": "a3070a52530475fc7ccc987c32a4ac7e5e6aa571fc98de78d0cee7f6133001ce",
+      "status": "review_example",
+      "triggers": [
+        {
+          "status": "review_example",
+          "issue_id": "classical-studies-issue-2",
+          "reason": "Named original audit example. Recheck current data/rendering; this label alone does not establish a current defect."
+        }
+      ]
+    }
+  ]
+}

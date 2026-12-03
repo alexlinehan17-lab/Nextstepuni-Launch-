@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "subjectId": "classical-studies",
+      "atlasId": "classical-studies",
+      "year": 2026,
+      "level": "higher",
+      "fileid": "LC008ALP000EV.pdf",
+      "n": "1",
+      "topicId": "classical-studies-higher-temples",
+      "selectedCards": [
+        "clas-2026-hl-q1a",
+        "clas-2026-hl-q1b"
+      ],
+      "firstQuestionText": "Outline the significance of the Temple of Vesta to ancient Roman society."
+    },
+    {
+      "subjectId": "russian",
+      "atlasId": "russian",
+      "year": 2018,
+      "level": "ordinary",
+      "fileid": "LC099GLP000EV.pdf",
+      "n": "ir1-i",
+      "topicId": "russian-3-4",
+      "selectedCards": [
+        "ru-2018-ol-ir1-i"
+      ],
+      "firstQuestionText": "Where is the Hotel \u00abSputnik\u00bb? Give two details."
+    }
+  ]
+}

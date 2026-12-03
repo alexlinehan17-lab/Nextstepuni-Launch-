@@ -1,0 +1,722 @@
+{
+  "sourceReviewCommit": "093dd553fe95d997c1f18c4aaf0f3ae12de6de98",
+  "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+  "method": "Manually compared each of ten full rendered paper pages with all complete reader stems on 30 November 2026. Recheck by same reader, not independent review.",
+  "scope": "All 21 existing 600-character stems; 20 additional restorations beyond the Q10(a) correction already in PR462. No question boundary or subject completeness claim.",
+  "cards": [
+    {
+      "id": "clas-2023-hl-q9a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "who-speaker-passage-who-being-addressed",
+        "questionRef": "2023 HL Q9(a)",
+        "questionText": "Who is the speaker of this passage and who is being addressed? Give their names. Speaker: Addressee:",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal brid",
+      "readerStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+      "afterStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+        "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+        "paperPage": 11,
+        "image": "2023-hl-paper-11.png",
+        "imageSha256": "207b75d1e9232112168b59cc0687e2933999e971fb8599ee14afc7df85069880"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader. Printed “They fare you well” retained; no silent textual correction."
+    },
+    {
+      "id": "clas-2023-hl-q9b",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "passage-supports-view-virgil-aeneid-work",
+        "questionRef": "2023 HL Q9(b)",
+        "questionText": "Examine how this passage supports the view that Virgil’s Aeneid is a work of propaganda on behalf of Augustus. In your answer, reference at least two examples from the passage.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            11
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal brid",
+      "readerStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+      "afterStem": "Read the passage below, which is taken from Book 2 of Virgil’s Aeneid. “O husband that I love, why do you choose to give yourself to such wild grief? These things do not happen without the approval of the gods. It is not their will that Creusa should go with you when you leave this place. The king of High Olympus does not allow it. Before you lies a long exile and a vast expanse of sea to plough before you reach the land of Hesperia where the Lydian river Thybris flows with smooth advance through a rich land of brave warriors. There prosperity is waiting for you, and a Kingdom and a royal bride. Wipe away the tears you are shedding for Creusa whom you loved. I shall not have to see proud palaces of the Myrmidons and Dolopians. I am a daughter of Dardanus and my husband was the son of Venus, and I shall never go to be a slave to any matron of Greece. The Great Mother of the Gods keeps me here in Troy. They fare you well. Do not fail in your love for our son.”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+        "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+        "paperPage": 11,
+        "image": "2023-hl-paper-11.png",
+        "imageSha256": "207b75d1e9232112168b59cc0687e2933999e971fb8599ee14afc7df85069880"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader. Printed “They fare you well” retained; no silent textual correction."
+    },
+    {
+      "id": "clas-2023-hl-q10a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "feature-epic-poetry-found-text-text",
+        "questionRef": "2023 HL Q10(a)",
+        "questionText": "Name the feature of epic poetry found in both Text A and Text B.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
+      "readerStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "afterStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+        "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+        "paperPage": 12,
+        "image": "2023-hl-paper-12.png",
+        "imageSha256": "ab202be83a5f4a55baf1040b63688cec97577bda0dc102aba59476d6ff42bb94"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader. Printed “that day would never return” retained; no silent textual correction."
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "other-storytelling-techniques-used-text-text",
+        "questionRef": "2023 HL Q10(b)",
+        "questionText": "What other storytelling techniques are used in Text A and Text B to engage the audience? Refer to one example from each text. Text A: Text B:",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
+      "readerStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "afterStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+        "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+        "paperPage": 12,
+        "image": "2023-hl-paper-12.png",
+        "imageSha256": "ab202be83a5f4a55baf1040b63688cec97577bda0dc102aba59476d6ff42bb94"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader. Printed “that day would never return” retained; no silent textual correction."
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "based-reading-odyssey-aeneid-think-opening",
+        "questionRef": "2023 HL Q10(c)",
+        "questionText": "Based on your reading of the Odyssey or the Aeneid, do you think that the opening lines give an accurate overview of what happens in the epic? Explain your answer with reference to Text A or Text B.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God ",
+      "readerStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "afterStem": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+        "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+        "paperPage": 12,
+        "image": "2023-hl-paper-12.png",
+        "imageSha256": "ab202be83a5f4a55baf1040b63688cec97577bda0dc102aba59476d6ff42bb94"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader. Printed “that day would never return” retained; no silent textual correction."
+    },
+    {
+      "id": "clas-2023-ol-q9a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "emotion-found-texts-list-phrase-text",
+        "questionRef": "2023 OL Q9(a)",
+        "questionText": "Identify one emotion found in both texts. List one phrase from each text that helped you decide on this emotion. Emotion: Text A: Text B:",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+      "readerStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+      "afterStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+        "sha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+        "paperPage": 12,
+        "image": "2023-ol-paper-12.png",
+        "imageSha256": "d319bd51e4e49c20b5971b872a783662097133f7c2fa31b3a87bc72bf114de49"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2023-ol-q9c",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2023,
+        "section": "A",
+        "topicId": "classical-studies-0-3",
+        "conceptId": "hero-odysseus-aeneas-better-overcoming-challenges",
+        "questionRef": "2023 OL Q9(c)",
+        "questionText": "Which hero, Odysseus or Aeneas, was better at overcoming challenges? Give reasons for your answer with reference to either the Odyssey or the Aeneid.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2023 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, ",
+      "readerStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+      "afterStem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid. Text A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!” Text B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+        "sha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+        "paperPage": 12,
+        "image": "2023-ol-paper-12.png",
+        "imageSha256": "d319bd51e4e49c20b5971b872a783662097133f7c2fa31b3a87bc72bf114de49"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2024-ol-q7a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "text-text-reveal-relationship-between-dido",
+        "questionRef": "2024 OL Q7(a)",
+        "questionText": "What do Text A and Text B reveal about the relationship between Dido and Aeneas? Support your answer with an example from Text A and Text B.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not",
+      "readerStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
+      "afterStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+        "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+        "paperPage": 10,
+        "image": "2024-ol-paper-10.png",
+        "imageSha256": "db6bc1c2cbe15b32707939bf7af2ba890e251f7f221b445ce310c8e8a58303bc"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2024-ol-q7b",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2024,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "opinion-aeneas-responsible-happens-dido-reasons",
+        "questionRef": "2024 OL Q7(b)",
+        "questionText": "In your opinion, is Aeneas responsible for what happens to Dido? Give reasons for your answer based on your study of the Aeneid.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not",
+      "readerStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
+      "afterStem": "Read Text A and Text B, which both come from Virgil’s Aeneid. Text A: The Aeneid, Book 1. Sidonian Dido was first amazed at the hero’s good looks, then at his great misfortunes, and she spoke, saying: “Son of a goddess, what fate pursues you through all these dangers? What force drives you to these barbarous shores? Are you truly that Aeneas whom kindly Venus bore to Trojan Anchises?” Text B: The Aeneid, Book 4. Of her own accord Dido finally blames Aeneas with these words: “Faithless one, did you really think you could hide such wickedness, and vanish from my land in silence? Will my love not hold you, nor the pledge I once gave you, nor the promise that Dido will die a cruel death?”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+        "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+        "paperPage": 10,
+        "image": "2024-ol-paper-10.png",
+        "imageSha256": "db6bc1c2cbe15b32707939bf7af2ba890e251f7f221b445ce310c8e8a58303bc"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q3a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "who-speaker-passage-who-being-addressed",
+        "questionRef": "2025 HL Q3(a)",
+        "questionText": "Who is the speaker of this passage and who is being addressed? Speaker: Addressee:",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar wil",
+      "readerStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+      "afterStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 5,
+        "image": "2025-hl-paper-05.png",
+        "imageSha256": "ec98a10c157b8e59794688cfbb905927ccf0c5d1c12e5cccf20fdacac41a2af6"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q3c",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-0-4",
+        "conceptId": "other-example-where-virgil-uses-propaganda",
+        "questionRef": "2025 HL Q3(c)",
+        "questionText": "Give one other example of where Virgil uses propaganda in the Aeneid. Explain the significance of this propaganda to Augustan policy.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar wil",
+      "readerStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+      "afterStem": "Read the passage below, which is taken from Book 1 of Virgil’s Aeneid. Since this trouble gnaws at my heart, I’ll speak and unroll the secret scroll of destiny – this son of yours will wage a mighty war in Italy, destroy proud peoples, and establish laws and city walls for his warriors…. But the boy Ascanius, surnamed Iulus – he was Ilus while the Ilian kingdom was a reality – will rule complete for thirty great circles of the turning months, and transfer his throne from its site at Lavinium, mighty in power, and will build the walls of Alba Longa… From this glorious source a Trojan Caesar will be born, who will bound the empire with Ocean…",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 5,
+        "image": "2025-hl-paper-05.png",
+        "imageSha256": "ec98a10c157b8e59794688cfbb905927ccf0c5d1c12e5cccf20fdacac41a2af6"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q4a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "consider-most-important-phrase-sentence-foreshadows",
+        "questionRef": "2025 HL Q4(a)",
+        "questionText": "What do you consider to be the most important phrase or sentence that foreshadows the plot development in your chosen extract? Explain your answer with analysis of the play.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. B",
+      "readerStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+      "afterStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. Extract B: Sophocles’ Philoctetes “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 6,
+        "image": "2025-hl-paper-06.png",
+        "imageSha256": "0d78272ff7de7bc4e6039624e32875e8c1db93f6ea1436cf7ec4ae0f7f63a3d0"
+      },
+      "visualReview": "Read the two columns down: Extract A heading with its Medea text, then Extract B heading with its Philoctetes text. Printed introductory “is a from” retained."
+    },
+    {
+      "id": "clas-2025-hl-q4b",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "chosen-gives-insight-into-character-speaker",
+        "questionRef": "2025 HL Q4(b)",
+        "questionText": "Briefly explain how your chosen extract gives insight into the character of the speaker.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. B",
+      "readerStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Extract B: Sophocles’ Philoctetes Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+      "afterStem": "Extract A is a from Euripides’ Medea and Extract B is from Sophocles’ Philoctetes. Tick the box next to the extract from the play which you have chosen: Extract A or Extract B. Extract A: Euripides’ Medea Do you think that I would ever have fawned so much on this man, Except to gain my purposes, carry out my schemes? Not one touch, not one word: yet he – oh, what a fool! By banishing me at once he could have thwarted me Utterly; instead he allows me to remain one day. Extract B: Sophocles’ Philoctetes “I know, my boy, it isn’t part of your nature To tell untruths or resort to double-dealing. But victory’s a prize worth gaining. Bring yourself to do it. We’ll prove our honesty later on. Now, for a few hours, put yourself in my hands and forgo your scruples. Then, for the rest of time, be called the most god-fearing man in the world!”",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 6,
+        "image": "2025-hl-paper-06.png",
+        "imageSha256": "0d78272ff7de7bc4e6039624e32875e8c1db93f6ea1436cf7ec4ae0f7f63a3d0"
+      },
+      "visualReview": "Read the two columns down: Extract A heading with its Medea text, then Extract B heading with its Philoctetes text. Printed introductory “is a from” retained."
+    },
+    {
+      "id": "clas-2025-hl-q6a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-3",
+        "conceptId": "political-importance-roman-entertainment-using-evidence",
+        "questionRef": "2025 HL Q6(a)",
+        "questionText": "Discuss the political importance of Roman entertainment, using evidence from this extract and your study of Roman spectacle.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to gi",
+      "readerStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+      "afterStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 8,
+        "image": "2025-hl-paper-08.png",
+        "imageSha256": "46dad47c35be13fb1d8fa4d8af010fb92862e60b3e2a87b859fbbc879b49d4cf"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q6b",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-3",
+        "conceptId": "think-modern-forms-public-entertainment-political",
+        "questionRef": "2025 HL Q6(b)",
+        "questionText": "Do you think that modern forms of public entertainment have political importance? Give a reason for your answer.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to gi",
+      "readerStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+      "afterStem": "The extract below is about a Roman politician. He was unsparing in his spending, and was thought to be purchasing a short-lived fame at a great price, though in reality he was buying things of the highest value at a small price. … During his aedileship, he furnished three hundred and twenty pairs of gladiators, and by lavish provision for theatrical performances, processions, and public banquets, he washed away all memory of the ambitious efforts of his predecessors in the office. By these means he put the people in such a humour that every man was seeking out new offices and new honours to give him.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 8,
+        "image": "2025-hl-paper-08.png",
+        "imageSha256": "46dad47c35be13fb1d8fa4d8af010fb92862e60b3e2a87b859fbbc879b49d4cf"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q8a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-2-4",
+        "conceptId": "characteristics-does-chosen-reveal-character-alexander",
+        "questionRef": "2025 HL Q8(a)",
+        "questionText": "What two characteristics does your chosen extract reveal about the character of Alexander or Caesar? Support your answer with analysis of your chosen extract.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aris",
+      "readerStem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot. Extract B: Plutarch, Julius Caesar On his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+      "afterStem": "Choose Extract A or Extract B and answer the questions that follow. Tick the box to indicate the extract you have chosen. Extract A: Arrian, Alexander the Great Over and above this there was a legend about the wagon, that anyone who untied the knot of the yoke [the Gordian knot] would rule Asia. The knot was of cornel bark, and you could not see where it began or ended. Alexander was unable to find how to untie the knot but unwilling to leave it tied, in case this caused a disturbance among the masses; some say that he struck it with his sword, cut the knot, and said it was now untied—but Aristobulus says that he took out the pole-pin, a bolt driven right through the pole, holding the knot together, and so removed the yoke from the pole. I cannot say with confidence what Alexander actually did about this knot, but he and his companions certainly left the wagon with the impression that the oracle about the undoing of the knot had been fulfilled, and in fact that night there was thunder and lightning, a further sign from heaven; so Alexander in thanksgiving offered sacrifice next day to whatever gods had shown the signs and the way to undo the knot. Extract B: Plutarch, Julius Caesar On his voyage back, Caesar was captured by pirates. To begin with, then, when the pirates demanded twenty talents for his ransom, he laughed at them for not knowing who their captive was, and of his own accord agreed to give them fifty. After he had sent various followers to various cities to procure the money and was left with one friend and two attendants among the Cilicians, most murderous of men, he held them in such disdain that whenever he lay down to sleep he would order them to stop talking… He wrote poems and sundry speeches which he read aloud to them, and those who did not admire these he would call to their faces illiterate, and often laughingly threatened to hang them all. The pirates were delighted at this, and attributed his boldness of speech to a certain simplicity and boyish mirth. But after his ransom had come from Miletus and he had paid it and was set free, he immediately manned vessels and put to sea from the harbour of Miletus against the robbers. He caught them, too, still lying at anchor off the island, and got most of them into his power.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 10,
+        "image": "2025-hl-paper-10.png",
+        "imageSha256": "d24f403dfc4bf1e72c6ac0fb99351f2aa6e7268c949de2e85e9293a5f2f57def"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q11ai",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "poem-does-horace-show-relationship-between",
+        "questionRef": "2025 HL Q11(a)(i)",
+        "questionText": "In this poem, how does Horace show the relationship between human decision and divine will? Support your answer with analysis of at least two phrases or sentences.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flyi",
+      "readerStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+      "afterStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 16,
+        "image": "2025-hl-paper-16.png",
+        "imageSha256": "51eae0d66e6cf5b09a57b046be8383a5473fe0947a062d202dff0b6ac7d0c3fb"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-hl-q11aii",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "higher",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "agree-message-poem",
+        "questionRef": "2025 HL Q11(a)(ii)",
+        "questionText": "Do you agree with the message of this poem? Explain your answer.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            16
+          ],
+          "attribution": "SEC Classical Studies 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flyi",
+      "readerStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+      "afterStem": "Read this extract from Odes 3.29 by Horace and answer the questions which follow. God foresees all future time and hides What is to come in mist and darkness. He smiles if mortals fret too much. Make sure you deal calmly With what is here. Everything else Flows by like a river, now gliding peacefully In mid-channel down to the Tuscan sea… A man will be happy and in control Of his life if he can say at each day’s end, ‘I have lived’. Tomorrow Father Jupiter Can fill the sky with dark cloud Or cloudless sunlight, but he will not Annul what is behind us, nor Will he remake or cancel What the flying hour has brought.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+        "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+        "paperPage": 16,
+        "image": "2025-hl-paper-16.png",
+        "imageSha256": "51eae0d66e6cf5b09a57b046be8383a5473fe0947a062d202dff0b6ac7d0c3fb"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "character-who-speaking-chosen",
+        "questionRef": "2025 OL Q10(a)",
+        "questionText": "Give the name of the character who is speaking in your chosen extract.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+      "readerStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "afterStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+        "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+        "paperPage": 12,
+        "image": "2025-ol-paper-12.png",
+        "imageSha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-ol-q10c",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "theme-message-chosen-important-play-theme",
+        "questionRef": "2025 OL Q10(c)",
+        "questionText": "Name a theme or message in your chosen extract and explain why it is important in the play. Theme/ Message: Importance:",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+      "readerStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "afterStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+        "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+        "paperPage": 12,
+        "image": "2025-ol-paper-12.png",
+        "imageSha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    },
+    {
+      "id": "clas-2025-ol-q10d",
+      "identity": {
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "A",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "feel-sympathy-character-euripides-medea-sophocles",
+        "questionRef": "2025 OL Q10(d)",
+        "questionText": "Do you feel sympathy for any character in Euripides’ Medea or Sophocles’ Philoctetes? Support your answer with examples from your chosen text and/ or other scenes in the play you studied.",
+        "sourceMaterial": {
+          "kind": "source-text",
+          "label": "OFFICIAL EXTRACT",
+          "title": "The printed passage",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+        }
+      },
+      "beforeStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+      "readerStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "afterStem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+      "source": {
+        "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+        "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+        "paperPage": 12,
+        "image": "2025-ol-paper-12.png",
+        "imageSha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+      },
+      "visualReview": "Full source stem restored; existing 600-character prefix matches the paper reader."
+    }
+  ]
+}

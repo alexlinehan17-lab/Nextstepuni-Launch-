@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-03T08:23:50.874665+00:00",
+  "status": "PASS_SCOPED_APPROVED_NUMERIC_ASSESSMENT",
+  "releaseHead": "63a9c131176d7b1a5b356a0ff058e1ab800c4653",
+  "qaHead": "bc4d36ac0c56b00b8853275d6c350129ae12866f",
+  "run": 47064844787,
+  "currentApprovedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "states": 32,
+  "flows": [
+    "normal",
+    "Study"
+  ],
+  "sizes": [
+    [
+      1280,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "caseCard": "clas-2023-hl-q10b",
+  "sourceSessionSha256": "c623d460e08d3653bf4949fbb8199ac1d3109439a1362e3b823633ed4dd8e29b",
+  "exactFullDecks": true,
+  "rawCaptures": 104,
+  "distinctOriginalsActuallyInspected": 40,
+  "exactDuplicateCaptures": 64,
+  "nativeSheetsActuallyInspected": [
+    "1280-01.png",
+    "1280-02.png",
+    "1280-03.png",
+    "1280-04.png",
+    "1280-05.png",
+    "1280-06.png",
+    "1280-07.png",
+    "1280-08.png",
+    "1280-09.png",
+    "1280-10.png",
+    "390-01.png",
+    "390-02.png",
+    "390-03.png",
+    "390-04.png",
+    "390-05.png"
+  ],
+  "additionalFullOriginalViews": 4,
+  "findings": [
+    "Untouched controls visibly unselected; no invented zero.",
+    "Partial marking keeps the second component visibly unselected; guidance explains the incomplete assessment.",
+    "Deliberate zero shows two explicit selected zero controls and retains0/6.",
+    "Completed1+2 shows both selected awards and3/6.",
+    "All8flow/theme/device modes retain clear neutral selections and readable guidance/buttons; no clipping/overflow of the assessed control or footer.",
+    "All32 actual callbacks match: incomplete0/0, deliberatezero0/6, complete3/6; manual normalgrade preserved, incompleteStudyshaky."
+  ],
+  "scope": "Exact generated-card review in approved SessionScreen with isolated callback sink; current frame/buttons/styles checked; earlier source/context visual receipts retained separately. Not authenticated/native/production acceptance.",
+  "errors": [],
+  "studentWrites": [],
+  "resultsSha256": "9e5834cb19f205ae89f8527353d34b848c9e4d4f392fa3e98df11ddc1052d0eb",
+  "inspectionManifestSha256": "181c79ab95f39594022cfda71724cb91e606e06abd22a316712baa48b5ff23ad",
+  "neverMergeQA": true
+}

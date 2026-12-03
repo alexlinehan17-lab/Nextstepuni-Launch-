@@ -57,6 +57,8 @@
  *
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
+import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+
 export type TariffModel =
   | { kind: 'fixed' }
   | { kind: 'bestNofParts'; answer: number; ofParts: number; perPart: number }
@@ -142,6 +144,11 @@ export interface MarkRow {
    * (cards/construction-studies: construction_rows.py).
    */
   parts?: MarkRowPart[];
+  /** Reviewed complete-account split, without a price for each event in its
+   * guidance. Parts quote the three printed maxima; their integer choices are
+   * user self-assessments, not invented source-published bands. The complete
+   * guidance stays in verbatim, unpriced and above all three controls. */
+  publishedAllocations?: true;
   /** Alternatives the scheme prints explicitly. */
   accepts?: string[];
   /**
@@ -211,6 +218,15 @@ export interface MarkRow {
     claimMax: number;
     perOption: number;
     options: string[];
+    /** Reviewed scheme prints a response count and its prices, but no example
+     * answers. Requires openList and an empty options array; verbatim retains
+     * the complete printed requirement. Never inferred from a missing list. */
+    unlistedAnswersOnly?: true;
+    /** Reviewed scheme prices distinct responses but its conditional prose is
+     * not a priced list of example answers. Keep that prose in verbatim and
+     * offer neutral response slots, never selectable sentence fragments.
+     * Requires openList, empty options, and no unlistedAnswersOnly flag. */
+    responseSlotsOnly?: true;
     /**
      * Ordered per-option values, where the scheme does not pay the same for
      * every option claimed. Preserve their printed order: Agricultural Science
@@ -722,7 +738,7 @@ export interface SecPointCardBase extends SecCardBase {
    * studied as a self-check and never scored, as a no-scheme card is not: its
    * result carries no marks, and no grade is suggested.
    */
-  unpricedSection?: { label: string; totalMarks: number };
+  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme' };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -1761,8 +1777,10 @@ export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this
 export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
 
 /** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
-export const unpricedSectionLine = (section: { label: string; totalMarks: number }): string =>
-  UNPRICED_SECTION_LINE.replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
+export const unpricedSectionLine = (section: { label: string; totalMarks: number; allocationSource?: 'scheme' }): string =>
+  (section.allocationSource === 'scheme'
+    ? 'The marking scheme allocates {total} marks across {label}. It does not give this part a fixed mark allocation.'
+    : UNPRICED_SECTION_LINE).replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
 
 /** Where a card shows its marks in a chip, the section's printed total: "Parte I: 30m in all". */
 export const unpricedSectionChip = (section: { label: string; totalMarks: number }): string =>
@@ -2223,6 +2241,7 @@ export function groupMarks(g: { claimMax: number; perOption: number; perOptionSt
 
 /** A criterion row's parts add up to its marks, with ids of their own and steps from 0 to each part's marks. */
 export function rowPartsReconcile(row: MarkRow): boolean {
+  if (row.publishedAllocations && !isPublishedAllocationRow(row)) return false;
   const parts = row.parts;
   if (!parts || !row.permittedMarks || row.kind !== 'criterion' || row.marks === null) return false;
   if (parts.length < 2 || new Set(parts.map(part => part.id)).size !== parts.length) return false;
@@ -2687,6 +2706,7 @@ export function tariffReconciles(card: SecCard): boolean {
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
       && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
       && Number.isInteger(section.totalMarks) && section.totalMarks > 0
+      && (section.allocationSource === undefined || section.allocationSource === 'scheme')
       && rows.length > 0 && rows.every(row => row.kind === 'point' && row.marks === null
         && !row.group && !row.permittedMarks && !row.parts && !row.route && !row.unprinted
         && row.verbatim.trim().length > 0 && row.verbatim !== NO_SCHEME_PUBLISHED
@@ -2720,7 +2740,7 @@ export function tariffReconciles(card: SecCard): boolean {
       || mark < 0 || (index > 0 && mark <= steps[index - 1]))
   ))) return false;
   // Parts are a criterion row's own split: they add up to it, each on printed steps.
-  if (rows.some(row => row.parts && !rowPartsReconcile(row))) return false;
+  if (rows.some(row => (row.parts || row.publishedAllocations) && !rowPartsReconcile(row))) return false;
   if (card.mathematicsScale) {
     const scale = card.mathematicsScale;
     const validBand = (band: { code: string; marks: number[] }, maximum: number) =>

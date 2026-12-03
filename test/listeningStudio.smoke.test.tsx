@@ -143,6 +143,83 @@ describe('Music 2025 Higher, Question 5', () => {
     fireEvent.click(within(screen.getByRole('alertdialog')).getByRole('button', { name: 'Leave' }));
     expect(second.onClose).toHaveBeenCalledTimes(1);
   });
+
+  it.each([undefined, 0, 2, 4])('keeps the published total and saves a typed fusion answer only after numeric award %s', award => {
+    const { onGrade } = mount();
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 2' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 3' }));
+    fireEvent.change(screen.getByRole('textbox', { name: 'Your answer to part (f)' }), { target: { value: 'Traditional melody with a modern accompaniment.' } });
+    fireEvent.canPlay(document.querySelector('audio')!);
+    fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
+    expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
+    expect(screen.queryByText(/checked without marks/)).not.toBeInTheDocument();
+    const save = screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' });
+    // The design system's button is never silently dead: it is marked unavailable and pressing it saves nothing.
+    expect(save).toHaveAttribute('aria-disabled', 'true');
+    fireEvent.click(save);
+    expect(onGrade).not.toHaveBeenCalled();
+    expect(screen.getByText('1 part has an unfinished assessment and will not be saved.')).toBeInTheDocument();
+    if (award !== undefined) fireEvent.click(screen.getByRole('button', {
+      name: `Award ${award} marks for The scheme prints no answer for this part.`,
+    }));
+    // A completed sibling is independently recordable even when the typed
+    // fusion response still has no assessment. Never manufacture a 0/0 result.
+    fireEvent.click(screen.getByText('Sean-nós'));
+    fireEvent.click(screen.getByRole('button', { name: `Save ${1 + (award ?? 0)} of 15 to Mark Bank` }));
+    expect(onGrade).toHaveBeenNthCalledWith(1, { cardId: 'mus-2025-hl-l-q5-a-a', grade: 'got', marksClaimed: 1, marksAvailable: 1 });
+    expect(onGrade).toHaveBeenCalledTimes(award === undefined ? 1 : 2);
+    if (award === undefined) {
+      expect(screen.getByRole('status')).toHaveTextContent('1 unfinished part was not saved.');
+    } else {
+      expect(onGrade).toHaveBeenNthCalledWith(2, { cardId: 'mus-2025-hl-l-q5-a-f',
+        grade: award === 0 ? 'missed' : award === 4 ? 'got' : 'shaky', marksClaimed: award, marksAvailable: 4 });
+      expect(screen.queryByText('Assessment unfinished')).not.toBeInTheDocument();
+    }
+  });
+
+  it('does not reuse a completed numeric assessment after returning to answers', () => {
+    const { onGrade } = mount();
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 2' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 3' }));
+    fireEvent.change(screen.getByRole('textbox', { name: 'Your answer to part (f)' }), { target: { value: 'Fusion answer' } });
+    fireEvent.canPlay(document.querySelector('audio')!);
+    fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
+    const award = screen.getByRole('button', { name: 'Award 2 marks for The scheme prints no answer for this part.' });
+    fireEvent.click(award);
+    expect(screen.getByRole('button', { name: 'Save 2 of 15 to Mark Bank' })).not.toHaveAttribute('aria-disabled');
+    fireEvent.click(screen.getByRole('button', { name: 'Back to my answers' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
+    expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toHaveAttribute('aria-disabled', 'true');
+    expect(onGrade).not.toHaveBeenCalled();
+  });
+
+  it('keeps a partly placed two-component draft pending while saving its completed sibling', () => {
+    // Synthetic UI fixture, not a change to the actual Music scheme. This
+    // exercises the multi-component assessment contract through the Studio.
+    const section = structuredClone(question);
+    const fusion = section.cards.find(card => card.id === 'mus-2025-hl-l-q5-a-f')!;
+    if (fusion.kind !== 'question') throw new Error('Expected Music question');
+    fusion.rows = [
+      { id: 'first', kind: 'criterion', verbatim: 'Synthetic first component', marks: 2, permittedMarks: [0, 1, 2] },
+      { id: 'second', kind: 'criterion', verbatim: 'Synthetic second component', marks: 2, permittedMarks: [0, 1, 2] },
+    ];
+    section.extracts = section.extracts.map(extract => ({ ...extract, cards: extract.cards.map(card => card.id === fusion.id ? fusion : card) }));
+    const onGrade = vi.fn();
+    render(<StudioSitting subjectLabel="Music" sittingLabel={paper.title} section={section} onGrade={onGrade} onClose={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 2' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Next: Excerpt 3' }));
+    fireEvent.change(screen.getByRole('textbox', { name: 'Your answer to part (f)' }), { target: { value: 'Synthetic two-component answer' } });
+    fireEvent.canPlay(document.querySelector('audio')!);
+    fireEvent.click(screen.getByRole('button', { name: 'Mark my answers' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Award 1 marks for Synthetic first component' }));
+    expect(screen.getByLabelText('0 of 15 marks')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Save 0 of 15 to Mark Bank' })).toHaveAttribute('aria-disabled', 'true');
+    fireEvent.click(screen.getByText('Sean-nós'));
+    fireEvent.click(screen.getByRole('button', { name: 'Save 1 of 15 to Mark Bank' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: 'mus-2025-hl-l-q5-a-a', grade: 'got', marksClaimed: 1, marksAvailable: 1 });
+    expect(screen.getByRole('status')).toHaveTextContent('1 unfinished part was not saved.');
+  });
 });
 
 describe('a recording the app holds a copy of', () => {

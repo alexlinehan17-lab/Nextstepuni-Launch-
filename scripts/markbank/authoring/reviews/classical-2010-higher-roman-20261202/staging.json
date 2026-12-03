@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-02T18:45:04.572400+00:00",
+  "sourceObjectsAccepted": 14,
+  "authoredJsonChanged": true,
+  "canonicalRuntimeBuilt": true,
+  "visualAccepted": false,
+  "released": false,
+  "priorRejectedProposalRetained": "original-fourteen-proposals.json",
+  "priorThirteenStagingRetained": "initial-thirteen-staging.json",
+  "updatedAt": "2026-12-02T19:01:36.945337+00:00",
+  "canonicalRuntimeValidated": true,
+  "cards": 680,
+  "priorFullObjectsPreserved": 666,
+  "tests": 570,
+  "suites": 13,
+  "types": "PASS",
+  "lint": "PASS"
+}

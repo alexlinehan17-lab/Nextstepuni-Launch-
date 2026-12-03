@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T16:02:05.243291+00:00",
+  "sourceDraftHash": "919c0e9f00de39f0b1366e6c7566ffc9b880a1596864b6cc7333bcf79eed28b8",
+  "sourceRecordsHash": "5882d3a8a7f59b4313c7efa0509d4206b08aa959ddf7a0a8a7f31df364cd0109",
+  "bothIndependentReceiptsReplayed": true,
+  "originalPdfAndImageHashesExact": true,
+  "acceptedDrafts": 8,
+  "referencePrerequisite": "PR495notlive",
+  "pending": "Cephalus30(15,15)contract",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "allNineFrozenFilingsAgree": true,
+  "authorFilingsSha256": "dd91f9d36425662a05d72a87b1a26eb2b7ffc6d8adc6c995660330fea360c60a",
+  "independentFilingsSha256": "218f169820cc8f21eca91e0a511b99bdf0cf2b1712ce9157df93509eb7f286ec"
+}

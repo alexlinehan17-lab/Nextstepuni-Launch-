@@ -1,0 +1,32 @@
+{
+  "base": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+  "build": {
+    "cards": 516,
+    "dropped": 0
+  },
+  "fullObjects": {
+    "unchanged": 498,
+    "whitespaceOnly": 18,
+    "identitiesOrderWordsMarksSourcesAssetsAtlasPreserved": true
+  },
+  "tests": {
+    "files": 8,
+    "passed": 348
+  },
+  "configuredTestTypes": "pass",
+  "scopedLint": "pass",
+  "helperGuards": {
+    "idempotence": "pass",
+    "missingReviewedTarget": "rejected",
+    "duplicateReviewedTarget": "rejected",
+    "identityDrift": "rejected",
+    "stemDrift": "rejected"
+  },
+  "retainedFailures": [
+    "First type check lacked four unrelated tracked review fixtures in sparse checkout; restored exact HEAD blobs, then configured test types passed.",
+    "First ad-hoc missing/duplicate guard caller used an unreviewed card; corrected to reviewed clas-2025-ol-q10a and all four drift guards rejected."
+  ],
+  "independentSuccessorReview": "pending",
+  "freshBrowserReplay": "pending",
+  "liveVerified": false
+}

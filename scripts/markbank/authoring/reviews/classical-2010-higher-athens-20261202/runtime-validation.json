@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-02T19:50:33.550539+00:00",
+  "status": "PASS_SOURCE_CANONICAL_AND_LOCAL_RUNTIME_ONLY",
+  "cards": 686,
+  "priorFullObjectsAndOrderExact": 680,
+  "higher": 309,
+  "ordinary": 377,
+  "additions": 6,
+  "uniquePassingChecks": 617,
+  "suites": 15,
+  "firstRun": {
+    "passed": 616,
+    "failed": 1
+  },
+  "affectedSuccessor": {
+    "passed": 25,
+    "failed": 0
+  },
+  "applicationTypes": "PASS",
+  "configuredTestTypes": "PASS",
+  "scopedLint": "PASS",
+  "canonicalIntegrity": "PASS",
+  "sourceBindings": 23,
+  "ownQuestionBoundaries": "Both independent source reviews accepted exact b7 draft and own 23 reader bindings; actual approved-design browser review remains required.",
+  "callbackCases": {
+    "normalAndStudy": [
+      {
+        "placed": [],
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      },
+      {
+        "placed": [
+          0
+        ],
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      },
+      {
+        "placed": [
+          6
+        ],
+        "marksClaimed": 0,
+        "marksAvailable": 0
+      },
+      {
+        "placed": [
+          0,
+          0,
+          0
+        ],
+        "marksClaimed": 0,
+        "marksAvailable": 35
+      },
+      {
+        "placed": [
+          6,
+          8,
+          7
+        ],
+        "marksClaimed": 21,
+        "marksAvailable": 35
+      },
+      {
+        "placed": [
+          12,
+          12,
+          11
+        ],
+        "marksClaimed": 35,
+        "marksAvailable": 35
+      }
+    ],
+    "embedded": "untouched and partial 0/0 touched false; completed 21/35 touched true",
+    "reference": "all four normal/study callbacks 0/0, including legacy saved claims"
+  },
+  "resolvedFindings": [
+    "Copied runner initially pointed to Roman predecessor review; correct Athens verifier passes all 680 full objects and order. The failed log is retained.",
+    "Exact multiline response query initially normalized whitespace; literal normalizer preserves the source string.",
+    "Revealed response visibility assertion now waits for the real reveal animation; it is not replaced with presence-only."
+  ],
+  "logs": {
+    "athens6-atlas.log": {
+      "sha256": "56f8a7d245134fe92c2c2404f98b3f527bebb41c22ba7ff35fa9fa9418d06cd7",
+      "bytes": 797
+    },
+    "athens6-baseline.log": {
+      "sha256": "e00fe242c25bc107203e95f6eac710e4cbcfa59059b4616585a0eff644e178a7",
+      "bytes": 509
+    },
+    "athens6-showcase.log": {
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b",
+      "bytes": 81
+    },
+    "athens6-successor-types.log": {
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "bytes": 143
+    },
+    "athens6-canonical.log": {
+      "sha256": "f1e2947b88ca2389cf23a336d5cc1cc8447a60b713f3450e4dda38238f3dccf7",
+      "bytes": 577
+    },
+    "athens6-successor-lint.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "athens6-successor-final-integrity.log": {
+      "sha256": "a27e0d843b2ac9ae83e80daf8959e2d7b4f9abeb56767374c7647b62329eaeab",
+      "bytes": 531
+    },
+    "athens6-successor-tests.log": {
+      "sha256": "4899c76033f22667ed8d395c6051648e55c88941379def1ce3a2618023b4dd36",
+      "bytes": 263
+    },
+    "athens6-pins.log": {
+      "sha256": "a27e0d843b2ac9ae83e80daf8959e2d7b4f9abeb56767374c7647b62329eaeab",
+      "bytes": 531
+    },
+    "athens6-successor-application-types.log": {
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+      "bytes": 115
+    },
+    "athens6-tests.log": {
+      "sha256": "43d001b3365ce20ef687554c67cd2cb2c6191cb7b446cdf688ed29201c3c74a3",
+      "bytes": 10020
+    },
+    "athens6-atlas-presence.log": {
+      "sha256": "6eeae83bb5f918061287421f01e910c3b0cd2bbe6db1370ba7638c981aaa5d3b",
+      "bytes": 276
+    },
+    "athens6-verify.log": {
+      "sha256": "a27e0d843b2ac9ae83e80daf8959e2d7b4f9abeb56767374c7647b62329eaeab",
+      "bytes": 531
+    },
+    "preflight1-athens6-verify.log": {
+      "sha256": "d4bd08be62c89dffd9683ff42eee2d2aedae85f67afa44f0b88ec1a7ce4bcce2",
+      "bytes": 40879
+    },
+    "preflight2-athens6-successor-tests.log": {
+      "sha256": "3120f17fc9122fcc5f92900b09d80072def42ae39d6087d30c0adbcb8b19e254",
+      "bytes": 1488
+    }
+  },
+  "visualAccepted": false,
+  "released": false
+}
