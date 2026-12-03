@@ -18,20 +18,22 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm ci --prefix functions
-      - name: Verify exact Business objects and unchanged approved frame
+      - name: Verify exact Accounting objects, originals and unchanged approved frame
         run: |
-          git fetch origin 8adfaf4020d7148b86319a68f8212a381fd92e45 55f6b224fa56dab23e262a9f09f2f6df939b15aa --depth=1
-          node scripts/markbank/audit-20261130/verify-business-six-design-fixtures.mjs
-          node --check scripts/markbank/audit-20261130/verify-business-six-supplement-design.mjs
+          git fetch origin 8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a bb8d877ef417919c3df6e5ab04ef98e21f34b12c 55f6b224fa56dab23e262a9f09f2f6df939b15aa --depth=1
+          mkdir -p "$RUNNER_TEMP/audit-review/accounting-priced"
+          node scripts/markbank/audit-20261130/materialize-accounting-reviewed-pdfs-20261203.mjs > "$RUNNER_TEMP/audit-review/accounting-priced/original-pdfs.json"
+          node scripts/markbank/audit-20261130/verify-accounting-priced-fixtures-20261203.mjs
+          node --check scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Check settled hidden crops and calculation-only credit in 12 cases
-        run: node scripts/markbank/audit-20261130/verify-business-six-supplement-design.mjs
+      - name: Check all 24 reviewed Accounting cards in 96 device and theme cases
+        run: node scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/business-six-supplement
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/accounting-priced
       - name: Upload source, layout and screenshot evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a

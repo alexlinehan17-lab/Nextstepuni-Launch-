@@ -1,0 +1,13 @@
+{"status":"PASS_EXACT_ACCOUNTING_REVIEW_INPUT","completeObjects":1442,"reviewCards":24,"sourceHead":"8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a","frame":"55f6b224fa56dab23e262a9f09f2f6df939b15aa"}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 45000ms exceeded.
+    at captureReader (/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Design-QA-20261130/scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs:78:16)
+    at async file:///Users/alexlinehan/Nextstepuni-MarkBank-Audit-Design-QA-20261130/scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs:152:31 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.19.0

@@ -7,9 +7,11 @@ import sourceOnlyIds from './source-only.json';
 const ROWS = lifted.cards as Record<string, { how: string; rows: AccountingRubric['rows'] }>;
 const SOURCE_ONLY = new Set(sourceOnlyIds);
 
-type AuthoredTask = Omit<(typeof authored.cards)[number], 'level' | 'schemeRegions'> & {
+type SourceRegion = { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 };
+type AuthoredTask = Omit<(typeof authored.cards)[number], 'level' | 'schemeRegions' | 'paperRegions'> & {
   level: 'higher' | 'ordinary';
-  schemeRegions: Array<{ p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 }>;
+  schemeRegions: SourceRegion[];
+  paperRegions?: SourceRegion[];
 };
 
 /** The SEC's deferred sittings (build.py is_deferred): their own edition, "LC032ALP000EV-deferred.pdf". */
@@ -27,6 +29,7 @@ const makeCard = (task: AuthoredTask): SecRubricCard => {
   const sourceMaterial: CardSourceMaterial = {
     kind: 'source-table', label: `Question ${task.taskKey}`, title: 'Figures, tables and instructions',
     pages: task.paperPages, attribution: '© State Examinations Commission',
+    ...(task.paperRegions ? { regions: task.paperRegions } : {}),
     presentationNote: 'Original Accounting examination pages. All figures and adjustments remain in their printed layout.',
   };
   const solution: AccountingRubric['solution'] = {

@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-03T19:17:40.713707+00:00",
+  "status": "REJECTED_LOCAL_REVIEW_HARNESS_WORKER_ALLOWLIST",
+  "run": 1,
+  "completedCases": 0,
+  "rawLogSha256": "dec430dad163d8e6645f4d3ddd3283e8abc440330fdf536cd45ed66b4e647bb3",
+  "reviewSha256": "a1eebd75775a9598713fecc0e65a73934cb6088b44a4f5200d552de46ce2ce2e",
+  "failureActuallyViewed": {
+    "path": "qa-8e28-run1/failure.png",
+    "sha256": "d1289d9eb07217888b8d0aeaa2d0f9c4fabe014a804a27239994f4201017189d"
+  },
+  "cause": "Vite denied PDF worker in borrowed symlink target; capture shows loading skeleton. No visual acceptance.",
+  "correction": "Review-only Vite config permits actual node_modules directory. No source, component, style, assertion or renderer changed.",
+  "successorHarness": {
+    ".audit-accounting-vite.config.ts": "a4367b5ea080ae1ea630e5a7dcdc1b41caa2c61ade58dbef3840cc99f079a997",
+    "scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs": "7a429a3118082b1c946dee70f12270a44e994543c0821adfc181d48566a8c03d"
+  }
+}

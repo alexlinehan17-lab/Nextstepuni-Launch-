@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-03T19:28:56.869832+00:00",
+  "status": "LOCAL_96_CASE_AUTOMATION_PASS_FULL_ACTUAL_VISUAL_REVIEW_PENDING",
+  "sourceHead": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+  "qaBaseline": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "completeAccountingObjects": 1442,
+  "reviewCards": 24,
+  "cases": 96,
+  "rawCaptures": 5854,
+  "distinctCaptures": 3364,
+  "originalPdfs": 32,
+  "errors": 0,
+  "studentWrites": 0,
+  "checks": "Exact complete objects and source rows, hidden/revealed/zero/partial/cleared/full marks, full-credit callback, all source pages and regions, 100% reader and200% phone bothpanedges/verticalcoverage, themes and viewport overflow.",
+  "harnessHashes": {
+    ".audit-accounting-vite.config.ts": "a4367b5ea080ae1ea630e5a7dcdc1b41caa2c61ade58dbef3840cc99f079a997",
+    ".github/workflows/markbank-audit-design.yml": "7d1ed414e27d96f3632d1f56dd07fd528950e5815fd30293f37a6c2e0942dd07",
+    "scripts/markbank/audit-20261130/prepare-accounting-priced-review-20261203.mjs": "7a7f940cf3e8bd4a963c3d5c4bf4fbd076b6a8027d785a345814de9ab0aaf6a2",
+    "scripts/markbank/audit-20261130/accounting-priced-review-cases-20261203.json": "6409cf52a7fc1c354feaa25ce732da76c8d45b59a287893fa3e86743b35aa42e",
+    "scripts/markbank/audit-20261130/verify-accounting-priced-fixtures-20261203.mjs": "210738f6202ec568bf872d5cfa054be09d0a5c70efbe914949085128140ebbb9",
+    "scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs": "7a429a3118082b1c946dee70f12270a44e994543c0821adfc181d48566a8c03d",
+    "scripts/markbank/audit-20261130/materialize-accounting-reviewed-pdfs-20261203.mjs": "dcab146f1e9d412b441800a53ac49ce9e28626ff3adc94e43c57d950cdc12db6"
+  },
+  "evidenceHashes": {
+    "local-run1.log": "dec430dad163d8e6645f4d3ddd3283e8abc440330fdf536cd45ed66b4e647bb3",
+    "local-run1.json": "a1eebd75775a9598713fecc0e65a73934cb6088b44a4f5200d552de46ce2ce2e",
+    "local-run1-failure.png": "d1289d9eb07217888b8d0aeaa2d0f9c4fabe014a804a27239994f4201017189d",
+    "local-run1-diagnostic.json": "a745637fb171540b1d2aa90eccc5da2022b0e048d94af3584ffdd14825a653d7",
+    "local-run1-harness.mjs": "4e9be8699bab3f517ec2db5d8f2972b166881fb8b8c0219d2cde3e1792853f0e",
+    "local-run2.log": "067d927fe51dfc551c76cb4fc209e67bebff10e63cb818cb8e88106c3a9f28b3",
+    "local-run2.json": "fa6efacaaa24f7c38fca9cacfddfda121869fafdb8620aa9e7d855204c202d1d",
+    "local-original-pdfs.json": "8bad470cc7bbf28d8d740cee175a6af2126af7575109c97af8fe733cada9cd48"
+  },
+  "actuallyViewedCurrentPassingCaptures": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/qa-8e28-run2/acc-2011-hl-q5(b)-390-light-question-reader-100-page1-0-left.png",
+      "sha256": "c7282af9be837ff32568b2d757626dd220f66785f9ecab16e1d879ccdd49ca94"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/qa-8e28-run2/acc-2011-hl-q5(b)-390-light-scheme-reader-100-page1-0-left.png",
+      "sha256": "484f09a198690b2a24d5ab8ade8160ab6dc9c1af488fb8f93667f33e252c9881"
+    }
+  ],
+  "rawCaptureFolder": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/qa-8e28-run2",
+  "limitations": [
+    "Only two current passing source-reader captures actually viewed so far; full distinct-image inspection and independent acceptance remain.",
+    "First local run failed PDF worker filesystem allow-list; exact failed evidence retained. Successor adjusts review-only Vite dependency access, no product/style change.",
+    "Frozen original PDF delivery used for local render. CI will independently fetch public originals and require all32 exact original hashes.",
+    "124 manual Accounting tasks remain separate. This QA branch and broad source audit branch are not release branches."
+  ]
+}
