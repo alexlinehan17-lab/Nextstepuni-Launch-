@@ -16,7 +16,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom';
 import { ArrowUpRight, Pause, Play, X } from 'lucide-react';
 import SessionScreen, {
-  listeningQuestionGroups, type EmbeddedAssessment, type SessionCardResult,
+  listeningQuestionGroups, reportableTotal, type EmbeddedAssessment, type SessionCardResult,
 } from '../MarkBank/SessionScreen';
 import FigureZoom from '../MarkBank/FigureZoom';
 import SourceMaterialReader from '../MarkBank/SourceMaterialReader';
@@ -171,6 +171,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
       const before = previous[next.cardId];
       return before && before.grade === next.grade && before.marksClaimed === next.marksClaimed
         && before.marksAvailable === next.marksAvailable && before.touched === next.touched
+        && before.assessmentPending === next.assessmentPending
         ? previous : { ...previous, [next.cardId]: next };
     });
   }, []);
@@ -182,11 +183,14 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const goTo = (next: number) => { setIndex(Math.max(0, Math.min(extracts.length - 1, next))); setConfirmLeave(false); };
   const startMarking = () => { audio.pause(); setMode('mark'); };
 
-  // A part is recorded once the student has typed an answer for it or touched
-  // its scheme. One they never reached stays unrecorded, not marked as missed.
+  // A typed answer or scheme interaction can record a part only once its
+  // required assessments are complete. Blank numeric awards are not zeroes.
   const readyCards = cards.filter(recordingReady);
   const recordable = readyCards.filter(card => assessments[card.id]
+    && !assessments[card.id].assessmentPending
     && (assessments[card.id].touched || (drafts[card.id] ?? '').trim()));
+  const pending = readyCards.filter(card => assessments[card.id]?.assessmentPending
+    && (assessments[card.id].touched || (drafts[card.id] ?? '').trim())).length;
   const save = () => {
     if (!recordable.length) return;
     for (const card of recordable) {
@@ -201,8 +205,8 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   };
 
   const claimed = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksClaimed ?? 0), 0);
-  const available = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksAvailable ?? 0), 0);
-  const unscored = cards.filter(card => assessments[card.id] && assessments[card.id].marksAvailable === 0).length;
+  const available = readyCards.reduce((sum, card) => sum + reportableTotal(card), 0);
+  const unscored = cards.filter(card => reportableTotal(card) === 0).length;
   const played = audio.duration > 0 ? Math.min(1, audio.time / audio.duration) : 0;
   const extractMarks = extract.cards.reduce((sum, card) => sum + (showsMarks(card) ? card.totalMarks : 0), 0);
   const stems = [...new Set(extract.cards.map(card => card.stem?.trim()).filter((stem): stem is string => Boolean(stem)))];
@@ -307,6 +311,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
         )}
         {mode === 'mark' && (
           <div className="ls-stack">
+            {pending > 0 && <p className="ls-note">{pending} {pending === 1 ? 'part has' : 'parts have'} an unfinished assessment and will not be saved.</p>}
             <button type="button" className="ls-btn-primary" disabled={recordable.length === 0} onClick={save}>
               {readyCards.length ? `Save ${claimed} of ${available} to Mark Bank` : 'Recording needed before saving'}
             </button>
@@ -317,6 +322,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
           <div className="ls-stack">
             <p className="ls-saved" role="status">
               Saved to Mark Bank: {savedCount} {savedCount === 1 ? 'part' : 'parts'}.
+              {pending > 0 && ` ${pending} ${pending === 1 ? 'unfinished part was' : 'unfinished parts were'} not saved.`}
             </p>
             {onNextSection && nextSectionTitle && (
               <button type="button" className="ls-btn-primary" onClick={onNextSection}>Next: {nextSectionTitle}</button>
@@ -413,9 +419,10 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
                     embedded={embedded} cards={singles.get(card.id) ?? [card]} subjectLabel={subjectLabel}
                     onGrade={noop} onExit={noop} onFinish={noop}
                   />
+                  {result?.assessmentPending && <p className="ls-note">Assessment unfinished</p>}
                 </div>
                 <div className="ls-part-m">
-                  {result && result.marksAvailable > 0 ? <><b>{result.marksClaimed}</b> / {result.marksAvailable}</> : ''}
+                  {result && !result.assessmentPending && result.marksAvailable > 0 ? <><b>{result.marksClaimed}</b> / {result.marksAvailable}</> : ''}
                 </div>
               </div>
             );
@@ -426,7 +433,7 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
         <p className="ls-note" role="status">A required recording has not loaded. You can read its marking guidance; those parts will not be saved as attempts.</p>
       )}
       {mode === 'mark' && readyCards.length > 0 && recordable.length === 0 && (
-        <p className="ls-note">Select what you got in a scheme, or go back and write an answer, and that part can be saved.</p>
+        <p className="ls-note">{pending > 0 ? 'Finish assessing a part before saving it. Choose zero where no marks were earned.' : 'Select what you got in a scheme, or go back and write an answer, and that part can be saved.'}</p>
       )}
       {citations.map(citation => <p className="ls-credit" key={citation}>{citation}</p>)}
     </>

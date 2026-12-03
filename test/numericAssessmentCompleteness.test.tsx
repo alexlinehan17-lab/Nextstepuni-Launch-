@@ -60,7 +60,7 @@ describe('numeric assessment completeness in normal and Study sessions', () => {
 describe('numeric assessment callbacks', () => {
   it.each([
     { awards: [] as number[], got: 0, available: 0, touched: false, grade: 'shaky' },
-    { awards: [1], got: 0, available: 0, touched: false, grade: 'shaky' },
+    { awards: [1], got: 0, available: 0, touched: true, grade: 'shaky' },
     { awards: [0, 0], got: 0, available: 6, touched: true, grade: 'missed' },
     { awards: [1, 2], got: 3, available: 6, touched: true, grade: 'shaky' },
   ])('embedded awards=$awards report only a complete assessment', ({ awards, got, available, touched, grade }) => {
@@ -69,7 +69,7 @@ describe('numeric assessment callbacks', () => {
       onFinish={vi.fn()} onExit={vi.fn()} embedded={{ onAssessment }} />);
     if (awards.length) awardComponents(awards);
     expect(onAssessment).toHaveBeenLastCalledWith({
-      cardId: classical.id, grade, marksClaimed: got, marksAvailable: available, touched,
+      cardId: classical.id, grade, marksClaimed: got, marksAvailable: available, touched, assessmentPending: available === 0,
     });
   });
 
