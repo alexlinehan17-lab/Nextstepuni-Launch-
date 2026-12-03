@@ -27,7 +27,7 @@ import StudyTopicPicker from './StudyTopicPicker';
 import StudyFocusChoice from './StudyFocusChoice';
 import StudyRule, { cardMarks } from './StudyRule';
 import { StudyTodoDot } from './StudyTodoDot';
-import { formatTime } from './StudySessionTimer';
+import { ClockFigures, formatTime } from './StudySessionTimer';
 import './study-kobra.css';
 import './study-setup.css';
 
@@ -229,7 +229,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
       <PaperSheet className="sset-card" label={selectedSubject ? `Your session: ${selectedSubject}` : 'Your session'}>
         <div className="sset-cardtop">
           <h3 className="t-name-sm">{selectedSubject || 'Make a start.'}</h3>
-          <span className={`t-readout sset-readout${selectedMinutes || openEnded ? '' : ' sset-readout--off'}`}>{formatTime(openEnded ? 0 : selectedMinutes * 60)}</span>
+          <span className={`t-clock sset-readout${selectedMinutes || openEnded ? '' : ' sset-readout--off'}`}><ClockFigures time={formatTime(openEnded ? 0 : selectedMinutes * 60)} /></span>
         </div>
         {(selectedMinutes > 0 || openEnded || method) && (
           <p className="t-sub sset-cardmeta">

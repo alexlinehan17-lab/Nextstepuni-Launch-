@@ -66,17 +66,14 @@
   justify-content: center;
   margin: 26px 0 14px;
   color: var(--ink-primary);
-  /* The countdown is in the pixel-style numbers of the Rule Alex chose (24 Nov
-     2026), like every timer and counter. Never set it in the one typeface:
-     "I thought we were doing the kind of pixelated text for the study timer?
-     Why are we straying from what we chose" (Alex, 26 Nov 2026). */
-  font: 400 88px/96px "Departure Mono", "Apercu Mono Pro", ui-monospace, monospace;
-  letter-spacing: 0;
-  font-variant-numeric: tabular-nums;
+  /* The countdown is in the app's own figures, the shared study clock (t-clock in index.css: ABC Diatype,
+     tabular, the colon in its own span), set like the big numbers on Home and My Progress. Alex chose it from
+     four directions on 3 Dec 2026: "The Timer's numbers - I think A for this". It replaces his 26 Nov pixel
+     countdown; the times under the Rule and the pause line stay pixel-style. Only its size is set here. */
+  font-size: 88px;
+  line-height: 96px;
 }
 .ss-timer-digits > span { display: block; }
-/* the figures sit in fixed cells; the colon alone keeps its own width */
-.ss-timer-digits > .ss-timer-colon { margin: 0 0.02em; font-variant-numeric: normal; transform: translateY(-0.05em); }
 .ss-room-ink.ss-room-paused .ss-timer-digits { color: var(--ink-secondary); }
 .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-status { margin: 0; color: var(--ink-muted); font-size: 11px; line-height: 14px; letter-spacing: 0.1em; text-transform: uppercase; }
 .ss-timer-content .ss-timer-actions { margin-top: 30px; }
@@ -106,37 +103,45 @@
 .ss-timer-content .ss-notify-status { color: var(--ink-secondary); }
 .ss-timer-content .ss-notify-status svg { color: var(--success-hex); }
 
-/* Put it into practice: it comes up over the room for a while, so it floats;
-   Done and Skip are the same size */
+/* Put it into practice: docked on the Rule (Alex, 3 Dec 2026: "The put it into practice card - Docked on the
+   rule"). Not a box: one slim band directly above the Rule and as wide as it, under a hairline, left-aligned like
+   the times under the Rule. Its label and the strategy's name, the tip at reading size, Done and Skip as text at
+   the right (stacked on a phone, side by side on a laptop). The 30 seconds it stays are the brighter line along
+   that hairline, shortening (not drawn with reduced motion). The clock's group keeps the middle of the room. */
 .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-coaching {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  align-items: start;
+  column-gap: var(--space-5);
+  row-gap: var(--space-1);
   width: 100%;
   max-width: 640px;
-  margin: 0 auto 18px;
-  padding: 16px 18px 18px;
-  overflow: hidden;
-  border: 1px solid var(--outline-soft);
-  border-radius: var(--r-box);
-  background: var(--surface-paper);
+  margin: 0 auto var(--space-5);
+  padding: var(--space-3) 0 0;
+  border-top: 1px solid var(--hairline);
   color: var(--ink-primary);
-  box-shadow: var(--float);
+  text-align: left;
 }
-.ss-coaching .ss-coaching-heading { align-items: baseline; }
+.ss-timer-content .ss-coaching-heading { grid-column: 1; grid-row: 1; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-2); }
 .ss-timer-content .ss-coaching .ss-eyebrow { color: var(--ink-muted); font: 400 11px/14px var(--font-ui); letter-spacing: 0.1em; text-transform: uppercase; }
 .ss-timer-content .ss-coaching-heading > span { color: var(--ink-muted); font-size: 13px; line-height: 18px; }
-.ss-timer-content .ss-coaching-prompt { margin: 0; color: var(--ink-primary); font: 400 21px/26px var(--font-ui); letter-spacing: -0.03em; text-wrap: pretty; }
-.ss-timer-content .ss-coaching-actions { display: grid; grid-template-columns: repeat(2, 96px); gap: var(--space-3); margin-top: 2px; }
-.ss-timer-content .ss-coaching-actions .ui-btn { width: 100%; }
-.ss-timer-content .ss-prompt-countdown { background: var(--outline-soft); }
-.ss-room-coaching .ss-timer-main { padding-bottom: var(--space-6); }
+.ss-timer-content .ss-coaching-prompt { grid-column: 1; grid-row: 2; margin: 0; color: var(--ink-primary); font: 400 15px/21px var(--font-ui); text-wrap: pretty; }
+.ss-timer-content .ss-coaching-actions { grid-column: 2; grid-row: 1 / span 2; align-self: center; display: flex; flex-direction: column; align-items: flex-end; }
+.ss-timer-content .ss-prompt-countdown { position: absolute; left: 0; top: -1px; width: 100%; height: 1px; transform-origin: left; background: var(--outline-soft); }
+/* "More colour": the band lies on the deepest hill, where grey words fall to about 2:1, so its quiet words are ink,
+   as the times under the Rule are there; and the room's two lines are one grey, so the line that counts is ink. */
+.ss-timer-content.ss-room-layers .ss-coaching { --ink-muted: var(--ink-primary); --ink-secondary: var(--ink-primary); }
+.ss-timer-content.ss-room-layers .ss-prompt-countdown { background: var(--ink-primary); }
 /* On a phone the Rule stays at the foot of the screen whatever comes up in the room (Notify me, a long Put it into
    practice): the room is the screen's height and its middle gives way, scrolling on its own if it must. Before,
-   the room grew past the screen and pushed the Rule below it. */
+   the room grew past the screen and pushed the Rule below it. With a tip docked, the clock's group gives up the
+   room under it to the band. */
 @media (max-width: 767px) {
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) { height: 100%; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { overflow-y: auto; justify-content: safe center; }
+  .ss-timer-content.ss-room-coaching:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { padding-bottom: var(--space-5); }
 }
 
 /* a laptop: the phone room with more room; it still fills the window. The subject, clock, Pause and the
@@ -147,13 +152,14 @@
   .ss-room-barwrap { margin: 0; }
   .ss-room-bar .ui-bar-row { height: 64px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { flex: 0 0 auto; justify-content: flex-start; margin: auto 0; padding: 18px 0 0; }
-  .ss-timer-content.ss-room-coaching .ss-timer-main { margin-bottom: 0; }
+  .ss-timer-content.ss-room-coaching:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { padding-bottom: var(--space-6); }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-subject { font-size: 28px; line-height: 32px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers, .ss-room-coaching) .ss-timer-digits { margin: 12px 0 8px; font-size: 128px; line-height: 128px; }
   .ss-timer-content .ss-timer-actions { margin-top: 18px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-notify { max-width: 640px; margin-top: 20px; }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-notify-actions { flex-wrap: nowrap; }
-  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-coaching { margin: 18px auto auto; box-shadow: none; }
+  .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-coaching { padding-top: var(--space-4); align-items: center; }
+  .ss-timer-content .ss-coaching-actions { flex-direction: row; align-items: center; gap: var(--space-6); }
   .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-footer { max-width: 640px; margin: 0 auto; padding-top: 18px; }
 }
 
@@ -221,7 +227,6 @@
 .ss-timer-content .ss-timer-actions .ui-btn.ui-btn--main.ss-timer-pause { min-height: 44px; padding: 0 var(--space-4); border: 1px solid var(--action); border-radius: var(--r-ctl); background: var(--action); color: var(--action-ink); font: 400 15px/1 var(--font-ui); }
 .ss-timer-content .ss-timer-actions .ui-btn.ui-btn--main.ss-timer-pause:active { background: var(--action-press); }
 .ss-timer-content .ss-timer-actions .ui-btn.ss-timer-finish:not(.ui-btn--unavailable),
-.ss-timer-content .ss-coaching-actions .ui-btn,
 .ss-timer-content .ss-notify-actions .ui-btn { min-height: 44px; padding: 0 var(--space-4); border: 1px solid var(--outline-soft); border-radius: var(--r-ctl); background: var(--surface-paper); color: var(--ink-primary); font: 400 15px/1 var(--font-ui); }
 .ss-timer-content .ss-notify-actions .ui-link.ss-notify-no { min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink-secondary); font: 400 15px/21px var(--font-ui); text-decoration: none; }
 /* the guide comes up over the pause screen, its sticky bar and footer included */

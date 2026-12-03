@@ -246,6 +246,13 @@
 .t-readout { font-family: "Departure Mono", "Apercu Mono Pro", ui-monospace, monospace; font-weight: 400; font-size: 13px; line-height: 16px; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; }
 .t-number { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 40px; line-height: 40px; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
 .t-number-xl { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 56px; line-height: 56px; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
+/* The study clocks: the room's countdown, the small timer over the app and set-up's "Your session" box, in the
+   app's own figures, set like t-number (Alex, 3 Dec 2026: "The Timer's numbers - I think A for this"). 24px here;
+   the room sizes its countdown (88 / 96 phone, 128 laptop). The colon sits in its own span (ClockFigures,
+   StudySessionTimer.tsx) with its own width, lifted to the figures' middle: tabular figures would widen it.
+   Every other readout keeps the pixel-style mono (t-readout), the times under the Rule and the pause line too. */
+.t-clock { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 24px; line-height: 24px; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
+.t-clock .t-clock-colon { position: relative; top: -0.07em; margin: 0 0.04em; font-variant-numeric: normal; }
 
 .tool-header-art {
   width: 108px;

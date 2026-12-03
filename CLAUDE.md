@@ -130,7 +130,9 @@ work starts there. The rules in brief:
 
 - **One typeface**, ABC Diatype, sentence case, through the named type styles in `index.css` (`t-title`,
   `t-heading`, `t-row`, `t-body`, `t-sub`, `t-meta`, `t-label`; `t-readout` / `ui-readout` is the mono,
-  Departure Mono, for timers, counters, dates and citations). Headlines are regular weight. No serif, no
+  Departure Mono, for counters, dates, citations and the small times under the study Rule; the study clocks
+  (the room's countdown, the small timer, set-up's "25:00") are `t-clock`, the typeface's tabular figures,
+  Alex, 3 Dec 2026). Headlines are regular weight. No serif, no
   italic for emphasis, no text under 11px (11px only in the small capitals label).
 - **The page is white** (dark: `#181818`). Depth is four levels: on the page (read it), a box with a 1px line
   and no shadow (press it), the one raised sheet per screen (`--lift`), and floating layers (menus, sheets,

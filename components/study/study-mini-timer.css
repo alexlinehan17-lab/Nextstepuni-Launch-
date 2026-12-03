@@ -25,7 +25,8 @@
 .study-mini-label strong { overflow: hidden; max-width: 150px; font-size: 15px; font-weight: 400; line-height: 19px; letter-spacing: -.01em; white-space: nowrap; text-overflow: ellipsis; }
 .study-mini-label small { color: var(--mini-muted); font-size: 13px; line-height: 16px; }
 .study-mini[data-state='done'] .study-mini-label small { color: var(--mini-orange); }
-.study-mini-digits { margin-left: 6px; font: 400 22px/24px 'Departure Mono', 'Apercu Mono Pro', ui-monospace, monospace; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+/* its figures are the room's (t-clock, index.css) */
+.study-mini-digits { margin-left: 6px; }
 .study-mini[data-state='paused'] .study-mini-digits { color: var(--mini-muted); }
 .study-mini-expand { flex: none; margin-left: 2px; color: var(--mini-muted); }
 .study-mini-toggle {

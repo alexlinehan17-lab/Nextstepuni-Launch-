@@ -78,21 +78,12 @@
 .ss-timer-subject { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--ss-ink); font: 600 33px/1.2 'Source Serif 4', Georgia, serif; }
 .ss-timer-subject i { background: var(--ss-subject); }
 .ss-timer-type { margin: 10px 0 0; color: var(--ss-muted); font-size: 13px; }
-.ss-timer-digits { margin: 30px 0 0; color: var(--ss-ink); font: 500 clamp(76px, 11vw, 128px)/1 'DM Sans', sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.06em; }
 .ss-timer-status { margin: 12px 0 24px; font-size: 12px; color: var(--ss-muted); }
 .ss-timer-pause { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 12px 23px; border: 0; border-radius: 7px; background: var(--ss-ink); color: var(--ss-paper); box-shadow: none; font-size: 13px; font-weight: 600; cursor: pointer; }
 .ss-timer-footer { width: 100%; max-width: 640px; margin: 0 auto; flex-shrink: 0; }
 .ss-timer-track { height: 4px; background: var(--ss-rule); overflow: hidden; }
 .ss-timer-track > span { display: block; height: 100%; background: var(--ss-subject); }
 .ss-timer-footer > div:last-child { display: flex; justify-content: space-between; gap: 20px; margin-top: 13px; color: var(--ss-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-.ss-coaching { position: relative; width: 100%; max-width: 640px; margin: 0 auto 28px; padding: 20px 0; border-top: 1px solid var(--ss-rule); }
-.ss-coaching-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.ss-coaching-heading > span { font-size: 11px; color: var(--ss-muted); }
-.ss-coaching-prompt { margin: 14px 0; color: var(--ss-ink); font: 500 21px/1.45 'Source Serif 4', Georgia, serif; }
-.ss-coaching-actions { display: flex; gap: 12px; }
-.ss-coaching-actions button { min-height: 44px; padding: 9px 18px; border: 1px solid var(--ss-rule); border-radius: 6px; background: var(--ss-paper); color: var(--ss-ink); font-size: 12px; cursor: pointer; }
-.ss-coaching-actions button:first-child { border-color: var(--ss-ink); }
-.ss-prompt-countdown { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; transform-origin: left; background: var(--ss-rule); }
 @media (max-width: 1000px) { .ss-layout { gap: 28px; grid-template-columns: minmax(0, 1fr) 270px; } .ss-types { grid-template-columns: 1fr; } .ss-types button { flex-direction: row; align-items: center; min-height: 66px; gap: 12px; } .ss-durations { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ss-custom-duration { grid-column: 1 / -1; } }
 @media (max-width: 720px) {
   .study-session-page { padding: 14px 18px calc(105px + env(safe-area-inset-bottom)); }
@@ -121,8 +112,6 @@
   .ss-timer-main { min-height: 360px; padding: 30px 0; }
   .ss-timer-subject { font-size: 28px; }
   .ss-timer-digits { margin-top: 26px; }
-  .ss-coaching-heading { align-items: flex-start; flex-direction: column; gap: 5px; }
-  .ss-coaching-prompt { font-size: 19px; }
 }
 @media (max-height: 650px) { .ss-timer-main { min-height: 300px; padding: 24px 0; } .ss-timer-digits { font-size: 78px; margin-top: 20px; } }
 @media (prefers-reduced-motion: reduce) { .ss-mastery summary > svg { transition: none; } }
@@ -182,17 +171,13 @@
 .ss-room-layers .ss-timer-navigation button {background:transparent}
 .ss-room-layers .ss-timer-track>span {background:#252721}
 .ss-room-layers .ss-eyebrow {color:var(--ss-muted)}
-.ss-room-layers .ss-coaching {background:#ffffffed;color:#232720;--ss-ink:#232720;--ss-muted:#52594c;--ss-rule:#ccd1c7}
-.ss-room-ink .ss-coaching {background:#2e3228;color:#f6f0df}
-.ss-room-ink .ss-coaching-actions button,.ss-room-layers .ss-coaching-actions button {border:1px solid currentColor;color:inherit;background:transparent}
 @keyframes ss-paper-drift {from{transform:translate3d(-7px,4px,0)}to{transform:translate3d(10px,-8px,0)}}
 @media(max-width:700px) {.ss-timer-content.ss-room-ink,.ss-timer-content.ss-room-layers{padding:calc(20px + var(--safe-top)) 24px calc(28px + var(--safe-bottom))}.ss-room-ink .ss-timer-digits{font-size:clamp(90px,25vw,140px)}.ss-room-layers .ss-timer-digits{font-size:clamp(86px,23vw,125px)}.ss-colour-landscape i{width:235%;left:-90%;top:calc(48% + var(--band)*9% - var(--ss-session-progress)*.09)}.ss-colour-landscape i:nth-child(even){left:-40%}.ss-appearance-choice{gap:16px;padding-bottom:22px}.ss-appearance-choice label{font-size:15px}.ss-appearance-choice p{font-size:12px}}
 @media(prefers-reduced-motion:reduce) {.ss-colour-landscape,.ss-colour-landscape i,.ss-ink-edge i,.ss-appearance-choice button span{animation:none;transition:none}}
-.ss-room-ink .ss-coaching,.ss-room-layers .ss-coaching {padding:20px 23px;border:1px solid var(--ss-rule);border-radius:9px}
 .ss-room-coaching .ss-timer-main {min-height:320px;padding:24px 0}
 .ss-room-coaching .ss-timer-digits {font-size:clamp(82px,11vw,142px);margin-top:20px}
 .ss-room-coaching .ss-timer-status {margin-block:10px 16px}
-@media(max-width:700px) {.ss-room-coaching .ss-timer-digits{font-size:clamp(76px,23vw,115px)}.ss-room-coaching .ss-timer-main{min-height:310px}.ss-room-ink .ss-coaching,.ss-room-layers .ss-coaching{padding:18px}}
+@media(max-width:700px) {.ss-room-coaching .ss-timer-digits{font-size:clamp(76px,23vw,115px)}.ss-room-coaching .ss-timer-main{min-height:310px}}
 
 .ss-navigation button.product-back-button { min-width: 44px; min-height: 44px; padding: 10px; border: 1.5px solid var(--ss-ink); border-radius: 12px; background: var(--ss-paper); color: var(--ss-ink); }
 .ss-navigation button.product-back-button:hover { color: var(--ss-ink); }

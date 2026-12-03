@@ -126,7 +126,8 @@
 .sset-card .ui-paper-face { display: flex; flex-direction: column; gap: var(--space-1); }
 .sset-cardtop { display: flex; align-items: baseline; gap: var(--space-3); }
 .sset-cardtop > h3 { flex: 1; min-width: 0; }
-.sset-readout.t-readout { flex: none; color: var(--ink-primary); font-size: 22px; line-height: 24px; letter-spacing: 0; }
+/* "25:00" is the study clock before it starts: its figures are the room's (t-clock, index.css) */
+.sset-readout { flex: none; color: var(--ink-primary); }
 .sset-readout.sset-readout--off { color: var(--ink-muted); }
 .sset .study-rule.sset-rule { margin-top: 10px; }
 .sset-todohead { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding-top: var(--space-1); border-top: 1px solid var(--hairline); }
