@@ -51,12 +51,34 @@ const readSource = async (frame, card, material, name) => {
   for (let i = 0; i < material.pages.length; i++) {
     if (i) await dialog.getByRole('button', { name: 'Next source page', exact: true }).click();
     const slide = dialog.getByRole('region', { name: `Source page ${i + 1} of ${material.pages.length}`, exact: true });
-    await slide.locator('canvas').first().waitFor({ state: 'visible' });
-    await frame.waitForFunction(({ index }) => { const canvas = document.querySelectorAll('.mb-source-reader-slide')[index]?.querySelector('canvas'); if (!canvas || canvas.width < 2 || canvas.height < 2) return false; const ctx = canvas.getContext('2d'); const bytes = ctx.getImageData(0, 0, canvas.width, canvas.height).data; let ink = false, paper = false; for (let at = 0; at < bytes.length; at += 100) { if (bytes[at + 3] < 200) continue; if (bytes[at] < 180) ink = true; if (bytes[at] > 230) paper = true; if (ink && paper) return true; } return false; }, { index: i });
-    const pan = slide.locator('.mb-source-reader-page-pan');
-    const geometry = await pan.evaluate(el => ({ h: el.clientHeight, sh: el.scrollHeight }));
-    for (let step = 0; step < Math.max(1, Math.ceil(geometry.sh / (geometry.h * .8))); step++) {
-      await pan.evaluate((el, y) => { el.scrollTop = y; }, step * geometry.h * .8); await capture(`${name}-source-${i}-${step}`);
+    await frame.waitForFunction(({ index, count }) => {
+      const track = document.querySelector('.mb-source-reader-track');
+      const active = document.querySelector('.mb-source-reader-dots');
+      return track && Math.abs(track.scrollLeft - index * track.clientWidth) <= 1
+        && active?.getAttribute('aria-label') === `Page ${index + 1} of ${count}`;
+    }, { index: i, count: material.pages.length });
+    const inspectPage = async (zoomLabel) => {
+      await slide.locator('canvas').first().waitFor({ state: 'visible' });
+      await frame.waitForFunction(({ index }) => { const canvas = document.querySelectorAll('.mb-source-reader-slide')[index]?.querySelector('canvas'); if (!canvas || canvas.width < 2 || canvas.height < 2) return false; const ctx = canvas.getContext('2d'); const bytes = ctx.getImageData(0, 0, canvas.width, canvas.height).data; let ink = false, paper = false; for (let at = 0; at < bytes.length; at += 100) { if (bytes[at + 3] < 200) continue; if (bytes[at] < 180) ink = true; if (bytes[at] > 230) paper = true; if (ink && paper) return true; } return false; }, { index: i });
+      const pan = slide.locator('.mb-source-reader-page-pan');
+      const geometry = await pan.evaluate(el => ({ h: el.clientHeight, sh: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth }));
+      assert.ok(geometry.h > 100 && geometry.w > 100);
+      for (let step = 0; step < Math.max(1, Math.ceil(geometry.sh / (geometry.h * .8))); step++) {
+        for (const edge of geometry.sw > geometry.w + 2 ? ['left', 'right'] : ['left']) {
+          await pan.evaluate((el, { y, edge }) => { el.scrollTop = y; el.scrollLeft = edge === 'left' ? 0 : el.scrollWidth; }, { y: step * geometry.h * .8, edge });
+          const position = await pan.evaluate(el => ({ x: el.scrollLeft, y: el.scrollTop, maxX: el.scrollWidth - el.clientWidth }));
+          assert.ok(Math.abs(position.x - (edge === 'left' ? 0 : position.maxX)) <= 1, JSON.stringify(position));
+          await capture(`${name}-settled-source-${i}-${zoomLabel}-${step}-${edge}`);
+        }
+      }
+    };
+    await inspectPage('fit');
+    if (page.viewportSize().width === 390) {
+      for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
+      assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '200%');
+      await inspectPage('200');
+      for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
+      assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '100%');
     }
   }
   assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0);
