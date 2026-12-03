@@ -90,7 +90,7 @@ try {
             for (let ancestor = note.parentElement; ancestor; ancestor = ancestor.parentElement) if (/auto|scroll|hidden|clip/.test(getComputedStyle(ancestor).overflowY)) clipTop = Math.max(clipTop, ancestor.getBoundingClientRect().top);
             const target = Math.max(scroller.getBoundingClientRect().top + 20, clipTop + 24, 160);
             scroller.scrollTo({ top: scroller.scrollTop + range.getBoundingClientRect().top - target, behavior: 'instant' });
-            const boxes = [...range.getClientRects()];
+            const boxes = [...range.getClientRects()].filter(box => box.width > 0 && box.height > 0);
             const hitPoints = boxes.flatMap(box => [0.15, 0.5, 0.85].map(x => {
               const hit = document.elementFromPoint(box.left + box.width * x, box.top + box.height / 2);
               return Boolean(hit && note.contains(hit));

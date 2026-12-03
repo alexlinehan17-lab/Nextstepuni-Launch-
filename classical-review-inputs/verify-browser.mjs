@@ -424,7 +424,7 @@ try {
       : row.permittedMarks ? [{ ...row, groupLabel: `Marks for ${row.verbatim}` }] : []);
     if (criteria.length) {
       const untouched = await frame.locator('#mark-bank-grade-guidance').innerText();
-      assert.ok(untouched.includes('assessment is not finished.'), `${name}: untouched numeric work is unscored`);
+      assert.ok(untouched.includes('No marks selected yet.'), `${name}: untouched numeric work is unscored`);
       assert.ok(!untouched.includes('You claimed '));
       assert.equal(await frame.locator('button[data-suggested="true"]').count(), 0);
       let total = 0;
