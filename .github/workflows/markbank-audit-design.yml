@@ -22,16 +22,16 @@ jobs:
         run: |
           git fetch origin 8adfaf4020d7148b86319a68f8212a381fd92e45 55f6b224fa56dab23e262a9f09f2f6df939b15aa --depth=1
           node scripts/markbank/audit-20261130/verify-business-six-design-fixtures.mjs
-          node --check scripts/markbank/audit-20261130/verify-business-earlier-six-design.mjs
+          node --check scripts/markbank/audit-20261130/verify-business-six-supplement-design.mjs
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Check 24 earlier Business source and assessment cases
-        run: node scripts/markbank/audit-20261130/verify-business-earlier-six-design.mjs
+      - name: Check settled hidden crops and calculation-only credit in 12 cases
+        run: node scripts/markbank/audit-20261130/verify-business-six-supplement-design.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs
-          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/business-earlier-six
+          AUDIT_BROWSER_OUTPUT: ${{ runner.temp }}/audit-review/business-six-supplement
       - name: Upload source, layout and screenshot evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
