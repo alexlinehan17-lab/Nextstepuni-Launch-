@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T12:37:19.975690+00:00",
+  "status": "ARTIFACT_SOURCE_FRAME_AND_BOUNDED_REPLAY_PASS_VISUAL_PENDING",
+  "qa": "62052001b7401cf4d070a16486c83e6b8cd97294",
+  "source": "eb129b95080390300754477809a622a440141735",
+  "artifactSha256": "25802961d5bd9fe18d341a4396b02b087f1c57f17dcd7cc7adf78f67cf18026c",
+  "resultsSha256": "2f30d11e17500fc6beeeff9532d8b273f82008f1ab30aa7d4c32517f6d1a1fd1",
+  "approvedFrameFiles": 23,
+  "replayedHunks": 17,
+  "sourceFixtures": 4,
+  "cases": 32,
+  "imageHashesVerified": 1094,
+  "errors": 0,
+  "writes": 0,
+  "geometryAllPass": true,
+  "scope": "2023Higher only; actual source/unit-count behavior remains committed120698. No other-year, full visual or production acceptance inferred."
+}
