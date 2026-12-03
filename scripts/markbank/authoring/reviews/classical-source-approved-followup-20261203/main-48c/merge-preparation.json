@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T16:09:04.183936+00:00",
+  "before": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "incomingMain": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+  "untrackedFiles": "Two exact already-reviewed peer JSON receipts retained; no tracked changes",
+  "rule": "Preserve accepted source/controls, regenerate all generated files canonically; no hand merge of generated outputs"
+}

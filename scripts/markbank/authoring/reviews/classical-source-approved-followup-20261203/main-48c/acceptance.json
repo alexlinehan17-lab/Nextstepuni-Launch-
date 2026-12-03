@@ -1,0 +1,156 @@
+{
+  "at": "2026-12-03T16:22:45.465243+00:00",
+  "status": "LOCAL_FINAL_MAIN_INTEGRATION_PASS",
+  "previousAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "mainIntegratedOnce": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+  "incomingChanges": "Main includes the accepted512 test expectation correction and regenerated parity fixture. Both incoming test files remain byte-exact main. All source, runtime, control and design bytes are exact accepted ee390 after canonical regeneration. Sixteen historical squash conflicts resolved explicitly; generated files rebuilt, never manually merged.",
+  "nonEvidenceDifferencesFromAcceptedHead": [
+    {
+      "path": "test/classical2024OrdinaryGuidance.test.ts",
+      "sha256": "f1f0f60bd4c576d6e68eb702647aa15f771bee824419e20689062c55f5063ea3",
+      "exactMain": "48c8807541fb08cb4c2bb79bf85227f2082681e9"
+    },
+    {
+      "path": "test/fixtures/studyclixModelTopicDifferences.json",
+      "sha256": "4e62b2150b854d1da7e302b9310b0a97ebb974428956510a36e7cc9b40548c35",
+      "exactMain": "48c8807541fb08cb4c2bb79bf85227f2082681e9"
+    }
+  ],
+  "canonicalCards": 727,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 757,
+    "excluded": 15,
+    "open": 1827
+  },
+  "tests": {
+    "passed": 1116,
+    "suites": 51,
+    "skipped": 1,
+    "atlasPresenceSeparatePassed": 1,
+    "atlasPresenceFilteredOut": 5,
+    "parityRegenerationPassed": 3
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "unchangedAcceptedInputs": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "cb0a5692b537b6d1926d57b652888f3a2e511cb70569ae8ee82f3b5ee2e33def",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "dd5bfef419414c64622286b663ec4ee3ff4edc38335a6065b3dba53c7becfa7d",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "d0fa1ae90103863d72da10b552873f29824db6a10d36dd40508e9049c8a4a66c",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "f4f3b3c56cb052390db0566d537301ec4f472b2e4fe4daf7f183fb545fac255a",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "e2651ba513bd33067ec6cd5f5e7fbb7a3ce87b9eae05dc70507ec9720d04fef2",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "sha256": "8de1bc5cb722b74e7b9e39dd963336e5cc8487b0f7f6911856b11ce7fc1b58ab",
+      "exactAcceptedHead": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    }
+  ],
+  "baselineExit120": "Expected incomplete subject; no completion claim.",
+  "rawLogs": [
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "b2660fdace14ec40b35b98ecc6d125b1e80a6c8910f93179924e07b23ead594d"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "1d9089f144bb32f45aac5bcda019af64099ae33f2f841a83b3e0084a42e01f28"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "74180ceda65a8b2d8f5a001fdfe9a4787dfe664d0f10e60e9277f6d3829118c8"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "2ec80a2129590d4355c05ee288967531a94e16dfeaf6a03a687d1029c76845e2"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "88f3ca8e530573d069d14e65bd92baeef1c02cc8b6d4a0aa4c907bca244061db"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-parity-regenerate.log",
+      "sha256": "529b15df83f76bbe7f1e62652963632e49319e24bde1842ce619003a76f9f6a1"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "f3d20be452522ea8d5b858b1671a609e935f7ac42a467ae5d6060f37af431e43"
+    }
+  ],
+  "wholeVisual": {
+    "sha256": "dcf6dc74dd860b4c5cce4783943f0b706bc226aeee436eecd0ca8f5dc50c79ae",
+    "nativeSheetsActuallyViewed": 149,
+    "rawCaptures": 1912,
+    "distinctImagesRepresented": 1172,
+    "browserCasesPassed": 52
+  },
+  "independentPredecessorBinding": {
+    "file": "classical513-ee390-independent-owner-whole-successor-binding-20261203.json",
+    "sha256": "535a550d97bd405ac9ed9176bccc92d79e49d66bafe4ff5e614b0336606a502b"
+  },
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for512 owner and independent live acceptance; latest-head required CI and independent integration binding. No QA/design merge."
+}

@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-03T12:28:29.099907+00:00",
+  "status": "COMMITTED_SOURCE_AND_CODE_BINDING_PASS_VISUAL_PENDING",
+  "sourceCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "evidenceCommit": "eb129b95080390300754477809a622a440141735",
+  "files": {
+    "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+    "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+    "test/conditionalUnitCount.test.tsx": "b9c970c9bc4abbff50a62dc877a712397e478cfdb1caf71e9c3fd4508fd3f463",
+    "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518"
+  },
+  "retainedLogHashes": {
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-app-types-20261203.log": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-bound-source-tests-20261203.log": "cae0522e9f98b47b4bfead2ae691f9515ca1ea083dfa027706876f79cf116dea",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-20261203.log": "f117f0138ddea03d953f2a0276d5635696c9156ee12bf868615f2c77abb86991",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-duplicate-unit-20261203.log": "283d2ccbc83713296310a89b2082d5aa715a57b86bf5fdd87fee0f3ff36eb35e",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-invalid-unit-count-20261203.log": "9a5335cf920edd5316e72ed0b89a55f8e74f7bf290611259156fd385f5d69d69",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-restored-valid-20261203.log": "561182ce9683aa26efc4a3a24b6319be74953bc453f3561ca08ed4b4cfeaf360",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-unpublished-source-20261203.log": "8331461c58fe4c4b687e59b8bb09f9bd95c424e7424519ba7914b1bed9af0542",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-final-tests-20261203.log": "257609b55153a17f8e416927997ecf160163504bb5338cdc21df2ebe0389085d",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-lint-20261203.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-negative-checks-20261203.log": "7f573d9e4d8a6dfe14535622f8b3b92a3f77db9a6df977de9b0cc793dd664c85",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-negative-successor-20261203.log": "dadfbaa1000191ac0e936af27cbf838d18519511edcd219e2a8bf5b732270a16",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-red-20261203.log": "62d2bde1e2e05c5bee2a8a255fe2eaca14a60c9b558011f81ebfe46b8c1ebbff",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-settled-tests-20261203.log": "120288c01057bb9198cd9fae94f28a46e2c63c9dc4303c125cae813d7fd8db2b",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-test-types-20261203.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+    "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-tests-20261203.log": "78efff3f0d9cf19171489f3f42df7964a677eb7931a2f1cefb7f6a22983615d6"
+  },
+  "priorCodeReviewSha256": "9d1401657b355dcd0a53beb6e24cf80ffd1cf63b7bb56d79e1432c01cc12e506",
+  "priorSourceReviewSha256": "3daaad55102cdb08c78eb569b9703472f4494392ebabfc35bd66d64d0d50c263",
+  "sourceBinding": {
+    "at": "2026-12-03T12:22:00.516266+00:00",
+    "status": "PRELIMINARY_WORKING_TREE_2023_HIGHER_SOURCE_BINDING_PASS_NOT_RUNTIME_ACCEPTANCE",
+    "fixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+    "sourceProposalSha256": "af65c8e59ef3eeb1304e3c02664abd47d73c5eac0314ea3307efe0ec83cb5a27",
+    "checks": [
+      {
+        "id": "clas-2023-hl-q12",
+        "originalFieldsExact": true,
+        "conditional": false,
+        "sourceTotal": 80
+      },
+      {
+        "id": "clas-2023-hl-q13",
+        "originalFieldsExact": true,
+        "conditional": true,
+        "sourceTotal": 80
+      },
+      {
+        "id": "clas-2023-hl-q14",
+        "originalFieldsExact": true,
+        "conditional": true,
+        "sourceTotal": 80
+      },
+      {
+        "id": "clas-2023-hl-q16",
+        "originalFieldsExact": true,
+        "conditional": true,
+        "sourceTotal": 80
+      }
+    ],
+    "scope": "2023only source fields match accepted proposals exactly; three conditional tasks have group p1-p4 max3 andquality10. Final committed binding/compiler/tests/approvedvisual and other-yearcases remain open."
+  },
+  "validationRead": [
+    "Settled194tests/sixsuites PASS",
+    "Bound-source22tests PASS",
+    "Compiler696/drop0; malformed source/count/duplicates each695/drop1, restored696/drop0",
+    "App8GiB/test12GiB typechecks recorded",
+    "Earlier hidden-element/transition failures retained; settled assertion tests succeeded"
+  ],
+  "limitations": [
+    "Tests independently inspected, not rerun by Serving.",
+    "Only2023Higherfixture source contract reviewed; other-year conditional quality bands need own source binding.",
+    "Approved32case visual review, production union/CI/live remain pending."
+  ]
+}

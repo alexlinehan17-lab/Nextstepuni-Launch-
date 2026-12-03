@@ -1,0 +1,110 @@
+{
+  "at": "2026-12-03T14:08:48.631Z",
+  "status": "PASS_EXACT_NINE_ADDITIONS_ALL_PRECEDING_COMPLETE_RECORDS_AND_ORDER",
+  "head": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "base": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81669,
+  "classicalCards": 727,
+  "unchangedFullRecordsAndOrder": 81660,
+  "additions": [
+    {
+      "id": "clas-2026-hl-q11b",
+      "conceptId": "complete-extended-response-11b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-0-3",
+      "audio": false,
+      "hash": "9ff9cfc7269d946faeb3f5fde185cfef0ba0926e810bc37d4b5a1987fd3a8855"
+    },
+    {
+      "id": "clas-2026-hl-q12",
+      "conceptId": "complete-extended-response-12",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-3-3",
+      "audio": false,
+      "hash": "dbb77a3898339ed07ab1320facbe9501cbe2a860c52f1885470484ad397231a3"
+    },
+    {
+      "id": "clas-2026-hl-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-1-0",
+      "audio": false,
+      "hash": "253134350c5a2972d71f2089df9da15ef8e8ecbcf2db223f06bcdea48196bbde"
+    },
+    {
+      "id": "clas-2026-hl-q14",
+      "conceptId": "complete-extended-response-14",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-2-3",
+      "audio": false,
+      "hash": "e04d4fde4fe8426719d7af14c595e5ac86f398348e408305154e3ec6e7cfa112"
+    },
+    {
+      "id": "clas-2026-hl-q16",
+      "conceptId": "complete-extended-response-16",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-1-3",
+      "audio": false,
+      "hash": "16c714bacc9bca8dbd8149aee585e09c068fec421cb1c9908a938ce64bda4fe9"
+    },
+    {
+      "id": "clas-2023-hl-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-3-1",
+      "audio": false,
+      "hash": "c1bf45d09066da257f90408ca4af418e79b1ed62b097685e924471b5a9c366ea"
+    },
+    {
+      "id": "clas-2023-hl-q14",
+      "conceptId": "complete-extended-response-14",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-0-3",
+      "audio": false,
+      "hash": "b44045bfb54c135218a15edd5edd3426f6464fa6ebe5ad764cec16f0fb9d3c3e"
+    },
+    {
+      "id": "clas-2023-hl-q16",
+      "conceptId": "complete-extended-response-16",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-3-3",
+      "audio": false,
+      "hash": "81cea7d6fd04a407846d0b3a27d11a33a820deae431506419cad1535525fe82c"
+    },
+    {
+      "id": "clas-2024-ol-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2024,
+      "topicId": "classical-studies-3-2",
+      "audio": false,
+      "hash": "07d62c97f6b0c48bd28558d0af101dbacd8a0a17d6bd2fcad3138bd802934993"
+    }
+  ],
+  "allNineAuthoredFieldsExact": true,
+  "compilerNormalization": "Existing authoring-only coversAsks is omitted; all other source fields match exactly.",
+  "existingClassicalFilingsExact": 718,
+  "allNewFilingsOwnReviewedIds": true,
+  "sourceSha256": "3be449602c581da343d2545aab62e7c0afb8ef3fd7476b5549b9e2d0b6c3127e",
+  "baselineSha256": "34b9aaf29c379161d6ead850382f9b302ba43e34cd6eea5ebea1dab52f95c73a",
+  "remaining": "Own approved visual, latest-main integration/requiredCI, and serialized production/live proof. Own-year090 fixtures excluded."
+}

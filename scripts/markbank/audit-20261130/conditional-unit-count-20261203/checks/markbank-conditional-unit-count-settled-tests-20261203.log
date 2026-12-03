@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Numeric-Assessment-20261203
+
+
+ Test Files  6 passed (6)
+      Tests  194 passed (194)
+   Start at  12:11:09
+   Duration  14.56s (transform 2.21s, setup 97ms, import 7.43s, tests 5.60s, environment 1.13s)
+

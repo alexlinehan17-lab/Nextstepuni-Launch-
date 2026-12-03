@@ -1,0 +1,136 @@
+{
+  "at": "2026-12-03T14:25:26.834996+00:00",
+  "status": "PASS_BOUNDED_ACTUAL_APPROVED_VISUAL_REVIEW",
+  "qa": "f003300783a3b83870e992fb53d10a678fc6f831",
+  "source": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "run": 47120755565,
+  "artifactBindingSha256": "50c04339ee69235c5603e229636c4ed613ee81b558e57372ccd23021523c1a04",
+  "sourceBindingSha256": "1e63cdedd1afdb3f8c8049ae7a172ff057e0ceceea275c81717f48672f1cbb20",
+  "actuallyViewedOriginals": [
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-question-0.png",
+      "sha256": "c66a2a63ecbe970573413014da36efede695bb9795c6068536e4ae1d69c830d1",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-question-1.png",
+      "sha256": "a6ecc830c01f82a348b998311b70d35dd6a7d65bafa888f45594e3a712178b8f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-question-2.png",
+      "sha256": "27e51ec46574909844b3378c74848fbe69161510a01e1050a70c413ac2d5a7da",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-scheme-reader-settled-source-3-200-1-right.png",
+      "sha256": "3321d3a73483c6cba8d6da8865891618fe3204856fe1b507ffdf26896f12ad9f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-paper-settled-source-1-200-1-right.png",
+      "sha256": "e706f61b70831286ebf21e57da2f3d1eea61569a7117b25859b3d537ba558bf5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "37054a3e477200ef4690ca1adb851e7d3da429db88a9c19f06546561ebb0ec70",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "b9246871ac6986e0b97cdb829e21ef98d699dea9a9d7e66e083a4d790bcc7bfa",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q11b-390-light-normal-scheme-reader-settled-source-2-200-1-right.png",
+      "sha256": "5b2a67b406aa293d7d57d41b6a25a1bd0d90d1f5a296d2fa15217b44eadfd626",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q12-1280-dark-normal-question-0.png",
+      "sha256": "41aba9f1ae528343ee62b4f98391258453b1004c29312747f94aa1903e6eb8ef",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q13-390-dark-normal-question-0.png",
+      "sha256": "0312555ce896b3f3b81031d212cf3fdd7995ceab419f9fb401cc2e179a6bb6c2",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q13-390-dark-normal-question-1.png",
+      "sha256": "662c122e43f7362f6dd7314f9d0092671cd2b972b6992021f780f0d651627ca0",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q14-1280-light-normal-question-0.png",
+      "sha256": "43971dc75be8781849250eb111b5ec29cc04ae682f1d9db30136249d25fe359b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q16-390-light-normal-question-0.png",
+      "sha256": "954ebf2688dcd3cdc067ec30a6ac0453a09a9a880280621eb0890d53c40aa696",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2026-hl-q16-390-light-normal-question-1.png",
+      "sha256": "fb13cc2095bc990e1279a6a2738ff6e5614fce7730d9b97f3affb4e4e8f6f873",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q13-390-dark-study-three-low-units-block-fourth.png",
+      "sha256": "65d1ed1a0d2af3e8ff35bda9453a9a3c47fc4fe863f7a37839a6016de2197d77",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q13-390-dark-study-reassigned-three-units-55-control-4.png",
+      "sha256": "d3f714fdbc4ffc86ec3fc5328e3edba536a946b08a6fc582efbccc746ae933db",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q14-1280-light-normal-question-0.png",
+      "sha256": "c4a36fa974eddebbf6d6bdebad71fa70f50bf660685cea86df26f9addc339133",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q14-1280-light-normal-both-full-80-control-4.png",
+      "sha256": "dbac3126c0b78d6c26e8bf8d35d3edca18fe876991c4b0078029bfd7e26faf5a",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q16-1280-dark-study-explicit-zero-control-4.png",
+      "sha256": "ce343fd1830517126d36dc0d6465fda552fefe23fd547c96c1bbfbb478bad7db",
+      "actuallyViewed": true
+    },
+    {
+      "file": "higher/clas-2023-hl-q16-1280-dark-study-changed-pending.png",
+      "sha256": "b6d9fbfb84c63b677f85933002b6bc5c05f95e93bbbd49568e3dd149ee314ff5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "ordinary/clas-2024-ol-q13-1280-light-study-one-confirmation.png",
+      "sha256": "237f883026d28707c0dc9f586eabf95d13fd468085dea9556a9f404eac3e81b5",
+      "actuallyViewed": true
+    },
+    {
+      "file": "ordinary/clas-2024-ol-q13-1280-light-study-lower-29-control-1.png",
+      "sha256": "b93ad5e42019c8d4b2e905e3681968d421653a73d0f8f0d1bcbb24ba89024e47",
+      "actuallyViewed": true
+    },
+    {
+      "file": "ordinary/clas-2024-ol-q13-1280-light-study-both-full-50-control-1.png",
+      "sha256": "7b5db99b5a638039a51e3f6560536fb0e87763f6441b062d1c791cf92b7df4b8",
+      "actuallyViewed": true
+    }
+  ],
+  "observations": [
+    "All nine new tasks represented, with phone and laptop, light and dark, normal and Study represented in this bounded selection.",
+    "2026 Q11(b) retains full Zeus quotation, one-question choice and all three alternatives including and/or wording. Q12 retains at least two poems; Q13 full Chorus task and text choice; Q14 both leaders and peoples; Q16 full Juvenal quotation and both venues.",
+    "2023 conditional Study scoring visibly blocks a fourth positive unit, permits reassignment to 55/80 with quality10, distinguishes explicit0/80 from changed-pending, and normal completed assessment supports80/80. Both original question parts remain legible.",
+    "2024 Ordinary Q13 preserves both complete funeral tasks; one confirmation is unfinished, one development unit plus own quality14 supports29/50, both confirmations support50/50.",
+    "2026 Q11(b) reader original pages navigate at200percent. Inspected full rubric and unit-development endings remain inside source canvas. The final zero-annotation page has whitespace at the right-bottom edge, not a missing-image error; no claim that its symbols were visible in that particular zoom position.",
+    "Neutral borders, clear ink selections and accessible footer controls; no confirmed visual defect in inspected captures."
+  ],
+  "scope": "Twenty-three original screenshots actually inspected. Bounded peer review, not owner whole1912-image acceptance. All1912 image hashes and52 cases already verified separately. No production/account/native/persistence claim.",
+  "remaining": "Owner whole visual review, final-main checks, serialized release and live evidence."
+}

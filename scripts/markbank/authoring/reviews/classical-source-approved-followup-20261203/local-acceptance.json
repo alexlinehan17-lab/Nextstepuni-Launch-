@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-03T13:53:06.365078+00:00",
+  "status": "LOCAL_SOURCE_UNION_CHECKS_PASS_VISUAL_INDEPENDENT_PENDING",
+  "base": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "canonicalCards": 727,
+  "higher": 329,
+  "ordinary": 398,
+  "added": 9,
+  "previousCompleteObjectsAndOrderUnchanged": 718,
+  "previousFilingsUnchanged": 718,
+  "otherDecksUnchanged": true,
+  "compilerDrops": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 757,
+    "excluded": 15,
+    "open": 1827
+  },
+  "tests": {
+    "distinctPassed": 819,
+    "suites": 27,
+    "existingSkipped": 1,
+    "initialFullPassed": 816,
+    "initialFullFailed": 3,
+    "affectedSuccessorPassed": 18,
+    "reasonForTargetedRerun": "Only jsdom question-layout whitespace assertion changed; all18 affected tests rerun, other26passing suites unchanged."
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "baselineExit120": "Expected incomplete subject; no completion claim.",
+  "acceptedControls": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "exactAcceptedImplementation": "120698f0b48d584d7bd98103f6dd83d06f9655af"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "exactAcceptedImplementation": "120698f0b48d584d7bd98103f6dd83d06f9655af"
+    },
+    {
+      "path": "test/fixtures/classicalConditionalHigher2023.json",
+      "sha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+      "exactAcceptedImplementation": "120698f0b48d584d7bd98103f6dd83d06f9655af"
+    },
+    {
+      "path": "test/fixtures/classicalConditionalAssessment2024.json",
+      "sha256": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+      "exactAcceptedImplementation": "e8f0ebc107b34f18f42c906ec5a900eeeafb8c18"
+    },
+    {
+      "path": "test/conditionalAssessment2024.test.tsx",
+      "sha256": "e89234a14f00ebefcb4cbec270a132cd24848067dfe7d75a417cc35011e70c4e",
+      "exactAcceptedImplementation": "e8f0ebc107b34f18f42c906ec5a900eeeafb8c18"
+    }
+  ],
+  "retainedFailures": [
+    "Initial preservation verifier incorrectly treated omitted authored coversAsks3 as runtime1; runtime field explicitly absent, exact authoring count retained and reported.",
+    "Three test cases treated jsdom textContent as rendered whitespace at printed part boundaries. Only test normalization fixed; original source bytes exact and real browser innerText/layout still required."
+  ],
+  "rawLogs": [
+    {
+      "file": "checks/initial/union-deck.log",
+      "sha256": "2ec80a2129590d4355c05ee288967531a94e16dfeaf6a03a687d1029c76845e2"
+    },
+    {
+      "file": "checks/initial/union-atlas.log",
+      "sha256": "1d9089f144bb32f45aac5bcda019af64099ae33f2f841a83b3e0084a42e01f28"
+    },
+    {
+      "file": "checks/initial/union-full-object-proof.log",
+      "sha256": "3b152ea38972f096be454d6cba59eb02652733350e3d8dfbba80e216f449a6fc"
+    },
+    {
+      "file": "checks/initial/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-atlas-presence.log",
+      "sha256": "e0dbcb237ad818ade6681089807f062b61074b92ec2a654566833f9b22e8512e"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-deck.log",
+      "sha256": "8cecebc166649d39c556f11d2b3bc813d01345214b80d0eab20407b16bf79d40"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-atlas.log",
+      "sha256": "1d9089f144bb32f45aac5bcda019af64099ae33f2f841a83b3e0084a42e01f28"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-full-object-proof.log",
+      "sha256": "284b7f0b9b0dcfe7e52091bf0a4c797eb8eec78640f06ff410d183e74bac0bf1"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-tests.log",
+      "sha256": "1db4484225c771f5f1bc12f0fc05983ee36f3864ac15a00e81fcb0711f59e438"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "checks/coverage-metadata-successor/union-baseline.log",
+      "sha256": "f5af36e90226bdfdd8bc53b4277758763cfb1a3bb39698d678a61a329c80045b"
+    },
+    {
+      "file": "checks/question-dom-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "checks/question-dom-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "checks/question-dom-successor/union-affected-tests.log",
+      "sha256": "48827baa4556cf95a8ac11612b110984e06f8add365429350a270e42e19178f9"
+    },
+    {
+      "file": "checks/question-dom-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    }
+  ],
+  "remaining": [
+    "Independent full runtime/source union and latest-head binding",
+    "Own approved phone/laptop light/dark review for all nine compiled cards",
+    "Parent/main integration and required latest-head CI",
+    "Serialized production and owner/independent live proof"
+  ],
+  "scope": "Nine tasks only; no own-year2024/25/26 unit-count fixture included. No QA/design-system merge or account writes."
+}
