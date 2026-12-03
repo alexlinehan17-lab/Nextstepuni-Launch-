@@ -20939,8 +20939,8 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     7,
-     19
+     19,
+     7
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -20967,8 +20967,48 @@
        "text": "To reinforce the purchasing decision of the consumer."
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 19,
+      "r": [
+       0.08067227,
+       0.48931116,
+       0.92436975,
+       0.59976247
+      ]
+     },
+     {
+      "p": 7,
+      "r": [
+       0.09915966,
+       0.71615202,
+       0.78991597,
+       0.74228029
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 9,
+     "r": [
+      0.08736266,
+      0.13539192,
+      0.9492289,
+      0.40855107
+     ]
+    },
+    {
+     "p": 9,
+     "r": [
+      0.08400256,
+      0.57007126,
+      0.93746855,
+      0.59501188
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2011-ol-s2-q6dii",
@@ -31316,20 +31356,13 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     5,
-     13
+     13,
+     5
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 13,
      "items": [
-      {
-       "id": "e1",
-       "text": "Act 2007 (with reference to given text):",
-       "detail": [
-        "The Consumer Protection Act 2007"
-       ]
-      },
       {
        "id": "e2",
        "text": "protects the consumer from false advertising/information"
@@ -31347,8 +31380,66 @@
        ]
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 13,
+      "r": [
+       0.11423273,
+       0.11878036,
+       0.89874277,
+       0.28744847
+      ]
+     },
+     {
+      "p": 5,
+      "r": [
+       0.1192724,
+       0.47037023,
+       0.85842533,
+       0.49056289
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 6,
+     "r": [
+      0.08568261,
+      0.29809976,
+      0.68714092,
+      0.43705463
+     ]
+    },
+    {
+     "p": 6,
+     "r": [
+      0.69386113,
+      0.28147268,
+      0.95930921,
+      0.45249406
+     ]
+    },
+    {
+     "p": 6,
+     "r": [
+      0.09240281,
+      0.62232779,
+      0.92906829,
+      0.76365796
+     ]
+    },
+    {
+     "p": 6,
+     "r": [
+      0.08904271,
+      0.76603325,
+      0.91730793,
+      0.81353919
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2012-ol-s2-q1dii",
@@ -35552,7 +35643,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2012 Business · Section 2 Question 8",
    "questionRef": "2012 OL Section 2 Q8(B)(ii)",
-   "questionText": "Sweetdreams Ltd\nSweetdreams Ltd, based in Dublin since 1997, is a large manufacturer of chocolate and confectionary. The company is continuously researching the market to ensure it maintains its market position for its brand.\n\n(B) (i) Explain what is meant by the term ‘Channels of Distribution’.\n(ii) Illustrate, using a diagram, a suitable channel of distribution for Sweetdreams Ltd.",
+   "questionText": "Sweetdreams Ltd\nSweetdreams Ltd, based in Dublin since 1997, is a large manufacturer of chocolate and confectionary. The company is continuously researching the market to ensure it maintains its market position for its brand.\n\n(B) (ii) Illustrate, using a diagram, a suitable channel of distribution for Sweetdreams Ltd.",
    "totalMarks": 7,
    "topicId": "business-4-17",
    "conceptId": "sweetdreams-channel-diagram",
@@ -35589,8 +35680,8 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     8,
-     25
+     25,
+     8
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -35621,9 +35712,50 @@
        "id": "e4",
        "text": "CONSUMER"
       }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 25,
+      "r": [
+       0.20326706,
+       0.50125312,
+       0.70387518,
+       0.68655049
+      ]
+     },
+     {
+      "p": 8,
+      "r": [
+       0.21502631,
+       0.74118945,
+       0.75427197,
+       0.75900651
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 11,
+     "r": [
+      0.0722422,
+      0.13895487,
+      0.95090895,
+      0.26247031
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.13272404,
+      0.32779097,
+      0.90050742,
+      0.35035629
      ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2012-ol-s2-q8c",
@@ -77663,7 +77795,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2015 Business · Section 3 Question 5",
    "questionRef": "2015 HL Section 3 Q5(B)(i)",
-   "questionText": "Feasibility Study, Test Marketing, Product Screening and Prototype Development are stages in the new Product Development Process. List these four stages in the correct order.",
+   "questionText": "(B) Feasibility Study, Test Marketing, Product Screening and Prototype Development are stages in the new Product Development Process.\n\n(i) List the four stages above in the correct order.",
    "totalMarks": 5,
    "topicId": "business-4-15",
    "conceptId": "product-development-sequence",
@@ -77696,8 +77828,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     10,
-     39
+     39,
+     10
     ],
     "markingGuideNote": "Use the official four-stage sequence. The five-mark total is not divided into invented per-stage allowances.",
     "expected": {
@@ -77705,24 +77837,56 @@
      "items": [
       {
        "id": "e1",
-       "text": "Product Screening"
+       "text": "1. Product Screening"
       },
       {
        "id": "e2",
-       "text": "Feasibility Study"
+       "text": "2. Feasibility Study"
       },
       {
        "id": "e3",
-       "text": "Prototype Development"
+       "text": "3. Prototype Development"
       },
       {
        "id": "e4",
-       "text": "Test Marketing"
+       "text": "4. Test Marketing"
       }
      ],
-     "lifted": "geometry"
+     "lifted": "geometry",
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 39,
+      "r": [
+       0.1209523,
+       0.51194336,
+       0.82146769,
+       0.6901139
+      ]
+     },
+     {
+      "p": 10,
+      "r": [
+       0.15119037,
+       0.33258501,
+       0.82314758,
+       0.36584351
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08400256,
+      0.70071259,
+      0.93242839,
+      0.7672209
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2015-hl-s3-q5b-ii",
@@ -91541,8 +91705,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     11,
-     42
+     42,
+     11
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -91550,31 +91714,66 @@
      "items": [
       {
        "id": "e1",
-       "text": "Break-even analysis assumes Fixed Costs are constant – FCs can vary as output changes.",
-       "detail": [
-        "It assumes that the business knows all its costs and can break them down",
-        "into fixed and variable.",
-        "Variable costs may increase/decrease as output increases – business may",
-        "be able to purchase larger amounts of raw materials at lower prices",
-        "(economies of scale from bulk buying).",
-        "Assumes that firm sells all its output – in times of low demand a firm",
-        "may have difficulty in selling all its products.",
-        "Assumes a firm sells all its output at a single price -firms may offer",
-        "discounts for bulk purchases/ may produce more than it can sell and may",
-        "have to sell the surplus at a discounted price.",
-        "Ignores the effect that a change of price may have on sales-price increase",
-        "fall in demand for the product and vice versa.",
-        "Most businesses sell more than one product, so break-even becomes",
-        "harder to calculate"
-       ]
+       "text": "Break-even analysis assumes Fixed Costs are constant – FCs can vary as output changes."
       },
       {
-       "id": "e2",
-       "text": "Question Possible Response Max Marks"
+       "id": "e3",
+       "text": "It assumes that the business knows all its costs and can break them down into fixed and variable."
+      },
+      {
+       "id": "e4",
+       "text": "Variable costs may increase/decrease as output increases – business may be able to purchase larger amounts of raw materials at lower prices (economies of scale from bulk buying)."
+      },
+      {
+       "id": "e5",
+       "text": "Assumes that firm sells all its output – in times of low demand a firm may have difficulty in selling all its products."
+      },
+      {
+       "id": "e6",
+       "text": "Assumes a firm sells all its output at a single price -firms may offer discounts for bulk purchases/ may produce more than it can sell and may have to sell the surplus at a discounted price."
+      },
+      {
+       "id": "e7",
+       "text": "Ignores the effect that a change of price may have on sales-price increase fall in demand for the product and vice versa."
+      },
+      {
+       "id": "e8",
+       "text": "Most businesses sell more than one product, so break-even becomes harder to calculate"
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 42,
+      "r": [
+       0.22844856,
+       0.33376093,
+       0.8247665,
+       0.71978337
+      ]
+     },
+     {
+      "p": 11,
+      "r": [
+       0.19821272,
+       0.65208097,
+       0.80124974,
+       0.71028128
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 9,
+     "r": [
+      0.11760358,
+      0.6567696,
+      0.82994527,
+      0.68052257
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2016-hl-s3-q7a-i",
@@ -101064,8 +101263,8 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     7,
-     28
+     28,
+     7
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -101073,11 +101272,17 @@
      "items": [
       {
        "id": "e1",
-       "text": "MANUFACTURER"
+       "text": "CAFES: MANUFACTURER",
+       "detail": [
+        "↓"
+       ]
       },
       {
        "id": "e2",
-       "text": "RETAILER"
+       "text": "RETAILER",
+       "detail": [
+        "↓"
+       ]
       },
       {
        "id": "e3",
@@ -101085,22 +101290,63 @@
       },
       {
        "id": "e4",
-       "text": "ONLINE:",
-       "detail": [
-        "or"
-       ]
+       "text": "ONLINE:"
       },
       {
        "id": "e5",
-       "text": "MANUFACTURER"
+       "text": "MANUFACTURER",
+       "detail": [
+        "↓"
+       ]
       },
       {
        "id": "e6",
        "text": "CONSUMER"
       }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 28,
+      "r": [
+       0.11422428,
+       0.07126568,
+       0.93731101,
+       0.39196124
+      ]
+     },
+     {
+      "p": 7,
+      "r": [
+       0.16629712,
+       0.75185292,
+       0.90707518,
+       0.77442039
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 12,
+     "r": [
+      0.0789624,
+      0.21615202,
+      0.95426906,
+      0.49168646
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.0789624,
+      0.67102138,
+      0.95594911,
+      0.71496437
      ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2017-ol-s2-q8e",
@@ -119525,7 +119771,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2018 Business · Section 3 Question 6",
    "questionRef": "2018 HL Section 3 Q6(C)(iv)",
-   "questionText": "Ben Caffrey earns a gross annual cash salary of €55,000 and receives a holiday voucher worth €5,000, treated as taxable income. Use the tax information supplied in the 2018 question paper. His calculated annual deductions are PAYE €13,720, USC €2,137.09 and PRSI €2,400.\n\nCalculate Ben’s net annual take-home pay. Show your workings.",
+   "questionText": "Ben Caffrey is a manager at Fun‐Go Holidays Ltd and earns a gross annual salary of €55,000. His employer provides him with a holiday voucher worth €5,000. This is treated as income for tax purposes and is taxed accordingly.\n\nBen’s tax information is shown in the following table.\n\nPAYE\n20% on the first €34,550\n40% on the balance of his gross income.\nTax Credits\nSingle Person Tax Credit €1,650\nPAYE Tax Credit €1,650\nDependent Relative Tax Credit €70\nUSC\n0.5% on the first €12,012\n2% on the next €7,360\n4.75% on the balance of his gross income\nPRSI\nBen pays employee PRSI at 4% of his gross income\n\nCalculate each of the following (show your workings):\n(iv) Ben’s net annual take‐home pay.",
    "totalMarks": 2,
    "topicId": "business-3-18",
    "conceptId": "net-annual-cash-pay",
@@ -119536,7 +119782,7 @@
     ],
     "guidance": [
      "€55,000 − (€13,720 + €2,137.09 + €2,400) = €36,742.91. Do not add the non-cash voucher to cash take-home pay.",
-     "The deductions are supplied for independent practice. The official scheme specifies €41,742.91 as the only other accepted figure, for 1 mark; other incorrect answers earn 0."
+     "The official scheme specifies €41,742.91 as the only other accepted figure, for 1 mark; other incorrect answers earn 0."
     ],
     "responses": [
      {
@@ -119558,7 +119804,6 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     12,
      56
     ],
     "markingGuideNote": "Use the scheme’s exact 0/1/2 result awards. The shared taxable-income setup marks are not repeated here.",
@@ -119567,7 +119812,7 @@
      "items": [
       {
        "id": "e1",
-       "text": "Gross Pay 55,000 Annual Net Pay."
+       "text": "Gross Pay 55,000"
       },
       {
        "id": "e2",
@@ -119584,11 +119829,59 @@
       {
        "id": "e5",
        "text": "Net Annual Take home Pay 36,742.91"
+      },
+      {
+       "id": "e6",
+       "text": "NOTE: 41,742.91 only other figure accepted",
+       "detail": [
+        "1 mark."
+       ]
       }
      ],
-     "lifted": "geometry"
+     "lifted": "geometry",
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 56,
+      "r": [
+       0.10750521,
+       0.70790575,
+       0.9541087,
+       0.86706577
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 11,
+     "r": [
+      0.08736266,
+      0.46674584,
+      0.91730793,
+      0.74465558
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.08736266,
+      0.75534442,
+      0.54937673,
+      0.77434679
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.51073555,
+      0.79216152,
+      0.84506573,
+      0.80997625
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2018-hl-s3-q7a-i-diagram",
@@ -120742,7 +121035,9 @@
     "taskRequirements": [
      "Outline one limitation for 3 marks."
     ],
-    "guidance": [],
+    "guidance": [
+     "Part (iii) carries 3 marks in the Section 1 allocation summary (PDF page 5). The attached support-note excerpt contains only this part."
+    ],
     "responses": [
      {
       "id": "response-1",
@@ -120764,17 +121059,12 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
      17
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 17,
      "items": [
-      {
-       "id": "e1",
-       "text": "Limitations of Break-Even Analysis"
-      },
       {
        "id": "e2",
        "text": "The selling price is assumed to be constant regardless of output."
@@ -120792,8 +121082,30 @@
        "text": "Profits are a function of not only output, but also of other factors like technological change, improvement in management, etc., which are overlooked in this analysis."
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 17,
+      "r": [
+       0.16629712,
+       0.24111555,
+       0.79453066,
+       0.4608514
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 5,
+     "r": [
+      0.08736266,
+      0.71377672,
+      0.92066803,
+      0.84204276
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2019-hl-s1-q2",
@@ -135049,7 +135361,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2020 Business · Section 1 Question 3",
    "questionRef": "2020 HL Section 1 Q3(a)",
-   "questionText": "Ireland is a global centre for aircraft leasing, with eight of the top ten leasing companies in the world operating in Ireland. Explain the term tertiary sector.",
+   "questionText": "Eight of the top ten aviation leasing companies in the world are based in Ireland. The aviation industry is part of the tertiary sector.\n\n(a) Explain the term tertiary sector.",
    "totalMarks": 4,
    "topicId": "business-5-13",
    "conceptId": "tertiary-sector",
@@ -135081,7 +135393,6 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
      15
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
@@ -135104,9 +135415,41 @@
        "id": "e3",
        "text": "The IFSC was built to attract and support companies who engage in internationally traded services such as finance, insurance, consulting and communications."
       }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 15,
+      "r": [
+       0.26204394,
+       0.15916002,
+       0.91379425,
+       0.36226721
+      ]
+     },
+     {
+      "p": 15,
+      "r": [
+       0.18813411,
+       0.13421703,
+       0.82644627,
+       0.15916002
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 4,
+     "r": [
+      0.08736266,
+      0.06888361,
+      0.91730793,
+      0.29453682
      ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2020-hl-s1-q3b",
@@ -156772,7 +157115,6 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     18,
      19
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
@@ -156785,22 +157127,61 @@
       },
       {
        "id": "e2",
-       "text": "Workings:",
+       "text": "Workings: €490 × 6 weeks × 11 years = €32,340",
        "detail": [
-        "(If incorrect,",
-        "€490 x 6 weeks x 11 years = €32,340 allow up to",
-        "for good",
-        "2 1 2 1 2 workings)"
+        "The working steps carry 2 + 1 + 2 + 1 + 2 marks.",
+        "If incorrect, allow up to 8 marks for good workings."
        ]
       }
-     ]
-    }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 19,
+      "r": [
+       0.12262313,
+       0.07126568,
+       0.90875494,
+       0.25061764
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Calculate Tom’s redundancy package from Dunmackey House Hotel.",
     "originalTotalMarks": 10,
     "reason": "Visually verified paper page 7 and scheme PDF pages 18, 19: question text lifted from the printed paper; the published response allocations replace the fixed example ticks. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 7,
+     "r": [
+      0.08736266,
+      0.13301663,
+      0.91730793,
+      0.25534442
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0.08736266,
+      0.35510689,
+      0.91730793,
+      0.63657957
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0.08736266,
+      0.652019,
+      0.91730793,
+      0.67695962
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2021-ol-s2-q6di",
@@ -163913,9 +164294,9 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     12,
      52,
-     53
+     53,
+     12
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -163923,33 +164304,93 @@
      "items": [
       {
        "id": "e1",
-       "text": "Break-even Point = F.C."
-      },
-      {
-       "id": "e2",
-       "text": "S.P – V.C"
+       "text": "Break-even Point = F.C. / (S.P – V.C)"
       },
       {
        "id": "e3",
-       "text": "= 200,000"
-      },
-      {
-       "id": "e4",
-       "text": "15 – 5"
+       "text": "= 200,000 / (15 – 5)"
       },
       {
        "id": "e5",
        "text": "= 20,000 units"
       }
      ],
-     "lifted": "slice"
-    }
+     "lifted": "slice",
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 52,
+      "r": [
+       0.22508902,
+       0.36464273,
+       0.83652488,
+       0.77798367
+      ]
+     },
+     {
+      "p": 53,
+      "r": [
+       0.17973527,
+       0.11758837,
+       0.61647517,
+       0.22092361
+      ]
+     },
+     {
+      "p": 12,
+      "r": [
+       0.63159309,
+       0.40621438,
+       0.8197272,
+       0.42759408
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Illustrate the following by means of a breakeven chart: (i) Breakeven point.",
     "originalTotalMarks": 4,
     "reason": "Visually verified paper page 8 and scheme PDF pages 12, 52, 53: question text lifted from the printed paper; the published marks become rubric allocations, with the official answers kept in the scheme notes; the card is labelled as one published indicator of the single 25-mark chart. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.13657957,
+      0.93074834,
+      0.21971496
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.31353919,
+      0.81986496,
+      0.42755344
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.43705463,
+      0.60649847,
+      0.45605701
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.45486936,
+      0.34273044,
+      0.47268409
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2021-hl-s3-q7bii",
@@ -163997,9 +164438,9 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     12,
      52,
-     53
+     53,
+     12
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -164014,14 +164455,82 @@
        "text": "= 30,000 – 20,000 = 10,000 units"
       }
      ],
-     "lifted": "slice"
-    }
+     "lifted": "slice",
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 52,
+      "r": [
+       0.22508902,
+       0.36464273,
+       0.83652488,
+       0.77798367
+      ]
+     },
+     {
+      "p": 53,
+      "r": [
+       0.17973527,
+       0.2304257,
+       0.70382315,
+       0.27912391
+      ]
+     },
+     {
+      "p": 12,
+      "r": [
+       0.63159309,
+       0.42640632,
+       0.8197272,
+       0.4454105
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Illustrate the following by means of a breakeven chart: (ii) Margin of safety at the forecast output.",
     "originalTotalMarks": 4,
     "reason": "Visually verified paper page 8 and scheme PDF pages 12, 52, 53: question text lifted from the printed paper; the published marks become rubric allocations, with the official answers kept in the scheme notes; the card is labelled as one published indicator of the single 25-mark chart. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.13657957,
+      0.93074834,
+      0.21971496
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.31353919,
+      0.81986496,
+      0.42755344
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.43705463,
+      0.60649847,
+      0.45605701
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.47268409,
+      0.52249591,
+      0.49168646
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2021-hl-s3-q7biii",
@@ -164069,33 +164578,99 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     12,
      52,
-     53
+     53,
+     12
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
-     "page": 52,
+     "page": 53,
      "items": [
       {
-       "id": "e1",
-       "text": "❶ ❶ ❹ ❹ ❷ ❹ ❶"
-      },
-      {
-       "id": "e2",
-       "text": "Calculations only",
+       "id": "e3",
+       "text": "Profit at Forecast Output:",
        "detail": [
-        "Break-even Point = F.C."
+        "Total Revenue 450,000",
+        "Total Costs 350,000",
+        "Answer: €100,000"
        ]
       }
-     ]
-    }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 52,
+      "r": [
+       0.22508902,
+       0.36464273,
+       0.83652488,
+       0.77798367
+      ]
+     },
+     {
+      "p": 53,
+      "r": [
+       0.17973527,
+       0.32307108,
+       0.84324396,
+       0.69365262
+      ]
+     },
+     {
+      "p": 12,
+      "r": [
+       0.63159309,
+       0.4454105,
+       0.8197272,
+       0.48460662
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Illustrate the following by means of a breakeven chart: (iii) Profit at forecast output.",
     "originalTotalMarks": 4,
     "reason": "Visually verified paper page 8 and scheme PDF pages 12, 52, 53: question text lifted from the printed paper; the published marks become rubric allocations, with the official answers kept in the scheme notes; the card is labelled as one published indicator of the single 25-mark chart. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.13657957,
+      0.93074834,
+      0.21971496
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.31353919,
+      0.81986496,
+      0.42755344
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.43705463,
+      0.60649847,
+      0.45605701
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.13608414,
+      0.49049881,
+      0.41161253,
+      0.51068884
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2021-hl-s3-q7ci",
@@ -168530,7 +169105,7 @@
    ],
    "sourceTitle": "Mike’s Pizza",
    "questionRef": "2022 HL Section 2 ABQ(C)(ii)",
-   "questionText": "Analyse one implication for Mike of the business meeting its social responsibilities.",
+   "questionText": "Mike’s Pizza\nMike Ryan was a carpenter who retrained as a chef. In 2012 he followed his passion for pizza and established ‘Mike’s Pizza’ selling Neapolitan Wood Fire Pizza. Mike grew his business organically and has expanded by opening new restaurants in Cork and Waterford. In 2020 the business was forced to close as part of the Covid 19 restrictions. When the business was allowed to re‐open, they had to change their service model. Mike invested in an online ordering system that allowed consumers to order and make reservations via smartphones. Employees were given training in the new systems, contact tracing and new health and safety guidelines. Initially, the employees were apprehensive and weary of the new changes. Management then turned to their employees to help shape the changes. At a meeting, the employees recommended reducing the menu and also suggested creating new take‐away hatches at the business premises. A chef at the Waterford restaurant also suggested that they should source a food truck for local markets. A small team was established to work on this project.\n\nThe food truck was a huge success, the take‐away business model allowed for excellent profit margins. As a street food and casual dining culture gained popularity in Ireland, Mike decided to further grow the business and brand through franchising. He conducted a strict vetting process. He chose two franchisees to open new restaurants in Galway and Kildare under a franchise business model. Legal advice was sought to ensure his franchise agreement clarified procedures, regulations, fees and profits.\n\nIt is very important for Mike to maintain the values of ‘Mike’s Pizza’ whilst managing the growth of the business. He believes in treating people fairly. Whilst many competitors in the industry experienced staff shortages, ‘Mike’s Pizza’ has attracted and retained a loyal, enthusiastic team of staff. Mike also insisted on sourcing high quality organic raw materials. He always endeavours to source his ingredients from sustainable producers. Building relationships has been vital to funding expansion. Mike maintains open and regular communications with his investors. Mike also runs competitions on social media to reward his customers who like and share his content.\n\n(ii) Analyse one implication for Mike of the business meeting its social responsibilities.",
    "totalMarks": 3,
    "topicId": "business-5-17",
    "conceptId": "implications-of-social-responsibility",
@@ -168561,8 +169136,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
-     27
+     27,
+     5
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -168630,19 +169205,52 @@
        "detail": [
         "In meeting certain social responsibilities, legislative requirements will also",
         "be met, for example minimum wage. As the business is compliant with laws",
-        "they avoid investigation and penalties.",
-        "Answer three questions from Section 3 as follows:",
-        "One question from Part 1, One question from Part 2 and One other question from either Part 1 or",
-        "Part 2. All questions carry equal marks."
+        "they avoid investigation and penalties."
        ]
-      },
-      {
-       "id": "e8",
-       "text": "People in Business / Business Environment"
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 27,
+      "r": [
+       0.08734798,
+       0.09502091,
+       0.94235032,
+       0.80055114
+      ]
+     },
+     {
+      "p": 5,
+      "r": [
+       0.1511792,
+       0.47629229,
+       0.81468789,
+       0.52380275
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 2,
+     "r": [
+      0.08736266,
+      0.1567696,
+      0.91562788,
+      0.70902613
+     ]
+    },
+    {
+     "p": 2,
+     "r": [
+      0.13440409,
+      0.85985748,
+      0.90218747,
+      0.88004751
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2022-ol-s2-q1a",
@@ -192052,7 +192660,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2023 Business · Section 3 Question 1",
    "questionRef": "2023 HL Section 3 Q1(B)(ii)",
-   "questionText": "The Consumer Rights Directive and EU regulations enhanced consumer rights in Ireland. EU regulations now clarify ‘Your right to cancel’.\n\nExplain the ‘right to cancel’ (cooling off period) for consumers in Ireland.",
+   "questionText": "The Consumer Rights Directive and EU regulations enhanced consumer rights in Ireland.\nEU regulations now clarify ‘Your right to cancel’. Adapted from commission.europa.eu\n\n(ii) Explain the ‘right to cancel’ (cooling off period) for consumers in Ireland.",
    "totalMarks": 2,
    "topicId": "business-0-13",
    "conceptId": "right-to-cancel",
@@ -192082,8 +192690,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     8,
-     33
+     33,
+     8
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -192111,23 +192719,61 @@
       },
       {
        "id": "e6",
-       "text": "A sales party or a sales demonstration with a value of €50 or more The cooling off period ends 14 days after you receive the goods or service. For doorstep sales, you have 30 days from when the",
-       "detail": [
-        "contract was agreed to cancel."
-       ]
+       "text": "A sales party or a sales demonstration with a value of €50 or more"
       },
       {
-       "id": "e7",
-       "text": "Question Possible Responses Max. Mark"
+       "id": "e8",
+       "text": "The cooling off period ends 14 days after you receive the goods or service. For doorstep sales, you have 30 days from when the contract was agreed to cancel."
       }
-     ]
-    }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 33,
+      "r": [
+       0.09408286,
+       0.44536817,
+       0.90890768,
+       0.74584323
+      ]
+     },
+     {
+      "p": 8,
+      "r": [
+       0.1512046,
+       0.51662708,
+       0.83666548,
+       0.55819477
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Explain the ‘right to cancel’ (cooling off period) for consumers in Ireland.",
     "originalTotalMarks": 2,
     "reason": "Visually verified paper page 3 and scheme PDF pages 8, 33: question text lifted from the printed paper; the published response allocations replace the fixed example ticks. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 3,
+     "r": [
+      0.08736266,
+      0.53206651,
+      0.91562788,
+      0.59738717
+     ]
+    },
+    {
+     "p": 3,
+     "r": [
+      0.13608414,
+      0.64251781,
+      0.7980243,
+      0.66508314
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2023-hl-s3-q1c",
@@ -217240,7 +217886,7 @@
    "sourceTitle": "Inis Bia",
    "id": "bus-2025-hl-s2-abq-b-ii",
    "questionRef": "2025 HL Section 2 ABQ(B)(ii)",
-   "questionText": "Recommend how one type of control could be improved at Inis Bia.",
+   "questionText": "Inis Bia\nInis Bia was founded by Trisha Owens in 2020. Trisha was a chef in a restaurant and noticed a change in consumer tastes. Trisha made the decision to set up her own business after she was made redundant. She opted to convert her shed into a mini factory to start producing healthy readymade meals. Inis Bia’s products became popular. Trisha decided to move to a commercial premises as her products were now being sold nationwide.\n\nAs Inis Bia grew, the business was faced with challenges. There was an issue as a large customer went into liquidation and failed to pay their outstanding invoices. The consistency of the meals was also a problem as Inis Bia had to change vegetable suppliers to meet with the increased demand. The variation in the consistency of the product caused Inis Bia to miss out on a major contract with a UK multiple. The business was trying to ensure production kept up with large orders from Irish supermarkets. Trisha was struggling to keep accurate records and was worried the business was overspending. She knew she would need to expand the product range offered by Inis Bia in order to stay ahead of competitors. Trisha knew she needed to recruit more staff.\n\nTo facilitate the expansion, Trisha appointed Michael Walsh as Human Resources manager. Michael was responsible for ensuring Inis Bia sourced the correct numbers of talented employees to achieve the expansion plans. They advertised positions on recruitment websites and in national and local newspapers. He introduced a ‘buddy system’ where each new member of staff were partnered with an existing employee to learn more about the different aspects of the business. Employees also now meet with the Human Resources manager on a regular basis. Incentives have also been introduced such as a loyalty payment for employees who remain at the business for more than three years. Employees were also educated on the fundamentals of teamwork at a recent workshop. An employee was recently appointed as project leader to expand, improve and develop the vegan range of products Inis Bia offer.\n\n(ii) Recommend how one type of control could be improved at Inis Bia.",
    "totalMarks": 2,
    "topicId": "business-2-13",
    "conceptId": "improving-management-control",
@@ -217249,7 +217895,9 @@
     "taskRequirements": [
      "The scheme awards 2 marks for one recommendation."
     ],
-    "guidance": [],
+    "guidance": [
+     "The printed recommendations are grouped under Credit Control, Quality Control, Stock Control and Finance Control. A heading alone is not a recommendation."
+    ],
     "responses": [
      {
       "id": "response-1",
@@ -217270,20 +217918,16 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     6,
-     22
+     22,
+     6
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 22,
      "items": [
       {
-       "id": "e1",
-       "text": "(B) (ii) Credit Control"
-      },
-      {
        "id": "e2",
-       "text": "Interest payments or discounts recommendation"
+       "text": "Interest payments or discounts"
       },
       {
        "id": "e3",
@@ -217292,10 +217936,6 @@
       {
        "id": "e4",
        "text": "Limits on credit sales"
-      },
-      {
-       "id": "e5",
-       "text": "Quality Control"
       },
       {
        "id": "e6",
@@ -217314,10 +217954,6 @@
        "text": "Quality Assurance"
       },
       {
-       "id": "e10",
-       "text": "Stock Control"
-      },
-      {
        "id": "e11",
        "text": "Buffer Stock"
       },
@@ -217330,10 +217966,6 @@
        "text": "Electronic Data Interchange"
       },
       {
-       "id": "e14",
-       "text": "Finance Control"
-      },
-      {
        "id": "e15",
        "text": "Budgets"
       },
@@ -217342,8 +217974,48 @@
        "text": "Cash Flow Forecast"
       }
      ]
+    },
+    "schemeRegions": [
+     {
+      "p": 22,
+      "r": [
+       0.08400256,
+       0.08313539,
+       0.94418875,
+       0.49406176
+      ]
+     },
+     {
+      "p": 6,
+      "r": [
+       0.16464501,
+       0.30522565,
+       0.82154502,
+       0.34204276
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 2,
+     "r": [
+      0.08736266,
+      0.16627078,
+      0.91562788,
+      0.69239905
+     ]
+    },
+    {
+     "p": 2,
+     "r": [
+      0.13440409,
+      0.79334917,
+      0.75266292,
+      0.81828979
+     ]
     }
-   }
+   ]
   },
   {
    "year": 2025,
@@ -228627,7 +229299,7 @@
      "Award the two published PRSI marks."
     ],
     "guidance": [
-     "The scheme marks its shaded figures on the candidate’s own figures (“Own figures are shaded.”)."
+     "The published PRSI answer is €3,000 for 2 marks. This figure is not shaded for own-figure credit."
     ],
     "responses": [
      {
@@ -228649,8 +229321,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     10,
-     45
+     45,
+     10
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -228658,25 +229330,68 @@
      "items": [
       {
        "id": "e1",
-       "text": "The total amount of PRSI paid 3,000❷"
-      },
-      {
-       "id": "e2",
-       "text": "Gemma’s net annual take home pay",
+       "text": "The total amount of PRSI paid: 3,000",
        "detail": [
-        "Total deductions: 22,181·89❶",
-        "Gross Salary 55,000",
-        "Less Total Deductions 22,181·89"
+        "0·04 × 75,000 = 3,000."
        ]
       }
      ]
-    }
+    },
+    "schemeRegions": [
+     {
+      "p": 45,
+      "r": [
+       0.12264373,
+       0.65083135,
+       0.95090895,
+       0.72921615
+      ]
+     },
+     {
+      "p": 10,
+      "r": [
+       0.11760358,
+       0.28859857,
+       0.86522635,
+       0.30760095
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Calculate each of the following for Gemma. (show your workings) (iii) The total amount of PRSI paid",
     "originalTotalMarks": 2,
     "reason": "Visually verified paper page 8 and scheme PDF pages 10, 45: question text lifted from the printed paper; the published marks become rubric allocations, with the official answers kept in the scheme notes. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.38954869,
+      0.91562788,
+      0.75059382
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.76009501,
+      0.64849975,
+      0.78266033
+     ]
+    },
+    {
+     "p": 8,
+     "r": [
+      0.08736266,
+      0.83016627,
+      0.47041432,
+      0.85273159
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2025-hl-s3-q6civ",
@@ -231935,49 +232650,96 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     11,
-     51
+     51,
+     11
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
      "page": 51,
      "items": [
       {
-       "id": "e1",
-       "text": "8 (C) Break Even"
-      },
-      {
-       "id": "e2",
-       "text": "Chart:",
+       "id": "e5",
+       "text": "Profit at forecast output = 2,000,000 - (600,000 + 1,000,000)",
        "detail": [
-        "Title 2m",
-        "Axis 1m",
-        "Axis 1m",
-        "FC 3m",
-        "TC 3m",
-        "TR 3m",
-        "BEP 4m"
+        "= €400,000"
        ]
-      },
-      {
-       "id": "e3",
-       "text": "Profit at FO",
-       "detail": [
-        "MoS 4m"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "OR"
       }
-     ]
-    }
+     ],
+     "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 51,
+      "r": [
+       0.18984578,
+       0.22565321,
+       0.80810461,
+       0.50475059
+      ]
+     },
+     {
+      "p": 51,
+      "r": [
+       0.1444844,
+       0.68289786,
+       0.70898159,
+       0.74584323
+      ]
+     },
+     {
+      "p": 11,
+      "r": [
+       0.72410205,
+       0.49643705,
+       0.87194655,
+       0.51543943
+      ]
+     }
+    ]
    },
    "correction": {
     "originalQuestionText": "Illustrate the following by means of a breakeven chart: (iii) Profit at forecast output.",
     "originalTotalMarks": 4,
     "reason": "Visually verified paper page 10 and scheme PDF pages 11, 51: question text lifted from the printed paper; the published marks become rubric allocations, with the official answers kept in the scheme notes. Retain the existing card ID and total marks."
-   }
+   },
+   "sourceRegions": [
+    {
+     "p": 10,
+     "r": [
+      0.08736266,
+      0.10926366,
+      0.91562788,
+      0.33729216
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.08736266,
+      0.49643705,
+      0.91730793,
+      0.66270784
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.08736266,
+      0.66864608,
+      0.56281714,
+      0.6912114
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.08736266,
+      0.77078385,
+      0.4368133,
+      0.79334917
+     ]
+    }
+   ]
   },
   {
    "id": "bus-2026-hl-s1-q1",

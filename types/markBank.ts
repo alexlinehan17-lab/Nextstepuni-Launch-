@@ -1480,6 +1480,8 @@ export interface BusinessRubric {
   /** Exact official support notes, shown only after the scheme is revealed. */
   schemeFileid: string;
   schemePages: number[];
+  /** Independently reviewed answer and allocation regions, in reader order. */
+  schemeRegions?: CardSourceMaterial['regions'];
   markingGuideNote: string;
 }
 

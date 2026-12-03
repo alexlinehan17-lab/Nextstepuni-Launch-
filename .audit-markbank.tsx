@@ -30,7 +30,7 @@ const families = [
   {prefix:'geography-',load:()=>Promise.all([import('./components/MarkBank/cards/geography/higher').then(m=>m.CARDS),import('./components/MarkBank/cards/geography/ordinary').then(m=>m.CARDS)]).then(decks=>decks.flat())},
  ];
 const root=createRoot(document.getElementById('root')!);
-const reviewWindow = window as Window & { auditGrades: unknown[]; auditFinishes: unknown[] };
+const reviewWindow = window as Window & { auditGrades: unknown[]; auditFinishes: unknown[]; auditCard?: SecCard };
 reviewWindow.auditGrades = []; reviewWindow.auditFinishes = [];
 const onGrade = (result: unknown) => { reviewWindow.auditGrades.push(result); };
 const onFinish = (result: unknown) => { reviewWindow.auditFinishes.push(result); };
@@ -82,6 +82,7 @@ if(!family) throw new Error(`Unknown review card ${id}`);
 family.load().then(cards=>{
   const card=cards.find(c=>c.id===id);
   if(!card) throw new Error(`Missing review card ${id}`);
+  reviewWindow.auditCard = card;
   root.render(<SessionScreen paperLayout cards={[card]} subjectLabel={card.subjectId} studyReview={params.get('study') ? { banner: null, topicTitle: () => card.subjectId, onCue: () => {}, onResponse: () => {} } : undefined} onGrade={onGrade} onExit={()=>{}} onFinish={onFinish}/>);
 });
 
