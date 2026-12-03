@@ -64,6 +64,9 @@
 .rd-reader--desk > .nsuk-fixed[aria-live] { bottom: 96px; }
 .rd-reader .mr-term { text-align: left; }
 .rd-reader .mr-term { border-bottom: 0; text-decoration: underline dotted var(--ink-muted); text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+/* A key term is a span in the line (DefinitionPopover.tsx), so the reader's 36px minimum for buttons no longer reaches
+   it. This padding keeps the same tap height; above and below words in a line it takes no room, so no line moves. */
+.rd-reader .mr-term { padding-block: 5px; }
 /* A reference: the source's number in the module's own list, small, grey and raised half a line after the claim,
    in the reading type, as in a printed book (Alex, 3 Dec 2026: "References – A"). Two together read "1,2": Cite
    marks the second data-joined and it draws the comma. The number is text in the line, held to the word or stop
