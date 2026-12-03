@@ -1,9 +1,14 @@
 {
-  "at": "2026-12-02T23:20:19.948Z",
-  "base": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
-  "qaHead": "0ce550035e133b821e6f3bc3faf09517fb4f9a81",
-  "qaApplicationHead": "3d149a772cd4b4f3911394088e1ab9e7a25cf837",
-  "reviewWorkflow": 46991232256,
+  "at": "2026-12-03T10:13:10.327Z",
+  "base": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "approvedVisualAcceptance": {
+    "status": "PASS_SCOPED_APPROVED_DESIGN",
+    "receipt": "scripts/markbank/audit-20261130/biology-visual-review-20261202.json",
+    "receiptSha256": "2a7f175d5368f934a13b533bb1ac37cef74a4d48d930f2c4a158457216180fc9",
+    "qaHead": "0ce550035e133b821e6f3bc3faf09517fb4f9a81",
+    "run": 46991232256,
+    "manifestSha256": "71f87bb2736b9bc4f5b22b17359123b00b1642b1b922efdcb094bde3e9469f07"
+  },
   "cards": 6597,
   "unchangedFullObjects": 6579,
   "changed": 18,
