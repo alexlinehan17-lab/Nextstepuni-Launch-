@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-03T20:53:10.282528+00:00",
+  "status": "PASS_395_LOCAL_TESTS_AND_SCOPED_COMPONENT_SEMANTICS_SOURCE_PEER_VISUAL_CI_PENDING",
+  "testedProductHead": "83ff8682d1f248837e9334765f1f10e9a93d19fd",
+  "initialCheckpointSha256": "a189adb460b36991f256b698a7b0dd38d526e147ceaccacf91db4653f359720f",
+  "files": [
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/compare-accounting-components.cjs",
+      "sha256": "227d289abd7630276b630e4370b143214fe604ff89a22c9e0fe998bbcb36aa48"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/AccountingAssessment.tsx.reviewed-diff",
+      "sha256": "941e6256ddaf3a32166f1fed4cc7b7c3ee5dfddc30be63bfe4e750bc842681cf"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/SessionScreen.tsx.reviewed-diff",
+      "sha256": "f327f10105fff9bb5b9ff6028d43aa59b77b3e091c8bbda6855001fee36cfe61"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/ClaimRows.tsx.reviewed-diff",
+      "sha256": "1f662f57967a9590e4beaadeabeaec487835122582cf4178e35d82135f5e88e1"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/component-semantics.json",
+      "sha256": "6a0a2ceb1418152c6003b8a397d4165b7edc88ade62900b444e83e94d4c86e35"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/own-component-tests.log",
+      "sha256": "281a49f02c0f32fbc9384fcd21faa098a852bd9397fe8362cac903a9a0fe2e48"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/verify-own-component-types.py",
+      "sha256": "6ad2d96590fa2d0d6fc9279cc697590632a6074c4995a0907430f790675e7fba"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/own-component-test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/own-component-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/own-component-checks.json",
+      "sha256": "1c120e954851abea67eb7fd761360e769855eddd09c2ff14c2882aa7e3c0f13d"
+    },
+    {
+      "path": "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/component-successor/actual-visual-review.json",
+      "sha256": "4e5b492775f619c05792f7058b7bd467b006bd71429e33800c83230dd4a94dd3"
+    },
+    {
+      "path": "test/markBankAccountingReviewed24.test.tsx",
+      "sha256": "9b267ded42db03f4be5eae3b43fdd9209eb4eb2f9e5b2719cbc429b3c817def8"
+    }
+  ],
+  "combinedUniqueTests": 395,
+  "suites": 8,
+  "actualVisualSheets": 246,
+  "totalNativeSheets": 1210,
+  "limits": "Adds tests and immutable review evidence only. Initial53 product paths remain byte exact. Selected Accounting scoring and renderer branches are equivalent under all24 fixtures; whole shared components/styles differ as documented. No savedStudy UI/authenticated persistence or complete source/visual/live acceptance."
+}
