@@ -539,9 +539,6 @@
   "components/study/StudySessionCompletion.tsx": {
    "button": 1
   },
-  "components/study/StudySessionFinish.tsx": {
-   "button": 1
-  },
   "components/study/StudySoundToggle.tsx": {
    "button": 1
   },

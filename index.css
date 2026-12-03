@@ -186,7 +186,7 @@
    Each is one screen's own material, the same in both themes, never the ladder.
    Onboarding's orange milestone pages keep their own orange (--surface-onboarding,
    through --setup-orange and --setup-bg); the island's map keeps its own paper
-   (journey/paper/paper.css); the study receipt is paper. */
+   (journey/paper/paper.css). The study receipt is a ticket on --surface-paper since 3 Dec 2026. */
 :root {
   --surface-room: #252721; /* the study room: the dark olive "ink" timer room and the mini timer */
   /* What sits on the room's olive, the same in both themes (c-study.css, "the

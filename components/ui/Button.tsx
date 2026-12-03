@@ -95,7 +95,8 @@ export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement
   size?: 'lg' | 'md' | 'sm';
   /** Full width. In a stack, buttons are the same width as each other. */
   block?: boolean;
-  /** A trailing arrow. `forward` sets the label left and the arrow right. */
+  /** A trailing arrow. On a full-width button the words start at the left (every full-width button does) and the
+   *  arrow sits at the right edge: forward, a menu's chevron, a row's chevron. `leaves` stays after the words. */
   arrow?: ArrowMeaning;
   /** The action cannot go yet: say what is missing, and take the student there. */
   missing?: MissingStep;
@@ -113,7 +114,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(function 
     kind === 'main' ? 'ui-btn--main' : '',
     size === 'lg' ? 'ui-btn--lg' : size === 'sm' ? 'ui-btn--sm frame-hit' : '',
     block ? 'ui-btn--block' : '',
-    arrow === 'forward' && block ? 'ui-btn--split' : '',
+    block && arrow && arrow !== 'leaves' ? 'ui-btn--split' : '',
     unavailable ? 'ui-btn--unavailable' : '',
     missing ? 'ui-btn--waiting' : '',
     className,

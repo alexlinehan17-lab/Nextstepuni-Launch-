@@ -1,25 +1,6 @@
 .study-break{background:#fff;color:#23251f;font-family:'DM Sans',sans-serif}
 .study-crew-eyebrow{font:11px/1.5 'Apercu Mono Pro',monospace;text-transform:uppercase;letter-spacing:.15em;color:#6a7164}
 .study-crew-intro{font-size:16px;line-height:1.7;color:#6a7164;max-width:44ch}
-.study-receipt{padding:30px 28px 26px;position:relative;background:#fff;color:#23251f;-webkit-font-smoothing:auto;border:1px solid #e7e9e1;box-shadow:0 15px 38px #23251f12;transform:rotate(2deg);animation:study-receipt-arrive .65s cubic-bezier(.16,1,.3,1) both;min-width:0}
-.study-receipt::before,.study-receipt::after{content:'';position:absolute;left:-1px;right:-1px;height:9px;background:linear-gradient(135deg,#e9ebe5 25%,transparent 25%) -4px 0/14px 14px,linear-gradient(225deg,#e9ebe5 25%,transparent 25%) -4px 0/14px 14px;pointer-events:none}
-.study-receipt::before{top:-1px}
-.study-receipt::after{bottom:-1px;transform:rotate(180deg)}
-.study-receipt header{text-align:center}
-.study-receipt header>.study-crew-eyebrow{font-size:9px;color:#23251f;letter-spacing:.12em}
-.study-receipt .crew-illustration,.study-receipt .crew-original{width:145px;height:145px;margin:17px auto 6px}
-.study-receipt h2{font:750 clamp(22px,2.4vw,32px)/1.1 'DM Sans',sans-serif;letter-spacing:-.04em;margin:10px 0}
-.study-receipt header>p:last-child{font-size:12px;color:#6a7164;margin:14px 0 22px}
-.study-receipt dl{border-block:1px dashed #acb79d;padding:15px 0;margin:0}
-.study-receipt dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:15px;font:11px/1.6 'Apercu Mono Pro',monospace;padding:3px 0}
-.study-receipt dt{text-transform:uppercase;flex-shrink:0}
-.study-receipt dd{text-align:right;overflow-wrap:anywhere;margin:0;max-width:65%}
-.study-receipt-confidence{text-transform:capitalize}
-.study-receipt-next{text-align:center;padding:20px 0;border-bottom:1px dashed #acb79d}
-.study-receipt-next>span{font-size:11px;color:#6a7164}
-.study-receipt-next>p{font-size:15px;font-weight:650;line-height:1.5;margin:8px 0;overflow-wrap:anywhere;white-space:pre-wrap;max-height:240px;overflow-y:auto}
-.study-receipt footer{display:flex;justify-content:space-between;padding:15px 0;font:10px monospace;text-transform:uppercase;border-bottom:1px dashed #acb79d}
-.study-receipt-signoff{text-align:center;font:italic 18px Georgia,serif;color:#a64208;margin:24px 0 4px}
 .study-break{max-width:750px;min-height:75vh;margin:auto;padding:42px 24px;text-align:center}
 .study-break-art{width:225px;margin:22px auto}
 .study-break-art .crew-illustration{width:225px;height:225px}
@@ -32,21 +13,111 @@
 .study-breathe-toggle{display:block;margin:24px auto 0}
 .study-breath-prompt{min-height:25px;margin:12px 0}
 .study-break-leave{color:#6a7164;font-size:11px;margin-top:12px}
-@keyframes study-receipt-arrive{from{opacity:0;translate:0 22px;rotate:-3deg}
-to{opacity:1;translate:0 0;rotate:0deg}
-}
-@media(max-width:800px){.study-receipt{max-width:420px;width:calc(100% - 16px);margin:15px auto 20px;transform:rotate(1deg)}
-.study-crew-intro{font-size:14px}
+@media(max-width:800px){.study-crew-intro{font-size:14px}
 .study-break{padding:28px 18px}
 .study-break-art,.study-break-art .crew-illustration{width:190px;height:190px}
 }
-@media(prefers-reduced-motion:reduce){.study-receipt{animation:none}
+
+/* The break follows the timer's appearance. */
+.dark .study-break { background: var(--surface-paper); color: var(--ink-primary); }
+.dark :is(.study-crew-eyebrow, .study-crew-intro, .study-break > p:not(.study-crew-eyebrow), .study-break-context span, .study-break-leave) { color: var(--ink-muted); }
+
+/* ── The study receipt: a ticket with a stub ──
+   Alex, 3 Dec 2026: "I actually think the ticket Stub is the best one" (s19-receipt, option C). Upright, 14px
+   corners, the 1px line and no lift: a lift would show grey inside the notches, the "weird gray triangles" he
+   disliked. A dotted perforation runs across it with a half-circle notch at each side, cut from the paper itself:
+   the ticket and its stub are two boxes, and each cuts a quarter circle at its own two corners of the cut (a
+   mask), so nothing is measured in script and the page shows through on any background. The article draws the
+   1px line round the cut shape, notches included. The notches are not controls: nothing in them, no pointer.
+   Above the cut: the label, the student's Star Crew character (bare) beside the headline, then the session as a
+   ticket's fields, two across (a small capitals label over each value; measured values in the readout mono).
+   Below it, the stub you keep: "Next time" or the student's own note with the date at the right, the sentence,
+   and the sign-off in ink. Every value is a token. Where it sits is study-after.css. */
+.study-receipt {
+  --receipt-notch: 13px;
+  min-width: 0;
+  color: var(--ink-primary);
+  filter:
+    drop-shadow(1px 0 0 var(--outline-soft)) drop-shadow(-1px 0 0 var(--outline-soft))
+    drop-shadow(0 1px 0 var(--outline-soft)) drop-shadow(0 -1px 0 var(--outline-soft));
+  /* The rare tier (motion.md): it rises and fades in once, at the end of a session. Upright throughout. */
+  animation: study-receipt-arrive 0.65s var(--ease-out) both;
+}
+.study-receipt :where(h2, p, dl, dd, ul) { margin: 0; }
+/* A mask: only its alpha counts, so the two stops are "cut" (transparent) and "paper" (black). */
+.study-receipt-main,
+.study-receipt-stub {
+  --receipt-cut: transparent calc(var(--receipt-notch) - 0.5px), black var(--receipt-notch);
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-paper);
+}
+.study-receipt-main {
+  padding: var(--space-6);
+  border-radius: var(--r-box) var(--r-box) 0 0;
+  -webkit-mask:
+    radial-gradient(circle var(--receipt-notch) at 0 100%, var(--receipt-cut)) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--receipt-notch) at 100% 100%, var(--receipt-cut)) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle var(--receipt-notch) at 0 100%, var(--receipt-cut)) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--receipt-notch) at 100% 100%, var(--receipt-cut)) right / 51% 100% no-repeat;
+}
+.study-receipt-stub {
+  position: relative;
+  padding: var(--space-5) var(--space-6) var(--space-6);
+  border-radius: 0 0 var(--r-box) var(--r-box);
+  -webkit-mask:
+    radial-gradient(circle var(--receipt-notch) at 0 0, var(--receipt-cut)) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--receipt-notch) at 100% 0, var(--receipt-cut)) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle var(--receipt-notch) at 0 0, var(--receipt-cut)) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--receipt-notch) at 100% 0, var(--receipt-cut)) right / 51% 100% no-repeat;
+}
+/* The perforation: a dotted line across, stopping short of the notches. */
+.study-receipt-stub::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(var(--receipt-notch) + var(--space-2));
+  right: calc(var(--receipt-notch) + var(--space-2));
+  border-top: 2px dotted var(--outline-soft);
+  pointer-events: none;
 }
 
-/* The break and the receipt follow the timer's appearance. */
-.dark :is(.study-break, .study-receipt) { background: var(--surface-paper); color: var(--ink-primary); }
-.dark :is(.study-crew-eyebrow, .study-crew-intro, .study-receipt header > p:last-child, .study-receipt-next > span, .study-break > p:not(.study-crew-eyebrow), .study-break-context span, .study-break-leave) { color: var(--ink-muted); }
-.dark .study-receipt header > .study-crew-eyebrow { color: var(--ink-primary); }
-.dark :is(.study-receipt, .study-receipt dl, .study-receipt-next, .study-receipt footer) { border-color: var(--outline-soft); }
-.dark .study-receipt::before, .dark .study-receipt::after { background: linear-gradient(135deg,var(--outline-soft) 25%,transparent 25%) -4px 0/14px 14px,linear-gradient(225deg,var(--outline-soft) 25%,transparent 25%) -4px 0/14px 14px; }
-.dark .study-receipt-signoff { color: var(--dashboard-series-1); }
+/* Above the cut */
+.study-receipt .study-receipt-label { color: var(--ink-muted); }
+.study-receipt-head { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-3); }
+.study-receipt .study-receipt-head :is(.crew-illustration, .crew-original) { display: block; flex: none; width: 96px; height: 96px; margin: 0 0 0 calc(-1 * var(--space-2)); }
+.study-receipt-head h2 { min-width: 0; color: var(--ink-primary); }
+.study-receipt .study-receipt-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--hairline);
+}
+.study-receipt-fields > div { min-width: 0; }
+.study-receipt-fields > .study-receipt-wide { grid-column: 1 / -1; }
+.study-receipt-fields dt { margin-bottom: var(--space-1); color: var(--ink-muted); }
+.study-receipt-fields dd { color: var(--ink-primary); overflow-wrap: anywhere; }
+/* Time studied and the points: the readout mono at the row's size, beside the words in their fields. */
+.study-receipt .study-receipt-fig { font-size: 17px; line-height: 22px; }
+.study-receipt-topics { display: flex; flex-direction: column; gap: var(--space-1); padding: 0; list-style: none; }
+.study-receipt-topics li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); }
+.study-receipt-topics li > .t-body { min-width: 0; overflow-wrap: anywhere; }
+.study-receipt-topics li > .t-readout { flex: none; white-space: nowrap; }
+.study-receipt .study-receipt-review { align-self: flex-start; margin-top: var(--space-2); }
+.study-receipt .study-receipt-none { margin-top: var(--space-4); }
+
+/* Below the cut: the stub you keep */
+.study-receipt-stub-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-1) var(--space-3); }
+.study-receipt-stub-head .t-label { color: var(--ink-muted); }
+.study-receipt .study-receipt-date { color: var(--ink-secondary); }
+.study-receipt .study-receipt-note { margin-top: var(--space-2); color: var(--ink-primary); white-space: pre-wrap; overflow-wrap: anywhere; }
+.study-receipt-sign { display: flex; flex-direction: column; gap: var(--space-1); margin-top: var(--space-5); }
+.study-receipt-sign .t-readout { color: var(--ink-secondary); }
+.study-receipt-sign .t-sub { color: var(--ink-primary); }
+
+@keyframes study-receipt-arrive { from { opacity: 0; translate: 0 var(--space-6); } to { opacity: 1; translate: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .study-receipt { animation: none; } }

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { readFileSync } from 'node:fs';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { describe, expect, test, vi } from 'vitest';
 import Subjects from '@/components/landing/sections/Subjects';
 import catalogue from '@/components/landing/subjectShowcase.json';
@@ -106,6 +107,48 @@ describe('session receipt and debrief', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Save without a debrief' }));
     await waitFor(() => expect(skip).toHaveBeenCalledOnce());
     expect(save).not.toHaveBeenCalled();
+  });
+});
+
+// The study receipt is a ticket with a stub. Alex, 3 Dec 2026: "Study Receipt – I actually think the ticket Stub is the
+// best one" (s19-receipt, option C). Of today's receipt he said "the red text doesn't fit ... the little jagged edges at
+// the bottom ... weird gray triangles" and "I love the idea of the receipt with like time studied and practice
+// strategies feeling good feeling": every word and number stays; the tilt, the serif, the orange sentence and the
+// painted edges go.
+describe('the study receipt: a ticket with a stub', () => {
+  test('keeps every word and number, the session on the ticket and the next step on the stub', () => {
+    render(<StudySessionFinish {...finishProps} strategies={['Active Recall', 'Elaboration']} extensionBonus={5} mode="full" onModeChange={vi.fn()} onSave={vi.fn()} onSkip={vi.fn()} />);
+    fireEvent.click(screen.getByRole('radio', { name: 'Good' }));
+    fireEvent.change(screen.getByRole('textbox'), { target: { value: 'The verbs are fine now.\nNext time the poetry.' } });
+    const receipt = screen.getByRole('article', { name: 'Your study receipt' });
+    const ticket = receipt.querySelector<HTMLElement>('.study-receipt-main')!;
+    const stub = receipt.querySelector<HTMLElement>('.study-receipt-stub')!;
+    expect(ticket).not.toBeNull();
+    expect(stub).not.toBeNull();
+    for (const words of ['Nextstepuni / Your study receipt', 'A good little session.', 'Subject', 'Irish', 'Time studied', '25 min 5 sec',
+      'Practice', 'Revision', 'JP on saving', '25 + 5 kept going + 20 debrief', 'Feeling', 'Good', 'Strategies', 'Active Recall, Elaboration',
+      'Topics not recorded · subject time is saved.']) expect(ticket).toHaveTextContent(words);
+    expect(within(ticket).getByRole('heading', { name: 'A good little session.' })).toBeInTheDocument();
+    for (const words of ['A note to take with you', 'The verbs are fine now.', 'One step taken. Your step.', 'Small steps, on the record.'])
+      expect(stub).toHaveTextContent(words);
+    expect(stub).toHaveTextContent(/(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), \d{1,2} [A-Z][a-z]+/);
+  });
+  test('says "Next time" with the sentence when there is no note of the student\'s own', () => {
+    render(<StudySessionFinish {...finishProps} mode="quick" onModeChange={vi.fn()} onSave={vi.fn()} onSkip={vi.fn()} />);
+    const stub = screen.getByRole('article', { name: 'Your study receipt' }).querySelector<HTMLElement>('.study-receipt-stub')!;
+    expect(stub).toHaveTextContent('Next time');
+    expect(stub).toHaveTextContent('Pick up where you left off. One step at a time.');
+  });
+  test('is drawn upright from tokens: no tilt, no serif or italics, no painted edges, no lift, nothing under 11px', () => {
+    const css = readFileSync('components/study/study-crew.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, ' ');
+    const receipt = css.slice(css.indexOf('.study-receipt {'));
+    expect(receipt.length).toBeGreaterThan(200);
+    expect(receipt).not.toMatch(/rotate|Georgia|serif|italic|linear-gradient|box-shadow|#[0-9a-f]{3,8}\b|rgba?\(/i);
+    // The 1px line round the cut shape, the notches cut from the paper by a mask on each part, 14px corners.
+    expect(receipt).toMatch(/drop-shadow\(1px 0 0 var\(--outline-soft\)\)/);
+    expect(receipt).toMatch(/\.study-receipt-stub\s*\{[^}]*mask:/);
+    expect(receipt).toMatch(/border-radius: var\(--r-box\)/);
+    for (const size of receipt.matchAll(/font-size:\s*(\d+)px/g)) expect(Number(size[1])).toBeGreaterThanOrEqual(11);
   });
 });
 

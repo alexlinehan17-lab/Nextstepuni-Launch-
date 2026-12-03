@@ -6,8 +6,10 @@
  * agreed 26 Nov 2026). The debrief lies on the page in the one typeface:
  * Quick debrief or Write a reflection in the selection bar, the feelings as
  * choices with the ink outline, and Save session pinned at the bottom saying
- * what is still to choose. The receipt is unchanged, markup and study-crew.css
- * rules alike (Alex, 25 Oct: "this is really cool and we can't lose it").
+ * what is still to choose. The receipt keeps every word and number it had
+ * (Alex, 25 Oct: "this is really cool and we can't lose it") and since 3 Dec
+ * 2026 is a ticket with a stub ("I actually think the ticket Stub is the best
+ * one"; study-crew.css).
  */
 import React, { useEffect, useId, useRef, useState } from 'react';
 import KobraScope from '../approved-ui-runtime';
@@ -79,6 +81,7 @@ export default function StudySessionFinish({ subject, elapsedSeconds, plannedSec
     ? { sentence: `Still to choose: how ${subject} feels.`, goTo: feelRef }
     : !valid ? { sentence: 'Still to write: a sentence or two for your reflection.', goTo: reflectionRef } : undefined;
   const chosen = CONFIDENCE.find(label => label.toLowerCase() === confidence);
+  const ownNote = mode === 'full' ? reflection.trim() : '';
   return <KobraScope className="nsu-post-session"><div className="sps-page sps-flow">
     <TopBar className="sps-bar" placeLabel={early ? 'Session ended early' : 'Session complete'} />
     <section className="sps-finish sps-finish-flow" aria-labelledby="study-finish-title">
@@ -109,12 +112,33 @@ export default function StudySessionFinish({ subject, elapsedSeconds, plannedSec
         <p className="t-meta sps-note">Saved sessions appear in your progress. Your debrief stays in your study journal.</p>
       </form>
     </div>
+    {/* The study receipt as a ticket with a stub (s19-receipt, option C; Alex, 3 Dec 2026: "I actually think
+        the ticket Stub is the best one"). The session is on the ticket, two fields across; what to do next,
+        the date and the sign-off are on the stub below the perforation. study-crew.css draws it. */}
     <article className="study-receipt" aria-label="Your study receipt">
-      <header><p className="study-crew-eyebrow">Nextstepuni / Your study receipt</p><CrewIllustration character={character} /><h2>A good little session.</h2><p>{date.toLocaleDateString('en-IE', { weekday: 'long', day: 'numeric', month: 'long' })}</p></header>
-      <dl><div><dt>Subject</dt><dd>{subject}</dd></div><div><dt>Time studied</dt><dd>{formatStudyTime(elapsedSeconds)}</dd></div><div><dt>Practice</dt><dd>{practice}</dd></div>{strategies.length > 0 && <div><dt>Strategies</dt><dd>{strategies.join(', ')}</dd></div>}{confidence && <div><dt>Feeling</dt><dd className="study-receipt-confidence">{confidence}</dd></div>}<div><dt>JP on saving</dt><dd>{basePoints}{extensionBonus > 0 && <> + {extensionBonus} kept going</>}{valid && <> + {bonus} debrief</>}</dd></div></dl>
-      <div className="study-receipt-topics">{allocations.length ? <><p className="study-crew-eyebrow">Topic time</p><ul>{allocations.map(item => <li key={item.topicId}><span>{topicNames.get(item.topicId) ?? item.topicId}</span><strong>{formatStudyTime(item.seconds)}</strong></li>)}</ul><button type="button" className="crew-link" disabled={busy} onClick={() => setTopicTimeOpen(true)}>Review topic time</button></> : <p>Topics not recorded · subject time is saved.</p>}</div>
-      <div className="study-receipt-next"><span>{mode === 'full' && reflection.trim() ? 'A note to take with you' : 'Next time'}</span><p>{mode === 'full' && reflection.trim() ? reflection.trim() : 'Pick up where you left off. One step at a time.'}</p></div>
-      <footer><span>One step taken.</span><span>Your step.</span></footer><p className="study-receipt-signoff">Small steps, on the record.</p>
+      <div className="study-receipt-main">
+        <header>
+          <p className="t-label study-receipt-label">Nextstepuni / Your study receipt</p>
+          <div className="study-receipt-head"><CrewIllustration character={character} /><h2 className="t-title">A good little session.</h2></div>
+        </header>
+        <dl className="study-receipt-fields">
+          <div><dt className="t-label">Subject</dt><dd className="t-row">{subject}</dd></div>
+          <div><dt className="t-label">Time studied</dt><dd className="t-readout study-receipt-fig">{formatStudyTime(elapsedSeconds)}</dd></div>
+          <div><dt className="t-label">Practice</dt><dd className="t-row">{practice}</dd></div>
+          <div><dt className="t-label">JP on saving</dt><dd className="t-readout study-receipt-fig">{basePoints}{extensionBonus > 0 && <> + {extensionBonus} kept going</>}{valid && <> + {bonus} debrief</>}</dd></div>
+          {chosen && <div><dt className="t-label">Feeling</dt><dd className="t-row">{chosen}</dd></div>}
+          {strategies.length > 0 && <div className="study-receipt-wide"><dt className="t-label">Strategies</dt><dd className="t-row">{strategies.join(', ')}</dd></div>}
+          {allocations.length > 0 && <div className="study-receipt-wide"><dt className="t-label">Topic time</dt><dd><ul className="study-receipt-topics">{allocations.map(item => <li key={item.topicId}><span className="t-body">{topicNames.get(item.topicId) ?? item.topicId}</span><span className="t-readout">{formatStudyTime(item.seconds)}</span></li>)}</ul></dd></div>}
+        </dl>
+        {allocations.length > 0
+          ? <TextButton className="study-receipt-review" aria-disabled={busy || undefined} onClick={() => { if (!busy) setTopicTimeOpen(true); }}>Review topic time</TextButton>
+          : <p className="t-meta study-receipt-none">Topics not recorded · subject time is saved.</p>}
+      </div>
+      <div className="study-receipt-stub">
+        <div className="study-receipt-stub-head"><p className="t-label">{ownNote ? 'A note to take with you' : 'Next time'}</p><p className="t-readout study-receipt-date">{date.toLocaleDateString('en-IE', { weekday: 'long', day: 'numeric', month: 'long' })}</p></div>
+        <p className="t-row study-receipt-note">{ownNote || 'Pick up where you left off. One step at a time.'}</p>
+        <footer className="study-receipt-sign"><p className="t-readout">One step taken. Your step.</p><p className="t-sub">Small steps, on the record.</p></footer>
+      </div>
     </article>
     {topicTimeOpen && topicSelection && <TopicTimeCard selection={topicSelection} seconds={elapsedSeconds} allocations={allocations} onClose={() => setTopicTimeOpen(false)} onApply={value => { setAllocations(value); setTopicTimeOpen(false); }} />}
     </section>

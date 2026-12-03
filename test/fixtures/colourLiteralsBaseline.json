@@ -589,7 +589,7 @@
    "hex": 13
   },
   "components/study/study-crew.css": {
-   "hex": 20
+   "hex": 7
   },
   "components/study/study-kobra.css": {
    "hex": 4
@@ -605,7 +605,7 @@
    "rgb(": 2
   },
   "components/study/study-session.css": {
-   "hex": 30
+   "hex": 23
   },
   "components/toolIcons.tsx": {
    "hex": 7

@@ -67,8 +67,13 @@
 .ui-btn--main:active { background: var(--action-press); }
 .ui-btn--lg { height: 52px; padding: 0 18px; font-size: 16px; }
 .ui-btn--sm { height: 36px; padding: 0 var(--space-3); font-size: 14px; border-radius: var(--r-sm); }
-.ui-btn--block { display: flex; width: 100%; }
+/* A full-width button starts its words at the left, the charcoal one and a lined one alike, so a stack of them
+   lines up on one edge (Alex, 3 Dec 2026: "The two buttons after you save a session – A – Both at the left").
+   With a trailing arrow (`split`) the arrow sits at the right edge: forward, a menu's chevron, a row's chevron.
+   Two buttons side by side in a row (`.ui-pair`) and a button that is not full width keep their words centred. */
+.ui-btn--block { display: flex; width: 100%; justify-content: flex-start; }
 .ui-btn--split { justify-content: space-between; }
+.ui-pair > .ui-btn:not(.ui-btn--split) { justify-content: center; }
 /* Truly unavailable (locked, not for this plan): a well, a quiet label, no lift. */
 .ui-btn--unavailable,
 .ui-btn--unavailable:active { background: var(--surface-soft); color: var(--ink-muted); border-color: var(--hairline); box-shadow: none; transform: none; cursor: default; }
