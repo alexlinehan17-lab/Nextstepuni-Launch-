@@ -34,13 +34,15 @@ for (const before of selected(source)) {
       assert.match(deck.routeHashes?.[route] ?? '', /^[a-f0-9]{64}$/, `Actual ${route} capture required`);
     }
     assert.equal(deck.fallbackMenu, false);
+    assert.deepEqual(deck.misroutedMenuTopics, [], 'Every actual presentation topic must resolve its exact filed cards');
     assert.deepEqual(deck.missingFromMenu, []);
     assert.deepEqual(deck.missingFromStudio, []);
     assert.equal(deck.loadedCount, deck.advertisedCount);
   }
-  assert.deepEqual(after.routeHashes, before.routeHashes, 'Complete menu headings, per-card filings and Listening Studio structure must match');
+  assert.deepEqual(after.routeHashes, before.routeHashes, 'Complete shared headings, per-card Atlas records and Listening Studio structure must match');
   reports.push({ subjectId: before.subjectId, level: before.level, cards: before.loadedCount,
-    allFullObjectsAndOrderExact: true, allMenuFilingsAndStudioExact: true, routeHashes: before.routeHashes });
+    allFullObjectsAndOrderExact: true, allMenuFilingsAndStudioExact: true, routeHashes: before.routeHashes,
+    sourcePresentationMenuHash: before.presentationMenuHash, approvedPresentationMenuHash: after.presentationMenuHash });
 }
 assert.equal(reports.length, 14);
 assert.equal(reports.reduce((sum, row) => sum + row.cards, 0), sourceTotal);
