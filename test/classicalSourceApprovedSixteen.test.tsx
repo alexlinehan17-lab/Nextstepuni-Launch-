@@ -17,6 +17,21 @@ const find = (id: string) => {
 };
 const norm = (value: string) => value.replace(/\s+/g, ' ').trim();
 describe('Classical own-year additions and stable-identity Ordinary repairs', () => {
+  it.each(proposals.filter(c => c.level === 'ordinary'))('$id retains visible, nonempty original PDF regions', source => {
+    const card = find(source.id);
+    for (const material of [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]) {
+      expect(material?.regions?.length).toBeGreaterThan(0);
+      for (const region of material!.regions!) {
+        const [left, top, right, bottom] = Array.isArray(region) ? region : region.r;
+        expect(left).toBeGreaterThanOrEqual(0);
+        expect(top).toBeGreaterThanOrEqual(0);
+        expect(right).toBeGreaterThan(left);
+        expect(bottom).toBeGreaterThan(top);
+        expect(right).toBeLessThanOrEqual(1);
+        expect(bottom).toBeLessThanOrEqual(1);
+      }
+    }
+  });
   it.each(proposals)('$id compiles complete source wording and reveals every own marking paragraph', source => {
     const card = find(source.id);
     expect(tariffReconciles(card)).toBe(true);

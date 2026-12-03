@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-03T15:04:02.360576+00:00",
-  "qaBaseline": "f003300783a3b83870e992fb53d10a678fc6f831",
+  "at": "2026-12-03T15:29:22.680875+00:00",
+  "qaBaseline": "11482d5b5b7134a78a9d51872a9cebd4ce454ce2",
   "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
-  "sourceHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "sourceHead": "097bba85fe5e6681edf80f77c230770d0c686029",
   "sourceWorkingTree": false,
   "cards": 16,
   "additions": 4,
   "repairs": 12,
-  "expectedCases": 80,
+  "expectedCases": 48,
   "frame": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
     "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
@@ -38,7 +38,7 @@
   },
   "application": {
     "components/MarkBank/cards/classical-studies/higher.ts": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
-    "components/MarkBank/cards/classical-studies/ordinary.ts": "b2621a79b18f2a70093c25b1656c941d046447f262ad55b5395bd4c4d603b6c1",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
     "data/atlasModel/classical-studies.json": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
     "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
     "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
@@ -46,19 +46,22 @@
   },
   "exactSourceOverlays": {
     "components/MarkBank/cards/classical-studies/higher.ts": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
-    "components/MarkBank/cards/classical-studies/ordinary.ts": "b2621a79b18f2a70093c25b1656c941d046447f262ad55b5395bd4c4d603b6c1",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
     "data/atlasModel/classical-studies.json": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
     "scripts/atlas-model/filings/classical-studies.json": "d32d14795cb84e350dcd0aa017a3245232e9867704f72c7b6d8abe9f56968f1d",
-    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/cards.json": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
-    "test/classicalSourceApprovedSixteen.test.tsx": "bdf06597571d8cbec84bd1bb866869052ef43333e4ea7f10cbb51496e49fc17d",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/cards.json": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+    "test/classicalSourceApprovedSixteen.test.tsx": "d7e6af92e7b280add9cce15733094ada944127d0a1d60192384685e3ad8dfb65",
     "test/conditionalUnitCountYears.test.tsx": "4c7f0de7f586ae7896b2236cb96890dda4ec975cee232a021c9363fb2e4d5ad0",
     "test/classical2025OrdinaryTopicFiling.test.ts": "9e2631da8ecd7666195b8a33bded40ecedae0859208199111d29425211167ce4",
     "test/fixtures/classicalConditionalHigher2024to2026.json": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
     "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
     "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
   },
-  "cardsSha256": "9e20197367ee2cbf9604a69641c6bb99957338b96a6e438646c7e1eead86d3d7",
+  "cardsSha256": "9d2e40e6a79bfa1b18ac42dbb94127ba2b95a1353080a40ebddce82142540aba",
   "acceptedSessionSha256": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
   "acceptedConditionalQA": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
-  "scope": "Four Higher additions and twelve stable-ID Ordinary repairs; all phone/laptop light/dark, four conditional tasks also Study. Own full questions/guidance/readers, max-three positive unit counts, quality10/12, fixed80/50/30, zero/reassignment and changed-pending. QA must never merge."
+  "scope": "Four Higher additions and twelve stable-ID Ordinary repairs; all phone/laptop light/dark, four conditional tasks also Study. Own full questions/guidance/readers, max-three positive unit counts, quality10/12, fixed80/50/30, zero/reassignment and changed-pending. QA must never merge.",
+  "reviewedLevel": "ordinary",
+  "higherWholeReview": "e44a4c35b540f189bef21646de28c5ae8e8f14d7c6c0f6692a9aee8c53536d6f",
+  "coordinateCorrection": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9"
 }
