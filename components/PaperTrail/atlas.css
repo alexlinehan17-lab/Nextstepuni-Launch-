@@ -140,10 +140,18 @@
 .ta-parts-figure { display: block; max-width: min(100%, 320px); border: 1px solid var(--hairline); border-radius: var(--r-xs); }
 .ta-parts-list { display: flex; flex-direction: column; gap: var(--space-3); padding: 0; list-style: none; }
 .ta-parts-stem { margin-bottom: var(--space-1) !important; color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
-.ta-parts-row { display: flex; align-items: baseline; gap: var(--space-3); }
-.ta-parts-ref { flex: none; min-width: 64px; color: var(--ink-primary); }
-.ta-parts-text { flex: 1; min-width: 0; color: var(--ink-primary); font-size: 15px; line-height: 21px; }
-.ta-parts-marks { flex: none; color: var(--ink-secondary); }
+/* On a phone the citation and the marks share a line and the question runs full width under them (main, #496);
+   from 640px they sit in one line: citation, question, marks. */
+.ta-parts-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: var(--space-3); row-gap: var(--space-1); }
+.ta-parts-ref { min-width: 0; color: var(--ink-primary); }
+.ta-parts-text { grid-column: 1 / -1; grid-row: 2; min-width: 0; color: var(--ink-primary); font-size: 15px; line-height: 21px; }
+.ta-parts-marks { grid-column: 2; grid-row: 1; color: var(--ink-secondary); }
+@media (min-width: 640px) {
+  .ta-parts-row { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .ta-parts-ref { min-width: 64px; }
+  .ta-parts-text { grid-column: 2; grid-row: 1; }
+  .ta-parts-marks { grid-column: 3; }
+}
 .ta-parts-skel { width: 70%; height: 12px; border-radius: var(--r-xs); background: var(--hairline); }
 .ta-parts-else { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-3); color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
 .ta-parts-else .ui-link[aria-disabled='true'] { color: var(--ink-muted); cursor: default; }

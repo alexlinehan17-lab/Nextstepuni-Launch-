@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T10:27:02.146677+00:00",
+  "status": "CURRENT_APPROVED_FILE_RESTORATION_READY_FOR_OWNER_QA",
+  "source": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "approvedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "qaFailureHead": "c4b28c2f0a484e3ceab37835751b4ed581dbb120",
+  "qaFailureRun": 47082059785,
+  "cssPath": "components/PaperTrail/atlas.css",
+  "beforeSha256": "c32ffd7174c070e989b40a33026aa84297faf1b4184fb18b660959618593d17e",
+  "afterSha256": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb",
+  "afterIsExactApprovedFile": true,
+  "finding": "QA atlas.css omitted the responsive repair already in BOTH main (since496) and its claimed approved55f6 design. Entire CSS difference is only the row repair. No new design or source app edit required.",
+  "supersedes": "Earlier hypothesis that a new reusable adapter was needed. Original extraction attempt failed closed because current approved CSS already has the repair; no target mutated.",
+  "ownerSteps": [
+    "Assert QA atlas.css before hash; restore exact55f6 atlas.css (provided as atlas.after.css).",
+    "Add atlas.css to exactCurrentFrameFiles so this omitted-file regression cannot pass provenance again. Preserve before/failure evidence.",
+    "Keep strengthened actual-own-ask geometry assertions; rerun both alternatives on phone/laptop in light/dark and inspect actual originals.",
+    "Do not merge QA/design432; no separate release code change."
+  ],
+  "runtimeVerified": false,
+  "visualAccepted": false
+}

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T08:39:43.733037+00:00",
+  "at": "2026-12-03T10:28:44.711787+00:00",
   "currentApprovedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
   "exactCurrentFrameFiles": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
@@ -26,7 +26,8 @@
     "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
     "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
     "components/MarkBank/SourceMaterialReader.tsx": "9ab53df197b33110ebcf2bef07b5aa2cc9da4308c19ca07335ac0fd3e9e74e4c",
-    "components/MarkBank/stemText.ts": "2695193ebee0d1f1e2acc79cc6233b9779bf7612e4a3206bbfce2cd658512c52"
+    "components/MarkBank/stemText.ts": "2695193ebee0d1f1e2acc79cc6233b9779bf7612e4a3206bbfce2cd658512c52",
+    "components/PaperTrail/atlas.css": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb"
   },
   "boundedExistingDifferences": {
     "components/MarkBank/sessionText.ts": {
@@ -35,5 +36,12 @@
     }
   },
   "scope": "Two new diagram alternatives: existing approved diagram/card/readers/label rows and exact ownheading Practice routes.",
-  "neverMergeQA": true
+  "neverMergeQA": true,
+  "restoration": {
+    "reason": "Restore previously omitted exact approved Atlas CSS, already present in55f6 and equivalent main. No new design or source change.",
+    "priorQaHead": "c4b28c2f0a484e3ceab37835751b4ed581dbb120",
+    "failedRun": 47082059785,
+    "beforeSha256": "c32ffd7174c070e989b40a33026aa84297faf1b4184fb18b660959618593d17e",
+    "afterSha256": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb"
+  }
 }

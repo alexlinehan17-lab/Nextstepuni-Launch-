@@ -6,13 +6,17 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  ordinary-2023-labels-review:
+  ordinary-2023-review:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        review: [browser]
+        include:
+          - review: browser
+            batch: ordinary2023Labels
+          - review: browser
+            batch: ordinary2023Guidance
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
@@ -38,7 +42,7 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Verify both diagram alternatives in four modes
+      - name: Verify source cards and actual Atlas geometry in four modes
         run: |
           if [ '${{ matrix.review }}' = browser ]; then
             node classical-review-inputs/verify-browser.mjs
@@ -48,11 +52,11 @@ jobs:
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
           CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-labels2023
-          CLASSICAL_BATCH: ordinary2023Labels
+          CLASSICAL_BATCH: ${{ matrix.batch }}
       - name: Retain every actual viewport and assessment check
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-approved-labels2023-${{ matrix.review }}
+          name: classical-approved-${{ matrix.batch }}-${{ matrix.review }}
           path: ${{ runner.temp }}/classical-labels2023
           retention-days: 7
