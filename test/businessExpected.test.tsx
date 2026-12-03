@@ -93,7 +93,7 @@ describe('the responses a Business scheme prints', () => {
     expect(businessExpectedLayout(card.rubric)?.kind).toBe('reference');
     expect(card.rubric.expected!.items.map(item => item.id)).toEqual(['e2', 'e4', 'e5']);
     expect(JSON.stringify(card.rubric.expected)).not.toMatch(/Annotation|EVAL|Page seen|Marks awarded elsewhere/);
-    expect(card.rubric.schemePages).toEqual([15, 60]);
+    expect(card.rubric.schemePages).toEqual([60, 15]);
     render(<SessionScreen cards={[card]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
     const answers = screen.getByRole('region', { name: 'Scheme responses, page 60' });

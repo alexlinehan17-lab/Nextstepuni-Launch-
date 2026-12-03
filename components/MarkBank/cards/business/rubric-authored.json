@@ -27489,7 +27489,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2012 Business · Section 1 Question 10",
    "questionRef": "2012 HL Section 1 Q10(ii)",
-   "questionText": "Break-even chart\n(Chart: TR TC € ’000s 700 600 500 400 300 200 100 Costs & Revenues FC 5 10 15 Output in units ’000s; the TR, TC and FC lines are drawn on the printed grid.)\nAnswer the following questions in the Answer Box below.\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
+   "questionText": "Break-even chart\n\nAnswer the following questions in the Answer Box below.\n\n(ii) The Profit at Forecast Sales (15,000 units) in euros.",
    "totalMarks": 2,
    "topicId": "business-3-19",
    "conceptId": "profit-at-forecast-2012",
@@ -27499,7 +27499,7 @@
      "Profit: 2 marks."
     ],
     "guidance": [
-     "Scheme answer box (page 16): BEP Units: 10,000 and € 450,000; Profit at Forecast € 125,000."
+     "Scheme answer box (page 16): Profit at Forecast €125,000. The published allocation for Q10(ii) is 2 marks."
     ],
     "responses": [
      {
@@ -27520,8 +27520,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
-     16
+     16,
+     5
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -27533,16 +27533,72 @@
       }
      ],
      "lifted": "slice"
-    }
+    },
+    "schemeRegions": [
+     {
+      "p": 16,
+      "r": [
+       0.04535711,
+       0.31595576,
+       0.59132234,
+       0.74475286
+      ]
+     },
+     {
+      "p": 16,
+      "r": [
+       0.61988052,
+       0.57964816,
+       0.93570041,
+       0.64022615
+      ]
+     },
+     {
+      "p": 5,
+      "r": [
+       0.3846955,
+       0.67704806,
+       0.50060812,
+       0.69248951
+      ]
+     }
+    ]
    },
    "sourceRegions": [
     {
      "p": 4,
      "r": [
-      0.04200128,
-      0.43705463,
-      0.97106957,
-      0.85629454
+      0.04536138,
+      0.43824228,
+      0.58633785,
+      0.84679335
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.60985857,
+      0.45605701,
+      0.90218747,
+      0.49287411
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.60985857,
+      0.54750594,
+      0.88706701,
+      0.58313539
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.58633785,
+      0.68527316,
+      0.96266931,
+      0.74821853
      ]
     }
    ],
@@ -41158,7 +41214,7 @@
    "sourceLabel": "QUESTION PAPER",
    "sourceTitle": "2013 Business · Section 1 Question 4",
    "questionRef": "2013 HL Section 1 Q4",
-   "questionText": "Write True or False after each statement:\n1. Batch Production is used when making a single, one off, unique product.\n2. In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from limited liability.\n5. When a company’s equity capital is greater than its debt capital it has low gearing.",
+   "questionText": "Write True or False after each of these statements.\n1. Batch Production is used when making a single, one off, unique product.\n2. In a Hire Purchase agreement legal ownership of the good transfers to the buyer when the first installment is made.\n3. A Cash Flow deficit can be addressed by negotiating a shorter period of credit with debtors.\n4. A sole trader is an ownership structure that benefits from limited liability.\n5. When a company’s equity capital is greater than its debt capital it has low gearing.",
    "totalMarks": 10,
    "topicId": "business-3-16",
    "conceptId": "business-true-false",
@@ -41194,8 +41250,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
-     12
+     12,
+     5
     ],
     "markingGuideNote": "Use the published answer key and the cumulative mark sequence above. Each correct statement or match counts once.",
     "expected": {
@@ -41224,12 +41280,43 @@
        "text": "When a company’s equity capital is greater than its debt capital it has low gearing. — True"
       }
      ]
-    }
+    },
+    "schemeRegions": [
+     {
+      "p": 12,
+      "r": [
+       0.11591262,
+       0.29219969,
+       0.88362373,
+       0.51075555
+      ]
+     },
+     {
+      "p": 5,
+      "r": [
+       0.14111101,
+       0.52144579,
+       0.86010523,
+       0.57370914
+      ]
+     }
+    ]
    },
    "additionalTopicIds": [
     "business-4-15",
     "business-5-14",
     "business-3-19"
+   ],
+   "sourceRegions": [
+    {
+     "p": 3,
+     "r": [
+      0.09240281,
+      0.06532067,
+      0.86186624,
+      0.29453682
+     ]
+    }
    ]
   },
   {
@@ -42488,7 +42575,7 @@
    "rubric": {
     "system": "business",
     "taskRequirements": [
-     "Complete every row. The published sequence is 4 + 3 + 3."
+     "Outline three reasons. The published sequence is 4 + 3 + 3."
     ],
     "guidance": [
      "Scheme examples (page 9): Own boss / self-employed / independent / own decisions; To make money/profit; To be successful/have power.",
@@ -42515,8 +42602,8 @@
     ],
     "schemeFileid": "LC033GLP000EV",
     "schemePages": [
-     4,
-     9
+     9,
+     4
     ],
     "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
     "expected": {
@@ -42552,8 +42639,39 @@
       }
      ],
      "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 9,
+      "r": [
+       0.10919305,
+       0.34683865,
+       0.88530362,
+       0.51075555
+      ]
+     },
+     {
+      "p": 4,
+      "r": [
+       0.10919305,
+       0.3610923,
+       0.87186448,
+       0.40385323
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 2,
+     "r": [
+      0.09240281,
+      0.66864608,
+      0.95762916,
+      0.78978622
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2013-ol-s1-q4",
@@ -67590,8 +67708,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     5,
-     13
+     13,
+     5
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -67602,7 +67720,27 @@
        "text": "This is the price of one currency expressed in terms of another currency."
       }
      ]
-    }
+    },
+    "schemeRegions": [
+     {
+      "p": 13,
+      "r": [
+       0.1931877,
+       0.64854077,
+       0.81978779,
+       0.72099679
+      ]
+     },
+     {
+      "p": 5,
+      "r": [
+       0.05879626,
+       0.60696765,
+       0.32253946,
+       0.6235969
+      ]
+     }
+    ]
    },
    "sourceRegions": [
     {
@@ -197768,8 +197906,8 @@
     ],
     "schemeFileid": "LC033ALP000EV",
     "schemePages": [
-     15,
-     60
+     60,
+     15
     ],
     "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
     "expected": {
@@ -197795,8 +197933,39 @@
       }
      ],
      "presentation": "reference"
+    },
+    "schemeRegions": [
+     {
+      "p": 60,
+      "r": [
+       0.0789624,
+       0.04631829,
+       0.90554757,
+       0.88361045
+      ]
+     },
+     {
+      "p": 15,
+      "r": [
+       0.0756023,
+       0.35391924,
+       0.92402814,
+       0.75534442
+      ]
+     }
+    ]
+   },
+   "sourceRegions": [
+    {
+     "p": 10,
+     "r": [
+      0.09072276,
+      0.58788599,
+      0.91394783,
+      0.87054632
+     ]
     }
-   }
+   ]
   },
   {
    "id": "bus-2023-hl-s3-q8c1",
