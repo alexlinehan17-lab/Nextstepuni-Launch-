@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 export const inspectPaneGeometry = el => {
   const bounds = el.getBoundingClientRect();
   const overflow = [];
+  const ellipsizedSourceLabels = [];
   for (const child of el.querySelectorAll('*')) {
     const r = child.getBoundingClientRect();
     if (r.width && r.height && (r.left < bounds.left - 1 || r.right > bounds.right + 1))
@@ -14,8 +15,17 @@ export const inspectPaneGeometry = el => {
   const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
     const range = document.createRange(); range.selectNodeContents(walker.currentNode);
-    for (const r of range.getClientRects()) if (r.width && r.height && (r.left < bounds.left - 1 || r.right > bounds.right + 1))
-      overflow.push({ kind: 'text', text: walker.currentNode.textContent, left: r.left, right: r.right });
+    for (const r of range.getClientRects()) if (r.width && r.height && (r.left < bounds.left - 1 || r.right > bounds.right + 1)) {
+      const label = walker.currentNode.parentElement;
+      const css = getComputedStyle(label), box = label.getBoundingClientRect();
+      // Only this existing reader-button title is intentionally ellipsized.
+      // Questions, original guidance and assessment instructions must fit in full.
+      if (label.matches('.mb-source-material-copy > strong') && css.textOverflow === 'ellipsis'
+        && css.overflowX === 'hidden' && css.whiteSpace === 'nowrap'
+        && box.left >= bounds.left - 1 && box.right <= bounds.right + 1) {
+        ellipsizedSourceLabels.push({ text: label.textContent, left: box.left, right: box.right });
+      } else overflow.push({ kind: 'text', text: walker.currentNode.textContent, left: r.left, right: r.right });
+    }
   }
   let transparentHitOverhang = 0;
   for (const button of el.querySelectorAll('.mb-mark-btn')) {
@@ -29,7 +39,7 @@ export const inspectPaneGeometry = el => {
     }
   }
   return { h: el.clientHeight, total: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth,
-    overflowX: getComputedStyle(el).overflowX, overflow, transparentHitOverhang };
+    overflowX: getComputedStyle(el).overflowX, overflow, transparentHitOverhang, ellipsizedSourceLabels };
 };
 
 export const assertPaneGeometry = (dim, selector, name) => {

@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-03T17:30:45.604161+00:00",
+  "status": "HARNESS_LABEL_MEASUREMENT_CORRECTION_ONLY_FRESH_WHOLE_REVIEW_REQUIRED",
+  "failedHead": "872fbb23fae988980bf42b5a874233984992c894",
+  "failedRun": 47161372713,
+  "failedArtifact": 15753982041,
+  "archiveSha256": "9a9e11f140d8ee5c621ba73ecc9d3d38cfecddcd0fd9331554b30aead10af63d",
+  "reason": "Range.getClientRects returns the complete underlying reader-button title, including the portion the approved CSS intentionally ellipsizes. Only .mb-source-material-copy > strong with computed text-overflow:ellipsis, overflow-x:hidden, white-space:nowrap and a fully in-bounds box is exempted from the raw text-range test. The complete title remains in the accessible reader control.",
+  "unchangedRequirements": "Actual questions, original guidance, assessment instructions and every visible control must fit. Strict whole-page/workspace overflow and exact transparent target checks remain. No generic hidden-content exception.",
+  "localGeometryCases": 40,
+  "localGeometryStates": 80,
+  "localNegativeControl": "Deliberately set original SEC guidance to nowrap; the same helper rejects it. The prior deliberately widened button case remains bound in the earlier receipt.",
+  "allSourceProductFrameHashesExact": true,
+  "visualScope": "Only three attached actual failure/phone/laptop images were visually inspected here. Local matrix is automated geometry proof, not whole source/UI visual acceptance.",
+  "evidence": [
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/failed-872-qa.log",
+      "sha256": "ceea9e8f8bc9d20a94ae717f953cf5ac53089e07c4c0114cd532056d205fdc4a",
+      "actuallyViewed": false
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/failure.png",
+      "sha256": "87ec4267854894f3586bc185bdeed054f67155f694ce40c8dd5053c7ba9acbda",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/failed-results.json",
+      "sha256": "a4bcfc0d2ff7e320aff8665f4f01abc1c4b2bb3aed52fd603ceab7fb81e86389",
+      "actuallyViewed": false
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/results.json",
+      "sha256": "6ac0d1fd0e1a49a73c3289f3fda1f61a039e1ad128f5fd0e8a4ac89cc234d236",
+      "actuallyViewed": false
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/actual-390-bottom.png",
+      "sha256": "821ea81bd2d63ebf7478ae28845fa695c9d3d4a1fc8c30fef63067037bf3bd64",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/actual-1280-bottom.png",
+      "sha256": "4af74c86286d6adb6c0428986af2b597a6fc15de8a300f7cb3cbbaf4f86c6074",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/markbank-published-geometry-matrix-20261203.mjs",
+      "sha256": "5d5ee0f1d500f4e9693f3ba3cde791ab6511f2303c8fc1987b9548f0b5d2b2e8",
+      "actuallyViewed": false
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/published-allocations872-independent-harness-successor-review-20261203.json",
+      "sha256": "1e27e4c052a8369b35e9290040dcd11ac767924670d37bb83c385fc2e69d4a32",
+      "actuallyViewed": false
+    }
+  ],
+  "lint": {
+    "exit": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

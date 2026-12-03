@@ -1,0 +1,4105 @@
+{
+  "status": "PASS_GEOMETRY_ONLY_NOT_WHOLE_VISUAL_ACCEPTANCE",
+  "cases": 40,
+  "states": 80,
+  "results": [
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2039,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1644,
+                "total": 1644,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 1955,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1560,
+                "total": 1560,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2021,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1626,
+                "total": 1626,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 1937,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1542,
+                "total": 1542,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 3005,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2526,
+                "total": 2526,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2837,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2358,
+                "total": 2358,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2987,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2508,
+                "total": 2508,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2819,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2340,
+                "total": 2340,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 1931,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1356,
+                "total": 1356,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 1868,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1293,
+                "total": 1293,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 1913,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1338,
+                "total": 1338,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 1850,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1275,
+                "total": 1275,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2528,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2037,
+                "total": 2037,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2532,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2041,
+                "total": 2041,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2510,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2019,
+                "total": 2019,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2514,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2023,
+                "total": 2023,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2087,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1692,
+                "total": 1692,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2024,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1629,
+                "total": 1629,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2069,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1674,
+                "total": 1674,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2006,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1611,
+                "total": 1611,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2039,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1644,
+                "total": 1644,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 1955,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1560,
+                "total": 1560,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2021,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1626,
+                "total": 1626,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 1937,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1542,
+                "total": 1542,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 3005,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2526,
+                "total": 2526,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2837,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2358,
+                "total": 2358,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2987,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2508,
+                "total": 2508,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2819,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 357,
+                "total": 357,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2340,
+                "total": 2340,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 1931,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1356,
+                "total": 1356,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 1868,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1293,
+                "total": 1293,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 1913,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1338,
+                "total": 1338,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 1850,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 453,
+                "total": 453,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1275,
+                "total": 1275,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2528,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2037,
+                "total": 2037,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2532,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2041,
+                "total": 2041,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2510,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2019,
+                "total": 2019,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2514,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 369,
+                "total": 369,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2023,
+                "total": 2023,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 540,
+                "total": 2087,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1692,
+                "total": 1692,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 557,
+                "total": 2024,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1629,
+                "total": 1629,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 573,
+                "total": 2069,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1674,
+                "total": 1674,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 590,
+                "total": 2006,
+                "w": 390,
+                "sw": 390,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 273,
+                "total": 273,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1611,
+                "total": 1611,
+                "w": 342,
+                "sw": 342,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": [
+                  {
+                    "text": "The original marking guidance for this question",
+                    "left": 60,
+                    "right": 334
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1642,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1538,
+                "total": 1538,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1621,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1517,
+                "total": 1517,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1624,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1520,
+                "total": 1520,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1603,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1499,
+                "total": 1499,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 2227,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2123,
+                "total": 2123,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 2164,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2060,
+                "total": 2060,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 2209,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2105,
+                "total": 2105,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 2146,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2042,
+                "total": 2042,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1284,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1180,
+                "total": 1180,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1307,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1203,
+                "total": 1203,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1266,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1162,
+                "total": 1162,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1289,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1185,
+                "total": 1185,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1948,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1844,
+                "total": 1844,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1906,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1802,
+                "total": 1802,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1930,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1826,
+                "total": 1826,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1888,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1784,
+                "total": 1784,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1555,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1451,
+                "total": 1451,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1622,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1518,
+                "total": 1518,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1537,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1433,
+                "total": 1433,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1604,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1500,
+                "total": 1500,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1642,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1538,
+                "total": 1538,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1621,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1517,
+                "total": 1517,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2010-hl-t1iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1624,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1520,
+                "total": 1520,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1603,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1499,
+                "total": 1499,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 2227,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2123,
+                "total": 2123,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 2164,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2060,
+                "total": 2060,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 2209,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2105,
+                "total": 2105,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 2146,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 333,
+                "total": 333,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 2042,
+                "total": 2042,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1284,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1180,
+                "total": 1180,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1307,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1203,
+                "total": 1203,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1ib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1266,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1162,
+                "total": 1162,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1289,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 405,
+                "total": 405,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1185,
+                "total": 1185,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1948,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1844,
+                "total": 1844,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1906,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1802,
+                "total": 1802,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iii",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1930,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1826,
+                "total": 1826,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1888,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 345,
+                "total": 345,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1784,
+                "total": 1784,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1555,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1451,
+                "total": 1451,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 727,
+                "total": 1622,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1518,
+                "total": 1518,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card": "clas-2011-hl-t1iv",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "states": [
+        {
+          "state": "untouched",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1537,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1433,
+                "total": 1433,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        },
+        {
+          "state": "full",
+          "panes": [
+            {
+              "selector": ".mb-session-workspace",
+              "dim": {
+                "h": 751,
+                "total": 1604,
+                "w": 1280,
+                "sw": 1280,
+                "overflowX": "auto",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": "[data-testid=\"mark-bank-question-pane\"]",
+              "dim": {
+                "h": 249,
+                "total": 249,
+                "w": 424,
+                "sw": 424,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 0,
+                "ellipsizedSourceLabels": []
+              }
+            },
+            {
+              "selector": ".mb-scheme-pane",
+              "dim": {
+                "h": 1500,
+                "total": 1500,
+                "w": 424,
+                "sw": 427,
+                "overflowX": "visible",
+                "overflow": [],
+                "transparentHitOverhang": 3,
+                "ellipsizedSourceLabels": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "negativeGuidanceOverflowRejected": true,
+  "negative": {
+    "h": 1143,
+    "total": 1143,
+    "w": 424,
+    "sw": 4337,
+    "overflowX": "visible",
+    "overflow": [
+      {
+        "kind": "text",
+        "text": "50 marks 17, 17, 16.\n\nExaminers will expect a discussion of the significance of the role and not just a presentation of facts for high marks.\n\n(Refer to Thucydides, Book Eight, Beginning of the Persian Intervention.) The main factor here is the Persian navy. Without it, the Spartans could not defeat the Athenians at sea. Persia wanted to regain the Greek cities on the coast of Asia Minor. They signed a treaty with Sparta to this effect. Alcibiades tried to get the Persians to go over to the Athenian side, but to no effect. The Persians provided the money to equip Lysander’s naval force leading to the Spartan victory at Aegospotami 405 BC which destroyed the Persian fleet.",
+        "left": 668,
+        "right": 5004.890625
+      }
+    ],
+    "transparentHitOverhang": 3,
+    "ellipsizedSourceLabels": []
+  }
+}
