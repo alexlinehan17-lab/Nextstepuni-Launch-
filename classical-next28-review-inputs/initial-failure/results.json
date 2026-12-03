@@ -1,0 +1,2032 @@
+{
+  "integration": {
+    "qaBaseline": "d087747320e45c020759a496e2ad38faa4116b2d",
+    "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+      "components/MarkBank/SourceMaterialReader.tsx": "8c2b0bdaa0883ba0ec52c4b5acbe6f59361cc708d52d458baad96b86c7656a26"
+    },
+    "application": {
+      "components/MarkBank/SessionScreen.tsx": "883ab0b4e5aa340ca53bb081450a403e9b9e2d0f57cdf1f614f94c8e9cbd641d",
+      "types/markBank.ts": "dff3d5c86471151f49e0f15061f0522204e44177741259a729d16823ed0f3303",
+      "utils/markBankPublishedAllocations.mjs": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "components/MarkBank/cards/classical-studies/higher.ts": "22adbe9313cae2f68a372addc3c482bcd88220dc44ee5bc0ee5220e99b08611a",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "components/MarkBank/cards/sizes.json": "44a432e25ee63119fd7147d27b1cac51afe7bb705e78ccac4bc262926f8be850"
+    },
+    "cardsSha256": "77f29221a9bea1a889e0ffd02e03ef702e8fc0ea092abadcb834b8b1254f01bd",
+    "sourceFixtureSha256": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808",
+    "overlaySha256": "cc27aa0694479842b4a9ee599a3b1b8a9fcb119eabf494039b483d32b321f64e",
+    "canonicalBindings": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "22adbe9313cae2f68a372addc3c482bcd88220dc44ee5bc0ee5220e99b08611a",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "components/MarkBank/cards/sizes.json": "44a432e25ee63119fd7147d27b1cac51afe7bb705e78ccac4bc262926f8be850",
+      "data/atlasModel/classical-studies.json": "64c1a3ed1196114149bad4f5776de67ec83d13853d8020a46ac18e33d6b7728b",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/cards.json": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808",
+      "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/filings.json": "e6055b630e399df10877afeae51e39322ba2204bc915ae2422b3d0b4b8d724ca",
+      "test/classical2011HigherNextBatch.test.tsx": "960c5d80e832fb8f3d2121fc811b00be73de391e76565a885b0efce6368df519"
+    },
+    "scope": "Exact28 canonical2011 Higher cards in unchanged approved24-file frame with bounded current-main Music/types overlays.224 normal/Study phone/laptop light/dark cases; never merge QA."
+  },
+  "results": [
+    {
+      "name": "clas-2011-hl-t2i-1280-dark-normal",
+      "card": "clas-2011-hl-t2i",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "maxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 733,
+            "total": 733,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            },
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 273,
+            "total": 273,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            },
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 709,
+            "total": 1798,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1798,
+              "height": 709
+            },
+            {
+              "top": 567,
+              "total": 1798,
+              "height": 709
+            },
+            {
+              "top": 1089,
+              "total": 1798,
+              "height": 709
+            },
+            {
+              "top": 1089,
+              "total": 1798,
+              "height": 709
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 273,
+            "total": 273,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            },
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1694,
+            "total": 1694,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1694,
+              "height": 1694
+            },
+            {
+              "top": 0,
+              "total": 1694,
+              "height": 1694
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 840,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2i",
+        "grade": "got",
+        "marksClaimed": 50,
+        "marksAvailable": 50
+      }
+    },
+    {
+      "name": "clas-2011-hl-t2i-1280-dark-study",
+      "card": "clas-2011-hl-t2i",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "maxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 656,
+            "total": 656,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            },
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 273,
+            "total": 273,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            },
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 751,
+            "total": 1780,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1780,
+              "height": 751
+            },
+            {
+              "top": 601,
+              "total": 1780,
+              "height": 751
+            },
+            {
+              "top": 1029,
+              "total": 1780,
+              "height": 751
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 273,
+            "total": 273,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            },
+            {
+              "top": 0,
+              "total": 273,
+              "height": 273
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1676,
+            "total": 1676,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1676,
+              "height": 1676
+            },
+            {
+              "top": 0,
+              "total": 1676,
+              "height": 1676
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2i",
+        "grade": "got",
+        "marksClaimed": 50,
+        "marksAvailable": 50
+      }
+    },
+    {
+      "name": "clas-2011-hl-t2iia-1280-dark-normal",
+      "card": "clas-2011-hl-t2iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "maxima": [
+        10,
+        10,
+        10
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 733,
+            "total": 733,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            },
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 333,
+            "total": 333,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            },
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 709,
+            "total": 1723,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1723,
+              "height": 709
+            },
+            {
+              "top": 567,
+              "total": 1723,
+              "height": 709
+            },
+            {
+              "top": 1014,
+              "total": 1723,
+              "height": 709
+            },
+            {
+              "top": 1014,
+              "total": 1723,
+              "height": 709
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 333,
+            "total": 333,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            },
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1619,
+            "total": 1619,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1619,
+              "height": 1619
+            },
+            {
+              "top": 0,
+              "total": 1619,
+              "height": 1619
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 840,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2iia",
+        "grade": "got",
+        "marksClaimed": 30,
+        "marksAvailable": 30
+      }
+    },
+    {
+      "name": "clas-2011-hl-t2iia-1280-dark-study",
+      "card": "clas-2011-hl-t2iia",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "maxima": [
+        10,
+        10,
+        10
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 656,
+            "total": 656,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            },
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 333,
+            "total": 333,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            },
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 751,
+            "total": 1705,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1705,
+              "height": 751
+            },
+            {
+              "top": 601,
+              "total": 1705,
+              "height": 751
+            },
+            {
+              "top": 954,
+              "total": 1705,
+              "height": 751
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 333,
+            "total": 333,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            },
+            {
+              "top": 0,
+              "total": 333,
+              "height": 333
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1601,
+            "total": 1601,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1601,
+              "height": 1601
+            },
+            {
+              "top": 0,
+              "total": 1601,
+              "height": 1601
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2iia",
+        "grade": "got",
+        "marksClaimed": 30,
+        "marksAvailable": 30
+      }
+    },
+    {
+      "name": "clas-2011-hl-t2iib-1280-dark-normal",
+      "card": "clas-2011-hl-t2iib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "maxima": [
+        10,
+        10
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 733,
+            "total": 733,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            },
+            {
+              "top": 0,
+              "total": 733,
+              "height": 733
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 232,
+            "total": 232,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            },
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 709,
+            "total": 1267,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1267,
+              "height": 709
+            },
+            {
+              "top": 558,
+              "total": 1267,
+              "height": 709
+            },
+            {
+              "top": 558,
+              "total": 1267,
+              "height": 709
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 232,
+            "total": 232,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            },
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1163,
+            "total": 1163,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1163,
+              "height": 1163
+            },
+            {
+              "top": 0,
+              "total": 1163,
+              "height": 1163
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 840,
+        "bottom": 876,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2iib",
+        "grade": "got",
+        "marksClaimed": 20,
+        "marksAvailable": 20
+      }
+    },
+    {
+      "name": "clas-2011-hl-t2iib-1280-dark-study",
+      "card": "clas-2011-hl-t2iib",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "maxima": [
+        10,
+        10
+      ],
+      "hidden": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 656,
+            "total": 656,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            },
+            {
+              "top": 0,
+              "total": 656,
+              "height": 656
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 232,
+            "total": 232,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            },
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 302,
+            "total": 302,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            },
+            {
+              "top": 0,
+              "total": 302,
+              "height": 302
+            }
+          ]
+        }
+      ],
+      "untouched": [
+        {
+          "selector": ".mb-session-workspace",
+          "dimensions": {
+            "h": 751,
+            "total": 1249,
+            "w": 1280,
+            "sw": 1280,
+            "overflowX": "auto",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1249,
+              "height": 751
+            },
+            {
+              "top": 498,
+              "total": 1249,
+              "height": 751
+            },
+            {
+              "top": 498,
+              "total": 1249,
+              "height": 751
+            }
+          ]
+        },
+        {
+          "selector": "[data-testid=\"mark-bank-question-pane\"]",
+          "dimensions": {
+            "h": 232,
+            "total": 232,
+            "w": 424,
+            "sw": 424,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 0,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            },
+            {
+              "top": 0,
+              "total": 232,
+              "height": 232
+            }
+          ]
+        },
+        {
+          "selector": ".mb-scheme-pane",
+          "dimensions": {
+            "h": 1145,
+            "total": 1145,
+            "w": 424,
+            "sw": 427,
+            "overflowX": "visible",
+            "overflow": [],
+            "transparentHitOverhang": 3,
+            "ellipsizedSourceLabels": []
+          },
+          "positions": [
+            {
+              "top": 0,
+              "total": 1145,
+              "height": 1145
+            },
+            {
+              "top": 0,
+              "total": 1145,
+              "height": 1145
+            }
+          ]
+        }
+      ],
+      "geometry": {
+        "top": 853,
+        "bottom": 871,
+        "viewport": 900,
+        "unobscured": true,
+        "overflow": false,
+        "font": "\"ABC Diatype\", \"DM Sans\", system-ui, sans-serif"
+      },
+      "expected": {
+        "cardId": "clas-2011-hl-t2iib",
+        "grade": "got",
+        "marksClaimed": 20,
+        "marksAvailable": 20
+      }
+    }
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /assessment is not finished|Assessment not finished/. Input:\n\n'No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.'\n\n    at file:///home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-next28-review-inputs/verify.mjs:199:12"
+  ],
+  "writes": [],
+  "images": [
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-workspace-0.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-workspace-1.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-question-0.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-question-1.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-answer-0.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-question-answer-1.png",
+      "sha256": "75c8bdbdd3bb773934f311c6de05374378919cfc27089ad52d1a8c49bb674bf1"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "2594843ecb90f6e8d159e2d56485b835182f89644252c9b07ba6836e7b16a14a"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "2594843ecb90f6e8d159e2d56485b835182f89644252c9b07ba6836e7b16a14a"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-workspace-0.png",
+      "sha256": "08afae29c3375f60da2b6cf778693775decbf4730648c689535b64bed0db8c03"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-workspace-1.png",
+      "sha256": "3022ab1d45cae83f9024a316435486fe22671d6825c721c19b7e48b17df6e2b7"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-workspace-2.png",
+      "sha256": "9f84d6d1e2556e6683bbfe05eff203755d890dd72ef291a5258a1b2090b7c8fc"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-workspace-3.png",
+      "sha256": "9f84d6d1e2556e6683bbfe05eff203755d890dd72ef291a5258a1b2090b7c8fc"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-question-0.png",
+      "sha256": "b0fa08659fd33dd72d658585a2a66852192d4febfd7b1fa8a0297cf70245b59d"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-question-1.png",
+      "sha256": "b0fa08659fd33dd72d658585a2a66852192d4febfd7b1fa8a0297cf70245b59d"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-answer-0.png",
+      "sha256": "b0fa08659fd33dd72d658585a2a66852192d4febfd7b1fa8a0297cf70245b59d"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-untouched-answer-1.png",
+      "sha256": "b0fa08659fd33dd72d658585a2a66852192d4febfd7b1fa8a0297cf70245b59d"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "ccb7f06f5ea28ff8186fb3e1d6d4139db1309f1558776f39b59f97233516e61c"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "ccb7f06f5ea28ff8186fb3e1d6d4139db1309f1558776f39b59f97233516e61c"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-last-allocation-pending-control-0.png",
+      "sha256": "5b1bc2d18c20bebb059103a82ef956ddf80deb93db18e9cfa48fc47e14a7ba44"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-last-allocation-pending-control-1.png",
+      "sha256": "5b1bc2d18c20bebb059103a82ef956ddf80deb93db18e9cfa48fc47e14a7ba44"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-last-allocation-pending-control-2.png",
+      "sha256": "5b1bc2d18c20bebb059103a82ef956ddf80deb93db18e9cfa48fc47e14a7ba44"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-last-allocation-pending-control-3.png",
+      "sha256": "c55cc60f70680e93ff13a9aa8b93cb2857bfa53fb22cdc451196b7d482d58d72"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-last-allocation-pending-guidance.png",
+      "sha256": "c55cc60f70680e93ff13a9aa8b93cb2857bfa53fb22cdc451196b7d482d58d72"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-explicit-zero-control-0.png",
+      "sha256": "59a03813904b9595e389abc83421c93c42203aea6305c9b1752cd5d31a1634ef"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-explicit-zero-control-1.png",
+      "sha256": "59a03813904b9595e389abc83421c93c42203aea6305c9b1752cd5d31a1634ef"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-explicit-zero-control-2.png",
+      "sha256": "59a03813904b9595e389abc83421c93c42203aea6305c9b1752cd5d31a1634ef"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-explicit-zero-control-3.png",
+      "sha256": "59a03813904b9595e389abc83421c93c42203aea6305c9b1752cd5d31a1634ef"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-explicit-zero-guidance.png",
+      "sha256": "59a03813904b9595e389abc83421c93c42203aea6305c9b1752cd5d31a1634ef"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-partial-control-0.png",
+      "sha256": "8ec4cc0b7318d731b47b702aedb840b702e4ae230e0849a271e8566cf24713cd"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-partial-control-1.png",
+      "sha256": "8ec4cc0b7318d731b47b702aedb840b702e4ae230e0849a271e8566cf24713cd"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-partial-control-2.png",
+      "sha256": "8ec4cc0b7318d731b47b702aedb840b702e4ae230e0849a271e8566cf24713cd"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-partial-control-3.png",
+      "sha256": "8ec4cc0b7318d731b47b702aedb840b702e4ae230e0849a271e8566cf24713cd"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-partial-guidance.png",
+      "sha256": "8ec4cc0b7318d731b47b702aedb840b702e4ae230e0849a271e8566cf24713cd"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-full-control-0.png",
+      "sha256": "9f2270b686347a6b76ad1d5565a4c3451ab5d3f4e369e5bfa28ad8c6ec809232"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-full-control-1.png",
+      "sha256": "9f2270b686347a6b76ad1d5565a4c3451ab5d3f4e369e5bfa28ad8c6ec809232"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-full-control-2.png",
+      "sha256": "9f2270b686347a6b76ad1d5565a4c3451ab5d3f4e369e5bfa28ad8c6ec809232"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-full-control-3.png",
+      "sha256": "9f2270b686347a6b76ad1d5565a4c3451ab5d3f4e369e5bfa28ad8c6ec809232"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-normal-full-guidance.png",
+      "sha256": "9f2270b686347a6b76ad1d5565a4c3451ab5d3f4e369e5bfa28ad8c6ec809232"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-workspace-0.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-workspace-1.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-question-0.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-question-1.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-answer-0.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-question-answer-1.png",
+      "sha256": "04bed9098dce6aa3494acc61649f3563bff491ee1f9913668a7ff787f36ad606"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-workspace-0.png",
+      "sha256": "4372fdfe2b6a4af2d10c49c05d08730265c6dc2b8f8ec6a3074af63ca7e5a45f"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-workspace-1.png",
+      "sha256": "817e89df7c997099c261c5a6567b5e2b05bc860c75b7e6448062a97c98556529"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-workspace-2.png",
+      "sha256": "5b8e77073509bb4afc398e89ea1fde048c3a2c52154b95a099ddfd58e9447dd6"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-question-0.png",
+      "sha256": "73c037909604949f56b8d98c0c9c91b6e44b112ff8db81bb7c2a8d869f216479"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-question-1.png",
+      "sha256": "73c037909604949f56b8d98c0c9c91b6e44b112ff8db81bb7c2a8d869f216479"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-answer-0.png",
+      "sha256": "73c037909604949f56b8d98c0c9c91b6e44b112ff8db81bb7c2a8d869f216479"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-scheme-untouched-answer-1.png",
+      "sha256": "73c037909604949f56b8d98c0c9c91b6e44b112ff8db81bb7c2a8d869f216479"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-last-allocation-pending-control-0.png",
+      "sha256": "02dbfae1848158f1aa7e58fc57f1a9b7bc12c2f2f751303d5012b5076c920c96"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-last-allocation-pending-control-1.png",
+      "sha256": "02dbfae1848158f1aa7e58fc57f1a9b7bc12c2f2f751303d5012b5076c920c96"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-last-allocation-pending-control-2.png",
+      "sha256": "02dbfae1848158f1aa7e58fc57f1a9b7bc12c2f2f751303d5012b5076c920c96"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-last-allocation-pending-control-3.png",
+      "sha256": "443b2af7005f0de33cd624b6bae4e65b0d6f3ff583efd7292e354580505178d7"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-last-allocation-pending-guidance.png",
+      "sha256": "443b2af7005f0de33cd624b6bae4e65b0d6f3ff583efd7292e354580505178d7"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-explicit-zero-control-0.png",
+      "sha256": "0188d3e4a8a6619735988a2a20ba8537824d1de4ee7e57fcee275d69b8d78288"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-explicit-zero-control-1.png",
+      "sha256": "0188d3e4a8a6619735988a2a20ba8537824d1de4ee7e57fcee275d69b8d78288"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-explicit-zero-control-2.png",
+      "sha256": "0188d3e4a8a6619735988a2a20ba8537824d1de4ee7e57fcee275d69b8d78288"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-explicit-zero-control-3.png",
+      "sha256": "0188d3e4a8a6619735988a2a20ba8537824d1de4ee7e57fcee275d69b8d78288"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-explicit-zero-guidance.png",
+      "sha256": "0188d3e4a8a6619735988a2a20ba8537824d1de4ee7e57fcee275d69b8d78288"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-partial-control-0.png",
+      "sha256": "57ad580aa1a922c6748be2c873c18154013ba76b145179e7f4c5e96b544b2364"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-partial-control-1.png",
+      "sha256": "57ad580aa1a922c6748be2c873c18154013ba76b145179e7f4c5e96b544b2364"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-partial-control-2.png",
+      "sha256": "57ad580aa1a922c6748be2c873c18154013ba76b145179e7f4c5e96b544b2364"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-partial-control-3.png",
+      "sha256": "57ad580aa1a922c6748be2c873c18154013ba76b145179e7f4c5e96b544b2364"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-partial-guidance.png",
+      "sha256": "57ad580aa1a922c6748be2c873c18154013ba76b145179e7f4c5e96b544b2364"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-full-control-0.png",
+      "sha256": "fc9e1438c7e31f7ce9e5bf9d0005b73840d1f119240ead0f51bc9afe9b3a9bb4"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-full-control-1.png",
+      "sha256": "fc9e1438c7e31f7ce9e5bf9d0005b73840d1f119240ead0f51bc9afe9b3a9bb4"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-full-control-2.png",
+      "sha256": "fc9e1438c7e31f7ce9e5bf9d0005b73840d1f119240ead0f51bc9afe9b3a9bb4"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-full-control-3.png",
+      "sha256": "fc9e1438c7e31f7ce9e5bf9d0005b73840d1f119240ead0f51bc9afe9b3a9bb4"
+    },
+    {
+      "file": "clas-2011-hl-t2i-1280-dark-study-full-guidance.png",
+      "sha256": "fc9e1438c7e31f7ce9e5bf9d0005b73840d1f119240ead0f51bc9afe9b3a9bb4"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-workspace-0.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-workspace-1.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-question-0.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-question-1.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-answer-0.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-question-answer-1.png",
+      "sha256": "2c4f742b4a83ef92d6c45a126500a50b0a3c3ccf6dd5d985636046300c3321a6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "34b728de964f8c3e5fe0fc62fef3fc23f6668fd142925abf6c5a76158edd5fbf"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "34b728de964f8c3e5fe0fc62fef3fc23f6668fd142925abf6c5a76158edd5fbf"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-workspace-0.png",
+      "sha256": "f3672e7c94b21a5d52b378cedcf5cceef50a06fea03267bd8d67c38ccd68f735"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-workspace-1.png",
+      "sha256": "25fee248ae46ef75feda4528426711b3d3d7bc9f8b1cfaf5ac25b1e1851fff79"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-workspace-2.png",
+      "sha256": "b31c1e03466d00d260b0ab7ce2ec10475f993c81debbaf3248811c35254a7c8d"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-workspace-3.png",
+      "sha256": "b31c1e03466d00d260b0ab7ce2ec10475f993c81debbaf3248811c35254a7c8d"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-question-0.png",
+      "sha256": "c594cb726694e99243cf0e33d85535535e8f7ae61b8565ad5bc88ab864cb30db"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-question-1.png",
+      "sha256": "c594cb726694e99243cf0e33d85535535e8f7ae61b8565ad5bc88ab864cb30db"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-answer-0.png",
+      "sha256": "c594cb726694e99243cf0e33d85535535e8f7ae61b8565ad5bc88ab864cb30db"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-untouched-answer-1.png",
+      "sha256": "c594cb726694e99243cf0e33d85535535e8f7ae61b8565ad5bc88ab864cb30db"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "1d7cb67dba2c6b9d19608aace339789ee058446764ea386afe4e8d64e8d4b217"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "1d7cb67dba2c6b9d19608aace339789ee058446764ea386afe4e8d64e8d4b217"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-last-allocation-pending-control-0.png",
+      "sha256": "46a9f2d18bf4301a1bef0a3f58ac4c71e22cb9e4984b3ec3c7f48f02d4f57ac9"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-last-allocation-pending-control-1.png",
+      "sha256": "46a9f2d18bf4301a1bef0a3f58ac4c71e22cb9e4984b3ec3c7f48f02d4f57ac9"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-last-allocation-pending-control-2.png",
+      "sha256": "46a9f2d18bf4301a1bef0a3f58ac4c71e22cb9e4984b3ec3c7f48f02d4f57ac9"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-last-allocation-pending-guidance.png",
+      "sha256": "46a9f2d18bf4301a1bef0a3f58ac4c71e22cb9e4984b3ec3c7f48f02d4f57ac9"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-explicit-zero-control-0.png",
+      "sha256": "41cf72ebb826a46eca32cb630fd8bf44148970538bfae8637d2fad1ebca001f6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-explicit-zero-control-1.png",
+      "sha256": "41cf72ebb826a46eca32cb630fd8bf44148970538bfae8637d2fad1ebca001f6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-explicit-zero-control-2.png",
+      "sha256": "41cf72ebb826a46eca32cb630fd8bf44148970538bfae8637d2fad1ebca001f6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-explicit-zero-guidance.png",
+      "sha256": "41cf72ebb826a46eca32cb630fd8bf44148970538bfae8637d2fad1ebca001f6"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-partial-control-0.png",
+      "sha256": "bd7bcffb7b69eebef2faa439751056553700835a8057c76ab8e9d9adf7b0c3b5"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-partial-control-1.png",
+      "sha256": "bd7bcffb7b69eebef2faa439751056553700835a8057c76ab8e9d9adf7b0c3b5"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-partial-control-2.png",
+      "sha256": "bd7bcffb7b69eebef2faa439751056553700835a8057c76ab8e9d9adf7b0c3b5"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-partial-guidance.png",
+      "sha256": "bd7bcffb7b69eebef2faa439751056553700835a8057c76ab8e9d9adf7b0c3b5"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-full-control-0.png",
+      "sha256": "0d5ccbd9b366f3ffa925f3ca15cb9b086c6550b4e52f892d4407d84316641810"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-full-control-1.png",
+      "sha256": "0d5ccbd9b366f3ffa925f3ca15cb9b086c6550b4e52f892d4407d84316641810"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-full-control-2.png",
+      "sha256": "0d5ccbd9b366f3ffa925f3ca15cb9b086c6550b4e52f892d4407d84316641810"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-normal-full-guidance.png",
+      "sha256": "0d5ccbd9b366f3ffa925f3ca15cb9b086c6550b4e52f892d4407d84316641810"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-workspace-0.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-workspace-1.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-question-0.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-question-1.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-answer-0.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-question-answer-1.png",
+      "sha256": "76a38140ae66a843b16351890fb3e2dfa686b904ccadc8d72ee285383df03eaa"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-workspace-0.png",
+      "sha256": "3bffafb43a20cb08c14b7607a97b7b298233b7cde8fe9ad96daff7f6a3fd5210"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-workspace-1.png",
+      "sha256": "bd743c77a93e5edc5f78be71d9530a7f5bfa5e35889944cb17a1472a6c6de35b"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-workspace-2.png",
+      "sha256": "d6ecda137c6d00cdc8f789da5c86dce5c39436a4cd0a47f1c8e73ca9fee490d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-question-0.png",
+      "sha256": "3bffafb43a20cb08c14b7607a97b7b298233b7cde8fe9ad96daff7f6a3fd5210"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-question-1.png",
+      "sha256": "3bffafb43a20cb08c14b7607a97b7b298233b7cde8fe9ad96daff7f6a3fd5210"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-answer-0.png",
+      "sha256": "3bffafb43a20cb08c14b7607a97b7b298233b7cde8fe9ad96daff7f6a3fd5210"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-scheme-untouched-answer-1.png",
+      "sha256": "3bffafb43a20cb08c14b7607a97b7b298233b7cde8fe9ad96daff7f6a3fd5210"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-last-allocation-pending-control-0.png",
+      "sha256": "6751e213b44405376d748b141231c1cb3c3930b5f4ec3d50c55dfa4c8551301e"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-last-allocation-pending-control-1.png",
+      "sha256": "6751e213b44405376d748b141231c1cb3c3930b5f4ec3d50c55dfa4c8551301e"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-last-allocation-pending-control-2.png",
+      "sha256": "6751e213b44405376d748b141231c1cb3c3930b5f4ec3d50c55dfa4c8551301e"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-last-allocation-pending-guidance.png",
+      "sha256": "6751e213b44405376d748b141231c1cb3c3930b5f4ec3d50c55dfa4c8551301e"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-explicit-zero-control-0.png",
+      "sha256": "c38425d37bb01d58b54b8428ea6d83863aba222d94cabb93a80e0f08fdd0c83b"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-explicit-zero-control-1.png",
+      "sha256": "c38425d37bb01d58b54b8428ea6d83863aba222d94cabb93a80e0f08fdd0c83b"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-explicit-zero-control-2.png",
+      "sha256": "c38425d37bb01d58b54b8428ea6d83863aba222d94cabb93a80e0f08fdd0c83b"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-explicit-zero-guidance.png",
+      "sha256": "c38425d37bb01d58b54b8428ea6d83863aba222d94cabb93a80e0f08fdd0c83b"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-partial-control-0.png",
+      "sha256": "9ad94a62cb8536a9cef7232e379b106f9346f36939e66ffdab7c5597555c2712"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-partial-control-1.png",
+      "sha256": "9ad94a62cb8536a9cef7232e379b106f9346f36939e66ffdab7c5597555c2712"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-partial-control-2.png",
+      "sha256": "9ad94a62cb8536a9cef7232e379b106f9346f36939e66ffdab7c5597555c2712"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-partial-guidance.png",
+      "sha256": "9ad94a62cb8536a9cef7232e379b106f9346f36939e66ffdab7c5597555c2712"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-full-control-0.png",
+      "sha256": "aa1893fd0602a5461dbd64076c27a434950e8f6b5422b9f7b6517b9224e97623"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-full-control-1.png",
+      "sha256": "aa1893fd0602a5461dbd64076c27a434950e8f6b5422b9f7b6517b9224e97623"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-full-control-2.png",
+      "sha256": "aa1893fd0602a5461dbd64076c27a434950e8f6b5422b9f7b6517b9224e97623"
+    },
+    {
+      "file": "clas-2011-hl-t2iia-1280-dark-study-full-guidance.png",
+      "sha256": "aa1893fd0602a5461dbd64076c27a434950e8f6b5422b9f7b6517b9224e97623"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-workspace-0.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-workspace-1.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-question-0.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-question-1.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-answer-0.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-question-answer-1.png",
+      "sha256": "b57372e47c14475dceef5f924198a169d84eb59b4bfb96e148a52db4dc456c76"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "845d131f8289765c1aca89635de5ff9fced606fbecc82143aa3fccc59e03a374"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "845d131f8289765c1aca89635de5ff9fced606fbecc82143aa3fccc59e03a374"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-workspace-0.png",
+      "sha256": "7bd279b1dac6360a7251dcac84d0f708228db5583867710816e1bbaf0f9de975"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-workspace-1.png",
+      "sha256": "888d0de650cc49263a6bd1b80b5f400071c9badf5c3983d2e654af6fe6b1652c"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-workspace-2.png",
+      "sha256": "888d0de650cc49263a6bd1b80b5f400071c9badf5c3983d2e654af6fe6b1652c"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-question-0.png",
+      "sha256": "7bd279b1dac6360a7251dcac84d0f708228db5583867710816e1bbaf0f9de975"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-question-1.png",
+      "sha256": "7bd279b1dac6360a7251dcac84d0f708228db5583867710816e1bbaf0f9de975"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-answer-0.png",
+      "sha256": "7bd279b1dac6360a7251dcac84d0f708228db5583867710816e1bbaf0f9de975"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-untouched-answer-1.png",
+      "sha256": "7bd279b1dac6360a7251dcac84d0f708228db5583867710816e1bbaf0f9de975"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "99a0dd98edfca96e87a1ecd737d0a72a2fae1ed36f784c0ee06380d0adcb6974"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "99a0dd98edfca96e87a1ecd737d0a72a2fae1ed36f784c0ee06380d0adcb6974"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-last-allocation-pending-control-0.png",
+      "sha256": "d6448e9f2145e231183db4e7a98561b01e920e438560e0483d10d7ad3499f32f"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-last-allocation-pending-control-1.png",
+      "sha256": "d6448e9f2145e231183db4e7a98561b01e920e438560e0483d10d7ad3499f32f"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-last-allocation-pending-guidance.png",
+      "sha256": "d6448e9f2145e231183db4e7a98561b01e920e438560e0483d10d7ad3499f32f"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-explicit-zero-control-0.png",
+      "sha256": "f7668fc67b479c324c52e4457eb44775e7c587fe4ab7b5ed196bf348d49e2ac0"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-explicit-zero-control-1.png",
+      "sha256": "f7668fc67b479c324c52e4457eb44775e7c587fe4ab7b5ed196bf348d49e2ac0"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-explicit-zero-guidance.png",
+      "sha256": "f7668fc67b479c324c52e4457eb44775e7c587fe4ab7b5ed196bf348d49e2ac0"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-partial-control-0.png",
+      "sha256": "40ac00391b335b28cb67a62287746edb5bc7265d88d92e2d92aba64a0c779220"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-partial-control-1.png",
+      "sha256": "40ac00391b335b28cb67a62287746edb5bc7265d88d92e2d92aba64a0c779220"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-partial-guidance.png",
+      "sha256": "40ac00391b335b28cb67a62287746edb5bc7265d88d92e2d92aba64a0c779220"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-full-control-0.png",
+      "sha256": "02348ecd1659d6cef3912ae97e8a66889fb78761d471596ced07ddf0091a57b2"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-full-control-1.png",
+      "sha256": "02348ecd1659d6cef3912ae97e8a66889fb78761d471596ced07ddf0091a57b2"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-normal-full-guidance.png",
+      "sha256": "02348ecd1659d6cef3912ae97e8a66889fb78761d471596ced07ddf0091a57b2"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-workspace-0.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-workspace-1.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-question-0.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-question-1.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-answer-0.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-question-answer-1.png",
+      "sha256": "b639481c512fc100ba58a515ecea7c8a265a0f446589a1603148d16480f990d3"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-workspace-0.png",
+      "sha256": "84a93e3988c0fa826567fe97bc8d62e932322088e2f4f6dc577af32e48eeed68"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-workspace-1.png",
+      "sha256": "768ceb787f171b4baff520e969e45722586986a00ce0a31807469d638bcae530"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-workspace-2.png",
+      "sha256": "768ceb787f171b4baff520e969e45722586986a00ce0a31807469d638bcae530"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-question-0.png",
+      "sha256": "84a93e3988c0fa826567fe97bc8d62e932322088e2f4f6dc577af32e48eeed68"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-question-1.png",
+      "sha256": "84a93e3988c0fa826567fe97bc8d62e932322088e2f4f6dc577af32e48eeed68"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-answer-0.png",
+      "sha256": "84a93e3988c0fa826567fe97bc8d62e932322088e2f4f6dc577af32e48eeed68"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-scheme-untouched-answer-1.png",
+      "sha256": "84a93e3988c0fa826567fe97bc8d62e932322088e2f4f6dc577af32e48eeed68"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-last-allocation-pending-control-0.png",
+      "sha256": "f10233680bd8a1687d47c3c666aa58df175b017621f67266fe63ee9b9cf40143"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-last-allocation-pending-control-1.png",
+      "sha256": "f10233680bd8a1687d47c3c666aa58df175b017621f67266fe63ee9b9cf40143"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-last-allocation-pending-guidance.png",
+      "sha256": "f10233680bd8a1687d47c3c666aa58df175b017621f67266fe63ee9b9cf40143"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-explicit-zero-control-0.png",
+      "sha256": "a61a39ee0d5b189ddd4b5900e1988290979a196504d7f62a4550baccd86b4593"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-explicit-zero-control-1.png",
+      "sha256": "a61a39ee0d5b189ddd4b5900e1988290979a196504d7f62a4550baccd86b4593"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-explicit-zero-guidance.png",
+      "sha256": "a61a39ee0d5b189ddd4b5900e1988290979a196504d7f62a4550baccd86b4593"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-partial-control-0.png",
+      "sha256": "ab6610062ce65c1b03f383324f496b7ab1663cf643aa45ee4bdd8fbc920ea913"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-partial-control-1.png",
+      "sha256": "ab6610062ce65c1b03f383324f496b7ab1663cf643aa45ee4bdd8fbc920ea913"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-partial-guidance.png",
+      "sha256": "ab6610062ce65c1b03f383324f496b7ab1663cf643aa45ee4bdd8fbc920ea913"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-full-control-0.png",
+      "sha256": "2c3eb4a30039910d909d90532da42a02f437bd0a99296dc031468877cd8841a9"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-full-control-1.png",
+      "sha256": "2c3eb4a30039910d909d90532da42a02f437bd0a99296dc031468877cd8841a9"
+    },
+    {
+      "file": "clas-2011-hl-t2iib-1280-dark-study-full-guidance.png",
+      "sha256": "2c3eb4a30039910d909d90532da42a02f437bd0a99296dc031468877cd8841a9"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-workspace-0.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-workspace-1.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-question-0.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-question-1.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-answer-0.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-question-answer-1.png",
+      "sha256": "2d64ec92f303e7c83f7bec862370285fb98e26204de4b4afa02fd451956b7876"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "42268c68f5b76dcad21c98cec87a4b08ab9dff6ce5aaba5a0f8dbe768e5e58b4"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "42268c68f5b76dcad21c98cec87a4b08ab9dff6ce5aaba5a0f8dbe768e5e58b4"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-workspace-0.png",
+      "sha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-workspace-1.png",
+      "sha256": "4a74e41bf9a8b288154ffad45a73b0b6ff42e4bbec113fbeae43021dc98439ec"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-question-0.png",
+      "sha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-question-1.png",
+      "sha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-answer-0.png",
+      "sha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-untouched-answer-1.png",
+      "sha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "6da0acd6164c3111421c07fbd3c2a447ef9aa3fd77017c4528b7a02a4f55cd11"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "6da0acd6164c3111421c07fbd3c2a447ef9aa3fd77017c4528b7a02a4f55cd11"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    },
+    {
+      "file": "clas-2011-hl-t2iiia-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784"
+    }
+  ],
+  "serverLog": "\n  \u001b[32m\u001b[1mVITE\u001b[22m v6.4.4\u001b[39m  \u001b[2mready in \u001b[0m\u001b[1m448\u001b[22m\u001b[2m\u001b[0m ms\u001b[22m\n\n  \u001b[32m➜\u001b[39m  \u001b[1mLocal\u001b[22m:   \u001b[36mhttp://127.0.0.1:\u001b[1m5341\u001b[22m/\u001b[39m\n"
+}

@@ -17,7 +17,7 @@ const find = (id: string): SecQuestionCard => {
   if (!c || c.kind !== 'question') throw new Error(`Missing reviewed 2011 task ${id}`);
   return c;
 };
-const reveal = () => fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme', exact: true }));
+const reveal = () => fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
 const norm = (value: string) => value.replace(/\s+/g, ' ').trim();
 
 describe('2011 Higher next28 exact original source and discovery routes', () => {
@@ -112,7 +112,7 @@ describe.each(proposals)('$id own numeric or reference contract', source => {
         const answer = screen.getByLabelText('Published answer guidance');
         expect(within(answer).queryAllByRole('button')).toHaveLength(0);
         expect(within(answer).queryAllByRole('checkbox')).toHaveLength(0);
-        expect(screen.queryByRole('button', { name: 'Select full marks', exact: true })).not.toBeInTheDocument();
+        expect(screen.queryByRole('button', { name: 'Select full marks' })).not.toBeInTheDocument();
         expect(document.body.textContent).not.toMatch(/unscored/i);
       } else {
         for (let i = 0; i < maxima.length; i++) {
@@ -125,7 +125,7 @@ describe.each(proposals)('$id own numeric or reference contract', source => {
       const available = complete ? c.totalMarks : 0, scored = complete ? values.reduce((sum, value) => sum + value, 0) : 0;
       expect(onGrade).not.toHaveBeenCalled();
       if (complete) expect(screen.getByText(new RegExp(study ? `${scored} / ${available} self-assessed marks` : `You claimed ${scored} of ${available} marks`))).toBeInTheDocument();
-      fireEvent.click(screen.getByRole('button', { name: study ? 'See review summary' : 'Got it', exact: true }));
+      fireEvent.click(screen.getByRole('button', { name: study ? 'See review summary' : 'Got it' }));
       const grade = study ? !available ? 'shaky' : scored === available ? 'got' : scored === 0 ? 'missed' : 'shaky' : 'got';
       const result = { cardId: c.id, grade, marksClaimed: scored, marksAvailable: available };
       expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
@@ -147,7 +147,7 @@ describe.each(proposals)('$id own numeric or reference contract', source => {
           expect(selected).toHaveLength(i < values.length ? 1 : 0);
           if (i < values.length) expect(selected[0]).toHaveAccessibleName(new RegExp(`^Award ${values[i]} marks for `));
         }
-        fireEvent.click(screen.getByRole('button', { name: 'Back to summary', exact: true }));
+        fireEvent.click(screen.getByRole('button', { name: 'Back to summary' }));
         expect(revisitFinish).toHaveBeenCalledExactlyOnceWith([]);
         expect(revisitGrade).not.toHaveBeenCalled();
         expect(revisitResponse).not.toHaveBeenCalled();

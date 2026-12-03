@@ -47,7 +47,15 @@
     "data/atlasModel/classical-studies.json": "64c1a3ed1196114149bad4f5776de67ec83d13853d8020a46ac18e33d6b7728b",
     "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/cards.json": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808",
     "scripts/markbank/authoring/reviews/classical-2011-higher-next28-20261203/filings.json": "e6055b630e399df10877afeae51e39322ba2204bc915ae2422b3d0b4b8d724ca",
-    "test/classical2011HigherNextBatch.test.tsx": "960c5d80e832fb8f3d2121fc811b00be73de391e76565a885b0efce6368df519"
+    "test/classical2011HigherNextBatch.test.tsx": "677a04e755f4f68dbbe89fce345d457f100896bf120e65e2f58432e7416ae2cd"
   },
-  "scope": "Exact28 canonical2011 Higher cards in unchanged approved24-file frame with bounded current-main Music/types overlays.224 normal/Study phone/laptop light/dark cases; never merge QA."
+  "scope": "Exact28 canonical2011 Higher cards in unchanged approved24-file frame with bounded current-main Music/types overlays.224 normal/Study phone/laptop light/dark cases; never merge QA.",
+  "retainedFailure": {
+    "run": 47197505597,
+    "head": "50340a48ae0f600f9300aa9c4bd7d4b34d50e699",
+    "case": "clas-2011-hl-t2iiia-1280-dark-normal",
+    "completedCasesInRetainedDarkShard": 6,
+    "cause": "Harness assumed the partially placed multi-allocation copy for an untouched single criterion. Actual normal UI correctly says No marks selected yet; saved0/0 behavior passes own tests.",
+    "correction": "Exact existing single-criterion wording allowed only for maxima.length===1 in normal flow. Other pending cases remain strict. No product/frame/source changes. Four unsupported exact options removed from own TestingLibrary role queries; default name matching is already exact."
+  }
 }

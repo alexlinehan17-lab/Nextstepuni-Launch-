@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T20:44:36.806425+00:00",
+  "status": "RETAINED_HARNESS_FAILURE_NOT_PRODUCT_ACCEPTANCE",
+  "failure": {
+    "run": 47197505597,
+    "head": "50340a48ae0f600f9300aa9c4bd7d4b34d50e699",
+    "case": "clas-2011-hl-t2iiia-1280-dark-normal",
+    "completedCasesInRetainedDarkShard": 6,
+    "cause": "Harness assumed the partially placed multi-allocation copy for an untouched single criterion. Actual normal UI correctly says No marks selected yet; saved0/0 behavior passes own tests.",
+    "correction": "Exact existing single-criterion wording allowed only for maxima.length===1 in normal flow. Other pending cases remain strict. No product/frame/source changes. Four unsupported exact options removed from own TestingLibrary role queries; default name matching is already exact."
+  },
+  "failureImageActuallyViewed": true,
+  "imageSha256": "4d178d57a8bd667a6384c66535cd1c1e61ce2f1d39a8b08ac6f55147e7d05603",
+  "notes": "Observed approved dark laptop Aornos view: exact question, published10mark total, source links, full guidance scroll and untouched assessment copy. Other captures not claimed inspected."
+}

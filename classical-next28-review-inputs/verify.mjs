@@ -196,7 +196,10 @@ try {
     if (!reference) {
     // One unplaced allocation keeps the whole response unassessed.
     for (let i = 0; i < maxima.length - 1; i++) await award(i, maxima[i]);
-    assert.match(await guidance.innerText(), /assessment is not finished|Assessment not finished/);
+    // With one untouched criterion there has been no scheme interaction yet.
+    // The existing normal-flow copy reports that explicitly; it still saves0/0.
+    assert.match(await guidance.innerText(), maxima.length === 1 && flow === 'normal'
+      ? /^No marks selected yet\./ : /assessment is not finished|Assessment not finished/);
     await captureControls('last-allocation-pending');
     // Deliberate zeros differ from untouched controls.
     for (let i = 0; i < maxima.length; i++) await award(i, 0);
