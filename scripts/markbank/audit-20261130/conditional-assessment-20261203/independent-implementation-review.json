@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T10:37:51.285256+00:00",
+  "status": "BOUNDED_SHARED_IMPLEMENTATION_AND_SOURCE_METADATA_REVIEW_PASS_VISUAL_PENDING",
+  "sourceHead": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce",
+  "base": "55cd9fb95fa6fb01781bf38c746915d27e8714dd",
+  "ownerLocalReceiptSha256": "64b443c14200e9a378f38576675957626fc84d0721a3d0e7898bd52d5b8efade",
+  "allSixImplementationFixtureHashesMatchExactCommit": true,
+  "allSevenOwnerLogHashesVerified": true,
+  "sourceProposalSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+  "fixtureOnlyAddsConditionalMetadata": true,
+  "independentCodeReview": [
+    "Compiler requires source-traced condition and distinct own requirements/affected scalar criteria; rejects incompatible route, task-group, whole-response, dependency and invalid limit forms.",
+    "Both own-part confirmations carry no marks. Before both, actual row options and scoring restrict 15/10; select-all callback and button guard cannot bypass.",
+    "Every requirement change clears both affected awards; stale unrestricted or legacy yes values are rejected by scoring and completeness, not silently clamped.",
+    "Requirement IDs propagate through rowClaims; pending/zero distinction and fixed50 denominator retained in actual embedded callbacks.",
+    "Shared Kobra checkbox and on-page section used; current approved visual review still required.",
+    "All five reviewed source objects and order exact after removing only four conditionalMarks fields; original question/guidance/marks unchanged."
+  ],
+  "testEvidence": "Read component/scoring/compiler tests and checked owner log hashes:391 broad cases before final shared checkbox,30 final checkbox cases; final application/test types and scoped lint pass. No redundant local rerun claimed.",
+  "limitations": [
+    "Scalar Ordinary2023 15/10 source contract only; Higher max-three-of-four units NOT implemented or accepted.",
+    "Own2024 Low14 needs reviewed metadata; do not copy2023 limits.",
+    "No authored/generated production card changes; approved40-case QA/source-reader/scroll review, finalmain CI and live proof remain."
+  ],
+  "runtimeProductionAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}
