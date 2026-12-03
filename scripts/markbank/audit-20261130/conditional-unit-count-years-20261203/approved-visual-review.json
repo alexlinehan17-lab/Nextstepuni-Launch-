@@ -1,0 +1,116 @@
+{
+  "reviewedAt": "2026-12-03T14:28:05.689694+00:00",
+  "status": "PASS",
+  "cardIds": [
+    "clas-2024-hl-q14",
+    "clas-2024-hl-q16",
+    "clas-2025-hl-q12",
+    "clas-2026-hl-q15"
+  ],
+  "sourceCommit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+  "implementationCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "qaHead": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "workflow": 47116788351,
+  "artifactId": 15726397927,
+  "archiveSha256": "9803b9596a3273dd01139b91f1e144d3ef7759db751022b83ca8f220b5c6b3d2",
+  "imageManifest": "REVIEW/conditional-unit-count-years-20261203/run-47116788351/image-manifest.json",
+  "imageManifestSha256": "1ddd58e16e371a4ec0d997a1bb3a8893c06b81b4c98e487ab06c033d10395ba2",
+  "resultsSha256": "b09d0e978f6eb44e889b9a984a2cf6becad621a1b836bb039eed02b09afe4fc7",
+  "cases": 32,
+  "componentTests": 109,
+  "suites": 6,
+  "rawImages": 1182,
+  "distinctActuallyViewed": 956,
+  "exactDuplicates": 226,
+  "sheetsActuallyViewed": 347,
+  "nativeSheets": {
+    "390-card": 103,
+    "390-reader": 29,
+    "1280-card": 191,
+    "1280-reader": 24
+  },
+  "integration": {
+    "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
+    "sourceCommit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986"
+    },
+    "source": {
+      "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
+      "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+      "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916",
+      "test/fixtures/classicalConditionalAssessment2024.json": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+      "test/conditionalAssessment2024.test.tsx": "e89234a14f00ebefcb4cbec270a132cd24848067dfe7d75a417cc35011e70c4e",
+      "test/conditionalUnitCount.test.tsx": "b9c970c9bc4abbff50a62dc877a712397e478cfdb1caf71e9c3fd4508fd3f463",
+      "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+      "test/conditionalUnitCountYears.test.tsx": "4c7f0de7f586ae7896b2236cb96890dda4ec975cee232a021c9363fb2e4d5ad0",
+      "test/fixtures/classicalConditionalHigher2024to2026.json": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7"
+    },
+    "application": {
+      "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+      "types/markBank.ts": "9b42013fa16d15df08a1258b29ee620b411f39c1624e22a1c5be4c6e526557f3",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+    },
+    "cardsSha256": "a25fd6ce3bf2296df37cd4e348252b76f9e58ec94546d5722e8c82f5c86bb020",
+    "sourceFixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+    "scope": "Four exact own-year Higher canonical fixtures: 2024 Q14/Q16 quality10, 2025 Q12 quality12, 2026 Q15 quality10. Maximum THREE credited units while incomplete, fixed80. Normal/Study and phone/laptop/light/dark. Application and23 approved frame files unchanged from accepted620; complete settled original readers. Never merge QA.",
+    "retainedFailure": {
+      "run": 47087854216,
+      "scope": "56 tests passed, four stale numeric callback assertions failed before browser capture.",
+      "correction": "Copy exact tested numeric callback expectations from source8301/Studio55cd: preserve assessmentPending and touched-on-interaction. No application or frame change."
+    },
+    "previousAcceptedQa": "62052001b7401cf4d070a16486c83e6b8cd97294",
+    "implementationCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af"
+  },
+  "findings": [
+    "All four own-year tasks allow at most three positive development units while either full-question requirement is unconfirmed. Three 3-mark awards block a fourth despite total 9. The blocked row retains explicit zero and adjacent recovery guidance.",
+    "Setting an already credited unit to zero frees another for reassignment. Three units at 15 plus own quality ceiling 10 produce 55/80 for 2024 Q14/Q16 and 2026 Q15; own 2025 Q12 quality ceiling 12 produces 57/80. Both requirements allow four units at 15 plus quality 20 for 80/80. Denominator remains 80.",
+    "Changing either requirement clears all five affected awards; one confirmation is insufficient. Deliberate all-five zero gives 0/80 and remains distinct from unfinished assessment in normal and Study flows.",
+    "Complete own tasks retained: 2024 Q14 god/goddess and Horace Odes/Epodes with human responsibility, divine will and/or fate; Q16 full Tacitus quotation/attribution, Roman spectacle and modern Irish comparison; 2025 Q12 civilised/barbarian and at least one text from any four strands; 2026 Q15 Parthenon OR Pantheon architecture and significance of the SAME temple.",
+    "Complete original own-year NB bullets, unit and quality bands, all OR essay-structure alternatives, H1 through H6–8, and explicit zero guidance inspected through their endings. Preserved distinct 2025 bands and wording, and 2026 structured quality, many irrelevant details, and at most basic critical-thinking wording.",
+    "Phone source-reader fit and 200-percent left/right/full-height sweeps and laptop full vertical sweeps reach every original task, quotation, final Low Quality sentence and last grade row. Page counters, navigation, close and original links remain visible.",
+    "All four cards in normal/Study, phone/laptop and light/dark retain the approved Diatype frame, neutral borders, ink selections, visible controls and footers. No confirmed visual defect."
+  ],
+  "fixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+  "sourceContractSha256": "5fb41d42e54ec6357d18cf06e906bbe5c37722824185ee86e301a7919db4cbb1",
+  "compilerPreservationSha256": "2eebe6d0f1966eadaa3ae3f6b7f30064c97d639f390359bc55800736c50d1db6",
+  "localChecksSha256": "69ddd966482ebd4ed2b7997722a6d0b4f309c3af66866b7fdc66d322b17d2efe",
+  "independentPeerReceipts": {
+    "conditional-unit-count-own-years-07cc-independent-source-binding-20261203.json": "6296f9e4697939e88491acaa0c19c83750fa9a086f534fb66c6d5e4a7ce4e9b9",
+    "conditional-unit-count090-independent-artifact-binding-20261203.json": "c2a98e4c0279b184f0138ca75517bb96e2b59d821fcb14889044e7faa6581194",
+    "conditional-unit-count090-independent-approved-review-20261203.json": "5e7029a79a6878e21e3535738dd8a6c39116baf784c604e9bc2b51f6ec5cd7f4"
+  },
+  "errors": [],
+  "writes": [],
+  "limits": [
+    "Acceptance is limited to these four explicitly bound 2024–2026 fixtures. No production authored/generated import has occurred in this worktree; the Classical owner must bind its subsequent union runtime and release.",
+    "No authenticated account write, persistence or native-device acceptance. Authoritative content import, latest-main CI and actual live proof remain separate.",
+    "QA branch is evidence only and must never merge; design-system PR432 remains subject to Alex approval. Aggregate 14 and Greek/Roman confusion 3 contracts remain separate outstanding work."
+  ]
+}
