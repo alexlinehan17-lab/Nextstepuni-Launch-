@@ -34,7 +34,7 @@
 
 import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
 import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';
-import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet } from '../../utils/markBankConditionalMarks.mjs';
+import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet, conditionalUnitLimit } from '../../utils/markBankConditionalMarks.mjs';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
 import { LogOut, Maximize2, Minimize2, X } from 'lucide-react';
@@ -3731,6 +3731,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </label>
                           ))}
                           <p style={{ margin: '10px 0 0', color: MUTED }}>These checks carry no marks. Changing a check clears the affected awards so you can assess them again.</p>
+                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.unitGroups?.map(group => (
+                            <p key={group.rowIds.join(':')} style={{ margin: '8px 0 0', color: INK_2 }}>{group.guidanceWithoutAll}</p>
+                          ))}
                           {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.rows.map(limit => (
                             <p key={limit.rowId} style={{ margin: '8px 0 0', color: INK_2 }}>{limit.guidanceWithoutAll}</p>
                           ))}
@@ -3773,6 +3776,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         const id = rowId(row, i);
                         const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);
                         const routeHead = routeHeadAt(assessmentCard.rows, i);
+                        const unitLimit = conditionalUnitLimit(assessmentCard, row, rowClaims);
                         return (
                           <React.Fragment key={id}>
                           {taskGroup && (
@@ -3781,6 +3785,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
+                          {unitLimit && <p style={{ margin: '12px 0 0', color: INK_2 }}>
+                            Only {unitLimit.maximumPositiveWithoutAll} units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.
+                          </p>}
                           {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView
                             row={assessmentCard.conditionalMarks ? { ...row, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : row} id={id} index={i}
                             wholeResponse={wholeResponseAssessment}

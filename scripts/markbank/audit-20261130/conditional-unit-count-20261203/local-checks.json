@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T12:20:35.375438+00:00",
+  "status": "PASS",
+  "applicationTypes": "8GiB PASS",
+  "testTypes": "12GiB PASS",
+  "eslint": "3 product files and own test PASS",
+  "settledTests": {
+    "passed": 194,
+    "suites": 6
+  },
+  "sourceBindingSuccessor": {
+    "passed": 22,
+    "suites": 1
+  },
+  "compiler": {
+    "built": 696,
+    "dropped": 0,
+    "priorFullObjectsOrderExact": 692,
+    "newCanonicalFixtures": 4,
+    "negativeExperiments": 3
+  },
+  "retainedFailures": [
+    "Red run reproduced unsupported positive-unit counting before implementation.",
+    "First two component runs asserted visibility before the animated scheme settled; waitFor waits for actual visibility, unchanged product assertion.",
+    "Initial compiler dropped three conditional fixtures because exact extraction uses o for circle bullets. Complete sourceText rebound to exact extracted block; no validator change. Initial compiler negative experiment therefore also failed; corrected three rejection experiments plus valid restoration passed."
+  ],
+  "scope": "Shared support and source fixtures only. Production authored/generated decks unchanged. Approved design visual acceptance still required.",
+  "logs": [
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-red-20261203.log",
+      "sha256": "62d2bde1e2e05c5bee2a8a255fe2eaca14a60c9b558011f81ebfe46b8c1ebbff"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-tests-20261203.log",
+      "sha256": "78efff3f0d9cf19171489f3f42df7964a677eb7931a2f1cefb7f6a22983615d6"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-final-tests-20261203.log",
+      "sha256": "257609b55153a17f8e416927997ecf160163504bb5338cdc21df2ebe0389085d"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-settled-tests-20261203.log",
+      "sha256": "120288c01057bb9198cd9fae94f28a46e2c63c9dc4303c125cae813d7fd8db2b"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-bound-source-tests-20261203.log",
+      "sha256": "cae0522e9f98b47b4bfead2ae691f9515ca1ea083dfa027706876f79cf116dea"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-app-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-test-types-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-20261203.log",
+      "sha256": "f117f0138ddea03d953f2a0276d5635696c9156ee12bf868615f2c77abb86991"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-negative-checks-20261203.log",
+      "sha256": "7f573d9e4d8a6dfe14535622f8b3b92a3f77db9a6df977de9b0cc793dd664c85"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-negative-successor-20261203.log",
+      "sha256": "dadfbaa1000191ac0e936af27cbf838d18519511edcd219e2a8bf5b732270a16"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-unpublished-source-20261203.log",
+      "sha256": "8331461c58fe4c4b687e59b8bb09f9bd95c424e7424519ba7914b1bed9af0542"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-invalid-unit-count-20261203.log",
+      "sha256": "9a5335cf920edd5316e72ed0b89a55f8e74f7bf290611259156fd385f5d69d69"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-duplicate-unit-20261203.log",
+      "sha256": "283d2ccbc83713296310a89b2082d5aa715a57b86bf5fdd87fee0f3ff36eb35e"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/checks/markbank-conditional-unit-count-compiler-restored-valid-20261203.log",
+      "sha256": "561182ce9683aa26efc4a3a24b6319be74953bc453f3561ca08ed4b4cfeaf360"
+    }
+  ],
+  "productHashes": {
+    "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+    "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+  }
+}
