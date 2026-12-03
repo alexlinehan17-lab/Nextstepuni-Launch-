@@ -32,7 +32,8 @@
     "types/markBank.ts": "77ca0deeed70906cd7e07dbade079acbb3d66d064529df68f159dc419e091fb6",
     "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
     "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
-    "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f"
+    "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+    "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916"
   },
   "application": {
     "components/MarkBank/SessionScreen.tsx": "58f015c78c481624d347a3aa26d96070bd783d198937e53190abba7ab120b16b",
@@ -41,5 +42,10 @@
   },
   "cardsSha256": "dd6fc357632b51ebd1203657eddde1676dec3c8bf703c0c979b7752827c289d4",
   "sourceFixtureSha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
-  "scope": "Five exact canonical proposals; four conditional50 and one unchanged30. Real approved Session and source readers, normal/Study, no account writes. QA branch must never merge."
+  "scope": "Five exact canonical proposals; four conditional50 and one unchanged30. Real approved Session and source readers, normal/Study, no account writes. QA branch must never merge.",
+  "retainedFailure": {
+    "run": 47087854216,
+    "scope": "56 tests passed, four stale numeric callback assertions failed before browser capture.",
+    "correction": "Copy exact tested numeric callback expectations from source8301/Studio55cd: preserve assessmentPending and touched-on-interaction. No application or frame change."
+  }
 }
