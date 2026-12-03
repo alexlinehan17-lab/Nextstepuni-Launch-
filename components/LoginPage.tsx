@@ -1030,6 +1030,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ handleLoginSuccess }) => {
       >
         <MotionDiv
           ref={authViewRef}
+          className="frame-scroll-stop"
           key={view === 'register' ? `register-${registerStep}` : view}
           custom={view === 'register' ? stepDirection : viewDirection}
           variants={slideVariants}

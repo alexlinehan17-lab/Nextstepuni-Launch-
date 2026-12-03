@@ -109,7 +109,7 @@ export default function AccountCard({
   useModal(pickerOpen, () => setPickerOpen(false), picker);
   return (
     <main
-      className="auth-live theme-compat"
+      className="auth-live theme-compat frame-page-cover"
       data-view={view}
       onClickCapture={playControlSound}
     >
@@ -226,7 +226,7 @@ export default function AccountCard({
               className="auth-live-sheet auth-live-sheet-two"
               aria-hidden="true"
             />
-            <div className="auth-live-card">
+            <div className="auth-live-card frame-scroll-stop">
               {view === 'register' && (
                 <span
                   className="auth-live-sr"

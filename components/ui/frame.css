@@ -91,6 +91,26 @@
    --frame-pad-top. */
 .frame-page { padding-top: calc(var(--frame-pad-top, 0px) + var(--safe-top)); }
 
+/* A page with no bar of its own that can scroll (the sign-in pages). A bar keeps its own colour behind the
+   status bar; a page without one needs the same strip, or what scrolls up slides under the clock and the island
+   and can still be pressed there (seen in the iPhone app, 3 Dec 2026: the wordmark, the sound button and "For
+   schools" sat under the clock). The strip keeps the page's colour and takes the touch. Its colour goes in
+   --frame-cover; with no inset (a laptop, a browser tab) it has no height. */
+.frame-page-cover::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--safe-top);
+  background: var(--frame-cover, var(--surface-canvas));
+  z-index: var(--z-sticky);
+}
+
+/* What a page scrolls to by itself (a form after a step change) stops below the status bar, not under it.
+   The gap goes in --frame-gap (default 16px). */
+.frame-scroll-stop { scroll-margin-top: calc(var(--frame-gap, 16px) + var(--edge-top)); }
+
 /* The bottom of anything that reaches the bottom of the glass: a pinned
    footer, a tab bar, the end of a sheet. Its own bottom padding goes in
    --frame-pad-bottom. */
