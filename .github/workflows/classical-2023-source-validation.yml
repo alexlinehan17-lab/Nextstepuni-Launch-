@@ -20,6 +20,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm ci --prefix functions
+      - run: python3 -m pip install PyMuPDF==1.26.5
       - name: Rebuild the corrected canonical filing off Mac
         run: |
           node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
