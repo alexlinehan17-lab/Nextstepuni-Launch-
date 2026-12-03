@@ -1,0 +1,6 @@
+Classical Studies: built 727 cards, dropped 0
+LEDGER classical-studies: 757/2599 paper asks covered (29.7%), 15 excluded, 1827 OPEN | 727 cards, 0 orphan(s), 0 unparsed, 1072 census flag(s)
+  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt
+  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question
+  higher: 329 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 398 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

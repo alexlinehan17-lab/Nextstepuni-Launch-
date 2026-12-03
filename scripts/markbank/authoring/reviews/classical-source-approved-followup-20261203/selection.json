@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-03T13:31:53.514060+00:00",
+  "status": "PREPARED_SOURCE_ONLY_NO_RUNTIME_IMPORT",
+  "proposedBase": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "selectedIDs": [
+    "clas-2024-ol-q13",
+    "clas-2026-hl-q11b",
+    "clas-2026-hl-q12",
+    "clas-2026-hl-q13",
+    "clas-2026-hl-q14",
+    "clas-2026-hl-q16",
+    "clas-2023-hl-q13",
+    "clas-2023-hl-q14",
+    "clas-2023-hl-q16"
+  ],
+  "cardsSha256": "ad0a0e74dd197bf7acc344ff38c157c03d07724b78f88172bb0d9efa249dc5ba",
+  "filingsSha256": "160acc6fea943c0048cd5a70bc0c44133ce8cfa5a864ad08d657a1238f9ca96d",
+  "expectedAfterImport": {
+    "cards": 727,
+    "higher": 329,
+    "ordinary": 398
+  },
+  "precedingSixSelectionSha256": "21b7f21cd410d85a1ab0af0ee9591cd882d7acc288344eb0017f904f70679c4a",
+  "unitCountImplementation": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "unitCountSourceChecks": "eb129b95080390300754477809a622a440141735",
+  "unitCountWholeEvidence": "96d33c96d",
+  "unitCountFixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+  "acceptedSourceProposalSha256": "af65c8e59ef3eeb1304e3c02664abd47d73c5eac0314ea3307efe0ec83cb5a27",
+  "readAndVerifiedReceipts": {
+    "REVIEW/conditional-unit-count-20261203/approved-unit-count-visual-review-20261203.json": "74b610d40833625e6150c56de662581d9552ad09ab36584450009e5df65ab9b0",
+    "serving-review/conditional-unit-count-120698-independent-commit-review-20261203.json": "3cc5b6613443d2ce222158bd5d8b29a7aa88cff49c33eb7ba9e0ca8ec5d4c875",
+    "serving-review/conditional-unit-count620-independent-artifact-binding-20261203.json": "2547a57b1c71a8aa2e2b6525eba07bef71930e0997ad19e18bbdbcc5ca337aea",
+    "serving-review/conditional-unit-count620-independent-approved-review-20261203.json": "3fd24e6fa816c82e04b73cc37a3b9711df96d57f7e7aee30c7eb7ba1a21348b6"
+  },
+  "scope": "2024 Ordinary Q13 exact15/14 condition; five unconditional2026 Higher tasks; three exact2023 Higher maximum-three-positive-unit/quality10 tasks. Source fields and frozen filings exact; required implementation, union compiler/tests/approved design/latest-main/CI/live remain open. No2024/25/26 unit-count fixture inferred."
+}

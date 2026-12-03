@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-03T13:45:02.923886+00:00",
+  "failure": "Three of18 new component cases used document.body.textContent whitespace normalization. jsdom concatenates separate printed part-label blocks without browser layout whitespace, so exact displayed question text appeared as (a)Compare rather than (a) Compare.",
+  "correction": "Check only question test container text, preserving exact ordered non-whitespace characters; complete original source object byte/field equality remains in same test, and real browser innerText/layout/whole visual checks remain required. No source/control/compiler change.",
+  "previousFullSuite": {
+    "passed": 816,
+    "failed": 3,
+    "skipped": 1,
+    "suites": 27
+  },
+  "scope": "Rerun all18 affected tests then previously unrun app/test types and lint. Other26 passing suites remain valid because only the new test assertion changed.",
+  "initialLogsRetained": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/checks/coverage-metadata-successor"
+}
