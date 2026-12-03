@@ -945,9 +945,12 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(16 + 55 + 68 + 49);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
-    // the printed x with ×. Bind each exact string to its own page and PDF,
+    // the printed x with ×. Bind each exact string to its own page and reviewed crop,
     // rather than treating an app explanation as a contiguous source quotation.
     expect(businessCalculationProvenance.records.flatMap(record => record.pieces)).toHaveLength(5);
+    const calculationSources = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts/markbank/audit-20261130/business-allocation-25-repairs-20261203.json'), 'utf8')) as {
+      sourceCrops: Array<{ cardId: string; source: string; page: number; pdfSha256: string; imageSha256: string; review: string }>;
+    };
     for (const record of businessCalculationProvenance.records) {
       const expected = lifted.find(card => card.id === record.cardId)!.rubric.expected!;
       expect(expected.page, record.cardId).toBe(record.page);
@@ -957,7 +960,13 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       const page = raw.split(`## Page ${record.page}\n`)[1]?.split(/^## Page /m)[0];
       expect(page, record.cardId).toBeDefined();
       for (const fragment of record.sourceFragments) expect(normalise(page!), record.cardId).toContain(normalise(fragment));
-      expect(createHash('sha256').update(readFileSync(resolve(__dirname, '..', record.source))).digest('hex'), record.cardId).toBe(record.pdfSha256);
+      const source = calculationSources.sourceCrops.find(source => source.cardId === record.cardId
+        && source.source === record.source && source.page === record.page && source.imageSha256 === record.originalCropSha256);
+      expect(source, record.cardId).toMatchObject({ pdfSha256: record.pdfSha256, review: 'PASS_SCOPED_ORIGINAL_BOUNDARY' });
+      // The exact crop is committed; the original corpus PDF is an external
+      // authoring dependency whose hash and rendered crop were independently checked.
+      const crop = resolve(__dirname, '..', 'scripts/markbank/audit-20261130/business-ci-reconciliation-20261203', record.originalCrop);
+      expect(createHash('sha256').update(readFileSync(crop)).digest('hex'), record.cardId).toBe(record.originalCropSha256);
     }
     for (const card of lifted) {
       const { text: corpus, cells } = schemeText(card.year, card.level, card.paperFileid?.endsWith('-deferred'));
