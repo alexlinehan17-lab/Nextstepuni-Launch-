@@ -1,0 +1,1626 @@
+[
+  {
+    "selector": ".mb-session-workspace",
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "clientHeight": 727,
+    "scrollHeight": 1642,
+    "rect": {
+      "left": 0,
+      "right": 1280,
+      "width": 1280
+    },
+    "overflowX": "auto",
+    "overflowY": "auto",
+    "beyond": [],
+    "overflowElements": [
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-pane",
+        "text": "Your answerYou can also work on paperThe schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guida",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-sheet",
+        "text": "Your answerYou can also work on paperThe schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guida",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-reveal",
+        "text": "The schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guidance for this question2 printed pages ",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "FIELDSET",
+        "cls": "",
+        "text": "The schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guidance for this question2 printed pages ",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "mb-criterion",
+        "text": "35 marks. (12,12,11)\n\nThe events in which Alcibiades played an important role are:\n\n• His determined support for the Sic",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-rows",
+        "text": "First published allocation0123456789101112Second published allocation0123456789101112Third published allocation012345678",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "First published allocation0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "12",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "Second published allocation0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "12",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "Third published allocation01234567891011",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "01234567891011",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      }
+    ],
+    "textBeyond": []
+  },
+  {
+    "selector": "[data-testid=\"mark-bank-question-pane\"]",
+    "clientWidth": 424,
+    "scrollWidth": 424,
+    "clientHeight": 249,
+    "scrollHeight": 249,
+    "rect": {
+      "left": 188,
+      "right": 612,
+      "width": 424
+    },
+    "overflowX": "visible",
+    "overflowY": "visible",
+    "beyond": [
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "",
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "client": 0,
+        "scroll": 0,
+        "overflowX": "visible",
+        "position": "absolute",
+        "display": "none",
+        "transform": "none"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "",
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "client": 0,
+        "scroll": 0,
+        "overflowX": "visible",
+        "position": "absolute",
+        "display": "none",
+        "transform": "none"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "",
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "client": 0,
+        "scroll": 0,
+        "overflowX": "visible",
+        "position": "absolute",
+        "display": "none",
+        "transform": "none"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "",
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "client": 0,
+        "scroll": 0,
+        "overflowX": "visible",
+        "position": "absolute",
+        "display": "none",
+        "transform": "none"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "",
+        "left": 0,
+        "right": 0,
+        "width": 0,
+        "client": 0,
+        "scroll": 0,
+        "overflowX": "visible",
+        "position": "absolute",
+        "display": "none",
+        "transform": "none"
+      }
+    ],
+    "overflowElements": [],
+    "textBeyond": []
+  },
+  {
+    "selector": ".mb-scheme-pane",
+    "clientWidth": 424,
+    "scrollWidth": 427,
+    "clientHeight": 1538,
+    "scrollHeight": 1538,
+    "rect": {
+      "left": 668,
+      "right": 1092,
+      "width": 424
+    },
+    "overflowX": "visible",
+    "overflowY": "visible",
+    "beyond": [],
+    "overflowElements": [
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-pane",
+        "text": "Your answerYou can also work on paperThe schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guida",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-sheet",
+        "text": "Your answerYou can also work on paperThe schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guida",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-scheme-reveal",
+        "text": "The schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guidance for this question2 printed pages ",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "FIELDSET",
+        "cls": "",
+        "text": "The schemeSelect full marksRead ORIGINAL MARKING GUIDANCEThe original marking guidance for this question2 printed pages ",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "SECTION",
+        "cls": "mb-criterion",
+        "text": "35 marks. (12,12,11)\n\nThe events in which Alcibiades played an important role are:\n\n• His determined support for the Sic",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-rows",
+        "text": "First published allocation0123456789101112Second published allocation0123456789101112Third published allocation012345678",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "First published allocation0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "12",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "Second published allocation0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "0123456789101112",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "12",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-step-row",
+        "text": "Third published allocation01234567891011",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "mb-mark-buttons",
+        "text": "01234567891011",
+        "client": 424,
+        "scroll": 427,
+        "before": {
+          "content": "none",
+          "width": "auto"
+        },
+        "after": {
+          "content": "none",
+          "width": "auto"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "0",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "1",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "2",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "3",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "4",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "5",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "6",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "7",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "8",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "9",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "10",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "mb-step mb-mark-btn",
+        "text": "11",
+        "client": 38,
+        "scroll": 42,
+        "before": {
+          "content": "\"\"",
+          "width": "40px"
+        },
+        "after": {
+          "content": "\"\"",
+          "width": "46px"
+        }
+      }
+    ],
+    "textBeyond": []
+  }
+]

@@ -1,4 +1,4 @@
-/* global document, window, requestAnimationFrame */
+/* global document, window, requestAnimationFrame, process, fetch, setTimeout, URL, URLSearchParams, getComputedStyle, console */
 import assert from 'node:assert/strict';
 import { spawn, execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { assertApprovedSourceReader } from './assert-approved-source-reader.mjs';
+import { inspectPaneGeometry, assertPaneGeometry } from './assert-pane-geometry.mjs';
 const integration = JSON.parse(await readFile('conditional-review-inputs/integration.json'));
 const replay = JSON.parse(await readFile('conditional-review-inputs/published-allocation-overlay.json'));
 const cards = JSON.parse(await readFile('conditional-review-inputs/cards.json'));
@@ -44,9 +45,9 @@ const sweep = async (frame, name) => {
   for (const selector of ['.mb-session-workspace', '[data-testid="mark-bank-question-pane"]', '.mb-scheme-pane']) {
     const scroll = frame.locator(selector);
     if (await scroll.count() !== 1) continue;
-    const dim = await scroll.evaluate(el => ({ h: el.clientHeight, total: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth }));
+    const dim = await scroll.evaluate(inspectPaneGeometry);
     if (dim.h <= 0) continue;
-    assert.ok(dim.sw <= dim.w + 2, name + ': no horizontal overflow');
+    assertPaneGeometry(dim, selector, name);
     const steps = Math.max(1, Math.ceil(dim.total / (dim.h * .8)));
     assert.ok(steps < 65, name + ': bounded card');
     const positions = [];

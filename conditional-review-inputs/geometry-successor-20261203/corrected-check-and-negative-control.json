@@ -1,0 +1,145 @@
+{
+  "checks": [
+    {
+      "selector": ".mb-session-workspace",
+      "dim": {
+        "h": 727,
+        "total": 1642,
+        "w": 1280,
+        "sw": 1280,
+        "overflowX": "auto",
+        "overflow": [],
+        "transparentHitOverhang": 0
+      }
+    },
+    {
+      "selector": "[data-testid=\"mark-bank-question-pane\"]",
+      "dim": {
+        "h": 249,
+        "total": 249,
+        "w": 424,
+        "sw": 424,
+        "overflowX": "visible",
+        "overflow": [],
+        "transparentHitOverhang": 0
+      }
+    },
+    {
+      "selector": ".mb-scheme-pane",
+      "dim": {
+        "h": 1538,
+        "total": 1538,
+        "w": 424,
+        "sw": 427,
+        "overflowX": "visible",
+        "overflow": [],
+        "transparentHitOverhang": 3
+      }
+    }
+  ],
+  "negativeRejected": true,
+  "negative": {
+    "h": 1494,
+    "total": 1494,
+    "w": 424,
+    "sw": 619,
+    "overflowX": "visible",
+    "overflow": [
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-step-row",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-mark-buttons",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "element",
+        "tag": "BUTTON",
+        "className": "mb-step mb-mark-btn",
+        "left": 1100,
+        "right": 1140
+      },
+      {
+        "kind": "element",
+        "tag": "BUTTON",
+        "className": "mb-step mb-mark-btn",
+        "left": 1148,
+        "right": 1188
+      },
+      {
+        "kind": "element",
+        "tag": "BUTTON",
+        "className": "mb-step mb-mark-btn",
+        "left": 1196,
+        "right": 1236
+      },
+      {
+        "kind": "element",
+        "tag": "BUTTON",
+        "className": "mb-step mb-mark-btn",
+        "left": 1244,
+        "right": 1284
+      },
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-step-row",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-mark-buttons",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-step-row",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "element",
+        "tag": "DIV",
+        "className": "mb-mark-buttons",
+        "left": 668,
+        "right": 1118
+      },
+      {
+        "kind": "text",
+        "text": "9",
+        "left": 1115.71875,
+        "right": 1124.265625
+      },
+      {
+        "kind": "text",
+        "text": "10",
+        "left": 1159.453125,
+        "right": 1176.53125
+      },
+      {
+        "kind": "text",
+        "text": "11",
+        "left": 1207.453125,
+        "right": 1224.53125
+      },
+      {
+        "kind": "text",
+        "text": "12",
+        "left": 1255.453125,
+        "right": 1272.53125
+      }
+    ],
+    "transparentHitOverhang": 195
+  }
+}
