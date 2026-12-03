@@ -283,6 +283,8 @@ export interface SessionCardResult {
  *  and whether the student has touched its scheme yet. */
 export interface EmbeddedAssessment extends SessionCardResult {
   touched: boolean;
+  /** An unfinished placement is not a deliberately assessed zero or an unpriced task. */
+  assessmentPending: boolean;
 }
 
 /** In-memory work retained while checking the post-study recap. */
@@ -2774,7 +2776,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (!reportAssessment || !card) return;
     reportAssessment({
       cardId: card.id, grade: suggested, marksClaimed: assessmentPending ? 0 : got,
-      marksAvailable: assessmentPending ? 0 : reportableTotal(card), touched: schemeInteracted && !assessmentPending,
+      marksAvailable: assessmentPending ? 0 : reportableTotal(card), touched: schemeInteracted, assessmentPending,
     });
   }, [reportAssessment, card, suggested, got, schemeInteracted, assessmentPending]);
   /* A History essay is placed in two halves, paragraph by paragraph and then
