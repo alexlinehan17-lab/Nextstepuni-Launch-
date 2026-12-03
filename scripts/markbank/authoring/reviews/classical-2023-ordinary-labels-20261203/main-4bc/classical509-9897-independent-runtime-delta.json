@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-03T12:49:38.343Z",
+  "status": "PASS_EXACT_TWO_REVIEWED_ADDITIONS_ALL_OTHER_RECORDS_UNCHANGED",
+  "head": "98972c028e4600d82d1c6a8679a00a1f1d22e8f3",
+  "base": "19925ba59aea033dfed733ef7f92776da053eecf",
+  "sourceSha256": "2c1e1e2704ff73e6de9ab95c61392aeb0060d869427d4cfbadc5023a4e720b84",
+  "baselineSha256": "cb50c32ee9e6ea9e5f33c3d22cf5f93339e31f1c4fe6a35bc551ff1828d367e0",
+  "approvedSource": "bc398777108eeb2b1791edb3def287d314873cd2",
+  "sourceBindings": {
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/cards.json": "db1022a3f304d23de0d18bb309451d54d3a159ea8616b0648b66f7e9531be498",
+    "scripts/markbank/authored/classical-studies.json": "b3ebc896673965d72542ae881a177df5db382bf88d4c707879e9b121ef20dec1",
+    "scripts/atlas-model/filings/classical-studies.json": "6b53b7b07b19f91929b3f05a7b130ad14ada52c3f23966d094c7a2d36badbdd5",
+    "components/MarkBank/cards/classical-studies/higher.ts": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50",
+    "data/atlasModel/classical-studies.json": "e12d9efe0aaeb693207fec822ca0e8d733ac788e310af8f04ab3a81a28e76461",
+    "components/MarkBank/figures-classical-studies.json": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/figure-inputs.json": "314ed32290371c719c8c40b06bfc4ae6c2fa1d6fe233aaf0fb58dc65098817d6"
+  },
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81641,
+  "classicalCards": 699,
+  "unchangedFullRecordsAndOrder": 81639,
+  "added": 2,
+  "additions": [
+    {
+      "id": "clas-2023-ol-q11ai",
+      "conceptId": "label-four-architectural-elements-image-y",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-1-1",
+      "audio": false,
+      "hash": "c80d4b990d5e6628653d430dcb08e70116bb3a93d5cf5a9c8f6d9e8bbb8ec957"
+    },
+    {
+      "id": "clas-2023-ol-q11aii",
+      "conceptId": "label-four-architectural-elements-image-z",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-3-1",
+      "audio": false,
+      "hash": "372911102612d50097d51813f705069cc101f877591a558d3bef8cbb55f0b4a8"
+    }
+  ],
+  "allOtherDeckMetadataExact": true,
+  "existingClassicalFilingsExact": 697,
+  "allNewFilingsOwnReviewedIds": true,
+  "limitations": [
+    "Pre-release source proof with506main7141 and507parent19925 included. Latest requiredCI, serialized release slot and production/live acceptance remain open.",
+    "Owner approved visual receipts and latest-head requiredCI remain release gates. No production acceptance."
+  ]
+}

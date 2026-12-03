@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-03T13:28:40.541235+00:00",
+  "headBefore": "98972c028e4600d82d1c6a8679a00a1f1d22e8f3",
+  "mainIntegrated": "4bc56464c4bdc6c0106223c3160c7ee177181a96",
+  "mainTreeExactlyEqualsReviewedParent": "19925ba59aea033dfed733ef7f92776da053eecf",
+  "initialMerge": "Historical conflicts caused by parent squash; raw git conflict preimages retained by rerere. No hand merge of generated files.",
+  "sourceRestoredExactlyFromReviewedHead": [
+    "components/MarkBank/figures-classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/exclusions/classical-studies.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "generatedSeededFromCanonicalMainForCompleteRegeneration": [
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/markbank/coverage-baseline.json"
+  ]
+}
