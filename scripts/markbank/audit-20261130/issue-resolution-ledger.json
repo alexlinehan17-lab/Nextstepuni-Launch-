@@ -711,7 +711,7 @@
         "S8",
         "S9"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "agsci-2021-hl-q14civ",
@@ -731,9 +731,13 @@
         "agricultural-science-original-issues.json",
         "scripts/markbank/authoring/agricultural_science_audit_20261201.py",
         "test/agriculturalScienceAuditSources.test.tsx",
-        "test/sourceBindingRegions.test.ts"
+        "test/sourceBindingRegions.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/agricultural-owner-live-receipt.json",
+        "release-505-506-evidence/agricultural-independent-live-acceptance.json",
+        "release-505-506-evidence/agricultural-release-visual-20261203.json"
       ],
-      "remaining": "Complete question/answer and source-reader review in the latest approved phone/laptop light/dark frame, followed by main integration and live verification. Six scoped repairs satisfy the source-level question-boundary check in CARD-STANDARD section 11; this does not certify every Agricultural Science source binding."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #506 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "agricultural-science-issue-2",
@@ -742,7 +746,7 @@
       "categories": [
         "S2"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "agsci-2020-hl-q5ai",
@@ -755,9 +759,13 @@
         "agricultural-science-original-issues.json",
         "scripts/markbank/authoring/agricultural_science_audit_20261201.py",
         "test/agriculturalScienceAuditSources.test.tsx",
-        "test/sourceBindingRegions.test.ts"
+        "test/sourceBindingRegions.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/agricultural-owner-live-receipt.json",
+        "release-505-506-evidence/agricultural-independent-live-acceptance.json",
+        "release-505-506-evidence/agricultural-release-visual-20261203.json"
       ],
-      "remaining": "Complete question/answer and source-reader review in the latest approved phone/laptop light/dark frame, followed by main integration and live verification. Six scoped repairs satisfy the source-level question-boundary check in CARD-STANDARD section 11; this does not certify every Agricultural Science source binding."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #506 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "agricultural-science-issue-3",
@@ -767,7 +775,7 @@
         "S5",
         "S7"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "agsci-2021-hl-q14civ",
@@ -787,9 +795,13 @@
         "agricultural-science-original-issues.json",
         "scripts/markbank/authoring/agricultural_science_audit_20261201.py",
         "test/agriculturalScienceAuditSources.test.tsx",
-        "test/sourceBindingRegions.test.ts"
+        "test/sourceBindingRegions.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/agricultural-owner-live-receipt.json",
+        "release-505-506-evidence/agricultural-independent-live-acceptance.json",
+        "release-505-506-evidence/agricultural-release-visual-20261203.json"
       ],
-      "remaining": "Complete question/answer and source-reader review in the latest approved phone/laptop light/dark frame, followed by main integration and live verification. Six scoped repairs satisfy the source-level question-boundary check in CARD-STANDARD section 11; this does not certify every Agricultural Science source binding."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #506 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "agricultural-science-issue-4",
@@ -799,7 +811,7 @@
         "S3",
         "S4"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "agsci-2025-hl-q1a",
@@ -825,9 +837,13 @@
         "agricultural-science-original-issues.json",
         "scripts/markbank/authoring/agricultural_science_audit_20261201.py",
         "test/agriculturalScienceAuditSources.test.tsx",
-        "test/sourceBindingRegions.test.ts"
+        "test/sourceBindingRegions.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/agricultural-owner-live-receipt.json",
+        "release-505-506-evidence/agricultural-independent-live-acceptance.json",
+        "release-505-506-evidence/agricultural-release-visual-20261203.json"
       ],
-      "remaining": "Complete question/answer and source-reader review in the latest approved phone/laptop light/dark frame, followed by main integration and live verification. Six scoped repairs satisfy the source-level question-boundary check in CARD-STANDARD section 11; this does not certify every Agricultural Science source binding."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #506 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "economics-issue-1",
@@ -1000,9 +1016,12 @@
         "business-confirmed.json",
         "test/businessExpected.test.tsx",
         "test/markBankAnswerClarity.test.ts",
-        "design-review.md"
+        "design-review.md",
+        "business-earlier-six-approved-visual-review-20261203.json",
+        "business-earlier-six-original-evidence-binding-20261203.json",
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
       ],
-      "remaining": "Coordinator integration and signed-in full-app acceptance remain open. This disposition covers the named examples; the broader Business cumulative-allocation candidate review remains open."
+      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
     },
     {
       "id": "business-issue-2",
@@ -1037,9 +1056,12 @@
         "business-confirmed.json",
         "test/businessExpected.test.tsx",
         "test/markBankAnswerClarity.test.ts",
-        "design-review.md"
+        "design-review.md",
+        "business-earlier-six-approved-visual-review-20261203.json",
+        "business-earlier-six-original-evidence-binding-20261203.json",
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
       ],
-      "remaining": "Coordinator integration and signed-in full-app acceptance remain open. This disposition covers the named examples; the broader Business cumulative-allocation candidate review remains open."
+      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
     },
     {
       "id": "business-issue-3",
@@ -1061,9 +1083,12 @@
       "evidence": [
         "business-original-source-presentation.json",
         "test/businessSourcePresentation.test.tsx",
-        "design-review.md"
+        "design-review.md",
+        "business-earlier-six-approved-visual-review-20261203.json",
+        "business-earlier-six-original-evidence-binding-20261203.json",
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
       ],
-      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
+      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
     },
     {
       "id": "business-issue-4",
@@ -1097,9 +1122,12 @@
       "evidence": [
         "business-original-source-presentation.json",
         "test/businessSourcePresentation.test.tsx",
-        "design-review.md"
+        "design-review.md",
+        "business-earlier-six-approved-visual-review-20261203.json",
+        "business-earlier-six-original-evidence-binding-20261203.json",
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
       ],
-      "remaining": "Original PDFs and current source bindings verified; component checks pass in both audit and agreed-design checkouts. Final visual reader/enlargement, device/theme acceptance, signed-in navigation and coordinator integration remain open."
+      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
     },
     {
       "id": "accounting-issue-1",
@@ -3892,7 +3920,7 @@
       "categories": [
         "S11"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bio-2017-hl-q12-b-ii",
@@ -3938,9 +3966,13 @@
         "biology-preservation.json",
         "scripts/markbank/authoring/biology_audit_20261202.py",
         "test/biologyAuditSources.test.tsx",
-        "test/markBankBiologyReview.test.ts"
+        "test/markBankBiologyReview.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/biology-owner-live-receipt.json",
+        "release-505-506-evidence/biology-independent-live-acceptance.json",
+        "release-505-506-evidence/biology-visual-review-20261202.json"
       ],
-      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #505 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "small-biology-2",
@@ -3949,7 +3981,7 @@
       "categories": [
         "S3"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bio-2020-ol-q5-d",
@@ -3976,9 +4008,13 @@
         "biology-preservation.json",
         "scripts/markbank/authoring/biology_audit_20261202.py",
         "test/biologyAuditSources.test.tsx",
-        "test/markBankBiologyReview.test.ts"
+        "test/markBankBiologyReview.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/biology-owner-live-receipt.json",
+        "release-505-506-evidence/biology-independent-live-acceptance.json",
+        "release-505-506-evidence/biology-visual-review-20261202.json"
       ],
-      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #505 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "small-biology-3",
@@ -3988,7 +4024,7 @@
         "S5",
         "S8"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bio-2012-ol-q1",
@@ -4015,9 +4051,13 @@
         "biology-preservation.json",
         "scripts/markbank/authoring/biology_audit_20261202.py",
         "test/biologyAuditSources.test.tsx",
-        "test/markBankBiologyReview.test.ts"
+        "test/markBankBiologyReview.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/biology-owner-live-receipt.json",
+        "release-505-506-evidence/biology-independent-live-acceptance.json",
+        "release-505-506-evidence/biology-visual-review-20261202.json"
       ],
-      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #505 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "small-biology-4",
@@ -4026,7 +4066,7 @@
       "categories": [
         "S12"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bio-2017-hl-q12-b-ii",
@@ -4053,9 +4093,13 @@
         "biology-preservation.json",
         "scripts/markbank/authoring/biology_audit_20261202.py",
         "test/biologyAuditSources.test.tsx",
-        "test/markBankBiologyReview.test.ts"
+        "test/markBankBiologyReview.test.ts",
+        "release-505-506-evidence/disposition-20261203.json",
+        "release-505-506-evidence/biology-owner-live-receipt.json",
+        "release-505-506-evidence/biology-independent-live-acceptance.json",
+        "release-505-506-evidence/biology-visual-review-20261202.json"
       ],
-      "remaining": "Approved-frame full question/answer/reader phone/laptop/light/dark acceptance, then final-main checks, merge and live verification.2012Q1allocation limitation retained explicitly; no invented intermediate awards. Broader subject-wide audit remains open."
+      "remaining": "Named original examples accepted against original sources, complete approved phone/laptop light/dark review and release #505 live loader/source/route verification. Broader subject-wide audit remains open; no authenticated/native-device or saved-student-data interaction is claimed."
     },
     {
       "id": "small-technology-1",

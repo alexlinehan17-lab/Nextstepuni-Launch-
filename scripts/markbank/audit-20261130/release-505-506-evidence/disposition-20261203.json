@@ -1,0 +1,110 @@
+{
+  "at": "2026-12-03T16:22:33.087992+00:00",
+  "status": "PASS_EIGHT_ORIGINAL_ISSUES_SOURCE_DESIGN_AND_LIVE_BOUND",
+  "originalIssueCount": 203,
+  "newlyClosedIssueIds": [
+    "small-biology-1",
+    "small-biology-2",
+    "small-biology-3",
+    "small-biology-4",
+    "agricultural-science-issue-1",
+    "agricultural-science-issue-2",
+    "agricultural-science-issue-3",
+    "agricultural-science-issue-4"
+  ],
+  "beforeLedgerSha256": "b4670ede57c31bfbbe7a2f457cee8de8b8b4a28f86d1f0b3cd0269d4b00ba629",
+  "afterLedgerSha256": "10364eb1ddeb9dccd18e4f13905555391e073448549d833c14e45f40fe079920",
+  "counts": {
+    "source_and_component_verified": 57,
+    "source_design_and_live_verified": 18,
+    "source_and_regression_verified": 3,
+    "review_pending": 125
+  },
+  "releaseBindings": [
+    {
+      "subject": "Biology",
+      "pr": 505,
+      "reviewedHead": "595ba0b7d2f7281662060186be8933261e0aff62",
+      "main": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+      "copied": {
+        "biology-owner-live-receipt.json": "bdd1e785765dfbb9d176c90232ae18f00cce0c32b00179eb51a5d67bb0240cb1",
+        "biology-independent-live-acceptance.json": "22b114394d6222d0cc15bcb62a6544b887db28d959d52731932846bd6bb888b2",
+        "biology-visual-review-20261202.json": "2a7f175d5368f934a13b533bb1ac37cef74a4d48d930f2c4a158457216180fc9"
+      },
+      "externalRawEvidenceRehashed": {
+        "REVIEW/biology-release-20261203/pr505-final-ci.json": "d493ac1e6d3ea0284e9e7f1fd9374bf16cee5c2aeb17113d9ffedc4c768c0baa",
+        "REVIEW/biology-release-20261203/merge.json": "d20037cd74801a8662fa0311162e53dc2445115c7e2c90ae0f69c0caecd2b8f9",
+        "REVIEW/biology-release-20261203/merged-tree-proof.json": "469a775a68758c0c32e6b406f3aa360c0eba96fdacb7a596c37926294cd5f9f0",
+        "REVIEW/biology-release-20261203/owner-live-capture.json": "9a67d777011110785c515967e42322eccdd281227b6abc9d90ef04fb02e41e73",
+        "REVIEW/biology-release-20261203/owner-live-full-record-proof.json": "0d4947c3e26a369afa6f25d86ecc46c950d8c2e8d2536fa56526a59aff7f6ca7",
+        "REVIEW/biology-release-20261203/owner-live-links-proof.json": "49f8ab59e6cc9c2fa314557cc2174f20d190407c52eb30093861aa1b8bc07468",
+        "REVIEW/biology-release-20261203/owner-live-figure-proof.json": "f23fae35643f41400c326243417ab03f127f65753a6e3fda823dee88353d8e0e"
+      },
+      "approvedScope": [
+        "bio-2012-ol-q1",
+        "bio-2017-hl-q12-b-i",
+        "bio-2017-hl-q12-b-ii",
+        "bio-2020-ol-q5-a",
+        "bio-2020-ol-q5-b",
+        "bio-2020-ol-q5-c",
+        "bio-2020-ol-q5-d",
+        "bio-2020-ol-q5-e",
+        "bio-2020-ol-q5-f",
+        "bio-2020-ol-q5-g",
+        "bio-2021-hl-q3-a-fig",
+        "bio-2021-hl-q3-b-fig",
+        "bio-2021-hl-q3-c-fig",
+        "bio-2021-hl-q3-d",
+        "bio-2021-hl-q3-e-fig",
+        "bio-2021-hl-q3-f",
+        "bio-2021-hl-q3-g",
+        "bio-2025-hl-q13-c-iii"
+      ],
+      "issues": [
+        "small-biology-1",
+        "small-biology-2",
+        "small-biology-3",
+        "small-biology-4"
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "pr": 506,
+      "reviewedHead": "db569d559faa7d5896ab3f8543802ba661f24340",
+      "main": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+      "copied": {
+        "agricultural-owner-live-receipt.json": "6e3584b9d92d278e02ec5bbc8f40c8a895f3453479930eb52c8b01232b99c509",
+        "agricultural-independent-live-acceptance.json": "c132a90d181cbf55dea1a45fb6da135ba6471bede9773472fd61f4ee381495b6",
+        "agricultural-release-visual-20261203.json": "3504347251baeeecd94fa0ff5159f5d86ad281b7e7ae87f7af52b5a0b2ad9cac"
+      },
+      "externalRawEvidenceRehashed": {
+        "REVIEW/agricultural-release-20261203/pr506-final-ci.json": "e56e9557faeb82debe52dc08daf1c6d4904ca6a041cc0bf03d7b414feaed8c66",
+        "REVIEW/agricultural-release-20261203/merge.json": "44df02f031a0cfa1574ffabf9f43d16ae6861d8f03ca73f9376c478f6599fad8",
+        "REVIEW/agricultural-release-20261203/merged-tree-proof.json": "1e5c73ad118ecb3112822a9246ea1750055901bc3d1c276c9a07e4bdf173272d",
+        "REVIEW/agricultural-release-20261203/production-jobs.json": "8cc2fa47d78c7dc434ea8997978a5751eea8c0245229fd1b4e49a9217025bcee",
+        "REVIEW/agricultural-release-20261203/owner-live-entry.json": "d8c90fba0fa7f7d70d0b642259416094ffd870c28601d41e949045d2752862f8",
+        "REVIEW/agricultural-release-20261203/owner-live-capture.json": "70cf08a6676dc6a83cd3402e5a07f83ba5ca67284d4b666bcf44d922323b38df",
+        "REVIEW/agricultural-release-20261203/owner-live-full-record-proof.json": "b98463ead06220ee743c447c718be0be31186536a30a9020fcdca9ce5c6c4c7d",
+        "REVIEW/agricultural-release-20261203/owner-live-public-links.json": "182410042937f80b85619d18c1bd942998b0544681438b211f2d3d3a8e45c12b"
+      },
+      "approvedScope": [
+        "agsci-2021-hl-q8b",
+        "agsci-2021-hl-q14ci",
+        "agsci-2021-hl-q14civ",
+        "agsci-2025-hl-q1a",
+        "agsci-2026-hl-q16av",
+        "agsci-2021-hl-q14cii",
+        "agsci-2021-hl-q14ciii",
+        "agsci-2020-hl-q5ai"
+      ],
+      "issues": [
+        "agricultural-science-issue-1",
+        "agricultural-science-issue-2",
+        "agricultural-science-issue-3",
+        "agricultural-science-issue-4"
+      ]
+    }
+  ],
+  "business": "Four Business records retain their component status until release516 finalmain/CI/live closes; remaining text now records completed approved and independent visual evidence.",
+  "limits": "Only named original issue examples closed. No whole-category or whole-subject completion claim. Historical snapshot fingerprints and source evidence remain unchanged."
+}

@@ -1,0 +1,42 @@
+{
+  "acceptedAt": "2026-12-03T11:59:25.135328+00:00",
+  "status": "PASS_RELEASE_LIVE",
+  "pr": 505,
+  "reviewedHead": "595ba0b7d2f7281662060186be8933261e0aff62",
+  "mainCommit": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "identicalTree": "393985abbbccd1e14b5e3086ceeb8c071a601397",
+  "productionRun": 47091622020,
+  "codeQLRun": 47091622248,
+  "asset": "/assets/main-B99MxgUA.js",
+  "live": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81628,
+    "repairs": 18,
+    "unchangedCompleteRecords": 81610,
+    "allCompleteRecordsOrderMenusAndFilingsExact": true,
+    "ownAtlasAndPracticeLinksPerDomain": 18,
+    "originalPDFsPerDomain": 6,
+    "exactFiguresPerDomain": 1,
+    "domains": [
+      "nextstepuni.com",
+      "www.nextstepuni.com"
+    ]
+  },
+  "evidence": {
+    "REVIEW/biology-release-20261203/pr505-final-ci.json": "d493ac1e6d3ea0284e9e7f1fd9374bf16cee5c2aeb17113d9ffedc4c768c0baa",
+    "REVIEW/biology-release-20261203/merge.json": "d20037cd74801a8662fa0311162e53dc2445115c7e2c90ae0f69c0caecd2b8f9",
+    "REVIEW/biology-release-20261203/merged-tree-proof.json": "469a775a68758c0c32e6b406f3aa360c0eba96fdacb7a596c37926294cd5f9f0",
+    "REVIEW/biology-release-20261203/owner-live-capture.json": "9a67d777011110785c515967e42322eccdd281227b6abc9d90ef04fb02e41e73",
+    "REVIEW/biology-release-20261203/owner-live-full-record-proof.json": "0d4947c3e26a369afa6f25d86ecc46c950d8c2e8d2536fa56526a59aff7f6ca7",
+    "REVIEW/biology-release-20261203/owner-live-links-proof.json": "49f8ab59e6cc9c2fa314557cc2174f20d190407c52eb30093861aa1b8bc07468",
+    "REVIEW/biology-release-20261203/owner-live-figure-proof.json": "f23fae35643f41400c326243417ab03f127f65753a6e3fda823dee88353d8e0e"
+  },
+  "independentAcceptance": {
+    "file": "serving-review/biology505-independent-live-acceptance-20261203.json",
+    "sha256": "22b114394d6222d0cc15bcb62a6544b887db28d959d52731932846bd6bb888b2"
+  },
+  "approvedVisualAcceptance": "Separate prior complete 188 native sheets for 72 approved-design cases, QA 0ce550035e133b821e6f3bc3faf09517fb4f9a81 / run46991232256 retained.",
+  "scope": "Public real loader execution and own-card links. Existing approved browser visual receipts remain separate. No authenticated/native/playback/save interaction claim.",
+  "releaseSlot": "505 complete. Audit retains serialized slot for 506 after latest required checks pass; 507/509 follow."
+}

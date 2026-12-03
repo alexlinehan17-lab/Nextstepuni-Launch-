@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-03T11:55:04.828429+00:00",
+  "status": "PASS_SOURCE_MAIN_PUBLIC_RUNTIME_AND_ROUTES",
+  "pr": 505,
+  "carrierHead": "595ba0b7d2f7281662060186be8933261e0aff62",
+  "main": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "identicalSourceAndMergeTree": "393985abbbccd1e14b5e3086ceeb8c071a601397",
+  "productionRun": 47091622020,
+  "productionStatus": "ALL_SUCCESS",
+  "codeQLRun": 47091622248,
+  "codeQLStatus": "SUCCESS",
+  "asset": "/assets/main-B99MxgUA.js",
+  "assetSha256": "c95b813fc5fd7a8bbabd0fd30f84ea6b0c1cf58d60a965db2718fb183287fc3f",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81628,
+  "biologyCards": 6601,
+  "repairs": 18,
+  "unchangedCards": 81610,
+  "sourceSha256": "deaca320b556a810c4138c65d03a36a387d4dfb2124c713c35986b7189c8365e",
+  "evidence": {
+    "biology505-595-source.json": "deaca320b556a810c4138c65d03a36a387d4dfb2124c713c35986b7189c8365e",
+    "biology505-595-independent-runtime-delta.json": "a6b07011b937ca6b96c0853bffd7fdcc58f7c0b483419b59eb13353d4627bbfa",
+    "biology505-live-all-subjects-20261203.json": "c70cb6550302d1d5018b9e77e17024233c50e9e3fa4a53aab996b5f4a5f83a40",
+    "biology505-live-full-preservation-20261203.json": "5e0d5c11da5276ff3e9dd28229c32346be6071705dfe53b59f48fe71ef18c11c",
+    "biology505-live-repair-public-links-20261203.json": "f73df97d8ba41b385258d394c326c494d37ccea633d0d3d7a9956385f7ee6b67"
+  },
+  "liveCoverage": "All95 full runtime decks and order, advertised metadata, headings/menu/filings, source Studio membership match accepted source. Identical entry bundle across apex,www,Firebase. All18 repairs have own Atlas/Practice links and all6 original PDF files exactly equal pinned source bytes on apex andwww.",
+  "scope": "Public real loader execution and own-card links. Approved browser visual/navigation receipts separately retained; no authenticated/native/physical-device interaction or playback/save claimed.",
+  "slot": "Independent Serving PASS completes own final505 gate. Audit owns serialized release and may close505 before proceeding506 when latest required CI passes."
+}

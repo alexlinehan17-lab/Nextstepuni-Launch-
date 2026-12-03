@@ -1,0 +1,42 @@
+{
+  "acceptedAt": "2026-12-03T13:19:04.465608+00:00",
+  "status": "PASS_RELEASE_LIVE",
+  "pr": 506,
+  "reviewedHead": "db569d559faa7d5896ab3f8543802ba661f24340",
+  "mainCommit": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+  "identicalTree": "a0da9e6a547d6b1f8d17d071b7be19b6c4fb4523",
+  "productionRun": 47104193506,
+  "codeQLRun": 47104193526,
+  "asset": "/assets/main-yJUxo-1F.js",
+  "live": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81628,
+    "repairs": 8,
+    "unchangedCompleteRecords": 81620,
+    "allCompleteRecordsOrderMenusAndFilingsExact": true,
+    "ownAtlasAndPracticeLinksPerDomain": 8,
+    "originalPDFsPerDomain": 6,
+    "domains": [
+      "nextstepuni.com",
+      "www.nextstepuni.com"
+    ]
+  },
+  "evidence": {
+    "REVIEW/agricultural-release-20261203/pr506-final-ci.json": "e56e9557faeb82debe52dc08daf1c6d4904ca6a041cc0bf03d7b414feaed8c66",
+    "REVIEW/agricultural-release-20261203/merge.json": "44df02f031a0cfa1574ffabf9f43d16ae6861d8f03ca73f9376c478f6599fad8",
+    "REVIEW/agricultural-release-20261203/merged-tree-proof.json": "1e5c73ad118ecb3112822a9246ea1750055901bc3d1c276c9a07e4bdf173272d",
+    "REVIEW/agricultural-release-20261203/production-jobs.json": "8cc2fa47d78c7dc434ea8997978a5751eea8c0245229fd1b4e49a9217025bcee",
+    "REVIEW/agricultural-release-20261203/owner-live-entry.json": "d8c90fba0fa7f7d70d0b642259416094ffd870c28601d41e949045d2752862f8",
+    "REVIEW/agricultural-release-20261203/owner-live-capture.json": "70cf08a6676dc6a83cd3402e5a07f83ba5ca67284d4b666bcf44d922323b38df",
+    "REVIEW/agricultural-release-20261203/owner-live-full-record-proof.json": "b98463ead06220ee743c447c718be0be31186536a30a9020fcdca9ce5c6c4c7d",
+    "REVIEW/agricultural-release-20261203/owner-live-public-links.json": "182410042937f80b85619d18c1bd942998b0544681438b211f2d3d3a8e45c12b"
+  },
+  "independentAcceptance": {
+    "file": "serving-review/agricultural506-independent-live-acceptance-20261203.json",
+    "sha256": "c132a90d181cbf55dea1a45fb6da135ba6471bede9773472fd61f4ee381495b6"
+  },
+  "approvedVisualAcceptance": "Separate prior complete 146 native sheets for 40 approved-design cases, QA8adfaf / run46997277106 retained.",
+  "scope": "Public real loader execution and own-card links. Existing approved browser visual receipts remain separate. No authenticated/native/playback/save interaction claim.",
+  "releaseSlot": "506 complete. Released to Classical for507 then509; no competing Audit merge."
+}

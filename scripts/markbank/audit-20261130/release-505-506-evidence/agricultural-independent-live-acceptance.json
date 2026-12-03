@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-03T13:17:51.991411+00:00",
+  "status": "PASS_SOURCE_MAIN_PUBLIC_RUNTIME_AND_ROUTES",
+  "pr": 506,
+  "carrierHead": "db569d559faa7d5896ab3f8543802ba661f24340",
+  "main": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+  "identicalSourceAndMergeTree": "a0da9e6a547d6b1f8d17d071b7be19b6c4fb4523",
+  "productionRun": 47104193506,
+  "productionStatus": "ALL_SUCCESS",
+  "codeQLRun": 47104193526,
+  "codeQLStatus": "SUCCESS",
+  "asset": "/assets/main-yJUxo-1F.js",
+  "assetSha256": "2bf5b1d703bdc2ce786817fca820507c43cac09f79a68be16f0caf76b71be16e",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81628,
+  "agriculturalScienceCards": 2549,
+  "repairs": 8,
+  "unchangedCards": 81620,
+  "sourceSha256": "b4b927fba7dd472f850a4b26074058e141b1171657ee4e37e23a657116086871",
+  "evidence": {
+    "agricultural506-db569-source.json": "b4b927fba7dd472f850a4b26074058e141b1171657ee4e37e23a657116086871",
+    "agricultural506-db569-independent-runtime-delta.json": "4937440bc0587015bff5a3c2b0e144ee2a457c7d744ecfc7ec11849c9554dc66",
+    "agricultural506-merged-tree-proof-20261203.json": "2cf91c178e58c9c820c5ac77acb0bbe54bcb5dd83fe04502c41d8f97cc2bb16d",
+    "agricultural506-production-complete-20261203.json": "44f0667928f1dd2bcbbaac555fb865762c69ac79303d43d4c11c477a9d3f7f7f",
+    "agricultural506-live-all-subjects-20261203.json": "a67989c8cb804ed5e269c060fb44b336e6d93407d1ee15e5e518e734ab3042e4",
+    "agricultural506-live-full-preservation-20261203.json": "50bc57a0f150a5bc5baad4930af323a45183b939a33b5fa2aef1997179271acd",
+    "agricultural506-live-repair-public-links-20261203.json": "0cc433c4bab40eca03d9576408ee6a3dc010b783010ef4bd6ef6275aeeca05ea"
+  },
+  "liveCoverage": "All95 full runtime decks and order, advertised metadata, headings/menu/filings, sourceStudio membership match accepted source. Identical entry bundle across apex,www,Firebase. All8repairs have ownAtlas/Practice links and all6original PDF files exactly equal pinned reviewed bytes on apex andwww.",
+  "scope": "Public real loader execution and own-card links. Approved browser visual/navigation receipts separately retained; no authenticated/native-device interaction or playback/save claimed.",
+  "slot": "Independent Serving506 final gate PASS. Audit owns serialized release and may close506 after its own live acceptance;507 latest19925 requiredCI allgreen and next."
+}
