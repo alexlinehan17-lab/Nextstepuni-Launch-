@@ -25,7 +25,7 @@
     "union-check-exits.jsonl": "e05968d55aace9ed9f33c58534bfbda4802be88e1f96da5b135e5a4c4af89d3e"
   },
   "resolution": "Keep explicit published allocation guard plus numeric completeness and Politics guard; preserve published-allocation wording, manual grades, explicit zero, all card data and styles.",
-  "approvedVisualReview": "PENDING QA bc4d36ac0 /47064844787;current approvedframe55f6b224",
+  "approvedVisualReview": "PASS_SCOPED_APPROVED_NUMERIC_ASSESSMENT: approved-visual-review.json;32cases/40distinctoriginals inspected/64exactduplicates",
   "sourceDataChanged": false,
   "releaseAccepted": false
 }
