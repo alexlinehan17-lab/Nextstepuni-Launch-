@@ -1,0 +1,109 @@
+{
+  "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
+  "sourceCommit": "8caf5f6b0104aac414e985fb748b0cac5ac87565",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "application": {
+    "components/MarkBank/SessionScreen.tsx": "69a8628a1d435bee80fc5bafebf9711cb3e92f6a8560519a258c6cc599deabf2"
+  },
+  "sourceApplication": {
+    "components/MarkBank/SessionScreen.tsx": "7e8ca3f142bebb9b0cf4e0ac752bffbb1a3202b368f71778c179d651259114b8"
+  },
+  "frame": {
+    "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+    "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+    "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+    "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+    "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+    "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+    "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+    "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+    "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+    "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+    "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+    "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+    "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+    "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+    "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+    "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+    "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+    "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+    "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+    "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+    "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+    "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+    "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986"
+  },
+  "sourceModules": {
+    "components/MarkBank/cards/music/higher.ts": "18ac059d9e4daa3431467644262b1534b1f2a79c37e5d9e04a04145a25238f53",
+    "components/MarkBank/cards/music/ordinary.ts": "be3b294306fe9d0a5ce15797f6c34d1538df11e3a015e5d89eb96993499bf33c"
+  },
+  "sampleCards": [
+    {
+      "id": "mus-2025-hl-l-q5-a-d",
+      "cardSha256": "05f1cf8e94031adbfc9dd867c7481a6ae1facba9e21232652384d92057fd2973",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p18-l-q5-a-d",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p18-l-q5-a-d.png",
+        "srcHash": "8e02c08af818f4bb4123a4db5fb71f41",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 A(d): the dance, its time signature in music notation, and the rhythm rule, cropped from page 18 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "86a6d7d8fc4dc0992340b8a6f79091ae3b98a1c465dac4adc935eb4a4ca22bbf",
+      "width": 1390,
+      "height": 317
+    },
+    {
+      "id": "mus-2025-hl-l-q1-g",
+      "cardSha256": "38e298dc7120f37de032506c64ccc686744e88e336e0a28dc0690f4cf79dd31d",
+      "figure": {
+        "candId": "music-2025-HL-scheme-p14-l-q1-g",
+        "src": "/exam-figures/music/markbank/music-2025-HL-scheme-p14-l-q1-g.png",
+        "srcHash": "e1fbbe2c8b57ac4269c430bed2907c86",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q1(g): the four missing notes printed on a treble stave, with the marking rule, cropped from page 14 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2025 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "30ee681e90ad38d2f626835279ad82baea784b5db6fa253f759799caaad1d3dd",
+      "width": 1390,
+      "height": 551
+    },
+    {
+      "id": "mus-2011-ol-l-q5-x2-iii",
+      "cardSha256": "db341c268a540667c9c8b89782b7d31dba0d71b144d42f0b1b90f5343b3992f9",
+      "figure": {
+        "candId": "music-2011-OL-scheme-p7-l-q5-x2-iii",
+        "src": "/exam-figures/music/markbank/music-2011-OL-scheme-p7-l-q5-x2-iii.png",
+        "srcHash": "742a065a6b629bff558f11811292fe89",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q5 Excerpt 2(iii): the bar of rhythm printed in notation, with its 2 marks, cropped from page 7 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2011 Ordinary Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "73399e0e1b032fc1ef3b507b3ba17900e9723a82e10b2c38bc2d134d3a065ae5",
+      "width": 993,
+      "height": 80
+    },
+    {
+      "id": "mus-2026-hl-l-q2-c",
+      "cardSha256": "c58842e2a02f2c611e4da37326a2d5d7cc6d80b2fe1b3eeab66219fc7ab94ec0",
+      "figure": {
+        "candId": "music-2026-HL-scheme-p23-l-q2-c",
+        "src": "/exam-figures/music/markbank/music-2026-HL-scheme-p23-l-q2-c.png",
+        "srcHash": "9b6faf2fc01dcd14c6bd0f4193c372d6",
+        "alt": "The marking scheme\u2019s printed answer for Listening Q2(c): the example differences, the metre printed in music-font time signatures, cropped from page 23 of the scheme.",
+        "attribution": "SEC Leaving Certificate Music 2026 Higher Level marking scheme \u2014 \u00a9 State Examinations Commission",
+        "solution": true,
+        "lettersVisible": []
+      },
+      "sha256": "2636c33ea0c690d45e814a4cdb834d4480bb9a12e44b6bc8d50683ccc01515d7",
+      "width": 959,
+      "height": 814
+    }
+  ],
+  "allAffectedCards": 132,
+  "impactSha256": "ce07730887456956c0dc3ff969a02a0826301124a3eaef727b8d8819120d4864",
+  "scope": "Four exact source cards selected for observedtime-signature failure, missing-note stave, widest and tallest original solution figures. Verify withheld while answering, realdecodedimage during marking, fit/150/225pan and back-to-answer withholding across fourapprovedmodes. This does not claim playback or save acceptance."
+}
