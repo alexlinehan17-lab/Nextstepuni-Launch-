@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-03T11:37:26.378504+00:00",
+  "cards": [
+    {
+      "id": "clas-2025-hl-q7",
+      "topicId": "classical-studies-2-1",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "topicId": "classical-studies-3-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-funerary-practices"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "topicId": "classical-studies-3-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q10b",
+      "topicId": "classical-studies-3-1",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-temples"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q6",
+      "topicId": "classical-studies-2-1",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ]
+    }
+  ],
+  "headingSlugCorrection": "Original additional repair freeze guessed temples-and-sanctuaries; authoritative Atlas heading inventory is classical-studies-higher-temples. Canonical3-1 is unchanged. Original freeze retained; this successor corrects only the noncanonical heading slug. No legacy per-question assignments read for this correction."
+}

@@ -1,0 +1,85 @@
+{
+  "frozenAt": "2026-12-03T11:15:39.789992+00:00",
+  "basis": "Own reading of all10 original pages before independent reader decisions. Canonical labels from curriculum.ts; previous broad crosswalk exposure was disclosed in2025Higherextended work, so no blanket blind-to-legacy claim. Own task boundaries and caps derived directly from paper/scheme.",
+  "tasks": [
+    {
+      "id": "clas-2025-hl-q7",
+      "year": 2025,
+      "level": "higher",
+      "totalMarks": 20,
+      "coversAsks": 2,
+      "boundary": "One complete choose-one task containing(a)and(b), three strategies,7+7+6 in any order. Both options have the SAME grid and political/military-exploits node; do not make two selectable cards or six separate strategy cards.",
+      "topicId": "classical-studies-2-1",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "questionText": "Image E shows the expansion of Alexander the Great’s empire.\nImage F shows the expansion of Roman territory by Julius Caesar.\n\nAnswer (a) or (b).\n\n(a) Explain three strategies that Alexander the Great used to expand his empire. In your answer refer to political and military strategy.\n\nOR\n\n(b) Explain three strategies that Julius Caesar used to expand his power in Rome. In your answer refer to political and military strategy.\n\n1.\n\n2.\n\n3.",
+      "sourcePages": {
+        "higher-paper": [
+          9
+        ],
+        "higher-images": [
+          4
+        ],
+        "higher-scheme": [
+          3,
+          8
+        ]
+      },
+      "context": "Full original E and F maps, labels and all legend colours/text needed before reveal. Both alternative asks retained with own three response slots.",
+      "scoring": "Published7+7+6 in any order; each strategy 1–6 or7 by explanation quality, plus explicit0. Printed anchors6/7full,4partial,2basic. At least one example of BOTH political and military strategy needed above14; a single strategy may satisfy BOTH types, no invented separate response requirement.",
+      "runtimeGate": "Needs shared source-bound aggregate14 cap over the7+7+6 criteria when either type missing, fixed20 denominator; no silent stale-score clamp and no bulkfull bypass. Current scalar15/10 conditional metadata does not establish this aggregate contract. Source typo A least/address preserved."
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "year": 2025,
+      "level": "higher",
+      "totalMarks": 6,
+      "coversAsks": 1,
+      "boundary": "One separately priced six-mark explanation; no invented per-sentence marks.",
+      "topicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-higher-funerary-practices"
+      ],
+      "questionText": "(c) Why do you think that women had specific roles in ancient Greek or Roman funeral practices? Explain your answer.",
+      "sourcePages": {
+        "higher-paper": [
+          12
+        ],
+        "higher-scheme": [
+          3,
+          9
+        ]
+      },
+      "context": "Own question explicitly permits Greek OR Roman and is independently understandable. ImageG/youngwoman identity is required by sibling9b, not this ownask; full printed page remains original source. No narrower Greek-only rewrite.",
+      "scoring": "One developed point for full6; printed6full/4partial/2basic pluszero. Exact note: **max 3 marks if Greek and Roman roles/ practices are confused.",
+      "runtimeGate": "Needs source-review adjudication and supported confusion cap3 without inventing normal3/1/5 options. Provisional interpretation applies min(raw published award,3) only when confusion: ordinary0/2/4/6, confused0/2/3. Do not silently clamp stored awards after changing condition; reassess. No metadata/import until independent and shared-owner review."
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "year": 2025,
+      "level": "ordinary",
+      "totalMarks": 12,
+      "coversAsks": 1,
+      "boundary": "One complete two-way similarity task,12=9+3 banded in any order. Do not split open examples into two standalone cards.",
+      "topicId": "classical-studies-3-2",
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "questionText": "(c) Mention two ways that ancient Greek and Roman funerary practices are similar to funerary practices today.\n\n1.\n\n2.",
+      "sourcePages": {
+        "ordinary-paper": [
+          5
+        ],
+        "ordinary-scheme": [
+          6,
+          7
+        ]
+      },
+      "context": "Two numbered own response slots retained. ImagesD/E/F and grid are sibling3a; own3c asks self-contained similarities and needs no image-based choice.",
+      "scoring": "Own scheme12(9+3 banded,in any order), one valid point for each. Nine-mark band permits0/4/9; three-mark band0/1/3. Full12, no invented intermediate values. No factual answer list published; use exact numeric guidance, not invented examples.",
+      "runtimeGate": "Existing published-allocation response controls appear suitable; must prove source, permitted values, explicit0 vs pending, preservation, approved four modes and live. No new shared design needed."
+    }
+  ],
+  "runtimeImported": false
+}

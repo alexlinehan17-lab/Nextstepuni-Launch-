@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-03T11:51:50.123653+00:00",
+  "freezeSha256": "4b033bef2df75a4bcb1da34d1ef54fa6833ad1648a7cee827cccef8a4f21341a",
+  "reconciliation": "Original independent semantic decisions retained, including two provisional labels revised after reading authoritative taxonomy. This is reconciled acceptance, not falsely reported identical blind filings. No legacy per-question assignments read.",
+  "taxonomy": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/curriculum.ts",
+      "sha256": "7f0fce9008b10f8c394c63db6a8395658c3162f1246dfec5b6a3e2e0341ce53e",
+      "range": "Classical Studies strands and subtopics at lines3570–3672"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/data/examTopics/registry.ts",
+      "sha256": "4c23860d889862a12abfa8f65b871d23fc67bcea41c126f6c8f3dec914eab477",
+      "range": "CLASSICAL_STUDIES_CURRICULUM_CROSSWALK"
+    }
+  ],
+  "changes": [
+    {
+      "q": "12",
+      "from": "Power and Identity: Horace / living well (provisional semantic label)",
+      "to": "classical-studies-3-3 / Philosophy",
+      "reason": "The actual taxonomy explicitly puts Horace Odes/Epodes and living well in Philosophy of Mortality and Living Well. Exact source prompt carpe diem fits this node, not power."
+    },
+    {
+      "q": "14",
+      "from": "classical-studies-2-1 / political and military exploits (provisional)",
+      "to": "classical-studies-2-3 / Attitudes Towards Foreign Peoples",
+      "reason": "Actual taxonomy supplies a more precise category for the prompt treatment of Persians/Gauls. The assessed task compares treatment of foreign peoples, not campaign strategies."
+    }
+  ],
+  "tasks": [
+    {
+      "q": "11b",
+      "topicIds": [
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ],
+      "heading": "classical-studies-higher-world-of-heroes"
+    },
+    {
+      "q": "12",
+      "topicIds": [
+        "classical-studies-3-3"
+      ],
+      "heading": "classical-studies-higher-philosophy"
+    },
+    {
+      "q": "13",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ],
+      "heading": "classical-studies-higher-greek-drama"
+    },
+    {
+      "q": "14",
+      "topicIds": [
+        "classical-studies-2-3"
+      ],
+      "heading": "classical-studies-higher-power-and-identity"
+    },
+    {
+      "q": "15",
+      "topicIds": [
+        "classical-studies-3-1"
+      ],
+      "heading": "classical-studies-higher-temples"
+    },
+    {
+      "q": "16",
+      "topicIds": [
+        "classical-studies-1-3"
+      ],
+      "heading": "classical-studies-higher-roman-spectacle"
+    }
+  ],
+  "q11bBoundary": "Accept one whole choose-one80 task. Alternatives i/ii allow Odyssey and/or Aeneid, iii Aeneid only; keep all three source alternatives together with common Zeus quotation, one fixed80 grid and both canonical text nodes under actual World of Heroes. A narrower third option does not force combinations or duplicate scoring. Do not prescribe both books in each answer."
+}

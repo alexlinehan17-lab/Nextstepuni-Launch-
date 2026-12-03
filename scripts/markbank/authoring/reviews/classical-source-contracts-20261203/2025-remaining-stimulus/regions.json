@@ -1,0 +1,326 @@
+[
+  {
+    "key": "hl7-question",
+    "kind": "higher-paper",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.09,
+      0.92,
+      0.88
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl7-question.png",
+    "imageSha256": "b8adb779c85749865fab7c298e23eeff8b4e18330085fb1281e2609cd1e4e5fb",
+    "text": "Image E shows the expansion of Alexander the Great’s empire. \nImage F shows the expansion of Roman territory by Julius Caesar. \n \nAnswer (a) or (b). \n \n(a) \nExplain three strategies that Alexander the Great used to expand his empire. In your answer \nrefer to political and military strategy. \n \nOR \n \n(b) \nExplain three strategies that Julius Caesar used to expand his power in Rome. In your answer \nrefer to political and military strategy. \n \n \n \n1. \n \n \n \n \n \n \n \n \n \n2. \n \n \n \n \n \n \n \n \n \n3. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.188212+00:00"
+  },
+  {
+    "key": "hl7-maps",
+    "kind": "higher-images",
+    "pdfPage": 4,
+    "region": [
+      0.07,
+      0.05,
+      0.95,
+      0.94
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl7-maps.png",
+    "imageSha256": "053b885ec09308c27fd696e43ea7242211e0679aee28e7aaac125b4a4d9ef2e4",
+    "text": "Scrúdú na hArdteistiméireachta, 2025   \n \n \n \n \n \n \n \n \n \n \n \n \n \n Macedonia, 336 BCE. / An Mhacadóin, 336 RCR.   \n Conquered by Alexander, 323 BCE. / Cloíte ag Alastar, 323 RCR.   \n \n  \n \n \n \n \n \n \n \n \n \n \n \n  Roman territory before Caesar / Críoch Rómhánach roimh Chaesar   \n   Client states /Cliant‐stáit          \n   Caesar’s conquests, 44 BCE / Cloíte ag Caesar, 44 RCR \nCeist 7 \nQuestion 7 \nE \nF \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.188954+00:00"
+  },
+  {
+    "key": "hl7-guidance",
+    "kind": "higher-scheme",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.56,
+      0.92,
+      0.78
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl7-guidance.png",
+    "imageSha256": "c7b18167578b4630fddf6854e54ade0ca40cd9b4a6040d32b1ea51233bca97a4",
+    "text": "7.\nAny three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189193+00:00"
+  },
+  {
+    "key": "hl9c-question",
+    "kind": "higher-paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.581,
+      0.92,
+      0.628
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl9c-question.png",
+    "imageSha256": "5665ec06b37321c10132e39d4af96729177d8a03b3ebff04b78a64de39706192",
+    "text": "(c) \nWhy do you think that women had specific roles in ancient Greek or Roman funeral \npractices? Explain your answer.  \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189329+00:00"
+  },
+  {
+    "key": "hl9c-guidance",
+    "kind": "higher-scheme",
+    "pdfPage": 9,
+    "region": [
+      0.14,
+      0.686,
+      0.92,
+      0.795
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl9c-guidance.png",
+    "imageSha256": "186e53368540bcbc806fe9b32bd1d1f1363468de002d7fdbbc6baf36e71c4220",
+    "text": "(c) One developed point for full marks. (6 marks) \n6 marks – full, very detailed answer. \n4 marks – partial, detailed answer. \n2 marks – basic, generic answer. \n \n**max 3 marks if Greek and Roman roles/ practices are confused  \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189471+00:00"
+  },
+  {
+    "key": "ol3c-question",
+    "kind": "ordinary-paper",
+    "pdfPage": 5,
+    "region": [
+      0.09,
+      0.543,
+      0.92,
+      0.873
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol3c-question.png",
+    "imageSha256": "9e10b4cc8feada10cefea298bf035094e4fff97288815825044738270e5adc99",
+    "text": " \n \n(c) \nMention two ways that ancient Greek and Roman funerary practices are similar to funerary \npractices today.  \n \n \n \n \n \n 1. \n \n \n \n \n2. \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189592+00:00"
+  },
+  {
+    "key": "ol3c-guidance",
+    "kind": "ordinary-scheme",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.38,
+      0.92,
+      0.46
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol3c-guidance.png",
+    "imageSha256": "371d2cba323d7932ffd253395be1c8fb81d81888adf8b9b1c6a9c67552a61e25",
+    "text": "(c) 12 marks (9+3 banded, in any order), one valid point for each.\n9 marks: full   \n \n+ \n4 marks: partial  \n3 marks: full \n1 mark: partial \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189707+00:00"
+  },
+  {
+    "key": "hl10b-common",
+    "kind": "higher-paper",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.09,
+      0.92,
+      0.115
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-common.png",
+    "imageSha256": "916c6c7a3ef98cdbad67b515f952382bd9246e3ea1279b2ec1f17804654bddf7",
+    "text": "Image H is a digital reconstruction of a building in ancient Greece.  \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189816+00:00"
+  },
+  {
+    "key": "hl10b-question",
+    "kind": "higher-paper",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.19,
+      0.92,
+      0.879
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-question.png",
+    "imageSha256": "5fc9eb6c7b95270faba3a27bc37323233ee8bc4a90bb51f4bf911e0d9d7a234d",
+    "text": "(b) \nDescribe four different architectural elements of the building shown in Image H. You may \n \nsupport your answer with a labelled diagram or drawing using the space on the next page.  \n \n \n \n \nName of architectural element 1: \n \nDescription:   \nName of architectural element 2: \n \nDescription:  \nName of architectural element 3: \n \nDescription: \nName of architectural element 4: \n \nDescription: \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.189978+00:00"
+  },
+  {
+    "key": "hl10b-optional-drawing",
+    "kind": "higher-paper",
+    "pdfPage": 14,
+    "region": [
+      0.09,
+      0.06,
+      0.92,
+      0.88
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-optional-drawing.png",
+    "imageSha256": "2d85b29b54dd25c3e830f82281b2839166975fad15ace22dd00b308a16533910",
+    "text": "Answer Space for optional sketches, diagrams, etc. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.190095+00:00"
+  },
+  {
+    "key": "hl10b-image-h",
+    "kind": "higher-images",
+    "pdfPage": 6,
+    "region": [
+      0.07,
+      0.06,
+      0.94,
+      0.58
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sourceSha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-image-h.png",
+    "imageSha256": "46def94330e5aab178aa77bc55bd9073fde92d143388e526cafda7b8d33bbf82",
+    "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n    H \nCeist 10 \nQuestion 10\n \n     \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.190611+00:00"
+  },
+  {
+    "key": "hl10b-guidance",
+    "kind": "higher-scheme",
+    "pdfPage": 9,
+    "region": [
+      0.14,
+      0.827,
+      0.92,
+      0.934
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-guidance.png",
+    "imageSha256": "9653ded3a83ddc4a3ecbf1c1cb8088b44ee1bab141b26d656a2d6ca7710bc60b",
+    "text": "(b) Any four architectural features named and described (18 marks: 5,5,4,4, in any order)  \n1 mark for each correct name of feature and  \n1 – 3 or 4 marks for each description based on quality of information  \n3 or 4 marks: good description  \n1 mark:  basic description   \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.190793+00:00"
+  },
+  {
+    "key": "ol6-question",
+    "kind": "ordinary-paper",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.09,
+      0.92,
+      0.875
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol6-question.png",
+    "imageSha256": "91584e217b36152895752d10a7eadc7a77f784d1221095193638465cafe23b3b",
+    "text": "Image I shows the expansion of Alexander the Great’s empire. \nImage J shows the expansion of Roman territory by Julius Caesar. \n \nAnswer (a) or (b). Tick the box next to the question you have chosen.  \n \n (a)  Explain two strategies that Alexander the Great used to expand his empire.  \nIn your answer refer to military, political or diplomatic strategies.  \n \nOR \n \n(b) \nExplain two strategies that Julius Caesar used to expand his power in Rome.  \nIn your answer refer to military, political or diplomatic strategies. \n \n \n1. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2.  \n \n \n \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.190944+00:00"
+  },
+  {
+    "key": "ol6-maps",
+    "kind": "ordinary-images",
+    "pdfPage": 5,
+    "region": [
+      0.08,
+      0.06,
+      0.93,
+      0.91
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+    "sourceSha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol6-maps.png",
+    "imageSha256": "4737328e9db72cf5b0b047cd357b5a14f0e14628c65cab698b868f3f5586d27b",
+    "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n Macedonia, 336 BCE. / An Mhacadóin, 336 RCR.   \n Conquered by Alexander, 323 BCE. / Cloíte ag Alastar, 323 RCR.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n  Roman territory before Caesar / Críoch Rómhánach roimh Chaesar   \n Client states / Cliant‐stáit           \n   Caesar’s conquests, 44 BCE / Cloíte ag Caesar, 44 RCR  \nCeist 6 \nQuestion 6 \nI \nJ \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.191517+00:00"
+  },
+  {
+    "key": "ol6-guidance",
+    "kind": "ordinary-scheme",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.776,
+      0.92,
+      0.925
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol6-guidance.png",
+    "imageSha256": "8abc2221aed9584edbd0f8d3120e80b4e790cc64b80ecf42d4bbcc5ce32ff88d",
+    "text": "6. 30 marks: any two valid strategies, 20 + 10 banded (in any order)\n•\nbased on level of knowledge about strategy; what, how, and/or why)\n20 mark band \n+ \n20 marks: full \n15 marks: partial  \n5 marks: very basic/ basic \n10 mark band \n10 marks, partial/full \n5 marks: very basic/ basic \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.191750+00:00"
+  },
+  {
+    "key": "ol6-indicative-material",
+    "kind": "ordinary-scheme",
+    "pdfPage": 9,
+    "region": [
+      0.09,
+      0.06,
+      0.92,
+      0.27
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol6-indicative-material.png",
+    "imageSha256": "801091199fa6b28b3d7bae60aac48b166832162281499ff943893616f1f8a3d9",
+    "text": "Indicative Material, Alexander: Training from a young age, knowledge of war, led by example, \nsuccess in battles due to planning of all aspects e.g. infantry, cavalry etc, Sieges – ability to \novercome fortified places, using his coastal policy, policy of orientalism, getting others to side \nwith him and give them rewards, generous to his men, gifts and money, sending money back \nto Macedonia. Specific military tactics or strategies in stated example of battle/ siege. \nIndicative Material, Caesar: Well-connected family (Marius), education in Rhodes, treatment \nand defeat of pirates, followed cursus honorum, lavish spending as aedile, popular with \npeople, pontifex maximus, strategic marriages, Triumvirate with Pompey and Crassus, success \nof Gallic wars, ability as general, loyalty of army, civil war with Pompey, appointment as \ndictator, assassination. Specific military tactics or strategies using an example of battle/ siege.  \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.191972+00:00"
+  },
+  {
+    "key": "higher-zero",
+    "kind": "higher-scheme",
+    "pdfPage": 3,
+    "region": [
+      0.3,
+      0.35,
+      0.91,
+      0.38
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sourceSha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/higher-zero.png",
+    "imageSha256": "18895891333a006b4fca42d8454db80dfac0226ae1da897467ff7c241c20cdc1",
+    "text": "Zero \nZero marks awarded  \n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.192101+00:00"
+  },
+  {
+    "key": "ordinary-zero",
+    "kind": "ordinary-scheme",
+    "pdfPage": 6,
+    "region": [
+      0.09,
+      0.12,
+      0.92,
+      0.165
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ordinary-zero.png",
+    "imageSha256": "70410584ccff3c0e6934969e1491b2e747eddd8987094d81a52118310328127e",
+    "text": "General Information: \n- 0 marks given if an answer is not attempted or not valid according to marking scheme.\n",
+    "actuallyInspected": true,
+    "inspectedAt": "2026-12-03T11:35:45.192200+00:00"
+  }
+]
