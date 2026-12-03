@@ -1,0 +1,33 @@
+{
+  "status": "PASS_BOUNDED_APPROVED_REVIEW_INTEGRATION",
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "sourceDataHead": "24bb766e6e51b1f13fd351abcc29dce851a21760",
+  "sourceEvidenceHead": "51c8c31276c773ea615ba745e4e256d522b705f5",
+  "qaHeads": [
+    "7e57040f28f472667bffaa28d7d4fadbeee040d1",
+    "fa0b1fff4d61d429577ea376ba3046b68694cb70",
+    "bb8d877ef417919c3df6e5ab04ef98e21f34b12c"
+  ],
+  "ownerWholeReviewHashes": {
+    "business-allocation-25-approved-visual-review-20261203.json": "bf1df03d3f969122f3a29993046c8d220f4c087ef095c437331ddd517f0d9a32",
+    "business-earlier-six-approved-visual-review-20261203.json": "771abaed1ae7259200e36f174457b0086e58c387333d64ee8cc82458799789a5"
+  },
+  "sourceAndRubricAdapterExact": true,
+  "referenceMarkupExactApprovedQa": true,
+  "helperDifferenceFromQa": "Only broad unreviewed cumulative heuristic omitted; all18 explicitly reviewed references preserve identical branch and remaining helper code.",
+  "runtimePreservationSha256": "c6631bd718643c367fea234e559300aa40011c7ddd5a7c007e9f7f6990b28251",
+  "productFileHashes": {
+    "components/MarkBank/cards/business/rubric-authored.json": "34bfa93a0ac4ebd41447b6b856f4ddd9b0a06530a8fca8a31653f2b7b9e2e4c2",
+    "components/MarkBank/cards/business/deferred-authored.json": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+    "components/MarkBank/cards/business/rubric.ts": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+    "components/MarkBank/businessRubric.ts": "ad96f66a5b8b102476fc260e4ad04da299cc22916a892421dc4166b91b96ba77",
+    "components/MarkBank/BusinessRubricPanel.tsx": "c26129d044f022ef3c67d016c03e679e1dffd347a00cd11c2b48d4ace5fc6dc3",
+    "types/markBank.ts": "aaa1aed972bf23259c53dc9e3f51af77779d822aab6c90851be8e7beae4959dd"
+  },
+  "frameIntegration": "No frame files copied or altered; reference block inserted without replacing existing panel. The separate approved55f6 frame provided whole visual acceptance. No432 merge.",
+  "verificationCorrection": "First binding attempt tried to read practice-card.css absent from main; final check verifies both existing-file equality and continued absence, without adding frame files.",
+  "limits": [
+    "Independent peer binding, finalmain/latestCI and live acceptance pending.",
+    "Whole broader209 cumulative scope and strict Irish inventory remain separate."
+  ]
+}

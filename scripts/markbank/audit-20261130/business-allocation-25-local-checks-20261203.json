@@ -1,0 +1,212 @@
+{
+  "at": "2026-12-03T08:47:32.934914+00:00",
+  "status": "PASS_SOURCE_RUNTIME_AND_LOCAL_CHECKS_NOT_DESIGN_OR_LIVE",
+  "scope": 25,
+  "preservation": {
+    "totalCards": 2163,
+    "changed": 25,
+    "unrelatedFullObjectsUnchanged": 2138,
+    "idsOrderAndPublishedAllocationsPreserved": true
+  },
+  "tests": {
+    "distinctPassed": 773,
+    "suites": 10,
+    "focused": 64,
+    "initialBroaderPassed": 708,
+    "initialBroaderFailed": 1,
+    "completionSuccessorPassed": 430,
+    "explanation": "The original broader failure asserted removed prefilled tax answers and an unrelated summary page. The successor checks the complete original input table, absence of supplied computed answers and own PDF page56; all430 tests in that suite passed. No claim of one clean combined run."
+  },
+  "applicationTypes": "PASS default8GiB",
+  "testTypes": "PASS default12GiB",
+  "syntax": [
+    {
+      "command": [
+        "node",
+        "--check",
+        "scripts/markbank/audit-20261130/verify-business-allocation-25.mjs"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "py_compile",
+        "scripts/markbank/audit-20261130/repair-business-allocation-25.py"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "checks": {
+    "initial": [
+      {
+        "check": "preservation",
+        "returncode": 0,
+        "seconds": 3.51,
+        "log": "/tmp/markbank-business-preservation-20261203.log",
+        "sha256": "213cab9c79eba820862386ed8460a716960a74c2161eaf7114843ec71ea3842e"
+      },
+      {
+        "check": "canonical",
+        "returncode": 1,
+        "seconds": 1.92,
+        "log": "/tmp/markbank-business-canonical-20261203.log",
+        "sha256": "ce20b9ac645c770dc06f80319118d644e666d6e4e88f570b6de8c8bc75cb09ba",
+        "beforeGenerated": {
+          "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+          "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+          "components/MarkBank/cards/sizes.json": "b04fb38225f622e69345db30b524a1e981187c111e5e22cd38fbab5b6b501b68"
+        },
+        "afterGenerated": {
+          "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+          "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+          "components/MarkBank/cards/sizes.json": "b04fb38225f622e69345db30b524a1e981187c111e5e22cd38fbab5b6b501b68"
+        },
+        "generatedByteExact": true
+      }
+    ],
+    "broad": [
+      {
+        "check": "regressions",
+        "returncode": 1,
+        "seconds": 50.97,
+        "log": "/tmp/markbank-business-regressions-20261203.log",
+        "sha256": "8f8ef2b69cc95ed6604782282775b7b9c113e39d8a9af571019e1582659da1ad"
+      }
+    ],
+    "successors": [
+      {
+        "check": "completion-successor",
+        "returncode": 0,
+        "seconds": 5.75,
+        "log": "/tmp/markbank-business-completion-successor-20261203.log",
+        "sha256": "576380738ce9468201b6b73b41a209063c6ee608a5c7f9a1072dc4d7192b8e4a"
+      },
+      {
+        "check": "types",
+        "returncode": 0,
+        "seconds": 43.46,
+        "log": "/tmp/markbank-business-types-20261203.log",
+        "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+      },
+      {
+        "check": "test-types",
+        "returncode": 0,
+        "seconds": 70.85,
+        "log": "/tmp/markbank-business-test-types-20261203.log",
+        "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+      },
+      {
+        "check": "lint",
+        "returncode": 1,
+        "seconds": 0.68,
+        "log": "/tmp/markbank-business-lint-20261203.log",
+        "sha256": "4b4ce174f1507a7b2e5b33318347a39fe781108f0fb96c7c7dfaa6fa5e6e37ef"
+      }
+    ],
+    "canonical": {
+      "status": "PASS_SCOPED_REGENERATION",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/business.json",
+        "--allow-incomplete-business-review"
+      ],
+      "exitCode": 0,
+      "before": {
+        "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+        "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+        "components/MarkBank/cards/sizes.json": "b04fb38225f622e69345db30b524a1e981187c111e5e22cd38fbab5b6b501b68"
+      },
+      "after": {
+        "components/MarkBank/cards/business/higher.ts": "51252be2a0632f0495107acffdc194166da5b66c6cf26bf874af12dfd976d103",
+        "components/MarkBank/cards/business/ordinary.ts": "e1b94b3176ef15105dd476f516ddcc2ff0449b1b70c0ab71fbe637acddd0484b",
+        "components/MarkBank/cards/sizes.json": "b04fb38225f622e69345db30b524a1e981187c111e5e22cd38fbab5b6b501b68"
+      },
+      "generatedByteExact": true,
+      "baselineInventoryExact": true,
+      "unclassifiedEnglishDirectives": 0,
+      "unclassifiedIrishDirectives": 717,
+      "missingIrishSchemeBindings": [
+        {
+          "year": 2020,
+          "level": "ordinary",
+          "fileid": "LC033GLP032IV"
+        },
+        {
+          "year": 2020,
+          "level": "ordinary",
+          "fileid": "LC033GLP033IV"
+        }
+      ],
+      "priorCommandAuthority": "scripts/markbank/audit-20261130/main-integration-20261202.json uses identical explicit incomplete-review flag",
+      "limitation": "Strict whole-corpus completion remains blocked by the unchanged Irish inventory; no classification, source hash or assertion was bypassed or changed. This is regeneration of the existing English decks only.",
+      "logSha256": "c54dcd56f9f385b874fe3ad2ad84c087786e7fb152bfaf9f8d0d8150d30481c5"
+    },
+    "lint": {
+      "at": "2026-12-03T08:46:10.529455+00:00",
+      "command": [
+        "bash",
+        "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/heavy.sh",
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "test/markBankBusinessCompletion.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "logs": [
+    {
+      "path": "logs/markbank-business-allocation-focused-20261203.log",
+      "sha256": "357035d31dde35a09f6487dc8a574129768a9dc23f60f245debcba73acf4ac6e"
+    },
+    {
+      "path": "logs/markbank-business-canonical-20261203.log",
+      "sha256": "ce20b9ac645c770dc06f80319118d644e666d6e4e88f570b6de8c8bc75cb09ba"
+    },
+    {
+      "path": "logs/markbank-business-canonical-scoped-20261203.log",
+      "sha256": "c54dcd56f9f385b874fe3ad2ad84c087786e7fb152bfaf9f8d0d8150d30481c5"
+    },
+    {
+      "path": "logs/markbank-business-completion-successor-20261203.log",
+      "sha256": "576380738ce9468201b6b73b41a209063c6ee608a5c7f9a1072dc4d7192b8e4a"
+    },
+    {
+      "path": "logs/markbank-business-lint-20261203.log",
+      "sha256": "4b4ce174f1507a7b2e5b33318347a39fe781108f0fb96c7c7dfaa6fa5e6e37ef"
+    },
+    {
+      "path": "logs/markbank-business-lint-confirmed-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/markbank-business-preservation-20261203.log",
+      "sha256": "213cab9c79eba820862386ed8460a716960a74c2161eaf7114843ec71ea3842e"
+    },
+    {
+      "path": "logs/markbank-business-regressions-20261203.log",
+      "sha256": "8f8ef2b69cc95ed6604782282775b7b9c113e39d8a9af571019e1582659da1ad"
+    },
+    {
+      "path": "logs/markbank-business-test-types-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "logs/markbank-business-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    }
+  ],
+  "limitations": [
+    "Approved laptop/phone light/dark review pending.",
+    "Final integration/latest-head CI and actual live delivery pending.",
+    "Strict whole-corpus Business classification still reports717 unchanged Irish directives and two missing Irish2020scheme bindings. Established scoped English-deck regeneration passed byte-exact without changing the inventory.",
+    "First lint invocation included a repository-ignored MJS path and failed max-warnings0; corrected tests-only lint passed, MJS separately passes node --check."
+  ]
+}

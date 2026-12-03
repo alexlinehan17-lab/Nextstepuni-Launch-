@@ -1,0 +1,143 @@
+{
+  "at": "2026-12-03T00:23:06.509502+00:00",
+  "status": "Original-source review complete for 25 candidate cards: 59/59 original pages actually inspected and all rendered-image hashes verified. Dispositions recorded; no runtime edit, approved-design acceptance or live claim.",
+  "actuallyViewedOriginalPages": 59,
+  "findings": {
+    "bus-2011-ol-s2-q6di": {
+      "scoring": "Five genuine alternative advertising functions; each is a complete acceptable response to one five-mark ask. Keep existing one-response pool and allocations.",
+      "repair": "Restrict original paper to shared Maria context plus D(i), and scheme to own function list and five-mark row; exclude adjacent media/target-market questions."
+    },
+    "bus-2012-ol-s2-q1di": {
+      "scoring": "Published allocation is explanation OR reference to text, ten marks. Keep allocation/keys.",
+      "repair": "Remove non-answer heading e1 (Act 2007 with reference...); retain all three real scheme bullets and the mileage example, own complete context including advertisement and later mileage discovery. Restrict readers to D(i)."
+    },
+    "bus-2012-ol-s2-q8bii": {
+      "scoring": "Complete diagram carries seven marks; one diagram stage must not fill the entire award. Use reference presentation plus existing manual total.",
+      "repair": "Retain complete original arrow diagram and required Sweetdreams context; remove adjacent B(i) ask from card and own readers; keep seven-mark allocation row."
+    },
+    "bus-2015-hl-s3-q5b-i": {
+      "scoring": "Five marks apply to the complete ordered sequence, not one stage. Use reference presentation; preserve existing allocation/keys and permitted totals.",
+      "repair": "Restore exact paper wording, ordered four-stage source, only B(i) source and five-mark row. Exclude neighbouring B(ii) explanations and unrelated A/C."
+    },
+    "bus-2016-hl-s3-q6c-ii": {
+      "scoring": "One complete outlined limitation earns five marks. Seven real alternatives currently flattened into e1 detail, with a spurious header e2 that can claim full marks.",
+      "repair": "Retire e2 heading; preserve e1 for first fixed-cost limitation and split all six remaining complete alternatives into new stable identities. Keep all wording and five-mark total, own paper ask and scheme C(ii) boundaries."
+    },
+    "bus-2017-ol-s2-q8d": {
+      "scoring": "Cafe diagram uses 5x2; online diagram 4+2+4. Single stage must not claim all ten. Use reference presentation with original diagram and unchanged 0/2/4/6/8/10 total controls.",
+      "repair": "Retain both original arrow diagrams, cafe/online labels, complete context and own D ask; exclude E. Preserve component/stage identities and add missing cafe label/arrows as reference context."
+    },
+    "bus-2018-hl-s3-q6c-iv": {
+      "scoring": "Exact published final figure earns two marks; 41,742.91 is the only alternate figure and earns one. Five calculation lines are not separate full-answer alternatives.",
+      "repair": "Reference presentation; restore original paper salary/voucher/tax table and original own ask instead of supplying computed deductions as question wording. Retain complete original iv calculation and exact alternative/own-figure footnote; exclude i/ii/iii question/answer panels."
+    },
+    "bus-2019-hl-s1-q10iii": {
+      "scoring": "Four genuine limitations each answer one three-mark ask; retain pool/allocations. Heading e1 is not an answer.",
+      "repair": "Retire e1 heading, retain e2-e5 verbatim; original own iii question and scheme/three-mark row only."
+    },
+    "bus-2020-hl-s1-q3a": {
+      "scoring": "One four-mark explanation, with connected definition/examples; no independent component prices. Reference presentation retains original total controls.",
+      "repair": "Restore exact aviation context and original ask; retain all three published explanation paragraphs and own four-mark source, exclude trends b."
+    },
+    "bus-2021-ol-s2-q6c": {
+      "scoring": "Correct 32,340 earns ten; incorrect result can earn up to eight for workings. A Workings heading cannot claim ten. Keep existing 0..8,10 award choices.",
+      "repair": "Reference presentation with clean complete formula and original aligned 2+1+2+1+2 markings; preserve maximum-eight condition. Scheme p18 is entirely unrelated A/B and must be removed; own C is p19. Preserve both hotel/Tom context blocks and exact own C ask."
+    },
+    "bus-2021-hl-s3-q7bi": {
+      "scoring": "Scheme summary page 12 separately prices this indicator at four marks, chart OR calculation once, within the full 25-mark chart; retain exact allocation and existing complete-chart cross-reference. Calculation fragments are connected working, not alternative complete answers. Use reference presentation.",
+      "repair": "Retain exact Moon Moods context, complete input table and own printed ask. Source chart and own calculation must remain available, excluding adjacent asks. Published result: 200,000 / (15 - 5) = 20,000 units. For (iii), replace raw chart-mark tokens/wrong break-even fragment with original profit tables, answer and retained alternative table; preserve original source discrepancy (second table prints zero profit at zero output) without silently rewriting the SEC table."
+    },
+    "bus-2021-hl-s3-q7bii": {
+      "scoring": "Scheme summary page 12 separately prices this indicator at four marks, chart OR calculation once, within the full 25-mark chart; retain exact allocation and existing complete-chart cross-reference. Calculation fragments are connected working, not alternative complete answers. Use reference presentation.",
+      "repair": "Retain exact Moon Moods context, complete input table and own printed ask. Source chart and own calculation must remain available, excluding adjacent asks. Published result: 30,000 - 20,000 = 10,000 units. For (iii), replace raw chart-mark tokens/wrong break-even fragment with original profit tables, answer and retained alternative table; preserve original source discrepancy (second table prints zero profit at zero output) without silently rewriting the SEC table."
+    },
+    "bus-2021-hl-s3-q7biii": {
+      "scoring": "Scheme summary page 12 separately prices this indicator at four marks, chart OR calculation once, within the full 25-mark chart; retain exact allocation and existing complete-chart cross-reference. Calculation fragments are connected working, not alternative complete answers. Use reference presentation.",
+      "repair": "Retain exact Moon Moods context, complete input table and own printed ask. Source chart and own calculation must remain available, excluding adjacent asks. Published result: 450,000 - 350,000 = EUR100,000. For (iii), replace raw chart-mark tokens/wrong break-even fragment with original profit tables, answer and retained alternative table; preserve original source discrepancy (second table prints zero profit at zero output) without silently rewriting the SEC table."
+    },
+    "bus-2022-hl-s2-abq-c-ii": {
+      "scoring": "One analysed implication at three marks. Seven complete alternative responses are valid; retain pool and exact allocation. The detailed page heading prints 30 shared C marks, while its award row and summary explicitly give C(ii) 1 at 3; do not claim thirty.",
+      "repair": "Remove e8 adjacent-section heading and e7 trailing Section 3 instructions, retain all seven full responses. Ensure complete Mike’s Pizza case is reachable as necessary context and only own C(ii) ask/3-mark row appears in its readers."
+    },
+    "bus-2023-hl-s3-q1bii": {
+      "scoring": "Two marks for a connected explanation; the examples of distance selling are not standalone complete explanations. Use reference presentation, exact existing manual 0/1/2 allocation. Preserve the historical published guidance as printed, including fourteen-day and doorstep thirty-day clauses.",
+      "repair": "Remove e7 table header, separate the final timing clauses from the last example without deleting any actual scheme wording. Own question retains the printed introductory box, quote/source and B(ii), excluding B(i)/C. Scheme reader contains only the B(ii) two-mark box."
+    },
+    "bus-2025-hl-s2-abq-b-ii": {
+      "scoring": "One actual recommendation earns two marks; four control headings are categories, not recommendations. Preserve 12 actual alternatives and existing 0/1/2 allocation.",
+      "repair": "Retire e1/e5/e10/e14 headings as selectable answers; retain their source grouping through context. Strip the max-mark-column word recommendation from e2. All real alternative IDs remain. Ensure full Inis Bia case and own B(ii) ask/award region are available."
+    },
+    "bus-2025-hl-s3-q6ciii": {
+      "scoring": "Own PRSI result 0.04 x 75,000 = 3,000 earns two marks. Retain one complete answer and exact allocation. The source does NOT shade this PRSI result; own-figure general footnote must not be reinterpreted as permission for arbitrary wrong PRSI.",
+      "repair": "Retire unrelated e2 net-pay row including deductions. Keep original Gemma salary/BIK/table context and own (iii) ask. Original PRSI subsection and 2m column remain in own reader; keep source own-figure note in context without neighbouring PAYE/USC/net-pay answers."
+    },
+    "bus-2025-hl-s3-q8ciii": {
+      "scoring": "Four marks for profit at forecast output, graph OR calculation once, within complete25. Whole connected profit calculation is 2,000,000 - (600,000 + 1,000,000) = EUR400,000. Use reference presentation plus unchanged manual allocation.",
+      "repair": "Retire e1/e2/e3/e4 as corrupt chart/header/other-allocation tokens; add separately keyed exact own calculation. Retain full original graph as necessary context and the own (iii) solution, preserve labels/axes/prices, exclude other asks from the question. The complete input table and P&G shared context remain."
+    },
+    "bus-2022-hl-deferred-s2-abq-b-i": {
+      "scoring": "Six marks for an explanation without a published split. Both full explanatory paragraphs describe PR; the standalone case Link is supporting context and cannot alone earn six. Retain the two complete alternatives and allocation; remove selectable Link.",
+      "repair": "Keep the quoted local clean-ups link as guidance, not an answer option. Retain complete West Shore case as context and own B(i)/6-mark region; exclude B(ii) methods/allocations."
+    },
+    "bus-2022-hl-deferred-s3-q7ai": {
+      "scoring": "One complete ratio calculation priced at five marks with no split. Formula/working/result fragments are not full-credit alternatives. Use reference presentation, preserving allocation and manual marks.",
+      "repair": "Restore complete original ratio calculation including missing substituted numbers: (33,150 / 155,000) x (100 / 1) = 21.4%. Keep McCann context and both input/industry tables, own A subpart only. Reader contains only corresponding titled five-mark calculation, not other ratios or analysis ask."
+    },
+    "bus-2022-hl-deferred-s3-q7aii": {
+      "scoring": "One complete ratio calculation priced at five marks with no split. Formula/working/result fragments are not full-credit alternatives. Use reference presentation, preserving allocation and manual marks.",
+      "repair": "Restore complete original ratio calculation including missing substituted numbers: (33,150 / (300,000 + 30,000 + 180,000)) x (100 / 1) = 6.5%. Keep McCann context and both input/industry tables, own A subpart only. Reader contains only corresponding titled five-mark calculation, not other ratios or analysis ask."
+    },
+    "bus-2022-hl-deferred-s3-q7aiii": {
+      "scoring": "One complete ratio calculation priced at five marks with no split. Formula/working/result fragments are not full-credit alternatives. Use reference presentation, preserving allocation and manual marks.",
+      "repair": "Restore complete original ratio calculation including missing substituted numbers: Current Assets : Current Liabilities; 79,920 : 54,200 = 1.47:1. Keep McCann context and both input/industry tables, own A subpart only. Reader contains only corresponding titled five-mark calculation, not other ratios or analysis ask."
+    },
+    "bus-2022-hl-deferred-s3-q7aiv": {
+      "scoring": "One complete ratio calculation priced at five marks with no split. Formula/working/result fragments are not full-credit alternatives. Use reference presentation, preserving allocation and manual marks.",
+      "repair": "Restore complete original ratio calculation including missing substituted numbers: Current Assets - Closing Stock : Current Liabilities; 79,920 - 21,360 : 54,200; 58,560 : 54,200 = 1.08:1. Keep McCann context and both input/industry tables, own A subpart only. Reader contains only corresponding titled five-mark calculation, not other ratios or analysis ask."
+    },
+    "bus-2022-ol-deferred-s2-q9ei": {
+      "scoring": "One suitable advertising medium at five marks. Instruction to accept any appropriate answer is not itself an answer. Retain broad other-answer acceptance and published maximum.",
+      "repair": "Split the three collapsed real media into distinct stable choices, retaining e1 for Television and new IDs for newspapers/magazines. Retire selectable e2 and carry its exact instruction in guidance. Include part(ii) media names as source-backed additional choices/context (press/local newspapers, Internet/social media, radio, cinema, posters/billboards, direct mail/flyers), without importing a second task or its 8+7 scoring. Own Patches case/photo and E(i) ask/5-mark row remain."
+    },
+    "bus-2023-hl-deferred-s1-q7i": {
+      "scoring": "Three genuine alternative organisation examples; any one earns two marks. Keep pool, IDs and allocations unchanged.",
+      "repair": "Only repair reader bounds: original own (i) ask, and three organisation examples plus 2m. Exclude (ii) services and following question8. No content or scoring correction needed."
+    }
+  },
+  "originalPdfHashes": {
+    "paper-trail-corpus/exampapers/2011/LC033GLP000EV.pdf": "f3a1adcb65f63625300f6a08df2774d18cb97eac5118231fa00acb7be05cc003",
+    "paper-trail-corpus/markingschemes/2011/LC033GLP000EV.pdf": "35d65759600d0de2f42d91d8ede370994f9450fe3f3eff472d02da42a8448060",
+    "paper-trail-corpus/exampapers/2012/LC033GLP000EV.pdf": "86505ced52bd711b3de1ce1538cd1c771ed0fcfdec2819d5536eb6e0f40b70e3",
+    "paper-trail-corpus/markingschemes/2012/LC033GLP000EV.pdf": "a2932e23962b7891ec31671ae029214e90913c66468ead942c0011a5f88d102d",
+    "paper-trail-corpus/exampapers/2015/LC033ALP000EV.pdf": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+    "paper-trail-corpus/markingschemes/2015/LC033ALP000EV.pdf": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+    "paper-trail-corpus/exampapers/2016/LC033ALP000EV.pdf": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270",
+    "paper-trail-corpus/markingschemes/2016/LC033ALP000EV.pdf": "9180c0efe0578c2490e80e2c14c98b228574b33d49ebba5f9ffa6372d7ae9682",
+    "paper-trail-corpus/exampapers/2017/LC033GLP000EV.pdf": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9",
+    "paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf": "42e24945f268ccb72675c0e8435a568238ceb123f317e32cd33796d767cdeda7",
+    "paper-trail-corpus/exampapers/2018/LC033ALP000EV.pdf": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487",
+    "paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf": "c9125343e0a9836bdb179af604f689713052d1a7519b8d34d92b711e32c7c8d7",
+    "paper-trail-corpus/exampapers/2019/LC033ALP000EV.pdf": "77ea5f7baffbe766913b638e36ed6cefdb4d29a6d7cbe5f8faeccf8cd925e339",
+    "paper-trail-corpus/markingschemes/2019/LC033ALP000EV.pdf": "2e286385b29eebffbbc28f89ad27c94b55cbc8521299fb2e126021ad36d05eee",
+    "paper-trail-corpus/exampapers/2020/LC033ALP032EV.pdf": "556bd650fc7664a543160318a9e0c2bcb45b593050903c23786f795f105d83d3",
+    "paper-trail-corpus/markingschemes/2020/LC033ALP000EV.pdf": "ff8717f2979ea9fcffef65e1457a6844846c06d0647d30b8940c968991cd02a9",
+    "paper-trail-corpus/exampapers/2021/LC033GLP033EV.pdf": "2c5488b8bcd19369006e99ad205419ebd0b0b23c2611babdd51ef4b709b1f76b",
+    "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+    "paper-trail-corpus/exampapers/2021/LC033ALP041EV.pdf": "c1183a37141d3442870e31242135cbb58ca7e385e13f802699c1ab8eb9b8ca05",
+    "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+    "paper-trail-corpus/exampapers/2022/LC033ALP041EV.pdf": "594e5467f80f452a5fbba90fac330c207007ddf2baa94d9e0fe2cdd85aafe443",
+    "paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf": "8c6447c5d562229ee6bd9c68f1161732b7f201ee9c0c0d0de1b6ac824019b595",
+    "paper-trail-corpus/exampapers/2023/LC033ALP041EV.pdf": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a",
+    "paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+    "paper-trail-corpus/exampapers/2025/LC033ALP041EV.pdf": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+    "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+    "paper-trail-corpus/deferredexams/2022/LC033ALP041EV.pdf": "bb9e97589fed8700870171d4ee815b4e424d38f4ff7757f48a4f9b7a0242a20f",
+    "paper-trail-corpus/deferredmarkingschemes/2022/LC033ALP000EV.pdf": "febce455c88620ca1c5350020a6658f84a722ab7c355978e385b6bdefc4c4aae",
+    "paper-trail-corpus/deferredexams/2022/LC033GLP033EV.pdf": "40fe2585154642e401eaf96f9581111ba51e3429972d438fe4bba1e11481d25e",
+    "paper-trail-corpus/deferredmarkingschemes/2022/LC033GLP000EV.pdf": "3f80114aaee55340db5e41cc071001206d0370e95290eb80968353c9ce08105b",
+    "paper-trail-corpus/deferredexams/2023/LC033ALP032EV.pdf": "c0d4fdc3dd91e38d6d148d47d8f456d474b7439694cc7566a936812a8c12d801",
+    "paper-trail-corpus/deferredmarkingschemes/2023/LC033ALP000EV.pdf": "8b1582bc3bd390433dc5070ff8bdf8995324ff472d01a6d929492a570466a01a"
+  },
+  "sourcePageManifestSha256": "03217a931f7af2634e9b1a6510bc45a30d41b4163d5d3b0a2ecdbb6e4a48980c",
+  "sourceEvidenceDirectory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203"
+}
