@@ -1,0 +1,181 @@
+{
+  "at": "2026-12-03T18:42:26.794977+00:00",
+  "status": "EXACT_FIVE_CANONICAL_FIXTURES_AND_SHARED_IMPLEMENTATION_BIND_TO_ACCEPTED_APPROVED_UI",
+  "base": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "sharedImplementation": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "approvedQa": "d087747320e45c020759a496e2ad38faa4116b2d",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "canonicalFixtures": [
+    {
+      "id": "clas-2010-hl-t1iia",
+      "completeObjectExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1ia",
+      "completeObjectExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1ib",
+      "completeObjectExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1iii",
+      "completeObjectExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1iv",
+      "completeObjectExact": true
+    }
+  ],
+  "applicationBinding": [
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "0202f76bc2f581aae8ad6e10ab63fab32c67b8eeed7fed01fc07571804391ce4",
+      "exactImplementation314": true
+    },
+    {
+      "file": "utils/markBankPublishedAllocations.mjs",
+      "sha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+      "exactImplementation314": true
+    },
+    {
+      "file": "test/fixtures/classicalPublishedAllocations2011.json",
+      "sha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+      "exactImplementation314": true
+    },
+    {
+      "file": "types/markBank.ts",
+      "sha256": "71a30925e5d0d4a8bfb27883fcbc3d868261402b23dc665d020af17fa89e6efd",
+      "exactCurrentBasePlusThreeReviewedCommentReplacements": true,
+      "differenceFrom314": "Only previously accepted main unpricedSection allocationSource scheme support; none of these five canonical cards uses unpricedSection."
+    }
+  ],
+  "approvedFrameFilesVerified": 24,
+  "productionFrameUnchanged": [
+    {
+      "file": "components/MarkBank/MarkBankLibrary.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/PdfRuler.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/FigureZoom.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/RouteHeading.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/WaysInPanel.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/questionEmphasis.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/questionParts.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/mark-bank-library.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/mark-bank-session-paper.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/source-reader-7.css",
+      "presentInProductionBase": false,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/claim-rows.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/figure-zoom.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/route-heading.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/waysInPanel.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/PaperTrail/CropView.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/PaperTrail/storage.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/PaperTrail/vaultDocs.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "utils/bodyScrollLock.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/ui/Button.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/ui/Frame.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "design/postcss-hover-only.js",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "design/quiet-focus.css",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "design/tokens.ts",
+      "presentInProductionBase": true,
+      "unchanged": true
+    },
+    {
+      "file": "components/MarkBank/SourceMaterialReader.tsx",
+      "presentInProductionBase": true,
+      "unchanged": true
+    }
+  ],
+  "exactApprovedOverlayHunks": 6,
+  "approvedOwnerWholeSha256": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7",
+  "independentWholeSha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+  "scope": "All four imported canonical cards plus unchanged2010 control are complete-object identical to accepted40-case artifact. All1434captures/190owner actual sheets/32peeractualcaptures already rehashed. No new screenshot or own wholevisual inspection claimed; accepted shared-owner whole evidence is inherited by exact card/control/frame binding.",
+  "remaining": "Immutable integration commit binding, independent runtime/approved evidence reconciliation, final carrier latestmain/CI/production andowner+peer live."
+}

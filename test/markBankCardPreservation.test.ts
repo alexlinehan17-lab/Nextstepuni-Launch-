@@ -2908,6 +2908,7 @@ const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
 // Keep the previous309 Higher and377 Ordinary identities frozen; pin all
 // independently reviewed additions separately. Authorized content repairs retain IDs.
 const classicalReviewedAdditionIds = new Set([
+  'clas-2011-hl-t1ia', 'clas-2011-hl-t1ib', 'clas-2011-hl-t1iii', 'clas-2011-hl-t1iv',
   'clas-2011-hl-t1iia', 'clas-2011-hl-t1iib',
   'clas-2023-ol-q1b', 'clas-2023-ol-q1d', 'clas-2023-ol-q4b', 'clas-2023-ol-q4d',
   'clas-2023-ol-q5b', 'clas-2023-ol-q7c', 'clas-2023-ol-q8b', 'clas-2023-ol-q8c',
@@ -3076,7 +3077,7 @@ describe('Mark Bank card preservation', () => {
   it('pins all reviewed additions beside all686 previous Classical identities', () => {
     expect([...CLAS_HIGHER, ...CLAS_ORDINARY].filter(card => classicalReviewedAdditionIds.has(card.id)).map(card => card.id).sort())
       .toEqual([...classicalReviewedAdditionIds].sort());
-    expect(CLAS_HIGHER).toHaveLength(335);
+    expect(CLAS_HIGHER).toHaveLength(339);
     expect(CLAS_ORDINARY).toHaveLength(398);
   });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {

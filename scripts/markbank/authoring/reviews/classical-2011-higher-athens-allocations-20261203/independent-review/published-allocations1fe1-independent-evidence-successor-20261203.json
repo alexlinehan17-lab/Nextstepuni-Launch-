@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T18:28:51.469715+00:00",
+  "status": "PASS_EVIDENCE_ONLY_SUCCESSOR_TO_EXACT314_WHOLE_APPROVED_IMPLEMENTATION",
+  "head": "1fe1b59fadc2aa676b77132a1ac99d547dbd4afd",
+  "parent": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "changedPaths": [
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/acceptance.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/native-image-manifest.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/official-job.log",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocations314-independent-implementation-review-20261203.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocations872-independent-harness-successor-review-20261203.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-independent-artifact-binding-20261203.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-independent-harness-successor-review-20261203.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-peer-actual-visual-20261203.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/results.json",
+    "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/verify-owner-acceptance.py"
+  ],
+  "ownerReceiptSha256": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7",
+  "allEightCommittedEvidencePinsExact": true,
+  "allProductSourceRuntimeTestAndFramePathsUnchanged": true,
+  "independentWholeSha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+  "remaining": "Integrate only implementation/evidence commits, no QA/design branch; exact four fixtures, final current-main canonical/runtime preservation/latestCI/serializedproduction/owner+peerlive required. Descriptor/five-allocation extensions remain separate."
+}
