@@ -13453,4 +13453,157 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iia", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iia",
+    section: "Topic 1(ii)", questionRef: "2011 HL Topic 1(ii) Q(a)",
+    questionText: "(a) Give an account of the Spartan victory at the Battle of Mantinea.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "line-up", kind: "criterion", verbatim: "Line-up", marks: 10, contextNote: "40 marks Line-up 10, Progress 20, Conclusion 10.\n\nSee Thucydides pp. 390-395. A clear account of the line-up on both sides and the progress of the battle from beginning to end is required. It is essential to emphasise the\n\n“right wing...unduly extended and each side overlaps the enemy’s left with its own right”. The refusal of Aristocles and Hipponoidas to follow Agis’ orders caused a difficulty for the Spartans. The tactics of the Spartans and their courage are more important here.\n\nN.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "progress", kind: "criterion", verbatim: "Progress", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "conclusion", kind: "criterion", verbatim: "Conclusion", marks: 10, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.23634204,
+                            0.9492289,
+                            0.26128266
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      3,
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.86616162,
+                                  0.83986928,
+                                  0.93686869
+                            ]
+                      },
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.16414141
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iib", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iib",
+    section: "Topic 1(ii)", questionRef: "2011 HL Topic 1(ii) Q(b)",
+    questionText: "(b) Why was the Spartan victory at Mantinea particularly important for King Agis?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "10 marks.\n\nKing Agis redeemed his reputation at Mantinea. The Spartans had been furious with him for the capture of Orchomenus and wanted to pull down his house and fine him 10,000 drachmae.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B Candidates may make valid points other than those listed in these notes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.2672209,
+                            0.9492289,
+                            0.29097387
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      4,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.18686869,
+                                  0.83986928,
+                                  0.27777778
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
 ];

@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T16:54:13.560120+00:00",
+  "reason": "New reused source-only worktree lacked functions/node_modules; thirteen TS2307 module errors were environment-only. Existing verified Functions installation linked; no package or source changes.",
+  "link": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Source-Contracts-20261203/functions/node_modules",
+  "target": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/functions/node_modules",
+  "exactMatchingFunctionInputs": {
+    "package.json": "7de38330a5de19f7e4b676b07a574055415af99befe2b16af41cd97c6a3c7bbd",
+    "package-lock.json": "1f281639af182594fcc6b7ad78a0d8659b25bed6b0fb11cddcab64d431582f68"
+  },
+  "retainedOriginalFailure": "../preservation-successor/union-test-types.log"
+}
