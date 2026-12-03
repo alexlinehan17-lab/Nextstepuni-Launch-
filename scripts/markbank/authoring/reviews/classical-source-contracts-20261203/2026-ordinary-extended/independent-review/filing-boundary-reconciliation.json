@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-03T14:32:09.026648+00:00",
+  "freezeSha256": "1dc8290fdfb053a6c64af12b60dcd57e976927bc6777c6eac1a67128f10ee950",
+  "tasks": [
+    {
+      "q": "11b",
+      "topicIds": [
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ],
+      "headings": [
+        "classical-studies-ordinary-world-of-heroes"
+      ]
+    },
+    {
+      "q": "12",
+      "topicIds": [
+        "classical-studies-2-1"
+      ],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ]
+    },
+    {
+      "q": "13",
+      "topicIds": [
+        "classical-studies-3-1"
+      ],
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ]
+    },
+    {
+      "q": "14",
+      "topicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama"
+      ]
+    },
+    {
+      "q": "15",
+      "topicIds": [
+        "classical-studies-3-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ]
+    },
+    {
+      "q": "16",
+      "topicIds": [
+        "classical-studies-3-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-funerary-practices"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "q": "14",
+      "provisional": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ],
+      "accepted": [
+        "classical-studies-1-2"
+      ],
+      "reason": "Original asks about a relationship within a chosen prescribed play, without requiring wider tragedy conventions or context. Narrow prescribed-tragedy1-2 fully represents the assessed demand; initial extra1-0 was broader than necessary. Greek Drama heading unchanged. No source or scoring change."
+    }
+  ]
+}

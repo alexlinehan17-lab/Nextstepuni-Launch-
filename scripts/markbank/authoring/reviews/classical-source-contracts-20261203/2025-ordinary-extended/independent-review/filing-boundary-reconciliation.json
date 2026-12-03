@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-03T14:37:05.670296+00:00",
+  "freezeSha256": "b3d66a92813cb83cd952bd9aa70c9acff1015088776780d15d00bfb8ef1dee25",
+  "tasks": [
+    {
+      "q": "11b",
+      "topicIds": [
+        "classical-studies-3-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ]
+    },
+    {
+      "q": "12",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama",
+        "classical-studies-ordinary-roman-spectacle"
+      ]
+    },
+    {
+      "q": "13",
+      "topicIds": [
+        "classical-studies-3-0"
+      ],
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ]
+    },
+    {
+      "q": "14",
+      "topicIds": [
+        "classical-studies-0-4",
+        "classical-studies-0-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-world-of-heroes"
+      ]
+    },
+    {
+      "q": "15",
+      "topicIds": [
+        "classical-studies-2-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ]
+    },
+    {
+      "q": "16",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "q": "14",
+      "provisional": [
+        "classical-studies-0-0",
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ],
+      "accepted": [
+        "classical-studies-0-4",
+        "classical-studies-0-3"
+      ],
+      "reason": "Original names Aeneas and Odysseus with evidence from their respective epics. These specific canonical text topics fully represent the role-model response and preserve both choices; provisional extra0-0 is a broader thematic tag, not a distinct assessed demand. Accepted primary order follows Aeneas first in original. World of Heroes heading unchanged."
+    }
+  ]
+}
