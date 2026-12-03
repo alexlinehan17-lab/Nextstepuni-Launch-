@@ -750,7 +750,7 @@ export interface SecPointCardBase extends SecCardBase {
    * studied as a self-check and never scored, as a no-scheme card is not: its
    * result carries no marks, and no grade is suggested.
    */
-  unpricedSection?: { label: string; totalMarks: number };
+  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme' };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -1271,6 +1271,10 @@ export interface PoliticsRubric {
   /** Exact scheme pages remain available after reveal, including grade grids. */
   schemePages: number[];
   schemeFileid: string;
+  /** Reviewed regions for this task and its applicable shared marking rules. */
+  schemeSource?: CardSourceMaterial;
+  /** An answer read from the question's data, separately attributed from the scheme. */
+  answerFromPaper?: { text: string; source: CardSourceMaterial };
 }
 
 /** One band of a Religious Education grid, as the scheme prints it: "EXCELLENT"
@@ -1472,6 +1476,9 @@ export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
   items: BusinessExpectedItem[];
+  /** Source-reviewed examples or workings that do not each map to one full
+   * response allocation. Read them alongside the published mark controls. */
+  presentation?: 'reference';
   /**
    * Read from the page's word positions rather than its text layer (bus_expected.py stage B): a table's rows, a
    * tick under a column header, "True"/"False" beside a statement. Every word is one the page prints; an item
@@ -1785,8 +1792,10 @@ export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this
 export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
 
 /** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
-export const unpricedSectionLine = (section: { label: string; totalMarks: number }): string =>
-  UNPRICED_SECTION_LINE.replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
+export const unpricedSectionLine = (section: { label: string; totalMarks: number; allocationSource?: 'scheme' }): string =>
+  (section.allocationSource === 'scheme'
+    ? 'The marking scheme allocates {total} marks across {label}. It does not give this part a fixed mark allocation.'
+    : UNPRICED_SECTION_LINE).replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
 
 /** Where a card shows its marks in a chip, the section's printed total: "Parte I: 30m in all". */
 export const unpricedSectionChip = (section: { label: string; totalMarks: number }): string =>
@@ -2713,6 +2722,7 @@ export function tariffReconciles(card: SecCard): boolean {
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
       && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
       && Number.isInteger(section.totalMarks) && section.totalMarks > 0
+      && (section.allocationSource === undefined || section.allocationSource === 'scheme')
       && rows.length > 0 && rows.every(row => row.kind === 'point' && row.marks === null
         && !row.group && !row.permittedMarks && !row.parts && !row.route && !row.unprinted
         && row.verbatim.trim().length > 0 && row.verbatim !== NO_SCHEME_PUBLISHED

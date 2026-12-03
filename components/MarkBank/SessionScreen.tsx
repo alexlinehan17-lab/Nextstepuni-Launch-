@@ -3594,6 +3594,22 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
                   {answerSourceReaders}
 
+                  {/* Studio owns the question pane and withholds solution crops
+                      while answering. Its embedded marking pane must restore
+                      the actual scheme figure after reveal, with the same reader. */}
+                  {embedded && figure?.solution && !mathematicsCard && (
+                    <figure style={{ margin: 'var(--space-4, 16px) 0', padding: 0 }}>
+                      <FigureZoom
+                        src={figureUrl(figure.src)} alt={figure.alt}
+                        imgWrapStyle={{ textAlign: 'center' }}
+                        imgStyle={{ maxWidth: '100%', maxHeight: 640, objectFit: 'contain', display: 'inline-block' }}
+                        kicker="Marking scheme"
+                        caption={figure.attribution}
+                        captionStyle={{ marginTop: 'var(--space-2, 8px)', font: `400 13px/1.4 ${SANS}`, color: LABEL }}
+                      />
+                    </figure>
+                  )}
+
                   {isNoSchemeCard(assessmentCard) ? (
                     /* No scheme was published for this paper (PLAN R4): the
                        card says so and offers nothing to claim. Its one row

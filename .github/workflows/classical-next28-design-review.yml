@@ -1,0 +1,45 @@
+name: Classical2011 next28 approved review
+permissions:
+  contents: read
+on:
+  push:
+    branches: [codex/classical-2011-higher-next28-design-qa-20261203]
+jobs:
+  conditional-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [390, 1280]
+        theme: [light, dark]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: git fetch origin d087747320e45c020759a496e2ad38faa4116b2d --depth=1
+      - name: Check scoring inside the approved component
+        run: npx --no-install vitest run test/classical2011HigherNextBatch.test.tsx test/markBankPublishedAllocations2011.test.tsx test/numericAssessmentCompleteness.test.tsx --maxWorkers=1
+      - name: Install isolated browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/conditional-browser" --no-package-lock --ignore-scripts playwright@1.63.0
+          node "$RUNNER_TEMP/conditional-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify printed allocations, complete guidance, source readers and callbacks in four approved modes
+        run: node classical-next28-review-inputs/verify.mjs
+        env:
+          REVIEW_WIDTH: ${{ matrix.width }}
+          REVIEW_THEME: ${{ matrix.theme }}
+          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/conditional-browser/node_modules/playwright/index.mjs
+          CONDITIONAL_BROWSER_OUTPUT: ${{ runner.temp }}/conditional-assessment
+      - name: Retain actual views and callbacks
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-next28-${{ matrix.width }}-${{ matrix.theme }}
+          path: ${{ runner.temp }}/conditional-assessment
+          retention-days: 7

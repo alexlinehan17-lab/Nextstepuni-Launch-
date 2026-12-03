@@ -10543,4 +10543,5409 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q11b", topicId: "classical-studies-1-2", conceptId: "complete-extended-response-11b",
+    section: "B", questionRef: "2023 HL Q11(b)",
+    questionText: "Read this quotation by Classics expert David Raeburn, and answer the questions which follow.\n\nThe texts of Greek Tragedy can be usefully explored as socio-historical documents for the light they shed on the practices and values of ancient Athenian society. I see them, above all else, as literary works of art and masterpieces of world theatre.\n\n(b) Answer one of the following questions.\n\n(i) Do you consider Euripides’ Medea or Sophocles’ Philoctetes to be a ‘literary work of art and a masterpiece of theatre’? Justify your answer with analysis of the text and / or how its performance was staged in ancient Greece.\n\nOR\n\n(ii) Evaluate how the characters in Euripides’ Medea or Sophocles’ Philoctetes reflect the social roles and values of ancient Greek society.\n\nOR\n\n(iii) In your opinion, what are the central messages of Euripides’ Medea or Sophocles’ Philoctetes? Justify your opinion by including analysis of the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                14,
+                15
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.09,
+                            0.138,
+                            0.91,
+                            0.23
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.335
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q12", topicId: "classical-studies-0-2", conceptId: "complete-extended-response-12",
+    section: "B", questionRef: "2023 HL Q12",
+    questionText: "Discuss how a father-son relationship contributes to the overall narrative of at least one text you studied. You may use material from any of the four Strands on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.098,
+                            0.92,
+                            0.163
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q15", topicId: "classical-studies-2-1", additionalTopicIds: ["classical-studies-2-2"], conceptId: "complete-extended-response-15",
+    section: "B", questionRef: "2023 HL Q15",
+    questionText: "Evaluate how the leadership shown by Alexander the Great or Julius Caesar influenced the outcome of at least one major military event. Include relevant military details in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.417,
+                            0.92,
+                            0.482
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q11b", topicId: "classical-studies-2-2", additionalTopicIds: ["classical-studies-2-1"], conceptId: "complete-extended-response-11b",
+    section: "B", questionRef: "2024 HL Q11(b)",
+    questionText: "Read this quotation by Classics Professor Barry Strauss, and answer the questions which follow.\n\nNo conqueror has ever dared to co-opt the conquered as brilliantly as Alexander did when he declared himself to be the king of Asia—and acted the part. No soldier-statesman has ever combined the carrot with the stick—pardons and military force—as deftly as Caesar.\n\n(b) Answer one of the following questions.\n\n(i) Discuss how either Alexander or Caesar rose to power.\nIn your answer, refer to the political tensions at the time.\n\nOR\n\n(ii) Analyse the qualities that made Alexander or Caesar powerful leaders.\nSupport your answer with reference to at least one source you have studied.\n\nOR\n\n(iii) The measure of a man is what he does with power.\n\nTo what extent does this statement apply to the character of Alexander or Caesar?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                14,
+                15
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.09,
+                            0.138,
+                            0.91,
+                            0.23
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.335
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q12", topicId: "classical-studies-0-2", conceptId: "complete-extended-response-12",
+    section: "B", questionRef: "2024 HL Q12",
+    questionText: "Evaluate the impact of abandonment on any character(s) from your course.\nYou may use material from any Strand(s) on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.098,
+                            0.92,
+                            0.154
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q13", topicId: "classical-studies-0-3", conceptId: "complete-extended-response-13",
+    section: "B", questionRef: "2024 HL Q13",
+    questionText: "Evaluate the extent to which the Odyssey could be considered anti-war poetry.\nSupport your answer with evidence from the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.181,
+                            0.92,
+                            0.232
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q15", topicId: "classical-studies-0-4", conceptId: "complete-extended-response-15",
+    section: "B", questionRef: "2024 HL Q15",
+    questionText: "Analyse the attributes of the epic hero Aeneas that you consider relevant in today’s world.\nUse evidence from Virgil’s Aeneid to support your analysis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.385,
+                            0.92,
+                            0.438
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q11b", topicId: "classical-studies-3-3", conceptId: "complete-extended-response-11b",
+    section: "B", questionRef: "2025 HL Q11(b)",
+    questionText: "Read this extract from Odes 3.29 by Horace and answer the questions which follow.\n\nGod foresees all future time and hides\nWhat is to come in mist and darkness.\nHe smiles if mortals fret too much.\n\nMake sure you deal calmly\nWith what is here. Everything else\nFlows by like a river, now gliding peacefully\nIn mid-channel down to the Tuscan sea…\n\nA man will be happy and in control\nOf his life if he can say at each day’s end,\n‘I have lived’. Tomorrow Father Jupiter\nCan fill the sky with dark cloud\n\nOr cloudless sunlight, but he will not\nAnnul what is behind us, nor\nWill he remake or cancel\nWhat the flying hour has brought.\n\n(b) Answer one of the following questions.\n\n(i) How does Plato’s Crito explore the concept of ‘living well’ when faced with the inevitability of death? Support your answer with examples from the text.\n\nOR\n\n(ii) Do you think that Socrates’ views on ‘living well’ are relevant today? Explain your answer using examples from Plato’s Crito.\n\nOR\n\n(iii) Compare Socrates’ concept of justice in Plato’s Crito with the portrayal of justice in any other text you have studied on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                16,
+                18
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.09,
+                            0.14,
+                            0.92,
+                            0.492
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.314
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q13", topicId: "classical-studies-3-1", conceptId: "complete-extended-response-13",
+    section: "B", questionRef: "2025 HL Q13",
+    questionText: "Assess the civic, political, social, and religious importance of at least one temple on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.088
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.253,
+                            0.92,
+                            0.295
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q14", topicId: "classical-studies-0-3", conceptId: "complete-extended-response-14",
+    section: "B", questionRef: "2025 HL Q14",
+    questionText: "In your opinion, does Odysseus place his own interests or his men’s interests first in Homer’s Odyssey? Justify your answer with evidence from the Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.088
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.315,
+                            0.92,
+                            0.37
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q15", topicId: "classical-studies-2-1", conceptId: "complete-extended-response-15",
+    section: "B", questionRef: "2025 HL Q15",
+    questionText: "Evaluate the strategy, tactics and outcome of at least one major military engagement by either Alexander the Great or Julius Caesar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.088
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.395,
+                            0.92,
+                            0.449
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q16", topicId: "classical-studies-1-0", additionalTopicIds: ["classical-studies-1-2"], conceptId: "complete-extended-response-16",
+    section: "B", questionRef: "2025 HL Q16",
+    questionText: "“Tragedy is a performance of an action that is serious, complete, and of a certain magnitude. Through pity and fear Tragedy effects the proper catharsis of emotions.” (Aristotle)\n\nDiscuss this quote with reference to your study of ancient Greek Tragedy. Support your answer with analysis of the text and/or performance of Euripides’ Medea or Sophocles’ Philoctetes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.088
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.474,
+                            0.92,
+                            0.581
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q11b", topicId: "classical-studies-0-3", additionalTopicIds: ["classical-studies-0-4"], conceptId: "complete-extended-response-11b",
+    section: "B", questionRef: "2026 HL Q11(b)",
+    stem: "Answer the questions which follow.\n\n‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’\n\n- Zeus, the Odyssey",
+    questionText: "(b) Answer one of the following questions.\n\n(i) Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid.\n\nOR\n\n(ii) Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.\n\nOR\n\n(iii) Evaluate the role of suffering in Virgil’s Aeneid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                17,
+                18
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.09,
+                            0.14,
+                            0.92,
+                            0.225
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0.09,
+                            0.066,
+                            0.92,
+                            0.26
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q12", topicId: "classical-studies-3-3", conceptId: "complete-extended-response-12",
+    section: "B", questionRef: "2026 HL Q12",
+    questionText: "Discuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living well. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.118,
+                            0.92,
+                            0.158
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q13", topicId: "classical-studies-1-0", additionalTopicIds: ["classical-studies-1-2"], conceptId: "complete-extended-response-13",
+    section: "B", questionRef: "2026 HL Q13",
+    questionText: "Assess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of ancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’ Philoctetes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.204,
+                            0.92,
+                            0.265
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q14", topicId: "classical-studies-2-3", conceptId: "complete-extended-response-14",
+    section: "B", questionRef: "2026 HL Q14",
+    questionText: "Compare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support your answer with analysis of examples from your studied texts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.31,
+                            0.92,
+                            0.35
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q16", topicId: "classical-studies-1-3", conceptId: "complete-extended-response-16",
+    section: "B", questionRef: "2026 HL Q16",
+    questionText: "The people that once bestowed commands, consulships, legions and all else, now meddle no more and long eagerly for just two things – bread and circuses.\n\nJuvenal, Satire 10\n\nDiscuss the political and social importance of spectacle to Roman society, based on your study of the Colosseum and the Circus Maximus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.53,
+                            0.92,
+                            0.635
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q13", topicId: "classical-studies-3-1", conceptId: "complete-extended-response-13",
+    section: "B", questionRef: "2023 HL Q13",
+    questionText: "Examine the roles that the Temple of Vesta and the Erechtheion played in their societies.\nIn your answer, discuss how the architectural features of each temple relate to its roles.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"roles","label":"My answer examines the roles that the Temple of Vesta and the Erechtheion played in their societies."},{"id":"architecture","label":"My answer discusses how the architectural features of each temple relate to its roles."}],"sourceText":"NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.194,
+                            0.92,
+                            0.259
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q14", topicId: "classical-studies-0-3", additionalTopicIds: ["classical-studies-0-4"], conceptId: "complete-extended-response-14",
+    section: "B", questionRef: "2023 HL Q14",
+    questionText: "(a) Compare the experiences of Odysseus and Aeneas during their visits to the Underworld.\n\n(b) In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): Compare the experiences of Odysseus and Aeneas during their visits to the Underworld."},{"id":"part-b","label":"My answer addresses part (b): In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome."}],"sourceText":"NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.289,
+                            0.92,
+                            0.386
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
+    id: "clas-2023-hl-q16", topicId: "classical-studies-3-3", conceptId: "complete-extended-response-16",
+    section: "B", questionRef: "2023 HL Q16",
+    questionText: "(a) How does Plato’s Crito explore the themes of personal responsibility and justice?\nSupport your answer with reference to the text.\n\n(b) Do you agree with Socrates’ decision to accept his punishment?\nGive reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): How does Plato’s Crito explore the themes of personal responsibility and justice?\nSupport your answer with reference to the text."},{"id":"part-b","label":"My answer addresses part (b): Do you agree with Socrates’ decision to accept his punishment?\nGive reasons for your answer."}],"sourceText":"NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.512,
+                            0.92,
+                            0.644
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.9,
+                                  0.355
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.9,
+                                  0.64
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.9,
+                                  0.927
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.94,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.035,
+                                  0.08,
+                                  0.94,
+                                  0.78
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q14", topicId: "classical-studies-3-0", additionalTopicIds: ["classical-studies-3-3"], conceptId: "complete-extended-response-14",
+    section: "B", questionRef: "2024 HL Q14",
+    questionText: "(a) Discuss the significance of one god/ goddess in ancient Roman society. Support your answer with evidence from any Strand(s) on your course.\n\n(b) How does Horace’s poetry relate to the role of religion in ancient Rome? In your answer discuss how Horace’s Odes/ Epodes deal with human responsibility, divine will and/or fate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): Discuss the significance of one god/ goddess in ancient Roman society. Support your answer with evidence from any Strand(s) on your course."},{"id":"part-b","label":"My answer addresses part (b): How does Horace’s poetry relate to the role of religion in ancient Rome? In your answer discuss how Horace’s Odes/ Epodes deal with human responsibility, divine will and/or fate."}],"sourceText":"NB: Subdivided questions, such as Question 14 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.259,
+                            0.92,
+                            0.356
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    id: "clas-2024-hl-q16", topicId: "classical-studies-1-3", conceptId: "complete-extended-response-16",
+    section: "B", questionRef: "2024 HL Q16",
+    questionText: "“And indeed there are characteristic and specific vices in this city... the obsession with actors and the passion for gladiatorial shows and horse racing. How much room does a mind preoccupied with such things have for the noble arts?” - Tacitus, Annals of Imperial Rome\n\n(a) To what extent do you consider the above quote an accurate reflection of the role of spectacle in Roman society? Refer to this quote and other sources you have studied.\n\n(b) In your opinion, how does the significance of entertainment in modern Irish society compare with spectacle in ancient Rome?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): To what extent do you consider the above quote an accurate reflection of the role of spectacle in Roman society? Refer to this quote and other sources you have studied."},{"id":"part-b","label":"My answer addresses part (b): In your opinion, how does the significance of entertainment in modern Irish society compare with spectacle in ancient Rome?"}],"sourceText":"NB: Subdivided questions, such as Question 14 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.09,
+                            0.467,
+                            0.92,
+                            0.635
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      13,
+                      14,
+                      15,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.08,
+                                  0.91,
+                                  0.347
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.357,
+                                  0.91,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.075,
+                                  0.655,
+                                  0.91,
+                                  0.925
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.515
+                            ]
+                      },
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.06,
+                                  0.08,
+                                  0.94,
+                                  0.775
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    id: "clas-2025-hl-q12", topicId: "classical-studies-2-3", conceptId: "complete-extended-response-12",
+    section: "B", questionRef: "2025 HL Q12",
+    questionText: "Answer (a) and (b).\n\n(a) Explain the concept of what it means to be ‘civilised’ and ‘barbarian’ in the Greco-Roman world.\n\n(b) Discuss this concept in regard to at least one text you have studied. You may use material from any of the four strands on your course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): Explain the concept of what it means to be ‘civilised’ and ‘barbarian’ in the Greco-Roman world."},{"id":"part-b","label":"My answer addresses part (b): Discuss this concept in regard to at least one text you have studied. You may use material from any of the four strands on your course."}],"sourceText":"NB: Subdivided questions, such as Question 12 in this examination paper:\n• Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered\nabove the Low Quality range\n• Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":12,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 12."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.088
+                      ]
+                },
+                {
+                      "p": 23,
+                      "r": [
+                            0.09,
+                            0.097,
+                            0.92,
+                            0.23
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.132,
+                                  0.95,
+                                  0.387
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.392,
+                                  0.96,
+                                  0.658
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.683,
+                                  0.95,
+                                  0.929
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.132,
+                                  0.95,
+                                  0.358
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.06,
+                                  0.367,
+                                  0.95,
+                                  0.868
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.354,
+                                  0.91,
+                                  0.407
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    id: "clas-2026-hl-q15", topicId: "classical-studies-3-1", conceptId: "complete-extended-response-15",
+    section: "B", questionRef: "2026 HL Q15",
+    questionText: "Answer (a) and (b).\n\n(a) Describe the layout and design of the Parthenon or the Pantheon using architectural terms.\n\n(b) Explain the significance that the temple described in part (a) had for its society.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 80,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): Describe the layout and design of the Parthenon or the Pantheon using architectural terms."},{"id":"part-b","label":"My answer addresses part (b): Explain the significance that the temple described in part (a) had for its society."}],"sourceText":"NB: Subdivided questions, such as Question 15 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway that it is not counted twice.","rows":[{"rowId":"quality","maximumWithoutAll":10,"guidanceWithoutAll":"Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."}],"unitGroups":[{"rowIds":["p1","p2","p3","p4"],"maximumPositiveWithoutAll":3,"guidanceWithoutAll":"Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."}]},
+    rows: [
+    { id: "p1", kind: "criterion", verbatim: "P1", marks: 15, contextNote: "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p2", kind: "criterion", verbatim: "P2", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p3", kind: "criterion", verbatim: "P3", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "p4", kind: "criterion", verbatim: "P4", marks: 15, contextNote: "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.", permittedMarks: [0,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.065,
+                            0.92,
+                            0.09
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.09,
+                            0.398,
+                            0.92,
+                            0.474
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      12,
+                      13,
+                      14,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.075,
+                                  0.92,
+                                  0.34
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.343,
+                                  0.92,
+                                  0.63
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.08,
+                                  0.63,
+                                  0.92,
+                                  0.91
+                            ]
+                      },
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.09,
+                                  0.095,
+                                  0.9,
+                                  0.52
+                            ]
+                      },
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.06,
+                                  0.116,
+                                  0.94,
+                                  0.825
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3,
+                                  0.356,
+                                  0.91,
+                                  0.382
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iia", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iia",
+    section: "Topic 1(ii)", questionRef: "2011 HL Topic 1(ii) Q(a)",
+    questionText: "(a) Give an account of the Spartan victory at the Battle of Mantinea.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "line-up", kind: "criterion", verbatim: "Line-up", marks: 10, contextNote: "40 marks Line-up 10, Progress 20, Conclusion 10.\n\nSee Thucydides pp. 390-395. A clear account of the line-up on both sides and the progress of the battle from beginning to end is required. It is essential to emphasise the\n\n“right wing...unduly extended and each side overlaps the enemy’s left with its own right”. The refusal of Aristocles and Hipponoidas to follow Agis’ orders caused a difficulty for the Spartans. The tactics of the Spartans and their courage are more important here.\n\nN.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "progress", kind: "criterion", verbatim: "Progress", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "conclusion", kind: "criterion", verbatim: "Conclusion", marks: 10, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.23634204,
+                            0.9492289,
+                            0.26128266
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      3,
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.86616162,
+                                  0.83986928,
+                                  0.93686869
+                            ]
+                      },
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.16414141
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iib", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iib",
+    section: "Topic 1(ii)", questionRef: "2011 HL Topic 1(ii) Q(b)",
+    questionText: "(b) Why was the Spartan victory at Mantinea particularly important for King Agis?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "10 marks.\n\nKing Agis redeemed his reputation at Mantinea. The Spartans had been furious with him for the capture of Orchomenus and wanted to pull down his house and fine him 10,000 drachmae.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B Candidates may make valid points other than those listed in these notes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.2672209,
+                            0.9492289,
+                            0.29097387
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      4,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.18686869,
+                                  0.83986928,
+                                  0.27777778
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1ia", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1ia",
+    section: "Topic 1(i)", questionRef: "2011 HL Topic 1(i) Q(a)",
+    stem: "“...and as for the sufferings of individuals, they seemed almost beyond the capacity of human nature to endure.” (Thucydides, History of the Peloponnesian War)",
+    questionText: "(a) Describe how the Great Plague of 430 BC affected the people of Athens.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "35 marks 12, 12, 11.\n\nThucydides’ description of the Plague is in Book 2 (pp.151-156). He says that the Plague was more virulent in Athens than anywhere else; that the doctors could not cope with the numbers of sick and they had the highest mortality rates of all; there was complete ignorance of how to treat the illness. Initially the people tried sacrifices, oracles etc but gave up, overcome by suffering, when they did no good. At first they thought the Spartans had poisoned their reservoirs. People in perfect health suddenly had burning feelings in their heads, eyes went red, bleeding from the throat and tongue, bad breath, hoarseness and sneezing, chest pain and vomiting, pain and spasms, red skin with ulcers, feeling of burning so people wanted to plunge into cold water, thirst, insomnia and restlessness. Death usually on 7th or 8th day, but if not, violent diarrhoea, sometimes blindness, loss of limbs, loss of memory occurred. Dead lay unburied (untouched by birds who disappeared). Other illnesses disappeared. Strong and weak wee equally hit. The worst aspect was the hopelessness and despair of sufferers “dying like sheep”. Often people died untended. Those who tried to do the right thing lost their own lives. Even lamentations for the dead were abandoned. Survivors didn’t catch the disease again or if they did, it wasn’t fatal. They felt immortal. Worst affected were those who had fled from the country into the city. They “died like flies”. Bodies piled up, half dead people staggered about. “Men became indifferent to every rule of religion or law”. Some people threw bodies onto the pyres of others’. “Unprecedented lawlessness”. Some people began to spend all their money on pleasure as if there was no tomorrow. Honour abandoned, only honour was “the pleasure of the moment”. No fear of the gods at all as good and evil died indiscriminately. Justice system collapsed (everyone had a death sentence hanging over them). Many recalled an old oracle which said there would be war with the Dorians “and death at the same time”. The Athenians became demoralised and put pressure on Pericles, blaming him for all their misfortunes.", marks: 35, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.1152019,
+                            1,
+                            0.152019
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.15914489,
+                            0.9492289,
+                            0.18289786
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.19823232,
+                                  0.83986928,
+                                  0.64646465
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1ib", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1ib",
+    section: "Topic 1(i)", questionRef: "2011 HL Topic 1(i) Q(b)",
+    stem: "Context: The passage concerns the Great Plague of 430 BC in Athens.\n\n“...and as for the sufferings of individuals, they seemed almost beyond the capacity of human nature to endure.” (Thucydides, History of the Peloponnesian War)",
+    questionText: "(b) How does Thucydides’ account of the Plague show his qualities as an historian?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks 8,7.\n\nThucydides shows a facility for vivid description. He says he suffered from the illness himself and his shock at the events is obvious. He sums up the sights and above all the mood of a city in despair with his shocking descriptions. His detailed account of the symptoms is still very graphic and horrible. His account of the moral and spiritual collapse of the people is very realistic. He shows his historian’s eye for truth in his account of people’s interpretation of the oracle to suit the events that happened. Specific references to him as a historian is required by the question.", marks: 15, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.1152019,
+                            1,
+                            0.152019
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.1888361,
+                            0.9492289,
+                            0.21258907
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.68686869,
+                                  0.83986928,
+                                  0.84217172
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iii", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iii",
+    section: "Topic 1(iii)", questionRef: "2011 HL Topic 1(iii)",
+    questionText: "“The failure was due to nothing in the enterprise itself, but entirely in the initial mistake in the appointment of Nicias.” (Bury and Meiggs)\n\nDiscuss this view that the disastrous outcome of the Sicilian Expedition was due to Nicias’ failures as its leader.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "50 marks 13,13,12,12.\n\nExaminers will expect a discussion of this view and not just a presentation of facts for high marks.\n\nIt is hard to disagree with this assessment of the Sicilian Expedition, but it is possible; candidates would need to refer to “nothing in the enterprise itself” and to say whether they agree that everything was Nicias’ fault for full marks. Nicias was against the expedition anyway. His main characteristic was caution which was not what was needed in this case. From his arrival, he sailed about but tried not to take any risks. He fortified a position on Syracusan territory and then abandoned it; he made a disastrous mistake of not completing the northern side of the wall above Epyolae, allowing Gylippus to enter. When the only hope was escape by sea, Nicias did not move for fear of his reputation in Athens and then when escape by land was possible he allowed a lunar eclipse to delay departure. Circumstances did not help – he was made sole commander after the removal of Alcibiades and the death of Lamachus. He fell ill and asked to be recalled. He was timid, hated making decisions and was too easily influenced by omens. He signally failed to boost his men’s confidence and they became demoralised.", marks: 50, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-4","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.3087886,
+                            0.9492289,
+                            0.39192399
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      4,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.30050505,
+                                  0.83986928,
+                                  0.60479798
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t1iv", topicId: "classical-studies-legacy-1", conceptId: "2011-higher-athens-t1iv",
+    section: "Topic 1(iv)", questionRef: "2011 HL Topic 1(iv)",
+    questionText: "Discuss the significance of the role of the Persians in the final phases of the Peloponnesian War.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "50 marks 17, 17, 16.\n\nExaminers will expect a discussion of the significance of the role and not just a presentation of facts for high marks.\n\n(Refer to Thucydides, Book Eight, Beginning of the Persian Intervention.) The main factor here is the Persian navy. Without it, the Spartans could not defeat the Athenians at sea. Persia wanted to regain the Greek cities on the coast of Asia Minor. They signed a treaty with Sparta to this effect. Alcibiades tried to get the Persians to go over to the Athenian side, but to no effect. The Persians provided the money to equip Lysander’s naval force leading to the Spartan victory at Aegospotami 405 BC which destroyed the Persian fleet.", marks: 50, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"17","marks":17,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]},{"id":"allocation-2","verbatim":"17","marks":17,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]},{"id":"allocation-3","verbatim":"16","marks":16,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.42042755,
+                            0.9492289,
+                            0.44418052
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      4,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.16666667,
+                                  0.62752525,
+                                  0.83986928,
+                                  0.83207071
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2i", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2i",
+    section: "Topic 2(i)", questionRef: "2011 HL Topic 2(i)",
+    questionText: "What do we learn about Alexander through his dealings with the women in his life? Refer to the prescribed texts in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "50 marks 13, 13, 12, 12.\n\nThe answer should include Olympias as the main woman in his life: his relationship with her when young and how he sided with her in the row with Philip; his comment to Antipater that 10,000 of his letters would not be worth one of her tears; his complaint to her later in a letter about how she was charging too much for the nine months in her womb. Other possible inclusions Two or three of the following, would be Ada of Caria (his “adoptive” mother); the women of Darius’ family whom he treated with great courtesy and respect; Barsine, his mistress; Thais (Plutarch’s story of the burning of Persepolis); Darius’ daughter; Roxane - mother of his child. His encounter with the Pythia could be included also. Timocleia at Thebes; Alexander’s treatment of her and her children. For high marks, examiners will expect candidates to highlight the aspects of Alexander shown, and not just give a narrative of his dealings with the women.", marks: 50, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-4","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.54394299,
+                            0.95426906,
+                            0.58194774
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.16666667,
+                                  0.13888889,
+                                  0.83986928,
+                                  0.35858586
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2iia", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2iia",
+    section: "Topic 2(ii)", questionRef: "2011 HL Topic 2(ii) Q(a)",
+    stem: "“In military matters Darius was the feeblest and most incompetent of men.” (Arrian, Campaigns of Alexander)",
+    questionText: "(a) Do you agree with this judgement of Darius by Arrian? Support your answer with reference to the prescribed texts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "30 marks 10, 10, 10\n\nThis question calls for an evaluation or opinion. For full marks, candidates will be expected to engage with that aspect of the question.\n\nThe candidate could argue either way in the question, but it would be much easier to agree with Arrian. Evidence should be gleaned mainly from the Battles of Issus, his correspondence to Alexander, Gaugamela. He allowed Alexander to build up momentum in the first year. Darius’ reliance on the advice of flatterers (eg in moving from a good location before Issus against Amyntas’ advice); his over reliance on greater numbers of troops and his inflexible deployment of men (especially at Gaugamela); his correspondence to Alexander showed weakness; his anxiety on the night before battle of Gaugamela and the failure of his scythe-chariot tactic; his hasty departure from both battles; allowance could be made for the vast superiority of the military commander he was up against so that point would be a valid one too.", marks: 30, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.61045131,
+                            0.95426906,
+                            0.63301663
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.64014252,
+                            0.95426906,
+                            0.67814727
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.16666667,
+                                  0.38257576,
+                                  0.83986928,
+                                  0.63510101
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2iib", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2iib",
+    section: "Topic 2(ii)", questionRef: "2011 HL Topic 2(ii) Q(b)",
+    questionText: "(b) Describe how Darius met his death.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks 10 , 10\n\nExaminers will expect a description of Darius’ capture by Bessus as well as a coherent account both or either accounts of his death, Plutarch’s being more colourful and suggesting the possible encounter between Alexander and Darius just before he dies. Also the unlikely account of Darius being glad to surrender his empire to one so worthy may be mentioned.", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.68527316,
+                            0.95426906,
+                            0.70902613
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.16666667,
+                                  0.64393939,
+                                  0.83986928,
+                                  0.76641414
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2iiia", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2iiia",
+    section: "Topic 2(iii)", questionRef: "2011 HL Topic 2(iii) Q(a)",
+    questionText: "(a) Why was the capture of the Rock of Aornos so important to Alexander?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "developed-point", kind: "criterion", verbatim: "One developed point", marks: 10, contextNote: "10 marks One developed point\n\nThe Rock was regarded as impregnable and Heracles had failed to capture it therefore it would demonstrate to others the utter futility of resistance to Alexander. It was the centre of Indian resistance and with its capture Alexander would win great glory.\n\nN.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.73752969,
+                            0.95426906,
+                            0.76009501
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      5,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.16666667,
+                                  0.7739899,
+                                  0.83986928,
+                                  0.86489899
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2iiib", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2iiib",
+    section: "Topic 2(iii)", questionRef: "2011 HL Topic 2(iii) Q(b)",
+    stem: "Context: The fortress is the Rock of Aornos.",
+    questionText: "(b) Describe how Alexander’s genius as a commander overcame the challenges presented by this formidable fortress.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "40 marks 14,13,13.\n\nThe candidate would need to describe in some detail what the specific challenges were at Aornos and explain what qualities of the genius of Alexander enabled him to overcome the challenges.\n\nMention could be made of Craterus staying at Embolima while Ptolemy went ahead and guided by locals, took up a good (unobserved) position. Alexander managed to join him, despite attempts by natives to stop the two armies joining up. Alexander got each man to cut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 feet high and it took 3 days to cross. The natives were shocked into seeking terms but hoped to scatter. Alexander attacked them before they could disappear.\n\nIn order to emphasise Alexander’s genius as required by the question, rather than just telling the story, points that should be made are Alexander’s his planning in advance of the endeavour, his resourcefulness in building the earthwork, capacity for lateral thinking, (flexible in strategy) his absolute refusal to let geography hinder an attack; (determined) his ability to get his army to do the seemingly impossible; (he is a good motivator) his awareness of the importance of psychological advantage over the enemy; (he is a good strategist) his ability to wrong-foot his enemy and use the element of surprise.", marks: 40, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"14","marks":14,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.7672209,
+                            0.95426906,
+                            0.8064133
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      6,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.44065657
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2iva", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2iva",
+    section: "Topic 2(iv)", questionRef: "2011 HL Topic 2(iv) Q(a)",
+    questionText: "(a) Describe how Alexander succeeded in crossing the Hydaspes River unopposed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks 7, 7, 6\n\nDescription of the location of the camp; the ploys used to keep Porus guessing and awake at night; the bringing of boats from the Indus; the splitting of the army into three (Craterus back at the camp with much of the cavalry; Meleager at the halfway point; Alexander and the picked troops crossing the river; weather conditions; the mistake about the islands.", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.05880179,
+                            0.82779097,
+                            0.95426906,
+                            0.85035629
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      6,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.16666667,
+                                  0.44823232,
+                                  0.83986928,
+                                  0.57070707
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t2ivb", topicId: "classical-studies-legacy-2", conceptId: "2011-higher-alexander-t2ivb",
+    section: "Topic 2(iv)", questionRef: "2011 HL Topic 2(iv) Q(b)",
+    questionText: "(b) Analyse the reasons for Alexander’s victory over Porus in the Battle of the Hydaspes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "30 marks 10, 10, 10\n\nThis question requires an analysis for high marks.\n\nInstead of a straight narrative, the candidate should analyse the key factors which allowed Alexander’s army to win: his swift and unexpected river crossing; his holding back of much of the cavalry till after the elephants were dealt with; his clever deployment of the contingent under Coenus (brilliant strategy) in order to win the battle at a decisive point. Porus’ deficiencies may also have contributed to Alexander’s victory.", marks: 30, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.10248312,
+                            0.85748219,
+                            0.95426906,
+                            0.88123515
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      6,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.16666667,
+                                  0.57828283,
+                                  0.83986928,
+                                  0.75126263
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level — © State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3ia", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3ia",
+    section: "Topic 3(i)", questionRef: "2011 HL Topic 3(i) Q(a)",
+    questionText: "(a) What impression of the character of Catiline do you get from your reading of the prescribed texts?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "30 marks 10, 10, 10\n\nCandidates should make three significant points on the character of Catiline, his ambitions and circumstances. Sallust describes him as talented but depraved; reckless and cunning, generous, but dishonest. Some reference to his courage and his\n\ndetermination to fight to the bitter end will be expected. A good knowledge of both Plutarch and Sallust needed for full marks.", marks: 30, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.05880179,
+                            0.07125891,
+                            0.94082865,
+                            0.09501188
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      6,
+                      7,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.16666667,
+                                  0.82323232,
+                                  0.83986928,
+                                  0.91414141
+                            ]
+                      },
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13131313
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3ib", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3ib",
+    section: "Topic 3(i)", questionRef: "2011 HL Topic 3(i) Q(b)",
+    questionText: "(b) Give a brief account of how Cicero put an end to the Catilinarian conspiracy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks 7,7,6.\n\nCicero received letters from Crassus , clear evidence of the conspiracy which he then brought to a meeting of the senate. Senate gives power to the consuls to deal with the matter as they saw fit. At a later meeting of the senate Cicero ordered Catiline to leave the city. Agents informed Cicero of Lentulus’ meetings with the ambassadors of the Allobroges; Lentulus and other conspirators arrested. Cicero’s execution of the conspirators should be described.", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.10248312,
+                            0.10213777,
+                            0.94082865,
+                            0.12470309
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.13888889,
+                                  0.83986928,
+                                  0.27777778
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3iiia", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3iiia",
+    section: "Topic 3(iii)", questionRef: "2011 HL Topic 3(iii) Q(a)",
+    questionText: "(a) During the period of the Late Republic, explain how pirates came to pose a serious threat to Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks 8,7\n\nA straightforward explanation is required. Plutarch describes the rise of piracy in the Mediterranean in his Life of Pompey pp.181- 183. They seized officials and held them to ransom (eg Julius Caesar); they ransacked cities and had over 1,000 ships; they cut off Rome from much of its trade and supplies. Shipping practically couldn’t function.", marks: 15, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.05880179,
+                            0.20665083,
+                            0.94082865,
+                            0.2304038
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.49747475,
+                                  0.83986928,
+                                  0.61994949
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3iiib", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3iiib",
+    section: "Topic 3(iii)", questionRef: "2011 HL Topic 3(iii) Q(b)",
+    stem: "Context: The threat is piracy against Rome during the Late Republic.",
+    questionText: "(b) How did Pompey succeed in eliminating this threat?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "25 marks 9, 8, 8\n\nPlutarch pp. 185-187 describes Pompey’s strategy which was to divide up the Mediterranean into thirteen sectors and, working from West to East, he sent commanders with ships to deal with the pirates in each area. West of Italy was cleared in under 40 days. The worst problem was in Cilicia but by a combination of leniency and force, Pompey finally sorted out the problem and reduced the numbers considerably. He did this in three months.", marks: 25, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.10248312,
+                            0.23634204,
+                            0.94082865,
+                            0.26009501
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.62752525,
+                                  0.83986928,
+                                  0.76767677
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3iiic", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3iiic",
+    section: "Topic 3(iii)", questionRef: "2011 HL Topic 3(iii) Q(c)",
+    stem: "Context: This episode is Pompey’s elimination of the pirate threat to Rome.",
+    questionText: "(c) What qualities did Pompey show in this episode?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "10 marks 5, 5.\n\nTwo qualities required: energy; determination; strategic skill; organisational ability; humanity in treatment of prisoners.", marks: 10, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.10248312,
+                            0.26603325,
+                            0.94082865,
+                            0.29097387
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.7739899,
+                                  0.83986928,
+                                  0.84848485
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t3iv", topicId: "classical-studies-legacy-3", conceptId: "2011-higher-republic-t3iv",
+    section: "Topic 3(iv)", questionRef: "2011 HL Topic 3(iv)",
+    questionText: "From your reading of Plutarch, discuss the factors which led to the fall of the Roman Republic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "50 marks 13, 13, 12, 12.\n\nThis question requires a discussion of the factors and not just a presentation of facts for high marks.\n\nAny three/four factors which show an insight and understanding of the forces at play. Plutarch’s Lives and Sallust’s The Greatness and Decline of Rome are the relevant texts. Note in particular pp. 118-119 of the latter from the Anthology of Latin Literature.\n\nRome’s rapid expansion meant that vast wealth flowed into the city but not equally into all sections of society. A bitter struggle developed among the ruling class over access to the levers of power, wealth and prestige. Control of an army was vital for an ambitious man (Pompey and Caesar had this, Cicero did not), and ruling a province led to getting an army. There was constant unrest on the streets of Rome where a large urban proletariat could be inflamed to violence or bribed to change allegiance. Rome’s political system had functioned while Rome was a relatively small state but was inadequate for an empire.", marks: 50, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-4","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.05880179,
+                            0.3111639,
+                            0.94082865,
+                            0.33610451
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      7,
+                      8,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.16666667,
+                                  0.85606061,
+                                  0.83986928,
+                                  0.93055556
+                            ]
+                      },
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.29419192
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t4ib", topicId: "classical-studies-legacy-4", conceptId: "2011-higher-historians-t4ib",
+    section: "Topic 4(i)", questionRef: "2011 HL Topic 4(i) Q(b)",
+    stem: "Context: The Emperor is Tiberius.",
+    questionText: "(b) Explain how, in your opinion, Sejanus came to have such influence over the Emperor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks 8, 7\n\nThis question calls for an opinion and, for full marks, the candidate must engage with that aspect of the question. Sejanus made himself indispensable to Tiberius as the Prefect of the Praetorian Guard. He also helped Tiberius in his feud with Agrippina and her children. Candidates may also refer to the character of Tiberius which allowed him to be influenced. Tiberius’ morose and gloomy disposition, his loneliness and the atmosphere of mistrust after the death of Germanicus. The fact that Sejanus may have saved his life all led him to see Sejanus as the real “partner of my labours”.", marks: 15, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.09072276,
+                            0.4608076,
+                            0.94082865,
+                            0.48574822
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      8,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.16666667,
+                                  0.49747475,
+                                  0.83986928,
+                                  0.66919192
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t4iiib", topicId: "classical-studies-legacy-4", conceptId: "2011-higher-historians-t4iiib",
+    section: "Topic 4(iii)", questionRef: "2011 HL Topic 4(iii) Q(b)",
+    questionText: "(b) Based on your reading of The Annals, in your opinion how does Tacitus feel about Livia? Briefly explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "10 marks\n\nThis question calls for an opinion and explanation.\n\nTacitus praises Livia’s noble origins, her graciousness, her strict private life style, her beauty and for being a compliant wife. However, she was an overbearing mother. He describes her as a feminine bully and even suggests she might have been behind her husband’s death. He describes her influence as malign and sees her as a scheming, overly-controlling woman.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B Candidates may make valid points other than those listed in these notes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.10248312,
+                            0.64133017,
+                            0.94082865,
+                            0.68052257
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      9,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.16666667,
+                                  0.23611111,
+                                  0.83986928,
+                                  0.39267677
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t5ib", topicId: "classical-studies-legacy-5", conceptId: "2011-higher-drama-t5ib",
+    section: "Topic 5(i)", questionRef: "2011 HL Topic 5(i) Q(b)",
+    stem: "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+    questionText: "(b) Do you agree that Oedipus’ great qualities contributed to his downfall? Support your answer with reference to the play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "30 marks 10, 10, 10\n\nThis question calls for the agreement or disagreement of the candidate – or a mixture of both. Candidates may find it easier to agree with this suggestion. Qualities which should be mentioned (and backed up with references/quotations) are his intelligence; his persistence; his self-confidence; his desire to help his people. If a candidate argued very well that, in fact, the sole cause of Oedipus’ downfall was a malevolent fate, regardless of his character, that would be accepted as a valid view.", marks: 30, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.05880179,
+                            0.10095012,
+                            0.95426906,
+                            0.12589074
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.10248312,
+                            0.16152019,
+                            1,
+                            0.20071259
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      10,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.22979798
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t5iii", topicId: "classical-studies-legacy-5", conceptId: "2011-higher-drama-t5iii",
+    section: "Topic 5(iii)", questionRef: "2011 HL Topic 5(iii)",
+    questionText: "From your reading of the encounters between Jason and Medea in Euripides’ play, Medea, analyse the aspects of Jason’s character that contribute to his downfall.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "50 marks 13,13,12,12.\n\nThis question calls for analysis. Candidates will be required to engage with that aspect of the question and not just present a narrative of the story. Application of their knowledge of the story to analyse will be expected for high marks.\n\nAspects of his character, at least four of which should be included, are: his arrogance; his disloyalty; his self-regard; his disregard of the oath he has taken; his social climbing; his ignorance of his first wife’s character and capabilities; his gullibility; his lack of care for his children. Characteristics must be supported with specific examples from the encounters between Jason and Medea.", marks: 50, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-4","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.05880179,
+                            0.28147268,
+                            0.95426906,
+                            0.32066508
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      10,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.16666667,
+                                  0.49747475,
+                                  0.83986928,
+                                  0.68686869
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t6ia", topicId: "classical-studies-legacy-6", conceptId: "2011-higher-epic-t6ia",
+    section: "Topic 6(i)", questionRef: "2011 HL Topic 6(i) Q(a)",
+    questionText: "(a) Give a brief account of Odysseus’ stay among the Phaeacians in Homer’s Odyssey.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "30 marks 10, 10, 10\n\nAn account of Odysseus’ stay with the Phaeacians should include three of the following: his meeting with Nausicaa and then with Arete and Alcinous; the games, including the dispute; the song of the bard Demodocus; Odysseus’ departure and refusal of the offer of marriage to Nausicaa.", marks: 30, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.05880179,
+                            0.47387173,
+                            0.94082865,
+                            0.4976247
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.16666667,
+                                  0.23611111,
+                                  0.83986928,
+                                  0.34343434
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t6ib", topicId: "classical-studies-legacy-6", conceptId: "2011-higher-epic-t6ib",
+    section: "Topic 6(i)", questionRef: "2011 HL Topic 6(i) Q(b)",
+    stem: "Context: Homer’s Odyssey.",
+    questionText: "(b) Odysseus rejects the offer to stay in Phaeacia. In your opinion, what aspects of the Phaeacian way of life do not suit Odysseus?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks 10, 10\n\nThis question calls for the opinion of the candidate. For full marks, the candidate must engage with that.\n\nThe Phaeacians live in a kind of fairy-tale world, away from the challenges and hardships of reality. They almost inhabit a dream-world which is luxurious and trouble- free. Odysseus is very rooted in the real world and does not belong here. A parallel might be drawn with his refusal to stay with Calypso, even when she offers him immortality.", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.10248312,
+                            0.50356295,
+                            0.94082865,
+                            0.54275534
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.16666667,
+                                  0.34974747,
+                                  0.83986928,
+                                  0.52272727
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t6iia", topicId: "classical-studies-legacy-6", conceptId: "2011-higher-epic-t6iia",
+    section: "Topic 6(ii)", questionRef: "2011 HL Topic 6(ii) Q(a)",
+    questionText: "(a) Outline the role of Anchises in Books 2 to 6 of Virgil’s Aeneid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "25 marks 9, 8, 8\n\nThe main source here is Books 2,3 and 6. Although he was an obstacle to the beginning of Aeneas’ mission, Anchises is vital to the story of the leaving of Troy in Book 2, his constant advice and support to his son and his key role in Aeneas’ visit to the Underworld and Anchises’ role in explaining the significance of what he sees there. He is also vital in the revealing of Aeneas’ destiny.", marks: 25, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.05880179,
+                            0.56413302,
+                            0.94082865,
+                            0.58788599
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.16666667,
+                                  0.54545455,
+                                  0.83986928,
+                                  0.66919192
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9ia", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9ia",
+    section: "Topic 9(i)", questionRef: "2011 HL Topic 9(i) Q(a)",
+    questionText: "(a) Outline the “magnificent myth” that Socrates wishes the citizens of his ideal state to believe.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "25 marks 9, 8, 8\n\n(See Plato’s Republic paragraphs 414-415). The magnificent myth begins with the fashioning and rearing of people in the depths of the earth (their mother). He goes on to explain that the addition of gold would make up the Rulers, silver to another (Auxiliaries) and iron and bronze to a third (Farmers and Workers). It is essential to put children into the correct group for their qualities as each must do the thing that they are most fitted to do.", marks: 25, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.05880179,
+                            0.06888361,
+                            0.94082865,
+                            0.08610451
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      16,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.16666667,
+                                  0.23611111,
+                                  0.83986928,
+                                  0.375
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9ib", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9ib",
+    section: "Topic 9(i)", questionRef: "2011 HL Topic 9(i) Q(b)",
+    stem: "Context: The magnificent myth concerns the citizens of Socrates’ ideal state.",
+    questionText: "(b) According to Socrates, why is the “magnificent myth” needed?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "10 marks 5, 5\n\nIt is essential for the common good that each person be doing what they are best at and what is good for all. Common brotherhood means that each works for the good of the whole state. Belief in the Myth will ensure harmony between classes in Ideal State, and make them loyal to the State.", marks: 10, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.08622328,
+                            0.94082865,
+                            0.10118765
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      16,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.16666667,
+                                  0.38257576,
+                                  0.83986928,
+                                  0.48863636
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9ic", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9ic",
+    section: "Topic 9(i)", questionRef: "2011 HL Topic 9(i) Q(c)",
+    stem: "Context: The magnificent myth concerns the citizens of Socrates’ ideal state.",
+    questionText: "(c) Do you think that Socrates is justified in deceiving the citizens by the use of this myth?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "15 marks Impression\n\nThis question calls for the personal engagement of the candidate for high marks. Candidates may agree or disagree as long as they back up their opinion with reference to the text.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B Candidates may make valid points other than those listed in these notes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.10130641,
+                            0.94082865,
+                            0.11876485
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      16,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.16666667,
+                                  0.51388889,
+                                  0.83986928,
+                                  0.60353535
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9iiia", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9iiia",
+    section: "Topic 9(iii)", questionRef: "2011 HL Topic 9(iii) Q(a)",
+    stem: "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    questionText: "(a) Which stories did Plato wish to ban?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks 5,5,5\n\nAll stories should be banned that show the gods committing crimes or evil acts. They should not be depicted cheating or lying or doing harm. Nor should any hero be seen fearing death or behaving in an unseemly way (no immoderate laughter!). There should be no stories which reward bad deeds. Stories which give children a fear of death through gloomy or frightening pictures of the Underworld should not be allowed either. Examiners will expect specific references.", marks: 15, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-3","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.05880179,
+                            0.17220903,
+                            0.94082865,
+                            0.19239905
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.19714964,
+                            0.94082865,
+                            0.21437055
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      16,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.16666667,
+                                  0.74242424,
+                                  0.83986928,
+                                  0.88005051
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9iiib", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9iiib",
+    section: "Topic 9(iii)", questionRef: "2011 HL Topic 9(iii) Q(b)",
+    stem: "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    questionText: "(b) How does Plato justify banning these stories?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "20 marks 7, 7, 6\n\nExaminers will expect clear expositions of Plato’s reasons for banning certain types of stories as expanded in The Republic. Stories should be in the service of shaping children’s minds with only one purpose – the good of the state. Children are very impressionable so it is essential that stories have the right formative influence on them.", marks: 20, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.05880179,
+                            0.17220903,
+                            0.94082865,
+                            0.19239905
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.21448931,
+                            0.94082865,
+                            0.22945368
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.19570707
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9iiic", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9iiic",
+    section: "Topic 9(iii)", questionRef: "2011 HL Topic 9(iii) Q(c)",
+    stem: "In his Republic, Plato proposed the banning of certain stories in the education of children.",
+    questionText: "(c) Do you agree with Plato? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "15 marks 8, 7\n\nA personal response based on knowledge of the text is required here. Candidates may agree or disagree giving at least two reasons for their argument.", marks: 15, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.05880179,
+                            0.17220903,
+                            0.94082865,
+                            0.19239905
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.22957245,
+                            0.94082865,
+                            0.24703088
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.16666667,
+                                  0.20328283,
+                                  0.83986928,
+                                  0.27651515
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9iva", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9iva",
+    section: "Topic 9(iv)", questionRef: "2011 HL Topic 9(iv) Q(a)",
+    questionText: "(a) In Plato’s Republic, how does Socrates argue that his Ideal State is possible?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "response", kind: "criterion", verbatim: "35 marks 12, 12, 11\n\nA clear exposition of Socrates’ arguments is required showing the feasibility of the Ideal State. Socrates argument is based on a painting. He says that a painting of a beautiful man should not be rejected because the painter cannot show that such a man could really exist. He points out that practice does not usually square with theory, so that one should try to “find the conditions under which a state can most closely approximate to it” (i.e. the ideal state).", marks: 35, contextNote: "N.B Candidates may make valid points other than those listed in these notes", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.05880179,
+                            0.26365796,
+                            0.94082865,
+                            0.28135392
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.16666667,
+                                  0.28535354,
+                                  0.83986928,
+                                  0.42424242
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2011, level: "higher",
+    paperFileid: "LC008ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2011 Higher Level — © State Examinations Commission.",
+    id: "clas-2011-hl-t9ivb", topicId: "classical-studies-legacy-9", conceptId: "2011-higher-philosophy-t9ivb",
+    section: "Topic 9(iv)", questionRef: "2011 HL Topic 9(iv) Q(b)",
+    stem: "Context: In Plato’s Republic, Socrates argues that his Ideal State is possible.",
+    questionText: "(b) Do you agree with Socrates? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "15 marks\n\nCandidates may agree or disagree but should give at least one good reason for their view supported by reference to the text.", marks: null },
+    { id: "other-valid-points", kind: "point", verbatim: "N.B Candidates may make valid points other than those listed in these notes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.10248312,
+                            0.28147268,
+                            0.94082865,
+                            0.29928741
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008ALP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      17,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.16666667,
+                                  0.43181818,
+                                  0.83986928,
+                                  0.50505051
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.16666667,
+                                  0.08964646,
+                                  0.83986928,
+                                  0.13636364
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008ALP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2011 Higher Level - Copyright State Examinations Commission.",
+                "presentationNote": "The original marking guidance and general instruction for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
 ];
