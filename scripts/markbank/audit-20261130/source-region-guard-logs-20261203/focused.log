@@ -1,0 +1,10 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Source-Region-Guard-20261203
+
+····························································
+
+ Test Files  2 passed (2)
+      Tests  60 passed (60)
+   Start at  16:17:14
+   Duration  1.11s (transform 24ms, setup 66ms, import 22ms, tests 352ms, environment 570ms)
+
