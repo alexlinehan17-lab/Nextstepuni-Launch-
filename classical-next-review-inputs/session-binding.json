@@ -1,0 +1,10 @@
+{
+  "baseline": "51ef3d7e40d920d420c7fc0ce7dd82d4540ba058",
+  "acceptedConditionalQA": "81d271a54dcb2213a72b8da4522086fd8a84d608",
+  "beforeSha256": "7386854036e360201fd4f60bd404675db6e79bb4a0b38eb42812a17b1b29b2c6",
+  "afterSha256": "58f015c78c481624d347a3aa26d96070bd783d198937e53190abba7ab120b16b",
+  "boundedChanges": 12,
+  "scope": "Accepted conditional scoring controls plus accepted explicit pending callback fields; no unrelated layout or frame change.",
+  "boundedPatchPath": "classical-next-review-inputs/approved-session-overlay.patch.json",
+  "boundedPatchSha256": "78a8d96312aae781a1775265a0b24bc4d140a90c003e186a1c034117286391bd"
+}

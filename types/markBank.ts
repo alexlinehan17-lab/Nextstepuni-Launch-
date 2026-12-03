@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
 export type TariffModel =
   | { kind: 'fixed' }
@@ -646,6 +647,14 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-published limits that depend on addressing the whole question.
+   * Confirmations carry no marks. Changing one requires fresh placement of
+   * every affected row, never a silent clamp of the previous assessment. */
+  conditionalMarks?: {
+    requirements: Array<{ id: string; label: string }>;
+    sourceText: string;
+    rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;
+  };
   /** Source-reviewed examples for a whole-response assessment. These rows are
    * reading material, not required parts or individually claimable answers. */
   answerPresentation?: 'reference';
@@ -738,7 +747,7 @@ export interface SecPointCardBase extends SecCardBase {
    * studied as a self-check and never scored, as a no-scheme card is not: its
    * result carries no marks, and no grade is suggested.
    */
-  unpricedSection?: { label: string; totalMarks: number };
+  unpricedSection?: { label: string; totalMarks: number; allocationSource?: 'scheme' };
 }
 
 export type PclmCriterionId = 'purpose' | 'coherence' | 'language' | 'mechanics';
@@ -1259,6 +1268,10 @@ export interface PoliticsRubric {
   /** Exact scheme pages remain available after reveal, including grade grids. */
   schemePages: number[];
   schemeFileid: string;
+  /** Reviewed regions for this task and its applicable shared marking rules. */
+  schemeSource?: CardSourceMaterial;
+  /** An answer read from the question's data, separately attributed from the scheme. */
+  answerFromPaper?: { text: string; source: CardSourceMaterial };
 }
 
 /** One band of a Religious Education grid, as the scheme prints it: "EXCELLENT"
@@ -1773,8 +1786,10 @@ export const NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this
 export const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a whole, not for each question.';
 
 /** UNPRICED_SECTION_LINE for one section: "The paper gives 30 marks for Parte I as a whole, ...". */
-export const unpricedSectionLine = (section: { label: string; totalMarks: number }): string =>
-  UNPRICED_SECTION_LINE.replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
+export const unpricedSectionLine = (section: { label: string; totalMarks: number; allocationSource?: 'scheme' }): string =>
+  (section.allocationSource === 'scheme'
+    ? 'The marking scheme allocates {total} marks across {label}. It does not give this part a fixed mark allocation.'
+    : UNPRICED_SECTION_LINE).replace('{total}', String(section.totalMarks)).replace('{label}', section.label);
 
 /** Where a card shows its marks in a chip, the section's printed total: "Parte I: 30m in all". */
 export const unpricedSectionChip = (section: { label: string; totalMarks: number }): string =>
@@ -2249,6 +2264,7 @@ export function rowPartsReconcile(row: MarkRow): boolean {
 }
 
 export function tariffReconciles(card: SecCard): boolean {
+  if (isPointCard(card) && conditionalMarksFault(card)) return false;
   if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5
     || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length
     || !card.extraneousMaterialRule.schemePages.every(page => Number.isInteger(page) && page > 0)
@@ -2700,6 +2716,7 @@ export function tariffReconciles(card: SecCard): boolean {
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme
       && typeof section.label === 'string' && section.label.length > 0 && section.label === section.label.trim()
       && Number.isInteger(section.totalMarks) && section.totalMarks > 0
+      && (section.allocationSource === undefined || section.allocationSource === 'scheme')
       && rows.length > 0 && rows.every(row => row.kind === 'point' && row.marks === null
         && !row.group && !row.permittedMarks && !row.parts && !row.route && !row.unprinted
         && row.verbatim.trim().length > 0 && row.verbatim !== NO_SCHEME_PUBLISHED

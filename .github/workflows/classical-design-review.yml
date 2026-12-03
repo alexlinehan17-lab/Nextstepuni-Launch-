@@ -6,57 +6,38 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  ordinary-2023-review:
+  reviewed-source-next:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - review: browser
-            batch: ordinary2023Labels
-          - review: browser
-            batch: ordinary2023Guidance
+        level: [higher, ordinary]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Verify the exact source controls in the approved component
-        if: matrix.review == 'browser'
-        run: npx --no-install vitest run test/classical2023OrdinaryLabels.test.tsx --maxWorkers=1
-      - name: Verify exact current approved frame and source overlays
-        run: |
-          python3 - <<'PYTHON'
-          import json,hashlib,pathlib
-          for file,expected in json.load(open('classical-review-inputs/current-design-labels2023-20261203.json'))['exactCurrentFrameFiles'].items():
-            assert hashlib.sha256(pathlib.Path(file).read_bytes()).hexdigest()==expected,file
-          for file,expected in json.load(open('classical-review-inputs/ordinary-2023-labels-provenance.json'))['exactSourceOverlays'].items():
-            assert hashlib.sha256(pathlib.Path(file).read_bytes()).hexdigest()==expected,file
-          replay=json.load(open('classical-review-inputs/numeric-completeness-integration-20261203.json'))
-          assert hashlib.sha256(pathlib.Path('components/MarkBank/SessionScreen.tsx').read_bytes()).hexdigest()==replay['qaSessionAfter']
-          PYTHON
+      - name: Verify own published numeric and conditional controls
+        run: npx --no-install vitest run test/classicalSourceApproved2023To2025.test.tsx test/conditionalAssessment.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Verify source cards and actual Atlas geometry in four modes
-        run: |
-          if [ '${{ matrix.review }}' = browser ]; then
-            node classical-review-inputs/verify-browser.mjs
-          else
-            node classical-review-inputs/verify-guidance-scroll.mjs
-          fi
+      - name: Review exact cards in the approved frame and complete settled source readers
+        run: node classical-next-review-inputs/verify.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-labels2023
-          CLASSICAL_BATCH: ${{ matrix.batch }}
+          CLASSICAL_NEXT_OUTPUT: ${{ runner.temp }}/classical-next-${{ matrix.level }}
+          CLASSICAL_NEXT_LEVEL: ${{ matrix.level }}
       - name: Retain every actual viewport and assessment check
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-approved-${{ matrix.batch }}-${{ matrix.review }}
-          path: ${{ runner.temp }}/classical-labels2023
+          name: classical-approved-next-${{ matrix.level }}
+          path: ${{ runner.temp }}/classical-next-${{ matrix.level }}
           retention-days: 7
