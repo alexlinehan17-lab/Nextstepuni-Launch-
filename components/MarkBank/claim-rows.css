@@ -125,6 +125,14 @@ legend.mb-scheme-label { padding: 0; margin-bottom: 6px; }
 .mb-scheme-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); min-width: 0; }
 .mb-scheme-group-name, .mb-criterion-name { min-width: 0; color: var(--ink-primary); font: 400 15px/21px var(--font-ui); overflow-wrap: anywhere; }
 .mb-scheme-group .mb-scheme-sub { margin: 0; }
+/* The scheme's own conditions on its marks (Classical Studies, #513): the scheme's secondary
+   lines and the flag check it already uses (.mb-language-flag). Each check is a 44px row
+   and its words are ink, because they are the thing the student answers. */
+.mb-conditions { display: grid; gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0 0 var(--space-3); border-bottom: 1px solid var(--hairline); }
+.mb-conditions .mb-scheme-sub { margin: 0; }
+.mb-conditions .mb-condition { min-height: 44px; margin: 0; align-items: center; color: var(--ink-primary); font: 400 15px/20px var(--font-ui); cursor: pointer; }
+.mb-conditions .mb-condition input { flex: 0 0 auto; width: 18px; height: 18px; margin: 0; }
+.mb-scheme-sub.mb-condition-limit { margin: var(--space-3) 0 0; }
 .mb-scheme-notes { margin: 0; padding-left: 18px; display: grid; gap: 3px; color: var(--ink-secondary); font: 400 13px/18px var(--font-ui); }
 .mb-scheme-notes--lines { padding-left: 0; }
 .mb-scheme-notes--lines > p { margin: 0; }
