@@ -73,6 +73,36 @@
       "mode": "exact source hunk",
       "old": "}\n\nexport function tariffReconciles(card: SecCard): boolean {\n  if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5\n    || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length\n    || !card.extraneousMaterialRule.schemePages.every(page => Number.isInteger(page) && page > 0)\n",
       "new": "}\n\nexport function tariffReconciles(card: SecCard): boolean {\n  if (isPointCard(card) && conditionalMarksFault(card)) return false;\n  if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5\n    || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length\n    || !card.extraneousMaterialRule.schemePages.every(page => Number.isInteger(page) && page > 0)\n"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "mode": "exact unit-count source hunk",
+      "old": "import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet } from '../../utils/markBankConditionalMarks.mjs';\n",
+      "new": "import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet, conditionalUnitLimit } from '../../utils/markBankConditionalMarks.mjs';\n"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "mode": "exact unit-count source hunk",
+      "old": "                            </label>\n                          ))}\n                          <p style={{ margin: '10px 0 0', color: MUTED }}>These checks carry no marks. Changing a check clears the affected awards so you can assess them again.</p>\n                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.rows.map(limit => (\n                            <p key={limit.rowId} style={{ margin: '8px 0 0', color: INK_2 }}>{limit.guidanceWithoutAll}</p>\n                          ))}\n",
+      "new": "                            </label>\n                          ))}\n                          <p style={{ margin: '10px 0 0', color: MUTED }}>These checks carry no marks. Changing a check clears the affected awards so you can assess them again.</p>\n                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.unitGroups?.map(group => (\n                            <p key={group.rowIds.join(':')} style={{ margin: '8px 0 0', color: INK_2 }}>{group.guidanceWithoutAll}</p>\n                          ))}\n                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.rows.map(limit => (\n                            <p key={limit.rowId} style={{ margin: '8px 0 0', color: INK_2 }}>{limit.guidanceWithoutAll}</p>\n                          ))}\n"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "mode": "exact unit-count source hunk",
+      "old": "                        const id = rowId(row, i);\n                        const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);\n                        const routeHead = routeHeadAt(assessmentCard.rows, i);\n                        return (\n                          <React.Fragment key={id}>\n                          {taskGroup && (\n",
+      "new": "                        const id = rowId(row, i);\n                        const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);\n                        const routeHead = routeHeadAt(assessmentCard.rows, i);\n                        const unitLimit = conditionalUnitLimit(assessmentCard, row, rowClaims);\n                        return (\n                          <React.Fragment key={id}>\n                          {taskGroup && (\n"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "mode": "exact unit-count source hunk",
+      "old": "                            </h3>\n                          )}\n                          {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}\n                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView\n                            row={assessmentCard.conditionalMarks ? { ...row, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : row} id={id} index={i}\n                            wholeResponse={wholeResponseAssessment}\n",
+      "new": "                            </h3>\n                          )}\n                          {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}\n                          {unitLimit && <p style={{ margin: '12px 0 0', color: INK_2 }}>\n                            Only {unitLimit.maximumPositiveWithoutAll} units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.\n                          </p>}\n                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView\n                            row={assessmentCard.conditionalMarks ? { ...row, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : row} id={id} index={i}\n                            wholeResponse={wholeResponseAssessment}\n"
+    },
+    {
+      "file": "types/markBank.ts",
+      "mode": "exact unit-count source hunk",
+      "old": "    requirements: Array<{ id: string; label: string }>;\n    sourceText: string;\n    rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;\n  };\n  /** Source-reviewed examples for a whole-response assessment. These rows are\n   * reading material, not required parts or individually claimable answers. */\n",
+      "new": "    requirements: Array<{ id: string; label: string }>;\n    sourceText: string;\n    rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;\n    /** A published limit on the number of credited units, not their summed marks.\n     * Units retain their own scalar award ranges; zero does not use a unit. */\n    unitGroups?: Array<{ rowIds: string[]; maximumPositiveWithoutAll: number; guidanceWithoutAll: string }>;\n  };\n  /** Source-reviewed examples for a whole-response assessment. These rows are\n   * reading material, not required parts or individually claimable answers. */\n"
     }
   ]
 }

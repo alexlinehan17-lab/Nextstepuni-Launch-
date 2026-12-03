@@ -1,13 +1,13 @@
-name: Conditional 2024 assessment approved review
+name: Conditional unit count approved review
 permissions:
   contents: read
 on:
   push:
-    branches: [codex/markbank-conditional-2024-design-qa-20261203]
+    branches: [codex/markbank-unit-count-design-qa-20261203]
 jobs:
   conditional-review:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -19,7 +19,7 @@ jobs:
       - run: npm ci
       - run: git fetch origin 61112f0197da9e75e0c52bb97b62501f8e733b96 --depth=1
       - name: Check scoring inside the approved component
-        run: npx --no-install vitest run test/conditionalAssessment2024.test.tsx test/conditionalAssessment.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/conditionalUnitCount.test.tsx test/conditionalAssessment2024.test.tsx test/conditionalAssessment.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/conditional-browser" --no-package-lock --ignore-scripts playwright@1.63.0

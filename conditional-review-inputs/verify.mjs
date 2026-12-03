@@ -8,9 +8,12 @@ import { pathToFileURL } from 'node:url';
 const integration = JSON.parse(await readFile('conditional-review-inputs/integration.json'));
 const replay = JSON.parse(await readFile('conditional-review-inputs/replay.json'));
 const cards = JSON.parse(await readFile('conditional-review-inputs/cards.json'));
-assert.equal(cards.length, 1);
-assert.equal(cards[0].id, 'clas-2024-ol-q13');
-assert.deepEqual(cards[0].conditionalMarks.rows.map(row => row.maximumWithoutAll), [15, 14]);
+assert.deepEqual(cards.map(card => card.id), ['clas-2023-hl-q12', 'clas-2023-hl-q13', 'clas-2023-hl-q14', 'clas-2023-hl-q16']);
+for (const card of cards.filter(card => card.conditionalMarks)) {
+  assert.deepEqual(card.conditionalMarks.rows.map(row => row.maximumWithoutAll), [10]);
+  assert.deepEqual(card.conditionalMarks.unitGroups[0].rowIds, ['p1', 'p2', 'p3', 'p4']);
+  assert.equal(card.conditionalMarks.unitGroups[0].maximumPositiveWithoutAll, 3);
+}
 const hash = data => createHash('sha256').update(data).digest('hex');
 for (const [file, expected] of Object.entries({ ...integration.frame, ...integration.application })) assert.equal(hash(await readFile(file)), expected, file);
 assert.equal(hash(await readFile('conditional-review-inputs/cards.json')), integration.cardsSha256);
@@ -142,49 +145,59 @@ try {
     assert.equal(text.replace(/\s+/g, ' ').trim(), card.questionText.replace(/\s+/g, ' ').trim());
     if (flow === 'normal') { await sweep(frame, `${name}-question`); await readSource(frame, card, card.sourceMaterial, `${name}-paper`); }
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
-    const groups = frame.getByRole('group', { name: /^Marks for / }); assert.equal(await groups.count(), 2);
+    const groups = frame.getByRole('group', { name: /^Marks for / }); assert.equal(await groups.count(), 5);
     const full = frame.getByRole('button', { name: 'Select full marks', exact: true });
     const guidance = flow === 'normal' ? frame.locator('#mark-bank-grade-guidance') : frame.locator('.sq-question-actions > span');
     const award = async (index, mark) => groups.nth(index).getByRole('button', { name: new RegExp(`^Award ${mark} marks for `) }).click();
-    const captureControls = async state => { for (let i = 0; i < 2; i++) { await groups.nth(i).scrollIntoViewIfNeeded(); await capture(`${name}-${state}-control-${i}`); } };
+    const captureControls = async state => { for (let i = 0; i < 5; i++) { await groups.nth(i).scrollIntoViewIfNeeded(); await capture(`${name}-${state}-control-${i}`); } };
     if (flow === 'normal') { await sweep(frame, `${name}-scheme-untouched`); for (const material of card.additionalSourceMaterials) await readSource(frame, card, material, `${name}-scheme-reader`); }
     if (card.conditionalMarks) {
       const conditions = frame.getByRole('region', { name: 'Conditions for the published marks' });
       const checks = conditions.getByRole('checkbox'); assert.equal(await checks.count(), 2);
+      for (let i = 0; i < 2; i++) assert.equal(await checks.nth(i).getAttribute('aria-label'), card.conditionalMarks.requirements[i].label);
       assert.equal(await full.isDisabled(), true);
-      assert.equal(await groups.nth(0).getByRole('button', { name: /^Award 16 marks/ }).count(), 0);
-      assert.equal(await groups.nth(1).getByRole('button', { name: /^Award 15 marks/ }).count(), 0);
-      await award(0, 15); await award(1, 14); await captureControls('lower-29');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 29 of 50 marks/ : /29 \/ 50 self-assessed marks/);
+      assert.equal(await groups.nth(4).getByRole('button', { name: /^Award 11 marks/ }).count(), 0);
+      // Three positive units exhaust the published count even at only 9 marks.
+      await award(0, 3); await award(1, 3); await award(2, 3);
+      assert.equal(await groups.nth(3).getByRole('button').count(), 1);
+      const blocked = frame.getByText('Only 3 units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.', { exact: true });
+      await blocked.scrollIntoViewIfNeeded(); await capture(`${name}-three-low-units-block-fourth`);
+      await award(3, 0); await award(4, 10);
+      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 19 of 80 marks/ : /19 \/ 80 self-assessed marks/);
+      // Credit a different unit explicitly; neither a fourth low award nor a silent best-three choice.
+      await award(0, 0); await award(3, 15); await award(1, 15); await award(2, 15);
+      assert.equal(await groups.nth(0).getByRole('button').count(), 1);
+      await captureControls('reassigned-three-units-55');
+      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 55 of 80 marks/ : /55 \/ 80 self-assessed marks/);
       await checks.nth(0).click(); assert.equal(await full.isDisabled(), true);
-      for (let i = 0; i < 2; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
+      for (let i = 0; i < 5; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
       await conditions.scrollIntoViewIfNeeded(); await capture(`${name}-one-confirmation`);
       await checks.nth(1).click(); assert.equal(await full.isDisabled(), false);
-      await full.click(); await captureControls('both-full-50');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 50 of 50 marks/ : /50 \/ 50 self-assessed marks/);
+      await full.click(); await captureControls('both-full-80');
+      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 80 of 80 marks/ : /80 \/ 80 self-assessed marks/);
       await checks.nth(0).click();
-      for (let i = 0; i < 2; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
+      for (let i = 0; i < 5; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
       assert.match(await guidance.innerText(), /assessment is not finished|Assessment not finished/);
       await guidance.scrollIntoViewIfNeeded(); await capture(`${name}-changed-pending`);
-      await award(0, 0); await award(1, 0); await captureControls('explicit-zero');
+      for (let i = 0; i < 5; i++) await award(i, 0);
+      await captureControls('explicit-zero');
     } else {
       assert.equal(await frame.getByRole('region', { name: 'Conditions for the published marks' }).count(), 0); assert.equal(await full.isDisabled(), false);
-      assert.equal(await groups.nth(0).getByRole('button', { name: /^Award 11 marks/ }).count(), 0);
-      await full.click(); await captureControls('own-full-30');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 30 of 30 marks/ : /30 \/ 30 self-assessed marks/);
+      await full.click(); await captureControls('unconditional-full-80');
+      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 80 of 80 marks/ : /80 \/ 80 self-assessed marks/);
     }
     await guidance.scrollIntoViewIfNeeded();
     const geometry = await guidance.evaluate(el => { const r = el.getBoundingClientRect(); const hit = document.elementFromPoint(r.left + Math.min(r.width / 2, 70), r.top + r.height / 2); return { top: r.top, bottom: r.bottom, viewport: window.innerHeight, unobscured: Boolean(hit && el.contains(hit)), overflow: document.documentElement.scrollWidth > window.innerWidth + 1, font: getComputedStyle(el).fontFamily }; });
     assert.ok(geometry.top >= 0 && geometry.bottom <= geometry.viewport && geometry.unobscured && !geometry.overflow, JSON.stringify(geometry)); assert.match(geometry.font, /Diatype/);
     await capture(`${name}-final-guidance`);
     await frame.getByRole('button', { name: flow === 'normal' ? 'Got it' : 'See review summary', exact: true }).click();
-    const expected = { cardId: card.id, grade: flow === 'normal' || !card.conditionalMarks ? 'got' : 'missed', marksClaimed: card.conditionalMarks ? 0 : 30, marksAvailable: card.totalMarks };
+    const expected = { cardId: card.id, grade: flow === 'normal' || !card.conditionalMarks ? 'got' : 'missed', marksClaimed: card.conditionalMarks ? 0 : 80, marksAvailable: card.totalMarks };
     const observed = await frame.evaluate(() => ({ grades: window.__conditionalReview.grades, finishes: window.__conditionalReview.finishes }));
     assert.deepEqual(observed, { grades: [expected], finishes: [[expected]] });
     results.push({ name, card: card.id, width, theme, flow, geometry, expected });
     await writeFile(resolve(output, 'progress.json'), JSON.stringify({ integration, results, errors, writes, images }, null, 2));
   }
-  assert.equal(results.length, 8); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
+  assert.equal(results.length, 32); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
 } catch (error) { errors.push(error.stack || String(error)); if (page) await page.screenshot({ path: resolve(output, 'failure.png') }).catch(() => {}); throw error;
 } finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ integration, results, errors, writes, images, serverLog }, null, 2)); await browser.close(); server.kill('SIGTERM'); }
 console.log(JSON.stringify({ cases: results.length, images: images.length, errors, writes }));
