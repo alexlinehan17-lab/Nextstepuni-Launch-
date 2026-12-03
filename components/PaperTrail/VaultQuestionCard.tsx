@@ -354,7 +354,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   // Parts under several headings: the parts filed here lead. Every part under this heading: the printed question stays
   // whole, with its choice and marks, and one link opens exactly its own cards in the Mark Bank.
   const parts = splitParts && topicId ? <div className="ta-paper"><PartsOnThisTopic sibling={sibling} topicId={topicId} onOpenTopic={onOpenTopic} /></div>
-    : practice.cardIds.length > 0 ? <PracticeLink cardIds={practice.cardIds} /> : null;
+    : practice.cardIds.length > 0 ? <div className="ta-parts"><PracticeLink cardIds={practice.cardIds} /></div> : null;
   // How the marks are given (the Marking Lens): today's words, on the page in ink.
   const lensBlock = lens ? (
     <div className="ta-lens">
