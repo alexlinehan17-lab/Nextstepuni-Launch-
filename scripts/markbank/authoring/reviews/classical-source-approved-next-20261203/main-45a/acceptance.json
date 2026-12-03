@@ -1,0 +1,151 @@
+{
+  "at": "2026-12-03T14:35:29.004841+00:00",
+  "status": "LOCAL_FINAL_MAIN_INTEGRATION_PASS",
+  "previousAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "mainIntegratedOnce": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "incomingChanges": "21 evidence-only paths relative to prior integrated 98972; historical squash conflicts resolved with source bytes preserved and all generated files rebuilt by canonical commands.",
+  "nonEvidenceDifferencesFromAcceptedHead": [],
+  "canonicalCards": 718,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 743,
+    "excluded": 22,
+    "open": 1834
+  },
+  "tests": {
+    "passed": 770,
+    "suites": 24,
+    "skippedInFullRun": 1,
+    "atlasPresenceSeparatePassed": 1,
+    "atlasPresenceFilteredOut": 5
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "unchangedAcceptedInputs": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "c4fb34f0bd133c80565be13f15f0f19e2baf382a022f44c0c25b84a96b7f9897",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "0972de6438f207b4fb1c64aae2c86d7f1159ca1d47fade9e5592a22fee1b1739",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "862a0a2ae729d4c404abb6e1b368cab678b81472d8bfa55e8a48293f4554a6aa",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "42e70817647a8e045fb6a4f678f7de2d0f344b978e1f0d3e343a51301086f725",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "2de7dbb487a3eed2933371a6bc3c7a5d0dd017a8c29ff46490bd086a6f2b0952",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "6fb366f830f30e9ac1fc556e5930ddb7e48361bc3b62e49ececc9e16433a77bc",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "3298990dac48f79344ad24df01b5a5e30027660175671198180007a34a42ab29",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "test/fixtures/classicalConditionalAssessment2023.json",
+      "sha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "test/classicalSourceApproved2023To2025.test.tsx",
+      "sha256": "d354fa5baed84b9e53d08ad528c074c879fa2a9b53ecbd94044f7e0768b34995",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    },
+    {
+      "path": "test/conditionalAssessment.test.tsx",
+      "sha256": "9c10ede3676d61aac43da43c91fcd0ca7a27c5c9d1b91f1be92b9c243cacbe62",
+      "exactAcceptedHead": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd"
+    }
+  ],
+  "baselineExit120": "Expected existing incomplete subject reconciliation; no completion claim.",
+  "rawLogs": [
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "fb5ea20be38ca056430ca226e2a96409293ac669b6ca23a425c56164d0033605"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "520050d90876b85c45448c2c866a934c67ca7c15006e2346d338598f8c29a2ab"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "c4dd810fd9f1123b3e6d702fe37164cbb3377938a5c96fa2ff9ef4f83e9bdac6"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "5433cc86bad6853d7512d2b42425c89e54fdbb64e665e9456f3d352526b514a9"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "21f380323be03ed6b1769ffb8edff666b34330974af2fabdaf848cd44e3c6b41"
+    }
+  ],
+  "wholeVisual": {
+    "status": "PASS",
+    "sha256": "1c5c8bdffe6918f94b1fb8c45a11f78ee5660b4284ed42d01d6cfc6dbc723b68",
+    "nativeSheetsActuallyViewed": 423,
+    "rawHashesVerified": 3004,
+    "distinctImagesRepresented": 1572,
+    "browserCasesPassed": 104
+  },
+  "independentPredecessorBinding": {
+    "file": "classical512-7c9-evidence-successor-and-owner-whole-binding-20261203.json",
+    "sha256": "bbb62b274d7eea75c55f86ca788a0b26e9cf90ee8db21320900c6bac281edca1"
+  },
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for 509 owner and independent actual live acceptance, latest-head required CI and independent evidence-successor binding. No QA/design merge."
+}
