@@ -439,7 +439,7 @@
    "button": 1
   },
   "components/journey/paper/MapControls.tsx": {
-   "button": 12,
+   "button": 10,
    "pop-up": 1
   },
   "components/journey/visitors/VisitorPanel.tsx": {

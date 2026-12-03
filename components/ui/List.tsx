@@ -181,12 +181,15 @@ export interface PressBoxProps {
   /** Not pressable for a moment, with its reason shown inside it (a Launchpad tool while the
    *  student's profile loads: "Checking your profile…"). Never silent. */
   disabled?: boolean;
+  /** The id of words inside the box that a screen reader should hear after its `label` (a tile
+   *  card's price and "Save 35 more JP"): a label alone would hide them. */
+  describedBy?: string;
   className?: string;
 }
 
 /** A box you press (level 1): a line; it looks pressed when pressed. */
-export function PressBox({ children, onPress, href, label, expanded, pressed, disabled, className = '' }: PressBoxProps) {
+export function PressBox({ children, onPress, href, label, expanded, pressed, disabled, describedBy, className = '' }: PressBoxProps) {
   const classes = `ui-part ui-press ${className}`.trim();
-  if (href) return <a className={classes} href={href} aria-label={label}>{children}</a>;
-  return <button type="button" className={classes} onClick={onPress} aria-label={label} aria-expanded={expanded} aria-pressed={pressed} disabled={disabled}>{children}</button>;
+  if (href) return <a className={classes} href={href} aria-label={label} aria-describedby={describedBy}>{children}</a>;
+  return <button type="button" className={classes} onClick={onPress} aria-label={label} aria-describedby={describedBy} aria-expanded={expanded} aria-pressed={pressed} disabled={disabled}>{children}</button>;
 }

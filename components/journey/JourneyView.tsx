@@ -1,4 +1,4 @@
-import React, { useLayoutEffect, useMemo, useRef, useState } from "react";
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Compass, X } from "lucide-react";
 import type { NorthStar, UserProgress } from "../../types";
 import type { SessionUser } from "../../utils/authUtils";
@@ -7,7 +7,6 @@ interface CourseInfo {
   sectionsCount: number;
 }
 import JourneyWelcome from "./JourneyWelcome";
-import BuildDrawer from "./BuildDrawer";
 import KobraScope from "../approved-ui-runtime";
 import PageHeader from "../ui/PageHeader";
 import { TopBar } from "../ui/Bars";
@@ -68,6 +67,11 @@ import "./journey-frame.css";
 
 /** The four parts of the island, in its one selection bar. */
 type JourneySection = "island" | "build" | "fieldbook" | "year";
+/** Build's two steps (Alex, 3 Dec 2026: "For Build a screen of it's own – Yes A is the best, Shop, then island"):
+ *  the tiles, a page of their own under the island's bar; then the whole island with one slim bar to place the
+ *  chosen tile. Build from the bar opens the tiles; every other way in (a sticker's way, a visitor's wish, a tile's
+ *  "Build another") arrives on the island holding its tile, as it always has. */
+type BuildStep = "tiles" | "island";
 
 interface JourneyViewProps {
   onBack: () => void;
@@ -104,6 +108,18 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
     [camera, setCamera] = useState(defaultCamera),
     [group, setGroup] = useState<ShelfGroup>("All tiles"),
     [notice, setNotice] = useState<JourneyNotice | null>(null);
+  const [step, setStep] = useState<BuildStep>("tiles");
+  // Where focus goes once the step has changed: the bar's tile name after choosing a tile, the chosen tile after
+  // Change tile. The page of tiles stays drawn (out of sight) while the student is on the island.
+  const barName = useRef<HTMLHeadingElement>(null), tilesPage = useRef<HTMLElement>(null), focusAfter = useRef<BuildStep | null>(null);
+  useEffect(() => {
+    const target = focusAfter.current;
+    focusAfter.current = null;
+    if (target === "island") barName.current?.focus({ preventScroll: true });
+    const page = tilesPage.current;
+    if (target === "tiles" && page)
+      (page.querySelector<HTMLElement>('.tile-card[aria-pressed="true"]') ?? page.querySelector<HTMLElement>('.tile-shop-kinds > button[aria-pressed="true"]'))?.focus({ preventScroll: true });
+  }, [step]);
   const setBuilding = (value: boolean) => {
     if (value) setClassmate(null);
     setBuildingMode(value);
@@ -151,12 +167,16 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
     selected = tileById[chosen],
     kept = island?.kept ?? [];
   const claimedVisitors=island?.claimedVisitors??[];
+  // What is on the island already, for the tile cards' "On your island".
+  const ownedKinds = useMemo(() => new Set<string>((island?.tiles ?? []).filter(tile => !tile.wonderId).map(paperTileKind)), [island?.tiles]);
+  const placedWonders = useMemo(() => (island?.tiles ?? []).flatMap(tile => tile.wonderId ? [tile.wonderId] : []), [island?.tiles]);
   const waitingVisitors=island?journeyCrew.filter(crew=>!claimedVisitors.includes(crew.id)&&((island.metVisitors??[]).includes(crew.id)||visitorHasAnchor(island.tiles,crew.id))):[];
   const visiting=waitingVisitors.find(crew=>(island?.metVisitors??[]).includes(crew.id)&&visitorWishFulfilled(island!.tiles,crew.id))??waitingVisitors[0];
   const visitorAnchor=visiting?island?.tiles.find(tile=>!tile.wonderId&&tile.kind===visiting.anchor):undefined;
   const openVisitor=(id:CrewId,page:VisitorPage="visit")=>{setVisitor(id);setVisitorPage(page);setPanel("visitor");setNotice(null);};
-  const changeMode = (value: boolean) => {
+  const changeMode = (value: boolean, next: BuildStep = "tiles") => {
     setBuilding(value);
+    setStep(value ? next : "tiles");
     setCandidate(null);
     setEditing(null);
     setNotice(null);
@@ -166,6 +186,18 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
     setChosen(kind);
     setChosenWonder(null);
     setNotice(null);
+  };
+  /** A tile chosen on the page of tiles: back to the whole island to place it. */
+  const chooseFromTiles = (kind: TileKind) => {
+    choose(kind);
+    setStep("island");
+    focusAfter.current = "island";
+  };
+  /** Change tile: back to the tiles, to the kind, search and scroll place the student left. */
+  const changeTile = () => {
+    setNotice(null);
+    setStep("tiles");
+    focusAfter.current = "tiles";
   };
   const build = async () => {
     if (!candidate || !island) return;
@@ -228,7 +260,7 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
     setPanel("discovery");
   };
   const chooseWonder=(id:CrewId)=>{
-    setChosenWonder(id);setChosen("meadow");setGroup("Wonder tiles");setCandidate(null);setNotice(null);setPanel(null);setBuilding(true);
+    setChosenWonder(id);setChosen("meadow");setGroup("Wonder tiles");setCandidate(null);setNotice(null);setPanel(null);setBuilding(true);setStep("island");
     const existing=island?.tiles.find(tile=>tile.wonderId===id);
     if(existing) { const pos=centre(existing.q,existing.r);setCamera({...pos,y:pos.y-75,zoom:1}); }
   };
@@ -242,7 +274,7 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
       spot=slots.find(slot=>ordinary.some(tile=>tile.kind===crew.tile&&axialDistance(tile,slot)===1));
     }
     spot??=slots[0];
-    choose(kind);setGroup(groupFor(kind));setBuilding(true);setPanel(null);setCandidate(spot?.key??null);
+    choose(kind);setGroup(groupFor(kind));setBuilding(true);setStep("island");setPanel(null);setCandidate(spot?.key??null);
     if(spot)setCamera({x:spot.x,y:spot.y-75,zoom:1});
     setNotice({id:crypto.randomUUID(),title:`${crew.name}’s little wish.`,detail:kind===crew.tile?wishText(id):`Add ${crew.anchorLabel.toLowerCase()} to make a little room for ${crew.name}.`});
   };
@@ -330,6 +362,7 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
     const next = route.path[0];
     setPanel(null);
     setBuilding(true);
+    setStep("island");
     setChosen("meadow");
     setChosenWonder(null);
     setGroup("All tiles");
@@ -375,8 +408,9 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
   const treasureOpened = (island?.claimedCaches ?? []).includes(treasure);
   const discoveryKept = kept.includes(discovery as PaperDiscoveryId);
   const sheetFooter = sheetPanel === "tile" && buildable.some((t) => t.id === inspected)
-    ? <Button kind="main" size="lg" block arrow="forward" onClick={() => { choose(inspected); changeMode(true); setPanel(null); }}>{`Build another · ${tileById[inspected].price} JP`}</Button>
+    ? <Button kind="main" size="lg" block arrow="forward" onClick={() => { choose(inspected); changeMode(true, "island"); setPanel(null); }}>{`Build another · ${tileById[inspected].price} JP`}</Button>
     : sheetPanel === "points"
+      // "Find your next tile" holds no tile of its own: it opens the tiles, to find one.
       ? <Button kind="main" size="lg" block arrow="forward" onClick={() => { setPanel(null); changeMode(true); }}>Find your next tile</Button>
       : sheetPanel === "treasure"
         ? <Button kind="main" size="lg" block aria-busy={busy || undefined} unavailable={treasureOpened ? "Treasure collected: its two meadow tiles are on your shelf." : undefined}
@@ -469,47 +503,61 @@ export default function JourneyView({ user, onBack, hasSeenWelcome, onDismissWel
               </div>
             )}
           </div>
-          <BuildDrawer open={building} title={editing ? "Make room for something new." : "A little more of your world."}>
-            <TileShelf
+          {building && step === "island" && (editor ? (
+            <TileEditor
+              name={tileName(editor.tile)}
+              kind={paperTileKind(editor.tile)}
+              wonderId={editor.tile.wonderId}
+              replaceName={chosenWonder ? crewById[chosenWonder].wonder : selected.name}
+              replaceNote={editor.replaceNote}
+              replaceBlock={editor.replaceBlock}
+              removeNote={editor.removeNote}
+              removeBlock={editor.removeBlock}
+              note={editor.note}
+              busy={busy}
+              onReplace={() => void replaceTile()}
+              onUndo={() => void undo()}
+              canUndo={!!world.history.length}
+              onRemove={() => void removeTile()}
+              onClose={() => setEditing(null)}
+              onChangeTile={changeTile}
+              phone={phone}
+              nameRef={barName}
+            />
+          ) : (
+            <Placement
+              world={world}
               chosen={chosen}
               chosenWonder={chosenWonder}
-              wonders={claimedVisitors}
-              onChooseWonder={chooseWonder}
-              onChoose={choose}
-              balance={balance}
-              credits={world.credits}
-              group={group}
-              setGroup={setGroup}
-              orientation="row"
+              candidate={candidate}
+              onPlace={() => void build()}
+              onUndo={() => void undo()}
+              onChangeTile={changeTile}
+              busy={busy}
+              phone={phone}
+              nameRef={barName}
             />
-            {editor ? (
-              <TileEditor
-                name={tileName(editor.tile)}
-                replaceName={chosenWonder ? crewById[chosenWonder].wonder : selected.name}
-                replaceNote={editor.replaceNote}
-                replaceBlock={editor.replaceBlock}
-                removeNote={editor.removeNote}
-                removeBlock={editor.removeBlock}
-                note={editor.note}
-                busy={busy}
-                onReplace={() => void replaceTile()}
-                onUndo={() => void undo()}
-                canUndo={!!world.history.length}
-                onRemove={() => void removeTile()}
-                onClose={() => setEditing(null)}
-              />
-            ) : (
-              <Placement
-                world={world}
+          ))}
+          {building && (
+            <section ref={tilesPage} className={`jm-page jm-tiles${step === "tiles" ? "" : " is-away"}`}
+              aria-label="Tile collection" inert={step !== "tiles"}>
+              <TileShelf
+                title={editing ? "Make room for something new." : "A little more of your world."}
+                line="Choose a tile, tap an open corner, then confirm."
                 chosen={chosen}
                 chosenWonder={chosenWonder}
-                candidate={candidate}
-                onPlace={() => void build()}
-                onUndo={() => void undo()}
-                busy={busy}
+                wonders={claimedVisitors}
+                placedWonders={placedWonders}
+                owned={ownedKinds}
+                onChooseWonder={id => { chooseWonder(id); focusAfter.current = "island"; }}
+                onChoose={chooseFromTiles}
+                balance={balance}
+                credits={world.credits}
+                group={group}
+                setGroup={setGroup}
               />
-            )}
-          </BuildDrawer>
+            </section>
+          )}
           {inPlace && (
             <section className="jm-page" aria-label={section === "fieldbook" ? "Your fieldbook" : "Your year"}>
               <div className="jm-page-col">
