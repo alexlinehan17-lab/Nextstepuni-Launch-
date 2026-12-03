@@ -1,0 +1,7 @@
+{
+  "status": "ALL_FOUR_ORIGINAL_QUESTION_TEXTS_EXACT_IGNORING_WHITESPACE_ONLY",
+  "sourceProposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "stableRepairStemAndQuestionExact": true,
+  "sourceReferences": "Original14regions; Q10b retains common instruction and each own two slots; Q13 strips only header/printedtotal from prose.",
+  "runtimeImported": false
+}

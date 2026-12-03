@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T11:02:48.404918+00:00",
+  "scope": "Six remaining2025Higher extended tasks11b and12\u201316; no runtime changes",
+  "originalPages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/source-pages.json",
+  "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/source-inputs.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "All six independent boundaries/filings/questions agreed. Exact successor removes only the extra word of from six H6\u20138 descriptors per60380685. Compare successor and original source for exact acceptance. Higher Q12 THREE-unit/Low12 runtime still gated; no import.",
+  "runtimeImported": false,
+  "exactProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/cards-source-proposal.json",
+  "exactProposalSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+  "sourceRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/regions.json",
+  "questionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/question-text-verification.json",
+  "all25Categories": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/audit-25-source-checks.json",
+  "wordCorrectionSuccessor": "guidance-word-successor.json"
+}

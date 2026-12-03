@@ -1,0 +1,94 @@
+{
+  "at": "2026-12-03T09:13:35.334374+00:00",
+  "frozenBeforeOpeningAuthorFilingsOrCards": true,
+  "sourcePagesActuallyViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-18.png",
+      "sha256": "3ada7534789e90e63db355b9c4f6cd9216f70126cf171aae5cb85a32251839ae"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-21.png",
+      "sha256": "da97b413d75129ac4310ec3a12d9e3768bab4b4294ea8346459c27b286ea18e9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-11.png",
+      "sha256": "ee5e87fe271c918a37749be9311ca65820d13037505eccbe0008f522b75409bd"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-12.png",
+      "sha256": "363e92988e0d8b0a1644a21acd9fa2176e5c41c8302c021f4aae484828ce721c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-13.png",
+      "sha256": "953850ec8629b78f05926cc43cc7aea41237dd1df774d40bd91d6ccafb0f9a99"
+    }
+  ],
+  "tasks": [
+    {
+      "question": "Q11(b)",
+      "headings": [
+        "classical-studies-ordinary-greek-drama",
+        "classical-studies-ordinary-temples"
+      ],
+      "canonicalTopics": [
+        "classical-studies-1-1",
+        "classical-studies-3-1"
+      ],
+      "boundary": "One30mark choice card containing all three printed alternatives and their original full text. Each alternative itself allows either Theatre or Parthenon. Same two-topic scope and same10+20 grid: no route expansion or rewriting to name one option.",
+      "marks": 30
+    },
+    {
+      "question": "Q12",
+      "headings": [
+        "classical-studies-ordinary-greek-drama"
+      ],
+      "canonicalTopics": [
+        "classical-studies-1-2"
+      ],
+      "boundary": "One whole50mark response containing parts(a)and(b), precise Medea/Philoctetes choice, opinion and text-reference dependency. No per-play or per-part expansion.",
+      "marks": 50
+    },
+    {
+      "question": "Q13",
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "canonicalTopics": [
+        "classical-studies-3-0"
+      ],
+      "boundary": "One whole50mark response, both(a)and(b), at-least-one moment and at-least-one Strand, open course examples not enumerated into alternatives.",
+      "marks": 50
+    },
+    {
+      "question": "Q14",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "canonicalTopics": [
+        "classical-studies-2-4",
+        "classical-studies-2-2"
+      ],
+      "boundary": "One whole50mark response with both author bias/favouritism and own opinion of character supported by text. Preserve Alexander-or-Caesar open alternatives.",
+      "marks": 50
+    },
+    {
+      "question": "Q16",
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ],
+      "canonicalTopics": [
+        "classical-studies-3-1"
+      ],
+      "boundary": "One whole50mark response; part(a) selects Pantheon or Erechtheion, part(b) explicitly refers to BOTH temples. No per-temple split or independently scored parts.",
+      "marks": 50
+    }
+  ],
+  "sourceContract": {
+    "q11b": "Local scheme11 explicitly gives Development10 (one unit) plus Quality20 =30. Keep complete source bands and later descriptor table exactly; disclose source mismatch because table13 labels11b\u201316 but contains31\u201350 bands. Never rescale or offer >30 for this part.",
+    "q12_13_14_16": "Development30 plus Quality20. Unless both parts addressed: at most ONE development unit, whose source maximum is15, and quality remains Low (max10). Once both parts addressed, maxima30/20 apply. Two unpriced confirmations may express this requirement; they must not invent per-part marks.",
+    "units": "One development unit means one relevant point with evidence and development, not one sentence or one part. The15 cap is a maximum, not automatic credit and not a compulsory15mark unit; other source structures10+10+10 and8+8+7+7 remain guidance.",
+    "transfer": "Relevant material may transfer between parts once; never double count. Part confirmations reflect addressed source tasks, not merely text entry.",
+    "zero": "Explicit0 remains available for both components; no blank numeric placement treated as an assessed zero."
+  },
+  "limitations": "STATUS disclosed the conditional-scoring proposal and Q11b descriptor conflict before this freeze; these are not claimed blind discoveries. Exact source was independently read; author files not opened."
+}

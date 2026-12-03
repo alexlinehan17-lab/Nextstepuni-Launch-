@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-03T10:43:51.821785+00:00",
+  "status": "PASS_Q10A_FINITE_POOL_FILING_ONLY",
+  "role": "Audit third reader aware of two agreeing proposals; bounded rule interpretation, not a new independent blind freeze",
+  "cardId": "clas-2024-ol-q10a",
+  "topicId": "classical-studies-0-0",
+  "additionalTopicIds": [
+    "classical-studies-1-2"
+  ],
+  "examTopicIds": [
+    "classical-studies-ordinary-world-of-heroes",
+    "classical-studies-ordinary-greek-drama"
+  ],
+  "reason": "Finite named pool spans heroic leaders and prescribed tragic characters.",
+  "sourceInputs": [
+    {
+      "kind": "paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "sha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+      "pages": [
+        14,
+        15,
+        21
+      ]
+    },
+    {
+      "kind": "scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "pages": [
+        3,
+        9,
+        11,
+        12
+      ]
+    }
+  ],
+  "pagesActuallyViewed": [
+    {
+      "role": "paper",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/paper-14.png",
+      "imageSha256": "72afcfe6837c8f98dc4b79522022c6661bacbcf9e659e6b8406333c3bada3fb9",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:24:52.627379+00:00",
+      "auditActuallyViewed": true
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 9,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-09.png",
+      "imageSha256": "58f224eb6652c03f1cb07a08bbc18683a36173b314eaeba2f29c2ab703ffa1c7",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:24:52.627379+00:00",
+      "auditActuallyViewed": true
+    }
+  ],
+  "catalogueCommit": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "catalogueFiles": {
+    "curriculum.ts": "7f0fce9008b10f8c394c63db6a8395658c3162f1246dfec5b6a3e2e0341ce53e",
+    "data/examTopics/classical-studies.json": "104f0a8291a82c99e967dab010b23969191f90ffa5a8f21394f2f2dc8ed66f76",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb"
+  },
+  "findings": [
+    "One fixed finite choose-one pool is printed: Aeneas, Odysseus, Neoptolemus, Jason, Creon. Keep all five and the power statement on the same stable card.",
+    "Scheme PDF9 (printed page4) gives one common10mark banded response for10(a); the30mark header is10(a)+20(b). Neither20marks nor architecture vocabulary belongs to10(a).",
+    "Two headings here represent the two source-explicit families in the single finite pool, following the choice rule in stage1/READING.md. They do not mean a candidate must answer both topics. No five-card fan-out or arbitrary per-character mark allocation.",
+    "The vague word power does not move these literary figures into the historical Alexander/Caesar heading; those leaders are explicitly10(b).",
+    "This differs from open-ended2023HigherQ12: that prompt names no finite text or genre pool. Its source cannot justify adding a second named genre solely because a possible answer could use it.",
+    "This receipt accepts only the10(a) boundary/filing and directly observed10mark correction. Full four-proposal content,2024conditional controls,canonical preservation,approved UI and release are separate gates."
+  ]
+}

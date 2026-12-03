@@ -1,0 +1,86 @@
+{
+  "frozenAt": "2026-12-03T09:56:46.183076+00:00",
+  "basis": "Own reading of six original full pages before any independent reader answers; canonical names checked in curriculum.ts/current registry",
+  "tasks": [
+    {
+      "id": "clas-2023-hl-q11b",
+      "boundary": "one choose-one task containing all three alternatives and Raeburn quotation",
+      "marks": 80,
+      "topicId": "classical-studies-1-2",
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "All three optional answers analyse the same prescribed tragedies under one grid."
+    },
+    {
+      "id": "clas-2023-hl-q12",
+      "boundary": "one open cross-strand father-son narrative response, never per-text combinations",
+      "marks": 80,
+      "topicId": "classical-studies-0-2",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-higher-world-of-heroes",
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Literary family relationships; exact question explicitly permits any of four Strands.",
+      "filingStatus": "PROVISIONAL: unrestricted cross-strand scope exceeds these two obvious literary headings; independent reconciliation required, not runtime accepted."
+    },
+    {
+      "id": "clas-2023-hl-q13",
+      "boundary": "one comparison of both temples and their architectural roles",
+      "marks": 80,
+      "topicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-higher-temples"
+      ],
+      "reason": "Both Temple of Vesta and Erechtheion are mandatory; one allocation."
+    },
+    {
+      "id": "clas-2023-hl-q14",
+      "boundary": "whole two-part Underworld comparison and heroic-values judgement",
+      "marks": 80,
+      "topicId": "classical-studies-0-3",
+      "additionalTopicIds": [
+        "classical-studies-0-4"
+      ],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Both epics required; literary Underworld comparison, not funerary ritual."
+    },
+    {
+      "id": "clas-2023-hl-q15",
+      "boundary": "one open Alexander-or-Caesar military leadership evaluation",
+      "marks": 80,
+      "topicId": "classical-studies-2-1",
+      "additionalTopicIds": [
+        "classical-studies-2-2"
+      ],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Military outcome and leadership character; open event choices stay together."
+    },
+    {
+      "id": "clas-2023-hl-q16",
+      "boundary": "whole Crito analysis and personal judgement with both parts",
+      "marks": 80,
+      "topicId": "classical-studies-3-3",
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Personal responsibility, justice and Socrates punishment in prescribed Crito."
+    }
+  ],
+  "scoringObservations": [
+    "All six share development60 plus quality20; exact four15mark development units P1-P4, with source example allowing continuation of a previous point. Never four required DIFFERENT topics.",
+    "Published unit bands14-15,12-13,10-11,3-9; no1-2 development band printed. Confirm explicit0 basis from annotation page before proposal.",
+    "Quality16-20,11-15,1-10; complete combined80 descriptor table must be labelled combined, not quality20.",
+    "Subdivided full-question condition limits unaddressed answers to three development units and Low Quality10; not merely45 aggregate from four units.",
+    "Scheme names13 and16 as subdivided, while printed(a)/(b) are14 and16. Preserve and explicitly explain original mismatch; Q13 requires both temples/roles/architecture. Shared owner contract review required."
+  ],
+  "runtimeImported": false,
+  "independentAccepted": false
+}

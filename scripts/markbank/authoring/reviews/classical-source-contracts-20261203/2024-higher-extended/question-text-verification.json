@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-03T10:57:32.450997+00:00",
+  "status": "PASS",
+  "method": "Exact original region versus authored question; ignore whitespace only; omit printed Question heading and separate 80-mark label represented by the fixed tariff. No word or punctuation normalization.",
+  "checks": [
+    {
+      "id": "clas-2024-hl-q11b",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "a808d073221262a8d5fb43779e2917b91e63a715dc6839e98ad3741574c71225",
+      "originalRegionKeys": [
+        "q11b-quotation",
+        "q11b-question"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q12",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "65f466219ec8064a126ac5b068c2eac4094f273e97e4b5179d686061a0fac19d",
+      "originalRegionKeys": [
+        "q12-question"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q13",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "e49f8a9d03deb8baa006251625d3bb96ede53d4f034f521f2773e9c436b088eb",
+      "originalRegionKeys": [
+        "q13-question"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q14",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "3acb426ed2ce29859b44c20e22cc1ea6680bcfabd31cd21ab805ea08fc4b7aee",
+      "originalRegionKeys": [
+        "q14-question"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q15",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "e575d1a71a6eeb42d19ce646bbc3994f927f2d4d17ef8a4c85344d395ac63c07",
+      "originalRegionKeys": [
+        "q15-question"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "a3eb2763a113805da7efe02ba5ab51b69c6384abe35ac29996e691fd97c51dca",
+      "originalRegionKeys": [
+        "q16-question"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "at": "2026-12-03T10:48:52.422387+00:00",
+  "status": "PASS_EXACT_FOUR_SOURCE_PROPOSALS_2024_CONDITIONAL_RUNTIME_PENDING",
+  "proposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "independentBoundaryContractSha256": "5323ce1cf3db3820c77b5a5845192bf243a22bd3dfd03ebb67cc6101d8d3fdd9",
+  "q10aFilingAdjudicationSha256": "20004bf199020ebef6fb311a3e67ec5ad8efda692bb26415d1dc1f652b710dc7",
+  "fullPagesPreviouslyActuallyViewed": 7,
+  "additionalDonorSchemePageActuallyViewed": {
+    "pdfPage": 10,
+    "imageSha256": "9d05d83bcc03a358d3aa58d95d6d164c8a6a00c16818135816b189a6007adef8"
+  },
+  "regionsActuallyViewedThisReview": [
+    {
+      "key": "q10a-question",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q10a-question.png",
+      "imageSha256": "fe5bec1bf2ee130768499bb15f0f6a3a4409c6c7bbe412ae64a4f0b4e7341586"
+    },
+    {
+      "key": "q10b-instruction",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q10b-instruction.png",
+      "imageSha256": "59371c3ad73b7864a3a4893eebfe747bbe2195633d5380ce944927dbfcc65724"
+    },
+    {
+      "key": "alexander-1",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/alexander-1.png",
+      "imageSha256": "76e1e04a616ed3736a44479089ffec944d76ee50071b4c12ba08f7a5aebbfcf6"
+    },
+    {
+      "key": "alexander-2",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/alexander-2.png",
+      "imageSha256": "349f1b3b28db1eb0dd531c27fc2b69034af85d64dd816e126349bacdfe17fcd1"
+    },
+    {
+      "key": "caesar-1",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/caesar-1.png",
+      "imageSha256": "9a7264d833a461d809e8c1b7437098b640c96ca8c64f58803cf9d7da44d51afc"
+    },
+    {
+      "key": "caesar-2",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/caesar-2.png",
+      "imageSha256": "e336084487b212e0864bd4f995da577f7daf68d7ed2860e29c6e220b5ae8ebe9"
+    },
+    {
+      "key": "q13-question",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q13-question.png",
+      "imageSha256": "7564fed9a9aa0a1c8dba38d4a6fdfa58f5d508b1c6011bd437da06f1f1145f82"
+    },
+    {
+      "key": "q10a-guidance",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q10a-guidance.png",
+      "imageSha256": "9630b41172f1fe2d72648fd2db948416174c0684371e59d384aebbadad190487"
+    },
+    {
+      "key": "q10b-guidance",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/q10b-guidance.png",
+      "imageSha256": "2cf62c1b5d8b423151ed8d8037a15bc4fddcb107903389d85083a1d18eeaca65"
+    },
+    {
+      "key": "allocation-conditions",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/allocation-conditions.png",
+      "imageSha256": "b7c939b81085de2b0094670ac6175fdc936cac1736e5639a1649deab59455ee6"
+    },
+    {
+      "key": "development",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/development.png",
+      "imageSha256": "76c449a3117d7e8eae8c20c49f8a7f6418801a2be6c1bd7144848a1947ebe052"
+    },
+    {
+      "key": "quality",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/quality.png",
+      "imageSha256": "9d3f318efd931ae511a5cdf8455277d7ddb076a74421f04b84bc6944850843de"
+    },
+    {
+      "key": "combined-descriptors",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/combined-descriptors.png",
+      "imageSha256": "687f84cff2de95f7a41b44dbf15979c7d2ffe17f98b6c534ba368732dc1cc739"
+    },
+    {
+      "key": "zero-annotation",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/zero-annotation.png",
+      "imageSha256": "1d9ad7b6616e9bda34cc0230e701f77e943e600cead834b436422a1d009d6083"
+    }
+  ],
+  "checks": [
+    {
+      "id": "clas-2024-ol-q10a",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "fec6c61da59a57e12ffb2149eb544caddb1d370eee26dd1874e97467b5aa79c8"
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "42bc5450e8d4dc48dc775d4f896f1f5a53b0fefe29549e2c5c68fb37f8c9569e"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "bd7b467a9ce7fa4e7c2f9057ca7c9a18b4b0de43dbe0a3917720a4665cd77bd8"
+    },
+    {
+      "id": "clas-2024-ol-q13",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "c58f6b071f7db4ec57cbdf7c55fb23b1ef2cf422e7959d971edb2c040df9b8ab"
+    }
+  ],
+  "findings": [
+    "Q10a retains stable ID, concept, statement and all five named choices. Its own published 10-mark banded discussion replaces unrelated Q11a architecture and false 20-mark allocation.",
+    "Audit third-reader ruling accepts two discovery headings for this finite named choice pool. One response is required; the headings do not imply two required answers or five separately scored cards.",
+    "Q10b contains two separately priced leader tasks of 10 marks each, with exact 6+4 numeric criteria and relevant-example/detail guidance. Common printed instruction and each own two numbered response slots are retained. No factual answer list or first-correct tariff invented.",
+    "Q13 remains one complete 50-mark response. Exact 30 development +20 quality, flexible unit structures, development bands, 2024 Low1–14 and Good15–20 bands, transfer without double count, and all four combined50 descriptors were read against the original regions."
+  ],
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Original paper and scheme PDFs/hash verified; no recording/video required. Printed source regions retained for every task.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Q10a own paper14/scheme9; leader10b instruction14 and own slots14/15, scheme9; Q13 paper21, scheme11/12; explicitZero scheme3. No Q11 architecture material.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "All seven full pages and fourteen exact regions actually viewed at native resolution. Runtime reader sizing awaits approved four-mode review.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Power statement and all five named men remain in Q10a. Both-leader common instruction plus own two slots remain in each Q10b task. Q13 retains Answer(a)and(b) and both complete asks.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Choose-one Q10a remains one common10mark pool. Separately published leader10+10 supports two Q10b tasks, each with6+4; Q13 remains one50mark dependent response.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill; printed numbered leader response slots retained as exact prompts, not scored factual answer guesses.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Complete source50mark descriptor table retained as prose and original source reader. No tabular cells omitted.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Q10b two numeric criteria reflect exact6+4 per leader; no first-correct rule, no four independent single-example cards. Q10a choices do not create five cumulative scores.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full relevant scheme guidance available with each independently practicable leader task. Q13 exact common conditions/development/quality/combined50bands retained; no unrelated Q11 pool.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Remove false original20mark/5each architecture note from existingQ10a. Keep source guidance and clearly label combined50descriptor meaning; review/runtime gates stay outside card text.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Published own totals Q10a10,Alexander10,Caesar10,Q13whole50. ExistingQ10a20 is wrong. Q13 incomplete means ONE development unit<=15 plus quality<=14, fixed50 denominator.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawings needed for these asks. SourceZero text retained; no substituted question image or leaked answer graphic.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Explicitzero and exact banded numeric awards. Q13 own2024 Low1–14/Good15–20, not2023Low10. Untouched award remains pending; shared conditional runtime not yet imported.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Q13 all flexible structures15+15/10+10+10/8+8+7+7, development11–15/8–10/1–7, quality15–20/1–14 and four combined50bands retained. No invented model essay.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "ExistingQ10a cross-question contamination independently confirmed on original scheme9/10; stableID/concept/stem/question retained, only own allocation/guidance/filing corrected. All four exact prompts whitespace-only verified.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long Q13 guidance/readers require currentapproved phone/laptop light/dark scroll/pan review before release. Source acceptance does not claim visual acceptance.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No Maths content/formulas. Printed original sources retained without re-typeset mathematical claims.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "No vector glyphs. Original apostrophes, slash forms and names remain exact.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting content. Original man’s/candidate’s apostrophes preserved.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealed numeric awards and full guidance require approved four-mode review; no runtime screenshot acceptance yet.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No authored underline, custom frame or decorative accent rail. Original print emphasis remains in source readers.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Whole Q13fixed50 includes30development+20quality; conditionalONE-unit15 cap cannot be approximated by summing multiple smaller units. Leader Q10b separately published10 each.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No position/matching task. Q13 own unpriced confirmations cover(a)two responsibilities and(b)importance; changes must invalidate/reassess incompatible stored awards.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "All numericprices explicit. Audit thirdreader20004bf1 accepts finite namedchoicepool under0-0+1-2 fordiscovery; one10markcard. This differsfromopen HigherQ12, nottwo requiredanswers. Q13conditionalruntime remainsgated.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Q10a0..10; leadercriteria0..6+0..4; Q13development0..30 andquality0..20 only with supported ONE-unit/14conditional. Blank distinct from0; no full-mark bypass; exact tests still required.",
+      "scope": "Source review only; runtime/device acceptance not implied."
+    }
+  ],
+  "requiredBeforeRuntime": [
+    "Q13 needs sitting-specific conditional metadata: incomplete full task permits only ONE development unit up to15 plus quality up to14, fixed denominator50. Do not copy the 2023 quality10 cap or sum several small units under15.",
+    "Confirmations must be unpriced and specific to both own parts; changes invalidate and require reassessment of affected awards. Preserve explicit zero versus blank and block full-mark shortcuts.",
+    "Canonical output and preservation with only the explicit stable Q10a replacement; own Atlas headings and Practice links.",
+    "Current approved phone/laptop light/dark question, long guidance, source-reader and scoring review; latest main/checks, serialized merge and live proof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}
