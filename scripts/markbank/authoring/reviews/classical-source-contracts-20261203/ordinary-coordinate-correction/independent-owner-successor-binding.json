@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-03T15:28:10.682649+00:00",
+  "status": "PASS_EXACT_OWNER_COORDINATE_ONLY_SUCCESSOR_SOURCE_BINDING",
+  "correctedCardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+  "ownerContractSha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9",
+  "independentContractSha256": "d537e28a7d7b737df42d0cf08b276a402a3dd544a257b03375a744a9ee236d3d",
+  "uniqueRegions": 27,
+  "correctedReferences": 65,
+  "affectedCards": 12,
+  "higherCardsUnchanged": 4,
+  "questionScoringIdentityFilingChanges": 0,
+  "otherSevenPacketsOriginalEndpointTextChecks": 98,
+  "siblingCheckSha256": "f6fa1d1614b5964bf00a40806938cf7cea1f641886563f1a6f69c0aa4ef9fc34",
+  "supersedesForRuntimeUse": [
+    "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+    "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+    "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643"
+  ],
+  "scope": "Earlier original PDF image/text acceptance remains historical. Earlier a561 capture proves parity with malformed inputs only and is not release acceptance. Corrected compiled source/approved48Ordinary cases/latestmainCI/live gates still required."
+}

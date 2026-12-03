@@ -1,0 +1,1012 @@
+{
+  "at": "2026-12-03T15:25:29.943886+00:00",
+  "status": "INDEPENDENT_ORIGINAL_PDF_ENDPOINTS_FROZEN_BEFORE_OWNER_SUCCESSOR_COMPARISON",
+  "priorSourceHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "approvedRendererFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "approvedRendererSha256": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+  "rendererContract": "CropView subtracts x0 from x1 and y0 from y1. r is normalized x0,y0,x1,y1; it is not x,y,width,height.",
+  "priorAcceptedSourceSha256": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+  "correctedSourcePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-corrected-crop-source-20261203.json",
+  "correctedSourceSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+  "regions": [
+    {
+      "year": 2025,
+      "key": "q11b-question",
+      "kind": "paper",
+      "pdfPage": 15,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        54.0,
+        544.0,
+        266.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.251781
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.315914
+      ],
+      "maximumReconstructionErrorPoints": 0.00041200000003982495,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "6cad3aee0e3e87758b306ed09bcfc66909acddc877944cd4d7e007a7978c318e"
+    },
+    {
+      "year": 2025,
+      "key": "q12-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        85.0,
+        545.0,
+        139.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.10095,
+        0.828265,
+        0.064133
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.10095,
+        0.915628,
+        0.165083
+      ],
+      "maximumReconstructionErrorPoints": 0.0002023005371043496,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "e9e723be772c4e7de1ed8f1780155cd91404f48393e3482b8cbb344a58931ec4"
+    },
+    {
+      "year": 2025,
+      "key": "q13-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        175.0,
+        545.0,
+        227.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.207838,
+        0.828265,
+        0.061758
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.207838,
+        0.915628,
+        0.269596
+      ],
+      "maximumReconstructionErrorPoints": 0.0004040000000031796,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "a95ee430c5336b78058bacf3c4d18b2d4bbc083b5eba2e11426b0c54fc2b0b3a"
+    },
+    {
+      "year": 2025,
+      "key": "q14-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        266.0,
+        547.0,
+        320.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.315914,
+        0.831625,
+        0.064133
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.315914,
+        0.918988,
+        0.380048
+      ],
+      "maximumReconstructionErrorPoints": 0.0004159999999728825,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "4d5084b2fde062b858259f6df503e531f121919882956062b8a47409382cb58e"
+    },
+    {
+      "year": 2025,
+      "key": "q15-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        357.0,
+        547.0,
+        413.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.42399,
+        0.831625,
+        0.066508
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.42399,
+        0.918988,
+        0.490499
+      ],
+      "maximumReconstructionErrorPoints": 0.0004200000000196269,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "e8723ddda15b4c0ffe87991dfbe6bff998fc036775c9400b07ddc8a1b78b6ecb"
+    },
+    {
+      "year": 2025,
+      "key": "q16-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        449.0,
+        545.0,
+        503.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.533254,
+        0.828265,
+        0.064133
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.533254,
+        0.915628,
+        0.597387
+      ],
+      "maximumReconstructionErrorPoints": 0.0002023005371043496,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "68e4b4ea94cb84e295e77002a9481c2780c1ad9be3e79f130bcc6485c2b397a0"
+    },
+    {
+      "year": 2025,
+      "key": "q11b-allocation",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        274.0,
+        545.0,
+        387.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.325447,
+        0.828126,
+        0.134217
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.325447,
+        0.915474,
+        0.459664
+      ],
+      "maximumReconstructionErrorPoints": 0.0003326781616124208,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "f706e52a024f9d5f4674e41dd45e9da44fe1818915a218b92c9695de38890686"
+    },
+    {
+      "year": 2025,
+      "key": "q11b-development",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        409.0,
+        545.0,
+        606.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.233989
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.719783
+      ],
+      "maximumReconstructionErrorPoints": 0.00032382214357085104,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "cf58f20a04be8fc1cc6c6f9232ddecc949a4094f0636e32cf9a8c69536fd7609"
+    },
+    {
+      "year": 2025,
+      "key": "q11b-quality",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        615.0,
+        545.0,
+        777.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.730473,
+        0.828126,
+        0.192417
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.730473,
+        0.915474,
+        0.922891
+      ],
+      "maximumReconstructionErrorPoints": 0.0003749479370753761,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "d321881114217a1635db810928045a101a40d97aa99b347a765fbefde0b76ca3"
+    },
+    {
+      "year": 2025,
+      "key": "optional-allocation",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        51.0,
+        545.0,
+        163.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ],
+      "maximumReconstructionErrorPoints": 0.0001448847656249086,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "eccb053487bd784bc048c645b00c7817073549af2294c34e409c23b06d8fe8d0"
+    },
+    {
+      "year": 2025,
+      "key": "development",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        187.0,
+        545.0,
+        360.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ],
+      "maximumReconstructionErrorPoints": 0.0003106758422859457,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "fedd979c5f4607e3e30479b7b9dd5ef9a887f6a5a26855aba9824e00e8ddcdb4"
+    },
+    {
+      "year": 2025,
+      "key": "quality",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        409.0,
+        545.0,
+        598.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ],
+      "maximumReconstructionErrorPoints": 0.00032382214357085104,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "8c9898edc93918c5b765a1698f5e52677ebc9f852f07d1413affd70b3ae8b254"
+    },
+    {
+      "year": 2025,
+      "key": "combined-descriptors",
+      "kind": "scheme",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        60.0,
+        79.0,
+        574.0,
+        422.0
+      ],
+      "rejectedXywh": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "correctX0Y0X1Y1": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ],
+      "maximumReconstructionErrorPoints": 0.0002373660278180978,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "3b451d9b161e7e1c515a5681c3956940f44156603e166249de17b075ecb3bbbf"
+    },
+    {
+      "year": 2025,
+      "key": "zero-annotation",
+      "kind": "scheme",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        54.0,
+        297.0,
+        539.0,
+        344.0
+      ],
+      "rejectedXywh": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "correctX0Y0X1Y1": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ],
+      "maximumReconstructionErrorPoints": 0.0003439999999841348,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "2ddba2077abe4b25f191cfcdfc812eddbc53dd3edac6a37b08c52a59a499fcfb"
+    },
+    {
+      "year": 2026,
+      "key": "q11b-question",
+      "kind": "paper",
+      "pdfPage": 16,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        54.0,
+        544.0,
+        314.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.308789
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.372922
+      ],
+      "maximumReconstructionErrorPoints": 0.0003239999999777865,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "d35e40d646419dcff30e33e97d5a040580b2c8e547e8b7ca3e1a86713adb04c5"
+    },
+    {
+      "year": 2026,
+      "key": "q12-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        85.0,
+        544.0,
+        214.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.10095,
+        0.826585,
+        0.153207
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.10095,
+        0.913948,
+        0.254157
+      ],
+      "maximumReconstructionErrorPoints": 0.0002023005371043496,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "79539491934cb0237768676f7e0a9752211b4e7406dd9e23c1abe756deaf1ab9"
+    },
+    {
+      "year": 2026,
+      "key": "q13-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        270.0,
+        544.0,
+        323.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.320665,
+        0.826585,
+        0.062945
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.320665,
+        0.913948,
+        0.38361
+      ],
+      "maximumReconstructionErrorPoints": 0.00038000000000693035,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "3206de1b95f8779ea3bb93afb22560de4e781a973685a7e26675c5687c13cb0a"
+    },
+    {
+      "year": 2026,
+      "key": "q14-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        377.0,
+        547.0,
+        432.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.447743,
+        0.831625,
+        0.065321
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.447743,
+        0.918988,
+        0.513064
+      ],
+      "maximumReconstructionErrorPoints": 0.00039399999997158375,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "85576446976f7cd47604f51ced75a5378678e185f00d3557fd3c22001e537f0d"
+    },
+    {
+      "year": 2026,
+      "key": "q15-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        484.0,
+        544.0,
+        539.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.574822,
+        0.826585,
+        0.065321
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.574822,
+        0.913948,
+        0.640143
+      ],
+      "maximumReconstructionErrorPoints": 0.0004059999999981301,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "de19dcbe6a0df188196f81a5318997d7a4cc295579c8ed09a43fb84079e40bb6"
+    },
+    {
+      "year": 2026,
+      "key": "q16-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        52.0,
+        590.0,
+        544.0,
+        659.0
+      ],
+      "rejectedXywh": [
+        0.087363,
+        0.700713,
+        0.826585,
+        0.081948
+      ],
+      "correctX0Y0X1Y1": [
+        0.087363,
+        0.700713,
+        0.913948,
+        0.78266
+      ],
+      "maximumReconstructionErrorPoints": 0.0003460000000359287,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "45069647f869560eaadbcb3d299bd672f2272a8b7e0c8c75137b75a58c6fa0f6"
+    },
+    {
+      "year": 2026,
+      "key": "q11b-allocation",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        284.0,
+        545.0,
+        392.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.337324,
+        0.828126,
+        0.128278
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.337324,
+        0.915474,
+        0.465602
+      ],
+      "maximumReconstructionErrorPoints": 0.00037211706541029343,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "2d24f2b58d416542762097e47d4de2df80886fada63c6b3dc539fd883de905bb"
+    },
+    {
+      "year": 2026,
+      "key": "q11b-development",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        413.0,
+        545.0,
+        604.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.490545,
+        0.828126,
+        0.226862
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.490545,
+        0.915474,
+        0.717408
+      ],
+      "maximumReconstructionErrorPoints": 0.00036198333737047506,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "1dd36b19eba7d245760c563baab4e69f10c7590c82ffaaf2ac6ba49c74aafdd5"
+    },
+    {
+      "year": 2026,
+      "key": "q11b-quality",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        604.0,
+        545.0,
+        773.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.717408,
+        0.828126,
+        0.200732
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.717408,
+        0.915474,
+        0.91814
+      ],
+      "maximumReconstructionErrorPoints": 0.0004131091308181567,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "fb777619e0ccdc550c2b058040b0f8e60fad8108bdb062dcb0e1afba4217f4d8"
+    },
+    {
+      "year": 2026,
+      "key": "optional-allocation",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        51.0,
+        545.0,
+        159.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ],
+      "maximumReconstructionErrorPoints": 0.0001448847656249086,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "5d1f07ebe745bc1841eaf559ef1ca6ff7f2497ce3d9de3499671b4b6b857f81f"
+    },
+    {
+      "year": 2026,
+      "key": "development",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        181.0,
+        545.0,
+        373.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ],
+      "maximumReconstructionErrorPoints": 0.00016752593995761345,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "c97f7da261ea22c6fa2d6dab81eae561168c5cad520e977f23b986f7ce2c35f7"
+    },
+    {
+      "year": 2026,
+      "key": "quality",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        394.0,
+        545.0,
+        565.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ],
+      "maximumReconstructionErrorPoints": 0.00012826873773974512,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "0aba54a70d7f942dacad1c659e9f71670066360c36b6768653e46a06a99fec70"
+    },
+    {
+      "year": 2026,
+      "key": "zero-annotation",
+      "kind": "scheme",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.219970703125,
+        842.0
+      ],
+      "pdfRect": [
+        54.0,
+        289.0,
+        539.0,
+        343.0
+      ],
+      "rejectedXywh": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "correctX0Y0X1Y1": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ],
+      "maximumReconstructionErrorPoints": 0.0003540000000157306,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "7efad3f992f20a4b0fd706f3909ba38459e53a24fb3bcadc80e9dd46c11a70bf"
+    }
+  ],
+  "changes": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "correctedRegionReferences": 6
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "correctedRegionReferences": 6
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "correctedRegionReferences": 6
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "correctedRegionReferences": 6
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "correctedRegionReferences": 6
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "correctedRegionReferences": 5
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "correctedRegionReferences": 5
+    }
+  ],
+  "newHigherCardsUnchanged": 4,
+  "questionScoringIdentityFilingChanges": 0,
+  "disclosure": "Earlier review correctly checked original absolute PDF crops/text, but incorrectly accepted their width/height serialization without checking the renderer contract. Historical source acceptance and a561 runtime parity are retained as evidence, not release acceptance. This successor independently re-extracts all original crop text and derives both normalized endpoints directly from original page dimensions, before reading the owner corrected packet.",
+  "remaining": "Compare exact owner coordinate-only successor, recompile and prove whole-object preservation, pass full Ordinary approved browser/visual review and later final-main/CI/live gates."
+}
