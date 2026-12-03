@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-03T00:34:22.815Z",
+  "base": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "approvedVisualAcceptance": {
+    "status": "PASS_SCOPED_APPROVED_DESIGN",
+    "receipt": "scripts/markbank/audit-20261130/agricultural-release-visual-20261203.json",
+    "receiptSha256": "3504347251baeeecd94fa0ff5159f5d86ad281b7e7ae87f7af52b5a0b2ad9cac",
+    "qaHead": "8adfaf4020d7148b86319a68f8212a381fd92e45",
+    "run": 46997277106,
+    "manifestSha256": "cc32b75500f37eaa7e985fb2aaf8f9babe2144da5eb232360a00736a167e6bac"
+  },
+  "cards": 2549,
+  "unchangedFullObjects": 2541,
+  "changed": 8,
+  "identitiesAndOrderExact": true,
+  "allChangedObjectsExactApprovedInputs": true,
+  "decks": [
+    {
+      "name": "agriHigher",
+      "cards": 1292,
+      "sha256": "92f99ba2a870f030acefd989415505b2b38befa2344048f371e8e09cf9c9baeb"
+    },
+    {
+      "name": "agriOrdinary",
+      "cards": 1257,
+      "sha256": "e21ce9365730c26cc123351d96784486fcf3f7b16cef708576bdb9235189f31b"
+    }
+  ],
+  "changes": [
+    {
+      "id": "agsci-2021-hl-q8b",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "34d71806c439cc8bc9bf418b66f1d639cc846de0a2180651f3b507b23ed2dbef",
+      "afterSha256": "7f6904a8b3fbfb9fbad4fad8264d71ba6c57c0c8ba5407f7a961c878e891333a"
+    },
+    {
+      "id": "agsci-2021-hl-q14ci",
+      "fields": [
+        "stem",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "094f7b6888eb65fc5a4279f34698bd2cd18f2cad0a4e2f4f0362142aab8664ec",
+      "afterSha256": "ac8333673cbfb5fc0e4851214d9023236d67fc6e60449fd5a3bb3ba6171675b6"
+    },
+    {
+      "id": "agsci-2021-hl-q14civ",
+      "fields": [
+        "stem",
+        "rows",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "3495029df39bb12fbf9574539d10e018769622837db5622948a9fc887b49d89f",
+      "afterSha256": "2c1e56bbdfc39aa528f564203a963a1fff132ecebea40cc5e7d40a433152a230"
+    },
+    {
+      "id": "agsci-2025-hl-q1a",
+      "fields": [
+        "sourceMaterial",
+        "questionFigure",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "35b924c46b3651a8794a6ba82a802055b1e51b645ec7b2d9d07bb8103896cc41",
+      "afterSha256": "70d99065a400a1b92e893cad5ad6fdb5567e7c2e6c5dd353326674c50a852da5"
+    },
+    {
+      "id": "agsci-2026-hl-q16av",
+      "fields": [
+        "rows",
+        "answerVariants",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "a72be13c2c340173ca85b720176b5d4c186942c84e62eec4c316313c33bf79b8",
+      "afterSha256": "c82711b48cd62cca3d0439df57e2edcda80dd46658db58230cc9729d5af53976"
+    },
+    {
+      "id": "agsci-2021-hl-q14cii",
+      "fields": [
+        "stem",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "50f59a06eb337088d44ff6ff1d2f33307fa7a3e1fb7f45075e0af33acfe6f853",
+      "afterSha256": "64f8670c3528ac814be24efbd21934344baddd522c2d4175eff1967a968ff954"
+    },
+    {
+      "id": "agsci-2021-hl-q14ciii",
+      "fields": [
+        "stem",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "669096d81537e68f1a59c8e7d76e09bf4c49b95aa539f222074be408312d89cc",
+      "afterSha256": "a59fa7d219210130922b5af17b281cf24bec1a99668f48d7c57739c9101a3a4b"
+    },
+    {
+      "id": "agsci-2020-hl-q5ai",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "beforeSha256": "3f7b788b75693b9152b13ddf4dd117af4bd6389259ace784d43b47da25c4376e",
+      "afterSha256": "352483ace1d019c202f10ac8121a765bfaf446d14b0a4243e74f4588120cade4"
+    }
+  ]
+}
