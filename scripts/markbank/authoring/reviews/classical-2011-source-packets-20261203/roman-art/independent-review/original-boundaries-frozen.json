@@ -1,0 +1,1048 @@
+{
+  "at": "2026-12-03T19:52:59.105979+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "cf06d92a12c124cc06d010a9294d61ac73ed812f1c951f6d79a10085b01749a6",
+  "actualFullPagesViewed": [
+    "question6",
+    "scheme17",
+    "scheme18",
+    "scheme19",
+    "general3",
+    "PaperX4",
+    "PaperX5"
+  ],
+  "independence": "OriginalPDFs only. Candidate14counts/markssummary andownerheadercorrection known fromSTATUS; no blindness claim. No authorpacket/current per-question map opened.",
+  "scope": "Fourteen separatelypricedtasks acrossfouroptional50questions,200practice not300wholepaper.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t10ia",
+      "maxMarks": 15,
+      "assessmentKind": "fixedParts",
+      "publishedValues": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "sourceQualifications": "Five namedmaplabels a–e,3each; wholemapwithalllabels/north/scale/shading. Exactbasilica/townhallalternative.",
+      "photograph": "E",
+      "sourceRegions": [
+        {
+          "key": "t10ia-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            328.0,
+            595.219970703125,
+            341.9
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.38954869358669836,
+            1.0,
+            0.4060570071258907
+          ],
+          "text": "(a) Identify the features shown at a, b, c, d, e. \n \n                 (15) \n",
+          "image": "t10ia-question.png",
+          "sha256": "7e3ef6ef9020805a6e28e0f34b6cdf4ec784ba0be85551f4a885a72789fcbfe9",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10ia-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "rectPoints": [
+            102.0,
+            447.0,
+            580.0,
+            528.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5643939393939394,
+            0.9477124183006536,
+            0.6666666666666666
+          ],
+          "text": "(i) \n(a) \n15 marks  \n3, 3, 3, 3, 3 \n \na = forum \n \nb = market \n \nc = Temple of the Lares \n \nd = basilica/town hall \n \ne = Temple of Apollo      \n      \n",
+          "image": "t10ia-scheme.png",
+          "sha256": "e97172911c74509e82fc0d38e5b71cdb58172af0189190668246257ea03abeee",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10ib",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteOscanshading,grid/rightangles/insulae/nucleus/coastaloption. No namedfeatureprices.",
+      "photograph": "E",
+      "sourceRegions": [
+        {
+          "key": "t10ib-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            341.9,
+            595.219970703125,
+            367.1
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.4060570071258907,
+            1.0,
+            0.43598574821852737
+          ],
+          "text": " \n(b) Using the plan, explain how Pompeii developed from the earlier settlement into the Roman town  \n \n \non the plan.                                                                                                                                                 (15) \n",
+          "image": "t10ib-question.png",
+          "sha256": "0f1f48260b12f5d25b631e76b88a9793853156264cb95cb0d24aa9d17fbaae49",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10ib-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "rectPoints": [
+            102.0,
+            537.0,
+            580.0,
+            644.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.678030303030303,
+            0.9477124183006536,
+            0.8131313131313131
+          ],
+          "text": " \n(b) \n15 marks \n8, 7 \n \nOriginal Oscan town in the shaded area did not have typical grid pattern of Roman \nTowns and was haphazard in its development as can be seen in the south of the town. \nThe later Roman town has the typical grid lay out. Two straight main streets intersected \nat right angles; rectilinear streets; insulae; older nucleus was retained as a peripheral \nunit. Possible reference to Hippodamean plan. Candidates may refer to the coastal \nlocation. \n",
+          "image": "t10ib-scheme.png",
+          "sha256": "5928ad9baf1aa776340c66c177da5603282622fdc0314e8a15d636e7ef7e7184",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10ic",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Literal Three developed points aftervector; complete large/smalltheatre,amphitheatre,palaestra,baths,odeon/beasts/gladiators. Pompeiiowncontext.",
+      "photograph": "E",
+      "sourceRegions": [
+        {
+          "key": "t10ic-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            367.1,
+            595.219970703125,
+            381.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.43598574821852737,
+            1.0,
+            0.4524940617577197
+          ],
+          "text": "(c) What forms of entertainment and leisure activities were available to Pompeii’s inhabitants?                  (20) \n",
+          "image": "t10ic-question.png",
+          "sha256": "b86d83551e5ab2883acd4a94d3e6910cf67e2afb59238d8981c83dfd3ee91242",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10ic-scheme",
+          "role": "scheme",
+          "pdfPage": 17,
+          "rectPoints": [
+            102.0,
+            653.0,
+            580.0,
+            735.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.8244949494949495,
+            0.9477124183006536,
+            0.928030303030303
+          ],
+          "text": " \n(c) \n20 marks \n7, 7, 6  Three developed points \n \nExaminers will expect candidates to refer to presence of large theatre and small theatre, \namphitheatre, palaestra and three bath houses.  They may describe briefly the facilities in \nthe baths, the drama in the theatre, music and poetry in the odeon and the beast-hunts \nand gladiator fights in the amphitheatre.        \n",
+          "image": "t10ic-scheme.png",
+          "sha256": "2564aaf15f86f3f90fdd7d0b6df274434c155941b3627397e23ad0a25046510b",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iia",
+      "maxMarks": 5,
+      "assessmentKind": "printedTier",
+      "publishedValues": [
+        0,
+        2,
+        5
+      ],
+      "sourceQualifications": "Scaenaefrons5; anyreferencetostage/auditorium2. No1/3/4.",
+      "photograph": "F",
+      "sourceRegions": [
+        {
+          "key": "t10iia-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            417.8,
+            595.219970703125,
+            430.4
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.4961995249406176,
+            1.0,
+            0.5111638954869359
+          ],
+          "text": " \n(a) What part of the theatre is shown here?                                                                                                    (5) \n",
+          "image": "t10iia-question.png",
+          "sha256": "e50bf3a9af4e39763d770b1e24cc27007d0ab3fab9fe8fdbae612769c6bb7cf4",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iia-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            72.0,
+            580.0,
+            89.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.09090909090909091,
+            0.9477124183006536,
+            0.11237373737373738
+          ],
+          "text": "(ii) \n(a) The Scaenae frons. 5 marks Any reference to the stage/auditorium 2 marks \n",
+          "image": "t10iia-scheme.png",
+          "sha256": "1bd401a15522481831c8df4b6926abd2b0418615d427903d84f095eaccea73ba",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iib",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sourceQualifications": "Full Dshape/frontwall/seating/decoration/cavea/walkways/summa-media-ima/orchestra/roofedstage pool; no fixedfourfeaturecheckboxes.",
+      "photograph": "F",
+      "sourceRegions": [
+        {
+          "key": "t10iib-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            430.4,
+            595.219970703125,
+            443.1
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5111638954869359,
+            1.0,
+            0.5262470308788599
+          ],
+          "text": "(b) In what ways is the theatre at Orange a typical Roman theatre?                                                                (20)  \n",
+          "image": "t10iib-question.png",
+          "sha256": "3c3f912dc1c5ba930e05dddbf51fac8cb11ed008c2abec393ded02012f93af56",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iib-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            98.0,
+            580.0,
+            179.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.12373737373737374,
+            0.9477124183006536,
+            0.22601010101010102
+          ],
+          "text": " \n(b)  \n20 marks \n5, 5, 5, 5  \n \nD-shape with high scaenae frons joined to the seating area; scaenae frons with \narchitectural decoration (doors, colonnaded niches with statues); semi-circular cavea \ndivided by radial walkways and divided into summa, media and ima sections; horseshoe \nshaped orchestra; raised, roofed stage.         \n",
+          "image": "t10iib-scheme.png",
+          "sha256": "e533eb12eb9e0573583a198b2dba263df7d72870fd9063aa99af5220612adfb6",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iic",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "Both Greek/Roman theatre differences, full open/enclosed/highfrontwall/fullcircle/horseshoe guidance.",
+      "photograph": "F",
+      "sourceRegions": [
+        {
+          "key": "t10iic-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            443.1,
+            595.219970703125,
+            455.8
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5262470308788599,
+            1.0,
+            0.5413301662707839
+          ],
+          "text": "(c) What are the main differences between Greek theatres and Roman theatres?                                           (15) \n",
+          "image": "t10iic-question.png",
+          "sha256": "74c8a87e1f959b972e6278372f86f19d7ad23e652addd8952ac1ee5fea300bef",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iic-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            188.0,
+            580.0,
+            282.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.23737373737373738,
+            0.9477124183006536,
+            0.3560606060606061
+          ],
+          "text": " \n(c) \n15 marks \n8, 7 \n \nGreek theatres were more open, Roman theatres were more enclosed and intimate; the \nhigh scaenae frons joining to the seating area meant that, in a Roman theatre, the \naudience was cut off from the outside world; the grand scaenae frons was a Roman \ncreation. The Greek orchestra was a full circle, the Roman orchestra was horseshoe \nshaped.  \n",
+          "image": "t10iic-scheme.png",
+          "sha256": "74d10dd5864149c7de04cb53be23ad7efd80d420b0cbb77fc59c1690ebe36235",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iid",
+      "maxMarks": 10,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        3
+      ],
+      "sourceQualifications": "CompleteWheelerquoteandcommand, holes/ropes andcorbels/masts evidence; source7/3 notwhole10reference.",
+      "photograph": "F",
+      "sourceRegions": [
+        {
+          "key": "t10iid-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            455.8,
+            595.219970703125,
+            482.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5413301662707839,
+            1.0,
+            0.5724465558194775
+          ],
+          "text": "(d) “A large theatre could, when necessary, be sheltered by awnings.” (Wheeler). What evidence is there                        \n \n for the existence of awnings in Roman theatres?                                                                                      (10)   \n",
+          "image": "t10iid-question.png",
+          "sha256": "012a9cf43d8abc400cbf22fa53fb99558709febf47869a8beaed27a2e05d5a93",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iid-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            292.0,
+            580.0,
+            360.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.3686868686868687,
+            0.9477124183006536,
+            0.45454545454545453
+          ],
+          "text": "          (d) \n10 marks \n7, 3 \n \nThere are holes in front of some seats which appear to have been for fastening of ropes \nfor awnings. In some theatres (including Orange), there are masonry corbels at the top of \nthe building which seem to have been for carrying masts for the awning.                    \n",
+          "image": "t10iid-scheme.png",
+          "sha256": "3a99d8d9afb3d8f3a2733f671c31f5b03aacd6350c12a260310c4e5620c7704f",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiia",
+      "maxMarks": 5,
+      "assessmentKind": "binaryCriterion",
+      "publishedValues": [
+        0,
+        5
+      ],
+      "sourceQualifications": "Commoduswhole5. NeutralRomanEmperorstem/photo, noidentifiedanswerbeforeattempt.",
+      "photograph": "G",
+      "sourceRegions": [
+        {
+          "key": "t10iiia-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            530.0,
+            595.219970703125,
+            544.3
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6294536817102138,
+            1.0,
+            0.6464370546318289
+          ],
+          "text": " \n(a) Identify the emperor.                                                             \n \n(5) \n",
+          "image": "t10iiia-question.png",
+          "sha256": "3313e7c65d2e73635468fb6c00510ab9010b14a3c1802c755bdf7a2865f431d4",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iiia-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            382.0,
+            580.0,
+            399.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.4823232323232323,
+            0.9477124183006536,
+            0.5037878787878788
+          ],
+          "text": "(iii) \n(a) Commodus.     5 marks \n",
+          "image": "t10iiia-scheme.png",
+          "sha256": "bbf02a48dc2885f2239327062a2195fca576b71f40bfb37c8c739054181cada1",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiib",
+      "maxMarks": 10,
+      "assessmentKind": "wholeCriterion",
+      "publishedValues": [],
+      "sourceQualifications": "LiteralOne developed point,fullHerculesNemeanLion/club/selfimage/vanity andoptionalallegedbeggarviolence. Whole10 no childprices.",
+      "photograph": "G",
+      "sourceRegions": [
+        {
+          "key": "t10iiib-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            544.3,
+            595.219970703125,
+            556.9
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6464370546318289,
+            1.0,
+            0.6614014251781473
+          ],
+          "text": " \n(b) Why was the emperor depicted wearing a lion skin and bearing a club?                                                 (10) \n",
+          "image": "t10iiib-question.png",
+          "sha256": "5dc3035fd14c14ee214b762b31af5a50fce106e2d0748f19100c618afab82a4e",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iiib-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            408.0,
+            580.0,
+            476.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5151515151515151,
+            0.9477124183006536,
+            0.601010101010101
+          ],
+          "text": "(b)  \n10 marks  \nOne developed point \n \nEmperor is depicted as the hero Hercules who wore the Nemean Lion skin and who \nalways carried a club. This is how he wanted to be seen; vanity.    Candidate may refer \nto Commodus allegedly clubbing beggars to death.          \n",
+          "image": "t10iiib-scheme.png",
+          "sha256": "487c4440353ca9d41c8576f81a137918e8ed075482b4f62b22ba78b19ef494c8",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiic",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "Fulloriginalportraitcharacter guidance,sourcehistoriclanguage retained literally, whole20 allocation header distinct fromparagraph.",
+      "photograph": "G",
+      "sourceRegions": [
+        {
+          "key": "t10iiic-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            556.9,
+            595.219970703125,
+            569.6
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6614014251781473,
+            1.0,
+            0.6764845605700713
+          ],
+          "text": " \n(c) What aspects of the emperor’s character are revealed in the bust? \n                                                    (20)              \n",
+          "image": "t10iiic-question.png",
+          "sha256": "9efed888bdabc374898cffd76032051a13559b3a7c267c286bbc25cd4035c673",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iiic-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            487.0,
+            580.0,
+            581.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.61489898989899,
+            0.9477124183006536,
+            0.7335858585858586
+          ],
+          "text": "(c) \n20 marks \n7, 7, 6. \n \nThe emperor’s carefully groomed hair (‘reeking with pomade’) and beard and manicured \nhands show vanity. His snow white skin and weak arms, and flaccid feeble face reveal \neffeminacy. The Herculean depiction of him with club and lion skin proclaim the \nemperor’s fondness for cruelty and violence even sadism. The overall impression is of a \nvain, effeminate and sadistic ruler.          \n",
+          "image": "t10iiic-scheme.png",
+          "sha256": "fb9f6a3c759c699089e40ca3d1fe6c172cebb50813c6ba8239e5ec94204ae82a",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iiid",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteCommodus/AugustusAraPacis comparison,primusinterpares,veiled/wreathed/quietconfidence/personalitycult. Both referents preserved.",
+      "photograph": "G",
+      "sourceRegions": [
+        {
+          "key": "t10iiid-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            569.6,
+            595.219970703125,
+            584.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6764845605700713,
+            1.0,
+            0.6935866983372921
+          ],
+          "text": "(d) How is this portrait different to the depiction of the Emperor Augustus on the Ara Pacis?                     (15)\n",
+          "image": "t10iiid-question.png",
+          "sha256": "eadb4564da1574ceb1146b33d6f61ea6319f425297b92fa00863faa616bf6d0c",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iiid-scheme",
+          "role": "scheme",
+          "pdfPage": 18,
+          "rectPoints": [
+            102.0,
+            590.0,
+            580.0,
+            697.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.7449494949494949,
+            0.9477124183006536,
+            0.8800505050505051
+          ],
+          "text": " \n(d )   15 marks \n8, 7  \n \nIn contrast to Commodus’ heroic depiction showing his vanity, Augustus is difficult to \npick out from the frieze on the Ara Pacis. He is “primus inter pares” and there is no \nsense in which he is promoting his own personality ahead of the others depicted.  He is \nwreathed and veiled. A good example of the “quiet good manners and undemonstrative \nconfidence” of the Augustan age. Commodus’ portrait is a good example of the later \n“personality cult” of the Roman emperor.  \n",
+          "image": "t10iiid-scheme.png",
+          "sha256": "7826ab2af43094a060ef811f5e59df2d49f6d2b065b40c4a859d704d59dab6a7",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10iva",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "ThreewomenANDsmallgirlbringofferings,crownindifferentDionysos; exactscene,notguessedritual checkboxes.",
+      "photograph": "H",
+      "sourceRegions": [
+        {
+          "key": "t10iva-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            631.0,
+            595.219970703125,
+            645.5
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7494061757719715,
+            1.0,
+            0.7666270783847982
+          ],
+          "text": " \n(a) Describe what is happening in this painting. \n \n   (15) \n",
+          "image": "t10iva-question.png",
+          "sha256": "0fd6f72c6adaa8d4822d8accab2cb6528433cfe28b0c1f5d54860f4a210a733f",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10iva-scheme",
+          "role": "scheme",
+          "pdfPage": 19,
+          "rectPoints": [
+            102.0,
+            72.0,
+            580.0,
+            141.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.09090909090909091,
+            0.9477124183006536,
+            0.17803030303030304
+          ],
+          "text": "(iv) \n(a)  \n15 marks \n8,7  \n \nThree women and a small girl are bringing offerings and paying homage to the seated \ngod Dionysos.  One of the women is crowning the deity ( who appears indifferent) with \na wreath.                          \n",
+          "image": "t10iva-scheme.png",
+          "sha256": "4f4f7a4e466e6adea4ebb8846b1e1ee318399d17eaccdc0e2aa6b374809efe64",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10ivb",
+      "maxMarks": 15,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        8,
+        7
+      ],
+      "sourceQualifications": "CompleteWheelerhighlyimpressionisticstylequoteandloosebrushwork/lightshade/colour/contrast/vaguefaces and19thcentury comparison.",
+      "photograph": "H",
+      "sourceRegions": [
+        {
+          "key": "t10ivb-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            645.5,
+            595.219970703125,
+            670.8
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7666270783847982,
+            1.0,
+            0.7966745843230403
+          ],
+          "text": "(b) In your opinion, what does Wheeler mean when he writes of “the highly impressionistic style” of this \npainting? \n \n   (15) \n",
+          "image": "t10ivb-question.png",
+          "sha256": "810016bf9348acfc9aabcc585227eee2d28c1f716dd13fcc30b204d0acfddcae",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10ivb-scheme",
+          "role": "scheme",
+          "pdfPage": 19,
+          "rectPoints": [
+            102.0,
+            150.0,
+            580.0,
+            270.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.1893939393939394,
+            0.9477124183006536,
+            0.3409090909090909
+          ],
+          "text": " \n(b)  \n15 marks \n8, 7  \n \nThe painting is executed with very loose brush-strokes. There are no details picked out \nat all, the whole scene is lightly done with the artist depicting light and shade with broad, \nsimple strokes. There is an absence of close detail but a greater attention is paid to \ncolour and light.  This can be seen in the painting of the costumes worn by the figures, \nthe vagueness of the background, the use of contrasting colours with white highlights \nthis. Even the facial features of the god and the women are barely indicated.  The \npainting is very reminiscent of the Impressionistic movement in 19th century painting.    \n",
+          "image": "t10ivb-scheme.png",
+          "sha256": "1ad86ebdc54e79bf17dab48a8cc97ff277df4db26080077c9e34ced2324d56e1",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t10ivc",
+      "maxMarks": 20,
+      "assessmentKind": "flexibleAllocation",
+      "publishedValues": [
+        7,
+        7,
+        6
+      ],
+      "sourceQualifications": "BothWoodfordquotelines; agree/disagree/combination,atleastTHREEindividualpaintings (H optional). Allfourfor andfouragainst arguments, examplesandqualification intact. No forcedH orall8examples.",
+      "photograph": "H",
+      "sourceRegions": [
+        {
+          "key": "t10ivc-question",
+          "role": "question",
+          "pdfPage": 6,
+          "rectPoints": [
+            32.0,
+            670.8,
+            595.219970703125,
+            698.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.7966745843230403,
+            1.0,
+            0.828978622327791
+          ],
+          "text": "(c) Roman painting, taken as a whole, “is second rate.” (Woodford) \n        From your study of Roman painting would you agree with this statement?                                           (20)              \n",
+          "image": "t10ivc-question.png",
+          "sha256": "94641640b4410bc2fdf1370fbe71933e18a6f1bef0edc4766062f138e706cc1d",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+        },
+        {
+          "key": "t10ivc-scheme",
+          "role": "scheme",
+          "pdfPage": 19,
+          "rectPoints": [
+            102.0,
+            279.0,
+            580.0,
+            625.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.3522727272727273,
+            0.9477124183006536,
+            0.7891414141414141
+          ],
+          "text": "             (c)  \n20 marks \n7, 7, 6  \n \nCandidates may agree or disagree with this statement, or a combination thereof. They \nshould refer to at least three individual paintings (possibly including the painting in \nPhotograph H) in order to back up their position.  \n \nArguments they might use in favour: \n Paintings are attractive, but not particularly original or brilliant – much \ncopying of Greek originals. Many are charming but not striking (e.g. \nDionysus painting; Trojan Horse) \n A lot of repetition of similar themes and even compositions – very \nconservative and not very original (e.g. all the scenes of shrines and \nlandscapes). \n Some poor technical draughtsmanship (e.g. Achilles painting) \n Many of the best paintings are of very mundane, ordinary scenes \n(gardens; still-life). \nArguments they might use against the statement: \n The most ordinary subject matter is transformed into something of beauty \nby loving attention to light and shade, texture and colour (especially the \nstill life paintings of the apples in a glass bowl or the seafood). \n Fine command of perspective and depth (Garden of Livia; Trojan Horse; \nStabiae landscape).  \n The evidence of impressionism 2,000 years before it was “invented” (in \nthe Dionysus and Trojan Horse paintings). \n Exquisite nature of the detail in domestic paintings (landscapes; still life \nand theatre paintings; Garden of Livia)                             \n",
+          "image": "t10ivc-scheme.png",
+          "sha256": "e31d0729bc224bc3a07b522bc40771395a438fccab8b4219d6abe51ccd95a464",
+          "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+          "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+        }
+      ]
+    }
+  ],
+  "sharedPrintedContexts": [
+    {
+      "key": "shared-E-stem",
+      "role": "question",
+      "pdfPage": 6,
+      "rectPoints": [
+        32.0,
+        302.0,
+        595.219970703125,
+        319.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.3586698337292161,
+        1.0,
+        0.37885985748218526
+      ],
+      "text": "(i) \nPhotograph E on Paper X shows the plan of the town of Pompeii.  \n",
+      "image": "shared-E-stem.png",
+      "sha256": "b07c2d0922bdd808c00a347154391e96838ea2dc4203c5d2c81440f9fe98866a",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+    },
+    {
+      "key": "shared-F-stem",
+      "role": "question",
+      "pdfPage": 6,
+      "rectPoints": [
+        32.0,
+        403.0,
+        595.219970703125,
+        417.8
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.47862232779097386,
+        1.0,
+        0.4961995249406176
+      ],
+      "text": "(ii) \nPhotograph F on Paper X shows the theatre at Orange.                                                                            \n    \n",
+      "image": "shared-F-stem.png",
+      "sha256": "e8d37fa885c5f4461538dcd67977cd11360421a6b9af8f21f94e86457c4c3f7d",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+    },
+    {
+      "key": "shared-G-stem",
+      "role": "question",
+      "pdfPage": 6,
+      "rectPoints": [
+        32.0,
+        505.0,
+        595.219970703125,
+        521.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.5997624703087886,
+        1.0,
+        0.6187648456057007
+      ],
+      "text": "(iii) \nPhotograph G on Paper X shows a bust of a Roman Emperor.  \n",
+      "image": "shared-G-stem.png",
+      "sha256": "9f9513ce12c3b2aeca2d850dc495ba990e164a181345848569bb3813f7563f5b",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+    },
+    {
+      "key": "shared-H-stem",
+      "role": "question",
+      "pdfPage": 6,
+      "rectPoints": [
+        32.0,
+        606.0,
+        595.219970703125,
+        622.0
+      ],
+      "normalizedXYXY": [
+        0.05376163699984537,
+        0.7197149643705463,
+        1.0,
+        0.7387173396674585
+      ],
+      "text": "(iv) \nPhotograph H on Paper X shows a wall painting from Herculaneum. \n",
+      "image": "shared-H-stem.png",
+      "sha256": "804c62dc30464960aa4947b32f889fbd32e3f0886d5c1d60198867317ca333ac",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4"
+    }
+  ],
+  "originalFigures": [
+    {
+      "key": "paperx-E",
+      "role": "figure",
+      "pdfPage": 4,
+      "rectPoints": [
+        25.0,
+        21.0,
+        565.0,
+        365.0
+      ],
+      "normalizedXYXY": [
+        0.042001278906129196,
+        0.02494061757719715,
+        0.9492289032785197,
+        0.4334916864608076
+      ],
+      "text": "E. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "image": "paperx-E.png",
+      "sha256": "6367da398b922afed0434e6b0c443d7d733d6ec38615593ad5142aae3d02802f",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+    },
+    {
+      "key": "paperx-F",
+      "role": "figure",
+      "pdfPage": 4,
+      "rectPoints": [
+        25.0,
+        436.0,
+        545.0,
+        740.0
+      ],
+      "normalizedXYXY": [
+        0.042001278906129196,
+        0.517814726840855,
+        0.9156278801536164,
+        0.8788598574821853
+      ],
+      "text": "F. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "image": "paperx-F.png",
+      "sha256": "1b4ccba245dc925bba8a3c95a44b08f93a8eacf05d3db2afb02125a4e7baefe8",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+    },
+    {
+      "key": "paperx-G",
+      "role": "figure",
+      "pdfPage": 5,
+      "rectPoints": [
+        169.0,
+        61.0,
+        398.0,
+        335.0
+      ],
+      "normalizedXYXY": [
+        0.28392864540543333,
+        0.07244655581947744,
+        0.6686603601855767,
+        0.3978622327790974
+      ],
+      "text": "G.  \n \n",
+      "image": "paperx-G.png",
+      "sha256": "608132ebf7849bebc2831498c3d9086d8efa09a7445e0b7f03ac77765519e16d",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+    },
+    {
+      "key": "paperx-H",
+      "role": "figure",
+      "pdfPage": 5,
+      "rectPoints": [
+        25.0,
+        392.0,
+        478.0,
+        702.0
+      ],
+      "normalizedXYXY": [
+        0.042001278906129196,
+        0.4655581947743468,
+        0.8030644526851901,
+        0.833729216152019
+      ],
+      "text": "H. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "image": "paperx-H.png",
+      "sha256": "07f1b58459d5e0f75ec96e9e13cf717031f63f10fa7d957a7b74e093c0d83c45",
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+      "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+    }
+  ],
+  "attribution": {
+    "key": "paperx-attribution",
+    "role": "attribution",
+    "pdfPage": 5,
+    "rectPoints": [
+      25.0,
+      725.0,
+      575.0,
+      757.0
+    ],
+    "normalizedXYXY": [
+      0.042001278906129196,
+      0.8610451306413301,
+      0.9660294148409714,
+      0.8990498812351544
+    ],
+    "text": " \nPhotographs A, B, C, D are taken from A handbook of Greek Art, G. Richter, Phaidon Press. \nPhotographs E, F G, H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. \n",
+    "image": "paperx-attribution.png",
+    "sha256": "caf88ab2d0f365a30fc1bd59cdbc9ed9f576638deeccd66026f4740fd28244aa",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+  },
+  "globalDirection": {
+    "key": "general-other-valid-points",
+    "role": "general",
+    "pdfPage": 3,
+    "rectPoints": [
+      102.0,
+      71.0,
+      580.0,
+      105.0
+    ],
+    "normalizedXYXY": [
+      0.16666666666666666,
+      0.08964646464646464,
+      0.9477124183006536,
+      0.13257575757575757
+    ],
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "image": "general-other-valid-points.png",
+    "sha256": "60bc502b50584b081d29f3cc815e4c3a8fb2cd6859baca5f10ebcf7205317933",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2"
+  },
+  "figureRequirement": "E requiredforia/ib; F requiredforiia/iib; G requiredforallfouriii; H requiredforiva/ivb. Eic andFiic/iid may retainoriginalsharedphoto context; H expresslyoptionalexampleinivc, cannotrequire itorallsourceexamples.",
+  "remaining": "Owncropactualview,independentfilings25categories,authorreconciliation,ownsharedcontrols/runtime/currentapprovedUI/publiclive."
+}

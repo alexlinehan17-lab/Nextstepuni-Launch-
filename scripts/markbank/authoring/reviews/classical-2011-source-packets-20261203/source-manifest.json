@@ -1685,6 +1685,11 @@
     "sha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f"
   },
   {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/charioteer-source-contract-acceptance-receipt.json",
+    "file": "greek-art/charioteer-source-contract-acceptance-receipt.json",
+    "sha256": "cd125df92acfb5d00dcc7d7c4373518425dbd3697aab35545a1738eba302b941"
+  },
+  {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/charioteer-whole-response-contract.json",
     "file": "greek-art/charioteer-whole-response-contract.json",
     "sha256": "7c745178631c359e68c59fbf87049627ea33e9b312d9689c3bbe914e8eecf781"
@@ -1708,6 +1713,11 @@
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/independent-review/author-source-verification.json",
     "file": "greek-art/independent-review/author-source-verification.json",
     "sha256": "cc14cdd863782cffb6699a1703b21947e534b0d68913772c3a46e04d76f0f16a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/independent-review/charioteer-contract-reconciliation-addendum.json",
+    "file": "greek-art/independent-review/charioteer-contract-reconciliation-addendum.json",
+    "sha256": "22be4eb2c1fcb15f3b0a6bd271a292710055f3bc0d63c3df1752fc44e33f06f3"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/independent-review/independent-filings-categories-frozen.json",
@@ -2385,6 +2395,11 @@
     "sha256": "cafcc56b893c4bd3bd925715dfd4e3b2d681ca4467beaa3815646d69b9644d06"
   },
   {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/discovery-taxonomy-source-gaps.json",
+    "file": "higher-original-sweep/discovery-taxonomy-source-gaps.json",
+    "sha256": "602ee9025040f5e5dea9dda5b55aa796860f80839f3c1ced059d73a36011be0a"
+  },
+  {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-original-sweep-20261203/exampapers-LC008ALP004EV-06.png",
     "file": "higher-original-sweep/exampapers-LC008ALP004EV-06.png",
     "sha256": "4afa60bb0f8a25f8ecde0ee5de2380d09e03766e31152992925ca4c37b276402"
@@ -2823,6 +2838,56 @@
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/t4iv-scheme.txt",
     "file": "historians/t4iv-scheme.txt",
     "sha256": "fb9179161b40213b82e2f84cf2e2420a5eb35660b53c228b9fa5496cba72130c"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/assessment-source-fixture.json",
+    "file": "next28-source-selection/assessment-source-fixture.json",
+    "sha256": "7cbbdeab4aa26d8156a309eeabaafa3083eee7a5d0eb00dc2ab3352aa189f51e"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/audit-control-eligibility.json",
+    "file": "next28-source-selection/audit-control-eligibility.json",
+    "sha256": "add2ae73a73a69e6d0b3c407f4af13fec2e6e13242d6a012072572b197ef8396"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/audit-control-eligibility.mjs",
+    "file": "next28-source-selection/audit-control-eligibility.mjs",
+    "sha256": "3ebb31e3011887381a0a6d0c285ab249a25896a9fb909c6b0ddd75cb64b90480"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/audit-eligibility-rehash.json",
+    "file": "next28-source-selection/audit-eligibility-rehash.json",
+    "sha256": "945512e8c75cb873d0eaed1f6f5bfa3766de89c21cbbec1fc5dcc4602d07eda5"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/cards-source-fixture.json",
+    "file": "next28-source-selection/cards-source-fixture.json",
+    "sha256": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/filings-source-fixture.json",
+    "file": "next28-source-selection/filings-source-fixture.json",
+    "sha256": "e6055b630e399df10877afeae51e39322ba2204bc915ae2422b3d0b4b8d724ca"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/prepare-source-fixtures.mjs",
+    "file": "next28-source-selection/prepare-source-fixtures.mjs",
+    "sha256": "f8fb3010f3c7a1a4909f026a7ba8726d1bc1353d4fd02c6a246ff4b839bba6ac"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/source-fixture-preparation.json",
+    "file": "next28-source-selection/source-fixture-preparation.json",
+    "sha256": "e22a49d845a68f6e67efc78e2f1011cdfa5db8f34a0d3b6efeffbb90c3fdf12b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-next28-20261203/source-review-pins.json",
+    "file": "next28-source-selection/source-review-pins.json",
+    "sha256": "b6979a22fc178881e9a6516ac0a4449d22b78ff5571bea2de203a70bcbdf3650"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/stikleaf-source-fetch.json",
+    "file": "ordinary-source-hold/stikleaf-source-fetch.json",
+    "sha256": "ad8524fcf35bbc5a26f3cadbe410b5ef86a9746109ae5917d2749619fd5cf847"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-ordinary-athens-next-20261203/browser-source-recovery-diagnostic.json",
@@ -3753,6 +3818,36 @@
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/general-valid-points.txt",
     "file": "roman-art/general-valid-points.txt",
     "sha256": "32ba867e0feefddc48e36d27d3886333a0f9acaf663beec451a5a93a228b3a96"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-reconciliation-receipt.json",
+    "file": "roman-art/independent-reconciliation-receipt.json",
+    "sha256": "e1224c96c542fe8708d05bee7852fbd964ceb4365309a38e591de69049264527"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-review/independent-filings-categories-frozen.json",
+    "file": "roman-art/independent-review/independent-filings-categories-frozen.json",
+    "sha256": "d4fbe92f9715dfd4c5e6dc7639cdcfea7a8d1d8c21046807ba75096ee30cbfed"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-review/independent-source-reconciliation.json",
+    "file": "roman-art/independent-review/independent-source-reconciliation.json",
+    "sha256": "4b18a1572b935d5eeebb1fd37c9708213ceb13eb9a9c47d4bd444ef4d86a1c03"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-review/original-boundaries-frozen.json",
+    "file": "roman-art/independent-review/original-boundaries-frozen.json",
+    "sha256": "c499bda9971f2992e6dd42248c8ae24d01b451d71848c92cc857ac947467991f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-review/own-native-sheets-actual-review.json",
+    "file": "roman-art/independent-review/own-native-sheets-actual-review.json",
+    "sha256": "56c976f776c1717f3777b3432c113f752bb00443c28884bc42a8d0601ae61afc"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/independent-review/verify-source-reconciliation.py",
+    "file": "roman-art/independent-review/verify-source-reconciliation.py",
+    "sha256": "b834ac64cbd58cf64b9b02edb3104195f4e315a48a7abad04ee7e27845c00003"
   },
   {
     "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-01.png",

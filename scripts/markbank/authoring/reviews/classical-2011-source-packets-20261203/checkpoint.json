@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T19:52:25.747373+00:00",
+  "at": "2026-12-03T20:41:03.285003+00:00",
   "status": "PORTABLE_SOURCE_CHECKPOINT_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
   "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
   "packets": [
@@ -56,7 +56,7 @@
       "tasks": 17,
       "sourceProposalSha256": "797f8905dc7fb7fb7e2b36e57d7c53eabddd47071361d705a4176356226b039f",
       "sourceOnly": true,
-      "independentSourceReview": "Source/filings reconciled; concrete charioteer whole-response tier supplement pending peer acceptance; twelve discovery gaps and own controls/UI/runtime/live remain.",
+      "independentSourceReview": "Accepted all17 source boundaries and charioteer source-only whole-response0/2/3/5 semantics; shared control and12 taxonomy gaps plus own UI/runtime/live gates remain.",
       "runtimeImported": false
     },
     {
@@ -72,13 +72,13 @@
       "tasks": 14,
       "sourceProposalSha256": "16a503e3bad9c8331eb619bf9b6fee266c27e275a726590d0c901d9c9edcd635",
       "sourceOnly": true,
-      "independentSourceReview": "Pending concrete independent reconciliation",
+      "independentSourceReview": "Accepted all14 source boundaries, questions, guidance and source regions; shared controls,5 taxonomy gaps, original U+F0B7 list rendering and own UI/runtime/live gates remain.",
       "runtimeImported": false
     }
   ],
   "proposedTasks": 78,
-  "sourceArtifacts": 854,
-  "sourceManifestSha256": "1c517599759aeb677847fa1c0ba27a75154b56025324b173d661b5b75e02188a",
+  "sourceArtifacts": 873,
+  "sourceManifestSha256": "fb2ea19d5e04b66a3df63b493d44baa732b0d845c73cb42db24bd4f6d3af6f2f",
   "sourceOnly": true,
   "noSubjectCompletionClaim": true,
   "remaining": [
@@ -108,5 +108,11 @@
     "addedArtifacts": 52,
     "scope": "Greek Art and Philosophy independent review; proposed charioteer whole-response tier supplement; complete Higher original-page sweep and control inventory; explicit Ordinary wrong-document source hold. No new runtime cards or shared code.",
     "ordinarySourceHold": "Corpus marking-scheme file is actually a question paper. Correct Ordinary scheme not recovered; no Ordinary task boundary/filing/proposal/import acceptance."
+  },
+  "sourceReconciliationSuccessor": {
+    "previousHead": "0e8fb18fe2c22f731adb94bf10c5145717e3d87a",
+    "previousArtifactsByteExact": 854,
+    "newArtifacts": 19,
+    "changes": "RomanArt independent source reconciliation; Greek charioteer whole-response source semantics; source-only next28 existing-control eligibility;24 taxonomy gaps; unsuccessful Ordinary source recovery. No runtime, UI or live acceptance."
   }
 }
