@@ -33,7 +33,7 @@
  */
 
 import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
-import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';
+import { isPublishedAllocationRow, publishedAllocationLabel, publishedAllocationInstruction } from '../../utils/markBankPublishedAllocations.mjs';
 import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet, conditionalUnitLimit } from '../../utils/markBankConditionalMarks.mjs';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
@@ -944,7 +944,7 @@ const MarkRowView: React.FC<{
         </div>
         {row.contextNote ? <p style={{ color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         {allocations ? <p style={{ color: INK_2, font: `400 13px/1.5 ${SANS}` }}>
-          Assess the complete account against the guidance above. The scheme prints {row.parts.map(part => part.marks).join(' + ')}; it does not assign those marks to individual events. Cover all required events and follow the guidance on combined treatment.
+          {publishedAllocationInstruction(row)}
         </p> : null}
         <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
           {row.parts.map((part, partIndex) => {
@@ -4098,7 +4098,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             : <>Your {rubricLabel} placement is not finished. Place the whole answer on an OE band for a mark-based suggestion, or choose your own grade now.</>
                           : <>Your {rubricLabel} placement is {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : allocationPlacementPending
-                          ? <>Your complete-account assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
+                          ? <>Your assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
                         : showsRowMarks(assessmentCard)
                         ? <>You claimed {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : <>That looks like {GRADE_COPY[suggested]}.</>}
