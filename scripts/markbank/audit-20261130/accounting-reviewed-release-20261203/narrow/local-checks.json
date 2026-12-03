@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-03T20:43:51.562122+00:00",
+  "status": "PASS_NARROW_RUNTIME_TESTS_TYPES_LINT_VISUAL_AND_SOURCE_PEER_PENDING",
+  "runtimeReceiptSha256": "dc1e2bb049ecba18796f872246902359e89fb0df4e5fc384548f0dedf42acb59",
+  "firstRunLogSha256": "542644f4389d3d7d8f16082ec5fe69a9e907b211c6c51c48d222c0fd8e239798",
+  "fixtureCorrectionSha256": "3aa2ac4641b076eeef2f2372e6e5e546feeed98618ace377fd5676ef1ef4fadf",
+  "testTypeCorrectionSha256": "beb32027f111609633c476466f7199662688214de2af80bf8c6fe4cdc08d8b99",
+  "uniqueTests": 346,
+  "suites": 7,
+  "firstRunPassed": 341,
+  "deckSuccessorTests": 107,
+  "checks": [
+    {
+      "name": "deck-after-fixtures",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "./node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=1",
+        "test/markBankDeck.test.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "035208d815ace67f7e44c8275a7b7cfe19792887499c1362cdf4edb616f9473c"
+    },
+    {
+      "name": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "./node_modules/typescript/lib/tsc.js",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "test-types-after-fixtures",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "./node_modules/typescript/lib/tsc.js",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "node",
+        "./node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/cards/accounting/factory.ts",
+        "test/markBankAccounting.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "limits": "First run five failures due to sparse checkout fixtures retained. Six initially passing suites plus corrected deck suite107 cover346 unique tests. First test typecheck failed solely missing sparse JSON/dependency fixtures; exact HEAD fixtures and existing functions dependency link restored, no assertions changed. No independent source, complete visual, latest PR CI or release acceptance claim."
+}

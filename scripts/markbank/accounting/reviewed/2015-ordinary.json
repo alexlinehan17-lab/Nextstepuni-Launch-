@@ -604,10 +604,10 @@
         {
           "p": 10,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11423273,
+            0.06176579,
+            0.88026394,
+            0.27794605
           ]
         }
       ],
@@ -617,7 +617,23 @@
       ],
       "focus": null,
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "The SEC scheme allocates 30 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 30 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.05463183,
+            0.92066803,
+            0.76365796
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2015-ol-q6a-own-source-boundaries-20261203.json",
+        "sha256": "5c6b8e017b28b19e5241578c68952adda0ddcf2667529e3e91d024ddfd01a785",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "6(b)",

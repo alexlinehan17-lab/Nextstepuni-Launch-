@@ -541,19 +541,19 @@
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11417825,
+            0.07838108,
+            0.88823964,
+            0.33988885
           ]
         },
         {
           "p": 14,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11417825,
+            0.09738255,
+            0.84290416,
+            0.82062612
           ]
         }
       ],
@@ -563,7 +563,32 @@
       ],
       "focus": null,
       "boundaryReason": "One separately priced required task at its published allocation.",
-      "allocationEvidence": "The SEC scheme allocates 4 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 4 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.92234808,
+            0.7280285
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.83372922,
+            0.92066803,
+            0.85510689
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2020-hl-q4d-own-source-boundaries-20261203.json",
+        "sha256": "33ffbb89207a8177a81d381c7b2c0f28bd07bb6e0449f84f3632696a6c902040",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "4(e)",
@@ -807,28 +832,19 @@
         {
           "p": 16,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11417825,
+            0.06650516,
+            0.8966351,
+            0.76243411
           ]
         },
         {
           "p": 17,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 15,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.11417825,
+            0.07956867,
+            0.8966351,
+            0.83012686
           ]
         }
       ],
@@ -838,7 +854,50 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated report; its required supporting headings are not separate answer routes.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. The source also gives this Investment Policy note without a separate printed allocation: • The firm has investments currently valued at €130,000 which is a fall in value from €200,000. Shareholders would be disappointed with this. This would indicate poor management of those resources by management.",
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.12470309,
+            0.91562788,
+            0.89429929
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.35869092,
+            0.10807601,
+            0.81146471,
+            0.12945368
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.34861061,
+            0.18171021,
+            0.58633785,
+            0.20308789
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.08736266,
+            0.25415677,
+            0.92066803,
+            0.33135392
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2020-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "201889a5eb4069f22d4bcb3767ed514426f224d2d2ae66ec61cbdcd15025081f",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

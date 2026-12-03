@@ -1,0 +1,361 @@
+{
+  "at": "2026-12-03T18:31:54.457107+00:00",
+  "status": "CANONICALLY_REBUILT_BOUNDARIES_PORTED_LOCAL_TESTS_AND_APPROVED_UI_PENDING",
+  "baseline": "d26792a827b49c97720247cb4d324448f3387473",
+  "changes": [
+    {
+      "file": "scripts/markbank/accounting/build.py",
+      "before": "774e3ec35b4f0df0381a23c69589adf6a160859aa093204870f4afce46b946f9",
+      "after": "ae5123aad3ed4dd46e61760f2a355fe70dc65416d3830bdcb73baf8dd7ed7987"
+    },
+    {
+      "file": "components/MarkBank/cards/accounting/factory.ts",
+      "before": "42b4544e05a340edd96f06242e41908b086986cb54cc080e82cf6bf9fc9a6e86",
+      "after": "15ed30e816f273285a9c026e7db454f252ea4e3f55c67a41dcab4c1b3d4a0040"
+    },
+    {
+      "file": "components/MarkBank/cards/accounting/authored.json",
+      "before": "2c7eff96aa0e684eb829c352255c81fd30c5fb269d840b882fead8cdbd5096f7",
+      "after": "9d6cc09bdf9a024abe728c61de357f3fd9a8b19c80878f280119d8f6c8c6d0b9"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2013-higher.json",
+      "before": "32fcd51b9fe85c104e2b128a7b333caf0756611581dbcff0007003ec0eb9b342",
+      "after": "f1b88050cae950b2648977c586d6546d895b9cfd81a492e8e733f67a871fb633"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2015-ordinary.json",
+      "before": "e00cce5c6ff2a01107b646385949753f2c0b9a2f80b075de6992e155d6cb0c40",
+      "after": "0c944a592a8ad2f4e0a7f98535d29f8382f909f750aca258bea8543d07563173"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2024-higher.json",
+      "before": "136969a832f188f166358476c5ed2e8d7a743ed8c46294166c4be8d8639b89cf",
+      "after": "3bbd4320941951b19ce310ea5eeea8fe6a566c8c5c42249a20101d93b607c95e"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2022-ordinary.json",
+      "before": "8e0401f645cf62bdb5af9e741b8b618d3c4d694efad9a1543839f755a8370bba",
+      "after": "c7530401c49cb5ab74af9b498d43fe0c96e2b564e1b56e7415452be0be1792d0"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2019-higher.json",
+      "before": "ec0e04c423358474ea6877a26f075579b5a3996ec3fcf47aaafa38baa53c19d0",
+      "after": "60e2b166094e73798fc27cc9dd7b0185229720d68a6283110e6fca20a603e8f2"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2022-higher.json",
+      "before": "fb90ce425583b7e0b8112e0787986bfdbc7f33b97f75daab08c3da379d151b64",
+      "after": "9a432301bc9f579284d9899e8cd0265404be826858e342834b6cb160332e8e64"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2017-higher.json",
+      "before": "ba2f669c08546940d0b8c2fb7efda18f9db8c0254f07107fa5ce2014c81ffb8c",
+      "after": "0132d9c985139f5ec6e2971c71cfd799774995f3c0df068c37a207f5df54e95f"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2023-higher-deferred.json",
+      "before": "6173e3c96ceda9e8c784c9a6a6bffe8ac78d7dc5f2f0935dbf8f8ff91a27dbec",
+      "after": "668a6adebd2e94efc3013028956ee3308e80eca9f84c6691560ed53d8bc67d67"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2012-higher.json",
+      "before": "e72037fd76c3b09315ffa520a2e2facd1b0ef426ae34b4729eac9b43faeab0de",
+      "after": "903139fe3213d704f9328af4d26247ae619184ee0bc6fcb33e7708b0cbda2860"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2024-ordinary.json",
+      "before": "347a05fae9a270405d6211f8076852b311692ac9a728ae40a1209a15e2b94633",
+      "after": "24ccc704cd962f9427de86f2afb60b505caae1f16faa1b04feba3b544111059c"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2020-higher.json",
+      "before": "44c6972704fce27c8cc6cce3e2c057555851d9cbbbb0edef87e2d3685f177c5d",
+      "after": "822d0ddfa1a9412c0843b77d37905d3d7d11080f4be96306888b7d4f09e62fd7"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2011-higher.json",
+      "before": "5299d2df9a704441069580a6334301ff5fd18b188357ba9285074e3227279c82",
+      "after": "93d7820b60137bb99a581517d21fd369cbeec5cbd51467dcb1f14097479cf4bd"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2018-higher.json",
+      "before": "95175db3e6ad73aa6896ee905c4b934cff224f854b28129b9c4420cc80d08631",
+      "after": "2a128deab3725255b40b7a8b1aa9d15704e0de589ffecfee0c6cd524a274df22"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2022-higher-deferred.json",
+      "before": "7ff6a651d4ac56d2f76129ce903541c7213167c8fe14eb93de5cc7de1645f34b",
+      "after": "ee584ac84079803e945dbac0c87cec605eded7292949a5fd293a46ad016bb65c"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2026-higher.json",
+      "before": "d339df9614388e7dc32630a500055f99429362e3ec493ac220b9b5b2ba80ebd3",
+      "after": "889bf0d1fdfa83c78ebc97a04610b3ac0fa390ad69424937f0cd750dd0bfc3f1"
+    },
+    {
+      "file": "scripts/markbank/accounting/reviewed/2014-higher.json",
+      "before": "2eea93faec06084393312757a89e88f2fde897b9d6d495bde498fcadb8ca6823",
+      "after": "db6248f155cbc470303be515751d014a5713ecb4a8b02b3b4fbf82e522bc2eb9"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2019-higher-irish.json",
+      "before": "0eb69225cf216a3d4c499ff6fcc8155f2242d45262a9026a72e6a01eff8e2970",
+      "after": "5095bcf55f02950ee8e7ded556c41927ff854779fdc3440a201fe9fc4e88cb8d"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2018-higher-irish.json",
+      "before": "e0d7f87996a359510136ec94ee2ef0839a67a87a20a84797c3eedb92b6f9c233",
+      "after": "f2d63bd2788f19684f252a7260f9950079d672bfed9ff20e3f68cd39715348d9"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2022-ordinary-irish.json",
+      "before": "16159b3660b8d2ffa796daccd71beb0db652e29db8c145e320aad1f32d03e162",
+      "after": "0fe6ce603badd6c34edcf684d7fcf89f07824e5ede1d6498488ded3524809bde"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2024-ordinary-irish.json",
+      "before": "ea49a8d1b9f53a445591b5ec638251efe38ffd99a417a1a4badda3dfc4e4bae4",
+      "after": "efbfbe1f4170624c3f2d57421b7a7ee25e58958d6930c2590535cd28bcd66381"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2022-higher-irish.json",
+      "before": "cc1ebafe488a34f5568366629a6e3fb1fb38555d99bb7d197ab324c32cf56c7a",
+      "after": "a223cd3c60dea6cb6036c6890ed34ddf5541b4b267b17209b9d4a25c826c3a39"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2015-ordinary-irish.json",
+      "before": "041628a47f2535c012477a45de9fb42f4a4ae0d5c189be856d600c3810cef63b",
+      "after": "ddc790b19e6b89984c23ebe54893cd9d2cc70eee095b9af6d6f017e9cefa1b5f"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2013-higher-irish.json",
+      "before": "af3d95521da6e387534e7dc70b6334e82658d478cff9c1eebd37dd2c266ef7ea",
+      "after": "e1d3fc679315439f3f1c61bd2008fab377149ac9186a4862d9ae8a6d676226f4"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2017-higher-irish.json",
+      "before": "8e47533d4ad4aca4f9318847eebff4f856998fc14ef00dde33c72cf203ff4e6a",
+      "after": "94ebe255dffe7c456aa709030801760d58b9a3db055e7ecc418163f4b20b9052"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2012-higher-irish.json",
+      "before": "bad35295d62f33acf8795f0182bd3306f9a89b8114233cb30cf3b33eda854683",
+      "after": "7f11c39113014388f3e1ac8e55496b403a7db0e41e700f4033a2b166136d659e"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2026-higher-irish.json",
+      "before": "9c967d4c4b9951b02e40be805bfa0c81294b0f4251519d06195eb436e54fa706",
+      "after": "6d3c305bf033f3286bd6c80551b475be45b02086d73497b417396d7d3af245de"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2014-higher-irish.json",
+      "before": "249f54609e5c5a0d65ac0a6b72b20120438ac8ab066c152bc619dda77edf881b",
+      "after": "86047563deacba6b6d1d409b95fd3276ba8e4f259424d142a6d4165504e81854"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2020-higher-irish.json",
+      "before": "adbfc0b728bb622d1c6ca4317bcdc043d163afcf5401b65db0b3deb2946394ab",
+      "after": "bdf37b5d5bed61947e9763928054d45c1e1060e04584c3453fc0780e9934ecde"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2011-higher-irish.json",
+      "before": "e708e1da210b9c8d04f33ee0275c96518432ca44e4b069a70475a492dd290250",
+      "after": "e46ecea675f88e3bad164a6104853e2d8bf3b124e3616015ff23625aa07e1ac1"
+    },
+    {
+      "file": "scripts/markbank/accounting/correspondence/2024-higher-irish.json",
+      "before": "bc17ec4e04e8e1d7757c0acf28b7036249871fe2d4e2abea308f3e811b9d7491",
+      "after": "0d0eb387dc3e3f63926bf2603009d4eaab949e4b26f2209e3022ebd4a3671344"
+    },
+    {
+      "file": "public/paper-answers/2013/LC032ALP000EV.pdf.json",
+      "before": "90a49c17aa67c4a8046aeb27484ef5713404244aa8ea039cf6b12510af9c69d5",
+      "after": "be073f54a76f5bc40884b27ed73e33ca6f73562f648cf0ef4b3c215f56a7de43"
+    },
+    {
+      "file": "public/paper-answers/2014/LC032ALP000EV.pdf.json",
+      "before": "7460a5e351fd9fadb6d55c2fa13b666c1ee744bfe2b9da959e303cfe651da969",
+      "after": "a845a2c5f207056cbf3fdc97da4bf3241586aa9121c54a37d1c29667b455481d"
+    },
+    {
+      "file": "public/paper-answers/2022/LC032ALP000EV.pdf.json",
+      "before": "b264cc75d4dc7b737bd3d649be709ca7a4de5dcc8fb4eee5796495bd1b04994f",
+      "after": "969aa8b2062010cf496df45cf90b43de6578fb3a731271b1003fd8c562478201"
+    },
+    {
+      "file": "public/paper-answers/2022/LC032GLP000EV.pdf.json",
+      "before": "02079cc746fb414f300fc05c9be9c320af2c98d0730d765633b740352dc43a17",
+      "after": "2b239b8daee95ef2b936331fd746219d52d8daedfe52247f529eb184cd27c7a7"
+    },
+    {
+      "file": "public/paper-answers/2022/LC032ALP000EV-deferred.pdf.json",
+      "before": "bdc24659222795778476d8a20e090b3b73e539df9af021aec2e6097f5d58dff7",
+      "after": "87f2c5fb80aa28efdc8ee7ff960c4bf591159316af554ada99569fa1a3d9eeb3"
+    },
+    {
+      "file": "public/paper-answers/2024/LC032ALP000EV.pdf.json",
+      "before": "392a6a640819aeb6409c77d4f23b9bea0f164f597fe7b0b8c3c8f47325a2963f",
+      "after": "a2aa74fb5e7777d3e6bd7653186320b296b112f899708cc5b283a6cf21b0deaa"
+    },
+    {
+      "file": "public/paper-answers/2024/LC032GLP000EV.pdf.json",
+      "before": "960002430dea6d73ff40095f57b6058316150efdf45223f246b56f969b132ba5",
+      "after": "d76f3f007282e5ee3c80f14028e883e764ee8428ada3c74e47ea0f14784d6e46"
+    },
+    {
+      "file": "public/paper-answers/2023/LC032ALP000EV-deferred.pdf.json",
+      "before": "58fd9579bd50d0bc4eae17868c0b19728e768280c19a19893b29a1caad53c833",
+      "after": "89bc743027e6547986d40c6055c0bb855b915935717619bbfa6ed910e29ba9f8"
+    },
+    {
+      "file": "public/paper-answers/2015/LC032GLP000EV.pdf.json",
+      "before": "c42a44f83dad62ff2d4318623e57c1b9789c54d85b35d7d673841780d09d080e",
+      "after": "87462d8c41541e36d05a4da7f2a8e24bf5d088a38a51c2cca7f251995e91914e"
+    },
+    {
+      "file": "public/paper-answers/2012/LC032ALP000EV.pdf.json",
+      "before": "d9c44dcb5d08aef429ae7481271aa30e2b52efbf97c5453c1a7165ebcf5cf094",
+      "after": "add0c6ab792459992deaaf594ec65f813e3aa01c4d088a9abb0363d4f9600948"
+    },
+    {
+      "file": "public/paper-answers/2017/LC032ALP000EV.pdf.json",
+      "before": "4649ea0ada0cb79720a2f7ced96dac938eb2930ac46c0331fbafed79e9a2942c",
+      "after": "049636d01cb1e9a2c8c95f7edb34746e3704c02ffb8e4a4e097bccdcb11496e8"
+    },
+    {
+      "file": "public/paper-answers/2026/LC032ALP000EV.pdf.json",
+      "before": "35fa92a281f790cd1944c115743705cf686ce4696bcef4b76585a1f941edfd17",
+      "after": "2eaa0ad7586801213c930430020cc3a00f34e7896aa5e74e22de9bc913a723ab"
+    },
+    {
+      "file": "public/paper-answers/2019/LC032ALP000EV.pdf.json",
+      "before": "2a8e7b65b9e2cbf2ef176cc9205936cc6f8205158ee3adb8907e99fae06c7966",
+      "after": "2798b074e3255bcd6a7f10e11f6133a92db0f8e76e4de3e3541319286837e670"
+    },
+    {
+      "file": "public/paper-answers/2020/LC032ALP000EV.pdf.json",
+      "before": "13cf43158ad0d18875e7f1878f190a5ad970556dfb9823f3b6e0d30da9faa4f2",
+      "after": "2b2fb435ba93a113464ef00fb60999d7e44158fc5ba6e0b2139348999a7157ad"
+    },
+    {
+      "file": "public/paper-answers/2018/LC032ALP000EV.pdf.json",
+      "before": "60af40268397c991549dd2220f2753e95d975c2abdaaba5732452a2fc1fd33c6",
+      "after": "ad29f13f6a76d904161f40504e0de38fa210a2e88a7c945525ee67857d51a0ce"
+    },
+    {
+      "file": "public/paper-answers/2011/LC032ALP000EV.pdf.json",
+      "before": "85abb590f1606e0f83ed84f5da3a3a2e7718af8a64f36915ec4b9b454756c4fe",
+      "after": "dc2974faa2a4398e423f1c98e1d46dbcf2e5418abd2e17fcf8aa16321c1f3a3c"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "2011-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "cdd5a8b1c9510ea64d39d941e322e2b2b8ef38f6a7b0256be3169d5254daf32b"
+    },
+    {
+      "file": "2012-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "2f805773749b8401f8beb7bfd41ef632a1a3d6f6035d655c6a6536fee6db0c48"
+    },
+    {
+      "file": "2013-hl-q5b-own-source-boundaries-context-successor-20261203.json",
+      "sha256": "354c74ff8c3ae1d663f864f9e8eacbd5fe5480110fae5e65da1b1e82945c5536"
+    },
+    {
+      "file": "2014-hl-own-source-boundaries-20261203.json",
+      "sha256": "9a355e9ea4f052cd7dea212dfb42b02d66b78962102d1bc82eec6f803ea38a25"
+    },
+    {
+      "file": "2015-ol-q6a-own-source-boundaries-20261203.json",
+      "sha256": "5c6b8e017b28b19e5241578c68952adda0ddcf2667529e3e91d024ddfd01a785"
+    },
+    {
+      "file": "2017-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "008cf1689607f84180a645e94237cf743b8ed2d1a782ab7f429f92be9092a409"
+    },
+    {
+      "file": "2018-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "746995da98012a11ef3bb79600e16a67c4f26c74df0bf7ea3678ce2c155dfe17"
+    },
+    {
+      "file": "2018-hl-q6a-notes-own-source-boundaries-20261203.json",
+      "sha256": "f22cba5fab9627003ef4b3b1cc7a41223894f710ec71da17dadcdcaea6ab1262"
+    },
+    {
+      "file": "2019-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "380e730f4fad3fa4f2f3d6f6262ffd4021a2c026b0ee18b253a1ca1d16b59a25"
+    },
+    {
+      "file": "2020-hl-q4d-own-source-boundaries-20261203.json",
+      "sha256": "33ffbb89207a8177a81d381c7b2c0f28bd07bb6e0449f84f3632696a6c902040"
+    },
+    {
+      "file": "2020-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "201889a5eb4069f22d4bcb3767ed514426f224d2d2ae66ec61cbdcd15025081f"
+    },
+    {
+      "file": "2022-hl-deferred-q4a-notes-own-source-boundaries-20261203.json",
+      "sha256": "7720efb550a7e18950069610f40538b4f1136f3ed3946fb6ac7a139e3d5f5827"
+    },
+    {
+      "file": "2022-hl-deferred-q5b-own-source-boundaries-20261203.json",
+      "sha256": "349bcbe5cbd48658761d766f28ca8bf732af19ee58951fc607bdee622e49489d"
+    },
+    {
+      "file": "2022-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "c6308798624deadd82852395d16a6c6ecc42df6a62cb6082a790eb262c7f1e81"
+    },
+    {
+      "file": "2022-hl-q7b-own-source-boundaries-20261203.json",
+      "sha256": "46ed5ffbfb96fac4d83bd3609b5209ca5111d18efa1d68875f8e41cdc2c174d3"
+    },
+    {
+      "file": "2022-ol-q7c-own-source-boundaries-20261203.json",
+      "sha256": "50717dbeaff0a5f15d03e2d105efc465ea7c2303da5283f509ec7b8164591463"
+    },
+    {
+      "file": "2023-hl-deferred-q9a-own-source-boundaries-20261203.json",
+      "sha256": "c7b3d9cd889e67b814e7951c64bbfbb791dc07d061303c2295bba8a6a0fb76bd"
+    },
+    {
+      "file": "2024-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "c1de2b3b95d24e315884d0e7df7f65f0c2ff74f9150ff743fed654785eb0c57c"
+    },
+    {
+      "file": "2024-hl-q8bii-own-source-boundaries-20261203.json",
+      "sha256": "1e512ebcbdcd7564844dd2d716be6066d018c7c031e6de392046ccf0c2d35fee"
+    },
+    {
+      "file": "2024-ol-q6b-own-source-boundaries-20261203.json",
+      "sha256": "79a1a193138f57023d2b2e687f9ef245315e2e6a584645f8746d7c842abaa4f7"
+    },
+    {
+      "file": "2026-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "699a39b4fab341ccd3183bc2e0f7a4bfe03da61f80291b8911efbf12a0c9d3b3"
+    },
+    {
+      "file": "2026-hl-q8d-own-source-boundaries-20261203.json",
+      "sha256": "83349e017060211502416f54bea03be8357666ad2f0bdbad09e081aac7d1f85d"
+    },
+    {
+      "file": "twentyfour-boundary-canonical-preservation.json",
+      "sha256": "b669b3548039deeedbcaab67502b3d40faded196d68dae45d2a75834f1502cd2"
+    },
+    {
+      "file": "twentyfour-boundary-runtime-preservation.json",
+      "sha256": "99b263aeb629a14f7cc3c1bf1a320b610b9bc2b6654168ba27c1a33960ec69fc"
+    },
+    {
+      "file": "twentyfour-boundary-negative-checks.json",
+      "sha256": "2be99d791bbd2731ac4bac5a9ac9a7b061a72ab7d398bd63ff977d0c2cb0ce90"
+    },
+    {
+      "file": "twentyfour-reviewed-boundaries.log",
+      "sha256": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b"
+    }
+  ],
+  "scope": "Optional source-region adapter,24 own-question/context/solution boundaries;1442 same identities,1418 unchanged full runtime objects; all wording/scoring/order/filings retained.16 canonically rebuilt Atlas sidecars. No manual edit to generated files. All destination paths proven owned, no borrowed symlink target written. Complete remains false.",
+  "sourceEvidence": "22 receipts cover24 tasks. All original pages and final crops actually inspected. External original pages/crops retained and hash-pinned; no external PDF needed by application tests.",
+  "next": "Required preservation and Accounting tests, app/test types/lint; exact canonical24 approved-design browser/actual visual acceptance.124 manual-source tasks remain separately pending."
+}

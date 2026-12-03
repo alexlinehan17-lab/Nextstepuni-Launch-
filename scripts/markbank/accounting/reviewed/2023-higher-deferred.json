@@ -1312,10 +1312,10 @@
         {
           "p": 19,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08736266,
+            0.07957245,
+            0.90050742,
+            0.67220903
           ]
         }
       ],
@@ -1325,7 +1325,23 @@
       ],
       "focus": null,
       "boundaryReason": "One complete budget with all six months required.",
-      "allocationEvidence": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024."
+      "allocationEvidence": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024.",
+      "paperRegions": [
+        {
+          "p": 20,
+          "r": [
+            0.08904271,
+            0.06650831,
+            0.92402814,
+            0.75415677
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2023-hl-deferred-q9a-own-source-boundaries-20261203.json",
+        "sha256": "c7b3d9cd889e67b814e7951c64bbfbb791dc07d061303c2295bba8a6a0fb76bd",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "9(b)",

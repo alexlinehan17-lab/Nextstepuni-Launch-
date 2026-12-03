@@ -1,0 +1,32 @@
+[
+  {
+    "name": "all95-source",
+    "command": [
+      "node",
+      "--max-old-space-size=6144",
+      "scripts/markbank/serving-audit/capture-source.mjs",
+      "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/narrow-release-preparation/all95-source.json"
+    ],
+    "exitCode": 0,
+    "logSha256": "7b8e00c772becca1b2f5afbf8668b1aa748ba67ac3a9cbe41ad3dc295526ab0b"
+  },
+  {
+    "name": "required-and-accounting-tests",
+    "command": [
+      "node",
+      "--max-old-space-size=6144",
+      "./node_modules/vitest/vitest.mjs",
+      "run",
+      "--maxWorkers=1",
+      "test/markBankCardPreservation.test.ts",
+      "test/curriculumRegistry.test.ts",
+      "test/markBankDeck.test.ts",
+      "test/accountingRows.test.tsx",
+      "test/markBankAccountingAnswerReview.test.ts",
+      "test/markBankAccounting.test.tsx",
+      "test/sourceBindingRegions.test.ts"
+    ],
+    "exitCode": 1,
+    "logSha256": "542644f4389d3d7d8f16082ec5fe69a9e907b211c6c51c48d222c0fd8e239798"
+  }
+]

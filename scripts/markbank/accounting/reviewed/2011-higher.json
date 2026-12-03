@@ -696,19 +696,19 @@
         {
           "p": 12,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.12773109,
+            0.67933492,
+            0.91932773,
+            0.93824228
           ]
         },
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.12773109,
+            0.06413302,
+            0.91596639,
+            0.6175772
           ]
         }
       ],
@@ -718,7 +718,32 @@
       ],
       "focus": null,
       "boundaryReason": "One recommendation; scheme alternatives for sector/purpose illustrate acceptable evidence, not printed question routes.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.0756023,
+            0.11401425,
+            0.92906829,
+            0.74346793
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.11088338,
+            0.85154394,
+            0.93074834,
+            0.90142518
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2011-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "cdd5a8b1c9510ea64d39d941e322e2b2b8ef38f6a7b0256be3169d5254daf32b",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

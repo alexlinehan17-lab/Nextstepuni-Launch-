@@ -143,7 +143,11 @@ describe('reviewed 2025 Higher Accounting tasks (not a full-corpus completion cl
       expect(resolved?.answersUrl).toBe(hostedAnswersUrl(task.year, task.paperFileid));
       const answerMap = json(`public/paper-answers/${task.year}/${task.paperFileid}.json`) as PaperAnswerMap;
       const q = answerMap.q.find(question => question.n === task.taskKey)!;
-      expect(paperRegionFor(answerMap.q, q.n, answerMap.maxCropPages)?.map(region => region.p)).toEqual(task.paperPages);
+      const paperRegions = paperRegionFor(answerMap.q, q.n, answerMap.maxCropPages);
+      // Shared data and the task's own instruction can be separate crops on one page.
+      expect([...new Set(paperRegions?.map(region => region.p))].sort((a, b) => a - b)).toEqual(task.paperPages);
+      expect(paperRegions).toEqual('paperRegions' in task ? task.paperRegions
+        : task.paperPages.map(p => ({ p, r: [0, 0, 1, 1] })));
       expect(schemeRegionFor(q)).toEqual(task.schemeRegions);
     }
   });

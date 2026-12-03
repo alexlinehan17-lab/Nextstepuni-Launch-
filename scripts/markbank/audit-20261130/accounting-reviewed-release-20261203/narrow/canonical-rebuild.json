@@ -1,0 +1,251 @@
+{
+  "at": "2026-12-03T20:28:50.998489+00:00",
+  "status": "PASS_CANONICAL_NARROW24_SOURCE_REBUILD_RUNTIME_TESTS_VISUAL_AND_PEER_PENDING",
+  "base": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "source": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+  "qa": "295fbf4bf3eb707ed74e6813c67708d6d9953531",
+  "canonicalCards": 1442,
+  "changedCompleteAuthoredTasks": 24,
+  "unchangedCompleteAuthoredTasks": 1418,
+  "changedRowTasks": 23,
+  "excludedManualRowChanges": 124,
+  "generatedSidecarsChanged": [
+    "public/paper-answers/2011/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2012/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2013/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2014/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2015/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2017/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2018/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2019/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2020/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2022/LC032ALP000EV-deferred.pdf.json",
+    "public/paper-answers/2022/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2022/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2023/LC032ALP000EV-deferred.pdf.json",
+    "public/paper-answers/2024/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2024/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2026/LC032ALP000EV.pdf.json"
+  ],
+  "allIdsAndOrderPreserved": true,
+  "exact24SourceAuthoredAndRowsMatch": true,
+  "generatedFilesNotHandMerged": true,
+  "paths": [
+    {
+      "path": "components/MarkBank/cards/accounting/authored.json",
+      "sha256": "b6371eeaa56dc2054f0cd04a7c228de28e70b4cac1a231be4ade62bd44784c2c"
+    },
+    {
+      "path": "components/MarkBank/cards/accounting/factory.ts",
+      "sha256": "6f44282fa7e11de81af61914a65b071bb7bb59356a3995a724e734d8a544ce4f"
+    },
+    {
+      "path": "components/MarkBank/cards/accounting/rows.json",
+      "sha256": "fc356fb6e6744b8298a48a5531c0788c9cd8fc5bd6f131778d3ae25ef37dc7d1"
+    },
+    {
+      "path": "public/paper-answers/2011/LC032ALP000EV.pdf.json",
+      "sha256": "dc2974faa2a4398e423f1c98e1d46dbcf2e5418abd2e17fcf8aa16321c1f3a3c"
+    },
+    {
+      "path": "public/paper-answers/2012/LC032ALP000EV.pdf.json",
+      "sha256": "add0c6ab792459992deaaf594ec65f813e3aa01c4d088a9abb0363d4f9600948"
+    },
+    {
+      "path": "public/paper-answers/2013/LC032ALP000EV.pdf.json",
+      "sha256": "be073f54a76f5bc40884b27ed73e33ca6f73562f648cf0ef4b3c215f56a7de43"
+    },
+    {
+      "path": "public/paper-answers/2014/LC032ALP000EV.pdf.json",
+      "sha256": "a845a2c5f207056cbf3fdc97da4bf3241586aa9121c54a37d1c29667b455481d"
+    },
+    {
+      "path": "public/paper-answers/2015/LC032GLP000EV.pdf.json",
+      "sha256": "87462d8c41541e36d05a4da7f2a8e24bf5d088a38a51c2cca7f251995e91914e"
+    },
+    {
+      "path": "public/paper-answers/2017/LC032ALP000EV.pdf.json",
+      "sha256": "049636d01cb1e9a2c8c95f7edb34746e3704c02ffb8e4a4e097bccdcb11496e8"
+    },
+    {
+      "path": "public/paper-answers/2018/LC032ALP000EV.pdf.json",
+      "sha256": "ad29f13f6a76d904161f40504e0de38fa210a2e88a7c945525ee67857d51a0ce"
+    },
+    {
+      "path": "public/paper-answers/2019/LC032ALP000EV.pdf.json",
+      "sha256": "2798b074e3255bcd6a7f10e11f6133a92db0f8e76e4de3e3541319286837e670"
+    },
+    {
+      "path": "public/paper-answers/2020/LC032ALP000EV.pdf.json",
+      "sha256": "2b2fb435ba93a113464ef00fb60999d7e44158fc5ba6e0b2139348999a7157ad"
+    },
+    {
+      "path": "public/paper-answers/2022/LC032ALP000EV-deferred.pdf.json",
+      "sha256": "87f2c5fb80aa28efdc8ee7ff960c4bf591159316af554ada99569fa1a3d9eeb3"
+    },
+    {
+      "path": "public/paper-answers/2022/LC032ALP000EV.pdf.json",
+      "sha256": "969aa8b2062010cf496df45cf90b43de6578fb3a731271b1003fd8c562478201"
+    },
+    {
+      "path": "public/paper-answers/2022/LC032GLP000EV.pdf.json",
+      "sha256": "2b239b8daee95ef2b936331fd746219d52d8daedfe52247f529eb184cd27c7a7"
+    },
+    {
+      "path": "public/paper-answers/2023/LC032ALP000EV-deferred.pdf.json",
+      "sha256": "89bc743027e6547986d40c6055c0bb855b915935717619bbfa6ed910e29ba9f8"
+    },
+    {
+      "path": "public/paper-answers/2024/LC032ALP000EV.pdf.json",
+      "sha256": "a2aa74fb5e7777d3e6bd7653186320b296b112f899708cc5b283a6cf21b0deaa"
+    },
+    {
+      "path": "public/paper-answers/2024/LC032GLP000EV.pdf.json",
+      "sha256": "d76f3f007282e5ee3c80f14028e883e764ee8428ada3c74e47ea0f14784d6e46"
+    },
+    {
+      "path": "public/paper-answers/2026/LC032ALP000EV.pdf.json",
+      "sha256": "2eaa0ad7586801213c930430020cc3a00f34e7896aa5e74e22de9bc913a723ab"
+    },
+    {
+      "path": "scripts/markbank/accounting/build.py",
+      "sha256": "ae5123aad3ed4dd46e61760f2a355fe70dc65416d3830bdcb73baf8dd7ed7987"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2011-higher-irish.json",
+      "sha256": "e46ecea675f88e3bad164a6104853e2d8bf3b124e3616015ff23625aa07e1ac1"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2012-higher-irish.json",
+      "sha256": "7f11c39113014388f3e1ac8e55496b403a7db0e41e700f4033a2b166136d659e"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2013-higher-irish.json",
+      "sha256": "e1d3fc679315439f3f1c61bd2008fab377149ac9186a4862d9ae8a6d676226f4"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2014-higher-irish.json",
+      "sha256": "86047563deacba6b6d1d409b95fd3276ba8e4f259424d142a6d4165504e81854"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2015-ordinary-irish.json",
+      "sha256": "ddc790b19e6b89984c23ebe54893cd9d2cc70eee095b9af6d6f017e9cefa1b5f"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2017-higher-irish.json",
+      "sha256": "94ebe255dffe7c456aa709030801760d58b9a3db055e7ecc418163f4b20b9052"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2018-higher-irish.json",
+      "sha256": "f2d63bd2788f19684f252a7260f9950079d672bfed9ff20e3f68cd39715348d9"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2019-higher-irish.json",
+      "sha256": "f87c7fd697c0f55f04452025c796d2b4eee8eee5c8bae5d2912d95ff5f889b78"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2020-higher-irish.json",
+      "sha256": "060f23cf5b933738ad854937e2e225e8abd2ec692a0f2dc811555bbecb8b6ee3"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2022-higher-irish.json",
+      "sha256": "a223cd3c60dea6cb6036c6890ed34ddf5541b4b267b17209b9d4a25c826c3a39"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2022-ordinary-irish.json",
+      "sha256": "0fe6ce603badd6c34edcf684d7fcf89f07824e5ede1d6498488ded3524809bde"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2024-higher-irish.json",
+      "sha256": "0d0eb387dc3e3f63926bf2603009d4eaab949e4b26f2209e3022ebd4a3671344"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2024-ordinary-irish.json",
+      "sha256": "efbfbe1f4170624c3f2d57421b7a7ee25e58958d6930c2590535cd28bcd66381"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2026-higher-irish.json",
+      "sha256": "d9aa5df051447b956874e43073dadec4a60a8e241256931571b83637265a735a"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2011-higher.json",
+      "sha256": "93d7820b60137bb99a581517d21fd369cbeec5cbd51467dcb1f14097479cf4bd"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2012-higher.json",
+      "sha256": "903139fe3213d704f9328af4d26247ae619184ee0bc6fcb33e7708b0cbda2860"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2013-higher.json",
+      "sha256": "f1b88050cae950b2648977c586d6546d895b9cfd81a492e8e733f67a871fb633"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2014-higher.json",
+      "sha256": "db6248f155cbc470303be515751d014a5713ecb4a8b02b3b4fbf82e522bc2eb9"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2015-ordinary.json",
+      "sha256": "0c944a592a8ad2f4e0a7f98535d29f8382f909f750aca258bea8543d07563173"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2017-higher.json",
+      "sha256": "0132d9c985139f5ec6e2971c71cfd799774995f3c0df068c37a207f5df54e95f"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2018-higher.json",
+      "sha256": "2a128deab3725255b40b7a8b1aa9d15704e0de589ffecfee0c6cd524a274df22"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2019-higher.json",
+      "sha256": "60e2b166094e73798fc27cc9dd7b0185229720d68a6283110e6fca20a603e8f2"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2020-higher.json",
+      "sha256": "822d0ddfa1a9412c0843b77d37905d3d7d11080f4be96306888b7d4f09e62fd7"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2022-higher-deferred.json",
+      "sha256": "ee584ac84079803e945dbac0c87cec605eded7292949a5fd293a46ad016bb65c"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2022-higher.json",
+      "sha256": "9a432301bc9f579284d9899e8cd0265404be826858e342834b6cb160332e8e64"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2022-ordinary.json",
+      "sha256": "c7530401c49cb5ab74af9b498d43fe0c96e2b564e1b56e7415452be0be1792d0"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2023-higher-deferred.json",
+      "sha256": "668a6adebd2e94efc3013028956ee3308e80eca9f84c6691560ed53d8bc67d67"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2024-higher.json",
+      "sha256": "3bbd4320941951b19ce310ea5eeea8fe6a566c8c5c42249a20101d93b607c95e"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2024-ordinary.json",
+      "sha256": "24ccc704cd962f9427de86f2afb60b505caae1f16faa1b04feba3b544111059c"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2026-higher.json",
+      "sha256": "dab57099d8bcb918824de66d2da2b12f09c739c6f56af5a2090daee2265e7ec6"
+    },
+    {
+      "path": "scripts/markbank/authoring/acc_rows.py",
+      "sha256": "8352f462a8e403b9adad69a11802f1431d419b1dbfcdffef1394bb1078674a11"
+    }
+  ],
+  "preparationSha256": "329236abaab86717dc2a25f12e783ab23983fff96885d38b8f01a01591fad9ac",
+  "logs": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/narrow-release-preparation/canonical-accounting.log",
+      "sha256": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/narrow-release-preparation/canonical-priced-rows.log",
+      "sha256": "f47c2180bca2c55094f1e938115e0c7eb4b719f459552389c55ca913df83f12c"
+    }
+  ],
+  "limits": "Not runtime/UI/independent or release acceptance. Full24 approved visual review and independent original-first review remain required."
+}
