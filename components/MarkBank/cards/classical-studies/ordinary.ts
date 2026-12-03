@@ -12461,4 +12461,215 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "diagram",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2023-ol-q11ai", topicId: "classical-studies-1-1", conceptId: "label-four-architectural-elements-image-y",
+    section: "B", questionRef: "2023 OL Q11(a)(i) — Image Y: The Theatre of Dionysos",
+    stem: "Choose Image Y or Image Z.\n\nImage Y: The Theatre of Dionysos",
+    questionText: "Write the names of the four architectural elements labelled in Image Y.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "label-1", kind: "point", verbatim: "1. theatron/ cavea/ auditorium/ seats", marks: 5, contextNote: "Accurate labelling of all four elements from (a) or (b) for full marks.\nAccept valid English term or description of element.\n4 x 5 marks" },
+    { id: "label-2", kind: "point", verbatim: "2. orchestra/ chorus space", marks: 5 },
+    { id: "label-3", kind: "point", verbatim: "3. parodos/ eisodos", marks: 5 },
+    { id: "label-4", kind: "point", verbatim: "4. skene/ set/ stage building", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.09,
+                            0.187,
+                            0.48,
+                            0.21
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.16,
+                            0.232,
+                            0.87,
+                            0.61
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.13,
+                            0.63,
+                            0.91,
+                            0.66
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.21,
+                                  0.114,
+                                  0.84,
+                                  0.17
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.215,
+                                  0.183,
+                                  0.57,
+                                  0.294
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    figure: {
+          "candId": "classical-studies-2023-ol-q11a-image-y",
+          "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
+          "srcHash": "d7462c0919362e1f8ce88239f1639da3",
+          "alt": "Image Y: The Theatre of Dionysos. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+          "lettersVisible": [
+                "1",
+                "2",
+                "3",
+                "4"
+          ]
+    },
+    labelKey: [{"letter":"1","meaning":"theatron/ cavea/ auditorium/ seats","askedInThisQuestion":true},{"letter":"2","meaning":"orchestra/ chorus space","askedInThisQuestion":true},{"letter":"3","meaning":"parodos/ eisodos","askedInThisQuestion":true},{"letter":"4","meaning":"skene/ set/ stage building","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, kind: "diagram",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2023-ol-q11aii", topicId: "classical-studies-3-1", conceptId: "label-four-architectural-elements-image-z",
+    section: "B", questionRef: "2023 OL Q11(a)(ii) — Image Z: The Parthenon",
+    stem: "Choose Image Y or Image Z.\n\nImage Z: The Parthenon",
+    questionText: "Write the names of the four architectural elements labelled in Image Z.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "label-1", kind: "point", verbatim: "1. pediment", marks: 5, contextNote: "Accurate labelling of all four elements from (a) or (b) for full marks.\nAccept valid English term or description of element.\n4 x 5 marks" },
+    { id: "label-2", kind: "point", verbatim: "2. cult statue/Athena Parthenos", marks: 5 },
+    { id: "label-3", kind: "point", verbatim: "3. frieze/ Panathenaic Procession", marks: 5 },
+    { id: "label-4", kind: "point", verbatim: "4. cella/ naos / place for worship", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                16,
+                17
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.09,
+                            0.187,
+                            0.48,
+                            0.21
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0.09,
+                            0.115,
+                            0.93,
+                            0.565
+                      ]
+                },
+                {
+                      "p": 17,
+                      "r": [
+                            0.13,
+                            0.59,
+                            0.91,
+                            0.617
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.21,
+                                  0.114,
+                                  0.84,
+                                  0.17
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.24,
+                                  0.305,
+                                  0.54,
+                                  0.398
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+    figure: {
+          "candId": "classical-studies-2023-ol-q11a-image-z",
+          "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
+          "srcHash": "33850dbbab3721add9464ebfd14802aa",
+          "alt": "Image Z: The Parthenon. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+          "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+          "lettersVisible": [
+                "1",
+                "2",
+                "3",
+                "4"
+          ]
+    },
+    labelKey: [{"letter":"1","meaning":"pediment","askedInThisQuestion":true},{"letter":"2","meaning":"cult statue/Athena Parthenos","askedInThisQuestion":true},{"letter":"3","meaning":"frieze/ Panathenaic Procession","askedInThisQuestion":true},{"letter":"4","meaning":"cella/ naos / place for worship","askedInThisQuestion":true}],
+  } as SecCard,
 ];

@@ -166,6 +166,11 @@ try {
         await page.screenshot({ path: resolve(output, `${name}-question-tail-visible.png`), animations: 'disabled' });
       }
     }
+    if (batch === 'ordinary2023Labels') {
+      for (const row of card.rows) assert.ok(!normal(await pane.innerText()).includes(normal(row.verbatim)), `${name}: published answers absent before reveal`);
+      assert.deepEqual(card.labelKey.map(key => key.letter), ['1', '2', '3', '4']);
+      assert.ok(card.labelKey.every(key => key.askedInThisQuestion));
+    }
     const inlineImages = pane.locator('img[src*="exam-figures"]');
     if (await inlineImages.count()) {
       await inlineImages.last().scrollIntoViewIfNeeded();
@@ -644,7 +649,18 @@ try {
     }
 
     const claims = [];
-    if (batch === 'higher' || card.id === 'clas-2026-ol-q4b') {
+    if (batch === 'higher' || batch === 'ordinary2023Labels' || card.id === 'clas-2026-ol-q4b') {
+      if (batch === 'ordinary2023Labels') {
+        // The shared fixed-point check above first exercises the bulk action.
+        // Reset each real label before testing incremental independent awards.
+        for (const row of card.rows) {
+          const button = scheme.getByText(row.verbatim, { exact: true }).locator('xpath=ancestor::button[1]');
+          assert.equal(await button.getAttribute('aria-pressed'), 'true');
+          await button.click();
+          assert.equal(await button.getAttribute('aria-pressed'), 'false');
+        }
+        await page.screenshot({ path: resolve(output, `${name}-labels-zero.png`), animations: 'disabled' });
+      }
       let total = 0;
       for (const row of card.rows) {
         const escaped = row.verbatim.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -655,6 +671,10 @@ try {
         assert.equal(await button.getAttribute('aria-pressed'), 'true');
         const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
         assert.ok(guidance.includes(`You claimed ${total} of ${card.totalMarks} marks`), guidance);
+        if (batch === 'ordinary2023Labels') {
+          await button.scrollIntoViewIfNeeded();
+          await page.screenshot({ path: resolve(output, `${name}-labels-${total}-of-${card.totalMarks}.png`), animations: 'disabled' });
+        }
         claims.push(total);
       }
       await scheme.screenshot({ path: resolve(output, `${name}-selected-answer.png`), animations: 'disabled' });
@@ -663,6 +683,14 @@ try {
         await scheme.getByRole('button', { name: new RegExp(`^${escaped}(?:\\s|$)`) }).click();
       }
       assert.equal(await scheme.locator('button[aria-pressed="true"]').count(), 0);
+      if (batch === 'ordinary2023Labels') {
+        const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+        assert.ok(!guidance.includes('You claimed 20'), `${name}: clearing labels removes full award`);
+        assert.deepEqual(claims, [5, 10, 15, 20]);
+        await page.screenshot({ path: resolve(output, `${name}-labels-cleared.png`), animations: 'disabled' });
+        assessmentChecks.push({ diagramLabels: ['1', '2', '3', '4'], claimSequence: claims, clearAll: true, marksAvailable: 20, noAnswerLeakBeforeReveal: true });
+      }
+
     }
     let atlasNavigation = null;
     if (card.reviewAtlasHeading) {
