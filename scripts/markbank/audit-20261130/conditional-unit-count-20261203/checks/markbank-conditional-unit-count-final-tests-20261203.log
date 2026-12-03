@@ -1,0 +1,33 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Numeric-Assessment-20261203
+
+ ❯ test/conditionalUnitCount.test.tsx (22 tests | 2 failed) 526ms
+     × normal/Study study=false accepts any three units and explains how to change the selection 250ms
+     × normal/Study study=true accepts any three units and explains how to change the selection 79ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > normal/Study study=false accepts any three units and explains how to change the selection
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > normal/Study study=true accepts any three units and explains how to change the selection
+Error: expect(element).toBeVisible()
+
+Received element is not visible:
+  <p
+  style="margin: 12px 0px 0px; color: var(--mb-ink-2);"
+/>
+ ❯ test/conditionalUnitCount.test.tsx:110:91
+    108|     const second = within(screen.getByRole('region', { name: 'Marking …
+    109|     expect(second.queryByRole('button', { name: /^Award 3 marks for / …
+    110|     expect(screen.getByText(/Set another credited unit to 0 before awa…
+       |                                                                                           ^
+    111|     award(2, 0); award(5, 10);
+    112|     // Reassign a credited unit without automatic choice or clamping.
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  2 failed | 162 passed (164)
+   Start at  12:10:37
+   Duration  11.98s (transform 2.28s, setup 76ms, import 6.61s, tests 4.34s, environment 752ms)
+
