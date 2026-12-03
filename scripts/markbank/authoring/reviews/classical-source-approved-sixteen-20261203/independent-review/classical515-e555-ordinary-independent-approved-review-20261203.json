@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-03T15:48:03.860768+00:00",
+  "status": "PASS_BOUNDED25_ACTUAL_APPROVED_ORDINARY_VISUAL_SAMPLE_OWNER_WHOLE_PENDING",
+  "head": "097bba85fe5e6681edf80f77c230770d0c686029",
+  "qa": "e555aeb5a1ea11076a199ab4dac4d859fba91268",
+  "run": 47139236973,
+  "artifactSha256": "0003a1edb178815dc7ffa3aaadb4a31cf34218ee6cc71aaf0063aae8e0f6b24f",
+  "artifactPeerSha256": "fcf7919b23a9a2787791e73176055224b473a98d62d55df9bb62bf045f517e99",
+  "cases": 48,
+  "imagesHashed": 1164,
+  "actuallyViewed": [
+    {
+      "file": "clas-2025-ol-q11b-390-dark-normal-question-0.png",
+      "sha256": "b00f8a43e992a00a806535d0e89016f1fdea60e43278980ba3aed10802528e2f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q12-1280-light-normal-question-0.png",
+      "sha256": "d77336609aea6e7a7b22a5b850220104b370a5a2ff8066351f33f0d98c088d09",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q13-390-light-normal-question-0.png",
+      "sha256": "b417c353e24e003907d7c2036988ce80302ef8b3964f01d616afaf0e265a671b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q14-1280-dark-normal-question-0.png",
+      "sha256": "fc8ba13dc2941f22fc8a777c2b01bd533b6e25e93040a0b082b6b79a73d36cba",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q15-390-dark-normal-question-0.png",
+      "sha256": "3a6a2e2541e468ad3a1f5b0a258b50f5046fc495bbbfaeec9d3063638bd9dcd6",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q16-1280-light-normal-question-0.png",
+      "sha256": "b85dec33942e2acb62a5751287848d27be0beb47eeb08b794076b798f0b695c7",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q12-390-light-normal-question-0.png",
+      "sha256": "54453367ddcdd7e96bdb3061b9f66d304aed0c9d9fe120ce5fda8b7c128b7470",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q13-1280-dark-normal-question-0.png",
+      "sha256": "0960f40e8dc44dda93f15efee20a45081e35199a25ad194f62d394dd32281c31",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q14-390-dark-normal-question-0.png",
+      "sha256": "2eb6db3550c893feee3a14c17aaebbceec736c38c29bf5ea21b520712900fa52",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q15-1280-light-normal-question-0.png",
+      "sha256": "2e66ed0faeee5866dc5a3ec98506f73b8ed22e5a306f3c9a200dd57e5cc6db0d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q16-390-light-normal-question-0.png",
+      "sha256": "d4075d0b565c340bc1e7110cdd1a7a294d36090fb53773ea8e79db3e8f35701f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q11b-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "a5d56fae18497f6673a222e290ec8b9527b92d11866cbac66de69e08fe3d1078",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q12-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "09812cd59cc15926da09c3947ef00ea7e9a423dd1181020e4479b21e23e34ba4",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q12-390-dark-normal-own-full-control-1.png",
+      "sha256": "f96a0ee57c9d37c0b80823bd13a93ab021c76cb3aa66563f4989ecd66b00df5d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q16-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "793dca9011284ddb7b9c03558053d4f0fe2e40847b8d35edd881056c9a88e109",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q16-390-dark-normal-scheme-untouched-6.png",
+      "sha256": "cc19900fa2c4c7cc618f023ed175b1728959cf87a24d95bf9f5acfa18d030512",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q14-390-light-normal-own-full-control-1.png",
+      "sha256": "2f7d80c0a8af28d342d36836b2e886a489cd14ce2e1e6c67dbcde5becca2cc3b",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "1130dca66c2503ced77da5f9bf592e86040e3f6c65d014478711306626e8c0c7",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a0711ec60aa6c205e40c33ed1fcf0f18d56d56ceae7f81387e5faa5d9767043e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-question-0.png",
+      "sha256": "c46d61d1654aa9215af035a390ef75c928354d78acfcf04594548292380fbbbe",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-own-full-control-2.png",
+      "sha256": "9f9163f1e9f40220fb9ff5f20c6eb269f45ffd235ca4093a562290725a8fd8bd",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-question-2.png",
+      "sha256": "e5f9e76d6b8073b45600f0cc6f004f7f9af470e5116bc4a0f68e3bbce0968968",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "8af580ab1a95a3a74d7c3c629beac92a262f5e55572a15d93d912ed03e4c4bb9",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q12-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "1580083112489655e0028fc781433dc4a117b2fb857fd1c7656bdada9f5fb79d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "clas-2025-ol-q12-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "fcc9917ef3a7b35870ce261f559cdf038eae6881b0db65f38167d95bde72891f",
+      "actuallyViewed": true
+    }
+  ],
+  "observations": [
+    "Formerly blank2026OLQ11b scheme reader now visibly contains complete published30mark guidance; second source retains explicitzero. Its200percent view is readable and scrollable across capturedpositions.",
+    "All12Ordinary questions sampled across390/1280 andlight/dark retain correct question and30/50scope. LongQ11b alternatives continue in later capturedviewport; source-linked task remains accessible.",
+    "Own2025guide retains full50markcombineddescriptor table and complete15to20/1to14qualitybands;2026does not borrow2025combinedtable.",
+    "Selected full30/50 and untouchedunclaimed guidance readable in capturedstates. No new visual defect confirmed in bounded sample; expected scroll crops are not claimed as wholepageviews."
+  ],
+  "remaining": "Owner actual whole1164-image review and manifest binding, finalmain/latestCI and serialized owner/independentlive checks. No OrdinaryStudy or realdevice claim."
+}
