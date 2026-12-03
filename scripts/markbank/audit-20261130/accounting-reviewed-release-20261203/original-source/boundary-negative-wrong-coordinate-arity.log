@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/markbank-accounting-boundary-negatives-20261203.py", line 35, in <module>
+    module.build()
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 318, in build
+    validate_region(region, len(pd))
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 164, in validate_region
+    x0, y0, x1, y1 = region['r']
+ValueError: not enough values to unpack (expected 4, got 3)

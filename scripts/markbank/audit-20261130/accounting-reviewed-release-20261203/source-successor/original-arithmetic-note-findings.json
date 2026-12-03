@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-03T21:12:50.014006+00:00",
+  "status": "THREE_ORIGINAL_SCHEME_ARITHMETIC_NOTES_REQUIRE_RECONCILIATION_NOT_AWARDS_REWRITE",
+  "head": "83ff8682d1f248837e9334765f1f10e9a93d19fd",
+  "findings": [
+    {
+      "cardId": "acc-2013-hl-q5(b)",
+      "pageKey": "2013-hl-scheme-12",
+      "published": "Annual shortfall 5,620 from interest 12,800 less dividend 7,280.",
+      "arithmetic": "12,800 - 7,280 = 5,520.",
+      "currentNote": "Generic 40 marks only.",
+      "requested": "Preserve original 5,620 and eight-mark Dividend Policy guidance, but explicitly distinguish the arithmetic shortfall 5,520 in the existing source/allocation note.",
+      "originalPage": {
+        "key": "2013-hl-scheme-12",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2013/LC032ALP000EV.pdf",
+        "pdfSha256": "a3fc188d93315325481bf4da936a6bfa9f467a831d75163c74651c161de0e2bd",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2013-hl-scheme-12.png",
+        "imageSha256": "63e05a5357518c2199a70c1b554b5fc4f2b2464edc57fabcb3d025984a6f084e"
+      },
+      "authoredSource": "53eacf719211bfc2eb9bee7c9077077a42809d8460aad1dac69e479f53b8e7b9"
+    },
+    {
+      "cardId": "acc-2022-hl-q7(b)",
+      "pageKey": "2022-hl-scheme-29",
+      "published": "W1: 47,000 x 12.5% x 6/12 months = 5,875.",
+      "arithmetic": "47,000 x .125 x .5 = 2,937.50; 5,875 is the full-year value specified by the paper depreciation convention. Total equipment depreciation 7,375 and the one-mark row remain consistent with full-year depreciation.",
+      "currentNote": "Generic 35 marks only.",
+      "requested": "Preserve original workings and awards; explicitly identify erroneous 6/12 multiplier and that published result follows the paper full-year convention.",
+      "originalPage": {
+        "key": "2022-hl-scheme-29",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2022/LC032ALP000EV.pdf",
+        "pdfSha256": "36aa9eaa05422a41977fd4d88d8df4a31fbe751effe106ec978aa6299c2b4487",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2022-hl-scheme-29.png",
+        "imageSha256": "2d90e4f7a08248c651890686d74796f45db77ce1f75bd94e6b60e8e2e1ae56c2"
+      },
+      "authoredSource": "3dfd0e3598999c24bae71f2b5d192cd7c79c05a2019e6121357297bc68f57f02"
+    },
+    {
+      "cardId": "acc-2023-hl-deferred-q9(a)",
+      "pageKey": "2023-hl-deferred-scheme-19",
+      "published": "January Net Cash (150,560); February Total Payments 110,570.",
+      "arithmetic": "January 47,040 - 203,600 = (156,560), matching printed closing (6,560) after adding loan 120,000 and opening 30,000. February payments 32,300 + 21,000 + 30,000 + 21,000 + 6,000 + 570 = 110,870, matching printed net (4,310).",
+      "currentNote": "Existing note explains the incorrect July-December 2023 heading only.",
+      "requested": "Preserve all original printed cells and 54 awards totalling 58; extend the explicit source note to both arithmetic inconsistencies. February total is unpriced; add no award. May receipts is correctly 181,200 (earlier reviewer 181,210 reading was corrected in independent successor405809).",
+      "originalPage": {
+        "key": "2023-hl-deferred-scheme-19",
+        "source": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+        "pdfSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/accounting24-independent-originals-20261203/2023-hl-deferred-scheme-19.png",
+        "imageSha256": "0f14338bddd0e2a224343e12257d794e9687eaf27071c357d992c5b5a11e2b90"
+      },
+      "authoredSource": "6c1d5f649bc998e3fc51abe6fba868714260155e31ba65f7f841425042274db7"
+    }
+  ],
+  "separateNecessaryInputFinding": "finding-2017-missing-turnover-premise.json",
+  "basis": "All original pages and exact authored crops were actually viewed. The 2023 full original and exact authored solution were viewed again to confirm February110570 and complete table boundaries. These errors are in original published material, not introduced by the repair.",
+  "limits": "No change to authored rows, source images, original wording or published allocations requested. Explicit explanatory note and affected approved-design QA needed before final source/UI acceptance."
+}

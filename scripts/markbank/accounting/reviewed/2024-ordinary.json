@@ -963,10 +963,10 @@
         {
           "p": 14,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.12432379,
+            0.28147268,
+            0.8702665,
+            0.71733967
           ]
         }
       ],
@@ -976,7 +976,32 @@
       ],
       "focus": null,
       "boundaryReason": "All six headings are required in one statement; no finite choice. The source scheme mistakenly names Rush Ltd in the heading, but the figures and allocation match Davy Ltd exactly.",
-      "allocationEvidence": "The SEC scheme allocates 65 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 65 marks to this task. The scheme heading names Rush Ltd; the paper names Davy Ltd. Five section headings receive two marks each; Financing has no separate heading award. The source also shows net cash outflow before liquid resources and financing of (71,000), without a separate allocation. The debentures (30,000) and net financing 80,000 share the single printed six-mark row.",
+      "paperRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.91226778,
+            0.87885986
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.10248312,
+            0.13182898,
+            0.91226778,
+            0.32779097
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2024-ol-q6b-own-source-boundaries-20261203.json",
+        "sha256": "79a1a193138f57023d2b2e687f9ef245315e2e6a584645f8746d7c842abaa4f7",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "6(c)",

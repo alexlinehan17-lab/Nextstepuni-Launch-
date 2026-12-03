@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/markbank-accounting-boundary-negatives-20261203.py", line 35, in <module>
+    module.build()
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 318, in build
+    validate_region(region, len(pd))
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 162, in validate_region
+    assert isinstance(region['p'], int) and 1 <= region['p'] <= page_count, region
+AssertionError: {'p': 1000, 'r': [0.1, 0.1, 0.9, 0.9]}

@@ -1,0 +1,7 @@
+Observed exec session86200, command exit0.
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Accounting-Release-20261203
+
+ Test Files  1 passed (1)
+      Tests  49 passed (49)
+   Start at  20:48:09
+   Duration  3.15s (transform 537ms, setup 47ms, import 1.28s, tests 1.39s, environment 370ms)

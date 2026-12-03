@@ -1,0 +1,170 @@
+{
+  "at": "2026-12-03T21:20:03.319017+00:00",
+  "status": "FOUR_SOURCE_FINDINGS_CORRECTED_395_TESTS_TYPES_LINT_PASS_FRESH_QA_AND_PEER_PENDING",
+  "previousHead": "367e664dde1980c2b042d848ddd75310c95f21d5",
+  "reviewedCards": 24,
+  "changedSincePreviousDraft": [
+    "acc-2013-hl-q5(b)",
+    "acc-2017-hl-q5(b)",
+    "acc-2022-hl-q7(b)",
+    "acc-2023-hl-deferred-q9(a)"
+  ],
+  "unchangedSincePreviousDraft": 81675,
+  "allRowsMarksAndIdsUnchanged": true,
+  "generatedFilesCanonicallyRebuilt": true,
+  "productPaths": [
+    {
+      "path": "components/MarkBank/cards/accounting/authored.json",
+      "sha256": "4d30ae8a2b24ec376ea857c46e4561f7c1f76a4b0fdc7fa5098ece6105d383f9"
+    },
+    {
+      "path": "public/paper-answers/2017/LC032ALP000EV.pdf.json",
+      "sha256": "3f0829c1a976846481dcf1f6e27e26c4b13d6ea4bd82b63ae6763c46d13c7eab"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2013-higher-irish.json",
+      "sha256": "313ac5d2141217fadc31ae86df2a10646a4edbf8e271d7f8effb9b5c3d594b49"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2017-higher-irish.json",
+      "sha256": "b53a98019a37c4e30ab65f39056dcb22d79859c9fd6053e754c4524f3df95dff"
+    },
+    {
+      "path": "scripts/markbank/accounting/correspondence/2022-higher-irish.json",
+      "sha256": "333d7bb45a7e90ec18a59cf86bc1a7a1d40fd8122b11402287954d9529ac0942"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2013-higher.json",
+      "sha256": "031431e0fe8dd7ee5d9515551ef54f5f96dd3e51dd1a527bdc298538b36e021e"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2017-higher.json",
+      "sha256": "fcd3f3749853af3f7c1e7cc428a65f2c43d0d32f939dfe0dc85e691753a45ea9"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2022-higher.json",
+      "sha256": "55548788d105ca168ea228ae0feac6f5ad9b0baacfa66f4b45d7464f86a57131"
+    },
+    {
+      "path": "scripts/markbank/accounting/reviewed/2023-higher-deferred.json",
+      "sha256": "d418bcf489f29523407054705342f688e7f00d483aa218d3a4d36f0661c78141"
+    },
+    {
+      "path": "test/markBankAccountingReviewed24.test.tsx",
+      "sha256": "2f81917d3562cae72f5ce558c82b9762a10e4f1d346603858109dd4f65168bfe"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "2013-hl-scheme-12.png",
+      "sha256": "f65ae46466497c9732ba27f16b3f16e760ba512888c170108c1a62ff8d705d1d"
+    },
+    {
+      "path": "2013-hl-scheme-13.png",
+      "sha256": "14d7ac8672f988b72262c6e9500a4e1203dcfc6c320304ac4df3dd10aff2b9ed"
+    },
+    {
+      "path": "2017-hl-paper-09-stock-turnover-input.png",
+      "sha256": "6bafbdb8a5a16fb84e70ad3413650080b1670dfe07eb0f65b78a57c658a4708f"
+    },
+    {
+      "path": "2022-hl-paper-15.png",
+      "sha256": "fa6853f65f1c3944e48298bec30659a88128bd2f930c9e305259df8fe7dafecb"
+    },
+    {
+      "path": "2022-hl-scheme-29.png",
+      "sha256": "2d90e4f7a08248c651890686d74796f45db77ce1f75bd94e6b60e8e2e1ae56c2"
+    },
+    {
+      "path": "2023-hl-deferred-scheme-19.png",
+      "sha256": "0f14338bddd0e2a224343e12257d794e9687eaf27071c357d992c5b5a11e2b90"
+    },
+    {
+      "path": "additional-source-note-findings.json",
+      "sha256": "355db05e80402cc4d2f05c99c1fb81f4f5e4d473d4676da5025a7d9bc02a488f"
+    },
+    {
+      "path": "all95-source.json.gz",
+      "sha256": "fc7d006e81c6059323a5ab0bec47a098c08f25fede21dd8af053d00e23ca244b"
+    },
+    {
+      "path": "all95-source.log",
+      "sha256": "7b8e00c772becca1b2f5afbf8668b1aa748ba67ac3a9cbe41ad3dc295526ab0b"
+    },
+    {
+      "path": "app-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "canonical-accounting.log",
+      "sha256": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b"
+    },
+    {
+      "path": "checks.json",
+      "sha256": "7ae867e278f36f2cb2081a085eddbc750f33f5bf22953c3b415c53e7df585fc9"
+    },
+    {
+      "path": "eight-required-accounting-suites.log",
+      "sha256": "2c4a612ff2d7517adbe52c17c2050de762c8011cf6f7674e58e63ea042c3bcc1"
+    },
+    {
+      "path": "expectation-field-correction.json",
+      "sha256": "d62f461b29a3156c6963e4d30208c2a23eecb552911ae4525280f01ab5bb40d6"
+    },
+    {
+      "path": "expected-authored-successor.json.gz",
+      "sha256": "511c25409c1615e84161ba386c344f3314fcf8218434e188ff1e21b3677e3284"
+    },
+    {
+      "path": "expected-runtime-cards.json",
+      "sha256": "b816edae29bac02ecb31aae10ea57b7da7ef8f477d7feeb676857cc941d4f6a8"
+    },
+    {
+      "path": "finding-2017-missing-turnover-premise.json",
+      "sha256": "fc3c143ca0c9b22848df2baa0233b13133d79b71dc79eb2d738d416062ebfe9f"
+    },
+    {
+      "path": "lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "original-arithmetic-note-findings.json",
+      "sha256": "8f54b14f492588443e131a64762c1aa2aef2721d8068ecf64d5e3eca2fece93a"
+    },
+    {
+      "path": "prior-qa-actual-visual-review.json",
+      "sha256": "bf9987ecacb05648895e35751b8f56296cd38c33f5cac52079a87774b8a3c9ae"
+    },
+    {
+      "path": "prior-two-card-checks.json",
+      "sha256": "a839f2a05aacd47de65aab1b891d0cfd0efb643a28233e5c08787414dd45e53b"
+    },
+    {
+      "path": "rebuild-and-check.py",
+      "sha256": "e5f6dd1237c0c97a4d1d12f398452e86708d37442dcda6d5fff4e727d83cffb6"
+    },
+    {
+      "path": "test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "two-source-findings.json",
+      "sha256": "597fd2e0e1192c02354234490d968294e5413b49f48ca1a6bd0e68da745f8f92"
+    }
+  ],
+  "compressed": [
+    {
+      "file": "all95-source.json.gz",
+      "sha256": "fc7d006e81c6059323a5ab0bec47a098c08f25fede21dd8af053d00e23ca244b",
+      "uncompressedSha256": "ccdeafcae6b31167c331e35a3aa508d6c14695bb6304a7d14e30ea8f43eb215d",
+      "bytes": 28980026
+    },
+    {
+      "file": "expected-authored-successor.json.gz",
+      "sha256": "511c25409c1615e84161ba386c344f3314fcf8218434e188ff1e21b3677e3284",
+      "uncompressedSha256": "4d30ae8a2b24ec376ea857c46e4561f7c1f76a4b0fdc7fa5098ece6105d383f9",
+      "bytes": 1434888
+    }
+  ],
+  "limits": "Draft only. Independent source sign-off, full approved visual review, fresh affected-four QA, latest required CI and release/live verification remain open."
+}

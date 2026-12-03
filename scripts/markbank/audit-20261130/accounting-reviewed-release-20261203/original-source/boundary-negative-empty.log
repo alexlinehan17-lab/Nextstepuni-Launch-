@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/markbank-accounting-boundary-negatives-20261203.py", line 35, in <module>
+    module.build()
+  File "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/build.py", line 316, in build
+    assert paper_regions, f'{path} {task["key"]}: empty paper regions'
+AssertionError: /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/compiler-lab/scripts/markbank/accounting/reviewed/2010-higher.json 1(a): empty paper regions

@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-03T18:28:50.281757+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2023-hl-deferred-q9(a)",
+  "finding": "Complete Duffy opening finance, all six months forecasts, collection/payment patterns, discounts, operating/capital costs, loan repayment and month-end interest conditions retained with exact own(a) question. Complete own58-mark budget including all unpriced intermediate cells and all54 printed awards retained. Source heading July\u2013December2023 disagrees with paper January\u2013June2024; existing explicit allocation note preserved, no source rewrite.",
+  "crops": [
+    {
+      "id": "acc-2023-hl-deferred-q9(a)",
+      "kind": "common-context-and-own-a",
+      "source": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+      "page": 20,
+      "pdfSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+      "rect": [
+        53,
+        56,
+        550,
+        635
+      ],
+      "region": {
+        "p": 20,
+        "r": [
+          0.08904271,
+          0.06650831,
+          0.92402814,
+          0.75415677
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2023-hl-deferred-paper-20-common-context-and-own-a.png",
+      "imageSha256": "ee121d99894ee5252a6f73ca7d674e11579deb18e74d0d022bd0ca4764b53086",
+      "actualView": true
+    },
+    {
+      "id": "acc-2023-hl-deferred-q9(a)",
+      "kind": "own-a",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+      "rect": [
+        52,
+        67,
+        536,
+        566
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.08736266,
+          0.07957245,
+          0.90050742,
+          0.67220903
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2023-hl-deferred-scheme-19-own-a.png",
+      "imageSha256": "591dfe7290a3ffd242cecaf5a2b3a2cde90e0b69b4093d72b55683a6de14a167",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3
+  ],
+  "markingGuidePagesRetained": [],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2023-hl-deferred-paper-20",
+      "source": {
+        "source": "paper-trail-corpus/deferredexams/2023/LC032ALP000EV.pdf",
+        "page": 20,
+        "pdfSha256": "ebbabf5da1d4d5d19a497acedde06446b88d369276dd2b61d74cccb90a964c29",
+        "cards": [
+          "acc-2023-hl-deferred-q9(a)"
+        ]
+      },
+      "imageSha256": "8246cc32a762f687c1046d6033a49fa348cb91c27654bb5aee0a170f98fc1c6a",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2023-hl-deferred-scheme-19",
+      "source": {
+        "source": "paper-trail-corpus/deferredmarkingschemes/2023/LC032ALP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "e20f69d5023a0ce45d903f18199a100cf216ee29e336e36fcf2547bace956f8d",
+        "cards": [
+          "acc-2023-hl-deferred-q9(a)"
+        ]
+      },
+      "imageSha256": "4479a19c719d3d2052b2203b68cba42762b7caf9d03396d9cd41bb2e949adba1",
+      "actuallyViewed": true
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-03T18:31:12.605210+00:00",
+  "status": "PASS_ACTUAL_CANONICAL_BUILD_REJECTS_MALFORMED_PAPER_BOUNDARIES_BEFORE_WRITES",
+  "implementationSha256": "ae5123aad3ed4dd46e61760f2a355fe70dc65416d3830bdcb73baf8dd7ed7987",
+  "firstTask": "acc-2010-hl-q1(a)",
+  "method": "Invoke actual canonical build with read-only in-memory mutation of the first reviewed task; no source input file modification. Full output hashes checked after each rejection.",
+  "cases": [
+    {
+      "case": "empty",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-empty.log",
+      "sha256": "b16402df9493198230ffe2aa323907e714e1e3c5390662a7eac6e89fc97751f7",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "wrong-reviewed-page",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-wrong-reviewed-page.log",
+      "sha256": "dd5f7ebf9b742c91f54872e11e7a643cb92d0f6dd4f2343b376a0082b4afca01",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "zero-page",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-zero-page.log",
+      "sha256": "4b41753c8a1f75f6009f71f6d5bf0e893df36aaaefadd2fefb13748d8337c0ad",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "page-beyond-paper",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-page-beyond-paper.log",
+      "sha256": "4dd209b5b81de79e840ec54d2b649cfab7c780e9ae274cc8d7cc95cc4fbaf7f3",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "zero-width",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-zero-width.log",
+      "sha256": "8de3b1f544ac118c00d71fd8cb0c65b5cbbfddbb81bcbbb59b930c39dbc1e3cb",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "inverted-height",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-inverted-height.log",
+      "sha256": "b5321c48beede2af3106ff495528eac46c9455fbb68ec81eb7237175ea6c57a0",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "out-of-bounds",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-out-of-bounds.log",
+      "sha256": "4eb969b28c56011d489fbc5c6ec70bbc7d705ddb5b8e1a8ee4edce771cec6c10",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "nonfinite",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-nonfinite.log",
+      "sha256": "46e50c022a00ab3fdb251a0a7ddbe9503029b7948c646b0932fe7cd6dbee4103",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "invalid-rotation",
+      "rejected": true,
+      "errorType": "AssertionError",
+      "log": "boundary-negative-invalid-rotation.log",
+      "sha256": "05d822d2fbbf1e7e2ad757af4af0ee2dbdee5b8c07c0c0f6aa8ec46141a5a5d8",
+      "allGeneratedOutputsUnchanged": true
+    },
+    {
+      "case": "wrong-coordinate-arity",
+      "rejected": true,
+      "errorType": "ValueError",
+      "log": "boundary-negative-wrong-coordinate-arity.log",
+      "sha256": "16d51eec1ad2b8fb95912de90d47c587db85e1e4b242d8675c506c9c13f525eb",
+      "allGeneratedOutputsUnchanged": true
+    }
+  ],
+  "valid24Build": "twentyfour-boundary-canonical-preservation.json"
+}

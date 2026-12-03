@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T20:49:38.296Z",
+  "status": "PASS_SCOPED_ACCOUNTING_COMPONENT_SEMANTICS_NOT_VISUAL_ACCEPTANCE",
+  "productHead": "83ff8682d1f248837e9334765f1f10e9a93d19fd",
+  "fixtureSha256": "6409cf52a7fc1c354feaa25ce732da76c8d45b59a287893fa3e86743b35aa42e",
+  "pins": [
+    {
+      "path": "components/MarkBank/AccountingAssessment.tsx",
+      "productionHead": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+      "productionSha256": "10631e9404c5ba1c784b3021b52732281a1e18adc3d0c5f95a07f824f27fc771",
+      "qaHead": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "qaSha256": "d0411bb3337086a5dc62116bd4cbd3da6d65adb83c7162105bc5b447c9204546"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "productionHead": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+      "productionSha256": "a958c28f06be090c1b23a83fc0419c5634dc194954fd9884c5f2fb0a7df021b3",
+      "qaHead": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "qaSha256": "ea32fdb2df1a537b21ba12860b6ba6dd570fae332613128ae5656710887f4687"
+    },
+    {
+      "path": "components/MarkBank/ClaimRows.tsx",
+      "productionHead": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+      "productionSha256": "6232c923fe8952300a731fd49f5753b26595c54bdf0f5a2c81d2a3b74f386627",
+      "qaHead": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "qaSha256": "275b32f29394571b0c91f53674277bc63f9918e0958f53b6fa96a1cf9827fddd"
+    }
+  ],
+  "facts": [
+    "accountingMark: exact statement equivalence for all24 fixtures without sourceOnlyAssessment",
+    "accountingMarks: exact statement equivalence for all24 fixtures without sourceOnlyAssessment",
+    "Priced-row branch reaches the same ClaimRow text, price, tag, checked value and toggle callback for all24",
+    "SessionScreen exact Accounting branch: props.card.rubric.system === 'accounting'",
+    "SessionScreen exact Accounting branch: card.rubric.system === 'accounting'",
+    "ClaimRow props/defaults, accessible name, pressed/disabled state and click behavior are exact; visual children/classes differ by approved design"
+  ],
+  "ownComponentTests": 49,
+  "limits": "49 tests passed on exact production components and24 runtime fixtures: hidden/reveal, all row labels, untouched/partial/clear/full, grade callback, serialized claim values and retired row rejection. This does not claim saved Study UI, authenticated persistence, identical whole shared components, source reader visuals or complete visual acceptance. Shared UI remains production main; approved-frame appearance reviewed separately."
+}

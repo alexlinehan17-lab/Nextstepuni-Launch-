@@ -1,0 +1,2994 @@
+{
+  "at": "2026-12-03T19:52:21.941564+00:00",
+  "status": "PARTIAL_ACTUAL_VISUAL_REVIEW",
+  "qaHead": "295fbf4bf3eb707ed74e6813c67708d6d9953531",
+  "manifestSha256": "1332e0a53a1ca3b74cb95f79abca76755d43f3cc013aef1519161406270cef6c",
+  "totalSheets": 1210,
+  "sheetsActuallyViewed": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-001.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "349e010be9b4024b6c76b5e5eb2f13478a1c38396580b090cb6af27a9641e43f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-002.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "a415a7da8a60c85d54d925b3e9f3e64e6d6916d9d887c46408321204e565333b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-003.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-5.png"
+      ],
+      "sha256": "a2005bb8d0a6a1741964851fc515ed010a37c48cfd5ea033c56cd33270cf5b21",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-004.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "adf1e1ef7cd0092408dd4bf6be3d7ecc59c0905f61e5aa94051630c1f3eaecb5",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-005.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "a7dbaf1dcebc3a86693775b4355bce2876997524ec78860fce4dcf839cbb8717",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-006.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "35bcd0b2c1967381a1c0e8b636fd56da31bec48e2692c5c0adb3f33618011403",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-007.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-5.png"
+      ],
+      "sha256": "90f25e648f3d975c756be4d12c95ad5793b658ab7854644615343e1b834c15a2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-008.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2011-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2011-hl-q5(b)-390-dark-question-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "ff0389616f7f7fc63c9721d83d6a9847a0cbeed2fb3cdcb0357011910d111a42",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-009.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-workspace-4.png"
+      ],
+      "sha256": "1affd221b22042c264df13603068ee5e95c24dc9ec00df209756937f67ff92a7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-010.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "1e294cb91ba79bf9d1439987b4b8d474f0be83d12f666358acec97334fd9e9ae",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-011.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2011-hl-q5(b)-390-light-answer-untouched-workspace-6.png"
+      ],
+      "sha256": "ffd9875867051fee3572ef842c545b834de459769351721b0c987cd247b3404e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-012.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "4a582cdc4fd2caf9a9475e4aad637fde736df54301b8aaada27503d8097c9545",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-013.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2011-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png"
+      ],
+      "sha256": "4fa04665626e7642b06168b1b0fd655a6b7aee6331e3a34f9c9f2c746bf8f4d3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-014.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "09b8afdca89cb04cdeb01e7e049099db2e2e34969bdcbfd7e60d387e642dd176",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-015.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2011-hl-q5(b)-390-light-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "eb92141210a2712bce7cf945a274127f6dc1af8d073b07c7f80b33edb3bf4688",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-016.png",
+      "images": [
+        "acc-2011-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2011-hl-q5(b)-390-light-question-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "cd8850d10669ca74144fd09f5de4a49134c5b7ad91762a079d132ae8a691b2fa",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-017.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-dark-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "bc147c3287a043ff658c47a20b802da06b68a812f422ecae193076078d697883",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-018.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "ea475f64204e5273114c045be4c2ac5c03e5d3055a477b9f59900fced2ff8f57",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-019.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "5aad0012dd9981fd8dfc1026214c84b1f4d3fabcc267ceba386f3b85bf685736",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-020.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "96202feeb151beb907c2f88c81c30c760516fdb6508ba6237cf44053355e7261",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-021.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-0.png"
+      ],
+      "sha256": "9f1f1cdd61c563f05488c6f9ddd94d797d73b8c4291046cb418475756878a944",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-022.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "48e28e1c02786378422a48130476136d65709c2fa81b25034c67775a6ce4f53f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-023.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "0425f06ca05c292f4ab59df3fe91599dc248d8c45550a435a3425693f2e48cd8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-024.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-light-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "5cba4a2c861277c585603ddd54e0808910851224c1e6266b11d005183a4c1f62",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-025.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "4aab68e9be684f0ac1df448f5f3d3ae1a93839d05536e8948e58af855aebd277",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-026.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "88bd548663018939d55d42c201c1a7408c90012ec63b4ba4c9dc4725325a453b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-027.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "f56cc7d8fb1cc1e241284d7d7b8ebbead3fa9c695ee37bec98a2a43acdcfa94d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-028.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2012-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-0.png"
+      ],
+      "sha256": "570227fb3bf3ba44893e0f541830335fefbbce2b0c79a411444e9b59013fa665",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-029.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "d893b98405e6a0495f8137a2d2a5f0b69fb9dfe1da602ed52f8b32dae22db387",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-030.png",
+      "images": [
+        "acc-2012-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2012-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "08668d47b2dd05494dc781d538e4ffd5db1c495800bd7791f13d626a5c665092",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-031.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "ec8da49e335c61b3ee24ac18b85f25e5b7f39c6eb0569b11dc22d839cad251a7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-032.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-dark-all-published-rows-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "936abf400d24e0359aeb5adbeb1329adc8d515d5dc11bdf2011d6d1ca7474a14",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-033.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "cb13181f4eb1ee6c97ce7ce2c69ca98ef7ec533a9e00e8aa46f45ff16d07c47e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-034.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-dark-answer-untouched-workspace-8.png"
+      ],
+      "sha256": "bf2d3e8641a24729130ad61a9ec1668e4681bac5d5a38202b9b872e5dd8f1db2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-035.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "b9beb28b2e59ede77ae878f6fad7fe568e30f6e5e243358b535ce018ed7d7c8b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-036.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-7.png"
+      ],
+      "sha256": "c60ed5355bdcd5981478e4cf29c21e48121b8037f5a2f634656cdd6e435be878",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-037.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-cleared-to-zero-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "c233c45cbe811a14a72803422a2ecfea13c71a18b1878ae56f14a43e831d3c98",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-038.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "3300675fd0c3f10d0e444bf2ae6357ec2b7630d723a7e2b03f7964c7c7133eaf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-039.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-dark-first-priced-row-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2013-hl-q5(b)-390-dark-question-workspace-1.png"
+      ],
+      "sha256": "4004cec05cc775d7a9164c19db874c118069ab7691e800f239e7bef25d090d38",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-040.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "3d372992b2bbecd68f6437c7ba7f81d2f8c26903a549673e6777980eb00ac82f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-041.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-7.png"
+      ],
+      "sha256": "4e3be630a6aaa727c8106f4cb77e8df09b9a2346d6efae0b0cf34fb111ad196c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-042.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-all-published-rows-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "a68054aa414024fda1fd243da552ef3255731359b1cf07eba9f4e2c900228e97",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-043.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-6.png"
+      ],
+      "sha256": "6ce6e790577fabaf5bf531168fe3137afdb9167c4f6a3c337b6da38f130f36e0",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-044.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-light-answer-untouched-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "dfdf850e046d251a8faec41b0139e6f2f29b3cc3f800279dcb0d5bb031c93cbf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-045.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "98f48a710a38bc2506049ec7079e3a8ea8229d4ce9ca128b427683de2e062533",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-046.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-light-cleared-to-zero-workspace-8.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "5d98d512664c6f5ec21d12ee054e1111d804363a6c6165e75294fe642d57d65b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-047.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "b95fd4724e44cda41557026db38a819cec1ffbc00d45eecc1cf77867d42e1551",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-048.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-7.png",
+        "acc-2013-hl-q5(b)-390-light-first-priced-row-workspace-8.png"
+      ],
+      "sha256": "22bdd17f3ea541109b9bab7dfac34365fd4368cdf59f7a6a7d733aabb5ac060d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-049.png",
+      "images": [
+        "acc-2013-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2013-hl-q5(b)-390-light-question-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-all-published-rows-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "9a6c468e1d27b56844065cc48bd58d864386986dd1c5173a839adc68179f4a3c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-050.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-dark-all-published-rows-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-all-published-rows-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-all-published-rows-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "cba6e8369b1b9a3ebbe5d5a2cd1e23760788c5b87876cf335047e0b4536ec28e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-051.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-dark-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-answer-untouched-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-answer-untouched-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "37ba8ff9b4f609b36cb547ba40f0416d4eb2f28797375300f03f9dc1ef34ffc5",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-052.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "9b0768b66e8b6b7aa1e7c4bad105bf7ef64002d0b471689523147d99b57bf17d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-053.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-first-priced-row-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-first-priced-row-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "7f555f487873624ede80026efa26923ee0c970d5f4b701aba762cf587e4649e7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-054.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-dark-first-priced-row-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-first-priced-row-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-question-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-dark-question-workspace-1.png"
+      ],
+      "sha256": "6c4fdd89678ac86be878d9a12ec622b7f841046543c4dec107d5c2a95b0fe654",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-055.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-all-published-rows-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-light-all-published-rows-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-light-all-published-rows-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-light-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "28970bdd044e341a10223d49ee1a7ec5ed2287ff8d1b8963df6d77d30bef4cc1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-056.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-all-published-rows-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-light-answer-untouched-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-light-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-light-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "2307a1dc9fdc51066473c58af01d6ff4a6c9a90db317df9e0b89b3fb56964c84",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-057.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-answer-untouched-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-light-answer-untouched-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-light-cleared-to-zero-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-light-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "d4b29b3793900ba6958fd6716ca2e00c61f837852e3a419499dd263ad738e2aa",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-058.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2014-hl-q3(a)-notes-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "6d5d7a64d68f751f8cb65ca00b68d1722749dcccf3b5d09d7f19867dbddfcfd1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-059.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-first-priced-row-workspace-1.png",
+        "acc-2014-hl-q3(a)-notes-390-light-first-priced-row-workspace-2.png",
+        "acc-2014-hl-q3(a)-notes-390-light-first-priced-row-workspace-3.png",
+        "acc-2014-hl-q3(a)-notes-390-light-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "f618284d3f5d381870a7702b92071ba7a1f8c592318e9ce5d737853317649868",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-060.png",
+      "images": [
+        "acc-2014-hl-q3(a)-notes-390-light-question-answer-0.png",
+        "acc-2014-hl-q3(a)-notes-390-light-question-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "91d49049af39ce13031d22322c6d72a0612438684f881999081507de6b93d633",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-061.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "d1dfca41483aa0ed41739167b74e8e15814934db5b1acf4b11ae6a04b5d744bd",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-062.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "71fe89b3d02dd5096fb7fb87e70550cb197f3f4b660ea1021241aefae4736ff1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-063.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-dark-answer-untouched-workspace-6.png"
+      ],
+      "sha256": "e1cc0f47d98b3cb4864c0e4a17336d29e91ab64bdfcb9fb2e29c85fe2dee1f63",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-064.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "efc59cb3acebfce9abefc027cde18be76267522f329ee3241ec6785d3f92ec2c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-065.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png"
+      ],
+      "sha256": "9d2f30808ff5a3bd007d77a06009ea4f8f4d51a3f4c66fe57d7b75ea995f3ea3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-066.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "bed70d09470569f94335c21df90b385eb729bb6dbed222e4c97a99a311bf859d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-067.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-dark-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "dcdf265663471b4295f301200a58e2fb7f8807cc25ad1d47595611456909db14",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-068.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-2.png"
+      ],
+      "sha256": "ddc709ea34d8f8b03a53950943aa027a51365dd203c220d92c095706e878e82a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-069.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-light-all-published-rows-workspace-6.png"
+      ],
+      "sha256": "046d2e91f5115c67f155f4f9bba8b66c2059fe6eb2c5294f42525e6245d2cbea",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-070.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "929b10c4f0bbcd076c44083f9447b4ef080c8ac8575890e70daead69e12d347c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-071.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "c54b1f655fc1f154e3f217182c6f9422b07ced01998264671502ed7318b7f01a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-072.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "f284ed87b7dcdb3c046254f58ac0646997813dbd0b3f227d5064d90292a04c06",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-073.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "80ac819adb3b256c82060a0927c0c67c60b136b9c95c6b9cbba5f8bd0cce5b25",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-074.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-3.png"
+      ],
+      "sha256": "338ca8fd3331e04b477ff66af081bf1886b2f4fd8c0ca913df4aea9ca0d8d367",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-075.png",
+      "images": [
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2014-hl-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2014-hl-q5(b)-390-light-question-answer-0.png"
+      ],
+      "sha256": "8fc7c4bc6b73ea74b50c1fbac33df73a669637ec74bc69f6fed1796b93e8d7dd",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-076.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-dark-all-published-rows-answer-0.png",
+        "acc-2014-hl-q5(c)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "ed7e1398cab2810aaf4c2736cdafdc6a6c572e748ad3fd8eefc9dd4c3c32b86c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-077.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2014-hl-q5(c)-390-dark-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "f5a32cc15a19ba72e75cc8e3f18ce35af33e03f107fc264252a1eec88bae2c77",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-078.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-dark-first-priced-row-answer-0.png",
+        "acc-2014-hl-q5(c)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "a7e0b3eddf215d76bae08aaa61befa2a22e21c975cf2f01efe298598248634d3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-079.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-dark-question-answer-0.png",
+        "acc-2014-hl-q5(c)-390-light-all-published-rows-answer-0.png",
+        "acc-2014-hl-q5(c)-390-light-all-published-rows-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-light-all-published-rows-workspace-2.png"
+      ],
+      "sha256": "85206e73dd00188009c5e43490c1c805d0e9a4721ed52110bc2f750f17d9eca1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-080.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-light-answer-untouched-answer-0.png",
+        "acc-2014-hl-q5(c)-390-light-answer-untouched-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-light-answer-untouched-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "231b83084371c679c23d2a6ddb4595cc05b4d6fe1a2d3ae237379a4c6a7b147c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-081.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2014-hl-q5(c)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-light-first-priced-row-answer-0.png",
+        "acc-2014-hl-q5(c)-390-light-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "a97d7f2278b671f33e150d45ebb5e677e6c3eae4622c21895ddd4c4d427163c8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-082.png",
+      "images": [
+        "acc-2014-hl-q5(c)-390-light-first-priced-row-workspace-2.png",
+        "acc-2014-hl-q5(c)-390-light-question-answer-0.png",
+        "acc-2015-ol-q6(a)-390-dark-all-published-rows-answer-0.png",
+        "acc-2015-ol-q6(a)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "9e529d1e4b5b2002e9b0a7e7048fba2d1e9d5c347f1dc4c0b6f62781e370ad31",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-083.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-dark-answer-untouched-answer-0.png",
+        "acc-2015-ol-q6(a)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-dark-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "b7500faaa929dc6489b5ea471baecea18297ac35cc23d6cf18d9e5ec5684cbdf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-084.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2015-ol-q6(a)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-dark-first-priced-row-answer-0.png"
+      ],
+      "sha256": "c3a3c999a80e354e600e23000b4863533800471df6ce57a515bd39ff9f2032fc",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-085.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-dark-question-answer-0.png",
+        "acc-2015-ol-q6(a)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "b00c1c757593e82802dad6c3464032b952a89f7246db7e6019d99ee5fad0f684",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-086.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-light-all-published-rows-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-light-all-published-rows-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-light-answer-untouched-answer-0.png",
+        "acc-2015-ol-q6(a)-390-light-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "545b942fc9fc7927261edd8a28e6d70e541fed67aeed0fa3c99131923627892d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-087.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-light-answer-untouched-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2015-ol-q6(a)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-light-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "30765f13b68947c2458de90df55695a540d42370f9c693b505c34b448ef7c41b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-088.png",
+      "images": [
+        "acc-2015-ol-q6(a)-390-light-first-priced-row-answer-0.png",
+        "acc-2015-ol-q6(a)-390-light-first-priced-row-workspace-1.png",
+        "acc-2015-ol-q6(a)-390-light-first-priced-row-workspace-2.png",
+        "acc-2015-ol-q6(a)-390-light-question-answer-0.png"
+      ],
+      "sha256": "3186e7ea86e8474739b644e5cd492d6736751904a3dbda39789cdf294c686b8c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-089.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "f4c4b3f0214370543efd99c3f8b74b90b8dc64e44fd6a32e386b46d108eb8b57",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-090.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "7244c8b75a2ecb695cfb48e9e459f28ac852bbf8173d8f9b87ea221ed8658e28",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-091.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "7158ffdfb28d82cd14f1a2d3836b2df969b1b4ef2a284f5aa00507e54134a3d2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-092.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "190857a22093b0a02b468290c63761df0b5f0f02883d0bef29b3d27beaaa869d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-093.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "efbf968315d384742338c45d2da594ef3534e067abdccaaeb3fc368bfe0bf89b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-094.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "7a0e1ac0728398c6c3fb60d2d50c7f2dfa0a61983c88f18f7b991e099f37fb42",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-095.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-dark-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "8ed59fb09225b5b8ad185a8960ef7a3019ac70586cb6b00e19ec317d0db87fd6",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-096.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2017-hl-q5(b)-390-dark-question-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "d978b6a755e08684d024505be428b0030fa12db961a7d5abea0969dd69cc2404",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-097.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "94141de20dd0138314d658308142d5d98b8c24163f9cc0cb6168f7b35cbc0988",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-098.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "391d8613a022451db10c0c83854d823924c274f35113f6a979baec297bd100e9",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-099.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-light-answer-untouched-workspace-6.png"
+      ],
+      "sha256": "4d4746a82598e3b2c639cbe15c171eaf258556b4ccf7c95436372712bef52001",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-100.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "e3c75a3bc152617555674ce1c0055fe4f330942258b3a5db6d0e3b8683863bfd",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-101.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "62d228c5f75afef3a75995289aa5d6f0efbc8338bc5c0a9714b9e8b944a72c8c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-102.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "122d3d6f49a259c0949874f984861d1882ea1a6348442ed61954a881818fdf0d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-103.png",
+      "images": [
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2017-hl-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2017-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2017-hl-q5(b)-390-light-question-workspace-1.png"
+      ],
+      "sha256": "9f4358ecc81bc8e9e0a7ba5154258eca61376d2957eb3002e69c2613f050f0a1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-104.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "2ce98e78b7e680ac12a20f4977e68d4fd7ea723ae257ec5166bc5903e0a3a2a7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-105.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-dark-all-published-rows-workspace-7.png"
+      ],
+      "sha256": "a1e7851016b258f21d0a5af06bf513b49e0bd9e8ca0e8c0770e04a4d5caf209c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-106.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "f6d20945def8aacd239d1f518cab28b43df79b23846838d03462446795d04f22",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-107.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-dark-answer-untouched-workspace-7.png"
+      ],
+      "sha256": "910bb953bb6edc7dddc13047e2c4d376c8af062f540ece91b8842496346971a3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-108.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "934466e29fa44c6d4c602ff2ece4449a91fc41be7092365d053d590227d3b129",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-109.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png"
+      ],
+      "sha256": "16e367d3bbae29de3f8353049f411ca7e67d6f1f067c01767858832d689aed2f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-110.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-cleared-to-zero-workspace-7.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "aecbd3e0af1435a77e4ada53c6b97a10af986376e81e0931dfd4e6f29dbeb4da",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-111.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-5.png"
+      ],
+      "sha256": "69e051f398b746f6d8d3b8d791a67ce85b6bbf544d723162c5ba37d985f925b3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-112.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-dark-first-priced-row-workspace-7.png",
+        "acc-2018-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "fdde5a7587fccb8da42ef15ec191508ef069410e66a1bc14685dc38a150816e4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-113.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-4.png"
+      ],
+      "sha256": "89dcf5075960ec244d57866b3c8136b908baf73dce4e7da13430efd1b69a193a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-114.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-light-all-published-rows-workspace-7.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-answer-0.png"
+      ],
+      "sha256": "fb7ed77ecac8b59bafc8f4ea982ef498d17f626bbb1571fb087cefdf43b546c7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-115.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "11a04fa7cde922ca1325dc6a382f3b0dfe721d23e4413ba52ef591eefaf3f439",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-116.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-light-answer-untouched-workspace-7.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "03e87e81396fd7f67b0aaa062da86d0b5745a66ffa14fa9279fbc30dc0ce1830",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-117.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "1fb40b8e89da0091ef0dfe45a3aa1d30a20ad0aa81b24ce5db2492378f20aa68",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-118.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2018-hl-q5(b)-390-light-cleared-to-zero-workspace-7.png"
+      ],
+      "sha256": "aa7ad84fe338507c7d008a84b51b133294c2425639f68c3ef20b8ce7770d9588",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-119.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "700d1bb6df61db78134ce7873f6c14938ce20aced2c459753c09d21cecaa69ab",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-120.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "c5346912edc64b7aa4a2955cc3b5b13f816a8132581c59933b7133d4fabae8d1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-121.png",
+      "images": [
+        "acc-2018-hl-q5(b)-390-light-first-priced-row-workspace-7.png",
+        "acc-2018-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-all-published-rows-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "41d4b227c860d795fca1c3be8c0d68ba7744a5ac6157e6d00bbb8823b74ad0b3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-122.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-all-published-rows-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-all-published-rows-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-all-published-rows-workspace-4.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "4844c4577c4125570b280cfab4bc863875e2a1dc47cd785f154c7df8d8ed9d94",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-123.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "2b6c85b93234e93d0ef101a3694ad7bda6999eecc4ba3fb900e42df764d206bf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-124.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-answer-untouched-workspace-5.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "50c151a49830489784a0f4b0f244b23f7c46a26bd3b03d51661d04fbe9862ccb",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-125.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-answer-0.png"
+      ],
+      "sha256": "40c9d0d434f9ac3985f1cbc9617cbe717e8e49b2bb916505e6dc44bb062fc5ee",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-126.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "1082713bc9f4d51580499a8a2a0f9f41d9337ea838260ee5d5c20301d4cf426c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-127.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-dark-first-priced-row-workspace-5.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-question-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-dark-question-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "9736e5186d00f04f873dae37cd3fcb3772434d401572d3f5e9723e0013d5848a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-128.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-all-published-rows-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-light-all-published-rows-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-light-all-published-rows-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-light-all-published-rows-workspace-4.png"
+      ],
+      "sha256": "bac8c8c4f7a6a5805a7579e290ea02f072de7a2658f127a3f05017251afbb8ab",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-129.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "af6c86116ba29abcd9f256cce6109e4b08597126e925c7ff9ab3833390d47a79",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-130.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-workspace-4.png",
+        "acc-2018-hl-q6(a)-notes-390-light-answer-untouched-workspace-5.png",
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "2b921b429256897677f50da385ad33a17ae5e439434e27b7aba42c33a45ff5f7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-131.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2018-hl-q6(a)-notes-390-light-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "f59c4709a893a2ab850f5cdcebf725f21a78e152784bcc1aa8c8f98a14425337",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-132.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-workspace-1.png",
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-workspace-2.png",
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-workspace-3.png"
+      ],
+      "sha256": "2311ea3ac6499e09a1670673c169776f802c042ee64eaede5c84fef17c747e19",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-133.png",
+      "images": [
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-workspace-4.png",
+        "acc-2018-hl-q6(a)-notes-390-light-first-priced-row-workspace-5.png",
+        "acc-2018-hl-q6(a)-notes-390-light-question-answer-0.png",
+        "acc-2018-hl-q6(a)-notes-390-light-question-workspace-1.png"
+      ],
+      "sha256": "7baffa2119b24881c26cbb04a9da6dbf23a5918ab0bce84a9db3217cfc9ddfbb",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-134.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "57855f55af881871264d4c3035d38f7d100eb79ed697122c32b3e3cd60dca11c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-135.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2019-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "9c36caf7ea33987450124ab445d3be6759f2cd8a8ace87e6f59c45081bbbb696",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-136.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "81ed9476912a97e9ae344909ddc735db22abbe2e22cd183f487d08bb6968afc4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-137.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2019-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png"
+      ],
+      "sha256": "1599915a3ed107994f4a1fee64692197f72e2ac92c24b9ad07a94dc6dec8808d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-138.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png"
+      ],
+      "sha256": "385fc911c82a67822648425c6fb6f7666389e0941b99af22f81d595219557c5b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-139.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2019-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-0.png"
+      ],
+      "sha256": "63375db31e904f1956df79431cc9c6d28f9f00180e052f607e6a35e57daab6c2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-140.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "38cf86f9198c302dc9884d332f295a1855d29bac796fbcf645292d9b6d27678f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-141.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2019-hl-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "e88e44bef4f2d563e73a3dd1a556819c32766f3400041ca4e65f67b3ca8c5ef0",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-142.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-4.png"
+      ],
+      "sha256": "6c440a27d93a0a9c2abc3f7c627737c8fa8f95da1f2a79ed2f66c32c825409c4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-143.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2019-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "50f87ad1f4cc7bc0aeb42a3a56b6f098fc4ec3a0d6607aa26178917be7eb4ae8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-144.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-5.png"
+      ],
+      "sha256": "9bc041ea3c8de8830917dedbdb5ee466a973d0cfb1e7043d2894e51abeae0e58",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-145.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "6b99686845701648eb5b9c11a4c6b1ce4273ed1e6f2c78c8137b0782f5b45cef",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-146.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "bf8e8b14d568a326f767be2ac462dd3d80b25252793fa487167c5db0fc160dee",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-147.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "33afdeb2753ca70a5a0f02e05138c42c51fa4949125514d2a3c12fad75baa70d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-148.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-5.png"
+      ],
+      "sha256": "f57bb7d3e802168c4b8a721c6c8ac999355b13881dffa4558c4ff1f96d3c5b4a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-149.png",
+      "images": [
+        "acc-2019-hl-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2019-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2020-hl-q4(d)-390-dark-all-published-rows-answer-0.png",
+        "acc-2020-hl-q4(d)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "b0068bfd031ea956e27e379a880e0f1b24e398933d9a261afcde04b915b8baed",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-150.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-dark-answer-untouched-answer-0.png",
+        "acc-2020-hl-q4(d)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-dark-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "b220fbaf7f79bf1ce98d6ad788e598386c388b82391f93d4be38ea4a46b5dd48",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-151.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2020-hl-q4(d)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-dark-first-priced-row-answer-0.png"
+      ],
+      "sha256": "7682a139f64b650d73f8ee3f2f6defb80fce699be1e14d776a6872b236aaecd5",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-152.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-dark-question-answer-0.png",
+        "acc-2020-hl-q4(d)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "335773b37cffb5a9e670534fbf962267dc1e1d188b30d10fa9538a23fa035e50",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-153.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-light-all-published-rows-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-light-all-published-rows-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-light-answer-untouched-answer-0.png",
+        "acc-2020-hl-q4(d)-390-light-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "242f0046096be2920ed083ce757b3143d33dd2bc98fc580a3127f84fe4028cb1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-154.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-light-answer-untouched-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2020-hl-q4(d)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-light-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "a3cf27623aa7b02e883e955839832fcb49fb52cdd9f7e715590199c272be39ff",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-155.png",
+      "images": [
+        "acc-2020-hl-q4(d)-390-light-first-priced-row-answer-0.png",
+        "acc-2020-hl-q4(d)-390-light-first-priced-row-workspace-1.png",
+        "acc-2020-hl-q4(d)-390-light-first-priced-row-workspace-2.png",
+        "acc-2020-hl-q4(d)-390-light-question-answer-0.png"
+      ],
+      "sha256": "cc998c17066d14123b42fcc25b4f324f3e4f8ae37f9a8f7e9ce91923e4ff1199",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-156.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "122d9c83fc0ab1ee19a918dfe260f00e7a7ce091cf7a97cf1f486eba7636849c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-157.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-dark-all-published-rows-workspace-7.png"
+      ],
+      "sha256": "ae9b9cc4a6aaebbfe7531e690649c1cf528b7396d181cacec430ddfde3faf524",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-158.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-3.png"
+      ],
+      "sha256": "10fa586d7ff96e80958106457b8fd55027c69ff1cf22a96d992296a0b16ca494",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-159.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-dark-answer-untouched-workspace-7.png"
+      ],
+      "sha256": "5a67bace8464a052620d3b4692226ecdbae61df7e5feaa9bbb0c6d58c87d8a15",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-160.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "411523c6efb2a8e2fa3086772b8a930242d872d2774c4f9defee26be8f014d87",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-161.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png"
+      ],
+      "sha256": "f49545d68c5c9dd4132d46b14f0091db5ba3fb03af0f2794bd8c429ac7890f2e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-162.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-cleared-to-zero-workspace-7.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "9f8bc73c3e1627c122b105ef987ce718c45cbb6d97ceb465aeb43953b1f60b41",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-163.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-5.png"
+      ],
+      "sha256": "4a15aab390343e4a067c2b4b82efdc76f4ccab2f216db43962500b3d87c412aa",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-164.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-dark-first-priced-row-workspace-7.png",
+        "acc-2020-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-answer-0.png"
+      ],
+      "sha256": "dd08f8404698006cc6401d6d1990cfd34adab2a23721551c2c37f9110cd1a749",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-165.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-4.png"
+      ],
+      "sha256": "51e406ab6ccb22d14844f670a4d689682f01a0f0ac5d260d365d8283e0826bd1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-166.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-light-all-published-rows-workspace-7.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-answer-0.png"
+      ],
+      "sha256": "3bda2587868dcf12ecf7a9f9e9bd4db10bb39092b18c1ed105389f007e533453",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-167.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "0ac6b7373daa21d501b38122ca489209a9ff1ac562d4269a466d12ff31ac3071",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-168.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-light-answer-untouched-workspace-7.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "ab4aa583c9fa061aca4c4e8e522c934212af9ef8aec6baf7a82a246988ef4da4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-169.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "edbc9c6fb7f2e43a8abffc24ea2b4d981ae549039c7d1040109c3b3433a9430b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-170.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2020-hl-q5(b)-390-light-cleared-to-zero-workspace-7.png"
+      ],
+      "sha256": "2454900975628c61a9a9ead125e705aa25ff147141e5db99c773001e45b58efe",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-171.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "17a8c380045e9999e4ab2c8babed5d57d52e29393ed48e82ab5fe1af92ff1424",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-172.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-6.png"
+      ],
+      "sha256": "b424d50841622530a16e7267b5f2cbcb3e39b9f474937d162f4739d6d110dfb2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-173.png",
+      "images": [
+        "acc-2020-hl-q5(b)-390-light-first-priced-row-workspace-7.png",
+        "acc-2020-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-all-published-rows-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "44db6d6fc22ad15b65204d4e535826a339ff789eb38fbb90c485c23ba4c94828",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-174.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-all-published-rows-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-all-published-rows-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-all-published-rows-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-answer-untouched-answer-0.png"
+      ],
+      "sha256": "23550c802363b09de5c5a8d2188d3d5b511182d49a04ae093c30766cffeb04db",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-175.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-answer-untouched-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-answer-untouched-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-answer-untouched-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "a1e788b722a648da8fc73e1f4b5e2e8240419fc5fdd443d52e893b7f0ab7072e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-176.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "b458c4b64d925ea54433a64978d33a05bf218e1a7ce084b48167ba37f0e5eeb6",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-177.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-first-priced-row-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-first-priced-row-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "c995896a6daa4f3dc7e1480145cd4cfec5e04d3fe9df6eff2fb16a942662f920",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-178.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-first-priced-row-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-first-priced-row-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-question-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-dark-question-workspace-1.png"
+      ],
+      "sha256": "b6c029504e16884d8d0d41773b5b281bab11ddb04ef290c46d2c29d80f3a9834",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-179.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-all-published-rows-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-all-published-rows-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-all-published-rows-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "f9064ffda9fd79bf0304183440ba1f6125e65026eb7dfb7908b6e56ff4009437",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-180.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-all-published-rows-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-answer-untouched-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-answer-untouched-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "fe3b189efb84443c75fffb834e174a139fc3d73ff08655f349ea822dd6374758",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-181.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-answer-untouched-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-answer-untouched-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "ecb86eee5cf6f152e00941d819550ed578b978586458c4a5cbc7098498705d56",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-182.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "162367159f7595dec7af67b28437837bfe62f134b0f4a0c9b432a6653fa8b7b9",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-183.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-first-priced-row-workspace-1.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-first-priced-row-workspace-2.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-first-priced-row-workspace-3.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-first-priced-row-workspace-4.png"
+      ],
+      "sha256": "5e280f82ba6dfdce3ee649c2a71846040f002e6f50671eae03a1167873ad8bd8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-184.png",
+      "images": [
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-question-answer-0.png",
+        "acc-2022-hl-deferred-q4(a)-notes-390-light-question-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "4dde32bfaacd7b2600277b345c97d6b3e98fa3b9df62ed2ce4a7fa46868d1f96",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-185.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "26a4fd7d5b66ba925aba2f66b344ffc01ecb5126de93872728c37252da5f217c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-186.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-all-published-rows-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "0bd62b1ee051449b69557fe878b9a269b84ac19982e4e0796923bdcee70ec11a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-187.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-5.png"
+      ],
+      "sha256": "b2c37f099ec7c7f21203ad971812a9ff4239b251c1edb3b1a8ba532b380be8a9",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-188.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-answer-untouched-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-0.png"
+      ],
+      "sha256": "b899fe6a5b739d0f8ef96045cd05ab2c8917de5755b4845d24c6d39c90ceb5e1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-189.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-4.png"
+      ],
+      "sha256": "178702f352cb4bbf5cced9e6340a15b8e2567ad81f8f2fa28709adc83add8671",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-190.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-5.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-cleared-to-zero-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-answer-0.png"
+      ],
+      "sha256": "697ac07c047355d279e103aa0f472192ca760eb9cb17dcbac9864c7bf9a775b5",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-191.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-3.png"
+      ],
+      "sha256": "cf1de4b898a8c3a44baecc5888702f6f3547f1194b27296b49923dbe1acd8930",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-192.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-first-priced-row-workspace-7.png"
+      ],
+      "sha256": "dccdc71742755dd4abaec46f7ba47511c7565f23867a2a4c4b27a1da93a30ccf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-193.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-dark-question-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-dark-question-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "46b94d281f4ab4af6ceaff6401c5ce5383576c947022a988108b543890fc4b6b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-194.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "cad1a184da932481c26526519eac36d1df0cfde3f3c780cef88ff93125ff8888",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-195.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-all-published-rows-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "1907728b95e77ac383a126f98b663682df9cfffe5df7b22ba613d2ea6a610a7d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-196.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-5.png"
+      ],
+      "sha256": "73eaa2977ac03a4e3461133c871fdf2ad802f2867436216df8b95b5af4eccf91",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-197.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-answer-untouched-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-0.png"
+      ],
+      "sha256": "c28732ad536b2597ae5ae01ed0e4ca1d94b2ba18ffa182499a94f690e680e476",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-198.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-3.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-4.png"
+      ],
+      "sha256": "66b85a1555a0bf7df11b3272e2a686e6b5d83b44e6d26b16e44769c1c5a0ca4c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-199.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-cleared-to-zero-workspace-7.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "190fc2bc493312ec25af4d1e98d10cc9b2c3e38056fc4e0218e24a2c769edd08",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-200.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-3.png"
+      ],
+      "sha256": "51a89dba4b22c7ab6cef6dfbcabe88b937705236391d37c94f7cbc58f7e030dd",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-201.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-5.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-first-priced-row-workspace-7.png"
+      ],
+      "sha256": "c4bf2fa89144f2e03b27efd752fc63be93064022be9743755968712ca6595bc1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-202.png",
+      "images": [
+        "acc-2022-hl-deferred-q5(b)-390-light-question-answer-0.png",
+        "acc-2022-hl-deferred-q5(b)-390-light-question-workspace-1.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "db3ea4318255f992670ca7e75b50fe19c87e68509a6110cc8b78cc6f6883a152",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-203.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-5.png"
+      ],
+      "sha256": "efd779808942d9116ee2555a1dabd09efd6c5003e6cb67896a2e89cad2b927c0",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-204.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-7.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-dark-all-published-rows-workspace-9.png"
+      ],
+      "sha256": "35f270f098a8ef73f1ed2c49718d499aacebe788fd6eca219a0ed72022904204",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-205.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-10.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "8597e7b38291f65ba50c405610bcbb1642fa666fc0be9158a9a85733dee1df67",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-206.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-5.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-6.png"
+      ],
+      "sha256": "0ebd99070bbdb5dc1bf9f2efebcff046a237bb23f9902093d0aa118b5497df76",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-207.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-7.png",
+        "acc-2022-hl-q5(b)-390-dark-answer-untouched-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-1.png"
+      ],
+      "sha256": "059faefaafdd368ed2fda462bf5e5e86e051f380f7813e0ce61ebcb453568922",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-208.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-3.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-5.png"
+      ],
+      "sha256": "0fd71e4af9041dd2e3410c541a367c848df2f783d9a244ed0b0d1255e20420be",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-209.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-7.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-dark-cleared-to-zero-workspace-9.png"
+      ],
+      "sha256": "b87898122da137cc5fee55b25e929b160c64c5adba2be77be36c2e935ad014bc",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-210.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-3.png"
+      ],
+      "sha256": "63cb9ed9b0e47f9e72889a627b9fa6dc0780ba3d5c6107a76fc9ce665fa2541b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-211.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-5.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-7.png"
+      ],
+      "sha256": "d8c53a395a3758d7df22331339d9701c53521bea76a214135ab13c2213d727b4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-212.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-dark-first-priced-row-workspace-9.png",
+        "acc-2022-hl-q5(b)-390-dark-question-answer-0.png",
+        "acc-2022-hl-q5(b)-390-dark-question-workspace-1.png"
+      ],
+      "sha256": "aff30491fa198e7e124afd954755f3f83bb1a252837897fbdb25a8b396674c84",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-213.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-1.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "0d98ffe81191b501d93a3e0e385907f68a316f0fc669606e938ff4f0df8d29d1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-214.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-5.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-7.png"
+      ],
+      "sha256": "747dfe6b943121d688cd1cef35643d7620b977634884924a83ae944490962a32",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-215.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-light-all-published-rows-workspace-9.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "769ba8681167ef7bf976f1c4f4cce1e4ec0954959c9efdd10ad0c5ac52990420",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-216.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-10.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-4.png"
+      ],
+      "sha256": "56f8774af778136ed01e0a91210adad12ed2771c282a7cf01235ba50492e30e7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-217.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-5.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-7.png",
+        "acc-2022-hl-q5(b)-390-light-answer-untouched-workspace-8.png"
+      ],
+      "sha256": "898d41e3c0437fdbebfb686083fb7cc31261c5e667f2232e6cab8a1a4149aae2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-218.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-answer-0.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "f54e3c8c84edadb553d0c3b86b007d8ee147c9f27515ba41fbb3e3d2bfe49db8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-219.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-5.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-7.png"
+      ],
+      "sha256": "e57f2a35ec5ff6331b3c825e08a678ae48cf4095d49d3784126abf98f0a7e4ea",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-220.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-light-cleared-to-zero-workspace-9.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-1.png"
+      ],
+      "sha256": "17c98413f91a7e6305cbe3438eb6a683f83a988bb00d8d6d85ca0a1090b7acb6",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-221.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-2.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-4.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-5.png"
+      ],
+      "sha256": "197410f8a220afaead7c5131a4bf9fafe7e21edd0b64fa088166496711cf874b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-222.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-6.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-7.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-8.png",
+        "acc-2022-hl-q5(b)-390-light-first-priced-row-workspace-9.png"
+      ],
+      "sha256": "65f5dd5f53169b4122a3f275645f5afda42a41ca7bfe6da3fdf9246c89561460",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-223.png",
+      "images": [
+        "acc-2022-hl-q5(b)-390-light-question-answer-0.png",
+        "acc-2022-hl-q5(b)-390-light-question-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-dark-all-published-rows-answer-0.png",
+        "acc-2022-hl-q7(b)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "a2d754c512a2f4d3f5ec646c5f552964eebe8ba51648af1a9344328c11a6a7dc",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-224.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-dark-all-published-rows-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-dark-answer-untouched-answer-0.png",
+        "acc-2022-hl-q7(b)-390-dark-answer-untouched-workspace-0.png"
+      ],
+      "sha256": "e6842ed3686181878ea54918fc53ba6eec28e7e1eb4c4c6095b4ef5d32cb9de3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-225.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-dark-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "5c31fc313b645ffe3f44476593a6eb4a9791edcb3cfcb414e8394d1934efa65f",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-226.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2022-hl-q7(b)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "327fcd4f4d06d9999cbe6a89e75993072fb676e499066c5b374abe887d9d3a24",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-227.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-dark-first-priced-row-answer-0.png",
+        "acc-2022-hl-q7(b)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2022-hl-q7(b)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "cf7fff85d06bfd62a2ed8e8ecac386a9dab4767adb689616fb48c5a2b8ff8251",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-228.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-dark-first-priced-row-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-dark-question-answer-0.png",
+        "acc-2022-hl-q7(b)-390-light-all-published-rows-answer-0.png",
+        "acc-2022-hl-q7(b)-390-light-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "16d9391c27e7605687e1e8debaf3a9cc583ec47b810251a8f1c1b5b873909ceb",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-229.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-light-all-published-rows-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-light-all-published-rows-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-light-answer-untouched-answer-0.png",
+        "acc-2022-hl-q7(b)-390-light-answer-untouched-workspace-0.png"
+      ],
+      "sha256": "d005cd2852e0cab4f5d211861f408f758db24ab1f3fa77e79da776fb1ce69058",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-230.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-light-answer-untouched-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-light-answer-untouched-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-light-answer-untouched-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "e75027798786e2b2196ad58b4992d9c40f48c1206a7a21f7aa8dece24a3117b4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-231.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2022-hl-q7(b)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2022-hl-q7(b)-390-light-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "a1d7a79156a4805fd7f0537815b6228b54ed64e1e3b23b2d0b41fbac18373e43",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-232.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-light-first-priced-row-answer-0.png",
+        "acc-2022-hl-q7(b)-390-light-first-priced-row-workspace-0.png",
+        "acc-2022-hl-q7(b)-390-light-first-priced-row-workspace-1.png",
+        "acc-2022-hl-q7(b)-390-light-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "e13be222763fc5a9ecc07b4c5f1792563f1d0e6b690b2bbc6c9f143966f13220",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-233.png",
+      "images": [
+        "acc-2022-hl-q7(b)-390-light-first-priced-row-workspace-3.png",
+        "acc-2022-hl-q7(b)-390-light-question-answer-0.png",
+        "acc-2022-ol-q7(c)-390-dark-all-published-rows-answer-0.png",
+        "acc-2022-ol-q7(c)-390-dark-all-published-rows-workspace-1.png"
+      ],
+      "sha256": "923de6f1b1fb316ac553ba894227e0a502b8a340184f6f2827c5e2ee62302df3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-234.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2022-ol-q7(c)-390-dark-answer-untouched-answer-0.png",
+        "acc-2022-ol-q7(c)-390-dark-answer-untouched-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-dark-answer-untouched-workspace-2.png"
+      ],
+      "sha256": "83b3061e4849856454905adba77cf9e9a6683c225d35ebabbe2fb9f9931ae46b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-235.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2022-ol-q7(c)-390-dark-cleared-to-zero-workspace-0.png",
+        "acc-2022-ol-q7(c)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-dark-cleared-to-zero-workspace-2.png"
+      ],
+      "sha256": "1dcd966dbfab126f68ea06ac7bdaf9d0b3ddbfeab1890b4a60ec4e132cc1421e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-236.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-dark-first-priced-row-answer-0.png",
+        "acc-2022-ol-q7(c)-390-dark-first-priced-row-workspace-0.png",
+        "acc-2022-ol-q7(c)-390-dark-first-priced-row-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-dark-first-priced-row-workspace-2.png"
+      ],
+      "sha256": "892f5487a003935fed112e5056da927d97926f7a4da4b413dff98613a39684c3",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-237.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-dark-question-answer-0.png",
+        "acc-2022-ol-q7(c)-390-light-all-published-rows-answer-0.png",
+        "acc-2022-ol-q7(c)-390-light-all-published-rows-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-light-all-published-rows-workspace-2.png"
+      ],
+      "sha256": "fbcf1bc5004844a26b45ca6649ea4c5ca1acbe3c9b4ffa51e222f843945d3164",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-238.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-light-answer-untouched-answer-0.png",
+        "acc-2022-ol-q7(c)-390-light-answer-untouched-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-light-answer-untouched-workspace-2.png",
+        "acc-2022-ol-q7(c)-390-light-cleared-to-zero-answer-0.png"
+      ],
+      "sha256": "6d42157d3d0f54d4281c11c4d3705666cd4a3a26fd0512927399c86ba6d0df96",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-239.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-light-cleared-to-zero-workspace-0.png",
+        "acc-2022-ol-q7(c)-390-light-cleared-to-zero-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-light-cleared-to-zero-workspace-2.png",
+        "acc-2022-ol-q7(c)-390-light-first-priced-row-answer-0.png"
+      ],
+      "sha256": "f22dcd1cfaa2671e9036b6bf6a7d7cf713383b88042a23c8da89334ee58c2594",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-240.png",
+      "images": [
+        "acc-2022-ol-q7(c)-390-light-first-priced-row-workspace-0.png",
+        "acc-2022-ol-q7(c)-390-light-first-priced-row-workspace-1.png",
+        "acc-2022-ol-q7(c)-390-light-first-priced-row-workspace-2.png",
+        "acc-2022-ol-q7(c)-390-light-question-answer-0.png"
+      ],
+      "sha256": "9ab7db67fc21b2b5ee3f2b1ae49933bef04a8fc7b01431dc8513bd6364f18a15",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-241.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-answer-0.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-1.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-2.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-3.png"
+      ],
+      "sha256": "e2bc3b77e4c41ea5f2de2991c46dd1ed4f6fecd3e72ac1735f53b44a400c5187",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-242.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-4.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-5.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-6.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-7.png"
+      ],
+      "sha256": "87dda8a8e4c0c21eeba7b44b886f93c549d8b0113f2d1b877bce5915bb45608a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-243.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-all-published-rows-workspace-8.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-answer-0.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-0.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-1.png"
+      ],
+      "sha256": "23871df60a5dd877e241b3c6ce1a0ab7ed3fe6ac21dd53c054683887fc024bc2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-244.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-2.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-3.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-4.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-5.png"
+      ],
+      "sha256": "333c18a8ae96f10f0a2ce60e760fedaee2007096f86f54c805b52c000ad04766",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-245.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-6.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-7.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-8.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-answer-untouched-workspace-9.png"
+      ],
+      "sha256": "6788710ff3db63ffefbcb10197c7f98ea1e5ddddf7d51a68116880bb4618143a",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/ci-295fb/files/native-sheets/390-card-246.png",
+      "images": [
+        "acc-2023-hl-deferred-q9(a)-390-dark-cleared-to-zero-answer-0.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-cleared-to-zero-workspace-1.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-cleared-to-zero-workspace-2.png",
+        "acc-2023-hl-deferred-q9(a)-390-dark-cleared-to-zero-workspace-3.png"
+      ],
+      "sha256": "4c706fb11150290a5b1bb21ae8307283fba1b84b1e3ee6cafa8bf5b8fb4ef9ae",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true
+    }
+  ],
+  "findings": [],
+  "observations": [
+    "2011 Higher Q5(b), phone dark and early light states: exact 40-mark task, original-data and worked-solution links visible; all seven published allocations retained (7,7,6,6,5,5,4). Long text and final conclusion/source link remain reachable through overlapping scroll captures.",
+    "Untouched, explicit zero, first allocation7 and full40 have distinct visible feedback and neutral selection; hidden scheme is unrevealed until requested. Clear top-left close, full-width neutral reveal and legible bottom grading controls.",
+    "Thirty current CI native phone sheets (120 distinct captures) actually inspected; complete 2011/2012 card marking-state scroll sequences in both themes and initial2013 dark views. Source readers and laptop views remain uninspected.",
+    "2012 Higher Q5(b) shows35 total, five6-mark rows plus one5-mark sector row, legible complete long guidance, own question, source links and footer throughout. Untouched/zero/6/full35 are visibly distinct; no clipped final row or obscured reachable source link.",
+    "Sheets31\u201350 actually inspected: complete2013 Higher Q5(b) phone dark/light control and scroll sequences, then initial2014 notes dark states.2013 retains3+8+8+6+6+6+3=40 and the full sector/investment alternative, partial3, zero, untouched and full40.2014 notes show4+2+2+7=15 and preserve the explicit source arithmetic-note correction. No new visual defect in these named views; original readers/laptop remain pending.",
+    "Actual CI native sheets 390-card-051 through 074 were displayed and inspected before context compaction. 2014 HL Q3(a)-notes completes both phone themes with full four notes and source links; printed arithmetic caveat retained. 2014 HL Q5(b) dark sequence complete and light through first-row partial: total40, row allocations6/6/6/6/5/5/4/2, purpose and conclusion tails reachable, untouched/zero/partial distinct. No visual defect found in these captures; source readers and laptop captures remain unreviewed.",
+    "Actual native CI phone sheets075\u2013102 displayed and inspected. Completes2014Q5b light;2014Q5c both themes: complete liquidity/solvency5+5, partial5 Shaky, full10 Got it;2015OLQ6a both themes six rows3/6/6/6/6/3 total30 with original2015 control retained, operating profit83000, adjustments7000/-5000/-4000/-1000, cash80000.2017HLQ5b dark complete and light through first-row partial:40total7/6/6/6/5/5/3/2,300000 loan6%, full sector/purpose/conclusion tails. Long slash-separated monetary alternatives wrap onto a following line with every digit visible. No loss, overlap, missing controls, or unreadable contrast found. Readers/laptop remain pending.",
+    "Actual CI native phone sheets103\u2013122 displayed and inspected.2017HLQ5b light finishes fully.2018HLQ5b both themes all states complete:40 total4/7/4/7/7/6/5, full Born2Run guidance including own dividend-cover figure allowance and sector end.2018HLQ6a-notes dark full24 capture shows all five notes6/5/4/2/7 and preserved directors-fees22000-versus32000 original-source caveat; untouched begins. No new visual defect; full source/table reader review remains pending.",
+    "Actual CI native phone sheets123\u2013142 inspected.2018HLQ6a-notes completes both themes, all five priced blocks24total6/5/4/2/7, original-table columns and final981200 visible in full scroll, source links reachable, original22000/32000 discrepancy preserved.2019HLQ5b dark complete and light full beginning:40total2/7/7/7/7/5/5, unpriced Investment Policy note210000-to250000 retained outside priced blocks, untouched/zero/2/full40 distinct. No visual defect found; actual original-table reader and laptop acceptance still open.",
+    {
+      "sheets": "390-card-143 through 390-card-166",
+      "observation": "Actually viewed before compaction: 2019 HL Q5(b) light all states completed with unpriced Investment Policy tail retained. 2020 HL Q4(d) dark and light all states preserve four marks including the four half-mark lines, final depreciation row and PDF attribution. 2020 HL Q5(b) dark all states completed, light full answer and guidance tail completed, untouched light begins on166. All seven published blocks and unpriced Investment Policy note visible; pending, zero, partial2 and full40 distinct. No overlap, clipped final tail, contrast or control defect observed. Source-reader and laptop inspection still pending."
+    },
+    {
+      "sheets": "390-card-167 through 390-card-186",
+      "observation": "Actually inspected all20 untruncated native sheets. Completed 2020 HL Q5(b) light untouched/cleared/partial/question including unpriced Investment Policy and attribution. 2022 deferred HL Q4(a)-notes complete both phone themes/all states, all five priced blocks4/3/2/5/2=16, all tangible asset table values, dividends and source-discrepancy note visible; pending versus zero and partial4 versus full16 distinct. 2022 deferred HL Q5(b) dark full40 complete:2/7/7/7/7/5/5, whole Share Performance, source-slip disclosure and unpriced Investment Policy note visible, untouched begins186. No overlap, final-tail loss, contrast or control defect observed. Readers and laptop inspection remain pending."
+    },
+    {
+      "sheets": "390-card-187 through 390-card-194",
+      "observation": "Actually inspected eight untruncated native sheets in the preceding context. 2022 deferred HL Q5(b) Ash Ltd dark untouched/zero/partial2/question complete; full40 and all seven 2/7/7/7/7/5/5 allocations. Complete Share Performance14.17years/1.60price, explicit2020/2021/debenture2023vs2026 source discrepancy, unpriced Investment Policy60000vs80000. Light full40 begins193 through Share Performance start194. Pending/zero/partial/full remain distinct. No overlap, lost final tail, contrast or control defect observed. Attempted195\u2013198 tool output was truncated: none counted."
+    },
+    {
+      "sheets": "390-card-195 through 390-card-208",
+      "observation": "Actually inspected all14 untruncated native sheets. Completed2022 deferred Q5(b) Ash Ltd light all/untouched/zero/partial2/question, including unpriced Investment Policy and complete source-slip note. Began2022 main HLQ5(b) Watson Plc dark full40 across eight priced blocks7/5/7/6/6/5/2/2; complete Security, Sector, Purpose and Recommendation tails and four-page worked-solution link. Untouched all block tails visible including final Recommendation on205, zero continues208. No overlap, final-tail loss, contrast or control defect observed. Readers and laptop inspection remain pending."
+    },
+    {
+      "sheets": "390-card-209 through 390-card-246",
+      "observation": "Actually inspected all38 untruncated native sheets. Completed2022 main HLQ5(b) Watson Plc both phone themes/all states, including all Security/Sector/Purpose/Recommendation tails and full40 versus partial7. Completed2022 HLQ7(b) all14 priced account rows/full35, partial3, zero, pending and question in both themes; Bar Profit38040 and Excess329845 intact. Completed2022 OLQ7(c) all10 priced rows/full34, partial2/zero/pending/question in both themes, Bar19400 and Excess66900 intact. Began2023 deferred HLQ9(a) dark cash-budget full58 and untouched complete to June closing41678; source heading mismatch July\u2013December2023 versus January\u2013June2024 explicitly disclosed, zero starts246. No overlap, final-tail loss, contrast or control defect observed. Readers and laptop inspection remain pending."
+    }
+  ],
+  "updatedAt": "2026-12-03T20:52:40.771762+00:00"
+}

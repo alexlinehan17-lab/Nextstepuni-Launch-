@@ -1,0 +1,93 @@
+{
+  "at": "2026-12-03T21:15:40.761063+00:00",
+  "status": "PASS_TWO_SOURCE_CORRECTIONS_CANONICAL_RUNTIME_TESTS_TYPES_LINT_APPROVED_QA_AND_PEER_PENDING",
+  "previousHead": "367e664dde1980c2b042d848ddd75310c95f21d5",
+  "authoredChanged": [
+    "acc-2013-hl-q5(b)",
+    "acc-2017-hl-q5(b)"
+  ],
+  "unchangedAuthoredTasks": 1440,
+  "unchangedRuntimeObjects": 81677,
+  "unchangedRows": true,
+  "all95RuntimeSha256": "29b37d99af879b54e7f5d4661dd80f37b6b215578befacb34289ff696c5f7da3",
+  "checks": [
+    {
+      "name": "canonical-accounting",
+      "command": [
+        "python3",
+        "scripts/markbank/accounting/build.py",
+        "--build"
+      ],
+      "exitCode": 0,
+      "logSha256": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b"
+    },
+    {
+      "name": "all95-source",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "scripts/markbank/serving-audit/capture-source.mjs",
+        "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/independent-findings-successor/all95-source.json"
+      ],
+      "exitCode": 0,
+      "logSha256": "7b8e00c772becca1b2f5afbf8668b1aa748ba67ac3a9cbe41ad3dc295526ab0b"
+    },
+    {
+      "name": "eight-required-accounting-suites",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "./node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=1",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "test/accountingRows.test.tsx",
+        "test/markBankAccountingAnswerReview.test.ts",
+        "test/markBankAccounting.test.tsx",
+        "test/sourceBindingRegions.test.ts",
+        "test/markBankAccountingReviewed24.test.tsx"
+      ],
+      "exitCode": 0,
+      "logSha256": "f352f06d0a9a7e59ff0f60b52b27a6a16a19317c44af0676833c8f7bf7160bae"
+    },
+    {
+      "name": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "./node_modules/typescript/lib/tsc.js",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "./node_modules/typescript/lib/tsc.js",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "node",
+        "./node_modules/eslint/bin/eslint.js",
+        "test/markBankAccountingReviewed24.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "limits": "Independent source reconciliation and fresh affected approved QA remain open; no release approval."
+}

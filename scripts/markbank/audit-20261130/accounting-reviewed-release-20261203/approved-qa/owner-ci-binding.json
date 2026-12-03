@@ -1,0 +1,167 @@
+{
+  "at": "2026-12-03T19:51:07.530658+00:00",
+  "status": "PASS_REMOTE_AUTOMATION_AND_IMMUTABLE_BINDING_VISUAL_REVIEW_PENDING",
+  "qaHead": "295fbf4bf3eb707ed74e6813c67708d6d9953531",
+  "sourceHead": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+  "run": 47185546247,
+  "artifact": 15767246248,
+  "artifactSha256": "21ff8eabe75429fbc33b298be73c6f56fe21a12ae5063442341413093249906c",
+  "officialRunSha256": "aaec0604320b1f760ddd893bd8c66b8b317e864e0e572012165547ebd529ad69",
+  "officialArtifactSha256": "538c84b646c460b77b3b48e405970a5d4ceb83cd5a64ccefd676df51645b596d",
+  "reportSha256": "512fc433bad2b478c131ef90b3a9918b55641ae2f84bc4d4b8e38feb40e8d794",
+  "originalPdfReportSha256": "927d433a63c4af70bdcc9b1ffa58fd6c4341bb8f280b4593b2307197d7a23508",
+  "immutablePinsChecked": [
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/authored.json",
+      "sha256": "9d6cc09bdf9a024abe728c61de357f3fd9a8b19c80878f280119d8f6c8c6d0b9"
+    },
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/rows.json",
+      "sha256": "f990ede78ad96350647b6c308ad8cb24b0305ccc8601911e55f67bedc20067fe"
+    },
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/source-only.json",
+      "sha256": "f726e8f90a4c1d5efc2b1fe505484ab198a39a15366a93b9c0f942a5bd99e259"
+    },
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/factory.ts",
+      "sha256": "15ed30e816f273285a9c026e7db454f252ea4e3f55c67a41dcab4c1b3d4a0040"
+    },
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/higher.ts",
+      "sha256": "70a17ae9efd917c3c115e463eb1295caa1504cfe1124459b2633f1ed4d0d0dae"
+    },
+    {
+      "category": "sources",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "components/MarkBank/cards/accounting/ordinary.ts",
+      "sha256": "0dac37bd085ab08418ba05eacf8564be5291abf703ba0c44edbff659647f5d05"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "components/MarkBank/mark-bank-session-paper.css",
+      "sha256": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "components/MarkBank/practice-card.css",
+      "sha256": "b6119fd05baae39c4a340e9541e9120e330134e2748761a9ca93e4c7f678d0ad"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "components/MarkBank/source-reader-7.css",
+      "sha256": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "components/MarkBank/SourceMaterialReader.tsx",
+      "sha256": "9ab53df197b33110ebcf2bef07b5aa2cc9da4308c19ca07335ac0fd3e9e74e4c"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "design/tokens.ts",
+      "sha256": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "design/quiet-focus.css",
+      "sha256": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc"
+    },
+    {
+      "category": "frameHashes",
+      "head": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+      "path": "index.css",
+      "sha256": "25d5f9b56164dd57a219bffc64cd1e4b1709163b774dd993eba6c4cb9078f4e4"
+    },
+    {
+      "category": "componentHashes",
+      "head": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "ea32fdb2df1a537b21ba12860b6ba6dd570fae332613128ae5656710887f4687"
+    },
+    {
+      "category": "componentHashes",
+      "head": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "path": "components/MarkBank/AccountingAssessment.tsx",
+      "sha256": "d0411bb3337086a5dc62116bd4cbd3da6d65adb83c7162105bc5b447c9204546"
+    },
+    {
+      "category": "componentHashes",
+      "head": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "path": "components/MarkBank/ClaimRows.tsx",
+      "sha256": "275b32f29394571b0c91f53674277bc63f9918e0958f53b6fa96a1cf9827fddd"
+    },
+    {
+      "category": "componentHashes",
+      "head": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
+      "path": ".audit-markbank.tsx",
+      "sha256": "fa5d927d5b88a386f0d4c6b24497fe5b58d2e159aab3b316aa0a8b834a47ca37"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-source-only.json",
+      "sha256": "0dc8ce09599e0c1e5c00794135d79626a0f6418bae7f6b8840363856436731f2"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-confirmed.json",
+      "sha256": "716edca7ad5911d0b49dc72bede1ca949e6ab0a9f6aaee6cddab0cbfaf6d80cf"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-original-issue.json",
+      "sha256": "9c591df47e9997a0848feb54177657367b2fd24dc4a744cf5fa0f442489f8c8c"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/port-receipt.json",
+      "sha256": "ab0864fe8f0000ba6d8dacd75be21e1478fcc9f96c5a35fe6a8bbf4b49510ec9"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-canonical-preservation.json",
+      "sha256": "b669b3548039deeedbcaab67502b3d40faded196d68dae45d2a75834f1502cd2"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-runtime-preservation.json",
+      "sha256": "99b263aeb629a14f7cc3c1bf1a320b610b9bc2b6654168ba27c1a33960ec69fc"
+    },
+    {
+      "category": "sourceEvidence",
+      "head": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+      "path": "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-negative-checks.json",
+      "sha256": "2be99d791bbd2731ac4bac5a9ac9a7b061a72ab7d398bd63ff977d0c2cb0ce90"
+    }
+  ],
+  "cases": 96,
+  "rawCaptures": 5892,
+  "distinctCaptures": 3452,
+  "originalPdfs": 32,
+  "errors": 0,
+  "studentWrites": 0,
+  "actualCurrentCiCapturesViewed": 0,
+  "limitations": "Automation, immutable inputs and public original PDF delivery only. Full actual visual review, independent source acceptance, narrow current-main integration and release remain open. No QA branch merge."
+}

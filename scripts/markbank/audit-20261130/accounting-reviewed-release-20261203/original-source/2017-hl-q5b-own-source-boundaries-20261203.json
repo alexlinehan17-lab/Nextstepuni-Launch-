@@ -1,0 +1,174 @@
+{
+  "at": "2026-12-03T17:27:21.994775+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2017-hl-q5(b)",
+  "finding": "Retain complete JB plc financial accounts and 2015 comparison ratios from paper page 8, plus exact (b) loan question, modernisation purpose and 40 marks on page 9. Scheme page 11 begins at the (b) 40-mark total and includes complete Profitability and Liquidity; page 12 ends through Conclusion [2], excluding the separate (c) 10-mark employee-information answer.",
+  "crops": [
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "page": 8,
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "rect": [
+        48,
+        93,
+        577,
+        711
+      ],
+      "region": {
+        "p": 8,
+        "r": [
+          0.08064246,
+          0.11045131,
+          0.96938952,
+          0.84441805
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2017-hl-paper-08-common-context.png",
+      "imageSha256": "33e1067f9e7433e0b51e2b86751fb2c545a9ca57c8be3d7cba1fba3d9035b083",
+      "actualView": true
+    },
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+      "rect": [
+        48,
+        204,
+        548,
+        280
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.08064246,
+          0.24228029,
+          0.92066803,
+          0.33254157
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2017-hl-paper-09-own-b.png",
+      "imageSha256": "1fd7b4b2ad91001af9c726e08b4bb445f0212f97b1909cb8d9653d6e4fdf5401",
+      "actualView": true
+    },
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "page": 11,
+      "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "rect": [
+        50,
+        612,
+        545,
+        781
+      ],
+      "region": {
+        "p": 11,
+        "r": [
+          0.08400256,
+          0.72684086,
+          0.91562788,
+          0.92755344
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2017-hl-scheme-11-own-b-start.png",
+      "imageSha256": "65e0c3abd05cb6a5e4d371020e8071b7032a58e20771ec371725ea71ed83d66c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+      "page": 12,
+      "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+      "rect": [
+        79,
+        55,
+        549,
+        557
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.13272404,
+          0.06532067,
+          0.92234808,
+          0.66152019
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2017-hl-scheme-12-own-b-end.png",
+      "imageSha256": "fe6e4055d0911522d3d2020222c66087c80214e5d36424036e64b3a35b63360a",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    7,
+    6,
+    6,
+    6,
+    5,
+    5,
+    3,
+    2
+  ],
+  "generalGuidance": "No separate markingGuidePages in the reviewed manifest; no guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2017-hl-paper-08",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+        "page": 8,
+        "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+        "cards": [
+          "acc-2017-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "107bb48bbd61ddda4244094bdfdc0243b2498f16f93a2194a9bd1807a15a1fe3",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2017-hl-paper-09",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2017/LC032ALP000EV.pdf",
+        "page": 9,
+        "pdfSha256": "1bfcc1589783fc00be9b9debc7304db03ea5e73e28bc03847f0abcfc01cc369a",
+        "cards": [
+          "acc-2017-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "1728032572d58ec850206f0160adacf7057fad0ddf625f01d7aacbfa2963f409",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2017-hl-scheme-11",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+        "page": 11,
+        "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+        "cards": [
+          "acc-2017-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "fa51e04a456c5432347d91d9ec1e9fe49f79815ae11877a7d64af06cc8fc582a",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2017-hl-scheme-12",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2017/LC032ALP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "046911e90e29595c53673aa4cc9fa8400063558a5fa07114aabec2a2540f1783",
+        "cards": [
+          "acc-2017-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "b6d71bbbe94213b9c76fce146357b9d7b6531a16a915c7dc09816a1bf1d31010",
+      "actuallyViewed": true
+    }
+  ]
+}

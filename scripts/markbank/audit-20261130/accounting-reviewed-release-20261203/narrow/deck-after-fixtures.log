@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Accounting-Release-20261203
+
+
+ Test Files  1 passed (1)
+      Tests  107 passed (107)
+   Start at  20:38:22
+   Duration  29.92s (transform 14.51s, setup 29ms, import 19.50s, tests 10.14s, environment 204ms)
+

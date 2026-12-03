@@ -1,0 +1,174 @@
+{
+  "at": "2026-12-03T17:07:52.753255+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2011-hl-q5(b)",
+  "finding": "Fullpaper currentlyexposes(a)/(c); fullscheme12contains50mark(a),13contains10mark(c). ProposedpaperregionsretaincompleteSullyfinancialaccounts,all2009comparativeratios,marketpriceandexact40mark(b); scheme12beginsat(b)and13endsthroughConclusion[4]. FullgeneralmarkingguidePDF3retained.",
+  "sourcePages": [
+    {
+      "key": "2011-hl-paper-06",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+        "page": 6,
+        "pdfSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+        "cards": [
+          "acc-2011-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "1f895e9e29887765e94c444e47dead8719aaf10a7beaac137cae3081b3dc7033",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2011-hl-scheme-12",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+        "cards": [
+          "acc-2011-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "452274e8a5931b2415c6aed640bd2f690115d4a87858d06730bdb6d6f2ff264d",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2011-hl-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+        "cards": [
+          "acc-2011-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "78d2ce0db60f74e9e6e0310bad5bd6290f8777df7f8d7af447fc0a0edaafbcb7",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2011-hl-scheme-03",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+        "page": 3,
+        "pdfSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+        "cards": [
+          "acc-2011-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "4722f0daf0f4e2d0a956a3bae6324a09432487c107012246659a9384e7dce120",
+      "actuallyViewed": true
+    }
+  ],
+  "crops": [
+    {
+      "id": "acc-2011-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "rect": [
+        45,
+        96,
+        553,
+        626
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.0756023,
+          0.11401425,
+          0.92906829,
+          0.74346793
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2011-hl-paper-06-common-context.png",
+      "imageSha256": "a4c2554af76ea4c4c48ddad9cb7f350759d6c0e0688b15680952e73f64d06129",
+      "actualView": true
+    },
+    {
+      "id": "acc-2011-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2011/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "fb721679b161776114ea84209ee167b4b172c6c00a652782d018cec2db29a1a3",
+      "rect": [
+        66,
+        717,
+        554,
+        759
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.11088338,
+          0.85154394,
+          0.93074834,
+          0.90142518
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2011-hl-paper-06-own-b.png",
+      "imageSha256": "190aa6c53e6de8f37ea9c4e5a97e110169b73a0ed5a85c6ef45a96ef9e9f2fda",
+      "actualView": true
+    },
+    {
+      "id": "acc-2011-hl-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "page": 12,
+      "pdfSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "rect": [
+        76,
+        572,
+        547,
+        790
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.12773109,
+          0.67933492,
+          0.91932773,
+          0.93824228
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2011-hl-scheme-12-own-b-start.png",
+      "imageSha256": "fc96cc641dea56f30568b35e23c73819b57f0f5ff1d4d6db26d9b1d18a60e48c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2011-hl-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/markingschemes/2011/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "88946d77c1714e98a54b87937b96a28fe2889f76c2b2b2cb2c78127da1b44902",
+      "rect": [
+        76,
+        54,
+        545,
+        520
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.12773109,
+          0.06413302,
+          0.91596639,
+          0.6175772
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2011-hl-scheme-13-own-b-end.png",
+      "imageSha256": "1977907d1d46cb9d7c3f0d672f341ec81cf1fe0dfcec1b34f234167136ab22e4",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    7,
+    7,
+    6,
+    6,
+    5,
+    5,
+    4
+  ],
+  "selection": "Sector OR Purpose for which loan is required share one5markallocation; no extra5marks and neitheralternativeomitted.",
+  "generalGuidance": "Retain published partial-credit analysis, valid alternativeapproaches and own-figure allowance for subsequentparts. No inventedper-factband.",
+  "next": "Canonicalboundaryadapter andfullfourmodeQA; thisisoriginal-sourceboundaryacceptance only."
+}

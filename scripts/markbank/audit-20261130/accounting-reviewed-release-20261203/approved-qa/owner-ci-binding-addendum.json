@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-03T19:52:21.948618+00:00",
+  "status": "PASS_EXACT_PUBLIC_PDF_SET_AND_ALL_RAW_CAPTURE_HASHES",
+  "baseOwnerBindingSha256": "6bd2b93e2b97cfcbef7beabae146216961699b5304cd024f54dc40fbdfb69093",
+  "all32PublicOriginalHashesExactlyEqualFrozenSourceManifest": true,
+  "all5892RawCaptureHashesCheckedByNativeSheetPreparation": true,
+  "nativeManifestSha256": "1332e0a53a1ca3b74cb95f79abca76755d43f3cc013aef1519161406270cef6c",
+  "visualReviewSha256": "1d987afb7d0005da01b257d0f83bdc083090f3288883dd8735770e6dadbae68c",
+  "actualSheetsViewed": 10,
+  "actualDistinctCapturesViewed": 40,
+  "remainingSheets": 1200
+}

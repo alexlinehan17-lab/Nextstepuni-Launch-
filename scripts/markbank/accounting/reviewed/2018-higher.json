@@ -766,28 +766,19 @@
         {
           "p": 15,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08904271,
+            0.19952494,
+            0.91562788,
+            0.79809976
           ]
         },
         {
           "p": 16,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 14,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.08904271,
+            0.06532067,
+            0.92066803,
+            0.53384798
           ]
         }
       ],
@@ -797,7 +788,41 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated report with mandatory supporting headings.",
-      "allocationEvidence": "The scheme allocates 40 and explicitly accepts candidates’ own dividend-cover figure where affected by the incorrect 2016 dividend-cover figure in the paper."
+      "allocationEvidence": "The scheme allocates 40 and explicitly accepts candidates’ own dividend-cover figure where affected by the incorrect 2016 dividend-cover figure in the paper.",
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08904271,
+            0.13420428,
+            0.94754885,
+            0.86104513
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.18480563,
+            0.34679335,
+            0.89714732,
+            0.49881235
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13608414,
+            0.25890736,
+            0.91898798,
+            0.33254157
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2018-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "746995da98012a11ef3bb79600e16a67c4f26c74df0bf7ea3678ce2c155dfe17",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",
@@ -1016,37 +1041,19 @@
         {
           "p": 19,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.08736266,
+            0.06413302,
+            0.91562788,
+            0.84679335
           ]
         },
         {
           "p": 20,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 17,
-          "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 18,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.08736266,
+            0.06175772,
+            0.91226778,
+            0.50593824
           ]
         }
       ],
@@ -1056,7 +1063,32 @@
       ],
       "focus": "Prepare all five required notes to the accounts.",
       "boundaryReason": "The statements and complete notes have separate boxed allocations. All five mandatory notes remain one response.",
-      "allocationEvidence": "The scheme allocates 24. Its operating-profit note prints directors’ fees €22,000 while the paper and administration working specify €32,000; original PDF retained."
+      "allocationEvidence": "The scheme allocates 24. Its operating-profit note prints directors’ fees €22,000 while the paper and administration working specify €32,000; original PDF retained.",
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.91730793,
+            0.76128266
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.92066803,
+            0.6935867
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2018-hl-q6a-notes-own-source-boundaries-20261203.json",
+        "sha256": "f22cba5fab9627003ef4b3b1cc7a41223894f710ec71da17dadcdcaea6ab1262",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "6(b)",
