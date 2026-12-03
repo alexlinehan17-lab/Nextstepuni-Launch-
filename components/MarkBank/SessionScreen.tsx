@@ -4047,7 +4047,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           : hasMarkChoices
                             ? <>{marksOnly ? 'No marks selected yet.' : 'Nothing selected yet.'} Use the guidance above for a mark-based suggestion, or choose your own grade now.</>
                             : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
-                      : numericAssessmentPending
+                      : numericAssessmentPending && !allocationPlacementPending
                         ? <>Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.</>
                       : isRubricCard(assessmentCard)
                         ? placementPending
