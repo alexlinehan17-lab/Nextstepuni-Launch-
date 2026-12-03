@@ -145,10 +145,10 @@ export interface MarkRow {
    * (cards/construction-studies: construction_rows.py).
    */
   parts?: MarkRowPart[];
-  /** Reviewed complete-account split, without a price for each event in its
-   * guidance. Parts quote the three printed maxima; their integer choices are
+  /** Reviewed complete-response split, without a price for each example in its
+   * guidance. Parts quote two to four printed maxima; their integer choices are
    * user self-assessments, not invented source-published bands. The complete
-   * guidance stays in verbatim, unpriced and above all three controls. */
+   * guidance stays in verbatim, unpriced and above all allocation controls. */
   publishedAllocations?: true;
   /** Alternatives the scheme prints explicitly. */
   accepts?: string[];
