@@ -207,9 +207,12 @@ side of anything (callouts included).
 
 **Type.** One typeface, ABC Diatype, sentence case, through the named styles in `index.css`: `t-title`,
 `t-heading`, `t-row`, `t-body`, `t-sub`, `t-meta`, `t-label` (11px capitals, the only text that small), and
-the mono `t-readout` / `ui-readout` (Departure Mono) for counters, dates, citations and the small times under
+the mono `t-readout` / `ui-readout` (Departure Mono) for counters, dates and the small times under
 the study Rule. The study clocks (the room's countdown, the small timer, set-up's "25:00") are `t-clock`, the
-typeface's tabular figures with the colon in its own span (`ClockFigures`; Alex, 3 Dec 2026). Headlines are
+typeface's tabular figures with the colon in its own span (`ClockFigures`; Alex, 3 Dec 2026). A reference in a
+module (`Cite`) is its number in the module's list, `t-cite` (12px, tabular, the second ink), raised half a line
+after the claim; two together read "1,2" (Alex, 3 Dec 2026: "References – A"; its look is one block beside the
+key term in `components/learning/module-reader.css`). Headlines are
 regular weight (onboarding's bold capital titles and the island welcome's headline are the two exceptions
 on record). No Source Serif, no DM Sans in new work, no italic for emphasis.
 

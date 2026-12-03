@@ -64,6 +64,25 @@
 .rd-reader--desk > .nsuk-fixed[aria-live] { bottom: 96px; }
 .rd-reader .mr-term { text-align: left; }
 .rd-reader .mr-term { border-bottom: 0; text-decoration: underline dotted var(--ink-muted); text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+/* A reference: the source's number in the module's own list, small, grey and raised half a line after the claim,
+   in the reading type, as in a printed book (Alex, 3 Dec 2026: "References – A"). Two together read "1,2": Cite
+   marks the second data-joined and it draws the comma. The number is text in the line, held to the word or stop
+   before it, so it never drops alone to the next line (after a key term, itself a button, the line may still break
+   before the number and the stop that follows it, as it may before any stop after a key term today); Kobra's
+   citation button lies over it, unseen, with a 44px tap pad, and
+   opens today's source card (its name, "Source: <journal>", is what a screen reader hears). The full list,
+   "Sources & further reading", shows the same number in the same figure at the left of each source. */
+.nsu-kobra .mr-cite { position: relative; top: -0.5em; padding: 0 1px; white-space: nowrap; }
+.nsu-kobra .mr-cite[data-joined] { padding-left: 0; }
+.nsu-kobra .mr-cite:has(+ .mr-cite[data-joined]) { padding-right: 0; }
+.nsu-kobra .mr-cite[data-joined] > .mr-cite-n::before { content: ','; }
+.nsu-kobra .mr-cite > .mr-citation { position: absolute; inset: 0; display: block; max-width: none; min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.nsu-kobra .mr-cite > .mr-citation > * { display: none; }
+.nsu-kobra .mr-cite > .mr-citation::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(44px, 100% + 24px); height: 44px; transform: translate(-50%, -50%); }
+.nsu-kobra .mr-cite:has(> .mr-citation[data-popup-open]) { color: var(--ink-primary); }
+@media (hover: hover) and (pointer: fine) { .nsu-kobra .mr-cite:has(> .mr-citation:hover) { color: var(--ink-primary); } }
+.mr-reference-list .mr-reference-n { flex: none; align-self: baseline; }
+.mr-reference-list .mr-reference-n + svg + div { align-self: baseline; }
 .rd-reader .mr-small-beginning h3 { font: 400 21px/26px var(--font-ui); letter-spacing: -0.03em; }
 .rd-reader .rd-save { margin: var(--space-6) var(--space-6) 0; color: var(--ink-muted); font-size: 13px; line-height: 18px; }
 .rd-reader .rd-save .mr-draft-status { margin: 0; color: inherit; font-size: inherit; }

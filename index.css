@@ -253,6 +253,10 @@
    Every other readout keeps the pixel-style mono (t-readout), the times under the Rule and the pause line too. */
 .t-clock { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 24px; line-height: 24px; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; }
 .t-clock .t-clock-colon { position: relative; top: -0.07em; margin: 0 0.04em; font-variant-numeric: normal; }
+/* A reference's number: a module's text and its full list of sources, in the reading type, small and grey, as in a
+   printed book (Alex, 3 Dec 2026: "References – A"). Not the mono: a footnote number is not a measured value.
+   In the text it is raised half a line (.mr-cite, module-reader.css). */
+.t-cite { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 12px; line-height: 12px; letter-spacing: 0; font-variant-numeric: tabular-nums; color: var(--ink-secondary); }
 
 .tool-header-art {
   width: 108px;
