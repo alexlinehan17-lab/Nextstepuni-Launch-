@@ -1,0 +1,125 @@
+{
+  "at": "2026-12-03T12:38:23.392215+00:00",
+  "parentIntegrated": "19925ba59aea033dfed733ef7f92776da053eecf",
+  "mainIntegratedOnce": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+  "previousAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "canonicalCards": 699,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 713,
+    "excluded": 52,
+    "open": 1834,
+    "existingCensusFlags": 1072,
+    "staleExclusions": [
+      "2025 HL Q2(c)",
+      "2025 HL Q3(b)",
+      "2025 HL Q5(a)",
+      "2025 HL Q5(b)"
+    ]
+  },
+  "tests": {
+    "passed": 707,
+    "suites": 22,
+    "skippedInFullRun": 0,
+    "atlasPresenceSeparatePassed": 1,
+    "atlasPresenceFilteredOut": 5
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "unchangedAcceptedClassicalInputs": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "b3ebc896673965d72542ae881a177df5db382bf88d4c707879e9b121ef20dec1",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "e12d9efe0aaeb693207fec822ca0e8d733ac788e310af8f04ab3a81a28e76461",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "6b53b7b07b19f91929b3f05a7b130ad14ada52c3f23966d094c7a2d36badbdd5",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "9d6ca3e388e2891b746f3235080bbf6471f83f53"
+    }
+  ],
+  "incomingAgriculturalProof": [
+    {
+      "path": "components/MarkBank/cards/agricultural-science/higher.ts",
+      "sha256": "ae0135b499eb5b4476835479dfb2feff19fe0e6e6c36555abe399e1e6431f97a",
+      "indexExactMain": true,
+      "sparseAbsent": false
+    },
+    {
+      "path": "scripts/markbank/authored/agricultural-science.json",
+      "sha256": "cfc6cee5d397f4b8d03eaaa0f237e48909944bfacf11382ca19de1d843c96917",
+      "indexExactMain": true,
+      "sparseAbsent": true
+    }
+  ],
+  "baselineExit120": "Expected existing incomplete subject reconciliation; counts explicit above. No completion claimed.",
+  "receiptPreparationFailure": "Initial assertion stopped before staging or commit because guessed model path used data/atlas-model instead of tracked data/atlasModel; tracked paths discovered and all six exact inputs now verified. No product/test failure or mutation.",
+  "rawLogs": [
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "82bb29192ba8763154a78bbd360f9ab761f8c54c6b2fae44c9ddf39f7c2d8959"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "304597a5cf46600524a202e88a84e2c89db0bc6343efd1b3439ab1897683d2c8"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "fd8fbdd0b906c9fc82386bcd9abc72ce73095ccacf91225326e5533c62f630dc"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "4f447b56dd8c03dafb8b9b8279e7d5fb69186b0dc5ee30800d17210934efc679"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "2e3c8b8e9ec976d0ed10ee0c252001431c67cd6eaf206a3cf61bd7bf7cdecc60"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "d1ba1167d4197283e7e6db770e0d9b6f226c60fe272faa10cb1cd02a1eddff89"
+    }
+  ],
+  "visual": "Exact accepted source remains bound to approved51ef/run47086444719",
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for506 live acceptance then507 before509"
+}
