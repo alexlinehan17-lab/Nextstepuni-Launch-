@@ -9,7 +9,7 @@
     "2025-higher-extended": "17312d5b4cac1f341f2b875f9b1e0ef827221496e6e48837e2a0270193ac2795",
     "2026-higher-extended": "88ea099f73b2b5ab4d939925d9f8a0de64895a2c153ff18381b2451413a29e84"
   },
-  "cardsSha256": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+  "cardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
   "filingsSha256": "04a8b36e4abfe4d3a163534ba6975a9bc4011d6bee807c36b03dbb4cd45f8250",
   "fixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
   "independentReceipts": {
@@ -21,7 +21,7 @@
     "conditional-unit-count090-owner-whole-successor-binding-20261203.json": "d1fa4b0c9d1b5ff677d5c0aac84bfc2ee30da9092f2d5013efef3b2ef99112a4",
     "classical513-ee390-independent-owner-whole-successor-binding-20261203.json": "535a550d97bd405ac9ed9176bccc92d79e49d66bafe4ff5e614b0336606a502b"
   },
-  "scope": "Four Higher additions and twelve Ordinary source repairs. Existing card IDs, concept IDs and relative order retained. All source-proposal fields exact except twelve existing concept IDs. All715 other complete objects and filings remain unchanged. No source receipt implies runtime, visual or live acceptance.",
+  "scope": "Four Higher additions and twelve Ordinary source repairs. Existing card IDs, concept IDs and relative order retained. All source-proposal fields exact except twelve existing concept IDs. All715 other complete objects and filings remain unchanged. No source receipt implies runtime, visual or live acceptance. Coordinate successor corrects only the twelve Ordinary crop endpoints from the original absolute PDF rectangles; historical source proposals and failed browser evidence retained.",
   "addedCardIds": [
     "clas-2024-hl-q14",
     "clas-2024-hl-q16",
@@ -44,5 +44,6 @@
   ],
   "previousCount": 727,
   "expectedCount": 731,
-  "previousCompleteObjectsUnchanged": 715
+  "previousCompleteObjectsUnchanged": 715,
+  "sourceRegionCorrectionSha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9"
 }

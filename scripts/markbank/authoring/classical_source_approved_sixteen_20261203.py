@@ -22,9 +22,20 @@ def main():
  assert len(fixtures)==4
  for c in fixtures.values():assert {k:v for k,v in c.items() if k!='conditionalMarks'}==accepted[c['id']]
  assert len(cards)==len({c['id'] for c in cards})==16
+ correction=REVIEW/'source-region-correction/coordinate-contract.json'
+ assert sha(correction)==selection['sourceRegionCorrectionSha256']
+ correction=json.loads(correction.read_text())
+ assert correction['correctedCardsSha256']==selection['cardsSha256']
+ assert len(correction['rectangles'])==27 and len(correction['changes'])==65
  for c in cards:
   expected=copy.deepcopy(fixtures.get(c['id'],accepted[c['id']]))
   if c['id'] in repaired:expected['conceptId']=byid[c['id']]['conceptId']
+  for change in correction['changes']:
+   if change['id']!=c['id']:continue
+   materials=[expected['sourceMaterial']] if change['field']=='sourceMaterial' else expected['additionalSourceMaterials']
+   region=materials[change['materialIndex']]['regions'][change['regionIndex']]
+   assert region['r']==change['before'];region['r']=change['after']
+   x0,y0,x1,y1=region['r'];assert 0<=x0<x1<=1 and 0<=y0<y1<=1
   assert c==expected;assert sum(r['marks'] for r in c['rows'])==c['totalMarks']
   if c['level']=='higher':
    assert c['conditionalMarks']['unitGroups'][0]['rowIds']==['p1','p2','p3','p4']
@@ -45,7 +56,9 @@ def main():
   m=re.fullmatch(r'clas-(\d{4})-(hl|ol)-q(\d+)([a-z]?)',c['id']);assert m;year,level,num,part=m.groups();refs.add(f'{year} {level.upper()} Q{num}'+(f'({part})' if part else ''))
  excluded=original(PATHS[2]);resolved=[e for e in excluded if any(e['ref']==ref or e['ref'].startswith(ref+'(') for ref in refs)];remaining=[e for e in excluded if e not in resolved]
  outputs=[after,newfilings,remaining]
- for p,d in zip(PATHS,outputs):assert json.loads((ROOT/p).read_text()) in [original(p),d],p
+ for p,d in zip(PATHS,outputs):
+  predecessor=json.loads(subprocess.check_output(['git','show',correction['predecessorHead']+':'+p],cwd=ROOT))
+  assert json.loads((ROOT/p).read_text()) in [original(p),predecessor,d],p
  if args.write:
   for p,d in zip(PATHS,outputs):
    options={'separators':(',',':')} if p==PATHS[1] else {'indent':1 if p==PATHS[2] else 2};(ROOT/p).write_text(json.dumps(d,ensure_ascii=False,**options)+'\n')

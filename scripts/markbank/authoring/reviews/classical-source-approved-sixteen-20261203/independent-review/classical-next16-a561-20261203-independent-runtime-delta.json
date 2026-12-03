@@ -1,0 +1,135 @@
+{
+  "at": "2026-12-03T15:06:09.337Z",
+  "status": "PASS_FOUR_ADDITIONS_TWELVE_EXACT_REPAIRS_ALL_OTHER_RECORDS_AND_ORDER",
+  "head": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "base": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81673,
+  "classicalCards": 731,
+  "unchangedFullRecordsAndOrder": 81657,
+  "additions": [
+    {
+      "id": "clas-2024-hl-q14",
+      "conceptId": "complete-extended-response-14",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-3-0",
+      "audio": false,
+      "hash": "befca58e034e3f4bf9b13ee47b25539f7ed26512e8f31a512ed9061be2e9d5ea"
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "conceptId": "complete-extended-response-16",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-1-3",
+      "audio": false,
+      "hash": "d264efc6e11b7ac2592c6a4e54925c370f124fd70df7a5c3cee25ac05ada0da3"
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "conceptId": "complete-extended-response-12",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-2-3",
+      "audio": false,
+      "hash": "d769b6931b17c2de05d14858fcf95e4fbda629cb0d4268d8218855dda9c47175"
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "conceptId": "complete-extended-response-15",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2026,
+      "topicId": "classical-studies-3-1",
+      "audio": false,
+      "hash": "438990aeec0e201f4812ee150a11f498220d4bed4304d0750d9f0d5d400e8257"
+    }
+  ],
+  "repairs": [
+    {
+      "id": "clas-2026-ol-q11b",
+      "conceptId": "these-questions-write-female-characters-homer",
+      "beforeHash": "97f03f52fb8762f25f14051c3dca19369c0e0973e5cec93dc56818f53810edd6",
+      "afterHash": "15c4bd37d24f2ef74b5c740b5a80f17127292e2044583ee01c86df75a1d945e5"
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "conceptId": "account-major-military-event-campaigns-alexander",
+      "beforeHash": "d3d31e37c26ebacb045c0b1ff9aef5a7694136801af2499575c66a5efbaa24ba",
+      "afterHash": "038e366c3099d9671fc292532dc5981980581ceb15d0fd72ed6473f53ba47096"
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "conceptId": "importance-ancient-greek-temples-include-information",
+      "beforeHash": "539bd6d2343f5d48e66ac5afb295bf5c7c2646b703e3ec3a8568786c1ed7d78c",
+      "afterHash": "f42ccd5c26f560564e58eb74d80833f377644fac23ae92bb839f4e24032d7f7f"
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "conceptId": "comment-relationship-between-characters-euripides-medea",
+      "beforeHash": "b6c7c14bfa6bd5764505b1c0125033e4399f3924b2a7e02ef3ac1ebd07a05279",
+      "afterHash": "c29f64a79eae9daec51aabe5f65d88473347a17d54e368c9f69569f5217eabe7"
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "conceptId": "based-study-horace-think-his-most",
+      "beforeHash": "46cb2fbdb1a50ea5ba72f1199f1d507eb25f371ab904e60399c6a8a1319b49de",
+      "afterHash": "d639fc0e07a6b7ad4f9827b743d2911d1ea034aa7ca8238bd3e499fa1fc1ee88"
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "conceptId": "ancient-greek-roman-beliefs-afterlife-support",
+      "beforeHash": "01a12ffa186062d791506ffdb501ca4d23e694a68544c25504ac4458920ba4b1",
+      "afterHash": "869d111226da2775c1fcc62a2f09b4fb1218ad0121a0ec52d779d3a50ed4d63c"
+    },
+    {
+      "id": "clas-2025-ol-q11b",
+      "conceptId": "these-questions-did-learn-importance-living",
+      "beforeHash": "05dfcc4f27d64b14264053693c02abce96d6c07575e823d145d429bd07f86813",
+      "afterHash": "1b399480bffbd12a80753e43287da6512e71a774f28a623fa217ef47f4c62aee"
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "conceptId": "based-study-drama-spectacle-form-entertainment",
+      "beforeHash": "166ddb8b36ce4005ceea1a53fabed1d96f7bead6e0336651ea4de68b66b71385",
+      "afterHash": "7fd9d0c73d190fbd91ec82d7dddaf008575f7e1030e442d87ac25a105406b713"
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "conceptId": "learned-classical-studies-religion-ancient-greece",
+      "beforeHash": "c6e3129d722276bdd8da838777851e57480f488b8bd54ae4870d6d3347d6baf2",
+      "afterHash": "301bef8fa2d3cea1ffd39dd140daa0b1c67dabfc552878bd44676c4419d4990e"
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "conceptId": "opinion-hero-aeneas-odysseus-makes-better",
+      "beforeHash": "9164b3b0a95d6f046d11b88fe8f2870afe0b4caa9cf07d2409a649af658c75ad",
+      "afterHash": "1da94745e9051de5e78d931b186226255ab9e5928e6aa3de08f29a8efbf85091"
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "conceptId": "alexander-great-treats-persians-julius-caesar",
+      "beforeHash": "5731c579de53ac8b1094e5e9c263cce917474a6ec4f98119d627daf789c1b498",
+      "afterHash": "3a420a36dd02f92b316a9d052ce151f53ce43e2068d8b68a24c7c27100513ea4"
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "conceptId": "think-chorus-played-important-role-euripides",
+      "beforeHash": "b251d741ffc77aac81837ac7acf94b4158c4d21a28b815edfc0c4fb04360642d",
+      "afterHash": "ca8bc980b9875d9ae1469fed9ec9366b10507835746612e8925c4ba840f66efc"
+    }
+  ],
+  "allSixteenAuthoredFieldsExact": true,
+  "existingConceptIdsPreserved": 12,
+  "compilerNormalization": "Authoring-only coversAsks is omitted. Each complete runtime object is exactly accepted source plus the six independently pinned standard source/specVersion/qa/kind/paperFileid/schemeCitation fields.",
+  "existingOtherClassicalFilingsExact": 715,
+  "allSixteenFilingsOwnReviewedIds": true,
+  "sourceSha256": "70841e5f16c083cbf832c83bfff9e86083661de1c8867871ff7194d9a6f25b28",
+  "baselineSha256": "3be449602c581da343d2545aab62e7c0afb8ef3fd7476b5549b9e2d0b6c3127e",
+  "remaining": "Own approved visual, latest-main integration/requiredCI, and serialized production/live proof."
+}
