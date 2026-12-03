@@ -1,0 +1,7 @@
+Classical Studies: built 695 cards, dropped 1
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  DROPPED clas-2023-hl-q13: conditional units must name distinct scalar criteria with explicit zero and full awards
+  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt
+  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question
+  higher: 312 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 383 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

@@ -1,0 +1,85 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Numeric-Assessment-20261203
+
+ ❯ test/conditionalUnitCount.test.tsx (11 tests | 8 failed) 544ms
+     × 'clas-2023-hl-q13' keeps all original scalar rows and requires at most three positive awards 3ms
+     × 'clas-2023-hl-q14' keeps all original scalar rows and requires at most three positive awards 0ms
+     × 'clas-2023-hl-q16' keeps all original scalar rows and requires at most three positive awards 0ms
+     × 'clas-2023-hl-q13' clears every affected award when either requirement changes 0ms
+     × 'clas-2023-hl-q14' clears every affected award when either requirement changes 0ms
+     × 'clas-2023-hl-q16' clears every affected award when either requirement changes 0ms
+     × normal/Study study=false accepts any three units and explains how to change the selection 257ms
+     × normal/Study study=true accepts any three units and explains how to change the selection 81ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 8 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q13' keeps all original scalar rows and requires at most three positive awards
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q14' keeps all original scalar rows and requires at most three positive awards
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q16' keeps all original scalar rows and requires at most three positive awards
+AssertionError: expected true to be false // Object.is equality
+
+- Expected
++ Received
+
+- false
++ true
+
+ ❯ test/conditionalUnitCount.test.tsx:27:89
+     25|     expect(card.rows.map(r => r.marks)).toEqual([15, 15, 15, 15, 20]);
+     26|     expect(card.rows.every(r => !r.parts)).toBe(true);
+     27|     expect(numericPlacementComplete(card, { p1: 3, p2: 3, p3: 3, p4: 3…
+       |                                                                                         ^
+     28|     // No silent best-three choice or clamping: all ambiguous unit awa…
+     29|     expect(marksClaimed(card, { p1: 3, p2: 3, p3: 3, p4: 3, quality: 1…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q13' clears every affected award when either requirement changes
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q14' clears every affected award when either requirement changes
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > 'clas-2023-hl-q16' clears every affected award when either requirement changes
+AssertionError: expected { …(7) } to not have property "p1"
+
+- Expected:
+undefined
+
++ Received:
+15
+
+ ❯ test/conditionalUnitCount.test.tsx:55:56
+     53|       const prior = { ...confirmed(card), p1: 15, p2: 15, p3: 15, p4: …
+     54|       const changed = changeConditionalRequirement(card, prior, r.id, …
+     55|       for (const row of card.rows) expect(changed).not.toHaveProperty(…
+       |                                                        ^
+     56|       expect(changed.unrelated).toBe(1);
+     57|       const restored = changeConditionalRequirement(card, { ...changed…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > normal/Study study=false accepts any three units and explains how to change the selection
+ FAIL  test/conditionalUnitCount.test.tsx > Higher full-question condition counts credited units, not their aggregate > normal/Study study=true accepts any three units and explains how to change the selection
+Error: expect(element).not.toBeInTheDocument()
+
+expected document not to contain element, found <button
+  aria-label="Award 3 marks for P2"
+  aria-pressed="false"
+  style="padding: 8px 12px; border-radius: 6px; border: 1px solid var(--mb-border); background: var(--mb-paper); color: var(--mb-ink); cursor: pointer;"
+  type="button"
+>
+  3
+</button> instead
+ ❯ test/conditionalUnitCount.test.tsx:90:79
+     88|     award(1, 15); award(3, 15); award(4, 15);
+     89|     const second = within(screen.getByRole('region', { name: 'Marking …
+     90|     expect(second.queryByRole('button', { name: /^Award 3 marks for / …
+       |                                                                               ^
+     91|     expect(screen.getByText(/Set another credited unit to 0 before awa…
+     92|     award(2, 0); award(5, 10);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  8 failed | 3 passed (11)
+   Start at  12:09:06
+   Duration  2.41s (transform 533ms, setup 62ms, import 1.31s, tests 544ms, environment 430ms)
+
