@@ -1,0 +1,87 @@
+{
+  "at": "2026-12-03T00:02:59.635792+00:00",
+  "head": "8a70ae781bbf7c1de7ed6142126abed9c1f333e4",
+  "status": "PASS",
+  "tests": 502,
+  "completionRerun": 65,
+  "sparseFixtureQualification": "Original six-suite run passed 493/502; all nine failures were missing unchanged source-map fixtures. Restored exact HEAD fixtures and reran all 65 completion tests successfully. No test assertion changed.",
+  "checks": [
+    "source replay",
+    "canonical rebuild",
+    "2549 whole objects, IDs/order; eight accepted changes, 2541 unchanged",
+    "application types",
+    "test types",
+    "scoped eslint",
+    "git diff --check"
+  ],
+  "logs": [
+    {
+      "name": "source",
+      "path": "/tmp/markbank-agricultural-release-source.log",
+      "sha256": "c87ee65eeff4884299ca67f8d61e761c0a39a28264c9306367eb49f759237f09"
+    },
+    {
+      "name": "build",
+      "path": "/tmp/markbank-agricultural-release-build.log",
+      "sha256": "f5cb0f98aae76fac0cc04c60be08a4b01fc2fe93b244383137b0dc8f3fa3ea77"
+    },
+    {
+      "name": "preservation",
+      "path": "/tmp/markbank-agricultural-release-preservation.log",
+      "sha256": "3c6b43f4313ab8e085fcbada9154cc7374c66d08dde27f755ed6cda49c5ba573"
+    },
+    {
+      "name": "rebuild",
+      "path": "/tmp/markbank-agricultural-release-rebuild.log",
+      "sha256": "f5cb0f98aae76fac0cc04c60be08a4b01fc2fe93b244383137b0dc8f3fa3ea77"
+    },
+    {
+      "name": "tests",
+      "path": "/tmp/markbank-agricultural-release-tests.log",
+      "sha256": "9d2e76f0da7ef49bfa61fd323ff5c9aa60dced07ea9ce94ed2d1d83199a855b3"
+    },
+    {
+      "name": "completion-retry",
+      "path": "/tmp/markbank-agricultural-release-completion-retry.log",
+      "sha256": "fa1025dc2aefbaf263c8bc3343553cacf160986a9326547cbb593cd11f8c2413"
+    },
+    {
+      "name": "full-subject-preservation",
+      "path": "/tmp/markbank-agricultural-release-full-subject-preservation.log",
+      "sha256": "b046e4af206f53b7a5709bc372abe1f3a679b8534ad301a87ff5921222bae8f4"
+    },
+    {
+      "name": "types",
+      "path": "/tmp/markbank-agricultural-release-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "name": "test-types",
+      "path": "/tmp/markbank-agricultural-release-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "name": "lint",
+      "path": "/tmp/markbank-agricultural-release-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "diff",
+      "path": "/tmp/markbank-agricultural-release-diff.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "finalMainIntegrationRequired": true,
+  "live": false,
+  "fullCiFollowup": {
+    "run": 46997863317,
+    "head": "8a70ae781bbf7c1de7ed6142126abed9c1f333e4",
+    "passed": 12875,
+    "failed": 1,
+    "finding": "Stale boundary test required the duplicate question image superseded by approved inline original crop. No application change.",
+    "localSuccessorTests": 7,
+    "localSuccessorStatus": "PASS",
+    "logSha256": "3b38b304f8224216d179cbf28b4ee689f1214dd10eaa86f5fe23d2aee78e9d1d",
+    "finalHeadCi": "PENDING main integration"
+  }
+}
