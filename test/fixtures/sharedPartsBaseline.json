@@ -525,9 +525,6 @@
    "dropdown": 1,
    "pop-up": 1
   },
-  "components/study/StudyFocusChoice.tsx": {
-   "button": 1
-  },
   "components/study/StudyMiniTimer.tsx": {
    "button": 4,
    "pop-up": 1

@@ -214,4 +214,8 @@
 }
 /* on the page (below the box), the same switch row opens under the box's space */
 .sset-switch.sset-switch--page { margin-top: 0; padding-top: 0; border-top: 0; }
-.sset-extras > .ks-appearance-choice { margin: 0; padding: 0; border: 0; }
+/* App blocking, drawn only inside the iPhone and iPad app (StudyFocusChoice): the switch row, with the lined
+   button for Apple's picker under its words. The switch stays level with the name because the row is tall. */
+.sset-focus { align-items: flex-start; }
+.sset-focus .sset-focus-pick { align-self: flex-start; margin-top: var(--space-3); }
+.sset-focus .sset-focus-error { color: var(--ink-primary); }
