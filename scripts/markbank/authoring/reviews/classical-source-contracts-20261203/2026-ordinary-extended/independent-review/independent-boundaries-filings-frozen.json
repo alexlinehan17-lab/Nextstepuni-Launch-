@@ -1,0 +1,207 @@
+{
+  "at": "2026-12-03T14:29:39.493171+00:00",
+  "status": "ORIGINALS_FIRST_BOUNDARIES_SCORING_AND_FILINGS_FROZEN",
+  "independence": "Before author proposals/filings/boundary freeze: independently extracted originals with PyMuPDF and actually inspected five complete original-page renders. Source-page manifest was read to locate images and included author findings; this is disclosed, so not a fully blind review. The original paper text and preliminary boundaries/scoring had already been read independently before those findings. Prior other-year source exposure and registry legacy headings through2025 exist; no2026 per-question legacy mapping used. Canonical IDs from curriculum.ts; current proposed packet remains unread.",
+  "sourceInputs": [
+    {
+      "kind": "paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008GLP000EV.pdf",
+      "sha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "pages": [
+        16,
+        19
+      ]
+    },
+    {
+      "kind": "scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "pages": [
+        3,
+        11,
+        12
+      ]
+    }
+  ],
+  "fullPagesActuallyViewed": [
+    {
+      "kind": "paper",
+      "pdfPage": 16,
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/paper-16.png",
+      "imageSha256": "5f478b57a070b17f22068bf961ee498a05d88d65d80cdc9e8c093c73a8d784c6"
+    },
+    {
+      "kind": "paper",
+      "pdfPage": 19,
+      "sourceSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/paper-19.png",
+      "imageSha256": "b1e52aaf1a4ecc25a751e29d252472b6cb96095d1f529219f5114951030961b7"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 3,
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/scheme-03.png",
+      "imageSha256": "a1f3e6aa55f64a8b91274f6572ab9a10cf904d21b1db33880375d0bf19c657a8"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 11,
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/scheme-11.png",
+      "imageSha256": "c77f07e2f1c4d5e84afbac021c273e0bd714e6c321c954e670f682b5ca36be42"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/scheme-12.png",
+      "imageSha256": "c549fa6922a1e6a59e6b61aa9d162363ce9d5282a161c87c2d2528707c12b085"
+    }
+  ],
+  "tasks": [
+    {
+      "q": "11b",
+      "marks": 30,
+      "boundary": "Whole choose-one response retaining all three alternatives and full examples. Two female characters in Odyssey OR single Telemachus OR two female characters in Aeneid. Do not price each alternative or import Q11a20/wholeQ1150.",
+      "topicIds": [
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ],
+      "heading": "World of Heroes"
+    },
+    {
+      "q": "12",
+      "marks": 50,
+      "boundary": "Whole account of ONE military event choosing Alexander OR Caesar. Formation, tactics, battle/siege and leadership are optional examples, not four compulsory scoring boxes.",
+      "topicIds": [
+        "classical-studies-2-1"
+      ],
+      "heading": "Power and Identity"
+    },
+    {
+      "q": "13",
+      "marks": 50,
+      "boundary": "Whole importance of ancient Greek temples; civic, religious, social and architectural aspects are optional. No named temple requirement invented.",
+      "topicIds": [
+        "classical-studies-3-1"
+      ],
+      "heading": "Temples"
+    },
+    {
+      "q": "14",
+      "marks": 50,
+      "boundary": "Whole relationship between ANY TWO characters in Medea OR Philoctetes, examples from text, no fixed characters invented.",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ],
+      "heading": "Greek Drama"
+    },
+    {
+      "q": "15",
+      "marks": 50,
+      "boundary": "Whole personal view of Horace most important message, support from at least ONE poem. No named poem/message added.",
+      "topicIds": [
+        "classical-studies-3-3"
+      ],
+      "heading": "Philosophy"
+    },
+    {
+      "q": "16",
+      "marks": 50,
+      "boundary": "Whole afterlife-beliefs question: Greek and/or Roman, any written or visual sources, any of four strands. Filing by explicit afterlife topic does not restrict evidence choices or file to every possible source.",
+      "topicIds": [
+        "classical-studies-3-2"
+      ],
+      "heading": "Funerary Practices"
+    }
+  ],
+  "scoring": {
+    "q11b": {
+      "whole": 30,
+      "development": 20,
+      "units": 2,
+      "unitAwards": [
+        0,
+        4,
+        7,
+        10
+      ],
+      "qualityMax": 10,
+      "qualityBands": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "features": "point, evidence and development; specific/general/verygeneral labels exact"
+    },
+    "q12to16": {
+      "whole": 50,
+      "development": 30,
+      "unitAllocations": [
+        [
+          15,
+          15
+        ],
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          8,
+          8,
+          7,
+          7
+        ]
+      ],
+      "developmentUnitBands": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "qualityMax": 20,
+      "qualityBands": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "features": "point, evidence, some analysis; complete common guidance required"
+    },
+    "conditional": "No explicit subdivision hard-cap NB is published on this2026 Ordinary50-mark rubric. Do not import2024 Low14/one-unit condition. Low1–14 is a quality descriptor, not an automatic conditional ceiling. All six tasks stay whole, optional prompts remain optional.",
+    "zero": "Original annotation table distinguishes zero from No Response; exact zero-symbol row must remain complete."
+  },
+  "sourceOnly": true,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "SOURCE_PROPOSAL_ONLY",
+  "proposalSha256": "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643",
+  "sourceCards": 6,
+  "runtimeImported": false,
+  "remaining": [
+    "Independent original-source boundary and filing decisions before comparison",
+    "Exact wording and all25 technical-audit categories",
+    "Reconcile only accepted scope with existing manifest; preserve every existing unrelated full object",
+    "Canonical build, own approved four-mode browser/source-reader review, latest-main CI and serialized production/live verification"
+  ],
+  "scoringDifference": "Q11b two10 development units plus quality10, no invented intermediate unit marks; Q12\u201316 flexible30 development and quality20 with Low1\u201314. No missing-parts condition or combined grade table printed in this year Ordinary scheme."
+}

@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T14:09:57.429078+00:00",
+  "status": "FROZEN_BEFORE_INDEPENDENT_REVIEW",
+  "sourceQualification": "Author previously saw legacy exclusions and snippets for these2025Ordinary refs, disclosed in legacy-exposure-before-primary-review.json. This packet derives from six original fullpages and14regions. Independently blind original-first boundary and filing decisions are required before comparison.",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "curriculumAdapterSha256": "7f0fce9008b10f8c394c63db6a8395658c3162f1246dfec5b6a3e2e0341ce53e",
+  "canonicalMapping": "Current Classical specification resolved by registry for2025; uses its stable canonical node IDs.",
+  "tasks": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "publishedMarks": 30,
+      "coversAsks": 3,
+      "questionText": "(b) \nAnswer one of these questions. \n \n \n \n(i) \nWhat did you learn about the importance of ‘living well’ from studying Horace’s \npoetry? Explain your answer with reference to at least one poem you have studied.      \nOR \n(ii) \nIn your opinion, what is the most important message of Plato’s Crito? Give reasons for \nyour answer.     \nOR \n(iii)  Whose views on ‘living well’ do you relate to more, the views of Horace or Socrates? \nExplain your answer with reference to Horace’s poetry or Plato’s Crito.",
+      "boundaryDecision": "One choose-one30 pool: allthree alternatives share development20/quality10 and Philosophy canonical3-3; Horace/Crito open poem/reference support does not create combinations.",
+      "topicId": "classical-studies-3-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "numericDecision": "Two published10mark units, each0/4/7/10, plus quality0–10; fixed30. No conditional limit printed."
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "publishedMarks": 50,
+      "coversAsks": 1,
+      "questionText": "Based on your study of drama and spectacle, which form of entertainment, Greek or Roman, \nwould you have preferred to attend? In your answer, discuss at least one type of entertainment.",
+      "boundaryDecision": "One50 personal preference question, not two separately printed options. Candidate judges Greek/Roman entertainment and discusses at leastone type. Preserve whole comparison and both GreekDrama/RomanSpectacle headings, canonical1-0/1-3. Explicit independent boundary review required because supporting forms cross headings.",
+      "topicId": "classical-studies-1-0",
+      "additionalTopicIds": [
+        "classical-studies-1-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama",
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "numericDecision": "One development total0–30 retains all three indicative structures and exact unit bands; quality0–20; fixed50. No subdivided-part condition printed, so no conditional limit inferred."
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "publishedMarks": 50,
+      "coversAsks": 1,
+      "questionText": "Discuss what you learned from Classical Studies about religion in ancient Greece and Rome. \nSupport your answer with examples from any Strand(s) on your course.",
+      "boundaryDecision": "One50 response about religion in both Greece and Rome; anystrand evidence permission does not create multiple tasks or blanketfilings. CanonicalGreek/RomanGods3-0.",
+      "topicId": "classical-studies-3-0",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "numericDecision": "One development total0–30 retains all three indicative structures and exact unit bands; quality0–20; fixed50. No subdivided-part condition printed, so no conditional limit inferred."
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "publishedMarks": 50,
+      "coversAsks": 1,
+      "questionText": "In your opinion, which hero, Aeneas or Odysseus, makes a better role model? Support your \nanswer with examples from the Aeneid or the Odyssey.",
+      "boundaryDecision": "One50 personal rolemodel judgement across Aeneas/Odysseus with text support, canonical0-4 plus0-3 in sameWorldHeroes heading; not separate opinion cards.",
+      "topicId": "classical-studies-0-4",
+      "additionalTopicIds": [
+        "classical-studies-0-3"
+      ],
+      "headings": [
+        "classical-studies-ordinary-world-of-heroes"
+      ],
+      "numericDecision": "One development total0–30 retains all three indicative structures and exact unit bands; quality0–20; fixed50. No subdivided-part condition printed, so no conditional limit inferred."
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "publishedMarks": 50,
+      "coversAsks": 1,
+      "questionText": "Discuss how Alexander the Great treats the Persians or how Julius Caesar treats the Gauls. Support \nyour answer with examples from your study of Alexander or Caesar.",
+      "boundaryDecision": "One50 treatment-of-foreign-peoples task; Alexander/Persians orCaesar/Gauls share canonical2-3 and PowerIdentity heading.",
+      "topicId": "classical-studies-2-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "numericDecision": "One development total0–30 retains all three indicative structures and exact unit bands; quality0–20; fixed50. No subdivided-part condition printed, so no conditional limit inferred."
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "publishedMarks": 50,
+      "coversAsks": 1,
+      "questionText": "Do you think that the Chorus played an important role in Euripides’ Medea or Sophocles’ \nPhiloctetes? Support your answer with examples from the play and/or its performance.",
+      "boundaryDecision": "One50 Chorus judgement with playand/orperformance examples, sameGreekDrama heading canonicalGreekTragedy1-0/PrescribedTragedy1-2; noplaycombination expansion.",
+      "topicId": "classical-studies-1-0",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama"
+      ],
+      "numericDecision": "One development total0–30 retains all three indicative structures and exact unit bands; quality0–20; fixed50. No subdivided-part condition printed, so no conditional limit inferred."
+    }
+  ]
+}

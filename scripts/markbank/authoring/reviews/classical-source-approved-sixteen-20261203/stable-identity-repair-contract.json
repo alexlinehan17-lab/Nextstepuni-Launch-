@@ -1,0 +1,1442 @@
+{
+  "at": "2026-12-03T14:55:22.884188+00:00",
+  "base": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "initialGuard": "Stopped before authored data writes because twelve accepted Ordinary proposals already exist in727-card base. Initial addition-only packet preserved.",
+  "repairs": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "stableConceptId": "these-questions-did-learn-importance-living",
+      "discardedProposedConceptId": "complete-extended-response-11b",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "coversAsks",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q11b",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "these-questions-did-learn-importance-living",
+        "questionRef": "2025 OL Q11(b)",
+        "questionText": "Answer one of these questions.\n\n(i) What did you learn about the importance of ‘living well’ from studying Horace’s poetry? Explain your answer with reference to at least one poem you have studied.\n\nOR\n\n(ii) In your opinion, what is the most important message of Plato’s Crito? Give reasons for your answer.\n\nOR\n\n(iii) Whose views on ‘living well’ do you relate to more, the views of Horace or Socrates? Explain your answer with reference to Horace’s poetry or Plato’s Crito.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              4,
+              7,
+              8,
+              10,
+              11,
+              14,
+              17,
+              20
+            ],
+            "contextNote": "• 10 marks for each unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 10 marks for a developed point\n\n• 7 marks for a basic point\n\n• 4 marks for a very basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.",
+            "parts": [
+              {
+                "id": "unit-1",
+                "verbatim": "Unit of development 1",
+                "marks": 10,
+                "permittedMarks": [
+                  0,
+                  4,
+                  7,
+                  10
+                ]
+              },
+              {
+                "id": "unit-2",
+                "verbatim": "Unit of development 2",
+                "marks": 10,
+                "permittedMarks": [
+                  0,
+                  4,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            15
+          ],
+          "regions": [
+            [
+              0.09,
+              0.064,
+              0.91,
+              0.296
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "stableConceptId": "based-study-drama-spectacle-form-entertainment",
+      "discardedProposedConceptId": "complete-extended-response-12",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q12",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-1-0",
+        "conceptId": "based-study-drama-spectacle-form-entertainment",
+        "questionRef": "2025 OL Q12",
+        "questionText": "Based on your study of drama and spectacle, which form of entertainment, Greek or Roman, would you have preferred to attend? In your answer, discuss at least one type of entertainment.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development: 11-15 marks for a well-developed point 8-10 marks for a developed point 1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            17
+          ],
+          "regions": [
+            [
+              0.09,
+              0.128,
+              0.91,
+              0.161
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        },
+        "additionalTopicIds": [
+          "classical-studies-1-3"
+        ]
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "stableConceptId": "learned-classical-studies-religion-ancient-greece",
+      "discardedProposedConceptId": "complete-extended-response-13",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q13",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-3-0",
+        "conceptId": "learned-classical-studies-religion-ancient-greece",
+        "questionRef": "2025 OL Q13",
+        "questionText": "Discuss what you learned from Classical Studies about religion in ancient Greece and Rome. Support your answer with examples from any Strand(s) on your course.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development: 11-15 marks for a well-developed point 8-10 marks for a developed point 1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            17
+          ],
+          "regions": [
+            [
+              0.09,
+              0.234,
+              0.91,
+              0.267
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        },
+        "additionalTopicIds": [
+          "classical-studies-0-0",
+          "classical-studies-1-0",
+          "classical-studies-1-3",
+          "classical-studies-2-0",
+          "classical-studies-3-1",
+          "classical-studies-3-2",
+          "classical-studies-3-3"
+        ]
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "stableConceptId": "opinion-hero-aeneas-odysseus-makes-better",
+      "discardedProposedConceptId": "complete-extended-response-14",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q14",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-0-0",
+        "conceptId": "opinion-hero-aeneas-odysseus-makes-better",
+        "questionRef": "2025 OL Q14",
+        "questionText": "In your opinion, which hero, Aeneas or Odysseus, makes a better role model? Support your answer with examples from the Aeneid or the Odyssey.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development: 11-15 marks for a well-developed point 8-10 marks for a developed point 1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            17
+          ],
+          "regions": [
+            [
+              0.09,
+              0.342,
+              0.91,
+              0.375
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "stableConceptId": "alexander-great-treats-persians-julius-caesar",
+      "discardedProposedConceptId": "complete-extended-response-15",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q15",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-2-3",
+        "conceptId": "alexander-great-treats-persians-julius-caesar",
+        "questionRef": "2025 OL Q15",
+        "questionText": "Discuss how Alexander the Great treats the Persians or how Julius Caesar treats the Gauls. Support your answer with examples from your study of Alexander or Caesar.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development: 11-15 marks for a well-developed point 8-10 marks for a developed point 1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            17
+          ],
+          "regions": [
+            [
+              0.09,
+              0.45,
+              0.91,
+              0.486
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "stableConceptId": "think-chorus-played-important-role-euripides",
+      "discardedProposedConceptId": "complete-extended-response-16",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2025-ol-q16",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2025,
+        "section": "B",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "think-chorus-played-important-role-euripides",
+        "questionRef": "2025 OL Q16",
+        "questionText": "Do you think that the Chorus played an important role in Euripides’ Medea or Sophocles’ Philoctetes? Support your answer with examples from the play and/or its performance.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development: 11-15 marks for a well-developed point 8-10 marks for a developed point 1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality o Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality o Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 marks: Very Good/Full\nDemonstrates a good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 marks: Good/Partial\nDemonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 marks: Basic\nDemonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 marks: Very Basic\nDemonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "Printed Question",
+          "pages": [
+            17
+          ],
+          "regions": [
+            [
+              0.09,
+              0.559,
+              0.91,
+              0.594
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed source required for this question."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "stableConceptId": "these-questions-write-female-characters-homer",
+      "discardedProposedConceptId": "complete-extended-response-11b",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "coversAsks",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q11b",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-0-2",
+        "conceptId": "these-questions-write-female-characters-homer",
+        "questionRef": "2026 OL Q11(b)",
+        "questionText": "Answer one of these questions.\n\n(i) Write about any two female characters in Homer’s Odyssey.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, comparison, etc.\n\nOR\n\n(ii) Write about the character of Odysseus’ son Telemachus in Homer’s Odyssey.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, etc.\n\nOR\n\n(iii) Write about any two female characters in Virgil’s Aeneid.\n\nExamples of points may include: portrayal, role, relationship with other characters, importance to the plot, key moments, comparison etc.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 30,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              4,
+              7,
+              8,
+              10,
+              11,
+              14,
+              17,
+              20
+            ],
+            "contextNote": "• Two units of development, 10 marks each\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on the level of development:\n\n• 10 marks for a developed point (specific)\n\n• 7 marks for a basic point (more generalised)\n\n• 4 marks for a very basic point (very general)\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.",
+            "parts": [
+              {
+                "id": "unit-1",
+                "verbatim": "Unit of development 1",
+                "marks": 10,
+                "permittedMarks": [
+                  0,
+                  4,
+                  7,
+                  10
+                ]
+              },
+              {
+                "id": "unit-2",
+                "verbatim": "Unit of development 2",
+                "marks": 10,
+                "permittedMarks": [
+                  0,
+                  4,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n8-10 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-7 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            16
+          ],
+          "regions": [
+            [
+              0.09,
+              0.064,
+              0.92,
+              0.373
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "stableConceptId": "account-major-military-event-campaigns-alexander",
+      "discardedProposedConceptId": "complete-extended-response-12",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q12",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-2-1",
+        "conceptId": "account-major-military-event-campaigns-alexander",
+        "questionRef": "2026 OL Q12",
+        "questionText": "Give an account of one major military event in the campaigns of Alexander the Great or Julius Caesar. You may include points related to:\n\n• formation\n\n• tactics\n\n• course of the battle/siege\n\n• leadership.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            19
+          ],
+          "regions": [
+            [
+              0.09,
+              0.101,
+              0.92,
+              0.253
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "stableConceptId": "importance-ancient-greek-temples-include-information",
+      "discardedProposedConceptId": "complete-extended-response-13",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q13",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-3-1",
+        "conceptId": "importance-ancient-greek-temples-include-information",
+        "questionRef": "2026 OL Q13",
+        "questionText": "Discuss the importance of ancient Greek temples. In your answer you may include information about civic, religious, social and architectural importance.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            19
+          ],
+          "regions": [
+            [
+              0.09,
+              0.323,
+              0.92,
+              0.384
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "stableConceptId": "comment-relationship-between-characters-euripides-medea",
+      "discardedProposedConceptId": "complete-extended-response-14",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q14",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-1-2",
+        "conceptId": "comment-relationship-between-characters-euripides-medea",
+        "questionRef": "2026 OL Q14",
+        "questionText": "Comment on the relationship between any two characters in Euripides’ Medea or Sophocles’ Philoctetes. Support your answer with examples from the text.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            19
+          ],
+          "regions": [
+            [
+              0.09,
+              0.449,
+              0.92,
+              0.51
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "stableConceptId": "based-study-horace-think-his-most",
+      "discardedProposedConceptId": "complete-extended-response-15",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q15",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-3-3",
+        "conceptId": "based-study-horace-think-his-most",
+        "questionRef": "2026 OL Q15",
+        "questionText": "Based on your study of Horace, what do you think was his most important message? Support your answer with examples from at least one poem you have studied.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            19
+          ],
+          "regions": [
+            [
+              0.09,
+              0.575,
+              0.92,
+              0.636
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "stableConceptId": "ancient-greek-roman-beliefs-afterlife-support",
+      "discardedProposedConceptId": "complete-extended-response-16",
+      "allowedChangedFields": [
+        "additionalSourceMaterials",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ],
+      "originalCompleteObject": {
+        "id": "clas-2026-ol-q16",
+        "subjectId": "classical-studies",
+        "level": "ordinary",
+        "year": 2026,
+        "section": "B",
+        "topicId": "classical-studies-3-2",
+        "conceptId": "ancient-greek-roman-beliefs-afterlife-support",
+        "questionRef": "2026 OL Q16",
+        "questionText": "Describe the ancient Greek and/or Roman beliefs about the afterlife. Support your answer with examples from any written or visual sources you have studied. You may include evidence from any of the four Strands on your course.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 50,
+        "coversAsks": 1,
+        "rows": [
+          {
+            "id": "development",
+            "kind": "criterion",
+            "verbatim": "Development of material required to fully answer the question",
+            "marks": 30,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "contextNote": "• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 marks for a well-developed point\n\n8-10 marks for a developed point\n\n1-7 marks for a basic point\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          },
+          {
+            "id": "quality",
+            "kind": "criterion",
+            "verbatim": "Overall quality of the answer",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "contextNote": "• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme."
+          }
+        ],
+        "sourceMaterial": {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question",
+          "pages": [
+            19
+          ],
+          "regions": [
+            [
+              0.09,
+              0.701,
+              0.92,
+              0.78
+            ]
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2026 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed question and its required context."
+        }
+      },
+      "acceptedSourceProposalOnlyConceptIdAdapted": true
+    }
+  ],
+  "sourceWordingScoringRegionsUnchangedFromAcceptedProposals": true,
+  "identityChangesAllowed": false
+}

@@ -1,0 +1,38 @@
+{
+  "base": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "authoredBefore": 727,
+  "authoredAfter": 731,
+  "allPreviousIdsConceptIdsAndOrderExact": true,
+  "otherPreviousCompleteObjectsUnchanged": 715,
+  "previousFilingsOutsideRepairsPreserved": 715,
+  "newExactSourceCards": 4,
+  "repairedSourceCards": 12,
+  "resolvedExclusions": [
+    "2024 HL Q14(a)",
+    "2024 HL Q14(b)",
+    "2024 HL Q16(a)",
+    "2024 HL Q16(b)",
+    "2025 HL Q12(a)",
+    "2025 HL Q12(b)",
+    "2025 OL Q11(b)(i)",
+    "2025 OL Q11(b)(ii)",
+    "2025 OL Q11(b)(iii)",
+    "2025 OL Q12",
+    "2025 OL Q13",
+    "2025 OL Q14",
+    "2025 OL Q15",
+    "2025 OL Q16"
+  ],
+  "sourceBundles": {
+    "2025-ordinary-extended": "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+    "2026-ordinary-extended": "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643",
+    "2024-higher-extended": "cfaefc6b306b6df9f8d8810768efa410c862cd29980055721fd3ede3c29f8cb9",
+    "2025-higher-extended": "17312d5b4cac1f341f2b875f9b1e0ef827221496e6e48837e2a0270193ac2795",
+    "2026-higher-extended": "88ea099f73b2b5ab4d939925d9f8a0de64895a2c153ff18381b2451413a29e84"
+  },
+  "conditionalFixtureFieldsExact": true,
+  "written": true,
+  "runtimeAccepted": false,
+  "approvedVisualAccepted": false,
+  "liveAccepted": false
+}
