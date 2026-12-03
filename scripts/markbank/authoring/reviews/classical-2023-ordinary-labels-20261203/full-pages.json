@@ -1,0 +1,26 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 16,
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/full-pages/paper-16.png",
+    "imageSha256": "dd4ba1d491ab8aad7ebc203e9cabc2751aecc70cdb65ecb7110929b4337beca5",
+    "actuallyInspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 17,
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/full-pages/paper-17.png",
+    "imageSha256": "1ab92a3792183bf590ecc3a205baf768d85c57283d4586defe3cf79ca6039cda",
+    "actuallyInspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 11,
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/full-pages/scheme-11.png",
+    "imageSha256": "ee5e87fe271c918a37749be9311ca65820d13037505eccbe0008f522b75409bd",
+    "actuallyInspected": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-03T10:29:31.325048+00:00",
+  "status": "QA_PROVENANCE_OMISSION_RESTORED_REVIEW_PENDING",
+  "originalFinding": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q11a/approved/run-47080134970/atlas-long-reference-finding.json",
+  "sharedHandoff": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/atlas-own-ask-approved-20261203/handoff.json",
+  "sharedHandoffSha256": "7e534d0323f57e2ad03138d2c920280b94861a3469b78f1cc04b454949813758",
+  "observedDiagnosis": "The QA branch omitted atlas.css from exactCurrentFrameFiles and retained the older flex row. Exact approved55f6 already has the responsive grid, also equivalent in currentmain. This is a QA frame omission, not evidence of a current production defect.",
+  "qaSuccessor": "51ef3d7e4",
+  "changes": [
+    "Restored exact55f6 atlas.css SHA7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb",
+    "Added atlas.css as26th exact approvedframe file",
+    "Retained actual own-ask geometry guards; rerun8diagram and44guidance cases"
+  ],
+  "scope": [
+    "Existing39sheet MarkBank/source-reader/scoring acceptance remains scoped to unchanged files",
+    "Supersede Atlas-specific acceptance for507 and509 until exact-approved row rerun and actual capture review"
+  ],
+  "releaseAccepted": false,
+  "runtimeChanges": false
+}

@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-03T13:30:19.621Z",
+  "base": "4bc56464c4bdc6c0106223c3160c7ee177181a96",
+  "authoredBefore": 697,
+  "authoredAfter": 699,
+  "newCards": 2,
+  "exactOldObjectsAndOrder": true,
+  "exactNewSourceInputs": true,
+  "allOtherDecksUnchanged": true,
+  "rows": [
+    {
+      "level": "higher",
+      "before": 309,
+      "after": 309,
+      "oldFullObjectsExact": true,
+      "sourceSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34"
+    },
+    {
+      "level": "ordinary",
+      "before": 388,
+      "after": 390,
+      "oldFullObjectsExact": true,
+      "sourceSha256": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50"
+    }
+  ],
+  "independentReview": "PENDING",
+  "approvedDesignReview": "PENDING",
+  "releaseAccepted": false
+}

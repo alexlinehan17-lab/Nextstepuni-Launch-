@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T10:01:33.216257+00:00",
+  "status": "OPEN_VISUAL_DEFECT",
+  "qaHead": "c51e5c9481cc51717b999c2827f13dc3bba761cf",
+  "run": 47080134970,
+  "scope": "2023OrdinaryQ11a diagram routes, approved55f6 frame",
+  "observed": "390px Atlas filed-part row displays long questionRef and a large blank body; complete question ask is not visible. DOM-text and navigation-only checks passed, so those alone were insufficient.",
+  "sourceInvariant": "QuestionRef names each alternative as CARD-STANDARD requires. Keep complete source words, diagram and published20mark route. Do not remove option names to fit.",
+  "codeEvidence": {
+    "component": "components/PaperTrail/VaultQuestionCard.tsx:214",
+    "style": "components/PaperTrail/atlas.css:143-146",
+    "inferredCause": "Row uses flex; reference flex:none with no maximum width. Long option title consumes phone row, question span flex:1 min-width:0 collapses. Diagnosis inferred from actual images plus exact CSS; geometry capture to follow."
+  },
+  "actuallyViewedRaw": [
+    "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-full-parts.png"
+  ],
+  "actuallyViewedSheets": [
+    "inspection/390-01.png",
+    "inspection/390-02.png",
+    "inspection/390-03.png",
+    "inspection/390-04.png"
+  ],
+  "sharedOwnerRequested": "Audit/Serving coordinate shared Atlas owner; no application/CSS edit by Classical",
+  "releaseAccepted": false
+}

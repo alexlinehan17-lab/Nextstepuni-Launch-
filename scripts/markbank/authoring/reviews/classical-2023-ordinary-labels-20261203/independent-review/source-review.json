@@ -1,0 +1,229 @@
+{
+  "at": "2026-12-03T08:56:51.136827+00:00",
+  "status": "SOURCE_BOUNDARY_AND_FILINGS_PASS",
+  "scope": "Independent source-only acceptance of two complete alternative practice tasks. No application, approved-frame, CI, merge or live acceptance.",
+  "blindFreezeSha256": "2573be9b007827833d35f81eb6dbca6955183d7d38bc4062476a8b021dbdca10",
+  "authorFreezeSha256": "479b138ea04440b5ff388f3ce01087828d14cf67eda0ec1e0d82a02e623c5678",
+  "proposalSha256": "9b85004d7401853385cf596cc9dd50fcfe24d95b5c3fcc97c181417b9f3f9b1c",
+  "ids": [
+    "clas-2023-ol-q11ai",
+    "clas-2023-ol-q11aii"
+  ],
+  "examPartMarks": 20,
+  "alternativePracticeCards": 2,
+  "routeMarks": [
+    20,
+    20
+  ],
+  "fullPagesActuallyViewed": 3,
+  "ownRegionsActuallyViewed": 8,
+  "sources": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "sha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+      "sha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948"
+    }
+  ],
+  "regions": [
+    {
+      "key": "choice",
+      "imageSha256": "af838f5aabbb6bdb3482f8f93274b50a20a30ba65d15841612fe46c0ec0c42c3",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "image-y",
+      "imageSha256": "6c0aa9314d5b2c4ee778eb3ce838c3acca9990cc80788d748a92b4f9668d2795",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "question-y",
+      "imageSha256": "220744799751e05a5afb62c948d1ade0f6194bf65bc69cf85f839287204307dd",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "image-z",
+      "imageSha256": "8c19fd548a0dc2eab83bedcbd39712fc5efad2efd10d010c584a64513b1d5d25",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "question-z",
+      "imageSha256": "6414d194d022ee8f34d6c53ff576b3a80a92a023c95e887478da93b1a5e2ef18",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "common-guidance",
+      "imageSha256": "b92e49d92bf123631d92a004713a1b142a8d595dc0676aa17337c9348eed9b7f",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "theatre-guidance",
+      "imageSha256": "89c785624bff9a56dceb882739dd18b71b0e6be1ee144d61f8b0381a5d0c37a5",
+      "actualInspection": "PASS complete source content"
+    },
+    {
+      "key": "parthenon-guidance",
+      "imageSha256": "b3936ff57eb2f58302db702e65e125d7f93644e4fe3ae9bb51e8778c47f46616",
+      "actualInspection": "PASS complete source content"
+    }
+  ],
+  "independentDisplayedTopics": {
+    "clas-2023-ol-q11ai": [
+      "classical-studies-ordinary-greek-drama"
+    ],
+    "clas-2023-ol-q11aii": [
+      "classical-studies-ordinary-temples"
+    ]
+  },
+  "boundaryReconciliation": {
+    "originalReviewer": "One choice card, both topics. Original freeze retained unchanged.",
+    "author": "Two separate topic-specific complete alternatives.",
+    "resolution": "Accept author structure under explicit existing choose-one exception for different syllabus topics. Independent source/topic readings agree on Theatre and Temples. This is correction of reviewer rule application, not a third topic adjudication.",
+    "rules": [
+      "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/AGENTS.md:42",
+      "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/CARD-STANDARD.md:65"
+    ],
+    "constraints": [
+      "Exact choose-Y-or-Z context and option in questionRef",
+      "Four labels and full own source per route",
+      "No combined40mark exam total",
+      "Keep fullQ11=50 separate from part(a)=20",
+      "Retain the original ImageZ purple band and scheme(a)/(b) discrepancy"
+    ]
+  },
+  "categories": [
+    {
+      "id": "S1",
+      "independentSourceDisposition": "Two exact original PDF identities and SHA256 hashes verified; neither route needs audio/video. Live source links remain untested.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "independentSourceDisposition": "Paper16/17 and scheme11 plus all eight own-source regions actually inspected; original choice from16 accompanies the Z task on17.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "independentSourceDisposition": "Complete original numbered arrows and labels preserved; no crop clips an endpoint or the subject image. App default/enlarged phone/laptop legibility still requires review.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "independentSourceDisposition": "Each separate permitted option includes its own complete source diagram, title, exact task and the original choice instruction. No missing question dependency.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "independentSourceDisposition": "Author/reviewer boundary difference reconciled against repository AGENTS42\u201347 and CARD-STANDARD65\u201367: distinct syllabus topics permit one complete card per printed option. Four required labels stay together; never combine routes as a40mark exam answer.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "independentSourceDisposition": "Not a gap-fill; exact wording explicitly requires four names. No absent wordbank or rewritten gap.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "independentSourceDisposition": "Four numbered source positions and matching four answers retained. Empty writing grid is not required data; exact names/count/order remain.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "independentSourceDisposition": "Each label earns published5 once; all synonymous accepted terms remain together, with English term/description permission. No synonym multiplication.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "independentSourceDisposition": "Shared labelling guidance is unpriced first-row context; no added point or repeated selectable pool.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "independentSourceDisposition": "Question/stem and answer guidance are source text; provenance stays in reviewer records. Scheme(a)/(b) discrepancy is retained exactly.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "independentSourceDisposition": "4x5=20 for either route, distinct from full Q11 total50 and separate part(b)30. No inferred per-label allocation.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "independentSourceDisposition": "These are required question images, not scheme drawings. Complete original print accompanies the ask.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "independentSourceDisposition": "Explicit5mark points and valid-English-description guidance survive. No invented partial-credit band; runtime claim behavior remains to be tested.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "independentSourceDisposition": "Labelling task rather than analytical response; part(b) and its development/quality scheme are outside this proposal.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "independentSourceDisposition": "Theatre and Parthenon answer1\u20134 mappings and every alternative term match scheme11 exactly. No content from adjacent11(b).",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "independentSourceDisposition": "All necessary original illustrations available in source packet; app reading/enlargement across four modes remains pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "independentSourceDisposition": "Not mathematics; no mathematical expression or scale to transform.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "independentSourceDisposition": "Original numbers/arrows remain raster source; no transcription substitutes or unsupported symbols introduced.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "independentSourceDisposition": "No Accounting apostrophe issue applies.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "independentSourceDisposition": "Four concise source answer rows and shared guidance are complete; actual approved-render legibility pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "independentSourceDisposition": "No new question underlining; only original print carries its source formatting.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "independentSourceDisposition": "Published20 per selected alternative, not40 combined and not50 whole-question. All four labels required.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "independentSourceDisposition": "No position/reason dependency; each of four labels is an independent5mark answer.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "independentSourceDisposition": "Local scheme explicitly states4x5; no provisional allocations.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "independentSourceDisposition": "Source supports label0/5 only; no numeric intermediate award invented. Actual zero/one/all and selected-option behavior still need runtime checks.",
+      "releaseAccepted": false
+    }
+  ],
+  "remaining": [
+    "Create canonical authored/runtime successor with full prior-card preservation",
+    "Actual source links, figure wiring and scheme reader",
+    "Approved phone/laptop light/dark visual and point-claim behavior",
+    "Latest-head required checks with current main and serialized live verification"
+  ]
+}
