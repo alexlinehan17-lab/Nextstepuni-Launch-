@@ -1,0 +1,188 @@
+{
+  "at": "2026-12-03T18:17:01.234271+00:00",
+  "status": "AUTHOR_TOPIC8_FILINGS_FROZEN_BEFORE_CURRENT_RUNTIME_OR_PEER",
+  "boundaryFreezeSha256": "b3fd6279e50720c043e967d78e5cf9e37cb07a23528f5947586fe911d27eaa49",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "filings": [
+    {
+      "id": "clas-2011-hl-t8ia",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ib",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ic",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8id",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8iia",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Greek theatre location/architect/parts/staging, directly supports the study of Greek drama."
+    },
+    {
+      "id": "clas-2011-hl-t8iib",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Greek theatre location/architect/parts/staging, directly supports the study of Greek drama."
+    },
+    {
+      "id": "clas-2011-hl-t8iic",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Greek theatre location/architect/parts/staging, directly supports the study of Greek drama."
+    },
+    {
+      "id": "clas-2011-hl-t8iid",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Greek theatre location/architect/parts/staging, directly supports the study of Greek drama."
+    },
+    {
+      "id": "clas-2011-hl-t8iiia",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-funerary-practices"
+      ],
+      "status": "SOURCE_SUPPORTED_PROPOSAL",
+      "reason": "Explicit grave-monument function is funerary practice."
+    },
+    {
+      "id": "clas-2011-hl-t8iiib",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8iiic",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8iiid",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8iva",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ivb",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ivc",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ivd",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    },
+    {
+      "id": "clas-2011-hl-t8ive",
+      "topicId": "classical-studies-legacy-8",
+      "additionalTopicIds": [],
+      "headings": [],
+      "status": "UNRESOLVED_TAXONOMY_GAP",
+      "reason": "Assessed Greek art identity/style/technique or specific sculpture/vase description lacks a suitable label among eight. Do not equate any Greek building with Temples, Greek race with Roman Spectacle, or incidental grave use with whole art task."
+    }
+  ],
+  "scope": "Per-own-ask classifications proposed only. Twelve Greek art tasks unresolved against eightlabels; fourtheatretasksGreekDrama andoneexplicitgravefunctionFunerary pendingindependentfiling."
+}

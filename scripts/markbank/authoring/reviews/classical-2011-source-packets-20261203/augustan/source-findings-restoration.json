@@ -1,0 +1,6 @@
+{
+  "reason": "18:38 receipt writer reused source-findings.json by mistake. Moved the new receipt to independent-reconciliation-receipt.json and reconstructed the original25category mapping from unchanged audit-25-source-checks.json. Source proposals/contracts/regions/own freezes unchanged.",
+  "sourceCategoryCount": 25,
+  "originalSourceFindingSemanticsPreserved": true,
+  "byteIdentityToUnrecordedPredecessorNotClaimed": true
+}

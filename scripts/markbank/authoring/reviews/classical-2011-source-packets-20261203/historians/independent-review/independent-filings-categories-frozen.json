@@ -1,0 +1,273 @@
+{
+  "at": "2026-12-03T18:02:24.028450+00:00",
+  "status": "ORIGINAL_DERIVED_FILINGS_AND25_CATEGORIES_FROZEN_BEFORE_AUTHOR_PACKET",
+  "boundaryFreezeSha256": "adfc4a9485eec2ba6b9d8db8b9f0cd9f5044269ad940ac8d60b694a8558bcb1b",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t4ia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Career/rise of Sejanus within imperial government and power."
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Influence of Sejanus over Tiberius: political power, leadership and character; opinion is not a philosophy task."
+    },
+    {
+      "id": "clas-2011-hl-t4ii",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Comparative historical rule of Tiberius and Claudius, their relative merits and imperial power."
+    },
+    {
+      "id": "clas-2011-hl-t4iiia",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Livia’s role in the lives and political fortunes of Augustus and Tiberius; historical power and identity."
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Tacitus’ assessment of the historical empress Livia, her character and influence. The author-perspective task concerns imperial identity; not funerary practice, myth or philosophical doctrine."
+    },
+    {
+      "id": "clas-2011-hl-t4iv",
+      "canonicalTopicId": "classical-studies-legacy-4",
+      "canonicalReason": "Printed2011 Topic4 Roman Historians under the ten-topic syllabus.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Character and political leadership of Augustus. A funeral reference is an example of contemporary assessment, not an examination of funerary customs."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher original PDFs verified; no recording/video. Later public-route checks required."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own paperPDF3 and schemePDF8/9 plusgeneralPDF3. Thirteen own native crops actually inspected; complete Livia(a) continuation. Reader routes later."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original questions fully legible; approved phone/laptop actual renders still required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Sejanus(b) needs labelled Tiberius identity from(a), excluding career command/35marks. Other tasks self-contained with prescribed-text references retained."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six separately priced tasks across four optional50mark questions. Better-emperor choice remains one whole comparison with BOTH required, no combination cards."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap fill."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid. Printed allocation vectors and descriptor text kept literally, not replaced by parser-friendly fabricated header."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Comparative question requires at leastthree reasons forchosen andonepoint other; Livia(a) at leastone on each. Do not invent3+2 or2+2 split. Generalvalidotherpoints applies."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete guidance before five allocated assessments and one unpriced10mark reference. No per-event checklist prices."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep opinion/analysis, developed-point descriptors, speculation qualifications and prescribedtext references; no internal notes in studentflow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact35/15/50/40/10/50. Vectors12+12+11,8+7,FIVE10s,FOUR10s,unpricedwhole10,13+13+12+12.200optionalpractice notwholepaper300."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No drawing dependency. Original textual scheme remains available after attempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Tacitus/Livia10 is a reference assessment with full published total/guidance, not falsely no scheme or automatic model-answer credit."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Retain full balanced historical guidance and uncertainty. Descriptors specify developed points; examples not mandatory fixed-pricefacts."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Own scheme excerpts complete. Livia(a) joinsPDF8/9; exclude neighbouring Topic3/5. Tacitus(b) praise AND criticism included."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long guidance and five control groups require complete scroll coverage and readable actual approved UI."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; no specific Maths diagram issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original apostrophes, TheAnnals italics and literalpunctuation inspected; no silent historical wording changes."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specific content."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All13 own sourcecrops readable; final answer/control UI pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No meaningful underlining omitted or decorative underline added."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Own35/15 and40/10 totals, no parent50 substitution or doublecredit."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Tacitus(b) opinion AND explanation are one10mark task with no published5+5, dependency tariff or perparagraph split."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Source has five allocations and descriptor-before-maxima variants not yet supported by strict2–4 helper. Extend source-supported contract, never rewrite originals. Whole10 reference remains unpriced."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Five-allocation pending/zero/partial/full and bounded totals require sharedowner implementation/negative tests and approved browser proof. Last untouched allocation remains pending, never zero."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t4ia-question-page3-own-original.png",
+      "sha256": "93499a9f6da7c95a4a53c83eda7bf61662eeb8a859a188b3ade4f0ef0398d1dd",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4ia-scheme-page8-own-original.png",
+      "sha256": "455796bb3118ef69d553e307ee6d2e9e2727125984ac8386edb6f9f100f0b417",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4ib-question-page3-own-original.png",
+      "sha256": "f9805e4a368fde56f47df259366fc7039711a0328c30d1afd1d3bfd5cc92b6fb",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4ib-scheme-page8-own-original.png",
+      "sha256": "a2b1c7a1dcc2286c0ece41ce3cdb9a626f81f949d428b84cdbc50629dc1ccbee",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4ii-question-page3-own-original.png",
+      "sha256": "bda734d4a67c39a6f6861d3bc900238c07cc4bd1f20c62db53c2ac78f7d79101",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4ii-scheme-page8-own-original.png",
+      "sha256": "467069c6d00a9e61a96f613ea62d488a58287cdeb5e1e062bdc993ae9aefe477",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iiia-question-page3-own-original.png",
+      "sha256": "1638e3453ac891cb312014d286a23fb9dc7253ae19d81d1a386f78a44a47a026",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iiia-scheme-page8-own-original.png",
+      "sha256": "e391c0a3bc6e8a4722c08bbd56aee74259a265e3c143504c4a2e40ff326ba13b",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iiia-scheme-page9-own-original.png",
+      "sha256": "18e1c1c8b56de3d7619ff8d1748ae36af77b4a70de70facfcb4a5c1746b21d07",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iiib-question-page3-own-original.png",
+      "sha256": "9bb945b91c89e29873d2d92fa127d409f430950946e070d1286feff7afe75218",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iiib-scheme-page9-own-original.png",
+      "sha256": "3b123d0e029a8dbbfc25e1e59aef01628f18ef6a5a2d53c6735374d4ba45e741",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iv-question-page3-own-original.png",
+      "sha256": "e2ade30c92467bc16fb4bf3f73c0beb89bbfc2119d086caa2ebfe8a3ad2acefb",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    },
+    {
+      "image": "t4iv-scheme-page9-own-original.png",
+      "sha256": "0f2a13c0b2171d68923d419b036d845aacef7746f25c4b800ca1d058e1d1249e",
+      "actuallyViewed": true,
+      "finding": "Own original text/marks complete and legible, no neighbouring assessed task. Livia(a) continuation must remain ordered across both source pages; Sejanus(b) needs Tiberius identity."
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts/control warnings and proposed filings were visible in STATUS summaries; no blindness claim. Original paper3 andscheme8 were incidentally actually viewed during Topic3 review; scheme9 first read here. Eight standalone discovery labels already known.",
+  "limits": "Source-only. No author packet/current per-question map read. Five-allocation/descriptor control extension and concrete runtime/approvedvisual/finalmainCI/live stillrequired."
+}

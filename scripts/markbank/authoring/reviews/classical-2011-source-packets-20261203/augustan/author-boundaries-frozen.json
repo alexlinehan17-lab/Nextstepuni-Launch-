@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-03T18:09:01.396241+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC7_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "1e6b7d948e04ec8f61c016d888376a3209d8e3feea6117a926558b30246ad8df",
+  "sourceExposure": "All five original pages actually viewed, two inherited byte-exact. Adjacent Topic6/8 original content visible. No Topic7 authored/runtime/per-question filing or peer consulted. Existing eight discovery labels known from prior topics; no blind claim.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t7ia",
+      "ref": "Topic 7(i) Q(a)",
+      "marks": 35,
+      "publishedAllocations": [
+        12,
+        12,
+        11
+      ],
+      "assessmentBoundaryReason": "Three poems: full eight-poem prescribed list and moods required. One response; no combinations or mandatory named-poem prices.",
+      "necessaryContext": "Own question names Propertius and love."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7ib",
+      "ref": "Topic 7(i) Q(b)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "At least two poems for humour, all three indicative examples retained; not compulsory fixed examples.",
+      "necessaryContext": "Own question names Propertius."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7ii",
+      "ref": "Topic 7(ii)",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "assessmentBoundaryReason": "Four developed points; at least three extracts. Complete four-extract list and all indicative Roman qualities retained, not four mandatory named qualities.",
+      "necessaryContext": "Own question names Livy and early Romans."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7iiia",
+      "ref": "Topic 7(iii) Q(a)",
+      "marks": 35,
+      "publishedAllocations": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "assessmentBoundaryReason": "Four points; complete Journey narrative from departure to Canusium, preserving source wording.",
+      "necessaryContext": "Own question names Horace and The Journey to Brundisium."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7iiib",
+      "ref": "Topic 7(iii) Q(b)",
+      "marks": 15,
+      "publishedAllocations": [
+        8,
+        7
+      ],
+      "assessmentBoundaryReason": "Full source qualities of Horace, no fixed individually-priced personality traits.",
+      "necessaryContext": "Context: The poem is Horace’s The Journey to Brundisium."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7iva",
+      "ref": "Topic 7(iv) Q(a)",
+      "marks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Complete misery/Tomis/language/poetic powers guidance, illustrative myth names not extra tasks.",
+      "necessaryContext": "Full shared printed Ovid Misery in Exile and Black Sea/AD 8 stem."
+    },
+    {
+      "proposedId": "clas-2011-hl-t7ivb",
+      "ref": "Topic 7(iv) Q(b)",
+      "marks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Comparison with at least three other poems; full five-poem list, all moods and scheme13-to14 continuation, including Unfair exception.",
+      "necessaryContext": "Full shared printed Ovid Misery in Exile and Black Sea/AD 8 stem."
+    }
+  ],
+  "selection": "Seven separately assessed tasks. Poem/extract requirements stay one original response with full examples and flexible published allocations. No named combinations or separate cards per poem.",
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes",
+  "additionalControlCases": "Literal Three poems, Four developed points, Four points descriptors must remain unchanged; shared owner parser/control review required."
+}

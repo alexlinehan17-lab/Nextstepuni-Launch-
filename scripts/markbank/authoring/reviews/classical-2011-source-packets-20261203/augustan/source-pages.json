@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-03T18:07:47.151140+00:00",
+  "scope": "Original-only 2011 Higher Topic7 writers of the Augustan Age. No Topic7 current authored/runtime/per-question filings or peer packet inspected. Coarse existing labels previously exposed for other topics; no blind claim.",
+  "pages": [
+    {
+      "document": "exampapers",
+      "pdfPage": 5,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/paper-05.png",
+      "imageSha256": "88b9e8823ecacfa060511a82ca7b4a6294ef9bdb8169c310440418d0813d8e57",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:09:01.396241+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-12.png",
+      "imageSha256": "19dba8e12b0b2d4b12f604b727e87f043af82998bf19aa249702771a18aa52d3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:52:14.980657+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/scheme-12.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 13,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-13.png",
+      "imageSha256": "043f288d84a4708d8751e4059e6efe28915ab07089b1c073c661f5535c8d56b7",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:09:01.396241+00:00"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-03.png",
+      "imageSha256": "8101f632a26a5b2c1018cb792164511a4ee1330434d0ec016097886d89e378a1",
+      "actuallyViewed": true,
+      "inheritedActuallyViewedAt": "2026-12-03T15:08:11.464700+00:00",
+      "inheritedFrom": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/scheme-03.png"
+    },
+    {
+      "document": "markingschemes",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-augustan-next-20261203/scheme-14.png",
+      "imageSha256": "f65a14ddee47d465c7cac2ad23d487161fc25e90c138e171ce512c7c1d6da9ea",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T18:09:01.396241+00:00"
+    }
+  ]
+}

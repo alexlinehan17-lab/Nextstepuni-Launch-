@@ -1,0 +1,1304 @@
+[
+  {
+    "key": "t8ia-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      345.0,
+      560.0,
+      362.0
+    ],
+    "region": [
+      0.05880179,
+      0.40973872,
+      0.94082865,
+      0.42992874
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ia-question.png",
+    "imageSha256": "4deaedbec3a10ee18f698330e52b1ef5e5438e0731f8f4469a8f58556c9becac",
+    "text": "(i) \n(a) Identify the type of vase shown in Photograph A on Paper X and say what its function was. \n(10) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ib-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      367.0,
+      560.0,
+      384.0
+    ],
+    "region": [
+      0.10248312,
+      0.43586698,
+      0.94082865,
+      0.45605701
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ib-question.png",
+    "imageSha256": "9ec17857224624a6afbc6874e6a1ca8062195e4537998c0059d4b5b20b920bd3",
+    "text": "(b) Name the painter of this vase. \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ic-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      389.0,
+      560.0,
+      406.0
+    ],
+    "region": [
+      0.10248312,
+      0.46199525,
+      0.94082865,
+      0.48218527
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ic-question.png",
+    "imageSha256": "81641d2ef7ad597110a281cb7fdd50c7da0c27bf1d6098c1bd2c8f36051cc185",
+    "text": "(c) Describe the scene depicted on the vase and comment on its artistic quality. \n(15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8id-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      411.0,
+      560.0,
+      428.0
+    ],
+    "region": [
+      0.10248312,
+      0.48812352,
+      0.94082865,
+      0.50831354
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8id-question.png",
+    "imageSha256": "680ab18336c8d1c09e91851d7afcd0720a00b01fe808385526d2de416439e71e",
+    "text": "(d) Briefly outline the technique used in the production of Black Figure vases. \n(20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iia-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      465.0,
+      560.0,
+      482.0
+    ],
+    "region": [
+      0.10248312,
+      0.55225653,
+      0.94082865,
+      0.57244656
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iia-question.png",
+    "imageSha256": "689a5780755be3351f31dc3e058cc235d2ebcbf8d4321d1c398bec446e53948f",
+    "text": "(a) Where is this theatre located? \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iib-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      486.0,
+      560.0,
+      504.0
+    ],
+    "region": [
+      0.10248312,
+      0.57719715,
+      0.94082865,
+      0.59857482
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iib-question.png",
+    "imageSha256": "de4d0ac733aed90387ea8f437581009ff14b482e19a34461b869abf30aab9b17",
+    "text": "(b) Name the architect of this theatre. \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iic-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      508.0,
+      560.0,
+      526.0
+    ],
+    "region": [
+      0.10248312,
+      0.60332542,
+      0.94082865,
+      0.62470309
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iic-question.png",
+    "imageSha256": "e2632868f8bd600195267b39451e3f7af9c61c1500bec2d711f98a7118ca2653",
+    "text": " \n(c) Explain the terms:  Skene, Orchestra, Parados, Theatron. \n \n(20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iid-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      530.0,
+      560.0,
+      548.0
+    ],
+    "region": [
+      0.10248312,
+      0.62945368,
+      0.94082865,
+      0.65083135
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iid-question.png",
+    "imageSha256": "9b82eb5cd29d9ecf59f052e5472d1e24513b7fc4ec222c543d51b21e61a88d57",
+    "text": " \n(d) In what ways was this theatre suited to the staging of drama in ancient Greece? \n(20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiia-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      584.0,
+      560.0,
+      602.0
+    ],
+    "region": [
+      0.10248312,
+      0.6935867,
+      0.94082865,
+      0.71496437
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiia-question.png",
+    "imageSha256": "908635808fa114bd58ce9a265f56fc288cd6659209a414eb1a807ea3b72478d6",
+    "text": "(a) What was the function of a stele? \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiib-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      606.0,
+      560.0,
+      624.0
+    ],
+    "region": [
+      0.10248312,
+      0.71971496,
+      0.94082865,
+      0.74109264
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiib-question.png",
+    "imageSha256": "5c33e741ec3620af37e0f8d1b8d0d56295ed595f5028d5945de204de929c9d14",
+    "text": "(b) Give a full description of this piece. \n \n(25) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiic-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      628.0,
+      560.0,
+      646.0
+    ],
+    "region": [
+      0.10248312,
+      0.74584323,
+      0.94082865,
+      0.7672209
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiic-question.png",
+    "imageSha256": "1a773ace3f44b94cd145c13a93b5d498231544ab75ebe41e6c79db830a24f8d3",
+    "text": "(c) Name the period of Greek sculpture to which this stele belongs. \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiid-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      650.0,
+      560.0,
+      667.0
+    ],
+    "region": [
+      0.10248312,
+      0.7719715,
+      0.94082865,
+      0.79216152
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiid-question.png",
+    "imageSha256": "99e3f3559d4a6592f99e6bbff51d1877e3b6c572970323910e399c0dc6977b2f",
+    "text": "(d) What are the features of this stele that are typical of its period? \n                                                  (15) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iva-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      678.0,
+      560.0,
+      696.0
+    ],
+    "region": [
+      0.05880179,
+      0.80522565,
+      0.94082865,
+      0.82660333
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iva-question.png",
+    "imageSha256": "8c6739aa4f848d51c04fcc3ac9410a3784d2b1c01edce1c7698293f2cb7acf6e",
+    "text": " \n(iv) \n(a) Identify the statue shown in Photograph D on Paper X. \n     \n    (5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivb-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      700.0,
+      560.0,
+      718.0
+    ],
+    "region": [
+      0.10248312,
+      0.83135392,
+      0.94082865,
+      0.85273159
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivb-question.png",
+    "imageSha256": "38522f608adef90421102846944654dff4c0bd4ee6022bb75e534019c4e58fdc",
+    "text": "(b) What was its purpose? \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivc-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      722.0,
+      560.0,
+      740.0
+    ],
+    "region": [
+      0.10248312,
+      0.85748219,
+      0.94082865,
+      0.87885986
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivc-question.png",
+    "imageSha256": "1d12c06091454fca96275f3ae61ee37ee0e2dbf30bb916e4dc5a20fa13246f96",
+    "text": " \n(c) To which period of Greek sculpture does this statue belong? \n \n(5) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivd-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      744.0,
+      560.0,
+      762.0
+    ],
+    "region": [
+      0.10248312,
+      0.88361045,
+      0.94082865,
+      0.90498812
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivd-question.png",
+    "imageSha256": "c1c76d2218106347c1c526cdd88a11fa93605c7f871cdf3f20a46b2a7b850d34",
+    "text": "(d) What features of this statue are typical of its period? \n                                                  (20) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ive-question",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      61.0,
+      766.0,
+      560.0,
+      784.0
+    ],
+    "region": [
+      0.10248312,
+      0.90973872,
+      0.94082865,
+      0.93111639
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ive-question.png",
+    "imageSha256": "1a69036246257c5b04eb6e375a436e17576b008fe447f94136d334837a89efb1",
+    "text": " \n(e)  Describe the method of “hollow casting” used in making bronze statues.                                             (15)     \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "theatre-stem",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      439.0,
+      560.0,
+      457.0
+    ],
+    "region": [
+      0.05880179,
+      0.52137767,
+      0.94082865,
+      0.54275534
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/theatre-stem.png",
+    "imageSha256": "5d1e5511c532d8fa2d71fd07d5e69458fc1aabb6ffa8f8848a16959277d67e32",
+    "text": " \n \n(ii) \nPhotograph B on Paper X shows a Greek theatre. \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "stele-stem",
+    "kind": "paper",
+    "pdfPage": 5,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      35.0,
+      559.0,
+      560.0,
+      576.0
+    ],
+    "region": [
+      0.05880179,
+      0.66389549,
+      0.94082865,
+      0.68408551
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/stele-stem.png",
+    "imageSha256": "6de2a955075bd18b596b76b6a9d77a26bbc964147581d018946862fe272206e0",
+    "text": " \n(iii) \nPhotograph C on Paper X shows a stele. \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "general-valid-points",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      108.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.13636364
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/general-valid-points.png",
+    "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ia-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      174.0,
+      514.0,
+      193.0
+    ],
+    "region": [
+      0.16666667,
+      0.21969697,
+      0.83986928,
+      0.24368687
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ia-scheme.png",
+    "imageSha256": "18be5a7b3879ecc223cabae69aeb2f25febc164da501778371a0cf995ff7db53",
+    "text": " \n(i) \n(a) \nLekythos (5) used for storing oil (also a grave offering) (5).   (10 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ib-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      213.0,
+      514.0,
+      232.0
+    ],
+    "region": [
+      0.16666667,
+      0.26893939,
+      0.83986928,
+      0.29292929
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ib-scheme.png",
+    "imageSha256": "ff7596b18b6d4e97f1776feab314e3bc8aa9e1c74748ceb32173d029d4e5a465",
+    "text": " \n \n \n(b) \nAmasis was the painter of the vase. The Amasis Painter.          (5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ic-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      252.0,
+      514.0,
+      348.0
+    ],
+    "region": [
+      0.16666667,
+      0.31818182,
+      0.83986928,
+      0.43939394
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ic-scheme.png",
+    "imageSha256": "ddfbf892e3a0efa8c7d63b9110688d25fa96b4dc7442c5956788a8f59da67dbc",
+    "text": " \n \n \n(c) \n15 marks \n5, 5, 5 \n \nThe vase depicts a wedding procession with standing figures, horses and people seated \non a cart. Examiners will expect at least one comment on artistic quality e.g. mannered \ngrace, attention to detail including the beauty of garments, the embellishment of \ncarefully combed hair which extends even to the manes and tails of horses. Elegance of \ncomposition, beautiful decoration with a specific example of same.      \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8id-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      355.0,
+      514.0,
+      426.0
+    ],
+    "region": [
+      0.16666667,
+      0.44823232,
+      0.83986928,
+      0.53787879
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8id-scheme.png",
+    "imageSha256": "7ca9b4938a0e4ae4e51e92ad5038c90ee2afb2f87b0db15ddf16bef8f716d752",
+    "text": " \n \n(d) \n20 marks \n7, 7, 6  \n \nDecoration was applied while the clay was hard. The surface was covered with a thin \nwash which gave it a glossy reddish colour. The design was painted in black silhouette \nwith incised details and white and dark red accessory colours. See Richter p.319.            \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iia-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      471.0,
+      514.0,
+      490.0
+    ],
+    "region": [
+      0.16666667,
+      0.59469697,
+      0.83986928,
+      0.61868687
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iia-scheme.png",
+    "imageSha256": "32e1628588d52c1fffc44eae253d85803a2fdf6f32a919b75e6407a9ad05a9ef",
+    "text": " \n(ii)       (a) Epidauros.    (5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iib-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      497.0,
+      514.0,
+      516.0
+    ],
+    "region": [
+      0.16666667,
+      0.62752525,
+      0.83986928,
+      0.65151515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iib-scheme.png",
+    "imageSha256": "c7ba03624e901b13c03f0d9168e7afc3e8a3cd5acbd891d1524b0119f2b610f7",
+    "text": " \n(b) Polykleitos the Younger. (5 marks)  Polykleitos  (3 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iic-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      523.0,
+      514.0,
+      594.0
+    ],
+    "region": [
+      0.16666667,
+      0.66035354,
+      0.83986928,
+      0.75
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iic-scheme.png",
+    "imageSha256": "b9edaab462605cb7ffd2a92833feffb17fe284e646feb33e2eeee7b360a44a50",
+    "text": " \n(c) (4 x 5 marks) \n \nSkene: stage building with podium and changing area; orchestra: circular area in front of \nthe skene; parodos: two entrance passages with doorways through which the audience \nand  chorus entered; theatron: the viewing area in the theatre.   \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iid-scheme",
+    "kind": "scheme",
+    "pdfPage": 14,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      600.0,
+      514.0,
+      723.0
+    ],
+    "region": [
+      0.16666667,
+      0.75757576,
+      0.83986928,
+      0.91287879
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iid-scheme.png",
+    "imageSha256": "3d323556b15d69a16a8f7c036f66f8423de3d3e8543cedf5c2f24641df7ddfdd",
+    "text": " \n(d)  \n20 marks \nThree developed points 7, 7, 6 \n \nCandidates should mention the huge capacity of the theatre as drama was a central part \nof the life of the polis and had a huge audience; the design which enabled clarity of \nviewing and of listening for 14,000 people; the raised area for the actors and space in the \norchestra possibly for choral dancing or for extra seating; the well-designed seating area \nwith radial axes for easy movement of the audience to their seats. Candidates might also \nmention how this design has lasted down through the centuries for public performance \nareas.             \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiia-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      84.0,
+      514.0,
+      103.0
+    ],
+    "region": [
+      0.16666667,
+      0.10606061,
+      0.83986928,
+      0.13005051
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiia-scheme.png",
+    "imageSha256": "cc9162a156894ae80ebff1c479dd26d2637f7ca3da1259ac2bb43e9072099b47",
+    "text": " \n(iii) \n(a)  A stele was a grave monument.   (5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiib-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      123.0,
+      514.0,
+      219.0
+    ],
+    "region": [
+      0.16666667,
+      0.15530303,
+      0.83986928,
+      0.27651515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiib-scheme.png",
+    "imageSha256": "7e08813eb81478929f079452299e42671bad33aff76b5b7e8c1c1936b8d4f851",
+    "text": " \n \n(b)  \n25 marks \n 9,8,8.  \n \nCandidates should describe the sculpture using the following terms: large and elaborate \nSphinx carved fully in the round typical of its period; cavetto capital; finial; shallow \nrelief carving.   Hair, stance, smile, side view similar to kouros.    (Stele over four metres \nhigh.  A youth accompanied by a small girl. Youth holds a pomegranate in his left hand, \nwhile the aryballos that characterises him as an athlete hangs from his wrist. ) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiic-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      226.0,
+      514.0,
+      284.0
+    ],
+    "region": [
+      0.16666667,
+      0.28535354,
+      0.83986928,
+      0.35858586
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiic-scheme.png",
+    "imageSha256": "4745a8727b392c1795818c045811100ca938734eff91b61466f19a4e9a7f4bf1",
+    "text": " \n \n (c)  \n5 marks \n \n \nThe stele belongs to the Middle Archaic Period 580 – 535 BC.  2 marks for just \n“archaic”.     \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iiid-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      290.0,
+      514.0,
+      413.0
+    ],
+    "region": [
+      0.16666667,
+      0.36616162,
+      0.83986928,
+      0.52146465
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iiid-scheme.png",
+    "imageSha256": "d5b443f47cb6f4daa38e7ea3e07959e21ef5dd955f8c0ff9b7a36fa8ed41a7ea",
+    "text": " \n               (d)  15 marks \n5, 5, 5 \n \nThree of the following should be referred to: The Sphinx, instead of being seated flat on \nthe capital, has a more realistic cat-like crouched position than the sphinxes of the early \narchaic era; the capital of the stele is taller in contrast to earlier stelai. The relief carving \nis very lively and shows some rounded or contoured modelling of musculature, unlike \nearly archaic sculpture; the faces of the sphinx and of the two figures are definitely \narchaic with pronounced archaic smiles; bulbous eyes; hair is extremely stylised and \ndecorative; a middle archaic feature is the displacement of the plaits of the Sphinx’s hair.  \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8iva-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      458.0,
+      514.0,
+      478.0
+    ],
+    "region": [
+      0.16666667,
+      0.57828283,
+      0.83986928,
+      0.60353535
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8iva-scheme.png",
+    "imageSha256": "d54e354b54063c9b7c6942666a415d151d0912ee44ae85193a2640ec93d7d547",
+    "text": " \n(iv) \n(a)       The bronze charioteer (3) at Delphi. Charioteer = 2;  (5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivb-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      484.0,
+      514.0,
+      516.0
+    ],
+    "region": [
+      0.16666667,
+      0.61111111,
+      0.83986928,
+      0.65151515
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivb-scheme.png",
+    "imageSha256": "2c27504a7069cdf9f5782434e820ffa52b2d4295f5af8189ef0082696b272eaf",
+    "text": " \n(b)        Its purpose was to commemorate a victory in a chariot race. Richter says     \n‘erected as a votive offering after a race’. \n(5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivc-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      523.0,
+      514.0,
+      555.0
+    ],
+    "region": [
+      0.16666667,
+      0.66035354,
+      0.83986928,
+      0.70075758
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivc-scheme.png",
+    "imageSha256": "6049e7ea89023b85e17d0a882a721e39fe1a3966bc91fd9b6aa3a7db1cda7d23",
+    "text": " \n(c) \nIt belongs to the Early Classical period of Greek sculpture 480-450 BC.  \nTwo marks for just “classical”.  (5 marks) \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ivd-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      562.0,
+      514.0,
+      633.0
+    ],
+    "region": [
+      0.16666667,
+      0.70959596,
+      0.83986928,
+      0.79924242
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ivd-scheme.png",
+    "imageSha256": "fbe297f62c5a524767d11fac30c8a0dfc684add75c347ca49972d080a67f25d6",
+    "text": " \n \n(d) \n20 marks \n7, 7, 6  \n \nTypical of its period are: the fact that it is hollow-cast bronze; the extremely realistic \nobservation of the human form; the noble, solemn mood and expression; the simple, \nnatural rendering of drapery; suspended motion.                \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ive-1-scheme",
+    "kind": "scheme",
+    "pdfPage": 15,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      652.0,
+      514.0,
+      736.0
+    ],
+    "region": [
+      0.16666667,
+      0.82323232,
+      0.83986928,
+      0.92929293
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ive-1-scheme.png",
+    "imageSha256": "3f04ce4eee775203464cc68f41f094bc4e086247e80f4ea1c98ef24fd872075a",
+    "text": "             \n  (e)        15 marks \n5, 5, 5 \n \nHollow bronze casting involved the creation of a clay statue; coating it with melted wax; \ncovering that with a layer of clay thick and strong enough to withstand the pressure of \nthe molten metal and held in place by iron rods that ran through to the core of the clay \nmodel. The wax was then melted out, leaving a gap between the clay model core and the \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "t8ive-2-scheme",
+    "kind": "scheme",
+    "pdfPage": 16,
+    "pageSize": [
+      612.0,
+      792.0
+    ],
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      116.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.14646465
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/t8ive-2-scheme.png",
+    "imageSha256": "77d3ebc38d838e84f2de4d398bcc6e24dc9f83b9acb83a6c4cb97285ccf6c555",
+    "text": "outer mould. Molten bronze (an alloy of copper and tin) was poured into the gap to fill \nthe space originally occupied by the wax. After the bronze had cooled and solidified, the \nmould was chipped away and the completed bronze figure was cooled and finished.       \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": true,
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "photograph-A",
+    "kind": "paper-x",
+    "pdfPage": 1,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      26.0,
+      180.0,
+      435.0,
+      617.0
+    ],
+    "region": [
+      0.04368133,
+      0.21377672,
+      0.73082225,
+      0.7327791
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/photograph-A.png",
+    "imageSha256": "a74e148362f7632ea3a5d31cf8958c37bd009dad06837013dd1ef4f69f93c388",
+    "text": "A.  \n \n    \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": "Not applicable: own labelled photograph; all own original image boxes fully contained, sibling excluded",
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "photograph-B",
+    "kind": "paper-x",
+    "pdfPage": 2,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      26.0,
+      24.0,
+      538.0,
+      309.0
+    ],
+    "region": [
+      0.04368133,
+      0.02850356,
+      0.90386752,
+      0.36698337
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/photograph-B.png",
+    "imageSha256": "0d1aa0addbe839e96bee1f5921e901327853f2ff08360099b7694fcde9e89aa2",
+    "text": "B. \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": "Not applicable: own labelled photograph; all own original image boxes fully contained, sibling excluded",
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "photograph-C",
+    "kind": "paper-x",
+    "pdfPage": 3,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      26.0,
+      43.0,
+      214.0,
+      706.0
+    ],
+    "region": [
+      0.04368133,
+      0.05106888,
+      0.35953095,
+      0.83847981
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/photograph-C.png",
+    "imageSha256": "1817f113f1092fde1de365054a8d8d94ce9f7392bb546c7193936cf5d97b0a6f",
+    "text": "C.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": "Not applicable: own labelled photograph; all own original image boxes fully contained, sibling excluded",
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  },
+  {
+    "key": "photograph-D",
+    "kind": "paper-x",
+    "pdfPage": 3,
+    "pageSize": [
+      595.219970703125,
+      842.0
+    ],
+    "pdfRect": [
+      278.0,
+      43.0,
+      548.0,
+      536.0
+    ],
+    "region": [
+      0.46705422,
+      0.05106888,
+      0.92066803,
+      0.63657957
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
+    "sourceSha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-greek-art-next-20261203/photograph-D.png",
+    "imageSha256": "0886917b6636bca3c7e1e332f2c57399662d69a1dccc487b281f759089721eca",
+    "text": "D. \n \n \n",
+    "normalizedReconstructionTextExact": true,
+    "fullHorizontalTextExact": "Not applicable: own labelled photograph; all own original image boxes fully contained, sibling excluded",
+    "actuallyInspected": true,
+    "inspectionManifestSha256": "d5ba2ceb9808722237704fd648bc6b0f5af053ce5b6d07ff6369e97d82ef75b5"
+  }
+]

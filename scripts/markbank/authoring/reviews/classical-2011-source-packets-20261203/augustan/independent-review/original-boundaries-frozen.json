@@ -1,0 +1,495 @@
+{
+  "at": "2026-12-03T18:25:23.028614+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "5d99d00fc687bc18b41ad8671ea199cd1373f4b10c879d77ddee6a78f9b8f37d",
+  "actualFullPagesViewed": [
+    "questionPDF5",
+    "schemePDF12",
+    "schemePDF13",
+    "schemePDF14",
+    "generalPDF3"
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, poetry discovery gap and Ovid13-to14 continuation were visible in STATUS summaries; no blindness claim. Scheme12/general3 already actually viewed during Topic6 review; paper5 andscheme13/14 first read here. Eight standalone discovery labels already known.",
+  "scope": "Seven separately assessed tasks in four optional50mark questions;200practice coverage is not wholepaper300.",
+  "globalDirection": "Candidates may make valid points other than those listed in these notes (schemePDF3).",
+  "sourceReader": "QuestionPDF5; own schemePDF12/13/14; generalPDF3. Shared Ovid stem and neutral Horace poem context needed. Ovid(b) must retain ordered13-to14 continuation. No external recording, table or figure dependency.",
+  "sharedOvidStem": {
+    "role": "context",
+    "pdfPage": 5,
+    "rectPoints": [
+      32.0,
+      197.0,
+      565.0,
+      218.0
+    ],
+    "normalizedXYXY": [
+      0.05376163699984537,
+      0.2339667458432304,
+      0.9492289032785197,
+      0.2589073634204275
+    ],
+    "text": " \n \n(iv)    Ovid’s Misery in Exile was written after he was banished to the Black Sea in AD 8.   \n ",
+    "image": "shared-ovid-stem-own-original.png",
+    "sha256": "bf98da82a2a4813401f2fec3168dd0cf20ba46dffaf3028943224bcbfe3fccc3"
+  },
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t7ia",
+      "printedTask": "ia",
+      "title": "Propertius attitude to love",
+      "maxMarks": 35,
+      "allocations": [
+        12,
+        12,
+        11
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Literal Three poems12,12,11. Refer to THREE prescribed poems with specific examples and different moods. Complete eight-title pool retained, not all eight required or fixed named-poem prices.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            46.0,
+            565.0,
+            65.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.05463182897862233,
+            0.9492289032785197,
+            0.07719714964370546
+          ],
+          "text": "(i) \n(a) From reading the poems of Propertius on your course what did you learn of his attitude to love? \n(35)\n \n  ",
+          "image": "t7ia-question-page5-own-original.png",
+          "sha256": "510e3ff14851dbca392a5bf2c7f42a9df9e0859781ef67addc6e2659d39225f4"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 12,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            522.0,
+            542.0,
+            634.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6590909090909091,
+            0.8856209150326797,
+            0.8005050505050505
+          ],
+          "text": " \n(i) \n(a)  \n35 marks   Three poems 12,12,11.  \n \nPropertius’ prescribed poems here are: Two Requests; Susceptibility; Love and Peace; \nGone; Gone to Clitumnus; Cynthia is Dead; The God of Love; Cynthia. Candidates will \nbe required to refer to three poems. The candidate will be expected to describe the \nvarious moods of his poems in their description of love with specific examples.  Some \nare playful and funny, some are passionate and intense, some are very dark and violent; \nsome are bitter and almost crazy.  \n   \n \n ",
+          "image": "t7ia-scheme-page12-own-original.png",
+          "sha256": "0f43410451e725b57ccc013bd940227427c55484b45776c2b1f8536bfb5ebcdd"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7ib",
+      "printedTask": "ib",
+      "title": "Propertius sense of humour",
+      "maxMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Refer to AT LEAST TWO poems. Complete Susceptibility/Love and Peace/Gone to Clitumnus examples retained under valid-other-points direction; not a mandatory named pair.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            65.0,
+            565.0,
+            97.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.07719714964370546,
+            0.9492289032785197,
+            0.11520190023752969
+          ],
+          "text": " \n  \n \n(b)  What evidence do you find in Propertius’ poetry of a sense of humour? Support your answer with                  \n \nreference to the prescribed poems. \n                                                    (15) \n ",
+          "image": "t7ib-question-page5-own-original.png",
+          "sha256": "72898259fa692306506d1ff899171f009b8d00b2f319382f714ad03c62b7b83f"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 12,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            651.0,
+            542.0,
+            737.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.821969696969697,
+            0.8856209150326797,
+            0.9305555555555556
+          ],
+          "text": " \n \n(b)  \n15 marks \n8, 7 \n \nPoems candidates could use here are Susceptibility where Propertius can laugh at himself \nand his weakness for romance; the last line of Love and Peace; his amusing description \nof the countryside, again able to laugh at himself in Gone to Clitumnus. Candidates must \nrefer to at least two poems. ",
+          "image": "t7ib-scheme-page12-own-original.png",
+          "sha256": "f8b75a832b657819420629b1366944dc2b01e4a92d9290b74d4311310f62ae22"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7ii",
+      "printedTask": "ii",
+      "title": "Qualities admired by Livy",
+      "maxMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Literal Four developed points13,13,12,12; AT LEAST THREE extracts required. All four extract titles and full qualities pool preserved. Four points is not four mandatory extracts or four priced named traits.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            105.0,
+            565.0,
+            139.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.12470308788598575,
+            0.9492289032785197,
+            0.16508313539192399
+          ],
+          "text": " \n(ii) \nFrom your reading of the prescribed extracts, what are the qualities that Livy most admires in the early \nRomans?  \n                                                  (50) \n  \n ",
+          "image": "t7ii-question-page5-own-original.png",
+          "sha256": "606c0bbb037ba06539ede2fac7cf37f5bef298cb8cc47ed993a6bc17fe394acd"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 13,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            70.0,
+            542.0,
+            182.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08838383838383838,
+            0.8856209150326797,
+            0.2297979797979798
+          ],
+          "text": "(ii) \n50 marks. \nFour developed points 13, 13, 12, 12.  \n \nLivy uses his stories about the ancient past to highlight certain qualities that he hopes \nmodern Romans will emulate. The relevant extracts here are: The Sabine Women; \nHoratius on the Bridge; Class Warfare and the Punic Wars. Qualities might include \nphysical bravery; moral courage; selflessness; loyalty; dedication to the common good; \nself-sacrifice; patriotism; level-headedness; decency; willingness to compromise.  \nCandidates must refer to at least three extracts. \n ",
+          "image": "t7ii-scheme-page13-own-original.png",
+          "sha256": "b19fd06a1df14fb2f380fa7d8a5f5d6911d2c9a21aefd4643722961c692cc972"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7iiia",
+      "printedTask": "iiia",
+      "title": "Horace Journey to Brundisium",
+      "maxMarks": 35,
+      "allocations": [
+        9,
+        9,
+        9,
+        8
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Literal Four points9,9,9,8. Straightforward description, full journey from Rome/Heliodorus through Canusium retained. No closed four-event set.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            147.0,
+            565.0,
+            167.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.17458432304038005,
+            0.9492289032785197,
+            0.19833729216152018
+          ],
+          "text": " \n(iii) \n(a) Describe what happened to Horace on The Journey to Brundisium.  \n(35) \n ",
+          "image": "t7iiia-question-page5-own-original.png",
+          "sha256": "edcfb490f07ba06bf10ad361db02fccff10ec8dc891db09d8aa0a37e71d8f373"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 13,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            186.0,
+            542.0,
+            414.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.23484848484848486,
+            0.8856209150326797,
+            0.5227272727272727
+          ],
+          "text": " \n(iii) \n(a)  \n35 marks \nFour points 9,9,9,8.  \n \nA straightforward description is required. Horace left Rome with Heliodorus and went to \nArica for the night and on to the Appian Way where they decided to split the journey \ninto two days. Horace decided moodily not to eat as he was nervous of the food. Later a \nracket broke out  - the bargemen taking on their fares and getting the mule going. But \neven as the barge moved on, the noise of the animal life on the water kept him awake. \nTwo old men then sang sad songs. One of them fell asleep and snored loudly. The \nbargeman fell asleep too and then at sunrise they discovered the donkey hadn’t moved at \nall. On to Feronia and Anxur where they met Maecenas and Virgil.  Horace’s eyes start \nto bother him. Then at Sinuessa they met Plotius Tucca and Varius Rufus. Horace was \ndelighted to see his friends. They moved on to Capua where Virgil got a stomach ache.  \nThe others played tennis. At Beneventum the cook set the kitchen on fire cooking \nthrushes. They go on to the house of Trivicus where the fire is smoking really badly with \ngreen logs. On to a town so barbarous he cannot even say it’s name. Water is dearer \nthere than wine, even bread is hard to get there. Canusium has no good food-as good to \neat a stone there.  \n \n ",
+          "image": "t7iiia-scheme-page13-own-original.png",
+          "sha256": "f1161bb7033fc1f6302565ab8a0404c7f00bf692df25959e15fbd3f3af29da8d"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7iiib",
+      "printedTask": "iiib",
+      "title": "Horace character in the journey poem",
+      "maxMarks": 15,
+      "allocations": [
+        8,
+        7
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "Context: The poem is Horace’s The Journey to Brundisium.",
+      "sourceQualifications": "Full character guidance including friendship, observations, humour, foibles, fish-out-of-water and comforts. Own question says this poem, so neutral identification of The Journey to Brundisium is necessary; no sibling describe command or35mark total.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            169.0,
+            565.0,
+            189.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.2007125890736342,
+            0.9492289032785197,
+            0.22446555819477435
+          ],
+          "text": " \n (b) What does this poem reveal about the character of Horace? \n \n(15) \n \n \n ",
+          "image": "t7iiib-question-page5-own-original.png",
+          "sha256": "e2790c405e51d3833fd1497751363cf7a518899cefa512099e6d1d4372723bca"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 13,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            419.0,
+            542.0,
+            505.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5290404040404041,
+            0.8856209150326797,
+            0.6376262626262627
+          ],
+          "text": " \n \n(b)  \n15 marks \n8, 7  \n \nHorace’s open, friendly nature; his devotion to his friends and love of good company; \nhis amusing observation of minor characters and events; his ability to laugh at himself \nand his little foibles. The fact that he seems a fish out of water in a remote country place; \nhe likes his comforts.     \n ",
+          "image": "t7iiib-scheme-page13-own-original.png",
+          "sha256": "6d881a8f18984093fc0bffde1c32bd1be9214653d296b73bc839f40cb5aa825a"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7iva",
+      "printedTask": "iva",
+      "title": "Ovid misery in exile",
+      "maxMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "Shared printed Ovid stem before(a)/(b).",
+      "sourceQualifications": "Retain full shared Misery in Exile / banishment to Black Sea in AD8 statement. Full guidance including poetic decline, Priam/Niobe, Socrates, language and poetry which condemned him. No fixed three emotional adjectives.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            222.0,
+            565.0,
+            243.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.26365795724465557,
+            0.9492289032785197,
+            0.28859857482185275
+          ],
+          "text": " \n(a) How does Ovid describe his own misery?                                                                                                (25)    \n ",
+          "image": "t7iva-question-page5-own-original.png",
+          "sha256": "1f1a8b9c62f623346c9bbdff5ed762c9be81667435ef2a80a4322680f03abe31"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 13,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            522.0,
+            542.0,
+            647.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6590909090909091,
+            0.8856209150326797,
+            0.8169191919191919
+          ],
+          "text": " \n \n(iv) \n(a)  \n25 marks \n9, 8, 8 \n \nOvid is bored, he is cranky with the person who wrote him the letter, he feels his poetic \npowers are withering; he feels tied down and even more of a  victim than Priam or \nNiobe. He is very self-pitying. He believes the place he is in is barbarous and that even \nSocrates wouldn’t have the strength to bear it. He can’t stand the “unlettered” nature of \nthe place (Tomis near the Black Sea) and calls it’s language “rude”. He says he has \nalmost forgotten Latin because of it. He wants to write, but cannot and hates the art \n(poetry) which condemned him to this fate.  \n ",
+          "image": "t7iva-scheme-page13-own-original.png",
+          "sha256": "51c9c19c316d9f77d676abe7e76786aad22aab2f9a9b34a38b3a66134e4a64ab"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t7ivb",
+      "printedTask": "ivb",
+      "title": "Ovid mood compared across poems",
+      "maxMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationContract": "Published whole-response maxima; exact descriptors, minimum poem/extract counts and full indicative pools retained. No named poem/trait prices.",
+      "requiredContext": "Shared printed Ovid stem before(a)/(b).",
+      "sourceQualifications": "Same shared Ovid stem. Comparison required with AT LEAST THREE other poems. Full five-title pool and all moods retained, including PDF14 continuation: light-hearted,cynical,ghastly despair; only Unfair similar self-pitying bitterness but directed at lover. Do not lose continuation or require all five.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 5,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            245.0,
+            565.0,
+            265.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.29097387173396677,
+            0.9492289032785197,
+            0.3147268408551069
+          ],
+          "text": " \n(b) Compare Ovid’s mood in this poem to his mood in his other poems on your course.                             (25)\n  ",
+          "image": "t7ivb-question-page5-own-original.png",
+          "sha256": "33e0aa33e621e9797a630472be6a3bd3923ddf5de1c04f829ed0fd832220a399"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 13,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            651.0,
+            542.0,
+            724.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.821969696969697,
+            0.8856209150326797,
+            0.9141414141414141
+          ],
+          "text": " \n \n(b)  \n25 marks \n9, 8, 8 \n \nThis question calls for a comparison.  The other poems are: Baucis and Philemon; \nMyself; Advice to Women; The Art of Love and Unfair. At least three of these should be \nreferred to. His other moods are: homely and romantic; moralistic; frivolous and light-",
+          "image": "t7ivb-scheme-page13-own-original.png",
+          "sha256": "324338d428965d4d41f2570d447370a089a806719e5ac3dd4673062c093cee79"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 14,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            70.0,
+            542.0,
+            104.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08838383838383838,
+            0.8856209150326797,
+            0.13131313131313133
+          ],
+          "text": "hearted; cynical; ghastly despair; only Unfair has a similar mood of self-pitying \nbitterness, except it is directed at his lover.  \n \n ",
+          "image": "t7ivb-scheme-page14-own-original.png",
+          "sha256": "1ec4c47e0875fd1c971a970a511c6cd6d6cf7ae4678780bb789f64e6f5dc73b6"
+        }
+      ]
+    }
+  ],
+  "remaining": "Own16crop actual inspection, filing/25categoryfreeze, authorcomparison, descriptor control review and poetry taxonomy resolution, ownruntime/approvedUI/latestmainCI/live."
+}

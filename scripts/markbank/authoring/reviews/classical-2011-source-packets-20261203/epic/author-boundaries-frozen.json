@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-03T17:52:14.980657+00:00",
+  "status": "ORIGINAL_SOURCE_BOUNDARIES_FROZEN_BEFORE_TOPIC6_AUTHORING_OR_PEER",
+  "sourcePagesSha256": "e603ba2143e914efae8a26aa957eb8f14677a1fb7b8f4385d974020240bc0c27",
+  "sourceExposure": "Fourfulloriginalpages actual/inherited-byte-exact. AdjacentTopic5/7originalcontent visible. Priorcoarsecatalog2011Topic6WorldofHeroes exposuredisclosed; no currentauthored/runtime/per-questionfilingfile orpeer consulted.",
+  "wholePaperMarks": 300,
+  "optionalTopicPracticeMarks": 200,
+  "tasks": [
+    {
+      "proposedId": "clas-2011-hl-t6ia",
+      "ref": "Topic 6(i) Q(a)",
+      "marks": 30,
+      "publishedAllocations": [
+        10,
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "One account withthree of completefourindicativeeventgroups (meetingNausicaa/Arete/Alcinous;games;bard;departure/refusal). Fullpool retainedwiththreeallocations, nochoosecombinationcards.",
+      "necessaryContext": "Ownquestion namesOdyssey/Phaeacians/Odysseus."
+    },
+    {
+      "proposedId": "clas-2011-hl-t6ib",
+      "ref": "Topic 6(i) Q(b)",
+      "marks": 20,
+      "publishedAllocations": [
+        10,
+        10
+      ],
+      "assessmentBoundaryReason": "Opinion requiredforfullmarks; fullfairy-tale/dream-worldcontrast andoptionalCalypso parallel retained, nofixednamedexampleprices.",
+      "necessaryContext": "Ownquestion namesOdysseus/Phaeacia; labelledHomer Odyssey sourceidentity may be suppliedfrom(a) without30markcommand."
+    },
+    {
+      "proposedId": "clas-2011-hl-t6iia",
+      "ref": "Topic 6(ii) Q(a)",
+      "marks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Anchises role Books2to6, source mainly2/3/6 andfullTroy/support/Underworld/destiny guidance.",
+      "necessaryContext": "Ownquestion complete."
+    },
+    {
+      "proposedId": "clas-2011-hl-t6iib",
+      "ref": "Topic 6(ii) Q(b)",
+      "marks": 25,
+      "publishedAllocations": [
+        9,
+        8,
+        8
+      ],
+      "assessmentBoundaryReason": "Three developedpoints; discussionimportanceoffathers, fullAnchises/Aeneas/Ascanius/PaterAeneas/Evander/Pallas/Latinus/Daunus/Lausus/Iarbas possibilities. Nofixedthreefathers orclosedsubset.",
+      "necessaryContext": "Ownquestion completeVirgilAeneid."
+    },
+    {
+      "proposedId": "clas-2011-hl-t6iii",
+      "ref": "Topic 6(iii)",
+      "marks": 50,
+      "publishedAllocations": [
+        12,
+        12,
+        12,
+        14
+      ],
+      "assessmentBoundaryReason": "Fourwell-developedpoints12,12,12,14 followedliteral(4+3/4+3); accumulationofminorpointsalsomeritsmarks. BothcomparisonANDdifference, fullvoyagecontexts. Suballocationnotation mustbereconciledindependently/sharedowner, notsilentlyomittedorassignedinventednamedclauses.",
+      "necessaryContext": "Ownquestion namesbothOdyssey/Aeneidandbothheroes."
+    },
+    {
+      "proposedId": "clas-2011-hl-t6iv",
+      "ref": "Topic 6(iv)",
+      "marks": 50,
+      "publishedAllocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "assessmentBoundaryReason": "Fourfeaturesofprimaryoralepic with examplesfromBOTH TainandOdyssey. Complete10featureindicativepool preserved; nochoosecombinationcards orBooleanfixednamedfeatures.",
+      "necessaryContext": "Ownquestion completeincludingTainandprimary(oral)epic."
+    }
+  ],
+  "selection": "Six separatepublishedtasks; finite-lookingevent/featureguidance stays one response withallpossibilitiesandpublishedanswerallocations. Nochoosecombinationcards.",
+  "ambiguousAssessmentContract": {
+    "id": "clas-2011-hl-t6iii",
+    "literal": "Four well-developed points 12,12,12, 14 (4+3/4+3); the accumulation of minor points will also merit marks.",
+    "status": "INDEPENDENT_SOURCE_AND_SHARED_CONTROL_RECONCILIATION_REQUIRED"
+  },
+  "sharedInstruction": "N.B Candidates may make valid points other than those listed in these notes"
+}

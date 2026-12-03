@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T17:48:39.744722+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 5,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "9fc259be5eeefc0d6010b9fa15f13e5f848edc4c9aacfc566fa448525ced2168",
+  "sourceRegionsSha256": "186e470859fc712825f89f2fe097f0a4ba88554afd96c1c32e875a89426b9525",
+  "authorBoundaryFreezeSha256": "66c179260ceb7ab66381bfae7d4cbf77443523228fdbd4d1646f3f55ed409a4f",
+  "authorFilingFreezeSha256": "1d5ce600276630bc2ef4739d95336fe470ba1cacb2101c8d313812bcac8e7206",
+  "allocationContractsSha256": "53f185082dfb113167abab4dc1555298b06027316eaa409cf6242f117b0ffc2a",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Literal descriptor/punctuation contracts require shared-owner review; original wording must remain exact. Prior coarse discovery-heading exposure is disclosed in author freeze."
+}
