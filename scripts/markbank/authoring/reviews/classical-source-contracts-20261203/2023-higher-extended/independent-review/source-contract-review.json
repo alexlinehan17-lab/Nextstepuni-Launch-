@@ -1,0 +1,175 @@
+{
+  "at": "2026-12-03T10:07:36.657587+00:00",
+  "status": "SIX_BOUNDARIES_AND_SCORING_CONTRACT_PASS_Q12_FILING_THIRD_READER_REQUIRED",
+  "scope": "Original-source boundary/filing/shared scoring contract review before authoring; no complete card proposal or runtime/visual/live acceptance.",
+  "blindFreezeSha256": "3208a75438e0dbc82e576cbe67f505e366dce6d8f3e81dc9690edeb2d9b79718",
+  "authorFreezeSha256": "fab0836cb39e59eef21ed4b1f203bc36cd3c06e3e06e2c0c2bf911c306848d01",
+  "sourcesVerified": [
+    {
+      "kind": "paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+      "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+      "pages": [
+        14,
+        15,
+        20
+      ]
+    },
+    {
+      "kind": "scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "sha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+      "pages": [
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "fullPagesActuallyViewed": 7,
+  "wholeTasks": 6,
+  "practiceOptionMarks": 480,
+  "examContext": "Each task80; Q11b remains separate from11a40 and wholeQuestion11=120. Optional questions12–16 are alternatives; never present480 as paper/exam allocation.",
+  "boundaryAgreement": "All six agree exactly in whole-task scope, three11b choices together with Raeburn quotation, all dependent requirements and no invented split.",
+  "acceptedFilings": [
+    {
+      "id": "clas-2023-hl-q11b",
+      "boundary": "one choose-one task containing all three alternatives and Raeburn quotation",
+      "marks": 80,
+      "topicId": "classical-studies-1-2",
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "All three optional answers analyse the same prescribed tragedies under one grid."
+    },
+    {
+      "id": "clas-2023-hl-q13",
+      "boundary": "one comparison of both temples and their architectural roles",
+      "marks": 80,
+      "topicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-higher-temples"
+      ],
+      "reason": "Both Temple of Vesta and Erechtheion are mandatory; one allocation."
+    },
+    {
+      "id": "clas-2023-hl-q14",
+      "boundary": "whole two-part Underworld comparison and heroic-values judgement",
+      "marks": 80,
+      "topicId": "classical-studies-0-3",
+      "additionalTopicIds": [
+        "classical-studies-0-4"
+      ],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Both epics required; literary Underworld comparison, not funerary ritual."
+    },
+    {
+      "id": "clas-2023-hl-q15",
+      "boundary": "one open Alexander-or-Caesar military leadership evaluation",
+      "marks": 80,
+      "topicId": "classical-studies-2-1",
+      "additionalTopicIds": [
+        "classical-studies-2-2"
+      ],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Military outcome and leadership character; open event choices stay together."
+    },
+    {
+      "id": "clas-2023-hl-q16",
+      "boundary": "whole Crito analysis and personal judgement with both parts",
+      "marks": 80,
+      "topicId": "classical-studies-3-3",
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Personal responsibility, justice and Socrates punishment in prescribed Crito."
+    }
+  ],
+  "canonicalReconciliation": {
+    "id": "clas-2023-hl-q15",
+    "initialReviewer": [
+      "classical-studies-2-1"
+    ],
+    "author": [
+      "classical-studies-2-1",
+      "classical-studies-2-2"
+    ],
+    "disposition": "Accept author secondary characterization node: the printed evaluation expressly connects leadership to military outcome. Same primary and single Power and Identity heading; no answer restriction or expanded task. Original independent freeze retained."
+  },
+  "q12": {
+    "status": "THIRD_READER_REQUIRED",
+    "sourceText": "Discuss how a father-son relationship contributes to the overall narrative of at least one text you studied. You may use material from any of the four Strands on your course.",
+    "sourceScope": "No named text or required pair; retain all-four-Strands permission and at-least-one text.",
+    "reviewerProvisional": {
+      "canonical": [
+        "classical-studies-0-2"
+      ],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Closest existing narrative umbrella; source does not establish a second named-text heading. Acknowledge this strand does not exhaust cross-strand scope."
+    },
+    "authorProvisional": {
+      "id": "clas-2023-hl-q12",
+      "boundary": "one open cross-strand father-son narrative response, never per-text combinations",
+      "marks": 80,
+      "topicId": "classical-studies-0-2",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-higher-world-of-heroes",
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Literary family relationships; exact question explicitly permits any of four Strands.",
+      "filingStatus": "PROVISIONAL: unrestricted cross-strand scope exceeds these two obvious literary headings; independent reconciliation required, not runtime accepted."
+    },
+    "required": "Third reader reads original paper20 and current eight-heading/canonical catalogue, then settles one-versus-two heading difference under CARD-STANDARD9. Do not invent a narrow task, per-text fan-out or new taxonomy silently. Exact broader prompt remains regardless of discovery filing.",
+    "otherFiveCanProceed": true
+  },
+  "conditionalContract": {
+    "questions": [
+      "13",
+      "14",
+      "16"
+    ],
+    "printedDiscrepancy": "Scheme13 says subdivided such as Question13 and16, parts a and b. Paper13 has two requirements but no lettered subparts; paper14 and16 have(a)/(b). Keep original13wording, explain rather than silently changing to14. General such-as rule covers14 as a subdivided question;13 is explicitly named.",
+    "units": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "quality": "0 plus integer choices1–20; keep Low1–10/Good11–15/High16–20 exact. Zero has explicit scheme03 annotation.",
+    "normal": "Four separately assessed15-mark units plus20quality =80. Scheme14 allows continuation with NEW evidence/further development or a new point; do not require four unrelated points.",
+    "incomplete": "At most THREE development units and quality<=10; not four smaller units whose sum<=45. Total possible while incomplete<=55 but published task denominator remains80.",
+    "confirmations": "Q13: both temples roles + architecture of each related to role. Q14: complete comparative(a) + opinion/ancient audience/heroic values(b). Q16: both Crito themes with text(a) + own position/reasons(b). No invented prices for the confirmations.",
+    "reassessment": "Changing confirmation must invalidate/reassess incompatible stored awards, never silently clamp or allow stale fourth unit/high quality. Full-marks shortcut cannot assert task completion or bypass gate. Explicit zero differs from blank.",
+    "scope": "Q11b/12/15 have no added(a)/(b) gate; full-task conditions still displayed as original guidance. Combined80descriptor guidance must be clearly distinguished from20quality.",
+    "sourceIndexCorrection": "source-inputs.json scheme.pages omits3 while page-inspections includes its zero/unit annotation; add3 to grouped source index."
+  },
+  "requiredBeforeRuntime": [
+    "Shared owner implementation for four separately assessed units with exact0/3–15 choices and conditional maximumTHREEunits/quality10; stable80 published denominator",
+    "Explicit own-part confirmations and safe invalidation of incompatible awards; no full-marks bypass",
+    "Preserve original13/16 source wording and explain why paper13 is semantically two requirements and paper14 has literal(a)/(b); apply general rule without silently correcting original",
+    "All exact source question/guide regions and actual card proposals for final content/25category review",
+    "Correct grouped scheme source index to includePDF3, already present and actually read in page-inspections",
+    "Q12 third-reader filing decision, canonical/preservation/approved visual/latest-head/live gates"
+  ],
+  "runtimeAccepted": false,
+  "releaseAccepted": false
+}

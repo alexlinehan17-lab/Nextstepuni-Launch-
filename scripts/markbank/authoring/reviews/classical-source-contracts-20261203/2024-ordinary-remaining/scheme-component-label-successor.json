@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-03T11:54:03.925066+00:00",
+  "predecessorSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "successorSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+  "changes": [
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "field": "rows[0].verbatim",
+      "before": "Alexander 1",
+      "after": "Alexander"
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "field": "rows[1].verbatim",
+      "before": "Alexander 2",
+      "after": "Alexander"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "field": "rows[0].verbatim",
+      "before": "Caesar 1",
+      "after": "Caesar"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "field": "rows[1].verbatim",
+      "before": "Caesar 2",
+      "after": "Caesar"
+    }
+  ],
+  "reason": "The source validator correctly rejects paper response-slot labels as marking-scheme text. Replace only the four row labels with the exact leader names in the scheme; full original printed slots remain in questionText, and all marks, row IDs, guidance, source bindings, canonical filings and other fields are unchanged.",
+  "compilerInitialFailure": "Classical build712, dropped two Q10b cards because Alexander2/Caesar1/Caesar2 were not marking-scheme substrings. Atlas then refused filed-but-absent tasks. Original logs retained. No validation relaxation.",
+  "peerAcceptance": "PENDING",
+  "runtimeAccepted": false
+}

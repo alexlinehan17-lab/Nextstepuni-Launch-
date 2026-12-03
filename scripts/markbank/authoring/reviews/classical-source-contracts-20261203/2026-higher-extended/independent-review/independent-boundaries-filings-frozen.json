@@ -1,0 +1,362 @@
+{
+  "at": "2026-12-03T11:49:32.204161+00:00",
+  "status": "ORIGINALS_FIRST_BOUNDARIES_AND_SEMANTIC_FILINGS_FROZEN",
+  "independence": "Read source-inputs, source-pages, regions and actual seven full page images plus fourteen native regions only. No proposal, author filing, author boundary freeze or legacy row read for this packet. Status request named Q11b/Q15 and World of Heroes heading before independent review; this exposure disclosed. Semantic filings below derived from original prompts; exact canonical taxonomy IDs to be reconciled after freeze.",
+  "sourceInputs": [
+    {
+      "kind": "paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+      "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pages": [
+        17,
+        18,
+        24
+      ]
+    },
+    {
+      "kind": "scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+      "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pages": [
+        3,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "fullPagesActuallyViewed": [
+    {
+      "kind": "paper",
+      "pdfPage": 17,
+      "imageSha256": "7dcabadda0a3d20feced6cdf3fbf24405b741e47919482971ea43b2fb34968e7"
+    },
+    {
+      "kind": "paper",
+      "pdfPage": 18,
+      "imageSha256": "6dab3335826f6d2bc40c1878146df0410ddd9ac43ec0f6d35ee8710dba1d0952"
+    },
+    {
+      "kind": "paper",
+      "pdfPage": 24,
+      "imageSha256": "39e68de5cdc8bc07950baf244b6dd3b16bd26ae193d73f2afc8d5415eeca032d"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 3,
+      "imageSha256": "a1f3e6aa55f64a8b91274f6572ab9a10cf904d21b1db33880375d0bf19c657a8"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 12,
+      "imageSha256": "51900238322eed98abfb04c74ba136dd46bca1693a257b8ac9d249eeed6f5b39"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 13,
+      "imageSha256": "f4d592b4e99015433fb4fde399ddb7d879e99c22ddd142c10024f2bfdbbab3d7"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 14,
+      "imageSha256": "b16ec790091888191527cbecf7cdfe8a447c4ea3587564fead368593284e6ed8"
+    }
+  ],
+  "nativeRegionsActuallyViewed": [
+    {
+      "key": "q11b-quotation",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 17,
+      "region": [
+        0.09,
+        0.14,
+        0.92,
+        0.225
+      ],
+      "imageSha256": "31775c546d2c199e418b2aa9bf56cc8f0d4cc69ddddd874140b1d84b5befc0f8"
+    },
+    {
+      "key": "q11b-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 18,
+      "region": [
+        0.09,
+        0.066,
+        0.92,
+        0.26
+      ],
+      "imageSha256": "f8fe74c4e191d3b63d9a54b6c75bd74a47e254e70725b75ab56161cc8fec3b94"
+    },
+    {
+      "key": "optional-allocation",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.065,
+        0.92,
+        0.09
+      ],
+      "imageSha256": "b1558019ac938938e50a5c4c42cb7e7e27a9fa62c53a69ad929f62795ed7d372"
+    },
+    {
+      "key": "q12-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.118,
+        0.92,
+        0.158
+      ],
+      "imageSha256": "4da950154742cff667f2e68462b81edf96ad25496d228c526c2b63c7f5176597"
+    },
+    {
+      "key": "q13-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.204,
+        0.92,
+        0.265
+      ],
+      "imageSha256": "b44b9a4120e95be544a2ab6f1bf111afe870144ea37697cfe7dd5d3c8e0c29ea"
+    },
+    {
+      "key": "q14-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.31,
+        0.92,
+        0.35
+      ],
+      "imageSha256": "66d91cc15fe562bd1f256879939e620670ad2e41f8dd26c854048dc05ac160da"
+    },
+    {
+      "key": "q15-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.398,
+        0.92,
+        0.474
+      ],
+      "imageSha256": "7c70fc2d1833face5e01f2de984745b267102de5f91c8d4076393ce4ac95939c"
+    },
+    {
+      "key": "q16-question",
+      "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+      "pdfPage": 24,
+      "region": [
+        0.09,
+        0.53,
+        0.92,
+        0.635
+      ],
+      "imageSha256": "a483da492dd4d50462887d70cbeac8fdcb572533875daae45bd5c9d53cf39cf1"
+    },
+    {
+      "key": "allocation-conditions",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.08,
+        0.075,
+        0.92,
+        0.34
+      ],
+      "imageSha256": "685ab79aa2959f0c5d7959aecf4ca8e4c913ea62fad830c62c8dc6e861d74e43"
+    },
+    {
+      "key": "development",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.08,
+        0.343,
+        0.92,
+        0.63
+      ],
+      "imageSha256": "a9a4857a543969259b15df79906546c838656aec5d550d7c752003b6b9745439"
+    },
+    {
+      "key": "quality",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 12,
+      "region": [
+        0.08,
+        0.63,
+        0.92,
+        0.91
+      ],
+      "imageSha256": "1e3420f9159ae33f0a8328b2429e1171ec63435acc692678baa63d5f50da24b4"
+    },
+    {
+      "key": "unit-example",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 13,
+      "region": [
+        0.09,
+        0.095,
+        0.9,
+        0.52
+      ],
+      "imageSha256": "913cfedcd05bf3a0fec10c7ab71f5881679c141cea15bb4c8896bef5b7368b72"
+    },
+    {
+      "key": "combined-descriptors",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 14,
+      "region": [
+        0.06,
+        0.116,
+        0.94,
+        0.825
+      ],
+      "imageSha256": "ad9c92bc7b47dbf437e67edf9a36a783a73afd03bdf5a3be66fe48a8d5bf4e3d"
+    },
+    {
+      "key": "zero-annotation",
+      "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+      "pdfPage": 3,
+      "region": [
+        0.3,
+        0.356,
+        0.91,
+        0.382
+      ],
+      "imageSha256": "c2dba6b9ca3acd22db97f8099d8bcfbf354fff8cb2473e9d250c3426464d5cc1"
+    }
+  ],
+  "independentPDFRegionTextMatches": 14,
+  "tasks": [
+    {
+      "q": "11b",
+      "marks": 80,
+      "boundary": "Whole choose-one response with all three alternatives and ORs; common Question11 intro and full Zeus quotation retained as inherited context, not an additional scored question. Do not include Q11a40 or wholeQ11120. Each and/or choice stays open.",
+      "filing": [
+        "Odyssey",
+        "Aeneid"
+      ],
+      "expectedCanonicalIds": [
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ]
+    },
+    {
+      "q": "12",
+      "marks": 80,
+      "boundary": "Whole Horace carpe diem question, at least two poems from Odes and Epodes, no split per poem.",
+      "filing": [
+        "Power and Identity: Horace / living well"
+      ]
+    },
+    {
+      "q": "13",
+      "marks": 80,
+      "boundary": "Whole Chorus assessment with dramatic device and society aspects, Medea OR Philoctetes preserved, complete final Philoctetes line.",
+      "filing": [
+        "Drama: Medea",
+        "Drama: Philoctetes"
+      ],
+      "expectedCanonicalIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ]
+    },
+    {
+      "q": "14",
+      "marks": 80,
+      "boundary": "Whole Alexander/Persians and Caesar/Gauls comparison, no separate priced character prompts.",
+      "filing": [
+        "Alexander and Caesar: military expansion / treatment of conquered peoples"
+      ],
+      "expectedCanonicalIds": [
+        "classical-studies-2-1"
+      ]
+    },
+    {
+      "q": "15",
+      "marks": 80,
+      "boundary": "Whole a+b question choosing Parthenon OR Pantheon, same temple in both parts. Whole shared scheme with conditional limits.",
+      "filing": [
+        "Temples and Sanctuaries"
+      ],
+      "expectedCanonicalIds": [
+        "classical-studies-3-1"
+      ]
+    },
+    {
+      "q": "16",
+      "marks": 80,
+      "boundary": "Whole spectacle question includes complete Juvenal quote + attribution and both Colosseum/Circus Maximus, no doubled marks.",
+      "filing": [
+        "Spectacle / public entertainment and society"
+      ]
+    }
+  ],
+  "scoring": {
+    "whole": 80,
+    "development": {
+      "max": 60,
+      "units": 4,
+      "unitMax": 15,
+      "bands": [
+        [
+          14,
+          15
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "evidence": "point+supporting evidence+development, continuation of an existing point allowed as original unit example shows"
+    },
+    "quality": {
+      "max": 20,
+      "bands": [
+        [
+          16,
+          20
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "conditional": {
+      "q": "15",
+      "incomplete": "At most THREE positive development units AND quality at most10, fixed80 denominator. Aggregate45 alone insufficient; four partial units cannot pass. Relevant material may count either part, not twice. Unpriced completion confirmations, pending/reassessment after condition changes, no full-mark bypass."
+    },
+    "combinedDescriptors": "All source H1–H6-8 descriptors remain complete unpriced guidance. This 2026 source deliberately says support of their points, structured, irrelevant details, at most/basic; do not inherit2025 corrections or bands."
+  },
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

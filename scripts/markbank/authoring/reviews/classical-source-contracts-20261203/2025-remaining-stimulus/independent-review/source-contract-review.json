@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-03T11:21:58.224132+00:00",
+  "status": "PASS_THREE_ORIGINAL_SOURCE_BOUNDARIES_CONDITIONAL_CONTRACT_PENDING",
+  "independentFreezeSha256": "188def8289f67b4ba7114d203a83d8b7f25e7dc345ad979d4d2af06d633b86ce",
+  "authorFreezeSha256": "818dc3fdf8f66f6b11e2766274196e928bcda38789e67d98257c97fba5e87689",
+  "actualFullPagesViewed": 10,
+  "sourcePDFHashesVerified": 5,
+  "boundaryTopicMarksAgreement": true,
+  "checks": [
+    {
+      "id": "clas-2025-hl-q7",
+      "topicId": "classical-studies-2-1",
+      "marks": 20,
+      "finding": {
+        "id": "2025-higher-whole7",
+        "topicIds": [
+          "classical-studies-2-1"
+        ],
+        "headings": [
+          "Power and Identity"
+        ],
+        "wholeMarks": 20,
+        "boundary": "One whole choose(a)OR(b) task, same military/political strategy topic and same20scheme. Both alternatives, all common map introduction and three response slots remain together.",
+        "requiredContext": "Complete E/F maps from image booklet page4, labels and all legends including Macedonia336BCE/Alexander323BCE, Roman pre-Caesar territory/client states/Caesar44BCE. No image redrawing or cropped legend.",
+        "scoring": "Any three strategies; quality explanation of WHAT strategy and WHY strategic/important.7+7+6 in anyorder. At least one example of each political/military, which need not be distinct: one strategy can coverboth. If either type absent, whole maximum14. Fixed20 denominator.",
+        "publishedRange": "Exact scheme says1\u20136or7 marks for each strategy and labels full6or7,partial4,basic2. Preserve both the range sentence and descriptor anchors; shared owner must explicitly reconcile supported numeric options/any-order weighting rather than silently narrowing the range or assigning points to factual examples.",
+        "conditionalGate": "Whole-cap14 when either type missing is aggregatecap, distinct from Higher essay unit-count rule. Unpriced political/military checks can both be true for same strategy; changes invalidate affected awards. No invented answer pool."
+      }
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "topicId": "classical-studies-3-2",
+      "marks": 6,
+      "finding": {
+        "id": "2025-higher9c",
+        "topicIds": [
+          "classical-studies-3-2"
+        ],
+        "headings": [
+          "Funerary Practices"
+        ],
+        "wholeMarks": 6,
+        "boundary": "Own(c)question: why women specific roles in ancient Greek OR Roman funeral practices, explain. Not wholeQ9twenty, not9a gifts or9b image inference.",
+        "context": "Keep own exact wording and source identity. OriginalGimage and common introduction may remain as source context but do not change(c)into(b) or add obligatory gifts/image analysis.",
+        "scoring": "One developed point;6full/4partial/2basic pluszero. Maximum3 if Greek and Roman roles/practices confused.",
+        "conditionalGate": "Published cap3 needs source-bound permitted conditional award and reassessment; ordinary uncapped0/2/4/6 alone cannot express it, unrestricted0\u20136 would invent1/5. Shared adjudication contract needed; do not silently clamp stale score."
+      }
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "topicId": "classical-studies-3-2",
+      "marks": 12,
+      "finding": {
+        "id": "2025-ordinary3c",
+        "topicIds": [
+          "classical-studies-3-2"
+        ],
+        "headings": [
+          "Funerary Practices"
+        ],
+        "wholeMarks": 12,
+        "boundary": "One(c)task with TWO response slots: mention two ways ancient Greek and Roman funerary practices similar to today. Own12 notwholeQ3thirty; no split sibling cards for same weighted task.",
+        "scoring": "9+3banded in anyorder, one valid point for each. Nine-slot full9/partial4/zero;three-slot full3/partial1/zero. Better-weighted award must follow qualifying response rather than its written position.",
+        "context": "Preserve both response slots and any-order instruction. No invented factualanswerpool; no image dependency on sibling3a or indicative3bexamples."
+      }
+    }
+  ],
+  "sourceAdjudication": {
+    "higher7": "Source range1\u20136or7 plus zero and6/7full,4partial,2basic anchors, any-order7+7+6, whole14cap if either political/military absent; one strategy may coverboth. Preserve original A least/address wording in exact guidance.",
+    "higher9c": "Source normal0/2/4/6; conditional confusion maximum3 permits explicit0/2/3 adjudication. This is a source-cap interpretation, not permission to silently transform saved score. Current ordinary3/1/5 values must not be enabled without condition.",
+    "ordinary3c": "Own0/4/9 and0/1/3 weightedslots in anyorder, no invented factual examples and no inherited3b confusion penalty."
+  },
+  "requiredNext": [
+    "Exact three proposals and native source regions, current25category source matrix.",
+    "Shared-owner source-bound aggregate14 and conditional3 controls with invalidation/reassessment, no full-mark bypass; exact supported metadata only.",
+    "Canonical preservation/compiler, approved phone/laptop light/dark and Atlas/Practice routes, latest main CI and serialized production proof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

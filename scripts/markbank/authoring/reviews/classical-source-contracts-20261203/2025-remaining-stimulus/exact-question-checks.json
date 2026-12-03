@@ -1,0 +1,38 @@
+[
+  {
+    "id": "clas-2025-hl-q7",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "regionKeys": [
+      "hl7-question"
+    ]
+  },
+  {
+    "id": "clas-2025-hl-q9c",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "regionKeys": [
+      "hl9c-question"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q3c",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "regionKeys": [
+      "ol3c-question"
+    ]
+  },
+  {
+    "id": "clas-2025-hl-q10b",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "regionKeys": [
+      "hl10b-common",
+      "hl10b-question"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q6",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "regionKeys": [
+      "ol6-question"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-03T14:11:09.511073+00:00",
+  "status": "READY_FOR_INDEPENDENT_BLIND_ORIGINAL_FIRST_REVIEW",
+  "sourceInputs": "source-inputs.json",
+  "sourcePages": "source-pages.json",
+  "regions": "regions.json",
+  "authorFrozen": "author-boundaries-filings-frozen.json",
+  "proposal": "cards-source-proposal.json",
+  "proposalSha256": "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+  "filings": "author-filings.json",
+  "filingsSha256": "9a7341ed541162eb76bdf761bf6e9702801e7ed148d926e130d0a4efea9a49f0",
+  "auditCategories": 25,
+  "originalFullPagesActuallyViewed": 6,
+  "originalRegionsActuallyViewed": 14,
+  "scope": "2025OrdinaryQ11(b)and12–16. Reviewer must derive and freeze boundaries/scoring/canonical/discoveryfilings from originals before reading authorproposal or legacy exclusions.",
+  "questionsForIndependentReview": [
+    "Q11bthree-choice philosophy30pool, onecanonical3-3; no openpoemcombination expansion.",
+    "Q12wholeGreek/Roman entertainment preference withatleastone type: proposeone50judgement, canonicalGreekTragedy1-0+RomanSpectacle1-3 andbothdiscoveryheadings. Crossheading boundaryrequires independentdecision.",
+    "Q13religionbothGreece/Rome, canonical3-0 onlydespiteanystrand support.",
+    "Q14rolemodelopinionAeneas/Odysseus, one50,canonical0-4+0-3.",
+    "Q15foreignpeoples2-3;Q16Chorus1-0+1-2, playand/orperformance retained.",
+    "Q11bdevelopment20 at10perunit0/4/7/10 plusquality10;optional30/20ownfourcombined50descriptors, no caps or other-yearparentheticals."
+  ],
+  "legacyExposureDisclosure": "legacy-exposure-before-primary-review.json",
+  "runtimeImported": false,
+  "wholeSubjectComplete": false
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-03T09:58:16.893562+00:00",
+  "status": "Exact-source proposals ready for independent review; runtime not accepted",
+  "sourceInputs": "source-inputs.json",
+  "originalFullPages": "page-inspections.json",
+  "authorFreeze": "author-boundaries-filings-frozen.json",
+  "peerInstruction": "Read seven original full pages and freeze own boundaries/headings before opening the author freeze. Keep unresolved cross-strand filing and printed source inconsistency explicit.",
+  "taskRange": "2023 Higher Q11b and12\u201316, six whole80mark tasks,480practice marks",
+  "questionsForIndependentReading": [
+    "Are all six whole80mark boundaries correct, including all three Q11b alternatives in one card?",
+    "Q12 permits any four Strands. Which existing canonical nodes and at-most-two actual Atlas headings preserve broad source scope without inventing a narrow question?",
+    "Source unit bands3\u20139,10\u201311,12\u201313,14\u201315 plus explicitzero annotation; no1\u20132 unit band. Four assessed15mark units and quality0\u201320 preserve exact source. Confirm.",
+    "Source says subdivided such as13and16 but(a)/(b)appear14and16. Confirm conditional scope13/14/16 and ownpart confirmations, never silently change original wording.",
+    "If incomplete full question, at mostTHREE development units, each\u226415, quality\u226410; cannot award four smaller units summing\u226445. Confirm before shared-schema successor."
+  ],
+  "sharedImplementationOwner": "Audit; no unsupported conditional property authored",
+  "proposalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/cards-source-proposal.json",
+  "proposalSha256": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+  "regionsPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/regions.json",
+  "exactQuestionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/question-text-verification.json",
+  "audit25": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/audit-25-source-checks.json",
+  "runtimeGates": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/runtime-gates.json",
+  "q12FilingSuccessor": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q12-filing-successor.json"
+}

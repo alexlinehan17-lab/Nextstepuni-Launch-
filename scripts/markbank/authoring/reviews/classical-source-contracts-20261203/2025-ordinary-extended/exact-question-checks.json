@@ -1,0 +1,32 @@
+[
+  {
+    "id": "clas-2025-ol-q11b",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": false
+  },
+  {
+    "id": "clas-2025-ol-q12",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": true
+  },
+  {
+    "id": "clas-2025-ol-q13",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": true
+  },
+  {
+    "id": "clas-2025-ol-q14",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": true
+  },
+  {
+    "id": "clas-2025-ol-q15",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": true
+  },
+  {
+    "id": "clas-2025-ol-q16",
+    "exactWordsPunctuationIgnoringWhitespace": true,
+    "excludedOnlySeparateQuestionNumberAnd50MarkLabel": true
+  }
+]

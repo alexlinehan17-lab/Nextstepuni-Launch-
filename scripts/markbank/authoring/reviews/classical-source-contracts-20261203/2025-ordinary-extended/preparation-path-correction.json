@@ -1,0 +1,5 @@
+{
+  "at": "2026-12-03T14:09:57.407723+00:00",
+  "failure": "Year adaptation also changed the authoring worktree date from20261202 to20251202, causing FileNotFoundError when reading canonical heading inventory.",
+  "correction": "Restored actual worktree path only; original2025source text, scoring and proposal fields unchanged. No completed freeze or independent review existed."
+}

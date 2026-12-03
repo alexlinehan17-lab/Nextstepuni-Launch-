@@ -1,0 +1,60 @@
+{
+  "frozenAt": "2026-12-03T11:30:12.987432+00:00",
+  "basis": "Seven additional full original pages actually inspected plus Higher scheme9, before any peer decision on these two repairs. Existing legacy objects were read first and are disclosed.",
+  "tasks": [
+    {
+      "id": "clas-2025-hl-q10b",
+      "preserveConceptId": "four-different-architectural-elements-building-shown",
+      "totalMarks": 18,
+      "topicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-higher-temples-and-sanctuaries"
+      ],
+      "boundary": "One whole four-feature description task, own18, never four standalone cards. Existing ID/concept retained. Correct irrelevant row Section B: Extended Answers to own source criteria.",
+      "sourcePages": {
+        "higher-paper": [
+          13,
+          14
+        ],
+        "higher-images": [
+          6
+        ],
+        "higher-scheme": [
+          3,
+          9
+        ]
+      },
+      "questionText": "(b) Describe four different architectural elements of the building shown in Image H. You may support your answer with a labelled diagram or drawing using the space on the next page.\n\nName of architectural element 1:\nDescription:\n\nName of architectural element 2:\nDescription:\n\nName of architectural element 3:\nDescription:\n\nName of architectural element 4:\nDescription:",
+      "context": "Exact common introduction and original ImageH temple reconstruction before reveal, no redraw. Optional drawing space not an obligatory extra response. Full paper14 available.",
+      "scoring": "18=5+5+4+4 in any order. Each feature name earns1; description1–3or4 byquality plus explicit0. Printed anchors3or4 good,1 basic do not erase published intermediate range. Need pair each name/description to its response and assign higher4-description allowance to qualifying responses, independent of written order. No invented answer pool.",
+      "legacyExposure": "Existing faulty full object read before this source freeze; claim is original-source derivation, not blind authoring."
+    },
+    {
+      "id": "clas-2025-ol-q6",
+      "preserveConceptId": "strategies-alexander-great-used-expand-his",
+      "totalMarks": 30,
+      "topicId": "classical-studies-2-1",
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "boundary": "One whole choose(a)or(b) task sharing grid/topic. Restore exact Answer(a)or(b), Tick... and OR. Retain both alternatives, two slots, current stable ID/concept.",
+      "sourcePages": {
+        "ordinary-paper": [
+          8
+        ],
+        "ordinary-images": [
+          5
+        ],
+        "ordinary-scheme": [
+          8,
+          9
+        ]
+      },
+      "questionText": "Answer (a) or (b). Tick the box next to the question you have chosen.\n\n(a) Explain two strategies that Alexander the Great used to expand his empire.\nIn your answer refer to military, political or diplomatic strategies.\n\nOR\n\n(b) Explain two strategies that Julius Caesar used to expand his power in Rome.\nIn your answer refer to military, political or diplomatic strategies.\n\n1.\n\n2.",
+      "context": "Exact two map introductions plus full I/J maps, labels and all legends before reveal. Keep complete source indicative material for BOTH Alexander and Caesar, unpriced guidance not fake marked answer pool.",
+      "scoring": "30=20+10 banded in any order; response controls permit0/5/15/20 and0/5/10. Published basis what/how/and-orwhy; full20,partial15,basic5; partial/full10,basic5. No requirement to cover all three strategy types, no imported Higher political/military cap.",
+      "legacyExposure": "Existing faulty full object read before this source freeze; independent peer should freeze own originals before repair candidate/author file."
+    }
+  ],
+  "runtimeImported": false
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T09:33:37.078625+00:00",
+  "status": "SOURCE_TEXT_SUCCESSOR_PASS",
+  "originalReview": "source-review.json",
+  "originalReviewSha256": "765cc27a350e031ee82a24291d5268ecbe87295217897bcbcfc55560b1ebe1a0",
+  "predecessorProposalSha256": "e692afb3e66d9d1b529d35a9132d54b0ead90bf902bd41752c9527b5a33dd5ab",
+  "successorProposalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/extended-remaining/cards-source-proposal.json",
+  "successorProposalSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+  "comparison": "Exact full-object equality after only the nine explicitly reviewed contextNote changes for F1/F2/F3.",
+  "tasks": 5,
+  "marks": 230,
+  "allOtherSourceWordsRowsAllocationsIdentityFilingsAndOrderExact": true,
+  "allTenPreviouslyInspectedSourceRegionHashesUnchanged": true,
+  "conditionalContract": "Previous source-review conditionalContract remains mandatory; shared implementation and runtime/visual tests pending.",
+  "runtimeAccepted": false,
+  "releaseAccepted": false
+}

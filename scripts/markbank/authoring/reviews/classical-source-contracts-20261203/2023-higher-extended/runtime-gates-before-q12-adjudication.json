@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T10:17:59.125544+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_NOT_RUNTIME_READY",
+  "sourceProposalSha256": "43b1e7d6eb87cefa815edd7706a05f6ed4431cecde0487c10598331a7e236ede",
+  "conditionalIds": [
+    "clas-2023-hl-q13",
+    "clas-2023-hl-q14",
+    "clas-2023-hl-q16"
+  ],
+  "runtimeGate": "Shared owner must supply supported unit-aware metadata and controls: incomplete task allows at most THREE development units and quality at most10, not four smaller units under45. Stable denominator80; invalidate/reassess incompatible stored awards on confirmation changes; no full-marks bypass.",
+  "q12Filing": "Provisional author filing retained for source review only. Third reader required before runtime import.",
+  "allCardsNeed": "Independent exact wording/25-category acceptance, canonical preservation, approved design review, latest-main CI and live proof.",
+  "runtimeImported": false
+}

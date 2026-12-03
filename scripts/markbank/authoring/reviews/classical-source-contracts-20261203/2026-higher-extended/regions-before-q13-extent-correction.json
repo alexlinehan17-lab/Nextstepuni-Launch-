@@ -1,0 +1,254 @@
+[
+  {
+    "key": "q11b-quotation",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.14,
+      0.92,
+      0.225
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q11b-quotation.png",
+    "imageSha256": "31775c546d2c199e418b2aa9bf56cc8f0d4cc69ddddd874140b1d84b5befc0f8",
+    "text": " \nAnswer the questions which follow.  \n‘How surprising that men blame the gods, and say their troubles come from us, though they, \nthrough their own recklessness, find suffering beyond what is fated.’ \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n- Zeus, the Odyssey  \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "q11b-question",
+    "role": "paper",
+    "pdfPage": 18,
+    "region": [
+      0.09,
+      0.066,
+      0.92,
+      0.26
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q11b-question.png",
+    "imageSha256": "f8fe74c4e191d3b63d9a54b6c75bd74a47e254e70725b75ab56161cc8fec3b94",
+    "text": "(b) \nAnswer one of the following questions.  \n(80 marks) \n \n(i)  \nEvaluate the role of Athena in the Odyssey and/or Juno in the Aeneid. \nOR \n \n(ii)  Evaluate the role of divine intervention in the Odyssey and/or the Aeneid.  \n  OR  \n \n(iii)     Evaluate the role of suffering in Virgil’s Aeneid.   \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "optional-allocation",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.065,
+      0.92,
+      0.09
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/optional-allocation.png",
+    "imageSha256": "b1558019ac938938e50a5c4c42cb7e7e27a9fa62c53a69ad929f62795ed7d372",
+    "text": "Answer one of the five questions below.   \n(80 marks) \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "q12-question",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.118,
+      0.92,
+      0.158
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q12-question.png",
+    "imageSha256": "4da950154742cff667f2e68462b81edf96ad25496d228c526c2b63c7f5176597",
+    "text": "Discuss how the phrase carpe diem (pluck the day) is characteristic of Horace’s views on living \nwell. Support your answer with analysis of at least two poems from Horace’s Odes and Epodes. \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "q13-question",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.204,
+      0.92,
+      0.249
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q13-question.png",
+    "imageSha256": "54674838896f9b43c2c7b876228275531f431ecb923546f1a86e03bcd84300cb",
+    "text": "Assess the role of the Chorus in Greek Tragedy as both a dramatic device and a reflection of \nancient Greek society. Support your answer with examples from Euripides’ Medea or Sophocles’ \nPhiloctetes\n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "FAIL: final Philoctetes line clipped; successor required"
+  },
+  {
+    "key": "q14-question",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.31,
+      0.92,
+      0.35
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q14-question.png",
+    "imageSha256": "66d91cc15fe562bd1f256879939e620670ad2e41f8dd26c854048dc05ac160da",
+    "text": "Compare Alexander’s treatment of the Persians with Caesar’s treatment of the Gauls. Support \nyour answer with analysis of examples from your studied texts.   \n        \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "q15-question",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.398,
+      0.92,
+      0.474
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q15-question.png",
+    "imageSha256": "7c70fc2d1833face5e01f2de984745b267102de5f91c8d4076393ce4ac95939c",
+    "text": "Answer (a) and (b).  \n(a) \nDescribe the layout and design of the Parthenon or the Pantheon using architectural terms.    \n \n(b)  Explain the significance that the temple described in part (a) had for its society.  \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "q16-question",
+    "role": "paper",
+    "pdfPage": 24,
+    "region": [
+      0.09,
+      0.53,
+      0.92,
+      0.635
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/q16-question.png",
+    "imageSha256": "a483da492dd4d50462887d70cbeac8fdcb572533875daae45bd5c9d53cf39cf1",
+    "text": "The people that once bestowed commands, consulships, legions and all else, now meddle no \nmore and long eagerly for just two things – bread and circuses.   \n \nJuvenal, Satire 10 \n \n \n \nDiscuss the political and social importance of spectacle to Roman society, based on your study of  \nthe Colosseum and the Circus Maximus. \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "allocation-conditions",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.08,
+      0.075,
+      0.92,
+      0.34
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/allocation-conditions.png",
+    "imageSha256": "685ab79aa2959f0c5d7959aecf4ca8e4c913ea62fad830c62c8dc6e861d74e43",
+    "text": "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \no Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \no Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \no Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice. \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "development",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.08,
+      0.343,
+      0.92,
+      0.63
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/development.png",
+    "imageSha256": "a9a4857a543969259b15df79906546c838656aec5d550d7c752003b6b9745439",
+    "text": "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \no 14-15 for a highly-developed point \no 12-13 for a well-developed point \no 10-11 marks for a developed point \no 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4) \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "quality",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.08,
+      0.63,
+      0.92,
+      0.91
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/quality.png",
+    "imageSha256": "1e3420f9159ae33f0a8328b2429e1171ec63435acc692678baa63d5f50da24b4",
+    "text": "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "unit-example",
+    "role": "scheme",
+    "pdfPage": 13,
+    "region": [
+      0.09,
+      0.095,
+      0.9,
+      0.52
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/unit-example.png",
+    "imageSha256": "913cfedcd05bf3a0fec10c7ab71f5881679c141cea15bb4c8896bef5b7368b72",
+    "text": "Example of essay structure with four Units of Development \nPoint/ \nParagraph \nPoint/ \nParagraph \nPoint/ \nParagraph \nPoint/ \nParagraph \n1 \n2 \n3 \n4 \nMakes point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \nExpands on previous point by including new evidence and new/ further \ndevelopment. \nOR \nMakes new point, includes evidence and makes development. \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "combined-descriptors",
+    "role": "scheme",
+    "pdfPage": 14,
+    "region": [
+      0.06,
+      0.116,
+      0.94,
+      0.825
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/combined-descriptors.png",
+    "imageSha256": "ad9c92bc7b47dbf437e67edf9a36a783a73afd03bdf5a3be66fe48a8d5bf4e3d",
+    "text": "Marks \nGrade \nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown. \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  },
+  {
+    "key": "zero-annotation",
+    "role": "scheme",
+    "pdfPage": 3,
+    "region": [
+      0.3,
+      0.356,
+      0.91,
+      0.382
+    ],
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+    "sourceSha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/zero-annotation.png",
+    "imageSha256": "c2dba6b9ca3acd22db97f8099d8bcfbf354fff8cb2473e9d250c3426464d5cc1",
+    "text": "Zero \nZero marks awarded  \n",
+    "actuallyInspected": true,
+    "inspectionDisposition": "PASS: full required region visible"
+  }
+]
