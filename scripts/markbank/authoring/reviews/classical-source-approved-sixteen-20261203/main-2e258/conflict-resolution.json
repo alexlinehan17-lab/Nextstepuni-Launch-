@@ -1,0 +1,167 @@
+{
+  "at": "2026-12-03T17:05:49.854010+00:00",
+  "conflicts": [
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/exclusions/classical-studies.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/fixtures/atlasModelKnownMisses.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "records": [
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "source": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "sha256": "d32d14795cb84e350dcd0aa017a3245232e9867704f72c7b6d8abe9f56968f1d",
+      "generatedSeedOnly": false,
+      "reason": "Keep accepted731 source, corrected65 crop references, stable identities and additions guard"
+    },
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "source": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "sha256": "1c96b452fce2bc8c116ffe134c20405dac6d9e9d7cebde7c591f487e13a45812",
+      "generatedSeedOnly": false,
+      "reason": "Keep accepted731 source, corrected65 crop references, stable identities and additions guard"
+    },
+    {
+      "path": "scripts/markbank/authoring/exclusions/classical-studies.json",
+      "source": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "sha256": "411ddfba547e72344a14d0869be5f9eeaab2b908cb7dc50325dbf02108f98b56",
+      "generatedSeedOnly": false,
+      "reason": "Keep accepted731 source, corrected65 crop references, stable identities and additions guard"
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "source": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "sha256": "84d0e97d47a4215b7ad1e697d652aa76c0700581311048d571ae1debb04f04b9",
+      "generatedSeedOnly": false,
+      "reason": "Keep accepted731 source, corrected65 crop references, stable identities and additions guard"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "6d1f4a45b0d9b156b5aa1a2047497a016ff6cfee7d659c40cb49fc7f5d9b7617",
+      "generatedSeedOnly": false,
+      "reason": "Keep latest accepted historical source/runtime proof from merged513"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "88f3ca8e530573d069d14e65bd92baeef1c02cc8b6d4a0aa4c907bca244061db",
+      "generatedSeedOnly": false,
+      "reason": "Keep latest accepted historical source/runtime proof from merged513"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "5433cc86bad6853d7512d2b42425c89e54fdbb64e665e9456f3d352526b514a9",
+      "generatedSeedOnly": false,
+      "reason": "Keep latest accepted historical source/runtime proof from merged513"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "67e29c3865010af15eb9940db59023ac44ef0064339399b6e1d6195174fdb380",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "d5f71ded7c9f22b157b49db590694f65024a7433169938844b6b841280137241",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-endpoint-contract.json",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "d537e28a7d7b737df42d0cf08b276a402a3dd544a257b03375a744a9ee236d3d",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-other-seven-packets-check.json",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "f6fa1d1614b5964bf00a40806938cf7cea1f641886563f1a6f69c0aa4ef9fc34",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-owner-successor-binding.json",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/owner-coordinate-contract.json",
+      "source": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+      "sha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9",
+      "generatedSeedOnly": false,
+      "reason": "Exact independently accepted510 source-coordinate supersession evidence; historical405 files remain exact"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "dd5bfef419414c64622286b663ec4ee3ff4edc38335a6065b3dba53c7becfa7d",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "d0fa1ae90103863d72da10b552873f29824db6a10d36dd40508e9049c8a4a66c",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "360547c22b3a3dcc5dd46feb264dd205ceab395df9b0e814b3a36c68b75bcb8c",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "f728f382de16ed91def8b4edd39b483455a0b2ff051b3a6c473168c8dbf8f7e3",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "f4f3b3c56cb052390db0566d537301ec4f472b2e4fe4daf7f183fb545fac255a",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "e972c0e9595edae2e7278d2669144fa788d734bbf8c17a972b40d93441c488f5",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "source": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+      "sha256": "336fe475384cf5ee961a31333095eef78e806d1eee17acc37bf07d8ec63f35c3",
+      "generatedSeedOnly": true,
+      "reason": "Incoming main seed only; must rebuild bycanonical tools"
+    }
+  ],
+  "sourceEvidencePeerSha256": "7f409252a0c31e8a3945e6f88f79a189220dabd4b1028f4d844a5006e83c1997",
+  "all409SourceArtifactsRehashed": true,
+  "all405HistoricalSourceBytesAndRecordsUnchanged": true,
+  "sourceControlsExactAccepted515": true,
+  "generatedFilesRequireCanonicalRebuild": true
+}

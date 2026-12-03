@@ -31,35 +31,36 @@ describe('Classical 2026 Ordinary extended answers', () => {
 
   it('keeps all three common-guide choices and their full illustrative prompts on one card', () => {
     const c = find('q11b');
-    expect(c.questionText.startsWith('Answer one of these questions.')).toBe(true);
+    expect(c.questionText.replace(/\s+/g, ' ').trim()).toMatch(/^\(b\) Answer one of these questions\./);
     expect(c.questionText.match(/\bOR\b/g)).toHaveLength(2);
     expect(c.questionText.match(/Examples of points may include:/g)).toHaveLength(3);
     expect(c.questionText).toContain('any two female characters in Homer’s Odyssey.');
     expect(c.questionText).toContain('Odysseus’ son Telemachus');
     expect(c.questionText).toContain('any two female characters in Virgil’s Aeneid.');
     expect(c.questionText).toContain('comparison etc.');
-    expect(c.topicId).toBe('classical-studies-0-2');
+    expect(c.topicId).toBe('classical-studies-0-3');
+    expect(c.additionalTopicIds).toEqual(['classical-studies-0-4']);
     expect(c.totalMarks).toBe(30);
-    expect(c.sourceMaterial?.regions).toEqual([[0.09, 0.064, 0.92, 0.373]]);
+    expect(c.sourceMaterial?.regions).toEqual([{ p: 16, r: [0.087363, 0.064133, 0.913948, 0.372922] }]);
     expect(c.questionText).not.toContain('Optional Planning Space');
   });
 
   it('prices two development units on0/4/7/10 with a separate complete quality guide', () => {
     const c = find('q11b');
     expect(tariffReconciles(c)).toBe(true);
-    expect(c.rows.map(r => [r.id, r.marks])).toEqual([['development', 20], ['quality', 10]]);
-    expect(c.rows[0].permittedMarks).toEqual([0, 4, 7, 8, 10, 11, 14, 17, 20]);
-    expect(c.rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 4, 7, 10], [0, 4, 7, 10]]);
+    expect(c.rows.map(r => [r.id, r.marks])).toEqual([['p1', 10], ['p2', 10], ['quality', 10]]);
+    expect(c.rows.slice(0, 2).map(row => row.permittedMarks)).toEqual([[0, 4, 7, 10], [0, 4, 7, 10]]);
+    expect(c.rows.every(row => !row.parts)).toBe(true);
     for (const a of [0, 4, 7, 10]) for (const b of [0, 4, 7, 10]) for (let quality = 0; quality <= 10; quality++) {
-      expect(marksClaimed(c, { 'development:unit-1': a, 'development:unit-2': b, quality })).toBe(a + b + quality);
+      expect(marksClaimed(c, { p1: a, p2: b, quality })).toBe(a + b + quality);
     }
-    expect(marksClaimed(c, { 'development:unit-1': 5, 'development:unit-2': 9, quality: 11 })).toBe(0);
+    expect(marksClaimed(c, { p1: 5, p2: 9, quality: 11 })).toBe(0);
     expect(marksClaimed(c, { development: 20, 'development:unit-3': 10 })).toBe(0);
     expect(c.rows[0].contextNote).toContain('Two units of development, 10 marks each');
     expect(c.rows[0].contextNote).toContain('4 marks for a very basic point (very general)');
-    expect(c.rows[1].contextNote).toContain('8-10 marks: Good Quality');
-    expect(c.rows[1].contextNote).toContain('1-7 marks: Low Quality');
-    expect(c.rows[1].contextNote).toContain('relies mostly on narrative.');
+    expect(c.rows[2].contextNote).toContain('8-10 marks: Good Quality');
+    expect(c.rows[2].contextNote).toContain('1-7 marks: Low Quality');
+    expect(c.rows[2].contextNote).toContain('relies mostly on narrative.');
   });
 
   it.each(['q12', 'q13', 'q14', 'q15', 'q16'])('%s preserves flexible development30 plus quality20', key => {

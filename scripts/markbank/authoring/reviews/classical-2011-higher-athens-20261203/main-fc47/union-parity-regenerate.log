@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Source-Contracts-20261203
+
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  18:06:35
+   Duration  2.00s (transform 3.52s, setup 46ms, import 882ms, tests 693ms, environment 325ms)
+

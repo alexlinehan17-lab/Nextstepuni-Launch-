@@ -1,0 +1,195 @@
+{
+  "at": "2026-12-03T17:18:03.583548+00:00",
+  "status": "LOCAL_FINAL_MAIN_INTEGRATION_PASS",
+  "previousAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "mainIntegratedOnce": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+  "incomingChanges": "Fifteen conflicts resolved explicitly; generated files seeded from incoming main then rebuilt canonically. Source/runtime/scoring/design bytes remain exact reviewed8b4e. Incoming2024 test retained exact main; two obsolete2025/2026 test expectations aligned to independently accepted original text, separate P1/P2 awards, source coordinates and Odyssey/Aeneid filings. No production changes for test failures. Exact510 coordinate-supersession evidence imported; historical405 files remain exact.",
+  "nonEvidenceDifferencesFromAcceptedHead": [
+    {
+      "path": "test/classical2024OrdinaryGuidance.test.ts",
+      "sha256": "f1f0f60bd4c576d6e68eb702647aa15f771bee824419e20689062c55f5063ea3"
+    },
+    {
+      "path": "test/classical2025OrdinaryGuidance.test.ts",
+      "sha256": "c73c66677b9ae08537a085d7137d29893e9b24854caaef3045000587266b4c9e"
+    },
+    {
+      "path": "test/classical2026OrdinaryExtended.test.ts",
+      "sha256": "fff9457ac722b93727eebd8f865332793e0d8a301aafe968670d8969db6f0a8b"
+    },
+    {
+      "path": "test/fixtures/studyclixModelTopicDifferences.json",
+      "sha256": "b67ac9ae7a22e0ed5d25de0652aa550393688882b76b93172e24390232dbf59c"
+    }
+  ],
+  "parityRegeneration": {
+    "added": [
+      "classical-studies|classical-studies-higher-temples|2024 - Section B - Question 14 - Part (a)|LC008ALP000EV.pdf|Q14",
+      "classical-studies|classical-studies-higher-temples|2024 - Section B - Question 14 - Part (b)|LC008ALP000EV.pdf|Q14",
+      "classical-studies|classical-studies-higher-world-of-heroes|2024 - Section B - Question 14 - Part (a)|LC008ALP000EV.pdf|Q14",
+      "classical-studies|classical-studies-higher-world-of-heroes|2024 - Section B - Question 14 - Part (b)|LC008ALP000EV.pdf|Q14",
+      "classical-studies|classical-studies-ordinary-funerary-practices|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-greek-drama|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-philosophy|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-power-and-identity|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-roman-spectacle|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-temples|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+      "classical-studies|classical-studies-ordinary-world-of-heroes|2025 - Section B - Question 13|LC008GLP000EV.pdf|Q13"
+    ],
+    "removed": [],
+    "allOtherSubjectsUnchanged": true,
+    "reason": "Accepted2024 HigherQ14 mythology/philosophy and2025 OrdinaryQ13 mythology filings replace discovery headings; no discovery-row edits."
+  },
+  "canonicalCards": 731,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 765,
+    "excluded": 9,
+    "open": 1825
+  },
+  "tests": {
+    "distinctPassed": 1179,
+    "suites": 53,
+    "initialPassed": 1171,
+    "initialFailed": 8,
+    "correctedAffectedRerunPassed": 71,
+    "affectedSuites": 4,
+    "skipped": 0,
+    "atlasPresenceSeparatePassed": 1
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "unchangedAcceptedInputs": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "1c96b452fce2bc8c116ffe134c20405dac6d9e9d7cebde7c591f487e13a45812",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "d32d14795cb84e350dcd0aa017a3245232e9867704f72c7b6d8abe9f56968f1d",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "utils/markBankPublishedAllocations.mjs",
+      "sha256": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "sha256": "84d0e97d47a4215b7ad1e697d652aa76c0700581311048d571ae1debb04f04b9",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6"
+    }
+  ],
+  "baselineExit120": "Expected incomplete subject; no completion claim.",
+  "rawLogs": [
+    {
+      "file": "merge.log",
+      "sha256": "f9ecdb3556ea2f6ba0c7333d9c74323249df1ae24521f0d7d2cff865484233c1"
+    },
+    {
+      "file": "test-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "test-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "test-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "test-successor/union-tests.log",
+      "sha256": "b951b30a7866286baa11a50118bc908b003e396b3b5c32d281ec382b73109f88"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "2c0537b848c1260f58c061c1e5f3afae012dc6c0fc554a28e2226934e0257ab9"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "e533c1adf886b2e8d98149377a74ec0474a2c2822eae6cbe5c90aada0234a840"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "9cc070925cc5a912cbfa4fe7269f5fda8cb2220107fa106e9d1c80ce2058b6a3"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "6d0157904f89316e626af76a38c5005c15ca74e6d81ba3b9e720463f5cbb293a"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "a67ba9a79fc896c077d3d776fd6b351e082489906669cfa9d217656da5e2d337"
+    },
+    {
+      "file": "union-parity-regenerate.log",
+      "sha256": "59ee38c6565d2ad5a52adf413d46f7f2021dd85beefa49d6e3bbf4b4386ee57c"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "d89e1870b61961749b810a883f483caaf0282105c4f878740288562fbcb80257"
+    }
+  ],
+  "wholeVisual": {
+    "sha256": "be8cd24a4e1d19fea938e835adefdb60f278fe954aee7defd7cec960b486e415",
+    "nativeSheetsActuallyViewed": 186,
+    "rawCaptures": 2346,
+    "distinctImagesRepresented": 1474,
+    "browserCasesPassed": 80
+  },
+  "independentPredecessorBinding": {
+    "file": "classical515-8b4e-independent-owner-whole-binding-20261203.json",
+    "sha256": "780022df4d7f010721c3f665a40379ada7a4147bb0a90089a07cc8dc8f810039"
+  },
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for513 owner and independent live acceptance; latest-head required CI and independent integration binding. No QA/design merge."
+}

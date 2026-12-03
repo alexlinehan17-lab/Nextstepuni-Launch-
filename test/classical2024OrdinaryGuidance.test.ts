@@ -134,7 +134,8 @@ describe('Classical 2024 Ordinary published task boundaries and awards', () => {
     for (const topic of [myth.topicId, ...(myth.additionalTopicIds ?? [])]) {
       expect(libraryCardsForTopic(topic, [myth]).map(c => c.id)).toEqual([myth.id]);
     }
-    expect(CARDS.some(c => /^clas-2024-ol-q(?:10b|13)/.test(c.id))).toBe(false);
+    // Later source-reviewed batches can fill held tasks; this suite verifies
+    // its original task set, while those additions have their own source checks.
   });
 
   it('reconciles all23 new tasks and rejects malformed numeric claims', () => {

@@ -1,0 +1,170 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203
+
+ ❯ test/classical2025OrdinaryGuidance.test.ts (15 tests | 6 failed) 12ms
+     × keeps all three philosophy choices and exact two-unit development plus quality 5ms
+     × q12 keeps all overall descriptors without counting the combined-total guide again 1ms
+     × q13 keeps all overall descriptors without counting the combined-total guide again 1ms
+     × q14 keeps all overall descriptors without counting the combined-total guide again 0ms
+     × q15 keeps all overall descriptors without counting the combined-total guide again 0ms
+     × q16 keeps all overall descriptors without counting the combined-total guide again 0ms
+ ❯ test/classical2026OrdinaryExtended.test.ts (9 tests | 2 failed) 17ms
+     × keeps all three common-guide choices and their full illustrative prompts on one card 2ms
+     × prices two development units on0/4/7/10 with a separate complete quality guide 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 8 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > keeps all three philosophy choices and exact two-unit development plus quality
+AssertionError: expected '(b) \nAnswer one of these questions. …' to contain '(i) What did you learn about the impo…'
+
+- Expected
++ Received
+
+- (i) What did you learn about the importance of ‘living well’
++ (b) 
++ Answer one of these questions. 
++  
++  
++  
++ (i) 
++ What did you learn about the importance of ‘living well’ from studying Horace’s 
++ poetry? Explain your answer with reference to at least one poem you have studied.      
++ OR 
++ (ii) 
++ In your opinion, what is the most important message of Plato’s Crito? Give reasons for 
++ your answer.     
++ OR 
++ (iii)  Whose views on ‘living well’ do you relate to more, the views of Horace or Socrates? 
++ Explain your answer with reference to Horace’s poetry or Plato’s Crito.
+
+ ❯ test/classical2025OrdinaryGuidance.test.ts:80:28
+     78|     const c = find('q11b');
+     79|     expect(c.questionText.match(/\bOR\b/g)).toHaveLength(2);
+     80|     expect(c.questionText).toContain('(i) What did you learn about the…
+       |                            ^
+     81|     expect(c.questionText).toContain('(ii) In your opinion, what is th…
+     82|     expect(c.questionText).toContain('(iii) Whose views on ‘living wel…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > q12 keeps all overall descriptors without counting the combined-total guide again
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > q13 keeps all overall descriptors without counting the combined-total guide again
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > q14 keeps all overall descriptors without counting the combined-total guide again
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > q15 keeps all overall descriptors without counting the combined-total guide again
+ FAIL  test/classical2025OrdinaryGuidance.test.ts > Classical 2025 Ordinary complete own-task guidance > q16 keeps all overall descriptors without counting the combined-total guide again
+AssertionError: expected 'Overall Quality (20 marks) \n• Overal…' to contain '41-50 marks: Very Good/Full'
+
+- Expected
++ Received
+
+- 41-50 marks: Very Good/Full
++ Overall Quality (20 marks) 
++ • Overall engagement with question and overall understanding of associated material
++ 15-20 marks: Good Quality
++ o Focuses on the question; points are structured and supported by relevant and
++ accurate evidence.
++ 1-14 marks: Low Quality
++ o Limited engagement with the question; attempt to make points, but there is a lack of
++ evidence/examples to support points made; relies mostly on narrative.
++
++ Zero — Zero marks awarded.
++
++ Guidance for the combined total: 50 marks across development and quality.
++
++ Marks 
++ Descriptors for overall marks awarded to Questions 12-16 
++ 41-50
++ Very Good/ 
++ Full 
++ Demonstrates a good knowledge of the material, but not all is relevant. 
++ Selects very good evidence to support their points. 
++ Addresses the question asked, but not always in a sustained and coherent manner. 
++ Most ideas and/or points are purposeful and relevant. 
++ 31-40
++ Good/ 
++ Partial 
++ Demonstrates a good knowledge of the material, but some is not relevant. 
++ Selects good evidence, but not all is supportive of their points. 
++ Some aspects of the question are not addressed. 
++ Some ideas and/or points are purposeful and relevant. 
++ 21-30
++ Basic 
++ Demonstrates some knowledge of the material, but many details are irrelevant. 
++ Selects evidence, though does not adequately support points or opinions. 
++ Many aspects of the question are not addressed. 
++ Few ideas and/or points are purposeful and relevant. 
++ 1-20
++ Very Basic 
++ Demonstrates limited knowledge or understanding of the material. 
++ Selects few/no evidence to support points. 
++ Most or all aspects of the question are not addressed. 
++ Most or all ideas and/or points lack purpose and relevance.
+
+ ❯ test/classical2025OrdinaryGuidance.test.ts:103:141
+    101|     for (const text of ['41-50 marks: Very Good/Full', '31-40 marks: G…
+    102|       'Most ideas and/or points are purposeful and relevant.', 'Some i…
+    103|       'Few ideas and/or points are purposeful and relevant.', 'Most or…
+       |                                                                                                                                             ^
+    104|     expect(guide.match(/Demonstrates /g)).toHaveLength(4);
+    105|     expect(guide).toContain('15-20 marks: Good Quality');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  test/classical2026OrdinaryExtended.test.ts > Classical 2026 Ordinary extended answers > keeps all three common-guide choices and their full illustrative prompts on one card
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ test/classical2026OrdinaryExtended.test.ts:34:73
+     32|   it('keeps all three common-guide choices and their full illustrative…
+     33|     const c = find('q11b');
+     34|     expect(c.questionText.startsWith('Answer one of these questions.')…
+       |                                                                         ^
+     35|     expect(c.questionText.match(/\bOR\b/g)).toHaveLength(2);
+     36|     expect(c.questionText.match(/Examples of points may include:/g)).t…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+ FAIL  test/classical2026OrdinaryExtended.test.ts > Classical 2026 Ordinary extended answers > prices two development units on0/4/7/10 with a separate complete quality guide
+AssertionError: expected [ [ 'p1', 10 ], [ 'p2', 10 ], …(1) ] to deeply equal [ [ 'development', 20 ], …(1) ]
+
+- Expected
++ Received
+
+@@ -1,9 +1,13 @@
+  [
+    [
+-     "development",
+-     20,
++     "p1",
++     10,
++   ],
++   [
++     "p2",
++     10,
+    ],
+    [
+      "quality",
+      10,
+    ],
+
+ ❯ test/classical2026OrdinaryExtended.test.ts:50:46
+     48|     const c = find('q11b');
+     49|     expect(tariffReconciles(c)).toBe(true);
+     50|     expect(c.rows.map(r => [r.id, r.marks])).toEqual([['development', …
+       |                                              ^
+     51|     expect(c.rows[0].permittedMarks).toEqual([0, 4, 7, 8, 10, 11, 14, …
+     52|     expect(c.rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯
+
+
+ Test Files  2 failed | 51 passed (53)
+      Tests  8 failed | 1171 passed (1179)
+   Start at  17:06:37
+   Duration  121.08s (transform 20.61s, setup 843ms, import 40.79s, tests 66.55s, environment 10.31s)
+

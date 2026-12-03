@@ -67,7 +67,10 @@
       "files": 44,
       "runtimeImported": false,
       "independentSourceReview": "PASS_EXACT_SOURCE_WITH_EXPOSURE_DISCLOSURES",
-      "independentExactSourceReceiptSha256": "7b57a9f49869b79b26eebca6a3e580d89e913c0ad59b4205a88713798cd918d2"
+      "independentExactSourceReceiptSha256": "7b57a9f49869b79b26eebca6a3e580d89e913c0ad59b4205a88713798cd918d2",
+      "sourceCoordinateStatus": "HISTORICAL_XYWH_REJECTED_FOR_RUNTIME_USE_CORRECTION_REQUIRED",
+      "coordinateSuccessor": "ordinary-coordinate-correction/independent-owner-successor-binding.json",
+      "coordinateSuccessorSha256": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1"
     },
     {
       "packet": "2025-ordinary-extended",
@@ -76,7 +79,10 @@
       "files": 46,
       "runtimeImported": false,
       "independentSourceReview": "PASS_EXACT_SOURCE_WITH_EXPOSURE_DISCLOSURES",
-      "independentExactSourceReceiptSha256": "2ead9dc61f1d8d0eebab7c5b7b197c9d3b065830d3a67cd288999a1fbeaa19ac"
+      "independentExactSourceReceiptSha256": "2ead9dc61f1d8d0eebab7c5b7b197c9d3b065830d3a67cd288999a1fbeaa19ac",
+      "sourceCoordinateStatus": "HISTORICAL_XYWH_REJECTED_FOR_RUNTIME_USE_CORRECTION_REQUIRED",
+      "coordinateSuccessor": "ordinary-coordinate-correction/independent-owner-successor-binding.json",
+      "coordinateSuccessorSha256": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1"
     }
   ],
   "rootMappings": [
@@ -2575,8 +2581,47 @@
       "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/independent-review/scheme-3.png",
       "sha256": "f38cc4dfbe3ada803e8b25148d53c441482101b39b1de5b554c735115f2fd1c8",
       "bytes": 136596
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/source-region-correction/coordinate-contract.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/owner-coordinate-contract.json",
+      "sha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9",
+      "bytes": 48472
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-crop-endpoint-contract-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-endpoint-contract.json",
+      "sha256": "d537e28a7d7b737df42d0cf08b276a402a3dd544a257b03375a744a9ee236d3d",
+      "bytes": 35053
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-owner-crop-successor-binding-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-owner-successor-binding.json",
+      "sha256": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1",
+      "bytes": 1212
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-source-crop-contract-sibling-check-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-other-seven-packets-check.json",
+      "sha256": "f6fa1d1614b5964bf00a40806938cf7cea1f641886563f1a6f69c0aa4ef9fc34",
+      "bytes": 23467
     }
   ],
   "originalPdfCount": 18,
-  "updatedAt": "2026-12-03T14:50:18.789934+00:00"
+  "updatedAt": "2026-12-03T15:58:34.502571+00:00",
+  "coordinateCorrections": {
+    "packets": [
+      "2025-ordinary-extended",
+      "2026-ordinary-extended"
+    ],
+    "uniqueOriginalRectangles": 27,
+    "correctedRuntimeReferences": 65,
+    "affectedCards": 12,
+    "requiredEncoding": "normalized x0,y0,x1,y1",
+    "implementationPullRequest": 515,
+    "correctedImplementationHead": "097bba85fe5e6681edf80f77c230770d0c686029",
+    "correctedCombined16CardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+    "historicalProposalBytesRetained": true,
+    "currentScope": "Source coordinate correction only; owner whole Ordinary visuals and release gates are separate and still open."
+  }
 }

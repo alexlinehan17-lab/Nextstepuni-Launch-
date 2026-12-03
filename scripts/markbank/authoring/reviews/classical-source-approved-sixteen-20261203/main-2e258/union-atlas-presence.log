@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  17:06:11
+   Duration  22.54s (transform 19.18s, setup 52ms, import 1.51s, tests 20.58s, environment 342ms)
+

@@ -1,0 +1,715 @@
+{
+  "at": "2026-12-03T15:25:30.971266+00:00",
+  "status": "SEVEN_SIBLING_PACKETS_MATCH_RENDERER_ENDPOINTS_TWO_ORDINARY_PACKETS_REQUIRE_CORRECTION",
+  "sourceEvidenceCommit": "73b40782ee88ff7ab9b523d94d2eb79b7966f557",
+  "packets": [
+    {
+      "packet": "2023-ordinary-extended",
+      "regionManifestSha256": "0aaf7ffe9573e7a2d5c892aa0fc87a873e02bf9886185c7af147d76e25a1ba47",
+      "checks": [
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q11b-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "extended-allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "extended-development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "extended-quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "overall-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 10,
+      "positiveEndpoints": 10,
+      "exactTextMatches": 10
+    },
+    {
+      "packet": "2023-higher-extended",
+      "regionManifestSha256": "126e355e594a8ee049ae20a4d279d2bdd7070262eb1495358de0b6f59e86a457",
+      "checks": [
+        {
+          "key": "q11b-quotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "unit-example",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 14,
+      "exactTextMatches": 14
+    },
+    {
+      "packet": "2024-ordinary-remaining",
+      "regionManifestSha256": "d4667ee40899a3d5237d76028cfdd56adba7f92a62fd494899c7c2717d1d90c7",
+      "checks": [
+        {
+          "key": "q10a-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q10b-instruction",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "alexander-1",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "alexander-2",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "caesar-1",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "caesar-2",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q10a-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q10b-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 14,
+      "exactTextMatches": 14
+    },
+    {
+      "packet": "2024-higher-extended",
+      "regionManifestSha256": "e919170a2808b94224e774c8410783cf0dd4820a7dd37c1b9550e5fc1aeffbb5",
+      "checks": [
+        {
+          "key": "q11b-quotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "unit-example",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 14,
+      "exactTextMatches": 14
+    },
+    {
+      "packet": "2025-higher-extended",
+      "regionManifestSha256": "1a04229ffa4694fd76321a0ca4dabda9e18067cd1f884796cc98ff06d2f771d8",
+      "checks": [
+        {
+          "key": "q11b-quotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "unit-example",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 14,
+      "exactTextMatches": 14
+    },
+    {
+      "packet": "2025-remaining-stimulus",
+      "regionManifestSha256": "8987588d375d12fe9b306c68e5c0868c05304c1ef90317938e269e1586288fd2",
+      "checks": [
+        {
+          "key": "hl7-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl7-maps",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl7-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl9c-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl9c-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol3c-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol3c-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl10b-common",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl10b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl10b-optional-drawing",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl10b-image-h",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "hl10b-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol6-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol6-maps",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol6-guidance",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ol6-indicative-material",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "higher-zero",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "ordinary-zero",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 18,
+      "positiveEndpoints": 18,
+      "exactTextMatches": 18
+    },
+    {
+      "packet": "2026-higher-extended",
+      "regionManifestSha256": "74b1388bb7fedbd433df66402a11d4371d960bfc83605fd7ca77b38c7d305236",
+      "checks": [
+        {
+          "key": "q11b-quotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "allocation-conditions",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "unit-example",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": true
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 14,
+      "exactTextMatches": 14
+    },
+    {
+      "packet": "2026-ordinary-extended",
+      "regionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "checks": [
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-allocation",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-development",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-quality",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        }
+      ],
+      "regions": 13,
+      "positiveEndpoints": 4,
+      "exactTextMatches": 0
+    },
+    {
+      "packet": "2025-ordinary-extended",
+      "regionManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "checks": [
+        {
+          "key": "q11b-question",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q12-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q13-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q14-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q15-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q16-question",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-allocation",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-development",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "q11b-quality",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "optional-allocation",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "development",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "quality",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "combined-descriptors",
+          "positiveEndpointExtent": true,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        },
+        {
+          "key": "zero-annotation",
+          "positiveEndpointExtent": false,
+          "endpointExtractedTextMatchesOriginalReviewedCrop": false
+        }
+      ],
+      "regions": 14,
+      "positiveEndpoints": 3,
+      "exactTextMatches": 0
+    }
+  ],
+  "otherSevenRegionsVerified": 98,
+  "scope": "Original PDF hashes and exact normalized-endpoint crop text independently re-extracted. Not a new visual inspection or a release acceptance; two affected Ordinary packets are superseded through the separate endpoint correction."
+}
