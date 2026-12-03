@@ -13328,4 +13328,104 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2024-ol-q13", topicId: "classical-studies-3-2", conceptId: "complete-extended-response-13",
+    section: "B", questionRef: "2024 OL Q13",
+    questionText: "Answer (a) and (b).\n\n(a) Describe two responsibilities that women had in ancient Greek or Roman funerary practices.\n\n(b) Explain the importance of funerary practices in ancient Greece or Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    conditionalMarks: {"requirements":[{"id":"part-a","label":"My answer addresses part (a): Describe two responsibilities that women had in ancient Greek or Roman funerary practices."},{"id":"part-b","label":"My answer addresses part (b): Explain the importance of funerary practices in ancient Greece or Rome."}],"sourceText":"NB: Subdivided questions, such as Question 13 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than one unit of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.","rows":[{"rowId":"development","maximumWithoutAll":15,"guidanceWithoutAll":"Until both parts are addressed, assess only one unit of development, from 0 to 15. Do not add several units; 15 is a ceiling, not automatic credit."},{"rowId":"quality","maximumWithoutAll":14,"guidanceWithoutAll":"Until both parts are addressed, assess overall quality within the Low Quality range, from 0 to 14."}]},
+    rows: [
+    { id: "development", kind: "criterion", verbatim: "Development of material required to fully answer the question", marks: 30, contextNote: "Questions 12 – 16: 50 marks\nEach of these questions has the same marking scheme, which is divided between two components:\n\n• Development of material required to fully answer the question (30 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than one unit of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (30 marks)\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n11-15 marks for a well-developed point\n8-10 marks for a developed point\n1-7 marks for a basic point\n\nZero — Zero marks awarded.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30] },
+    { id: "quality", kind: "criterion", verbatim: "Overall quality of the answer", marks: 20, contextNote: "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n15-20 marks: Good Quality\no Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-14 marks: Low Quality\no Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 12-16\n\n41-50 Very Good/ Full\nDemonstrates a good knowledge of the material, but not all is relevant.\nSelects very good evidence to support their points.\nAddresses the question asked, but not always in a sustained and coherent manner.\nMost ideas and/or points are purposeful and relevant.\n\n31-40 Good/ Partial\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points.\nSome aspects of the question are not addressed.\nSome ideas and/or points are purposeful and relevant.\n\n21-30 Basic\nDemonstrates some knowledge of the material, but many details are irrelevant.\nSelects evidence, though does not adequately support points or opinions.\nMany aspects of the question are not addressed.\nFew ideas and/or points are purposeful and relevant.\n\n1-20 Very Basic\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support points.\nMost or all aspects of the question are not addressed.\nMost or all ideas and/or points lack purpose and relevance.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "PRINTED QUESTION",
+          "title": "The printed question and necessary context",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.09,
+                            0.205,
+                            0.92,
+                            0.311
+                      ]
+                }
+          ],
+          "sourceFileid": "LC008GLP000EV",
+          "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+          "presentationNote": "The original printed material required for this question."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-question",
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "The original marking guidance for this question",
+                "pages": [
+                      11,
+                      12,
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.105,
+                                  0.91,
+                                  0.391
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.42,
+                                  0.9,
+                                  0.636
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.09,
+                                  0.636,
+                                  0.9,
+                                  0.833
+                            ]
+                      },
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.045,
+                                  0.107,
+                                  0.91,
+                                  0.535
+                            ]
+                      },
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.25,
+                                  0.35,
+                                  0.89,
+                                  0.38
+                            ]
+                      }
+                ],
+                "sourceFileid": "LC008GLP000EV",
+                "attribution": "SEC Leaving Certificate Classical Studies 2024 Ordinary Level — © State Examinations Commission.",
+                "presentationNote": "The original printed material required for this question.",
+                "documentKind": "scheme"
+          }
+    ],
+  } as SecCard,
 ];

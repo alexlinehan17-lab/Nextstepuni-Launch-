@@ -1,0 +1,7 @@
+{
+  "acceptedQA": "62052001b7401cf4d070a16486c83e6b8cd97294",
+  "acceptedSessionSha256": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+  "sourceSessionSha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+  "sourceSessionExactlyAcceptedImplementation120698": true,
+  "basis": "Reuse exact independently accepted620 approved-frame Session; helper/current types and canonical cards copied exactly from committed source. Frame26files remain55f6."
+}

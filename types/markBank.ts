@@ -654,6 +654,9 @@ export interface SecPointCardBase extends SecCardBase {
     requirements: Array<{ id: string; label: string }>;
     sourceText: string;
     rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;
+    /** A published limit on the number of credited units, not their summed marks.
+     * Units retain their own scalar award ranges; zero does not use a unit. */
+    unitGroups?: Array<{ rowIds: string[]; maximumPositiveWithoutAll: number; guidanceWithoutAll: string }>;
   };
   /** Source-reviewed examples for a whole-response assessment. These rows are
    * reading material, not required parts or individually claimable answers. */
