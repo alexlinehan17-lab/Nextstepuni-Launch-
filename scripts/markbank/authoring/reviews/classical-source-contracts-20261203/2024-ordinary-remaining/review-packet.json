@@ -11,5 +11,8 @@
   "sourceRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/regions.json",
   "audit25": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/audit-25-source-checks.json",
   "questionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/question-text-verification.json",
-  "runtimeGates": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/runtime-gates.json"
+  "runtimeGates": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/runtime-gates.json",
+  "componentLabelSuccessor": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-component-label-successor.json",
+  "exactProposalSha256": "5a5e1e8f3e9acae04b2e5c5cae06d18aabadbab625e17cf907ea1a6ba6b33535",
+  "instructionsForSuccessor": "Independently verify only four row labels now quote Alexander/Caesar as printed in schemePDF9. Exact question slots,6+4 each,fullguidance andallotherfields unchanged. Originalaccepted3c932 retained; no compiler/source validation bypass."
 }
