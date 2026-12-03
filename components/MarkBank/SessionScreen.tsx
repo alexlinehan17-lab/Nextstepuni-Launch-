@@ -99,6 +99,7 @@ import WaysInPanel, {
 } from './WaysInPanel';
 import SourceMaterialReader from './SourceMaterialReader';
 import PoliticsRubricPanel, { politicsMarks, type PoliticsScoreId } from './PoliticsRubricPanel';
+import { politicsPlacementComplete } from './politicsScoring';
 import PhysicalEducationRubricPanel from './PhysicalEducationRubricPanel';
 import ArtRubricPanel from './ArtRubricPanel';
 import { artMarks, artScoreId, type ArtScoreId } from './artScoring';
@@ -467,7 +468,13 @@ export function committedRoute(
   // were scored on; a menu pick commits only where nothing is ticked.
   for (let i = 0; i < card.rows.length; i++) {
     const r = card.rows[i];
-    if (r.route && isClaimed(claims, rowId(r, i))) return r.route;
+    if (r.route && !r.parts?.length && isClaimed(claims, rowId(r, i))) return r.route;
+  }
+  // Component controls store their awards under the part IDs, not the row.
+  // Positive credit commits that route; clearing every part to zero releases it.
+  for (let i = 0; i < card.rows.length; i++) {
+    const r = card.rows[i];
+    if (r.route && partsMarksClaimed(r, rowId(r, i), claims) > 0) return r.route;
   }
   for (let i = 0; i < card.rows.length; i++) {
     const r = card.rows[i];
@@ -475,6 +482,38 @@ export function committedRoute(
     if (r.route && menuPicks(r, picks, id) > 0) return r.route;
   }
   return null;
+}
+
+/** Numeric controls need an explicit valid award, including a deliberate zero.
+ * Unchecked points and unchosen menu options retain their existing meaning. */
+export function numericPlacementComplete(
+  card: SecPointCard,
+  claims: Record<string, RowClaim>,
+  picks: Record<string, number[]> = {},
+): boolean {
+  if (!showsRowMarks(card)) return true;
+  const awarded = (id: string, permitted: number[]) => claims[id] === 'yes'
+    || (typeof claims[id] === 'number' && permitted.includes(claims[id] as number));
+  const numeric = (row: MarkRow) => Boolean(row.parts?.length || row.permittedMarks?.length);
+  const complete = (row: MarkRow, id: string) => {
+    // A published dependency can make this control unavailable and worth zero.
+    if (row.dependsOn && (claims[row.dependsOn] ?? 'no') === 'no') return true;
+    if (row.parts?.length) return row.parts.every(part => awarded(partClaimId(id, part.id), part.permittedMarks));
+    return !row.permittedMarks || awarded(id, row.permittedMarks);
+  };
+  const rows = card.rows.map((row, i) => ({ row, id: rowId(row, i) }))
+    .filter(({ row }) => !isNoticeRow(row, card.rows) && numeric(row));
+  if (!rows.filter(({ row }) => !row.route).every(({ row, id }) => complete(row, id))) return false;
+  if (card.questionBonus && numeric(card.questionBonus)
+    && !complete(card.questionBonus, card.questionBonus.id)) return false;
+  const routed = rows.filter(({ row }) => row.route);
+  if (!routed.length) return true;
+  const route = committedRoute(card, claims, picks);
+  if (route) return routed.filter(({ row }) => row.route === route).every(({ row, id }) => complete(row, id));
+  // A completely assessed zero-credit route has no positive claim to commit it.
+  // It is still assessed; untouched alternative routes need no invented zero.
+  return [...new Set(routed.map(({ row }) => row.route))].some(candidate =>
+    routed.filter(({ row }) => row.route === candidate).every(({ row, id }) => complete(row, id)));
 }
 
 export function marksClaimed(
@@ -2717,30 +2756,34 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
      would wrap the bar and push the grade buttons around. */
   const unclaimedNames = unclaimed.slice(0, 3);
   const unclaimedMore = unclaimed.length - unclaimedNames.length;
-  const suggested = assessmentCard
-    ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'
-      : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)
-    : 'shaky';
   const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)
     && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {
       const value = claims[partClaimId(row.id, part.id)];
       return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));
     })));
+  const numericAssessmentPending = Boolean(assessmentCard && isPointCard(assessmentCard)
+    && !numericPlacementComplete(assessmentCard, claims, picks));
+  const assessmentPending = numericAssessmentPending || allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
+    && assessmentCard.rubric.system === 'politics' && !politicsPlacementComplete(assessmentCard.rubric, rubricScores));
+  const suggested = numericAssessmentPending ? 'shaky' : assessmentCard
+    ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'
+      : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)
+    : 'shaky';
   const reportAssessment = embedded?.onAssessment;
   useEffect(() => {
     if (!reportAssessment || !card) return;
     reportAssessment({
-      cardId: card.id, grade: suggested, marksClaimed: allocationPlacementPending ? 0 : got,
-      marksAvailable: allocationPlacementPending ? 0 : reportableTotal(card), touched: schemeInteracted && !allocationPlacementPending,
+      cardId: card.id, grade: suggested, marksClaimed: assessmentPending ? 0 : got,
+      marksAvailable: assessmentPending ? 0 : reportableTotal(card), touched: schemeInteracted && !assessmentPending,
     });
-  }, [reportAssessment, card, suggested, got, schemeInteracted, allocationPlacementPending]);
+  }, [reportAssessment, card, suggested, got, schemeInteracted, assessmentPending]);
   /* A History essay is placed in two halves, paragraph by paragraph and then
      as a whole. Until the whole answer is placed on an OE band its marks are a
      running total, and a grade suggested from them preselected "Missed it"
      after two paragraphs. Every other rubric is placed in one go. */
   /* A translation is marked unit by unit: a grade suggested before every unit
      is marked would read the unmarked units as wrong. */
-  const placementPending = allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
+  const placementPending = assessmentPending || Boolean(assessmentCard && isRubricCard(assessmentCard)
     && ((assessmentCard.rubric.system === 'history-essay'
       && !historyEssayPlacementComplete(assessmentCard.rubric, rubricScores))
     || (assessmentCard.rubric.system === 'translation'
@@ -2878,7 +2921,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const commit = useCallback((grade: MarkBankGrade) => {
     if (!card || mediaBlocked) return;
     if (studyReview) {
-      advanceStudy({ cardId: card.id, grade, marksClaimed: allocationPlacementPending ? 0 : got, marksAvailable: referenceAnswer || allocationPlacementPending ? 0 : total });
+      advanceStudy({ cardId: card.id, grade, marksClaimed: assessmentPending ? 0 : got, marksAvailable: referenceAnswer || assessmentPending ? 0 : total });
       return;
     }
     const gradedCards: SecCard[] = hasCombinedListeningAssessment
@@ -2891,8 +2934,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       return {
         cardId: member.id,
         grade,
-        marksClaimed: allocationPlacementPending ? 0 : memberGot,
-        marksAvailable: allocationPlacementPending ? 0 : reportableTotal(member),
+        marksClaimed: assessmentPending ? 0 : memberGot,
+        marksAvailable: assessmentPending ? 0 : reportableTotal(member),
       } satisfies SessionCardResult;
     });
     let words: string | void;
@@ -2941,7 +2984,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     if (position + 1 >= nextQueue.length) onFinish(nextResults);
     else setPosition(position + 1);
   }, [
-    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, allocationPlacementPending,
+    card, got, hasCombinedListeningAssessment, listeningAssessmentCards, assessmentPending,
     rubricScores, onGrade, results, queue, position, onFinish, studyReview, advanceStudy, total, referenceAnswer, mediaBlocked,
   ]);
 
@@ -3836,10 +3879,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         )}
 
       {studyReview && <div className="sq-question-actions">
-        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? referenceAnswer ? 'Compare your answer with the published guidance. Marks are not calculated for this task.' : allocationPlacementPending ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
+        <span aria-live="polite">{revisit ? 'Reviewing your answers' : mediaBlocked ? 'No attempt will be saved.' : revealed ? referenceAnswer ? 'Compare your answer with the published guidance. Marks are not calculated for this task.' : assessmentPending ? 'Assessment not finished. You can continue without assessed marks.' : `${got} / ${total} self-assessed marks` : 'Try the question before revealing the scheme.'}</span>
         <div>
           {!revisit && <UiButton size="lg" onClick={() => advanceStudy()}>Skip question</UiButton>}
-          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(allocationPlacementPending ? 'shaky' : suggested)}>
+          {revealed && (!mediaBlocked || revisit) && <UiButton kind="main" size="lg" onClick={() => revisit ? advanceStudy() : commit(assessmentPending ? 'shaky' : suggested)}>
             {position + 1 < queue.length ? 'Next question' : revisit ? 'Back to summary' : 'See review summary'}
           </UiButton>}
         </div>
@@ -3915,6 +3958,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           : hasMarkChoices
                             ? <>{marksOnly ? 'No marks selected yet.' : 'Nothing selected yet.'} Use the guidance above for a mark-based suggestion, or choose your own grade now.</>
                             : <>No points selected yet. Select them above for a mark-based suggestion, or choose your own grade now.</>
+                      : numericAssessmentPending && !allocationPlacementPending
+                        ? <>Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.</>
                       : isRubricCard(assessmentCard)
                         ? placementPending
                           ? assessmentCard.rubric.system === 'translation'

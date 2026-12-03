@@ -6,53 +6,7 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  release-deck-provenance:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          ref: 855d3a8258b6a7cc256ce6f5728394cc35415f3c
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Verify the exact release deck with the full source asset checkout
-        run: npx --no-install vitest run test/markBankDeck.test.ts test/curriculumRegistry.test.ts test/markBankCardPreservation.test.ts test/classical2010HigherAthens.test.tsx test/markBankPublishedAllocations.test.tsx test/markBankProseResponseSlots.test.tsx test/classicalStudiesExamTopics.test.ts test/markBankReferenceGuidance.test.tsx test/markBankUnlistedOnlyAnswers.test.tsx test/markBankSourceMaterialReader.test.tsx test/markBankSourceDocument.test.ts test/cropViewExactScale.test.tsx --maxWorkers=1
-  classical-review:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - name: Verify own scheme gating in the approved frame
-        run: npx --no-install vitest run test/topicPracticeLaunch.test.tsx test/classical2010HigherAthens.test.tsx test/markBankPublishedAllocations.test.tsx test/markBankProseResponseSlots.test.tsx test/classicalStudiesExamTopics.test.ts test/vaultDeepLink.test.ts test/atlasModelLink.test.ts test/markBankReferenceGuidance.test.tsx test/markBankUnlistedOnlyAnswers.test.tsx test/markBankSourceMaterialReader.test.tsx test/cropViewExactScale.test.tsx --maxWorkers=1
-      - name: Install isolated browser tools
-        run: |
-          npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
-          node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Review six 2010 Higher Athens tasks with complete guidance and explicit published allocations
-        run: |
-          cp classical-review-inputs/athens2010-higher.ts.txt components/MarkBank/cards/classical-studies/higher.ts
-          cp classical-review-inputs/athens2010-ordinary.ts.txt components/MarkBank/cards/classical-studies/ordinary.ts
-          node classical-review-inputs/verify-browser.mjs
-        env:
-          PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-review
-          CLASSICAL_BATCH: higherAthens2010
-      - name: Upload screenshots and findings
-        if: always()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
-        with:
-          name: classical-approved-design-review
-          path: ${{ runner.temp }}/classical-review
-          retention-days: 7
-  roman-guidance-review:
+  numeric-approved-review:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -62,20 +16,31 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Verify the exact callback guards in the approved component
+        run: npx --no-install vitest run test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx test/markBankPublishedAllocations.test.tsx --maxWorkers=1
+      - name: Verify unchanged current approved frame and bounded behavior replay
+        run: |
+          python3 - <<'PYTHON'
+          import json,hashlib,pathlib
+          report=json.load(open('classical-review-inputs/current-design-numeric-20261203.json'))
+          for file,expected in report['exactCurrentFrameFiles'].items():
+            assert hashlib.sha256(pathlib.Path(file).read_bytes()).hexdigest()==expected,file
+          replay=json.load(open('classical-review-inputs/numeric-completeness-integration-20261203.json'))
+          assert hashlib.sha256(pathlib.Path('components/MarkBank/SessionScreen.tsx').read_bytes()).hexdigest()==replay['qaSessionAfter']
+          PYTHON
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Verify every Roman guidance row, option and response slot above the footer
-        run: node classical-review-inputs/verify-guidance-scroll.mjs
+      - name: Verify normal and Study incomplete, zero and complete assessment in four modes
+        run: node classical-review-inputs/verify-numeric-assessment.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-guidance
-          CLASSICAL_BATCH: higherRoman2010
-      - name: Upload actual guidance viewports and findings
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-numeric
+      - name: Retain actual viewports and callback evidence
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-roman-guidance-review
-          path: ${{ runner.temp }}/classical-guidance
+          name: classical-approved-numeric-assessment
+          path: ${{ runner.temp }}/classical-numeric
           retention-days: 7
