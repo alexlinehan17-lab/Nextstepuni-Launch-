@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-03T19:41:46.918986+00:00",
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "sourceSha256": "1b8386e74df8e0fc9944c3332e478c400d6042bd179200299ce5797173c9cdcc",
+  "inputs": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/business-inputs.json",
+      "sha256": "32c0613fad8a43b1af4147f81caba142be1ffa3b66db91fd1abb493af6c1df9f",
+      "cards": 31,
+      "documents": 40
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/classical-studies-inputs.json",
+      "sha256": "5f4208b5e3ceb57402c057b7f9aa453a2ad1ca061467aac2dc47f208e2fb2f4e",
+      "cards": 6,
+      "documents": 2
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/music-inputs.json",
+      "sha256": "2998be1715938f029f38f35527d5849a3b585a341df376a9dc256ebb37a947de",
+      "figures": 132
+    }
+  ],
+  "helpers": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/verify-reviewed-card-public-links-20261203.mjs",
+      "sha256": "099552ec22459c99b0a4142a4e8114dbb4e610289d6462ec9f192b20c374da7f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/verify-music-public-figures-20261203.mjs",
+      "sha256": "38524a396432e1f13d1b918d0676d43e99e18680a0bb6355d7e12483155e7c77"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/capture-live-with-route-hashes.mjs",
+      "sha256": "26eeb8b217697888a14e15ed8e2c1198e37ce67f518dc04ccfeef026f2e5669d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/live-modules.mjs",
+      "sha256": "d8686b880020a7b1d299c37cc2e8a6e5f802889bbf66ca98a3a90b5a290d5870"
+    }
+  ],
+  "externalLiveModulePath": "/Users/alexlinehan/Documents/Nextstepuni-Topic-Atlas-Serving-20261202/scripts/markbank/serving-audit/live-modules.mjs",
+  "externalLiveModuleSha256": "d8686b880020a7b1d299c37cc2e8a6e5f802889bbf66ca98a3a90b5a290d5870",
+  "scope": "37 reviewed own-card routes,42 unique original PDFs,132 Music figures; full95-deck owner runtime check separate. Execute only after merged tree and all production jobs pass.",
+  "successorOfSha256": "309f31604db7ea1bd1072c006c3b0eec5136bc201098748a84a15569ab810987",
+  "captureContractCorrection": {
+    "testedPeerReceiptSha256": "78cfa42b4dbcb31d1685ff6b53fa4e7c76c0f27b998dc050b5b0ac5d69a7a775",
+    "onlyChange": "Add menu andfilings routeHashes toreadonly capture output;95known-live fullobjects/order/metadata/menu/filings checked. Alloriginal preparation/helpers preserved."
+  }
+}

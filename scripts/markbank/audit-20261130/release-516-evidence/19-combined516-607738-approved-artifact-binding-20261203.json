@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-03T19:11:35.359638+00:00",
+  "status": "PASS_CURRENT_APPROVED_PROVENANCE_RUNTIME_AND32_BROWSER_CASES_PENDING_ACTUAL_VIEWS_AND_SERVING_JOB",
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "ciMerge": "5e90737b4e24c5d0438cc685482823b2ebb4bd3c",
+  "identicalTree": "65605384123c3c201fda845f389be993c5a336d1",
+  "run": 47180343931,
+  "artifact": 15760484971,
+  "archiveSha256": "8bd4adf1c34e085abcfd146ffd0936648612fc589f5d871b361e722bbd15d761",
+  "archiveFilesVerified": 202,
+  "copiedFilesIndependentlyBound": 183,
+  "all95SourceDecksExactIndependent81679Expectation": true,
+  "affectedSubjects": 6,
+  "affectedDecks": 14,
+  "affectedFullRecords": 16439,
+  "fullObjectsOrderAndRoutesExact": true,
+  "approvedFrameAdaptationMetadataExactPreviouslyAccepted514": true,
+  "browserReports": [
+    {
+      "file": "atlas-parent-browser.json",
+      "sha256": "d3e937b181bf8ea0b0ca10b464420f87a81ef83e6f04959f61699b07ff3274c9",
+      "cases": 24,
+      "errors": 0,
+      "writes": 0,
+      "failedRequests": 0,
+      "consoleErrors": 0
+    },
+    {
+      "file": "own-question-browser.json",
+      "sha256": "711f19ecb308cda4fbc9ad40a61bf84d918627c2201b2d4dbfac3a04c082ec81",
+      "cases": 8,
+      "errors": 0,
+      "writes": 0,
+      "failedRequests": 8,
+      "consoleErrors": 0
+    }
+  ],
+  "provenanceSha256": "80a597734fa667f3d60845bdd0a4eb17b03e89ee6ddf3ae724ec1a7672f901c0",
+  "runtimeParitySha256": "a5e13307a9a2c780bc92be6971066b06ca1fcdec8de8d93ff456c17b2c408111",
+  "scope": "Automated browser/provenance evidence only at this stage; actual bounded capture inspection and serving-review job artifact remain. No production or design432 merge approval."
+}

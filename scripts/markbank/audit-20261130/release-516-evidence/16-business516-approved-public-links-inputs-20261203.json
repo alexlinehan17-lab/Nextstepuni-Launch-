@@ -1,0 +1,661 @@
+{
+  "at": "2026-12-03T16:20:16.403Z",
+  "pr": 516,
+  "subject": "business",
+  "sourceCapturePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/business516-approved-selected-source-20261203.json",
+  "sourceCaptureSha256": "4cb7baede158376c79bf7113ebd8bf16f54475929a9af3fccab92cef724814a1",
+  "reviewedPinPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/business516-approved-public-links-pin-20261203.json",
+  "reviewedPinSha256": "9c68c0666acde0313a86cb0c8876478961afe049faa5e761f054bcde61be8e47",
+  "cardIds": [
+    "bus-2011-ol-s2-q6di",
+    "bus-2012-ol-s2-q1di",
+    "bus-2012-ol-s2-q8bii",
+    "bus-2015-hl-s3-q5b-i",
+    "bus-2016-hl-s3-q6c-ii",
+    "bus-2017-ol-s2-q8d",
+    "bus-2018-hl-s3-q6c-iv",
+    "bus-2019-hl-s1-q10iii",
+    "bus-2020-hl-s1-q3a",
+    "bus-2021-ol-s2-q6c",
+    "bus-2021-hl-s3-q7bi",
+    "bus-2021-hl-s3-q7bii",
+    "bus-2021-hl-s3-q7biii",
+    "bus-2022-hl-s2-abq-c-ii",
+    "bus-2023-hl-s3-q1bii",
+    "bus-2025-hl-s2-abq-b-ii",
+    "bus-2025-hl-s3-q6ciii",
+    "bus-2025-hl-s3-q8ciii",
+    "bus-2022-hl-deferred-s2-abq-b-i",
+    "bus-2022-hl-deferred-s3-q7ai",
+    "bus-2022-hl-deferred-s3-q7aii",
+    "bus-2022-hl-deferred-s3-q7aiii",
+    "bus-2022-hl-deferred-s3-q7aiv",
+    "bus-2022-ol-deferred-s2-q9ei",
+    "bus-2023-hl-deferred-s1-q7i",
+    "bus-2010-ol-s2-q3ai",
+    "bus-2012-hl-s1-q10ii",
+    "bus-2013-hl-s1-q4",
+    "bus-2013-ol-s1-q3",
+    "bus-2015-hl-s1-q7a",
+    "bus-2023-hl-s3-q8c"
+  ],
+  "documents": [
+    {
+      "subject": "business",
+      "year": 2011,
+      "kind": "paper",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2011/LC033GLP000EV.pdf",
+      "sha256": "f3a1adcb65f63625300f6a08df2774d18cb97eac5118231fa00acb7be05cc003",
+      "pages": [
+        9
+      ],
+      "cardIds": [
+        "bus-2011-ol-s2-q6di"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2011,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2011/LC033GLP000EV.pdf",
+      "sha256": "35d65759600d0de2f42d91d8ede370994f9450fe3f3eff472d02da42a8448060",
+      "pages": [
+        7,
+        19
+      ],
+      "cardIds": [
+        "bus-2011-ol-s2-q6di"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2012,
+      "kind": "paper",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2012/LC033GLP000EV.pdf",
+      "sha256": "86505ced52bd711b3de1ce1538cd1c771ed0fcfdec2819d5536eb6e0f40b70e3",
+      "pages": [
+        6,
+        11
+      ],
+      "cardIds": [
+        "bus-2012-ol-s2-q1di",
+        "bus-2012-ol-s2-q8bii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2012,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2012/LC033GLP000EV.pdf",
+      "sha256": "a2932e23962b7891ec31671ae029214e90913c66468ead942c0011a5f88d102d",
+      "pages": [
+        5,
+        8,
+        13,
+        25
+      ],
+      "cardIds": [
+        "bus-2012-ol-s2-q1di",
+        "bus-2012-ol-s2-q8bii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2015,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2015/LC033ALP000EV.pdf",
+      "sha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+      "pages": [
+        3,
+        8
+      ],
+      "cardIds": [
+        "bus-2015-hl-s1-q7a",
+        "bus-2015-hl-s3-q5b-i"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2015,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2015/LC033ALP000EV.pdf",
+      "sha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+      "pages": [
+        5,
+        10,
+        13,
+        39
+      ],
+      "cardIds": [
+        "bus-2015-hl-s1-q7a",
+        "bus-2015-hl-s3-q5b-i"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2016,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2016/LC033ALP000EV.pdf",
+      "sha256": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270",
+      "pages": [
+        9
+      ],
+      "cardIds": [
+        "bus-2016-hl-s3-q6c-ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2016,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2016/LC033ALP000EV.pdf",
+      "sha256": "9180c0efe0578c2490e80e2c14c98b228574b33d49ebba5f9ffa6372d7ae9682",
+      "pages": [
+        11,
+        42
+      ],
+      "cardIds": [
+        "bus-2016-hl-s3-q6c-ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2017,
+      "kind": "paper",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2017/LC033GLP000EV.pdf",
+      "sha256": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9",
+      "pages": [
+        12
+      ],
+      "cardIds": [
+        "bus-2017-ol-s2-q8d"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2017,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2017/LC033GLP000EV.pdf",
+      "sha256": "42e24945f268ccb72675c0e8435a568238ceb123f317e32cd33796d767cdeda7",
+      "pages": [
+        7,
+        28
+      ],
+      "cardIds": [
+        "bus-2017-ol-s2-q8d"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2018,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2018/LC033ALP000EV.pdf",
+      "sha256": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487",
+      "pages": [
+        11
+      ],
+      "cardIds": [
+        "bus-2018-hl-s3-q6c-iv"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2018,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2018/LC033ALP000EV.pdf",
+      "sha256": "c9125343e0a9836bdb179af604f689713052d1a7519b8d34d92b711e32c7c8d7",
+      "pages": [
+        56
+      ],
+      "cardIds": [
+        "bus-2018-hl-s3-q6c-iv"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2019,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2019/LC033ALP000EV.pdf",
+      "sha256": "77ea5f7baffbe766913b638e36ed6cefdb4d29a6d7cbe5f8faeccf8cd925e339",
+      "pages": [
+        5
+      ],
+      "cardIds": [
+        "bus-2019-hl-s1-q10iii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2019,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2019/LC033ALP000EV.pdf",
+      "sha256": "2e286385b29eebffbbc28f89ad27c94b55cbc8521299fb2e126021ad36d05eee",
+      "pages": [
+        17
+      ],
+      "cardIds": [
+        "bus-2019-hl-s1-q10iii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2020,
+      "kind": "paper",
+      "file": "LC033ALP032EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2020/LC033ALP032EV.pdf",
+      "sha256": "556bd650fc7664a543160318a9e0c2bcb45b593050903c23786f795f105d83d3",
+      "pages": [
+        4
+      ],
+      "cardIds": [
+        "bus-2020-hl-s1-q3a"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2020,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2020/LC033ALP000EV.pdf",
+      "sha256": "ff8717f2979ea9fcffef65e1457a6844846c06d0647d30b8940c968991cd02a9",
+      "pages": [
+        15
+      ],
+      "cardIds": [
+        "bus-2020-hl-s1-q3a"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2021,
+      "kind": "paper",
+      "file": "LC033GLP033EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2021/LC033GLP033EV.pdf",
+      "sha256": "2c5488b8bcd19369006e99ad205419ebd0b0b23c2611babdd51ef4b709b1f76b",
+      "pages": [
+        7
+      ],
+      "cardIds": [
+        "bus-2021-ol-s2-q6c"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2021,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf",
+      "sha256": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+      "pages": [
+        19
+      ],
+      "cardIds": [
+        "bus-2021-ol-s2-q6c"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2021,
+      "kind": "paper",
+      "file": "LC033ALP041EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2021/LC033ALP041EV.pdf",
+      "sha256": "c1183a37141d3442870e31242135cbb58ca7e385e13f802699c1ab8eb9b8ca05",
+      "pages": [
+        8
+      ],
+      "cardIds": [
+        "bus-2021-hl-s3-q7bi",
+        "bus-2021-hl-s3-q7bii",
+        "bus-2021-hl-s3-q7biii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2021,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf",
+      "sha256": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+      "pages": [
+        12,
+        52,
+        53
+      ],
+      "cardIds": [
+        "bus-2021-hl-s3-q7bi",
+        "bus-2021-hl-s3-q7bii",
+        "bus-2021-hl-s3-q7biii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "paper",
+      "file": "LC033ALP041EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2022/LC033ALP041EV.pdf",
+      "sha256": "594e5467f80f452a5fbba90fac330c207007ddf2baa94d9e0fe2cdd85aafe443",
+      "pages": [
+        2
+      ],
+      "cardIds": [
+        "bus-2022-hl-s2-abq-c-ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2022/LC033ALP000EV.pdf",
+      "sha256": "8c6447c5d562229ee6bd9c68f1161732b7f201ee9c0c0d0de1b6ac824019b595",
+      "pages": [
+        5,
+        27
+      ],
+      "cardIds": [
+        "bus-2022-hl-s2-abq-c-ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2023,
+      "kind": "paper",
+      "file": "LC033ALP041EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2023/LC033ALP041EV.pdf",
+      "sha256": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a",
+      "pages": [
+        3,
+        10
+      ],
+      "cardIds": [
+        "bus-2023-hl-s3-q1bii",
+        "bus-2023-hl-s3-q8c"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2023,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2023/LC033ALP000EV.pdf",
+      "sha256": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+      "pages": [
+        8,
+        15,
+        33,
+        60
+      ],
+      "cardIds": [
+        "bus-2023-hl-s3-q1bii",
+        "bus-2023-hl-s3-q8c"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2025,
+      "kind": "paper",
+      "file": "LC033ALP041EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2025/LC033ALP041EV.pdf",
+      "sha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+      "pages": [
+        2,
+        8,
+        10
+      ],
+      "cardIds": [
+        "bus-2025-hl-s2-abq-b-ii",
+        "bus-2025-hl-s3-q6ciii",
+        "bus-2025-hl-s3-q8ciii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2025,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf",
+      "sha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "pages": [
+        6,
+        10,
+        11,
+        22,
+        45,
+        51
+      ],
+      "cardIds": [
+        "bus-2025-hl-s2-abq-b-ii",
+        "bus-2025-hl-s3-q6ciii",
+        "bus-2025-hl-s3-q8ciii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "paper",
+      "file": "LC033ALP041EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredexams/2022/LC033ALP041EV.pdf",
+      "sha256": "bb9e97589fed8700870171d4ee815b4e424d38f4ff7757f48a4f9b7a0242a20f",
+      "pages": [
+        2,
+        8
+      ],
+      "cardIds": [
+        "bus-2022-hl-deferred-s2-abq-b-i",
+        "bus-2022-hl-deferred-s3-q7ai",
+        "bus-2022-hl-deferred-s3-q7aii",
+        "bus-2022-hl-deferred-s3-q7aiii",
+        "bus-2022-hl-deferred-s3-q7aiv"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "scheme",
+      "file": "LC033ALP000EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredmarkingschemes/2022/LC033ALP000EV.pdf",
+      "sha256": "febce455c88620ca1c5350020a6658f84a722ab7c355978e385b6bdefc4c4aae",
+      "pages": [
+        12,
+        35
+      ],
+      "cardIds": [
+        "bus-2022-hl-deferred-s2-abq-b-i",
+        "bus-2022-hl-deferred-s3-q7ai",
+        "bus-2022-hl-deferred-s3-q7aii",
+        "bus-2022-hl-deferred-s3-q7aiii",
+        "bus-2022-hl-deferred-s3-q7aiv"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "paper",
+      "file": "LC033GLP033EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredexams/2022/LC033GLP033EV.pdf",
+      "sha256": "40fe2585154642e401eaf96f9581111ba51e3429972d438fe4bba1e11481d25e",
+      "pages": [
+        10
+      ],
+      "cardIds": [
+        "bus-2022-ol-deferred-s2-q9ei"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2022,
+      "kind": "scheme",
+      "file": "LC033GLP000EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredmarkingschemes/2022/LC033GLP000EV.pdf",
+      "sha256": "3f80114aaee55340db5e41cc071001206d0370e95290eb80968353c9ce08105b",
+      "pages": [
+        7,
+        30
+      ],
+      "cardIds": [
+        "bus-2022-ol-deferred-s2-q9ei"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2023,
+      "kind": "paper",
+      "file": "LC033ALP032EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredexams/2023/LC033ALP032EV.pdf",
+      "sha256": "c0d4fdc3dd91e38d6d148d47d8f456d474b7439694cc7566a936812a8c12d801",
+      "pages": [
+        6
+      ],
+      "cardIds": [
+        "bus-2023-hl-deferred-s1-q7i"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2023,
+      "kind": "scheme",
+      "file": "LC033ALP000EV-deferred.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/deferredmarkingschemes/2023/LC033ALP000EV.pdf",
+      "sha256": "8b1582bc3bd390433dc5070ff8bdf8995324ff472d01a6d929492a570466a01a",
+      "pages": [
+        4,
+        11
+      ],
+      "cardIds": [
+        "bus-2023-hl-deferred-s1-q7i"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2010,
+      "kind": "paper",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2010/LC033GLP000EV.pdf",
+      "sha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31",
+      "pages": [
+        7
+      ],
+      "cardIds": [
+        "bus-2010-ol-s2-q3ai"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2010,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2010/LC033GLP000EV.pdf",
+      "sha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+      "pages": [
+        5,
+        14
+      ],
+      "cardIds": [
+        "bus-2010-ol-s2-q3ai"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2012,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2012/LC033ALP000EV.pdf",
+      "sha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+      "pages": [
+        4
+      ],
+      "cardIds": [
+        "bus-2012-hl-s1-q10ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2012,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2012/LC033ALP000EV.pdf",
+      "sha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+      "pages": [
+        5,
+        16
+      ],
+      "cardIds": [
+        "bus-2012-hl-s1-q10ii"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2013,
+      "kind": "paper",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2013/LC033ALP000EV.pdf",
+      "sha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835",
+      "pages": [
+        3
+      ],
+      "cardIds": [
+        "bus-2013-hl-s1-q4"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2013,
+      "kind": "scheme",
+      "file": "LC033ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2013/LC033ALP000EV.pdf",
+      "sha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+      "pages": [
+        5,
+        12
+      ],
+      "cardIds": [
+        "bus-2013-hl-s1-q4"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2013,
+      "kind": "paper",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/exampapers/2013/LC033GLP000EV.pdf",
+      "sha256": "77c8eee1def2344fffb3aeb805eec413e4be992de17c55e7f7e8719537240fdc",
+      "pages": [
+        2
+      ],
+      "cardIds": [
+        "bus-2013-ol-s1-q3"
+      ]
+    },
+    {
+      "subject": "business",
+      "year": 2013,
+      "kind": "scheme",
+      "file": "LC033GLP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/paper-trail-corpus/markingschemes/2013/LC033GLP000EV.pdf",
+      "sha256": "aee01fa78e76672e1e8c466003e6a919d7706f398b24fc426b5f87647dcdd5a3",
+      "pages": [
+        4,
+        9
+      ],
+      "cardIds": [
+        "bus-2013-ol-s1-q3"
+      ]
+    }
+  ],
+  "figures": [],
+  "scope": "Prepared31 own Atlas/Practice links and every original question/scheme PDF. No public live execution yet. Final-main must retain exact31 objects; all95-deck capture is a separate required gate."
+}

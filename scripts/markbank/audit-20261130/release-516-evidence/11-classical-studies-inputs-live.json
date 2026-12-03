@@ -1,0 +1,340 @@
+{
+  "at": "2026-12-03T20:18:12.995Z",
+  "status": "PASS",
+  "pr": 516,
+  "subject": "classical-studies",
+  "expectedMain": "/assets/main-QHH1AMrC.js",
+  "inputPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/classical-studies-inputs.json",
+  "inputSha256": "5f4208b5e3ceb57402c057b7f9aa453a2ad1ca061467aac2dc47f208e2fb2f4e",
+  "sourceSha256": "1b8386e74df8e0fc9944c3332e478c400d6042bd179200299ce5797173c9cdcc",
+  "cardsPerDomain": 6,
+  "sourceDocumentsPerDomain": 2,
+  "sourceFiguresPerDomain": 0,
+  "reports": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-QHH1AMrC.js",
+      "bindings": {
+        "loadAtlasModel": {
+          "key": "o",
+          "sha256": "2083c497d388d8a72c90186a50649976b31d85f2ca81664c458f8d1a9857aeb6"
+        },
+        "askRecord": {
+          "key": "g",
+          "sha256": "6ff42cf34c39172b9898f78e6a9ea7b35d6803f321cf3fd340b0d87eac3583a1"
+        },
+        "asksForQuestion": {
+          "key": "j",
+          "sha256": "b7686fd9a16ce56311e9c5c20399191bc263ed1d4c9e7446dffaefa5ed0479bc"
+        },
+        "atlasLinkForCard": {
+          "key": "q",
+          "sha256": "68fc64e68470fae18cdf2831d83cc35bd4cabab21ee8b727ad5cce91bb2706d5"
+        },
+        "markBankLinkForCards": {
+          "key": "l",
+          "sha256": "a5aa9d2f811901d1b7a7ccb068641317b7eab92923cc3394a003e098e43237a5"
+        },
+        "paperStoragePath": {
+          "key": "b",
+          "sha256": "a200187ff608105c4aed1a78d5a35741d828614a0bd757bd53f6592defaa08ba"
+        },
+        "paperUrl": {
+          "key": "p",
+          "sha256": "113d113943c8c0b31f522c9f55eb9102bab11463c16901f6e94e03633f94e481"
+        }
+      },
+      "results": [
+        {
+          "id": "clas-2011-hl-t1iia",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iia",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iib",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iib",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1ia",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1ia",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1ib",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1ib",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iv",
+          "ownRowContainsCard": true
+        }
+      ],
+      "documents": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2011%2Fpaper%2FLC008ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/classical-studies/2011/paper/LC008ALP000EV.pdf",
+          "bytes": 160130,
+          "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "clas-2011-hl-t1iia",
+            "clas-2011-hl-t1iib",
+            "clas-2011-hl-t1ia",
+            "clas-2011-hl-t1ib",
+            "clas-2011-hl-t1iii",
+            "clas-2011-hl-t1iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2011%2Fscheme%2FLC008ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/classical-studies/2011/scheme/LC008ALP000EV.pdf",
+          "bytes": 312779,
+          "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+          "pages": [
+            3,
+            4
+          ],
+          "cardIds": [
+            "clas-2011-hl-t1iia",
+            "clas-2011-hl-t1iib",
+            "clas-2011-hl-t1ia",
+            "clas-2011-hl-t1ib",
+            "clas-2011-hl-t1iii",
+            "clas-2011-hl-t1iv"
+          ]
+        }
+      ],
+      "figures": [],
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-QHH1AMrC.js",
+          "bytes": 377800,
+          "sha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-CJ5dC8db.js",
+          "bytes": 93585,
+          "sha256": "5f25d3a113ec0feb61d8c987ed95d86811299b71fdbe5f3ec0b43c31ebc05b8c"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ReviseByTopic-B0JNDxds.js",
+          "bytes": 47742,
+          "sha256": "5cdcda88ec9ed630277e16cfb3924c9f53d12607db1faac1b2ff78dadbc550dd"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlasModel-BxzNVomo.js",
+          "bytes": 10358,
+          "sha256": "3d8ce35bde9e2ce56774b22ae8d84303a7e1b8a7d55528de57f2ab2e483d64b1"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlas-model-headings-DHpzKSLU.js",
+          "bytes": 221583,
+          "sha256": "96a00a1ab97b275a9390041fb28086cd713220f003936d4b5f9424c39d937c51"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlas-asks-classical-studies-CO2ituTb.js",
+          "bytes": 33270,
+          "sha256": "c5d7de9677dae3ba7ebcd754f6ff5075fbd6d82c0397914ffb5fbea23ba323bf"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/MarkBank-DS_itDHQ.js",
+          "bytes": 65669,
+          "sha256": "6c958fef73e88e5de8b78ea2bf5223ac6939f507d7fd5b2f2f04409165847b3e"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/SourceMaterialReader-DF-69HB5.js",
+          "bytes": 23177,
+          "sha256": "248ebe4dcc103f0e3586df5bbd0195613c4deaccbb4649405ddecf728f6f408f"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/storage-BDl8fX09.js",
+          "bytes": 1334,
+          "sha256": "a1a03d9020de6ed57d71b85172e9f0ef01b9c6e5be0f72a7bcce648fc5841cdb"
+        }
+      ]
+    },
+    {
+      "base": "https://www.nextstepuni.com/",
+      "main": "/assets/main-QHH1AMrC.js",
+      "bindings": {
+        "loadAtlasModel": {
+          "key": "o",
+          "sha256": "2083c497d388d8a72c90186a50649976b31d85f2ca81664c458f8d1a9857aeb6"
+        },
+        "askRecord": {
+          "key": "g",
+          "sha256": "6ff42cf34c39172b9898f78e6a9ea7b35d6803f321cf3fd340b0d87eac3583a1"
+        },
+        "asksForQuestion": {
+          "key": "j",
+          "sha256": "b7686fd9a16ce56311e9c5c20399191bc263ed1d4c9e7446dffaefa5ed0479bc"
+        },
+        "atlasLinkForCard": {
+          "key": "q",
+          "sha256": "68fc64e68470fae18cdf2831d83cc35bd4cabab21ee8b727ad5cce91bb2706d5"
+        },
+        "markBankLinkForCards": {
+          "key": "l",
+          "sha256": "a5aa9d2f811901d1b7a7ccb068641317b7eab92923cc3394a003e098e43237a5"
+        },
+        "paperStoragePath": {
+          "key": "b",
+          "sha256": "a200187ff608105c4aed1a78d5a35741d828614a0bd757bd53f6592defaa08ba"
+        },
+        "paperUrl": {
+          "key": "p",
+          "sha256": "113d113943c8c0b31f522c9f55eb9102bab11463c16901f6e94e03633f94e481"
+        }
+      },
+      "results": [
+        {
+          "id": "clas-2011-hl-t1iia",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iia",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iib",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iib",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1ia",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1ia",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1ib",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1ib",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "clas-2011-hl-t1iv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=classical-studies&topic=classical-studies-higher-power-and-identity&year=2011&level=higher&q=1&fileid=LC008ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=classical-studies&mblevel=higher&cards=clas-2011-hl-t1iv",
+          "ownRowContainsCard": true
+        }
+      ],
+      "documents": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2011%2Fpaper%2FLC008ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/classical-studies/2011/paper/LC008ALP000EV.pdf",
+          "bytes": 160130,
+          "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "clas-2011-hl-t1iia",
+            "clas-2011-hl-t1iib",
+            "clas-2011-hl-t1ia",
+            "clas-2011-hl-t1ib",
+            "clas-2011-hl-t1iii",
+            "clas-2011-hl-t1iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fclassical-studies%2F2011%2Fscheme%2FLC008ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/classical-studies/2011/scheme/LC008ALP000EV.pdf",
+          "bytes": 312779,
+          "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+          "pages": [
+            3,
+            4
+          ],
+          "cardIds": [
+            "clas-2011-hl-t1iia",
+            "clas-2011-hl-t1iib",
+            "clas-2011-hl-t1ia",
+            "clas-2011-hl-t1ib",
+            "clas-2011-hl-t1iii",
+            "clas-2011-hl-t1iv"
+          ]
+        }
+      ],
+      "figures": [],
+      "sources": [
+        {
+          "url": "https://www.nextstepuni.com/assets/main-QHH1AMrC.js",
+          "bytes": 377800,
+          "sha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/InnovationZone-CJ5dC8db.js",
+          "bytes": 93585,
+          "sha256": "5f25d3a113ec0feb61d8c987ed95d86811299b71fdbe5f3ec0b43c31ebc05b8c"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/ReviseByTopic-B0JNDxds.js",
+          "bytes": 47742,
+          "sha256": "5cdcda88ec9ed630277e16cfb3924c9f53d12607db1faac1b2ff78dadbc550dd"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlasModel-BxzNVomo.js",
+          "bytes": 10358,
+          "sha256": "3d8ce35bde9e2ce56774b22ae8d84303a7e1b8a7d55528de57f2ab2e483d64b1"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlas-model-headings-DHpzKSLU.js",
+          "bytes": 221583,
+          "sha256": "96a00a1ab97b275a9390041fb28086cd713220f003936d4b5f9424c39d937c51"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlas-asks-classical-studies-CO2ituTb.js",
+          "bytes": 33270,
+          "sha256": "c5d7de9677dae3ba7ebcd754f6ff5075fbd6d82c0397914ffb5fbea23ba323bf"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/MarkBank-DS_itDHQ.js",
+          "bytes": 65669,
+          "sha256": "6c958fef73e88e5de8b78ea2bf5223ac6939f507d7fd5b2f2f04409165847b3e"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/SourceMaterialReader-DF-69HB5.js",
+          "bytes": 23177,
+          "sha256": "248ebe4dcc103f0e3586df5bbd0195613c4deaccbb4649405ddecf728f6f408f"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/storage-BDl8fX09.js",
+          "bytes": 1334,
+          "sha256": "a1a03d9020de6ed57d71b85172e9f0ef01b9c6e5be0f72a7bcce648fc5841cdb"
+        }
+      ]
+    }
+  ],
+  "scope": "Executed public Atlas/Practice builders for every selected reviewed card and the actual source-reader storage builders on both domains; all explicit source PDFs and original figure PNGs equal pinned reviewed bytes. Full object equality is checked separately. No authenticated UI, native-device, new source-content acceptance or student writes."
+}

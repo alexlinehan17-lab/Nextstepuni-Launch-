@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T20:19:50.486668+00:00",
+  "status": "PASS_SIX_ATHENS_PUBLIC_ROUTES_AND_ORIGINAL_PDFS_PENDING_FULL_OWNER_PEER_CLOSURE",
+  "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "asset": "/assets/main-QHH1AMrC.js",
+  "productionRun": 47187224227,
+  "codeqlRun": 47187224120,
+  "allProductionJobsSuccess": true,
+  "mainSteadyBeforeAndAfter": true,
+  "publicProofSha256": "395f2e07bcf553f67fb1b8136063fd71a36c20f3397d65bd2cd5a7f6992edbea",
+  "officialGateSha256": "5d864a65deba658bfe2c296e1bb54b6d488aa832965437d0fbd7e8d5ea864aed",
+  "cardsPerDomain": 6,
+  "originalPdfsPerDomain": 2,
+  "sourcePngsPerDomain": 0,
+  "fullBankEqualityClaim": false,
+  "scope": "Executed public Atlas/Practice builders for every selected reviewed card and the actual source-reader storage builders on both domains; all explicit source PDFs and original figure PNGs equal pinned reviewed bytes. Full object equality is checked separately. No authenticated UI, native-device, new source-content acceptance or student writes."
+}

@@ -1,0 +1,66 @@
+{
+  "status": "PASS_OWNER_AND_INDEPENDENT_ALL95_PUBLIC_LIVE_GATES",
+  "at": "2026-12-03T20:23:17.824322+00:00",
+  "pr": 516,
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "tree": "65605384123c3c201fda845f389be993c5a336d1",
+  "asset": "/assets/main-QHH1AMrC.js",
+  "assetSha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be",
+  "counts": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81679,
+    "failures": 0
+  },
+  "all95OwnerAndPeerLiveDeckObjectsExact": true,
+  "all95IndependentAndOwnerSourceRecordsExact": true,
+  "ownRoutesPerDomain": 37,
+  "originalPdfFilesPerDomain": 42,
+  "musicPngFilesPerDomain": 132,
+  "ownerAndPeerPublicAssetHashesExact": true,
+  "evidence": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-independent-live-acceptance-20261203.json",
+      "sha256": "adceee3c27dc69fe8844158653ed622be4b53e8b02ff69239767317d6205a09c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/acceptance.json",
+      "sha256": "0461a911ef202997b9cd967f4870dd52eab24b8a1f10a79bb1ab288190a7905f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/all-decks.json",
+      "sha256": "e3c256e54ed20730df0372a15639fd1d3608ec8c820d6843804de9e81a5dda3e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/business-inputs-live.json",
+      "sha256": "903f49f03f9164d9100b34a528b8cd74af6f4e8bc05c3fd71c8386c28208cb6c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/classical-studies-inputs-live.json",
+      "sha256": "fd6a28b524563861340730c551f59fa3d7083ec595310d7c3be46e55ca182b57"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/music-inputs-live.json",
+      "sha256": "c68d7a207a567dc54961c00f395eb86886125e354e95d0a919458e980222d45b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/production-gate.json",
+      "sha256": "27db9ac3da67cf69542ef6b39135c4617102d90ed1927dd9dc80fc1e1984af1a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/preparation-with-route-hashes.json",
+      "sha256": "2054a6732b7854c014703dd7823d3c971b3cd1e2e76835c8f77f9a9b9e663c91"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/capture-contract-successor.json",
+      "sha256": "ef53bd6ddd61b48fe704fc851ccd431ecc23882e808a2909c84a45697bf5c902"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/reconcile-combined516-owner-live-20261203.py",
+      "sha256": "b78ef9e996a2ec71bce90b8ae776f01e4baeef36aa93ebfc16336e2b0132bc8a"
+    }
+  ],
+  "limits": "Read-only public runtime/source/route checks; separate retained approved functional/visual reviews. No authenticated/native/savedattempt/playback claim. Source ListeningStudio membership supported by identical whole records and separate prior browser/source tests.",
+  "remaining": "Reconcile Classical sixcard author live receipt and release closure; close superseded PRs only under serialized STATUS protocol."
+}

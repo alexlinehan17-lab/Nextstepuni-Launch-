@@ -990,7 +990,7 @@
         "S12",
         "S15"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bus-2023-hl-s3-q8c",
@@ -1019,9 +1019,10 @@
         "design-review.md",
         "business-earlier-six-approved-visual-review-20261203.json",
         "business-earlier-six-original-evidence-binding-20261203.json",
-        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+        "release-516-evidence/index.json"
       ],
-      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark, independent review and exact deployed full-object evidence through release516. All31 reviewed Business objects and2132 other Business objects/layouts are preserved. Broader209 cumulative mappings and native/authenticated interaction remain separate; this is not whole-subject certification."
     },
     {
       "id": "business-issue-2",
@@ -1030,7 +1031,7 @@
       "categories": [
         "S15"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bus-2013-ol-s1-q3",
@@ -1059,9 +1060,10 @@
         "design-review.md",
         "business-earlier-six-approved-visual-review-20261203.json",
         "business-earlier-six-original-evidence-binding-20261203.json",
-        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+        "release-516-evidence/index.json"
       ],
-      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark, independent review and exact deployed full-object evidence through release516. All31 reviewed Business objects and2132 other Business objects/layouts are preserved. Broader209 cumulative mappings and native/authenticated interaction remain separate; this is not whole-subject certification."
     },
     {
       "id": "business-issue-3",
@@ -1071,7 +1073,7 @@
         "S4",
         "S7"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bus-2012-hl-s1-q10ii",
@@ -1086,9 +1088,10 @@
         "design-review.md",
         "business-earlier-six-approved-visual-review-20261203.json",
         "business-earlier-six-original-evidence-binding-20261203.json",
-        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+        "release-516-evidence/index.json"
       ],
-      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark, independent review and exact deployed full-object evidence through release516. All31 reviewed Business objects and2132 other Business objects/layouts are preserved. Broader209 cumulative mappings and native/authenticated interaction remain separate; this is not whole-subject certification."
     },
     {
       "id": "business-issue-4",
@@ -1097,7 +1100,7 @@
       "categories": [
         "S2"
       ],
-      "status": "source_and_component_verified",
+      "status": "source_design_and_live_verified",
       "examples": [
         {
           "cardId": "bus-2010-ol-s2-q3ai",
@@ -1125,9 +1128,10 @@
         "design-review.md",
         "business-earlier-six-approved-visual-review-20261203.json",
         "business-earlier-six-original-evidence-binding-20261203.json",
-        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516"
+        "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+        "release-516-evidence/index.json"
       ],
-      "remaining": "Complete source, approved phone/laptop light/dark and independent peer evidence accepted for these named examples. Scoped release516 preserves all31 reviewed objects/controls and2132 other Business objects/layouts. Final-main integration, latest CI and serialized production verification remain. Broader209 cumulative mappings and native/authenticated interaction remain separate."
+      "remaining": "Named examples have original-source, component, approved phone/laptop light/dark, independent review and exact deployed full-object evidence through release516. All31 reviewed Business objects and2132 other Business objects/layouts are preserved. Broader209 cumulative mappings and native/authenticated interaction remain separate; this is not whole-subject certification."
     },
     {
       "id": "accounting-issue-1",

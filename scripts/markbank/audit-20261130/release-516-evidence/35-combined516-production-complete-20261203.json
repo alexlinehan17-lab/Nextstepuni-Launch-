@@ -1,0 +1,520 @@
+{
+  "status": "ALL_REQUIRED_PRODUCTION_JOBS_AND_CODEQL_SUCCESS",
+  "capturedAt": "2026-12-03T20:17:36.280Z",
+  "carrierHead": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "mergeTree": "65605384123c3c201fda845f389be993c5a336d1",
+  "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "queriedCommit": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "pr": {
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+    "number": 516,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "body": "Restore complete examination context and the published marking controls for 31 reviewed Business cards, restore 132 existing Music solution-figure bindings during embedded marking, and add six source-reviewed 2011 Higher Classical Studies Athens tasks. The figures remain hidden while answering; the Classical allocations retain their original maxima and guidance.\n\nThis also rejects malformed source crops before deck generation and keeps the approved Atlas browser review aligned with current card data. It combines the reviewed changes in #511, #514, #517, #518 and #520; their source and approved phone/laptop light/dark evidence is retained. The design-system branch is not included.\n\nValidation: 1,327 tests across 28 suites, 19 provenance tests, application/test type checks and lint passed. All generated files were rebuilt. Comparing all 95 decks with current main confirms six additions, 31 reviewed replacements and 81,642 unchanged complete previous card objects, with their order and routes preserved. Independent integration and current approved-design browser checks passed, as did every required check on final head 607738. Production deployment and owner/independent live verification follow the merge.\n",
+    "title": "Release reviewed Business, Music and Athens Mark Bank repairs",
+    "base": "main",
+    "base_sha": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+    "head": "codex/markbank-business-reviewed-release-20261203",
+    "head_sha": "607738b5b878050298d5a0c8373d929c03a02c5f",
+    "head_repo_id": 1152239417,
+    "head_repo_full_name": "alexlinehan17-lab/Nextstepuni-Launch-",
+    "merge_commit_sha": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+    "user": {
+      "login": "alexlinehan17-lab",
+      "name": "alexlinehan17-lab",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/235176620?v=4",
+      "id": 235176620
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-03T16:09:51Z",
+    "updated_at": "2026-12-03T19:38:25Z",
+    "closed_at": "2026-12-03T19:38:24Z",
+    "merged_at": "2026-12-03T19:38:24Z",
+    "commits": 197,
+    "changed_files": 399,
+    "additions": 3155277,
+    "deletions": 371,
+    "display_url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+    "display_title": "Release reviewed Business, Music and Athens Mark Bank repairs"
+  },
+  "productionRun": 47187224227,
+  "codeQLRun": 47187224120,
+  "runs": {
+    "workflow_runs": [
+      {
+        "id": 47187224120,
+        "name": "CodeQL",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 1979,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47187224120/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47187224120/logs",
+        "workflow_id": 340699127
+      },
+      {
+        "id": 47187224227,
+        "name": "Verify and deploy",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 2659,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47187224227/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47187224227/logs",
+        "workflow_id": 255884728
+      }
+    ]
+  },
+  "jobs": {
+    "jobs": [
+      {
+        "id": 144542449215,
+        "name": "verify-functions",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47187224227,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Build Cloud Functions",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Full dependency audit",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          }
+        ]
+      },
+      {
+        "id": 144542449864,
+        "name": "verify-web",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47187224227,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Install callable test dependencies",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Verify component library packaging",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Verify dependency depth guard",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Verify archive tool compatibility and containment",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Lint",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Type check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Type check tests",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Test",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Synchronise Android client",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Prune hosted figure corpus from native bundle",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Build Android client",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          },
+          {
+            "name": "Full dependency audit",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18
+          },
+          {
+            "name": "Upload verified web build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19
+          },
+          {
+            "name": "Post Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 36
+          },
+          {
+            "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 37
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 38
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 39
+          }
+        ]
+      },
+      {
+        "id": 144561321722,
+        "name": "deploy-backend",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47187224227,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run npm ci",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Build Cloud Functions",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Authenticate with short-lived Workload Identity credentials",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Deploy Firestore, Storage, and Cloud Functions",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Authenticate with short-lived Workload Identity credentials",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ]
+      },
+      {
+        "id": 144563574354,
+        "name": "deploy-hosting",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47187224227,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run npm ci",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Authenticate with short-lived Workload Identity credentials",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Download verified web build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Add verified component library",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Deploy verified build to Firebase Hosting",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Authenticate with short-lived Workload Identity credentials",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ]
+      }
+    ]
+  },
+  "codeQLJobs": {
+    "jobs": [
+      {
+        "id": 144542448830,
+        "name": "analyse",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47187224120,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run github/codeql-action/init@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run github/codeql-action/autobuild@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run github/codeql-action/analyze@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Post Run github/codeql-action/analyze@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Run github/codeql-action/init@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          }
+        ]
+      }
+    ]
+  }
+}

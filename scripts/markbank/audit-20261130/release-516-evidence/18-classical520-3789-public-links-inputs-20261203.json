@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-03T18:54:40.256532+00:00",
+  "pr": 520,
+  "subject": "classical-studies",
+  "sourceCapturePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical520-3789-source-20261203.json",
+  "sourceCaptureSha256": "7e7a5f139bc616c4dbbf074ebde9ffeb5359c7c9a6943c423a7e73efbaa5c731",
+  "reviewedPinPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical520-3789-public-links-pin-20261203.json",
+  "reviewedPinSha256": "a087f71760944f38c6062c4e20dbc80bfcef9dd56a6e042c281dfca66fcf4d02",
+  "cardIds": [
+    "clas-2011-hl-t1ia",
+    "clas-2011-hl-t1ib",
+    "clas-2011-hl-t1iii",
+    "clas-2011-hl-t1iv"
+  ],
+  "documents": [
+    {
+      "subject": "classical-studies",
+      "year": 2011,
+      "kind": "paper",
+      "file": "LC008ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203/scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/source/originals/exampapers/LC008ALP000EV.pdf",
+      "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "pages": [
+        2
+      ],
+      "cardIds": [
+        "clas-2011-hl-t1ia",
+        "clas-2011-hl-t1ib",
+        "clas-2011-hl-t1iii",
+        "clas-2011-hl-t1iv"
+      ]
+    },
+    {
+      "subject": "classical-studies",
+      "year": 2011,
+      "kind": "scheme",
+      "file": "LC008ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203/scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/source/originals/markingschemes/LC008ALP000EV.pdf",
+      "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pages": [
+        3,
+        4
+      ],
+      "cardIds": [
+        "clas-2011-hl-t1ia",
+        "clas-2011-hl-t1ib",
+        "clas-2011-hl-t1iii",
+        "clas-2011-hl-t1iv"
+      ]
+    }
+  ],
+  "figures": [],
+  "scope": "Four exact approved owncard links and two original PDFs prepared, not executed live. Compare exact final carrier union separately."
+}

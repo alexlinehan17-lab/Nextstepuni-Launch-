@@ -1,0 +1,1640 @@
+{
+  "at": "2026-12-03T20:18:11.032Z",
+  "status": "PASS",
+  "pr": 516,
+  "subject": "business",
+  "expectedMain": "/assets/main-QHH1AMrC.js",
+  "inputPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/business-inputs.json",
+  "inputSha256": "32c0613fad8a43b1af4147f81caba142be1ffa3b66db91fd1abb493af6c1df9f",
+  "sourceSha256": "1b8386e74df8e0fc9944c3332e478c400d6042bd179200299ce5797173c9cdcc",
+  "cardsPerDomain": 31,
+  "sourceDocumentsPerDomain": 40,
+  "sourceFiguresPerDomain": 0,
+  "reports": [
+    {
+      "base": "https://nextstepuni.com/",
+      "main": "/assets/main-QHH1AMrC.js",
+      "bindings": {
+        "loadAtlasModel": {
+          "key": "o",
+          "sha256": "2083c497d388d8a72c90186a50649976b31d85f2ca81664c458f8d1a9857aeb6"
+        },
+        "askRecord": {
+          "key": "g",
+          "sha256": "6ff42cf34c39172b9898f78e6a9ea7b35d6803f321cf3fd340b0d87eac3583a1"
+        },
+        "asksForQuestion": {
+          "key": "j",
+          "sha256": "b7686fd9a16ce56311e9c5c20399191bc263ed1d4c9e7446dffaefa5ed0479bc"
+        },
+        "atlasLinkForCard": {
+          "key": "q",
+          "sha256": "68fc64e68470fae18cdf2831d83cc35bd4cabab21ee8b727ad5cce91bb2706d5"
+        },
+        "markBankLinkForCards": {
+          "key": "l",
+          "sha256": "a5aa9d2f811901d1b7a7ccb068641317b7eab92923cc3394a003e098e43237a5"
+        },
+        "paperStoragePath": {
+          "key": "b",
+          "sha256": "a200187ff608105c4aed1a78d5a35741d828614a0bd757bd53f6592defaa08ba"
+        },
+        "paperUrl": {
+          "key": "p",
+          "sha256": "113d113943c8c0b31f522c9f55eb9102bab11463c16901f6e94e03633f94e481"
+        }
+      },
+      "results": [
+        {
+          "id": "bus-2012-hl-s1-q10ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2012&level=higher&q=10&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2012-hl-s1-q10ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2013-hl-s1-q4",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2013&level=higher&q=4&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2013-hl-s1-q4",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2015-hl-s1-q7a",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-13-business-and-the-economy&year=2015&level=higher&q=7&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2015-hl-s1-q7a",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2015-hl-s3-q5b-i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-22-idea-development&year=2015&level=higher&q=S3Q5&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2015-hl-s3-q5b-i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2016-hl-s3-q6c-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2016&level=higher&q=S3Q6&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2016-hl-s3-q6c-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2018-hl-s3-q6c-iv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-43-being-an-informed-employee&year=2018&level=higher&q=S3Q6&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2018-hl-s3-q6c-iv",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2019-hl-s1-q10iii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2019&level=higher&q=10&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2019-hl-s1-q10iii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2020-hl-s1-q3a",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2020&level=higher&q=3&fileid=LC033ALP032EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2020-hl-s1-q3a",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7bi",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7bi",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7biii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7biii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-s2-abq-c-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2022&level=higher&q=ABQ&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-s2-abq-c-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-s3-q1bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-41-making-informed-decisions-as-a-consumer&year=2023&level=higher&q=1&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-s3-q1bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-s3-q8c",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2023&level=higher&q=8&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-s3-q8c",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s2-abq-b-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-34-the-rationale-for-planning&year=2025&level=higher&q=ABQ&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s2-abq-b-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s3-q6ciii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-13-business-and-the-economy&year=2025&level=higher&q=6&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s3-q6ciii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s3-q8ciii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2025&level=higher&q=8&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s3-q8ciii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s2-abq-b-i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-24-the-target-market&year=2022&level=higher&q=ABQ&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s2-abq-b-i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7ai",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7ai",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aiii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aiii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aiv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aiv",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-deferred-s1-q7i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-21-enterprise-in-its-broadest-sense&year=2023&level=higher&q=7&fileid=LC033ALP032EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-deferred-s1-q7i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2010-ol-s2-q3ai",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-33-the-importance-of-communication&year=2010&level=ordinary&q=S2Q3&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2010-ol-s2-q3ai",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2011-ol-s2-q6di",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2011&level=ordinary&q=S2Q6&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2011-ol-s2-q6di",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2012-ol-s2-q1di",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-41-making-informed-decisions-as-a-consumer&year=2012&level=ordinary&q=S2Q1&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2012-ol-s2-q1di",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2012-ol-s2-q8bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2012&level=ordinary&q=S2Q8&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2012-ol-s2-q8bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2013-ol-s1-q3",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-21-enterprise-in-its-broadest-sense&year=2013&level=ordinary&q=3&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2013-ol-s1-q3",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2017-ol-s2-q8d",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2017&level=ordinary&q=S2Q8&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2017-ol-s2-q8d",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-ol-s2-q6c",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-43-being-an-informed-employee&year=2021&level=ordinary&q=6&fileid=LC033GLP033EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2021-ol-s2-q6c",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-ol-deferred-s2-q9ei",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2022&level=ordinary&q=9&fileid=LC033GLP033EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2022-ol-deferred-s2-q9ei",
+          "ownRowContainsCard": true
+        }
+      ],
+      "documents": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2011%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2011/paper/LC033GLP000EV.pdf",
+          "bytes": 285857,
+          "sha256": "f3a1adcb65f63625300f6a08df2774d18cb97eac5118231fa00acb7be05cc003",
+          "pages": [
+            9
+          ],
+          "cardIds": [
+            "bus-2011-ol-s2-q6di"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2011%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2011/scheme/LC033GLP000EV.pdf",
+          "bytes": 296701,
+          "sha256": "35d65759600d0de2f42d91d8ede370994f9450fe3f3eff472d02da42a8448060",
+          "pages": [
+            7,
+            19
+          ],
+          "cardIds": [
+            "bus-2011-ol-s2-q6di"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/paper/LC033GLP000EV.pdf",
+          "bytes": 449753,
+          "sha256": "86505ced52bd711b3de1ce1538cd1c771ed0fcfdec2819d5536eb6e0f40b70e3",
+          "pages": [
+            6,
+            11
+          ],
+          "cardIds": [
+            "bus-2012-ol-s2-q1di",
+            "bus-2012-ol-s2-q8bii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/scheme/LC033GLP000EV.pdf",
+          "bytes": 1049826,
+          "sha256": "a2932e23962b7891ec31671ae029214e90913c66468ead942c0011a5f88d102d",
+          "pages": [
+            5,
+            8,
+            13,
+            25
+          ],
+          "cardIds": [
+            "bus-2012-ol-s2-q1di",
+            "bus-2012-ol-s2-q8bii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2015%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2015/paper/LC033ALP000EV.pdf",
+          "bytes": 265709,
+          "sha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+          "pages": [
+            3,
+            8
+          ],
+          "cardIds": [
+            "bus-2015-hl-s1-q7a",
+            "bus-2015-hl-s3-q5b-i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2015%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2015/scheme/LC033ALP000EV.pdf",
+          "bytes": 712309,
+          "sha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+          "pages": [
+            5,
+            10,
+            13,
+            39
+          ],
+          "cardIds": [
+            "bus-2015-hl-s1-q7a",
+            "bus-2015-hl-s3-q5b-i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2016%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2016/paper/LC033ALP000EV.pdf",
+          "bytes": 592586,
+          "sha256": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270",
+          "pages": [
+            9
+          ],
+          "cardIds": [
+            "bus-2016-hl-s3-q6c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2016%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2016/scheme/LC033ALP000EV.pdf",
+          "bytes": 751091,
+          "sha256": "9180c0efe0578c2490e80e2c14c98b228574b33d49ebba5f9ffa6372d7ae9682",
+          "pages": [
+            11,
+            42
+          ],
+          "cardIds": [
+            "bus-2016-hl-s3-q6c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2017%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2017/paper/LC033GLP000EV.pdf",
+          "bytes": 1060872,
+          "sha256": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9",
+          "pages": [
+            12
+          ],
+          "cardIds": [
+            "bus-2017-ol-s2-q8d"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2017%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2017/scheme/LC033GLP000EV.pdf",
+          "bytes": 793462,
+          "sha256": "42e24945f268ccb72675c0e8435a568238ceb123f317e32cd33796d767cdeda7",
+          "pages": [
+            7,
+            28
+          ],
+          "cardIds": [
+            "bus-2017-ol-s2-q8d"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2018%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2018/paper/LC033ALP000EV.pdf",
+          "bytes": 1053729,
+          "sha256": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487",
+          "pages": [
+            11
+          ],
+          "cardIds": [
+            "bus-2018-hl-s3-q6c-iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2018%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2018/scheme/LC033ALP000EV.pdf",
+          "bytes": 1010587,
+          "sha256": "c9125343e0a9836bdb179af604f689713052d1a7519b8d34d92b711e32c7c8d7",
+          "pages": [
+            56
+          ],
+          "cardIds": [
+            "bus-2018-hl-s3-q6c-iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2019%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2019/paper/LC033ALP000EV.pdf",
+          "bytes": 2396432,
+          "sha256": "77ea5f7baffbe766913b638e36ed6cefdb4d29a6d7cbe5f8faeccf8cd925e339",
+          "pages": [
+            5
+          ],
+          "cardIds": [
+            "bus-2019-hl-s1-q10iii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2019%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2019/scheme/LC033ALP000EV.pdf",
+          "bytes": 468470,
+          "sha256": "2e286385b29eebffbbc28f89ad27c94b55cbc8521299fb2e126021ad36d05eee",
+          "pages": [
+            17
+          ],
+          "cardIds": [
+            "bus-2019-hl-s1-q10iii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2020%2Fpaper%2FLC033ALP032EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2020/paper/LC033ALP032EV.pdf",
+          "bytes": 727534,
+          "sha256": "556bd650fc7664a543160318a9e0c2bcb45b593050903c23786f795f105d83d3",
+          "pages": [
+            4
+          ],
+          "cardIds": [
+            "bus-2020-hl-s1-q3a"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2020%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2020/scheme/LC033ALP000EV.pdf",
+          "bytes": 923963,
+          "sha256": "ff8717f2979ea9fcffef65e1457a6844846c06d0647d30b8940c968991cd02a9",
+          "pages": [
+            15
+          ],
+          "cardIds": [
+            "bus-2020-hl-s1-q3a"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fpaper%2FLC033GLP033EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/paper/LC033GLP033EV.pdf",
+          "bytes": 2157093,
+          "sha256": "2c5488b8bcd19369006e99ad205419ebd0b0b23c2611babdd51ef4b709b1f76b",
+          "pages": [
+            7
+          ],
+          "cardIds": [
+            "bus-2021-ol-s2-q6c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/scheme/LC033GLP000EV.pdf",
+          "bytes": 604673,
+          "sha256": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+          "pages": [
+            19
+          ],
+          "cardIds": [
+            "bus-2021-ol-s2-q6c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/paper/LC033ALP041EV.pdf",
+          "bytes": 1431110,
+          "sha256": "c1183a37141d3442870e31242135cbb58ca7e385e13f802699c1ab8eb9b8ca05",
+          "pages": [
+            8
+          ],
+          "cardIds": [
+            "bus-2021-hl-s3-q7bi",
+            "bus-2021-hl-s3-q7bii",
+            "bus-2021-hl-s3-q7biii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/scheme/LC033ALP000EV.pdf",
+          "bytes": 768153,
+          "sha256": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+          "pages": [
+            12,
+            52,
+            53
+          ],
+          "cardIds": [
+            "bus-2021-hl-s3-q7bi",
+            "bus-2021-hl-s3-q7bii",
+            "bus-2021-hl-s3-q7biii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033ALP041EV.pdf",
+          "bytes": 1782461,
+          "sha256": "594e5467f80f452a5fbba90fac330c207007ddf2baa94d9e0fe2cdd85aafe443",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "bus-2022-hl-s2-abq-c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033ALP000EV.pdf",
+          "bytes": 799036,
+          "sha256": "8c6447c5d562229ee6bd9c68f1161732b7f201ee9c0c0d0de1b6ac824019b595",
+          "pages": [
+            5,
+            27
+          ],
+          "cardIds": [
+            "bus-2022-hl-s2-abq-c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/paper/LC033ALP041EV.pdf",
+          "bytes": 1638627,
+          "sha256": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a",
+          "pages": [
+            3,
+            10
+          ],
+          "cardIds": [
+            "bus-2023-hl-s3-q1bii",
+            "bus-2023-hl-s3-q8c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/scheme/LC033ALP000EV.pdf",
+          "bytes": 585144,
+          "sha256": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+          "pages": [
+            8,
+            15,
+            33,
+            60
+          ],
+          "cardIds": [
+            "bus-2023-hl-s3-q1bii",
+            "bus-2023-hl-s3-q8c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2025%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2025/paper/LC033ALP041EV.pdf",
+          "bytes": 1915008,
+          "sha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+          "pages": [
+            2,
+            8,
+            10
+          ],
+          "cardIds": [
+            "bus-2025-hl-s2-abq-b-ii",
+            "bus-2025-hl-s3-q6ciii",
+            "bus-2025-hl-s3-q8ciii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2025%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2025/scheme/LC033ALP000EV.pdf",
+          "bytes": 410521,
+          "sha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+          "pages": [
+            6,
+            10,
+            11,
+            22,
+            45,
+            51
+          ],
+          "cardIds": [
+            "bus-2025-hl-s2-abq-b-ii",
+            "bus-2025-hl-s3-q6ciii",
+            "bus-2025-hl-s3-q8ciii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033ALP041EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033ALP041EV-deferred.pdf",
+          "bytes": 1352904,
+          "sha256": "bb9e97589fed8700870171d4ee815b4e424d38f4ff7757f48a4f9b7a0242a20f",
+          "pages": [
+            2,
+            8
+          ],
+          "cardIds": [
+            "bus-2022-hl-deferred-s2-abq-b-i",
+            "bus-2022-hl-deferred-s3-q7ai",
+            "bus-2022-hl-deferred-s3-q7aii",
+            "bus-2022-hl-deferred-s3-q7aiii",
+            "bus-2022-hl-deferred-s3-q7aiv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033ALP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033ALP000EV-deferred.pdf",
+          "bytes": 403947,
+          "sha256": "febce455c88620ca1c5350020a6658f84a722ab7c355978e385b6bdefc4c4aae",
+          "pages": [
+            12,
+            35
+          ],
+          "cardIds": [
+            "bus-2022-hl-deferred-s2-abq-b-i",
+            "bus-2022-hl-deferred-s3-q7ai",
+            "bus-2022-hl-deferred-s3-q7aii",
+            "bus-2022-hl-deferred-s3-q7aiii",
+            "bus-2022-hl-deferred-s3-q7aiv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033GLP033EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033GLP033EV-deferred.pdf",
+          "bytes": 3148867,
+          "sha256": "40fe2585154642e401eaf96f9581111ba51e3429972d438fe4bba1e11481d25e",
+          "pages": [
+            10
+          ],
+          "cardIds": [
+            "bus-2022-ol-deferred-s2-q9ei"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033GLP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033GLP000EV-deferred.pdf",
+          "bytes": 323733,
+          "sha256": "3f80114aaee55340db5e41cc071001206d0370e95290eb80968353c9ce08105b",
+          "pages": [
+            7,
+            30
+          ],
+          "cardIds": [
+            "bus-2022-ol-deferred-s2-q9ei"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fpaper%2FLC033ALP032EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/paper/LC033ALP032EV-deferred.pdf",
+          "bytes": 611444,
+          "sha256": "c0d4fdc3dd91e38d6d148d47d8f456d474b7439694cc7566a936812a8c12d801",
+          "pages": [
+            6
+          ],
+          "cardIds": [
+            "bus-2023-hl-deferred-s1-q7i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fscheme%2FLC033ALP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/scheme/LC033ALP000EV-deferred.pdf",
+          "bytes": 343390,
+          "sha256": "8b1582bc3bd390433dc5070ff8bdf8995324ff472d01a6d929492a570466a01a",
+          "pages": [
+            4,
+            11
+          ],
+          "cardIds": [
+            "bus-2023-hl-deferred-s1-q7i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2010%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2010/paper/LC033GLP000EV.pdf",
+          "bytes": 201090,
+          "sha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31",
+          "pages": [
+            7
+          ],
+          "cardIds": [
+            "bus-2010-ol-s2-q3ai"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2010%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2010/scheme/LC033GLP000EV.pdf",
+          "bytes": 113482,
+          "sha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+          "pages": [
+            5,
+            14
+          ],
+          "cardIds": [
+            "bus-2010-ol-s2-q3ai"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/paper/LC033ALP000EV.pdf",
+          "bytes": 345556,
+          "sha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+          "pages": [
+            4
+          ],
+          "cardIds": [
+            "bus-2012-hl-s1-q10ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/scheme/LC033ALP000EV.pdf",
+          "bytes": 1719513,
+          "sha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+          "pages": [
+            5,
+            16
+          ],
+          "cardIds": [
+            "bus-2012-hl-s1-q10ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/paper/LC033ALP000EV.pdf",
+          "bytes": 240655,
+          "sha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835",
+          "pages": [
+            3
+          ],
+          "cardIds": [
+            "bus-2013-hl-s1-q4"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/scheme/LC033ALP000EV.pdf",
+          "bytes": 676312,
+          "sha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+          "pages": [
+            5,
+            12
+          ],
+          "cardIds": [
+            "bus-2013-hl-s1-q4"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/paper/LC033GLP000EV.pdf",
+          "bytes": 334805,
+          "sha256": "77c8eee1def2344fffb3aeb805eec413e4be992de17c55e7f7e8719537240fdc",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "bus-2013-ol-s1-q3"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/scheme/LC033GLP000EV.pdf",
+          "bytes": 574665,
+          "sha256": "aee01fa78e76672e1e8c466003e6a919d7706f398b24fc426b5f87647dcdd5a3",
+          "pages": [
+            4,
+            9
+          ],
+          "cardIds": [
+            "bus-2013-ol-s1-q3"
+          ]
+        }
+      ],
+      "figures": [],
+      "sources": [
+        {
+          "url": "https://nextstepuni.com/assets/main-QHH1AMrC.js",
+          "bytes": 377800,
+          "sha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/InnovationZone-CJ5dC8db.js",
+          "bytes": 93585,
+          "sha256": "5f25d3a113ec0feb61d8c987ed95d86811299b71fdbe5f3ec0b43c31ebc05b8c"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/ReviseByTopic-B0JNDxds.js",
+          "bytes": 47742,
+          "sha256": "5cdcda88ec9ed630277e16cfb3924c9f53d12607db1faac1b2ff78dadbc550dd"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlasModel-BxzNVomo.js",
+          "bytes": 10358,
+          "sha256": "3d8ce35bde9e2ce56774b22ae8d84303a7e1b8a7d55528de57f2ab2e483d64b1"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlas-model-headings-DHpzKSLU.js",
+          "bytes": 221583,
+          "sha256": "96a00a1ab97b275a9390041fb28086cd713220f003936d4b5f9424c39d937c51"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/atlas-asks-business-BIdbetaa.js",
+          "bytes": 115131,
+          "sha256": "9d7f26879ba122a90e52e61759a9465f3ea1970419d7ab670d8e59aeafb37933"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/MarkBank-DS_itDHQ.js",
+          "bytes": 65669,
+          "sha256": "6c958fef73e88e5de8b78ea2bf5223ac6939f507d7fd5b2f2f04409165847b3e"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/SourceMaterialReader-DF-69HB5.js",
+          "bytes": 23177,
+          "sha256": "248ebe4dcc103f0e3586df5bbd0195613c4deaccbb4649405ddecf728f6f408f"
+        },
+        {
+          "url": "https://nextstepuni.com/assets/storage-BDl8fX09.js",
+          "bytes": 1334,
+          "sha256": "a1a03d9020de6ed57d71b85172e9f0ef01b9c6e5be0f72a7bcce648fc5841cdb"
+        }
+      ]
+    },
+    {
+      "base": "https://www.nextstepuni.com/",
+      "main": "/assets/main-QHH1AMrC.js",
+      "bindings": {
+        "loadAtlasModel": {
+          "key": "o",
+          "sha256": "2083c497d388d8a72c90186a50649976b31d85f2ca81664c458f8d1a9857aeb6"
+        },
+        "askRecord": {
+          "key": "g",
+          "sha256": "6ff42cf34c39172b9898f78e6a9ea7b35d6803f321cf3fd340b0d87eac3583a1"
+        },
+        "asksForQuestion": {
+          "key": "j",
+          "sha256": "b7686fd9a16ce56311e9c5c20399191bc263ed1d4c9e7446dffaefa5ed0479bc"
+        },
+        "atlasLinkForCard": {
+          "key": "q",
+          "sha256": "68fc64e68470fae18cdf2831d83cc35bd4cabab21ee8b727ad5cce91bb2706d5"
+        },
+        "markBankLinkForCards": {
+          "key": "l",
+          "sha256": "a5aa9d2f811901d1b7a7ccb068641317b7eab92923cc3394a003e098e43237a5"
+        },
+        "paperStoragePath": {
+          "key": "b",
+          "sha256": "a200187ff608105c4aed1a78d5a35741d828614a0bd757bd53f6592defaa08ba"
+        },
+        "paperUrl": {
+          "key": "p",
+          "sha256": "113d113943c8c0b31f522c9f55eb9102bab11463c16901f6e94e03633f94e481"
+        }
+      },
+      "results": [
+        {
+          "id": "bus-2012-hl-s1-q10ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2012&level=higher&q=10&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2012-hl-s1-q10ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2013-hl-s1-q4",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2013&level=higher&q=4&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2013-hl-s1-q4",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2015-hl-s1-q7a",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-13-business-and-the-economy&year=2015&level=higher&q=7&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2015-hl-s1-q7a",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2015-hl-s3-q5b-i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-22-idea-development&year=2015&level=higher&q=S3Q5&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2015-hl-s3-q5b-i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2016-hl-s3-q6c-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2016&level=higher&q=S3Q6&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2016-hl-s3-q6c-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2018-hl-s3-q6c-iv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-43-being-an-informed-employee&year=2018&level=higher&q=S3Q6&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2018-hl-s3-q6c-iv",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2019-hl-s1-q10iii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2019&level=higher&q=10&fileid=LC033ALP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2019-hl-s1-q10iii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2020-hl-s1-q3a",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2020&level=higher&q=3&fileid=LC033ALP032EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2020-hl-s1-q3a",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7bi",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7bi",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-hl-s3-q7biii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2021&level=higher&q=7&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2021-hl-s3-q7biii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-s2-abq-c-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-12-forms-of-business-business-regulation-and-governance&year=2022&level=higher&q=ABQ&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-s2-abq-c-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-s3-q1bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-41-making-informed-decisions-as-a-consumer&year=2023&level=higher&q=1&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-s3-q1bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-s3-q8c",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2023&level=higher&q=8&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-s3-q8c",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s2-abq-b-ii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-34-the-rationale-for-planning&year=2025&level=higher&q=ABQ&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s2-abq-b-ii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s3-q6ciii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-13-business-and-the-economy&year=2025&level=higher&q=6&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s3-q6ciii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2025-hl-s3-q8ciii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2025&level=higher&q=8&fileid=LC033ALP041EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2025-hl-s3-q8ciii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s2-abq-b-i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-24-the-target-market&year=2022&level=higher&q=ABQ&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s2-abq-b-i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7ai",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7ai",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aiii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aiii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-hl-deferred-s3-q7aiv",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-25-operations-and-finance&year=2022&level=higher&q=7&fileid=LC033ALP041EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2022-hl-deferred-s3-q7aiv",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2023-hl-deferred-s1-q7i",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-higher-new-course-21-enterprise-in-its-broadest-sense&year=2023&level=higher&q=7&fileid=LC033ALP032EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=higher&cards=bus-2023-hl-deferred-s1-q7i",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2010-ol-s2-q3ai",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-33-the-importance-of-communication&year=2010&level=ordinary&q=S2Q3&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2010-ol-s2-q3ai",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2011-ol-s2-q6di",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2011&level=ordinary&q=S2Q6&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2011-ol-s2-q6di",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2012-ol-s2-q1di",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-41-making-informed-decisions-as-a-consumer&year=2012&level=ordinary&q=S2Q1&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2012-ol-s2-q1di",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2012-ol-s2-q8bii",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2012&level=ordinary&q=S2Q8&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2012-ol-s2-q8bii",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2013-ol-s1-q3",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-21-enterprise-in-its-broadest-sense&year=2013&level=ordinary&q=3&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2013-ol-s1-q3",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2017-ol-s2-q8d",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2017&level=ordinary&q=S2Q8&fileid=LC033GLP000EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2017-ol-s2-q8d",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2021-ol-s2-q6c",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-43-being-an-informed-employee&year=2021&level=ordinary&q=6&fileid=LC033GLP033EV.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2021-ol-s2-q6c",
+          "ownRowContainsCard": true
+        },
+        {
+          "id": "bus-2022-ol-deferred-s2-q9ei",
+          "atlasHref": "/?view=innovation-zone&tool=paper-trail&subject=business&topic=business-ordinary-new-course-24-the-target-market&year=2022&level=ordinary&q=9&fileid=LC033GLP033EV-deferred.pdf",
+          "practiceHref": "/?view=innovation-zone&tool=mark-bank&mbsubject=business&mblevel=ordinary&cards=bus-2022-ol-deferred-s2-q9ei",
+          "ownRowContainsCard": true
+        }
+      ],
+      "documents": [
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2011%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2011/paper/LC033GLP000EV.pdf",
+          "bytes": 285857,
+          "sha256": "f3a1adcb65f63625300f6a08df2774d18cb97eac5118231fa00acb7be05cc003",
+          "pages": [
+            9
+          ],
+          "cardIds": [
+            "bus-2011-ol-s2-q6di"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2011%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2011/scheme/LC033GLP000EV.pdf",
+          "bytes": 296701,
+          "sha256": "35d65759600d0de2f42d91d8ede370994f9450fe3f3eff472d02da42a8448060",
+          "pages": [
+            7,
+            19
+          ],
+          "cardIds": [
+            "bus-2011-ol-s2-q6di"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/paper/LC033GLP000EV.pdf",
+          "bytes": 449753,
+          "sha256": "86505ced52bd711b3de1ce1538cd1c771ed0fcfdec2819d5536eb6e0f40b70e3",
+          "pages": [
+            6,
+            11
+          ],
+          "cardIds": [
+            "bus-2012-ol-s2-q1di",
+            "bus-2012-ol-s2-q8bii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/scheme/LC033GLP000EV.pdf",
+          "bytes": 1049826,
+          "sha256": "a2932e23962b7891ec31671ae029214e90913c66468ead942c0011a5f88d102d",
+          "pages": [
+            5,
+            8,
+            13,
+            25
+          ],
+          "cardIds": [
+            "bus-2012-ol-s2-q1di",
+            "bus-2012-ol-s2-q8bii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2015%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2015/paper/LC033ALP000EV.pdf",
+          "bytes": 265709,
+          "sha256": "83196d5c4d60a0a83a0a063e972e4cad9c6a6f9b86c0cb2f26b7e1e46d1b42b0",
+          "pages": [
+            3,
+            8
+          ],
+          "cardIds": [
+            "bus-2015-hl-s1-q7a",
+            "bus-2015-hl-s3-q5b-i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2015%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2015/scheme/LC033ALP000EV.pdf",
+          "bytes": 712309,
+          "sha256": "5cc537842c29fedddbb3e1df6621262adf810a04aedaedcd6c69647616bb90c7",
+          "pages": [
+            5,
+            10,
+            13,
+            39
+          ],
+          "cardIds": [
+            "bus-2015-hl-s1-q7a",
+            "bus-2015-hl-s3-q5b-i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2016%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2016/paper/LC033ALP000EV.pdf",
+          "bytes": 592586,
+          "sha256": "15a2e1570db9a178f4a5d1d7857a2b54c15dd9f20424df9c6a9fc2fd2b15c270",
+          "pages": [
+            9
+          ],
+          "cardIds": [
+            "bus-2016-hl-s3-q6c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2016%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2016/scheme/LC033ALP000EV.pdf",
+          "bytes": 751091,
+          "sha256": "9180c0efe0578c2490e80e2c14c98b228574b33d49ebba5f9ffa6372d7ae9682",
+          "pages": [
+            11,
+            42
+          ],
+          "cardIds": [
+            "bus-2016-hl-s3-q6c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2017%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2017/paper/LC033GLP000EV.pdf",
+          "bytes": 1060872,
+          "sha256": "2bda144de9110ae05f1a05c9bddc90e0dc3569bd906251e95c16321a6029b5d9",
+          "pages": [
+            12
+          ],
+          "cardIds": [
+            "bus-2017-ol-s2-q8d"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2017%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2017/scheme/LC033GLP000EV.pdf",
+          "bytes": 793462,
+          "sha256": "42e24945f268ccb72675c0e8435a568238ceb123f317e32cd33796d767cdeda7",
+          "pages": [
+            7,
+            28
+          ],
+          "cardIds": [
+            "bus-2017-ol-s2-q8d"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2018%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2018/paper/LC033ALP000EV.pdf",
+          "bytes": 1053729,
+          "sha256": "49ce2b99c974c5c75a710eee7df523b14a2ab7f3394b7648e06fc9d1847d9487",
+          "pages": [
+            11
+          ],
+          "cardIds": [
+            "bus-2018-hl-s3-q6c-iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2018%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2018/scheme/LC033ALP000EV.pdf",
+          "bytes": 1010587,
+          "sha256": "c9125343e0a9836bdb179af604f689713052d1a7519b8d34d92b711e32c7c8d7",
+          "pages": [
+            56
+          ],
+          "cardIds": [
+            "bus-2018-hl-s3-q6c-iv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2019%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2019/paper/LC033ALP000EV.pdf",
+          "bytes": 2396432,
+          "sha256": "77ea5f7baffbe766913b638e36ed6cefdb4d29a6d7cbe5f8faeccf8cd925e339",
+          "pages": [
+            5
+          ],
+          "cardIds": [
+            "bus-2019-hl-s1-q10iii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2019%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2019/scheme/LC033ALP000EV.pdf",
+          "bytes": 468470,
+          "sha256": "2e286385b29eebffbbc28f89ad27c94b55cbc8521299fb2e126021ad36d05eee",
+          "pages": [
+            17
+          ],
+          "cardIds": [
+            "bus-2019-hl-s1-q10iii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2020%2Fpaper%2FLC033ALP032EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2020/paper/LC033ALP032EV.pdf",
+          "bytes": 727534,
+          "sha256": "556bd650fc7664a543160318a9e0c2bcb45b593050903c23786f795f105d83d3",
+          "pages": [
+            4
+          ],
+          "cardIds": [
+            "bus-2020-hl-s1-q3a"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2020%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2020/scheme/LC033ALP000EV.pdf",
+          "bytes": 923963,
+          "sha256": "ff8717f2979ea9fcffef65e1457a6844846c06d0647d30b8940c968991cd02a9",
+          "pages": [
+            15
+          ],
+          "cardIds": [
+            "bus-2020-hl-s1-q3a"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fpaper%2FLC033GLP033EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/paper/LC033GLP033EV.pdf",
+          "bytes": 2157093,
+          "sha256": "2c5488b8bcd19369006e99ad205419ebd0b0b23c2611babdd51ef4b709b1f76b",
+          "pages": [
+            7
+          ],
+          "cardIds": [
+            "bus-2021-ol-s2-q6c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/scheme/LC033GLP000EV.pdf",
+          "bytes": 604673,
+          "sha256": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+          "pages": [
+            19
+          ],
+          "cardIds": [
+            "bus-2021-ol-s2-q6c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/paper/LC033ALP041EV.pdf",
+          "bytes": 1431110,
+          "sha256": "c1183a37141d3442870e31242135cbb58ca7e385e13f802699c1ab8eb9b8ca05",
+          "pages": [
+            8
+          ],
+          "cardIds": [
+            "bus-2021-hl-s3-q7bi",
+            "bus-2021-hl-s3-q7bii",
+            "bus-2021-hl-s3-q7biii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2021%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2021/scheme/LC033ALP000EV.pdf",
+          "bytes": 768153,
+          "sha256": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+          "pages": [
+            12,
+            52,
+            53
+          ],
+          "cardIds": [
+            "bus-2021-hl-s3-q7bi",
+            "bus-2021-hl-s3-q7bii",
+            "bus-2021-hl-s3-q7biii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033ALP041EV.pdf",
+          "bytes": 1782461,
+          "sha256": "594e5467f80f452a5fbba90fac330c207007ddf2baa94d9e0fe2cdd85aafe443",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "bus-2022-hl-s2-abq-c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033ALP000EV.pdf",
+          "bytes": 799036,
+          "sha256": "8c6447c5d562229ee6bd9c68f1161732b7f201ee9c0c0d0de1b6ac824019b595",
+          "pages": [
+            5,
+            27
+          ],
+          "cardIds": [
+            "bus-2022-hl-s2-abq-c-ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/paper/LC033ALP041EV.pdf",
+          "bytes": 1638627,
+          "sha256": "a8cc3490880cefefe8d3e6d2fd39eafb728f1f02c54540b42617ca785e3c8f0a",
+          "pages": [
+            3,
+            10
+          ],
+          "cardIds": [
+            "bus-2023-hl-s3-q1bii",
+            "bus-2023-hl-s3-q8c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/scheme/LC033ALP000EV.pdf",
+          "bytes": 585144,
+          "sha256": "f51cd96ffa721b93a2792b04d21962c24605805e39e98935ec7bd5dec867c92c",
+          "pages": [
+            8,
+            15,
+            33,
+            60
+          ],
+          "cardIds": [
+            "bus-2023-hl-s3-q1bii",
+            "bus-2023-hl-s3-q8c"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2025%2Fpaper%2FLC033ALP041EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2025/paper/LC033ALP041EV.pdf",
+          "bytes": 1915008,
+          "sha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+          "pages": [
+            2,
+            8,
+            10
+          ],
+          "cardIds": [
+            "bus-2025-hl-s2-abq-b-ii",
+            "bus-2025-hl-s3-q6ciii",
+            "bus-2025-hl-s3-q8ciii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2025%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2025/scheme/LC033ALP000EV.pdf",
+          "bytes": 410521,
+          "sha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+          "pages": [
+            6,
+            10,
+            11,
+            22,
+            45,
+            51
+          ],
+          "cardIds": [
+            "bus-2025-hl-s2-abq-b-ii",
+            "bus-2025-hl-s3-q6ciii",
+            "bus-2025-hl-s3-q8ciii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033ALP041EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033ALP041EV-deferred.pdf",
+          "bytes": 1352904,
+          "sha256": "bb9e97589fed8700870171d4ee815b4e424d38f4ff7757f48a4f9b7a0242a20f",
+          "pages": [
+            2,
+            8
+          ],
+          "cardIds": [
+            "bus-2022-hl-deferred-s2-abq-b-i",
+            "bus-2022-hl-deferred-s3-q7ai",
+            "bus-2022-hl-deferred-s3-q7aii",
+            "bus-2022-hl-deferred-s3-q7aiii",
+            "bus-2022-hl-deferred-s3-q7aiv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033ALP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033ALP000EV-deferred.pdf",
+          "bytes": 403947,
+          "sha256": "febce455c88620ca1c5350020a6658f84a722ab7c355978e385b6bdefc4c4aae",
+          "pages": [
+            12,
+            35
+          ],
+          "cardIds": [
+            "bus-2022-hl-deferred-s2-abq-b-i",
+            "bus-2022-hl-deferred-s3-q7ai",
+            "bus-2022-hl-deferred-s3-q7aii",
+            "bus-2022-hl-deferred-s3-q7aiii",
+            "bus-2022-hl-deferred-s3-q7aiv"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fpaper%2FLC033GLP033EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/paper/LC033GLP033EV-deferred.pdf",
+          "bytes": 3148867,
+          "sha256": "40fe2585154642e401eaf96f9581111ba51e3429972d438fe4bba1e11481d25e",
+          "pages": [
+            10
+          ],
+          "cardIds": [
+            "bus-2022-ol-deferred-s2-q9ei"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2022%2Fscheme%2FLC033GLP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2022/scheme/LC033GLP000EV-deferred.pdf",
+          "bytes": 323733,
+          "sha256": "3f80114aaee55340db5e41cc071001206d0370e95290eb80968353c9ce08105b",
+          "pages": [
+            7,
+            30
+          ],
+          "cardIds": [
+            "bus-2022-ol-deferred-s2-q9ei"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fpaper%2FLC033ALP032EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/paper/LC033ALP032EV-deferred.pdf",
+          "bytes": 611444,
+          "sha256": "c0d4fdc3dd91e38d6d148d47d8f456d474b7439694cc7566a936812a8c12d801",
+          "pages": [
+            6
+          ],
+          "cardIds": [
+            "bus-2023-hl-deferred-s1-q7i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2023%2Fscheme%2FLC033ALP000EV-deferred.pdf?alt=media",
+          "storagePath": "papers/lc/business/2023/scheme/LC033ALP000EV-deferred.pdf",
+          "bytes": 343390,
+          "sha256": "8b1582bc3bd390433dc5070ff8bdf8995324ff472d01a6d929492a570466a01a",
+          "pages": [
+            4,
+            11
+          ],
+          "cardIds": [
+            "bus-2023-hl-deferred-s1-q7i"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2010%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2010/paper/LC033GLP000EV.pdf",
+          "bytes": 201090,
+          "sha256": "568ec0b2374c7dfa163159c2a8ec1736ab89578985b6f008462598c280ed5a31",
+          "pages": [
+            7
+          ],
+          "cardIds": [
+            "bus-2010-ol-s2-q3ai"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2010%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2010/scheme/LC033GLP000EV.pdf",
+          "bytes": 113482,
+          "sha256": "ac5bc2fed8c2d9f688983584ab64ab7350fb70f826f7cf5694a17b45cee58457",
+          "pages": [
+            5,
+            14
+          ],
+          "cardIds": [
+            "bus-2010-ol-s2-q3ai"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/paper/LC033ALP000EV.pdf",
+          "bytes": 345556,
+          "sha256": "9bb1f8b26011b87008abb5e9c9068196501e4166846177590c623e8da499234a",
+          "pages": [
+            4
+          ],
+          "cardIds": [
+            "bus-2012-hl-s1-q10ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2012%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2012/scheme/LC033ALP000EV.pdf",
+          "bytes": 1719513,
+          "sha256": "4b2f45a9a817ce0ebf10ec807d1bc1508e35792a2337d3b289ad904d0bbe7591",
+          "pages": [
+            5,
+            16
+          ],
+          "cardIds": [
+            "bus-2012-hl-s1-q10ii"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fpaper%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/paper/LC033ALP000EV.pdf",
+          "bytes": 240655,
+          "sha256": "abc495d75b7c62d13f8d4a0f52e6441e9226c27025325520bd3949038e69f835",
+          "pages": [
+            3
+          ],
+          "cardIds": [
+            "bus-2013-hl-s1-q4"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fscheme%2FLC033ALP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/scheme/LC033ALP000EV.pdf",
+          "bytes": 676312,
+          "sha256": "3b6eef02b21859d30aff0c8e2ab212cc412b3eaa8c38519ded744d71d6c22236",
+          "pages": [
+            5,
+            12
+          ],
+          "cardIds": [
+            "bus-2013-hl-s1-q4"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fpaper%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/paper/LC033GLP000EV.pdf",
+          "bytes": 334805,
+          "sha256": "77c8eee1def2344fffb3aeb805eec413e4be992de17c55e7f7e8719537240fdc",
+          "pages": [
+            2
+          ],
+          "cardIds": [
+            "bus-2013-ol-s1-q3"
+          ]
+        },
+        {
+          "url": "https://firebasestorage.googleapis.com/v0/b/nextstepuni-app.firebasestorage.app/o/papers%2Flc%2Fbusiness%2F2013%2Fscheme%2FLC033GLP000EV.pdf?alt=media",
+          "storagePath": "papers/lc/business/2013/scheme/LC033GLP000EV.pdf",
+          "bytes": 574665,
+          "sha256": "aee01fa78e76672e1e8c466003e6a919d7706f398b24fc426b5f87647dcdd5a3",
+          "pages": [
+            4,
+            9
+          ],
+          "cardIds": [
+            "bus-2013-ol-s1-q3"
+          ]
+        }
+      ],
+      "figures": [],
+      "sources": [
+        {
+          "url": "https://www.nextstepuni.com/assets/main-QHH1AMrC.js",
+          "bytes": 377800,
+          "sha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/InnovationZone-CJ5dC8db.js",
+          "bytes": 93585,
+          "sha256": "5f25d3a113ec0feb61d8c987ed95d86811299b71fdbe5f3ec0b43c31ebc05b8c"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/ReviseByTopic-B0JNDxds.js",
+          "bytes": 47742,
+          "sha256": "5cdcda88ec9ed630277e16cfb3924c9f53d12607db1faac1b2ff78dadbc550dd"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlasModel-BxzNVomo.js",
+          "bytes": 10358,
+          "sha256": "3d8ce35bde9e2ce56774b22ae8d84303a7e1b8a7d55528de57f2ab2e483d64b1"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/vendor-react-CrfVCe5O.js",
+          "bytes": 195574,
+          "sha256": "9648bbbaeb4b7029e43fc8026dacfd476b0265b98bc6abc6c68e98b69b8067ae"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlas-model-headings-DHpzKSLU.js",
+          "bytes": 221583,
+          "sha256": "96a00a1ab97b275a9390041fb28086cd713220f003936d4b5f9424c39d937c51"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/atlas-asks-business-BIdbetaa.js",
+          "bytes": 115131,
+          "sha256": "9d7f26879ba122a90e52e61759a9465f3ea1970419d7ab670d8e59aeafb37933"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/MarkBank-DS_itDHQ.js",
+          "bytes": 65669,
+          "sha256": "6c958fef73e88e5de8b78ea2bf5223ac6939f507d7fd5b2f2f04409165847b3e"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/SourceMaterialReader-DF-69HB5.js",
+          "bytes": 23177,
+          "sha256": "248ebe4dcc103f0e3586df5bbd0195613c4deaccbb4649405ddecf728f6f408f"
+        },
+        {
+          "url": "https://www.nextstepuni.com/assets/storage-BDl8fX09.js",
+          "bytes": 1334,
+          "sha256": "a1a03d9020de6ed57d71b85172e9f0ef01b9c6e5be0f72a7bcce648fc5841cdb"
+        }
+      ]
+    }
+  ],
+  "scope": "Executed public Atlas/Practice builders for every selected reviewed card and the actual source-reader storage builders on both domains; all explicit source PDFs and original figure PNGs equal pinned reviewed bytes. Full object equality is checked separately. No authenticated UI, native-device, new source-content acceptance or student writes."
+}

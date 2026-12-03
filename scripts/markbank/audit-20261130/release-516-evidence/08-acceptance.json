@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T20:18:42.765898+00:00",
+  "status": "PASS_OWNER_WHOLE_RUNTIME_ROUTES_AND_ORIGINAL_ASSETS",
+  "reviewedHead": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "mainCommit": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "entry": "/assets/main-QHH1AMrC.js",
+  "counts": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81679,
+    "failures": 0
+  },
+  "allCompleteCardHashesOrderMetadataMenusAndFilingsExact": true,
+  "publicOwnCardsPerDomain": 37,
+  "originalPdfFilesPerDomain": 42,
+  "musicSolutionFiguresPerDomain": 132,
+  "productionGateSha256": "27db9ac3da67cf69542ef6b39135c4617102d90ed1927dd9dc80fc1e1984af1a",
+  "preparationSha256": "2054a6732b7854c014703dd7823d3c971b3cd1e2e76835c8f77f9a9b9e663c91",
+  "sourceSha256": "1b8386e74df8e0fc9944c3332e478c400d6042bd179200299ce5797173c9cdcc",
+  "reports": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/all-decks.json",
+      "sha256": "e3c256e54ed20730df0372a15639fd1d3608ec8c820d6843804de9e81a5dda3e"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/business-inputs-live.json",
+      "sha256": "903f49f03f9164d9100b34a528b8cd74af6f4e8bc05c3fd71c8386c28208cb6c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/classical-studies-inputs-live.json",
+      "sha256": "fd6a28b524563861340730c551f59fa3d7083ec595310d7c3be46e55ca182b57"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/music-inputs-live.json",
+      "sha256": "c68d7a207a567dc54961c00f395eb86886125e354e95d0a919458e980222d45b"
+    }
+  ],
+  "limits": "Read-only public module/route/source delivery checks. Approved functional/visual reviews and immutable component binding are separate retained evidence; no authenticated/native/playback/student-write claim."
+}

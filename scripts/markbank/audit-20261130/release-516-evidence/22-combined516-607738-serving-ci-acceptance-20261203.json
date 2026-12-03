@@ -1,0 +1,141 @@
+{
+  "at": "2026-12-03T19:23:44.075746+00:00",
+  "status": "PASS_BOTH_SERVING_ARTIFACTS_PROVENANCE_PARITY_AND_BOUNDED_ACTUAL_VISUAL",
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "ciMerge": "5e90737b4e24c5d0438cc685482823b2ebb4bd3c",
+  "identicalTree": "65605384123c3c201fda845f389be993c5a336d1",
+  "run": 47180343931,
+  "artifacts": [
+    {
+      "id": 15764675770,
+      "name": "serving",
+      "sha256": "95c61aa071a64d4728224e1b3da20434383808ad1f5a3076bf9b7efdb285dba8",
+      "bytes": 22516051
+    },
+    {
+      "id": 15760484971,
+      "name": "approved",
+      "sha256": "8bd4adf1c34e085abcfd146ffd0936648612fc589f5d871b361e722bbd15d761",
+      "bytes": 18256101
+    }
+  ],
+  "approvedSource": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81679,
+    "copiedFiles": 183,
+    "affectedSubjects": 6,
+    "affectedDecks": 14,
+    "affectedFullObjects": 16439,
+    "parentCases": 24,
+    "ownQuestionCases": 8
+  },
+  "servingBrowserReports": [
+    {
+      "file": "browser.json",
+      "sha256": "1d8d5318bcbdddbef59587a9a416839f62257d019fd4413c2fed873bcc4aa385",
+      "cases": 103,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "atlas-parent-browser.json",
+      "sha256": "e18738cd800f2eb95e0c92301d297ad3dfd387491e82accc083a17f620dacbdf",
+      "cases": 24,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "own-question-browser.json",
+      "sha256": "81a265891d0c5e7e5e0ed32d975d782a93b7e3d34fadbdcb66adf3d802d5b2dd",
+      "cases": 8,
+      "errors": 0,
+      "writes": 0
+    }
+  ],
+  "comparisonToAlreadyVerifiedLive515": {
+    "cards": 81673,
+    "asset": "/assets/main-BAC86BLV.js",
+    "classicalAdditionsNotYetLive": [
+      "clas-2011-hl-t1ia",
+      "clas-2011-hl-t1ib",
+      "clas-2011-hl-t1iia",
+      "clas-2011-hl-t1iib",
+      "clas-2011-hl-t1iii",
+      "clas-2011-hl-t1iv"
+    ],
+    "businessRepairsNotYetLive": [
+      "bus-2010-ol-s2-q3ai",
+      "bus-2011-ol-s2-q6di",
+      "bus-2012-hl-s1-q10ii",
+      "bus-2012-ol-s2-q1di",
+      "bus-2012-ol-s2-q8bii",
+      "bus-2013-hl-s1-q4",
+      "bus-2013-ol-s1-q3",
+      "bus-2015-hl-s1-q7a",
+      "bus-2015-hl-s3-q5b-i",
+      "bus-2016-hl-s3-q6c-ii",
+      "bus-2017-ol-s2-q8d",
+      "bus-2018-hl-s3-q6c-iv",
+      "bus-2019-hl-s1-q10iii",
+      "bus-2020-hl-s1-q3a",
+      "bus-2021-hl-s3-q7bi",
+      "bus-2021-hl-s3-q7bii",
+      "bus-2021-hl-s3-q7biii",
+      "bus-2021-ol-s2-q6c",
+      "bus-2022-hl-deferred-s2-abq-b-i",
+      "bus-2022-hl-deferred-s3-q7ai",
+      "bus-2022-hl-deferred-s3-q7aii",
+      "bus-2022-hl-deferred-s3-q7aiii",
+      "bus-2022-hl-deferred-s3-q7aiv",
+      "bus-2022-hl-s2-abq-c-ii",
+      "bus-2022-ol-deferred-s2-q9ei",
+      "bus-2023-hl-deferred-s1-q7i",
+      "bus-2023-hl-s3-q1bii",
+      "bus-2023-hl-s3-q8c",
+      "bus-2025-hl-s2-abq-b-ii",
+      "bus-2025-hl-s3-q6ciii",
+      "bus-2025-hl-s3-q8ciii"
+    ],
+    "allRemainingWholeObjectsExact": 81642,
+    "noMissingRoutes": true
+  },
+  "approvedActualViews": [
+    {
+      "file": "agricultural-science-2024-higher-10-390-light-parts.png",
+      "sha256": "aec0450c812b335f6f4584ee068159909ee622597fe23282a3ebb86f0ae1906d"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-dark-practice.png",
+      "sha256": "7097bde4f386faceff2a1818561685fd59ed1b3e13d6cb72f59b4d09f9965f0b"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-1440-light-parts.png",
+      "sha256": "b61a5cd610511cd09d965f10cb1b7fa2daf1c3aa0dbef0f5b9504c51de4231eb"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-1440-dark-practice.png",
+      "sha256": "d1eec9d844ccbddc52f3e06c108314b9602825fca4eb78caee973c5a76164f02"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-light-part-1.png",
+      "sha256": "a619cdeaae916fc622f93ba4cab185e9df51057a7810832793974664b24e4b15"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-dark-practice-link.png",
+      "sha256": "47e4ac7a1bb19fbc04341483d4e0a6981c0c92ba0f02a8be41bee7f50abe6840"
+    },
+    {
+      "file": "own-classical-studies-2026-390-dark-atlas.png",
+      "sha256": "138390bf616b8893afad7b16585288d5f84f2b83f1950c11ebe5c51499700d40"
+    },
+    {
+      "file": "own-classical-studies-2026-1440-light-practice.png",
+      "sha256": "20b62d56337b24e2f2fedafed67c5c5600c2c9e7085030180fee6e61eaf221dd"
+    }
+  ],
+  "approvedBindingSha256": "0141bfce7f1b5dfd562c12c86b18f0458059df2724b68a4ac833dae30a127e83",
+  "actualVisualReceiptSha256": "9a409c3b30f0ea02a8837c609d19ab461113d9a485c56c1bdfd421368b6ae835",
+  "scope": "Both official currenthead artifacts re-extracted/rehashed.183sourcecopies and14approveddecks/16439fullobjects plus all95source81679 exact.32approvedcases,135legacyopening/routecases successful.8originalapprovedcapturesactuallyviewed; legacy captures not designacceptance. Source/score-control wholeacceptance inherited separately.",
+  "remaining": "FullrequiredlatestheadVerify/CodeQL; serializedmerge and allproductionjobs+owner/peerlive before releaseclosure. No design432merge."
+}

@@ -1,0 +1,343 @@
+{
+  "at": "2026-12-03T20:32:09.311848+00:00",
+  "status": "PASS_VERIFIED_PORTABLE_EXACT_LIVE_RECEIPTS",
+  "releasePr": 516,
+  "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "finalClosureSha256": "eb896669b7ea0f07ec9e83382cf690337fbfce15ee9b81b637cc708828cd5cff",
+  "source": {
+    "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+    "tree": "65605384123c3c201fda845f389be993c5a336d1"
+  },
+  "counts": {
+    "decks": 95,
+    "subjects": 55,
+    "cards": 81679
+  },
+  "files": [
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/official-production-gate.json",
+      "file": "01-official-production-gate.json",
+      "sha256": "5d864a65deba658bfe2c296e1bb54b6d488aa832965437d0fbd7e8d5ea864aed",
+      "originalSha256": "5d864a65deba658bfe2c296e1bb54b6d488aa832965437d0fbd7e8d5ea864aed",
+      "bytes": 22309,
+      "originalBytes": 22309,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/six-athens-public-acceptance.json",
+      "file": "02-six-athens-public-acceptance.json",
+      "sha256": "fd607d79a60609c14f05ef0b314bdc566ed1e34dd9c31bfc8e93043a270e6924",
+      "originalSha256": "fd607d79a60609c14f05ef0b314bdc566ed1e34dd9c31bfc8e93043a270e6924",
+      "bytes": 1023,
+      "originalBytes": 1023,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/six-athens-public-links.json",
+      "file": "03-six-athens-public-links.json",
+      "sha256": "395f2e07bcf553f67fb1b8136063fd71a36c20f3397d65bd2cd5a7f6992edbea",
+      "originalSha256": "395f2e07bcf553f67fb1b8136063fd71a36c20f3397d65bd2cd5a7f6992edbea",
+      "bytes": 15604,
+      "originalBytes": 15604,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/six-athens-inputs.json",
+      "file": "04-six-athens-inputs.json",
+      "sha256": "7f16ee70472bc35a5814191fdd430da52ded27b28cc35e0c987f486db0292e83",
+      "originalSha256": "7f16ee70472bc35a5814191fdd430da52ded27b28cc35e0c987f486db0292e83",
+      "bytes": 2321,
+      "originalBytes": 2321,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/merge-516.json",
+      "file": "05-merge-516.json",
+      "sha256": "c53d76405c196c2ec8f5961148c35f02cd82c28441334aa6f5953555b3e4b83a",
+      "originalSha256": "c53d76405c196c2ec8f5961148c35f02cd82c28441334aa6f5953555b3e4b83a",
+      "bytes": 803,
+      "originalBytes": 803,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/capture-contract-successor.json",
+      "file": "06-capture-contract-successor.json",
+      "sha256": "ef53bd6ddd61b48fe704fc851ccd431ecc23882e808a2909c84a45697bf5c902",
+      "originalSha256": "ef53bd6ddd61b48fe704fc851ccd431ecc23882e808a2909c84a45697bf5c902",
+      "bytes": 966,
+      "originalBytes": 966,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live-inputs/preparation-with-route-hashes.json",
+      "file": "07-preparation-with-route-hashes.json",
+      "sha256": "2054a6732b7854c014703dd7823d3c971b3cd1e2e76835c8f77f9a9b9e663c91",
+      "originalSha256": "2054a6732b7854c014703dd7823d3c971b3cd1e2e76835c8f77f9a9b9e663c91",
+      "bytes": 2986,
+      "originalBytes": 2986,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/acceptance.json",
+      "file": "08-acceptance.json",
+      "sha256": "0461a911ef202997b9cd967f4870dd52eab24b8a1f10a79bb1ab288190a7905f",
+      "originalSha256": "0461a911ef202997b9cd967f4870dd52eab24b8a1f10a79bb1ab288190a7905f",
+      "bytes": 2042,
+      "originalBytes": 2042,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/all-decks.json",
+      "file": "09-all-decks.json.gz",
+      "sha256": "a1677cf536e45149da9d5a5db465c4a82cd4c1c306a44dc0b6b0de1e6d4bb14c",
+      "originalSha256": "e3c256e54ed20730df0372a15639fd1d3608ec8c820d6843804de9e81a5dda3e",
+      "bytes": 4832337,
+      "originalBytes": 29033965,
+      "gzip": true
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/business-inputs-live.json",
+      "file": "10-business-inputs-live.json",
+      "sha256": "903f49f03f9164d9100b34a528b8cd74af6f4e8bc05c3fd71c8386c28208cb6c",
+      "originalSha256": "903f49f03f9164d9100b34a528b8cd74af6f4e8bc05c3fd71c8386c28208cb6c",
+      "bytes": 77733,
+      "originalBytes": 77733,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/classical-studies-inputs-live.json",
+      "file": "11-classical-studies-inputs-live.json",
+      "sha256": "fd6a28b524563861340730c551f59fa3d7083ec595310d7c3be46e55ca182b57",
+      "originalSha256": "fd6a28b524563861340730c551f59fa3d7083ec595310d7c3be46e55ca182b57",
+      "bytes": 15613,
+      "originalBytes": 15613,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/music-inputs-live.json",
+      "file": "12-music-inputs-live.json",
+      "sha256": "c68d7a207a567dc54961c00f395eb86886125e354e95d0a919458e980222d45b",
+      "originalSha256": "c68d7a207a567dc54961c00f395eb86886125e354e95d0a919458e980222d45b",
+      "bytes": 77236,
+      "originalBytes": 77236,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/pr-511-closed.json",
+      "file": "13-pr-511-closed.json",
+      "sha256": "31fce8a93d49ab4f0c20f4d0c9728206fcf2e70ad74530e323abdd7ecc6618e9",
+      "originalSha256": "31fce8a93d49ab4f0c20f4d0c9728206fcf2e70ad74530e323abdd7ecc6618e9",
+      "bytes": 2382,
+      "originalBytes": 2382,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/pr-517-closed.json",
+      "file": "14-pr-517-closed.json",
+      "sha256": "ca14feaa6a64c10fb2426b68c51fe62f4fe8d32258208c6d99ef2e81258d3064",
+      "originalSha256": "ca14feaa6a64c10fb2426b68c51fe62f4fe8d32258208c6d99ef2e81258d3064",
+      "bytes": 2470,
+      "originalBytes": 2470,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/production-gate.json",
+      "file": "15-production-gate.json",
+      "sha256": "27db9ac3da67cf69542ef6b39135c4617102d90ed1927dd9dc80fc1e1984af1a",
+      "originalSha256": "27db9ac3da67cf69542ef6b39135c4617102d90ed1927dd9dc80fc1e1984af1a",
+      "bytes": 22761,
+      "originalBytes": 22761,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/business516-approved-public-links-inputs-20261203.json",
+      "file": "16-business516-approved-public-links-inputs-20261203.json",
+      "sha256": "1d919f726f3ad7479a95d390b54f75b41b1ba393842f4bc2f8f0948c315d4530",
+      "originalSha256": "1d919f726f3ad7479a95d390b54f75b41b1ba393842f4bc2f8f0948c315d4530",
+      "bytes": 20521,
+      "originalBytes": 20521,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical518-4717-public-links-inputs-20261203.json",
+      "file": "17-classical518-4717-public-links-inputs-20261203.json",
+      "sha256": "e2ea33e58936de35619ba4e7ababaf851de088ca8e99ef56a63ff470fc3cefbe",
+      "originalSha256": "e2ea33e58936de35619ba4e7ababaf851de088ca8e99ef56a63ff470fc3cefbe",
+      "bytes": 1952,
+      "originalBytes": 1952,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical520-3789-public-links-inputs-20261203.json",
+      "file": "18-classical520-3789-public-links-inputs-20261203.json",
+      "sha256": "4524ea72600a0a89a13f9aa55c2f85234fbf5cff04e830bde981d489ce56e939",
+      "originalSha256": "4524ea72600a0a89a13f9aa55c2f85234fbf5cff04e830bde981d489ce56e939",
+      "bytes": 2105,
+      "originalBytes": 2105,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-607738-approved-artifact-binding-20261203.json",
+      "file": "19-combined516-607738-approved-artifact-binding-20261203.json",
+      "sha256": "0141bfce7f1b5dfd562c12c86b18f0458059df2724b68a4ac833dae30a127e83",
+      "originalSha256": "0141bfce7f1b5dfd562c12c86b18f0458059df2724b68a4ac833dae30a127e83",
+      "bytes": 1687,
+      "originalBytes": 1687,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-607738-approved-peer-actual-visual-20261203.json",
+      "file": "20-combined516-607738-approved-peer-actual-visual-20261203.json",
+      "sha256": "9a409c3b30f0ea02a8837c609d19ab461113d9a485c56c1bdfd421368b6ae835",
+      "originalSha256": "9a409c3b30f0ea02a8837c609d19ab461113d9a485c56c1bdfd421368b6ae835",
+      "bytes": 3012,
+      "originalBytes": 3012,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-607738-independent-final-carrier-binding-20261203.json",
+      "file": "21-combined516-607738-independent-final-carrier-binding-20261203.json",
+      "sha256": "49670200d3fc253bc72a329450a99fa87eed6a666c42498c892e31fef48c60b5",
+      "originalSha256": "49670200d3fc253bc72a329450a99fa87eed6a666c42498c892e31fef48c60b5",
+      "bytes": 9282,
+      "originalBytes": 9282,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-607738-serving-ci-acceptance-20261203.json",
+      "file": "22-combined516-607738-serving-ci-acceptance-20261203.json",
+      "sha256": "3f87badec844ebde72f8a39e1c62bce1fbc6d30d1979566393fa951f860618db",
+      "originalSha256": "3f87badec844ebde72f8a39e1c62bce1fbc6d30d1979566393fa951f860618db",
+      "bytes": 5030,
+      "originalBytes": 5030,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-607738b5-independent-runtime-binding-20261203.json",
+      "file": "23-combined516-607738b5-independent-runtime-binding-20261203.json",
+      "sha256": "fc02e5b6e16c074fe35307ef70d29e373f00ebd74089415af61baa27b30becb2",
+      "originalSha256": "fc02e5b6e16c074fe35307ef70d29e373f00ebd74089415af61baa27b30becb2",
+      "bytes": 176977,
+      "originalBytes": 176977,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-expected-source-after520-20261203.json",
+      "file": "24-combined516-expected-source-after520-20261203.json.gz",
+      "sha256": "8fd304aa898c169e729ac95995682aff8ec20c7e1ec1223ef394b59860768c26",
+      "originalSha256": "c3080f9f46005038830e9ff304ab323aa0533fab4db7e19408e070a64c175d80",
+      "bytes": 4820935,
+      "originalBytes": 28993066,
+      "gzip": true
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-final-release-closure-20261203.json",
+      "file": "25-combined516-final-release-closure-20261203.json",
+      "sha256": "eb896669b7ea0f07ec9e83382cf690337fbfce15ee9b81b637cc708828cd5cff",
+      "originalSha256": "eb896669b7ea0f07ec9e83382cf690337fbfce15ee9b81b637cc708828cd5cff",
+      "bytes": 3099,
+      "originalBytes": 3099,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-independent-live-acceptance-20261203.json",
+      "file": "26-combined516-independent-live-acceptance-20261203.json",
+      "sha256": "adceee3c27dc69fe8844158653ed622be4b53e8b02ff69239767317d6205a09c",
+      "originalSha256": "adceee3c27dc69fe8844158653ed622be4b53e8b02ff69239767317d6205a09c",
+      "bytes": 4261,
+      "originalBytes": 4261,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-latest-ci-complete-20261203.json",
+      "file": "27-combined516-latest-ci-complete-20261203.json",
+      "sha256": "3974f84fa300e50112f8c87ca3f5726767f4541bb4f05378a02ee3c120ce0a6b",
+      "originalSha256": "3974f84fa300e50112f8c87ca3f5726767f4541bb4f05378a02ee3c120ce0a6b",
+      "bytes": 24704,
+      "originalBytes": 24704,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-all-subjects-20261203.json",
+      "file": "28-combined516-live-all-subjects-20261203.json.gz",
+      "sha256": "51fdfe1603833e3aba1eea841b84abf9b0ca00c0bdf6bcbde8c65f62ee8119f2",
+      "originalSha256": "7bb609e00655bab27f68b8df66f5fbab39aa2235c697919c82918cd38ee6197c",
+      "bytes": 4832365,
+      "originalBytes": 29032525,
+      "gzip": true
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-business31-public-links-20261203.json",
+      "file": "29-combined516-live-business31-public-links-20261203.json",
+      "sha256": "d6548d295774507c54f54d070cff4a767d0c864ec651ade2c4b1b030b3292f56",
+      "originalSha256": "d6548d295774507c54f54d070cff4a767d0c864ec651ade2c4b1b030b3292f56",
+      "bytes": 77731,
+      "originalBytes": 77731,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-classical2-public-links-20261203.json",
+      "file": "30-combined516-live-classical2-public-links-20261203.json",
+      "sha256": "4061f8101477f42f8a3c096678b91da4439535d48e10473cadccc765e1696550",
+      "originalSha256": "4061f8101477f42f8a3c096678b91da4439535d48e10473cadccc765e1696550",
+      "bytes": 11679,
+      "originalBytes": 11679,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-classical4-public-links-20261203.json",
+      "file": "31-combined516-live-classical4-public-links-20261203.json",
+      "sha256": "7effe58d797ebf36dc522d55e96449fd41f05a12c44794cf6d6f0c4282197317",
+      "originalSha256": "7effe58d797ebf36dc522d55e96449fd41f05a12c44794cf6d6f0c4282197317",
+      "bytes": 13627,
+      "originalBytes": 13627,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-full-preservation-20261203.json",
+      "file": "32-combined516-live-full-preservation-20261203.json",
+      "sha256": "6bd236a96b65c35176a8dbfc6df4451c14e1a003ea9e3d03f61fb63b4f13e20e",
+      "originalSha256": "6bd236a96b65c35176a8dbfc6df4451c14e1a003ea9e3d03f61fb63b4f13e20e",
+      "bytes": 32738,
+      "originalBytes": 32738,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-live-music132-public-figures-20261203.json",
+      "file": "33-combined516-live-music132-public-figures-20261203.json",
+      "sha256": "c3ec5ec74cfb037212c45034f9b0f9dc154944f063c939d21e7950ba3d296c8a",
+      "originalSha256": "c3ec5ec74cfb037212c45034f9b0f9dc154944f063c939d21e7950ba3d296c8a",
+      "bytes": 77226,
+      "originalBytes": 77226,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-owner-peer-live-reconciliation-20261203.json",
+      "file": "34-combined516-owner-peer-live-reconciliation-20261203.json",
+      "sha256": "f44aa98eb76a610072b847b5234dc545887ac1991cb5244ff0b3b347efd1c1b6",
+      "originalSha256": "f44aa98eb76a610072b847b5234dc545887ac1991cb5244ff0b3b347efd1c1b6",
+      "bytes": 3665,
+      "originalBytes": 3665,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-production-complete-20261203.json",
+      "file": "35-combined516-production-complete-20261203.json",
+      "sha256": "82fc5a8a1b0da8ef213091b9f18285e911d127b4e62bc7c0a89bdd65392f8ee6",
+      "originalSha256": "82fc5a8a1b0da8ef213091b9f18285e911d127b4e62bc7c0a89bdd65392f8ee6",
+      "bytes": 17239,
+      "originalBytes": 17239,
+      "gzip": false
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/reconcile-combined516-owner-live-20261203.py",
+      "file": "36-reconcile-combined516-owner-live-20261203.py",
+      "sha256": "b78ef9e996a2ec71bce90b8ae776f01e4baeef36aa93ebfc16336e2b0132bc8a",
+      "originalSha256": "b78ef9e996a2ec71bce90b8ae776f01e4baeef36aa93ebfc16336e2b0132bc8a",
+      "bytes": 6863,
+      "originalBytes": 6863,
+      "gzip": false
+    }
+  ],
+  "scope": "Exact original receipt bytes, with large JSON reports losslessly gzip-compressed. Owner, independent and Classical production/runtime/public-route evidence. Previous approved source/functional/visual records remain separate. Four named Business issues only; no whole-audit, whole-subject, authenticated/native or Music playback certification."
+}

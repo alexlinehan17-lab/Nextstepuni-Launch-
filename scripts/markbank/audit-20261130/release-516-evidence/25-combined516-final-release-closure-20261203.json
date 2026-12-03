@@ -1,0 +1,57 @@
+{
+  "status": "PASS_COMBINED516_ALL_PRODUCTION_OWNER_PEER_AND_CLASSICAL_LIVE_GATES_CLOSED",
+  "at": "2026-12-03T20:24:26.383584+00:00",
+  "pr": 516,
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "main": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "tree": "65605384123c3c201fda845f389be993c5a336d1",
+  "asset": "/assets/main-QHH1AMrC.js",
+  "assetSha256": "c4e5d7dd339d7c28272fec111b466a2f6b9c50bbc16a704e98a35c2b4b3266be",
+  "counts": {
+    "subjects": 55,
+    "decks": 95,
+    "cards": 81679,
+    "failures": 0
+  },
+  "businessRepairs": 31,
+  "classicalAdditions": 6,
+  "musicFigureBindingsRestored": 132,
+  "previousWholeObjectsUnchanged": 81642,
+  "ownRoutesPerDomain": 37,
+  "originalPdfsPerDomain": 42,
+  "musicPngsPerDomain": 132,
+  "mainSteadyAtClosure": true,
+  "designBranch432Merged": false,
+  "evidence": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-independent-live-acceptance-20261203.json",
+      "sha256": "adceee3c27dc69fe8844158653ed622be4b53e8b02ff69239767317d6205a09c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/combined516-owner-peer-live-reconciliation-20261203.json",
+      "sha256": "f44aa98eb76a610072b847b5234dc545887ac1991cb5244ff0b3b347efd1c1b6"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/combined-release-20261203/owner-live/acceptance.json",
+      "sha256": "0461a911ef202997b9cd967f4870dd52eab24b8a1f10a79bb1ab288190a7905f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/six-athens-public-acceptance.json",
+      "sha256": "fd607d79a60609c14f05ef0b314bdc566ed1e34dd9c31bfc8e93043a270e6924"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/six-athens-public-links.json",
+      "sha256": "395f2e07bcf553f67fb1b8136063fd71a36c20f3397d65bd2cd5a7f6992edbea"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/live-20261203/official-production-gate.json",
+      "sha256": "5d864a65deba658bfe2c296e1bb54b6d488aa832965437d0fbd7e8d5ea864aed"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-combined516-six-athens-20261203/six-athens-inputs.json",
+      "sha256": "7f16ee70472bc35a5814191fdd430da52ded27b28cc35e0c987f486db0292e83"
+    }
+  ],
+  "limits": "Read-only public runtime/source/route checks; separate retained approved functional/visual reviews. No authenticated/native/savedattempt/playback claim. Source ListeningStudio membership supported by identical whole records and separate prior browser/source tests.",
+  "next": "Superseded standalone PRs can now be closed under STATUS protocol. Next requested review: Accounting24 originals first; no Accounting or next28 release approval implied."
+}

@@ -1,0 +1,720 @@
+{
+  "status": "ALL_REQUIRED_LATEST_HEAD_CI_SUCCESS",
+  "capturedAt": "2026-12-03T19:39:25.499Z",
+  "head": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "queriedHead": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "runs": {
+    "workflow_runs": [
+      {
+        "id": 47180343858,
+        "name": "CodeQL",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 1976,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343858/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343858/logs",
+        "workflow_id": 340699127
+      },
+      {
+        "id": 47180343931,
+        "name": "Mark Bank serving review",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 110,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343931/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343931/logs",
+        "workflow_id": 436277207
+      },
+      {
+        "id": 47180343786,
+        "name": "Sidebar and module browser review",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 1070,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343786/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343786/logs",
+        "workflow_id": 375472791
+      },
+      {
+        "id": 47180344014,
+        "name": "Verify and deploy",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 2656,
+        "jobs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/jobs",
+        "logs_url": "https://api.github.com/repos/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/logs",
+        "workflow_id": 255884728
+      }
+    ]
+  },
+  "workflowJobs": {
+    "verify": {
+      "jobs": [
+        {
+          "id": 144517524682,
+          "name": "verify-web",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180344014,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Install callable test dependencies",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Verify component library packaging",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Verify dependency depth guard",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Verify archive tool compatibility and containment",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Lint",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Type check",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Type check tests",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12
+            },
+            {
+              "name": "Test",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 13
+            },
+            {
+              "name": "Build",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 14
+            },
+            {
+              "name": "Synchronise Android client",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 15
+            },
+            {
+              "name": "Prune hosted figure corpus from native bundle",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 16
+            },
+            {
+              "name": "Build Android client",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 17
+            },
+            {
+              "name": "Full dependency audit",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 18
+            },
+            {
+              "name": "Upload verified web build",
+              "status": "completed",
+              "conclusion": "skipped",
+              "number": 19
+            },
+            {
+              "name": "Post Run actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 36
+            },
+            {
+              "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 37
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 38
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 39
+            }
+          ]
+        },
+        {
+          "id": 144517525366,
+          "name": "verify-functions",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180344014,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Build Cloud Functions",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Full dependency audit",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 12
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 13
+            }
+          ]
+        },
+        {
+          "id": 144542066160,
+          "name": "deploy-backend",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47180344014,
+          "logs_url": null,
+          "steps": null
+        },
+        {
+          "id": 144542066730,
+          "name": "deploy-hosting",
+          "status": "completed",
+          "conclusion": "skipped",
+          "run_id": 47180344014,
+          "logs_url": null,
+          "steps": null
+        }
+      ]
+    },
+    "serving": {
+      "jobs": [
+        {
+          "id": 144517523957,
+          "name": "serving-review",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180343931,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Reject incomplete approved-design provenance",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Verify every card route and asynchronous library opening",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Compare actual source loaders with production",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Install isolated browser tools",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Open every subject and level in the actual app",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Open reviewed Atlas parent rows and their exact practice links",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Upload source and production evidence",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23
+            }
+          ]
+        },
+        {
+          "id": 144517524669,
+          "name": "approved-design-parents",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180343931,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Capture the exact release card objects",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Check out the approved design for isolated review only",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Apply exact models and the responsive row through approved tokens",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Verify all affected runtime objects and menu routes in the approved frame",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Install isolated browser tools",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Review every parent case in approved laptop and phone light and dark",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Upload approved design provenance and screenshots",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Check out the approved design for isolated review only",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23
+            }
+          ]
+        }
+      ]
+    },
+    "ql": {
+      "jobs": [
+        {
+          "id": 144517523912,
+          "name": "analyse",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180343858,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run github/codeql-action/init@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run github/codeql-action/autobuild@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run github/codeql-action/analyze@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Post Run github/codeql-action/analyze@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Post Run github/codeql-action/init@db488ddef3bf6cb639b32c2e9a7c0a7ea8271d28",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            }
+          ]
+        }
+      ]
+    },
+    "sidebar": {
+      "jobs": [
+        {
+          "id": 144517524599,
+          "name": "browser-integration",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47180343786,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run npm ci",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Install isolated browser tools",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Verify actual app navigation, modules and notebook cards",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Upload screenshots and checks",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Post Run actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 13
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 14
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 15
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pr": {
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+    "number": 516,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "body": "Restore complete examination context and the published marking controls for 31 reviewed Business cards, restore 132 existing Music solution-figure bindings during embedded marking, and add six source-reviewed 2011 Higher Classical Studies Athens tasks. The figures remain hidden while answering; the Classical allocations retain their original maxima and guidance.\n\nThis also rejects malformed source crops before deck generation and keeps the approved Atlas browser review aligned with current card data. It combines the reviewed changes in #511, #514, #517, #518 and #520; their source and approved phone/laptop light/dark evidence is retained. The design-system branch is not included.\n\nValidation: 1,327 tests across 28 suites, 19 provenance tests, application/test type checks and lint passed. All generated files were rebuilt. Comparing all 95 decks with current main confirms six additions, 31 reviewed replacements and 81,642 unchanged complete previous card objects, with their order and routes preserved. Independent integration and current approved-design browser checks passed, as did every required check on final head 607738. Production deployment and owner/independent live verification follow the merge.\n",
+    "title": "Release reviewed Business, Music and Athens Mark Bank repairs",
+    "base": "main",
+    "base_sha": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+    "head": "codex/markbank-business-reviewed-release-20261203",
+    "head_sha": "607738b5b878050298d5a0c8373d929c03a02c5f",
+    "head_repo_id": 1152239417,
+    "head_repo_full_name": "alexlinehan17-lab/Nextstepuni-Launch-",
+    "merge_commit_sha": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+    "user": {
+      "login": "alexlinehan17-lab",
+      "name": "alexlinehan17-lab",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/235176620?v=4",
+      "id": 235176620
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-03T16:09:51Z",
+    "updated_at": "2026-12-03T19:38:25Z",
+    "closed_at": "2026-12-03T19:38:24Z",
+    "merged_at": "2026-12-03T19:38:24Z",
+    "commits": 197,
+    "changed_files": 399,
+    "additions": 3155277,
+    "deletions": 371,
+    "display_url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/516",
+    "display_title": "Release reviewed Business, Music and Athens Mark Bank repairs"
+  },
+  "checkRollup": [
+    {
+      "bucket": "skipping",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/job/144542066160",
+      "name": "deploy-backend",
+      "state": "SKIPPED"
+    },
+    {
+      "bucket": "skipping",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/job/144542066730",
+      "name": "deploy-hosting",
+      "state": "SKIPPED"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/runs/144528592349",
+      "name": "CodeQL",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343858/job/144517523912",
+      "name": "analyse",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343931/job/144517523957",
+      "name": "serving-review",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343786/job/144517524599",
+      "name": "browser-integration",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/job/144517524682",
+      "name": "verify-web",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180343931/job/144517524669",
+      "name": "approved-design-parents",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/actions/runs/47180344014/job/144517525366",
+      "name": "verify-functions",
+      "state": "SUCCESS"
+    }
+  ]
+}

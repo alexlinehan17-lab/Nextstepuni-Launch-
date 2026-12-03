@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T19:39:48.546772+00:00",
+  "status": "MERGED_PENDING_ALL_PRODUCTION_JOBS_AND_OWNER_PEER_LIVE",
+  "pr": 516,
+  "reviewedHead": "607738b5b878050298d5a0c8373d929c03a02c5f",
+  "mainCommit": "db678e832810f2e8ba4e488feb3af84127b40e0b",
+  "previousMain": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "mergeMethod": "squash",
+  "mergedTreeEqualsReviewedTree": true,
+  "tree": "65605384123c3c201fda845f389be993c5a336d1",
+  "ciSnapshotSha256": "2cfbdfb80fd81fcae554121a6878b9c580eee768314e9e45a5ccbee02dda8fc4",
+  "transportDiagnostic": "gh merge returned502 after GitHub successfully merged. Read-only PR metadata confirmed merged=true/main db678 before any retry. No second merge attempted.",
+  "firstAttemptLogSha256": "18e37ec8fb06b5a5a2805f443d7dce8329014e9f9f2f0f4f0a900fa61532e284"
+}

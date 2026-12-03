@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-03T19:41:46.920681+00:00",
+  "status": "PASS_CAPTURE_CONTRACT_SUCCESSOR_PREPARED_PENDING_PRODUCTION",
+  "originalPreparationSha256": "309f31604db7ea1bd1072c006c3b0eec5136bc201098748a84a15569ab810987",
+  "successorPreparationSha256": "2054a6732b7854c014703dd7823d3c971b3cd1e2e76835c8f77f9a9b9e663c91",
+  "successorCaptureSha256": "26eeb8b217697888a14e15ed8e2c1198e37ce67f518dc04ccfeef026f2e5669d",
+  "successorWrapperSha256": "6ef02ab8df600faf0ca4d85cc7257ff77f4d3a8ed188b1b14adffe012fe0a61a",
+  "testedPeerReceiptSha256": "78cfa42b4dbcb31d1685ff6b53fa4e7c76c0f27b998dc050b5b0ac5d69a7a775",
+  "known515FullObjectsOrderMetadataAndRoutesRechecked": true,
+  "exactSingleOutputFieldInsertion": true,
+  "originalFilesPreserved": true,
+  "initialAdoptionCheck": "First reviewer pattern assumed an existing newline before modelGroups; exactdiff was read and corrected to originalsame-line fragment before anyfilewrite. No behavior or evidence changed."
+}
