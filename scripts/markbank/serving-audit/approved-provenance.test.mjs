@@ -21,7 +21,7 @@ function inventory(additions = 0) {
     const fixture = ownCases.find(c => c.subjectId === subjectId && c.level === level);
     fixture?.selectedCards.forEach((id, j) => { cards[j].id = id; });
     return { subjectId, level, loadedCount: n, advertisedCount: n, writtenCount: n, listeningCount: 0,
-      fallbackMenu: false, missingFromMenu: [], missingFromStudio: [], cards,
+      fallbackMenu: false, missingFromMenu: [], missingFromStudio: [], misroutedMenuTopics: [], cards,
       routeHashes: { menu: h, filings: h, studio: h } };
   }));
   return { decks };
@@ -54,6 +54,7 @@ const bad = {
   'loaded count detached from captured objects': d => { d.decks[0].loadedCount++; d.decks[0].advertisedCount++; },
   'wrong listening count': d => { d.decks[0].listeningCount++; },
   'missing menu route': d => { d.decks[0].missingFromMenu.push(d.decks[0].cards[0].id); },
+  'topic resolves different cards': d => { d.decks[0].misroutedMenuTopics.push('wrong-topic'); },
   'missing Studio route': d => { d.decks[0].missingFromStudio.push(d.decks[0].cards[0].id); },
   'missing route evidence': d => { delete d.decks[0].routeHashes; },
   'different menu heading': d => { d.decks[0].routeHashes.menu = 'b'.repeat(64); },
