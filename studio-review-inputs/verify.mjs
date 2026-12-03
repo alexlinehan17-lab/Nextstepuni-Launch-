@@ -68,7 +68,9 @@ try {
     assert.equal(await frame.getByText(/checked without marks/).count(), 0);
     const firstSave = frame.getByRole('button', { name: 'Save 0 of 15 to Mark Bank', exact: true });
     assert.equal(await firstSave.getAttribute('aria-disabled'), 'true');
-    await firstSave.click();
+    // Deliberately challenge the disabled action; normal Playwright clicks
+    // correctly refuse aria-disabled controls before reaching the save guard.
+    await firstSave.click({ force: true });
     assert.deepEqual(await frame.evaluate(() => window.__studioReview.grades), []);
     if (state.award !== undefined) await frame.getByRole('button', { name: `Award ${state.award} marks for The scheme prints no answer for this part.`, exact: true }).click();
     if (state.fixture) await frame.getByRole('button', { name: 'Award 1 marks for Synthetic first component', exact: true }).click();

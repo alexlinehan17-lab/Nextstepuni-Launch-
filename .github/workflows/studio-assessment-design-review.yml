@@ -17,6 +17,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: git fetch origin bc4d36ac0c56b00b8853275d6c350129ae12866f --depth=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/studio-browser" --no-package-lock --ignore-scripts playwright@1.63.0
