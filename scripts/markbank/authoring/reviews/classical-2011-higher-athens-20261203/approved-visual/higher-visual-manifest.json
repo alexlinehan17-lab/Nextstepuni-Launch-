@@ -1,0 +1,2427 @@
+{
+  "at": "2026-12-03T17:14:15.833419+00:00",
+  "run": 47158094166,
+  "qaHead": "de32e1621492f23e57984eda695ec60dfb8d2fa1",
+  "sourceHead": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "level": "higher",
+  "cases": 16,
+  "rawImages": 276,
+  "distinctImages": 159,
+  "inheritedManifests": [],
+  "inheritedActuallyViewed": [],
+  "newDistinct": [
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-0.png",
+      "sha256": "2b72976fb97d7c3e3f21f18b1aae1230fd3fed01440fcde0bdb6d15780fb52b0",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "9760e49a67cd2d84aaf77c65d48889c7da7e07324b98e7c73feed10f7dccbeee",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "fa8d9bbf670ce5041d296f249938e23ea4bec0bcb544a9d87891e455ebee7648",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-0.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-question-0.png",
+      "sha256": "f0e279e5bbb92e0094e94648ed4e0143f8397248dea9aab274cd8ac5033225d9",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "4d28ce205b0b3096cae12c0e9f55fe75575d5da57638190282c9642cf798c39e",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "488baba4903cc1ae360ca770607bb7fcd0baac985ae4fc93490e7ade3cdd9a15",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-0.png",
+      "sha256": "b405d1a5f7613a69711763709677fcf6e0279e8a7db965aec60f0784d401227d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-1.png",
+      "sha256": "f0ac8c6c1593f5f39c23e6d678355bd5ab87ef96af5251975ae6fd634373613a",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-2.png",
+      "sha256": "b86d547b5d49d9f094cf47b45c4a456627680d8794f3fc64cbad800f60cd1f4a",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-0.png",
+      "sha256": "3ac2715667cb84494fd4dd261938efdf576e8900dfff2cfc9a2fee56a388eca3",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-2.png",
+      "sha256": "40f4595a7091f336a9853da2a68ee703deb39ef11b677a06bd3e09b10249669a",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-untouched-pending.png",
+      "sha256": "87348844b6fe171581f9de3c5f4e822e98844512c0b2d82909eefbf763e0744d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-0.png",
+      "sha256": "ad69fde826d168f1d813cf109faecf530bf2b60c33a21887d1bc14d4ad1f4cad",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-2.png",
+      "sha256": "77fb356246030da61c5dfcf36efcbee01dc40568a31cfc4349fa5d5a17cb30b7",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-0.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-0.png",
+      "sha256": "bdb42eb4c28b8b5adb2a6b0e172a43da260f52ec2e2c1fedfb36e370eb090668",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-2.png",
+      "sha256": "9a9bcfff41dbdeb442f31254bd7c529cae96582e95f36be523850d32131f1acb",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-untouched-pending.png",
+      "sha256": "70bd343cc2bbf0006f6a4eac1bd29e653329631bf10a47bc31e1702f9eea6376",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-0.png",
+      "sha256": "27efbca9d6c9acc8d864e2004d116bec2c7488f0cfe8a8a7410b6c5c6ee7a043",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-2.png",
+      "sha256": "b931591df7dc4ab98bc602de4f6edc95caa4454d0f80b525674ffd3bfd377465",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f635834a5d49c386b3c2391cdae21fbbb2b905a89c5dd82bf0c47356af16cacd",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-0.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-question-0.png",
+      "sha256": "d50cd484c2d5d851ac2bde338371240d217e3766fbb95cbccead571095f7046c",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "bfa0e4d7549a96e402701f6f80997e4bc2f104f07aa2d75127b53d3a38b95b51",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a10b2fb5bc6abe18a81fd36ccee851e12fc6d0a0a81e90a511a55271a5dbb50d",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "cfef6cbfe700ed51ab3e353c0f32df12fa8d17b711099bbd1cf274f7ccd05b83",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "94eafdbeb0bf002cd07fbb81f6697fa57d2eb5599f98f0747e8522de2be837dc",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-2.png",
+      "sha256": "d7dbd853479760d7a3b8566e2d63976f6990bb0693becf0c2a89239bea907638",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-0.png",
+      "sha256": "05ce398282263b7d30d8de389667a0aa17d79990f78221cc9273d123c8060da0",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-2.png",
+      "sha256": "7a6760f94168f3797ef5dbbc7f380d3d71b0aef00b50b5ffa2aae30749de140b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-untouched-pending.png",
+      "sha256": "8e540e270469fe074b6e56df141e4a177897525b60194f62b0e33144476296ae",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-0.png",
+      "sha256": "3a040474bea37f240576c899632c26cdc4e63010d8e8da7b615ba772f540a04b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-2.png",
+      "sha256": "2a447a4e10f59e65612dc530624d4cbb7141ea1b158906001e5d26f9c2ba49d5",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-0.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-0.png",
+      "sha256": "b7fdbb1c1890540dc1ddc26e952d384dba96200a36a6c591a245fbd9303eaedd",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-2.png",
+      "sha256": "1b9bf5017980208aafedd4eda7e3505b60252d5fdbcf5838fa95503c79be90c7",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-untouched-pending.png",
+      "sha256": "240cc8cf6798e0f51c9df88d611d3110641d247f8c86a0a14d88ab2622f3a740",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-0.png",
+      "sha256": "93887784cb7dc14e4852a2dba071e2f261267919c4072adbfa86bc7d41546803",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-2.png",
+      "sha256": "15880e31eff7a9ecb0443a2dcd5d94fbaaa8d5e4ea24b52f201041fd753f1256",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "180e00cef3ef4a352e5bd96bcbcfc6d53d044c33502486bc4caa841d3f6ae3c6",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "594f2ac7c373daf32759888710a292ddd204eef9962851c33ba9571ecec36b79",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "df1307e7fc54496bfe3f6996cd8cc83b0daf7333c33eda31afd8813b5261622c",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-0.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-question-0.png",
+      "sha256": "eff1213e2d326d08149fcc31b631fd01005c5f55ffb4f67f569f36ff5da43c25",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "dca8b893d7299270488f441bed273b67cc8b30700efa9d728be8f97c7be1f8d4",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "64fd4b167d2da30ff0ddeb45a2b6ef6fdea6d7c4d6cda0a645af81f57e50f2ba",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "6eebdc59665eaa9490f0bd16ae0b99031243ecb2db2041df35a543ea8fce73a7",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "8d9d39c135e871042bbc54ca1e043d510b96e0ec200de75aeabc314da1ba95f5",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "1608690cd2be49d03d25acc08cf4a3848f067241faf016a6e7968b92d1d89ede",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a4a9ef106b20549ebd56ccd5530fdf695aa3dd39f4e28b3062c3e8ca589d8c1b",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-0.png",
+      "sha256": "992b9d9cda3e386a89f7c8042ea62b99d6853e7afe2e356de99aaeb56389d013",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-1.png",
+      "sha256": "671a0aec890bbcea67421a33b2a6c8e4a72b410c8f4bc2dace47ea0e073b8f20",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-2.png",
+      "sha256": "04b24b282dbff92be0c8ae58f4b33925a93bcbe639b7e0d1123b254f68c02e54",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-3.png",
+      "sha256": "a75fcc999ebea66315fdd80d856936c20aeb2e959a6e9d25d46a882f54d6f133",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-0.png",
+      "sha256": "3356c649a3a6595523fae2fca50291936d2eda3ef2884f961edd6a46608c4caa",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-1.png",
+      "sha256": "277adf70b7f8d66a753680a7ea80ec73a727712ba8732b6feab8aecfe5cd73db",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-2.png",
+      "sha256": "3a9220f4dcef36d60abdbb700f6e728dad1df15d2029894f8f2843e1c2cb87c9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-untouched-pending.png",
+      "sha256": "03bb17bd3cd0509df78c5e4079955cea7165999b01c4afee99dcdc7970565ba4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-0.png",
+      "sha256": "8bed7242dcd6bfdb006f752a8ecc25052050f579a9ef6a3a5a808ff67998b5a1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-2.png",
+      "sha256": "97655dfdd1c2b3a0cad390c5a5d5aa8bcef0bb7352ea8bae8800452115d86d69",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-0.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-0.png",
+      "sha256": "3c1baa3944709a59dda3157708cf50e0faf02d513b273c2ee7af8f5e4070cf02",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-1.png",
+      "sha256": "c5c29819cd8c592b79f9902567ce5cd9bc50109293f8080997f5bacea55f548a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-2.png",
+      "sha256": "4d3c8ab6828bdeea86ba9d914ed190c86664e5820ee80971fe44de0741868ed1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-untouched-pending.png",
+      "sha256": "1810286591f819060b7b272715f97c5616ac989d4efeea92ff1b94f149f2f5b4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-0.png",
+      "sha256": "7a5fe417c790856192665e8b027c7671b7c1e584b14985d9b89fa8fb93560a9c",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-2.png",
+      "sha256": "a4d1a551439b77cb2a5a9e4c3c759307e8fc9c7fdfa15c593cdaa998dd31b2c9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-0.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-0.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-0.png",
+      "sha256": "88a1f2c78d2e5832722657544363050629529d9dd56fab002fcb277072778509",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-1.png",
+      "sha256": "ec14949be06d3fe17368c13755a78997db71abb13bf18a3cedde2236f47abdfc",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-2.png",
+      "sha256": "6bc40e172520190cf2a487193407fa066731fbd53e98700e30fa4daf2e2c63b4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-3.png",
+      "sha256": "293c2938eb0c5712abb50c2898776b37a1ad38cc63643d65d98e7839ab872699",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-0.png",
+      "sha256": "de2cca89d75eb0b516a4510a16c7c2ab38a87abd1b4fcdbc82275a3690bc8790",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-1.png",
+      "sha256": "9a4698a7daeb6d7f2cc74d2767842ff384321ac078c769eb2adbcfeefac2d86c",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-2.png",
+      "sha256": "0271314e1464d3f774b7585217ba2ad4ed7ebd75b31cfd28ccb73e22edccb50a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-untouched-pending.png",
+      "sha256": "ea5ac9d923372d3bf4d5552571c75955fc6d91dd515c061f11b758d7b0419aff",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-0.png",
+      "sha256": "8a96554a844acac0187642a106bec2aaf46fb20fe41ffb46cc331d0b10acf31c",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-2.png",
+      "sha256": "4fdf9833001ab835f5732fc362b8f931d762eb94fd552042284af022f0748f98",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-0.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-0.png",
+      "sha256": "e2af69a8ae935c27e8db704fc6c14ae63a3e7f7df80ba32ce67eeebea2d63a5b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-1.png",
+      "sha256": "e10ed8c82ac73991fe219bb1027d71258e8fd5ada4964f2687e0162032acf159",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-2.png",
+      "sha256": "5e6ff32e42e661abfcc04462cb80f35fb0bd9fbf4c22cca087596d534dab896e",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-untouched-pending.png",
+      "sha256": "b58f56b9bd78d9936d6b2f9764e5329d3a749da09556f776f66e858c21942497",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-0.png",
+      "sha256": "ab3a142c41910642d67ed21cc171f2245e2a5b3ac3ed90e2ee621e75dc2e40f9",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "63a39912f85da21149c323b33a12ee1ffedce17e2e1fb6282d36af0452547448",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-question-0.png",
+      "sha256": "5845ca552995c7254855eb5084cc2514a7a790189f3bf144228cc11d28424506",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "2f4cf4d9f49ac1590ff818b5cc9c57ae3567277c2f20d2b85795bc7c5d565d90",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-untouched-0.png",
+      "sha256": "a0055ec4992259f92ed3ff9e1a5e0616b9d306bb50edaaf66747685b1aed1764",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-0.png",
+      "sha256": "ad101fe6dd6a85cab2a2a8b87a6452327282a1ed1e62621d85e975778c07dd6c",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-1.png",
+      "sha256": "81bab410bd69939c05c02107ef7c0921442f8de76ef10ce2a207463ffed99445",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-0.png",
+      "sha256": "b1ebdca4cd3fddf2e0ebce91ea044fe11d9980564ecffcb68007904f5c6fa85e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f4deaa1b9d819c5ef70f2886002f210b9d372f0ae95ccf456ee72665cc09ee16",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-question-0.png",
+      "sha256": "c2bbf9d408bdaa46954faa2ba81d110b76b41c5d1f54f3e491eb2c4b7b196168",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "ebd73555ac0ca108c99160f6e6955617a2c958306a9d937ef3cbd6f2a405b9f9",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "b807c3fe581b75c89b2b06a9e670e31b95bb935a0340f3ad1fed723fc68722c4",
+      "width": 1280,
+      "height": 900,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-complete-reference-0.png",
+      "sha256": "6fc10c047c1ab08d12c1b7da2df9979e0f8a60a95f544f291fe8181924e8c0de",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-complete-reference-1.png",
+      "sha256": "28155daf389c7dae8b245a77971f51d63fd9d1178a2eb82cc82c4039887b1e70",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-0.png",
+      "sha256": "09575efc6f3e76fa0790990ede18c693a392ae871b2d99e4530fa2286b551521",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-1.png",
+      "sha256": "7e2dfe2df3ab1fd7cdac9262ac541ab92a9573d9d562cb94c8e4b62145d462fe",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-2.png",
+      "sha256": "41b18fceaff6492347d9b72566cc0592468316481273aa1500371609640f215a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "e7e8f911931f6c0191bbd1a374e31627b54508f5627b93af6c5734c6058cdc91",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "518a72be15c9c6755064135ad04a5fe5932d6ffafb4bec74f175491cdbda9671",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "f634bbb6ddd91496046359d9646a14a96975515ffa607791dbf08be2f1ada053",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-question-0.png",
+      "sha256": "9a14b185e6d8283bb8d9ccb6854760c4518b63f2bb143369c84a854f4ef4fd7c",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-question-1.png",
+      "sha256": "9448610a0b3f3c58d01aa77983a61d7f8c8ab865c31650679895066212f8d384",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "d32ae2b5655ff3eaccd090755618c4fd242ea0a76389239fb31809dd181915cb",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "2a37049907f4c7e82e800f6e3ec3fccbd59919b6cccbeb2cd4b77051ddfe6d75",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "202896a3a8b0c5aa42eb1c290b0442aebeba93dedf9e0756e8ce6b6b9312f42c",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "e37b40ca7f61bdd9b8c008cb6f45059af5349427c9ba46cb4153edb6e0f37dfb",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "2aee8f81a677440aebfd2fd115e6514a803f1fae5dc9605e257c7c68ae5bbd51",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "1a1bc75344e4000774a6779318457953b0573ca6d5916ce8a2df7035c870179e",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-0.png",
+      "sha256": "0fd57f49a796405088a5add72a6584fb9bec1ae7a7e5a58394c9c5d16559cbe1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-1.png",
+      "sha256": "2b70aad5d7b89a366ecd143fcbb70ef97ad8c03485e92b34259c434c41fc9490",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-2.png",
+      "sha256": "3d1c0900d30562db370f462eb7187bb3b79c5c254a8b361640819369753f0eca",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-0.png",
+      "sha256": "258c3e8936c92ed02fff132a5cd5c29a949fa6f595090554dfa6096a11b748a3",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-1.png",
+      "sha256": "04de1c7be575f218157286e99c06dadf2779c81e9dc545c0453ea906f7b1039b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-complete-reference-2.png",
+      "sha256": "c9bb08d8e889632cfd17884baba8a09fe1ac8a88e997e4c72ba92310bb255fc2",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-0.png",
+      "sha256": "ee4294bd97d51414ee11487437d250468c04f2ffd30a6d46d1257246c0ac833d",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-1.png",
+      "sha256": "bc805bc8212b4c2fedc81020de2d45e6946c6f8b83bae1963f728fcaa7980220",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-complete-reference-2.png",
+      "sha256": "507a50fd18c2aeceae0d5eec91a095378a08ef7caa94011e8f4dc5a3fb80b36d",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "958850465c4d39f79163126b0fd709b354f1ae9f95aa1709630509dd6794df60",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "e4ae1f5f261e3e629c06ddd4b6771f58066689925879dc5335afe9d6914bfab8",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "2f79bbd944b73a1daa4124ab3fff8bb2d707ebce5ac191555ecef0e5866e1e1e",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-question-0.png",
+      "sha256": "c175fd3bdb78d6bf3be0ab2bf11c7eaf9ff213fc61dddbe461357294321fc357",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-question-1.png",
+      "sha256": "7cef93354d91c864e65cfd276b91d642b00866c7a0534a7ad7b24fb3fda22179",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "4ccf9d8dc9ccf1b9f03d8d7d7aa6f6da915d0dcf55a0d309e786bd152b857dea",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "f89a94138e9aa7c6e8684faaf63c84631c78f81ec700514a77525101554c57b7",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "5925a06a631c7c99882f58fd82ecd35c2bda69db78813443ba64ecbfc74185cf",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "a64dd8f00a4c10afd17b726ef7052c8472e27da851b01a795387e51b4ccef073",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "bd5bf6e10b0e56498de687bb87771b91ac0a00613ba7e1c1b17ab14dcfc38850",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "b04bec7f0649597580b74f049030e52943f55a75879074ea12ce59c7336a1993",
+      "width": 390,
+      "height": 844,
+      "kind": "source"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-0.png",
+      "sha256": "c2947fb683857de4dfe64458a1a2114778d79d01fc239afe6454569c909cdc05",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-1.png",
+      "sha256": "47c01b6e9526cc8762bd1b6cfc78d60f3d5c052b8c4db57233ab81e8d594c90e",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-2.png",
+      "sha256": "8da73a2087ca79265380873f113f21b20c77b44490279d5194c5aae7c0befce9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-0.png",
+      "sha256": "ebb0096a0a6da284021e7b780198306d469b658d9e0827bc0ad5988d755e9d52",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-1.png",
+      "sha256": "f40d52682a4debaed0c881ebb736273b44a01deff54bca589b1bdea864a94c8e",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-complete-reference-2.png",
+      "sha256": "786f3265c2e19483ffbe886920d4f3b6583194d027dcb1c11b89825a348f23e7",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    }
+  ],
+  "exactDuplicates": [
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-final-guidance.png",
+      "sha256": "66c07b25ef48e5a424f47672e717d1a6927ad0722d318c9f3838f9ff57a183cf",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-1.png",
+      "sha256": "2b72976fb97d7c3e3f21f18b1aae1230fd3fed01440fcde0bdb6d15780fb52b0",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "fa8d9bbf670ce5041d296f249938e23ea4bec0bcb544a9d87891e455ebee7648",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-1.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-2.png",
+      "sha256": "b3bdc2a552a8415801ea19c8cae71db96837e19ff907023bdcb5fd81cb29ff4e",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-question-1.png",
+      "sha256": "f0e279e5bbb92e0094e94648ed4e0143f8397248dea9aab274cd8ac5033225d9",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "4d28ce205b0b3096cae12c0e9f55fe75575d5da57638190282c9642cf798c39e",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "488baba4903cc1ae360ca770607bb7fcd0baac985ae4fc93490e7ade3cdd9a15",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-1.png",
+      "sha256": "3ac2715667cb84494fd4dd261938efdf576e8900dfff2cfc9a2fee56a388eca3",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-1.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-2.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-final-guidance.png",
+      "sha256": "75b4c426fd37959cb7e116f36f0a1869b132439be9d976c9851bc687db0b67e5",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-1.png",
+      "sha256": "ad69fde826d168f1d813cf109faecf530bf2b60c33a21887d1bc14d4ad1f4cad",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-1.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-2.png",
+      "sha256": "55122c8d9a2ab765b081582946ce45922807eb0099988f2f1212756ecbe83c16",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-1.png",
+      "sha256": "bdb42eb4c28b8b5adb2a6b0e172a43da260f52ec2e2c1fedfb36e370eb090668",
+      "identicalTo": "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-final-guidance.png",
+      "sha256": "d26ce5ae52f1337cb47186e850559f53008501964b62e4e2589b7250270e0476",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-1.png",
+      "sha256": "27efbca9d6c9acc8d864e2004d116bec2c7488f0cfe8a8a7410b6c5c6ee7a043",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f635834a5d49c386b3c2391cdae21fbbb2b905a89c5dd82bf0c47356af16cacd",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-1.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-2.png",
+      "sha256": "282d56eaef329c1d84a4eacc4e1e603e79c1bf9b7328c961363151573587a2c2",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-question-1.png",
+      "sha256": "d50cd484c2d5d851ac2bde338371240d217e3766fbb95cbccead571095f7046c",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "bfa0e4d7549a96e402701f6f80997e4bc2f104f07aa2d75127b53d3a38b95b51",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a10b2fb5bc6abe18a81fd36ccee851e12fc6d0a0a81e90a511a55271a5dbb50d",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-1.png",
+      "sha256": "05ce398282263b7d30d8de389667a0aa17d79990f78221cc9273d123c8060da0",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-1.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-2.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-final-guidance.png",
+      "sha256": "6beec8b412cd9a5f201e4436da5a714ff7164cc54cc463430f452ebb5d9df41b",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-1.png",
+      "sha256": "3a040474bea37f240576c899632c26cdc4e63010d8e8da7b615ba772f540a04b",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-1.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-2.png",
+      "sha256": "1bffbe63ab36cd96827e1f796b5196e397c1ffc3ad2fc4260040fb4355166b6e",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-1.png",
+      "sha256": "b7fdbb1c1890540dc1ddc26e952d384dba96200a36a6c591a245fbd9303eaedd",
+      "identicalTo": "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-final-guidance.png",
+      "sha256": "afded5800823a9d25326ea976808958869ca84debf08fe02a841bebc0586f95a",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-1.png",
+      "sha256": "93887784cb7dc14e4852a2dba071e2f261267919c4072adbfa86bc7d41546803",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "180e00cef3ef4a352e5bd96bcbcfc6d53d044c33502486bc4caa841d3f6ae3c6",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "594f2ac7c373daf32759888710a292ddd204eef9962851c33ba9571ecec36b79",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "df1307e7fc54496bfe3f6996cd8cc83b0daf7333c33eda31afd8813b5261622c",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-1.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-2.png",
+      "sha256": "90afe2176e85648c2ee44babd5123d3ae3325c535ab1536df581a9e516d143e1",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-question-1.png",
+      "sha256": "eff1213e2d326d08149fcc31b631fd01005c5f55ffb4f67f569f36ff5da43c25",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "dca8b893d7299270488f441bed273b67cc8b30700efa9d728be8f97c7be1f8d4",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "64fd4b167d2da30ff0ddeb45a2b6ef6fdea6d7c4d6cda0a645af81f57e50f2ba",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "6eebdc59665eaa9490f0bd16ae0b99031243ecb2db2041df35a543ea8fce73a7",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "8d9d39c135e871042bbc54ca1e043d510b96e0ec200de75aeabc314da1ba95f5",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "1608690cd2be49d03d25acc08cf4a3848f067241faf016a6e7968b92d1d89ede",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a4a9ef106b20549ebd56ccd5530fdf695aa3dd39f4e28b3062c3e8ca589d8c1b",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-1.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-2.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-final-guidance.png",
+      "sha256": "536c607216d62173dee4c45c1f6d93b9c69b51c08d8f96906d884291b5cc9f51",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-1.png",
+      "sha256": "8bed7242dcd6bfdb006f752a8ecc25052050f579a9ef6a3a5a808ff67998b5a1",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-1.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-2.png",
+      "sha256": "9facd0477603845efffee654fa6a806e3cb697998da750896cf69eefb8585fe7",
+      "identicalTo": "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-1.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-2.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-final-guidance.png",
+      "sha256": "74658ce32548b95eabd8363484df59039128cf704e7762966420e8a8412911d3",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-1.png",
+      "sha256": "7a5fe417c790856192665e8b027c7671b7c1e584b14985d9b89fa8fb93560a9c",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "b8feeffff81cf5ec1ca173f2e6208595d777340c869041bf4fd6f630f30b65e2",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "6edad0e19fae74e4896b715f4057885fabbdf795b84879c2d928ed1fd8c9349d",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "3b5acbc06c98fee5d24af45a6070a52e9f90ffdaac95be5156598fad52a021e5",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-1.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-2.png",
+      "sha256": "1668e6bd95fc0a28201e7905d8596a35bfba373461bec5a414549aa384c1729b",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-question-1.png",
+      "sha256": "d70c7cd491f1d5f5b25a6d72fea45914923c3a0f11e9a450ee6960dfb7ff4b42",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "80dc4308bb617a31f3c5849433715e15f1cdf1e3ce5d8be53762602a31211d7a",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "9846faeb320c643207bf2e42325636ccd872108248e92f90a8b1ea7182d821df",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "4b1a360e951eb9e98326cf3daabda7ebaffefcdab6d427da5c59eecf3a2b79e2",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "1d016c74db8079890d12bf7f5bf3b229263b9c1f924bf1a17b56f7f828830311",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "abb7bc519fccf98fa1ebbc8493b3c7a2e43f8135f1a4d42ff6f1ce9cd9a85627",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "40e3115bef80a6d4f30fd70941dc8a158fcc48303b036a293e6366db43c2537b",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-1.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-2.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-final-guidance.png",
+      "sha256": "e3470b85cc4901e522bd50a69026250195ab09ffad86f38fc02572d0a87365c4",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-1.png",
+      "sha256": "8a96554a844acac0187642a106bec2aaf46fb20fe41ffb46cc331d0b10acf31c",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-1.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-2.png",
+      "sha256": "88c434a6dfea813fa063cf76f052ba89390e99aa9a6894c338bc03488c3619eb",
+      "identicalTo": "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-final-guidance.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "63a39912f85da21149c323b33a12ee1ffedce17e2e1fb6282d36af0452547448",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-question-1.png",
+      "sha256": "5845ca552995c7254855eb5084cc2514a7a790189f3bf144228cc11d28424506",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "2f4cf4d9f49ac1590ff818b5cc9c57ae3567277c2f20d2b85795bc7c5d565d90",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "a3f81a79fb4d57c8a9d7f7593dcb354ea8d4d42330b5686ddf40f4af44a9c784",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-normal-scheme-untouched-1.png",
+      "sha256": "fce8e4a59cee5de3208654a4ba687072d3dfe7d6e61904e713210c90778ef8dc",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-dark-study-final-guidance.png",
+      "sha256": "81bab410bd69939c05c02107ef7c0921442f8de76ef10ce2a207463ffed99445",
+      "identicalTo": "clas-2011-hl-t1iib-1280-dark-study-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-final-guidance.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f4deaa1b9d819c5ef70f2886002f210b9d372f0ae95ccf456ee72665cc09ee16",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-question-1.png",
+      "sha256": "c2bbf9d408bdaa46954faa2ba81d110b76b41c5d1f54f3e491eb2c4b7b196168",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-question-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "ebd73555ac0ca108c99160f6e6955617a2c958306a9d937ef3cbd6f2a405b9f9",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "b807c3fe581b75c89b2b06a9e670e31b95bb935a0340f3ad1fed723fc68722c4",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "b1ebdca4cd3fddf2e0ebce91ea044fe11d9980564ecffcb68007904f5c6fa85e",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-0.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "2b59836e10b04973799406ea22e7ca41b606121899a36516ce1b74a42eef1c66",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-1280-light-study-final-guidance.png",
+      "sha256": "28155daf389c7dae8b245a77971f51d63fd9d1178a2eb82cc82c4039887b1e70",
+      "identicalTo": "clas-2011-hl-t1iib-1280-light-study-complete-reference-1.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-final-guidance.png",
+      "sha256": "41b18fceaff6492347d9b72566cc0592468316481273aa1500371609640f215a",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-complete-reference-2.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "e7e8f911931f6c0191bbd1a374e31627b54508f5627b93af6c5734c6058cdc91",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "518a72be15c9c6755064135ad04a5fe5932d6ffafb4bec74f175491cdbda9671",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "f634bbb6ddd91496046359d9646a14a96975515ffa607791dbf08be2f1ada053",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "d32ae2b5655ff3eaccd090755618c4fd242ea0a76389239fb31809dd181915cb",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "2a37049907f4c7e82e800f6e3ec3fccbd59919b6cccbeb2cd4b77051ddfe6d75",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "202896a3a8b0c5aa42eb1c290b0442aebeba93dedf9e0756e8ce6b6b9312f42c",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "e37b40ca7f61bdd9b8c008cb6f45059af5349427c9ba46cb4153edb6e0f37dfb",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "2aee8f81a677440aebfd2fd115e6514a803f1fae5dc9605e257c7c68ae5bbd51",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "1a1bc75344e4000774a6779318457953b0573ca6d5916ce8a2df7035c870179e",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-dark-study-final-guidance.png",
+      "sha256": "c9bb08d8e889632cfd17884baba8a09fe1ac8a88e997e4c72ba92310bb255fc2",
+      "identicalTo": "clas-2011-hl-t1iib-390-dark-study-complete-reference-2.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-final-guidance.png",
+      "sha256": "507a50fd18c2aeceae0d5eec91a095378a08ef7caa94011e8f4dc5a3fb80b36d",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-complete-reference-2.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "958850465c4d39f79163126b0fd709b354f1ae9f95aa1709630509dd6794df60",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "e4ae1f5f261e3e629c06ddd4b6771f58066689925879dc5335afe9d6914bfab8",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "2f79bbd944b73a1daa4124ab3fff8bb2d707ebce5ac191555ecef0e5866e1e1e",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "4ccf9d8dc9ccf1b9f03d8d7d7aa6f6da915d0dcf55a0d309e786bd152b857dea",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "f89a94138e9aa7c6e8684faaf63c84631c78f81ec700514a77525101554c57b7",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "5925a06a631c7c99882f58fd82ecd35c2bda69db78813443ba64ecbfc74185cf",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "a64dd8f00a4c10afd17b726ef7052c8472e27da851b01a795387e51b4ccef073",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "bd5bf6e10b0e56498de687bb87771b91ac0a00613ba7e1c1b17ab14dcfc38850",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "b04bec7f0649597580b74f049030e52943f55a75879074ea12ce59c7336a1993",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2011-hl-t1iib-390-light-study-final-guidance.png",
+      "sha256": "786f3265c2e19483ffbe886920d4f3b6583194d027dcb1c11b89825a348f23e7",
+      "identicalTo": "clas-2011-hl-t1iib-390-light-study-complete-reference-2.png"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-001.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-normal-full-40-of-40-control-2.png",
+        "clas-2011-hl-t1iia-390-dark-normal-partial-25-of-40-control-0.png"
+      ],
+      "sha256": "b3f95d9c14c2118ffb18d416587130f1dc6bfe6735fd5bf2c7151a5b834b4197",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.540112+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-002.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-question-0.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-0.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-1.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-2.png"
+      ],
+      "sha256": "bd7236e6da8a805b97458abb0d47bb4bf4d21c5f2729f85fd8c546de556d7cfb",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.540474+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-003.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-untouched-3.png",
+        "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-1.png",
+        "clas-2011-hl-t1iia-390-dark-normal-two-criteria-pending-control-2.png"
+      ],
+      "sha256": "488214a02774dfa291a29d3a79d7d09d49b2aa39ff2733406ad92f66ee96d2b4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.540708+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-004.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-untouched-pending.png",
+        "clas-2011-hl-t1iia-390-dark-study-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-study-full-40-of-40-control-2.png"
+      ],
+      "sha256": "aa55225b2b2b25bf1bebf979b8e7a34e466074b3bb54be8a74ed57770c64716b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.540947+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-005.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-study-partial-25-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-1.png",
+        "clas-2011-hl-t1iia-390-dark-study-two-criteria-pending-control-2.png"
+      ],
+      "sha256": "3d2340fd0fd5bdbcce80e511174d428e0998bde8845f43f54a824ff0eb7423f7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.541157+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-006.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-study-untouched-pending.png",
+        "clas-2011-hl-t1iia-390-light-normal-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-full-40-of-40-control-2.png"
+      ],
+      "sha256": "84fe4a2bc5b7288ec74ad7e8f1a9109b79abded10cd72d423fa65dc3627856ab",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.541392+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-007.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-normal-partial-25-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-question-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-1.png"
+      ],
+      "sha256": "5bbb0cea65df59ab368f7452b84f519afd629efdb2157918bbb858ee694f894d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.541613+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-008.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-2.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-untouched-3.png",
+        "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-1.png"
+      ],
+      "sha256": "9f78a9153698128ee5513f73323c5cec8f339e32fc0ba52e13ae2cf68ef15993",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.541830+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-009.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-normal-two-criteria-pending-control-2.png",
+        "clas-2011-hl-t1iia-390-light-normal-untouched-pending.png",
+        "clas-2011-hl-t1iia-390-light-study-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-0.png"
+      ],
+      "sha256": "d45dd0cee3e0c8ab9dbcc30dca87030cd3edd75f40d612c12a692c1c25fb176d",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.542065+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-010.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-study-full-40-of-40-control-2.png",
+        "clas-2011-hl-t1iia-390-light-study-partial-25-of-40-control-0.png",
+        "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-1.png"
+      ],
+      "sha256": "03708fb0d181b42432f6749ffd6e6e1c521c876f924e43e8f708e827c32320d2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.542264+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-011.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-study-two-criteria-pending-control-2.png",
+        "clas-2011-hl-t1iia-390-light-study-untouched-pending.png",
+        "clas-2011-hl-t1iib-390-dark-normal-complete-reference-0.png",
+        "clas-2011-hl-t1iib-390-dark-normal-complete-reference-1.png"
+      ],
+      "sha256": "22ab121b4bc4e9fc55a96afa9a618d51c348786b68110f592fce3a2af688daf8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.542483+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-012.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-dark-normal-complete-reference-2.png",
+        "clas-2011-hl-t1iib-390-dark-normal-question-0.png",
+        "clas-2011-hl-t1iib-390-dark-normal-question-1.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-0.png"
+      ],
+      "sha256": "10bc96cbb9ef5328373db6120177809bac7c76feb202ea3814755c121d466454",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.542683+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-013.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-1.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-untouched-2.png",
+        "clas-2011-hl-t1iib-390-dark-study-complete-reference-0.png",
+        "clas-2011-hl-t1iib-390-dark-study-complete-reference-1.png"
+      ],
+      "sha256": "eb831b3eec78576001f1fd3b7aab2be20550060c2f51a9a3caf69dd460349822",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.542919+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-014.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-dark-study-complete-reference-2.png",
+        "clas-2011-hl-t1iib-390-light-normal-complete-reference-0.png",
+        "clas-2011-hl-t1iib-390-light-normal-complete-reference-1.png",
+        "clas-2011-hl-t1iib-390-light-normal-complete-reference-2.png"
+      ],
+      "sha256": "68a6895416db36e0c554e9b1f58755f159b1be1cd05cea66b0b82d7446a9974c",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.543159+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-015.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-light-normal-question-0.png",
+        "clas-2011-hl-t1iib-390-light-normal-question-1.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-0.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-1.png"
+      ],
+      "sha256": "72d6aa989837892fff50c2d052f38ddd950213e71575c253f16eca289e0136c7",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.543389+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-card-016.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-light-normal-scheme-untouched-2.png",
+        "clas-2011-hl-t1iib-390-light-study-complete-reference-0.png",
+        "clas-2011-hl-t1iib-390-light-study-complete-reference-1.png",
+        "clas-2011-hl-t1iib-390-light-study-complete-reference-2.png"
+      ],
+      "sha256": "d2c636e97f0dda2911d8ad59f361e710e68d638117d8cce608fca13450e100ac",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:15:01.543627+00:00",
+      "finding": "Complete phone question, all marking guidance, distinct unselected and explicit-zero states, partial/full40, unpriced Agis reference and Study completion observed. No overflow or obscured final controls in scrolled capture sequence."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-001.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iia-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png"
+      ],
+      "sha256": "b308d3fb37d6811f06e2a9b7125015c93268ebf069fee2b81d7bc02e2a6d65c4",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875166+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-002.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png"
+      ],
+      "sha256": "b93860570977359ebbbc1faf1f1505f432ceafdc3d756714f36bd607b08dd864",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875414+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-003.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iia-390-light-normal-paper-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "66d0fa0b1b82eb52c84f71288de9483d50114164c55e84cdb4aac1d693108313",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875597+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-004.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-left.png"
+      ],
+      "sha256": "06287e6876ee47834d12b2dd06cedda8d2760854c9e5f9518dc8535872561188",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875656+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-005.png",
+      "images": [
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+        "clas-2011-hl-t1iia-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-200-0-right.png"
+      ],
+      "sha256": "c6abb5848c4842a9ad28bc29b24adc7c6e2ff33a30f7d85dc3966c79897ffb1e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875715+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-006.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "eecf8128d5431271022857e7edbd1a617eae874a6f2337dc175da0ea16784b93",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875765+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-007.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+        "clas-2011-hl-t1iib-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-left.png"
+      ],
+      "sha256": "13fcdb670552300f16d80a4299c0f6d3a1879ce0c70db0817dead50c6d57eb53",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875814+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-008.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-200-0-right.png",
+        "clas-2011-hl-t1iib-390-light-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-200-0-right.png"
+      ],
+      "sha256": "9457dca83ca02390e2ed5500084dd3fcfad5daa28eb1f35036ff0fdbfd115992",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875861+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/390-source-009.png",
+      "images": [
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+        "clas-2011-hl-t1iib-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+      ],
+      "sha256": "5aca0232936cfd3396dedf7ce62788dc7a07bb16e6ff663f89ff984f28138641",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875909+00:00",
+      "finding": "Complete source question and both guidance pages including general note visible at fit and200% with both pan extents; laptop numeric controls and pending/zero/partial/full states coherent in approved two-column frame."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-001.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-0.png"
+      ],
+      "sha256": "14d44f02b3765372a0150fd2019207449b2e6a0430f15732c1696366d13f962b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.875998+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-002.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-full-40-of-40-control-2.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-partial-25-of-40-control-0.png"
+      ],
+      "sha256": "cee3a4f9bab1a373464a9905e6fc7af6480965cacba0872a3ba5e942e67d7481",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876081+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-003.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-question-0.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-0.png"
+      ],
+      "sha256": "1017eb1c4be01c675692e6ca9c670c70b7941ff2580112b551cac862682013f6",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876154+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-004.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-1.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-scheme-untouched-2.png"
+      ],
+      "sha256": "4c7b16fd52fb7ad0ed214163fbfc1ab9aa81038bd6a569870f0b148a41d69bdb",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876238+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-005.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-two-criteria-pending-control-2.png"
+      ],
+      "sha256": "c3e7c8c8cd0372b344a3f8d4ee57de123df084079950954aba42e2c79c3e6aaf",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876323+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-006.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-untouched-pending.png",
+        "clas-2011-hl-t1iia-1280-dark-study-explicit-zero-of-40-control-0.png"
+      ],
+      "sha256": "a27f3a0a837c1b46a418fe3ca890c3a6e682cce7910e744680d9b769f4344bf8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876407+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-007.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-dark-study-full-40-of-40-control-2.png"
+      ],
+      "sha256": "5383ff31956e506bc953bf0c1d05febe725bc927050e8ce37d69d54f6135a2f9",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876493+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-008.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-study-partial-25-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-0.png"
+      ],
+      "sha256": "251a929721a7908b5588e6952bd83c140e67fb27d0e4281a1e752ee27f873059",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876579+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-009.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-study-two-criteria-pending-control-2.png",
+        "clas-2011-hl-t1iia-1280-dark-study-untouched-pending.png"
+      ],
+      "sha256": "864a23db782d55008972d36dbbfced70879de3f5bd8972a4d57a32749863350b",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876660+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-010.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-explicit-zero-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-0.png"
+      ],
+      "sha256": "d5b14836fbe05b81336d19f37242b65329cd64d9c315ce6cf9909b377d23fa1e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876739+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-011.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-full-40-of-40-control-2.png",
+        "clas-2011-hl-t1iia-1280-light-normal-partial-25-of-40-control-0.png"
+      ],
+      "sha256": "a6ed5ff79a8d66068a31fecc1838ca5a6e3e5115d3eb8a349ec18bbeed87f904",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876815+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-012.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-question-0.png",
+        "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-0.png"
+      ],
+      "sha256": "de41c3cbc6f869e924abb7bb271a6b77a75bfc95cdd23886e17a4d1fdca8b8ed",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:16:03.876884+00:00",
+      "finding": "Laptop Mantinea normal/Study dark and normal light capture sequence: full guidance and10/20/10 controls, pending/zero/partial/full states, persistent question and reachable footer observed; no confirmed defect."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-013.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-1.png",
+        "clas-2011-hl-t1iia-1280-light-normal-scheme-untouched-2.png"
+      ],
+      "sha256": "a65a04ef81f3f19f0f45c4fd8e3e4982b7c3fe8d8c87c00a5eb1f0f8ffb37ee0",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.070714+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-014.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-0.png",
+        "clas-2011-hl-t1iia-1280-light-normal-two-criteria-pending-control-2.png"
+      ],
+      "sha256": "f3f99ac25e42e6d6b84285e93a5467249ccb9f88c0858bf33ee1361fe166ea30",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.070946+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-015.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-untouched-pending.png",
+        "clas-2011-hl-t1iia-1280-light-study-explicit-zero-of-40-control-0.png"
+      ],
+      "sha256": "f06e1b9c2b826760672f08d1890b7ba71980f0a2ac1c89798b47f27f46510fe2",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071038+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-016.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-light-study-full-40-of-40-control-2.png"
+      ],
+      "sha256": "fd472bfa622d51949e090ae77fa4cf75c7f216742d5b7351511c8acd5ba3631e",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071118+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-017.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-study-partial-25-of-40-control-0.png",
+        "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-0.png"
+      ],
+      "sha256": "342304c54beb44ff07cf6a116df9d0092a54eb80f46c9ace5387893b91d61ade",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071195+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-018.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-study-two-criteria-pending-control-2.png",
+        "clas-2011-hl-t1iia-1280-light-study-untouched-pending.png"
+      ],
+      "sha256": "245d1f765dc2a1247336e3379c1da3ff86f4a389831795e01077c46615feb9a8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071270+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-019.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-0.png",
+        "clas-2011-hl-t1iib-1280-dark-normal-complete-reference-1.png"
+      ],
+      "sha256": "7a870ebfc7bddd0ab4f0b037d0823c5c769003602f1c54a751c9e3d8b7143ebc",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071350+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-020.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-dark-normal-question-0.png",
+        "clas-2011-hl-t1iib-1280-dark-normal-scheme-untouched-0.png"
+      ],
+      "sha256": "485ccec3bb13b937c3891bde75cf8acbfa62d520411f2c7c5980ed8acc5fd450",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071422+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-021.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-dark-study-complete-reference-0.png",
+        "clas-2011-hl-t1iib-1280-dark-study-complete-reference-1.png"
+      ],
+      "sha256": "d999f2273c67812abf63de00882e0a66559ae36fb0e7dfa601c76a78b9f48f17",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071511+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-022.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-light-normal-complete-reference-0.png",
+        "clas-2011-hl-t1iib-1280-light-normal-complete-reference-1.png"
+      ],
+      "sha256": "30fc855aa1e6b3a624f6eb11a4ec29979fdf8ba858f80669a298110175c504b1",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071595+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-023.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-light-normal-question-0.png",
+        "clas-2011-hl-t1iib-1280-light-study-complete-reference-0.png"
+      ],
+      "sha256": "0992a3d85bf05c952831bebf436b149a42d8f87e72a2deef4206ae04141bc922",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071666+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-card-024.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-light-study-complete-reference-1.png"
+      ],
+      "sha256": "ad8282fc44ecb342921f529bf9815a2d72fb4a8c47ce082e8978069587f6ecb0",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071721+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-001.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "4770b5496079b27e70075bd99117e5debd88691684fe937a68fc165e0bf98953",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071775+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-002.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2011-hl-t1iia-1280-light-normal-paper-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "792d2f63a939a4371452a208a5b0abab6ada2c3a3f1dc6193622adeecd4071b8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071839+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-003.png",
+      "images": [
+        "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iia-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+      ],
+      "sha256": "8ea596b204111ea94e61cb04e2861ee2a0613e9a1a21919a4e31be24c0573fb8",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.071960+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-004.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "a500fbfc5122af8737485ea606ecac17fa4f0c826f9c72a356193df7dd70d837",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.072027+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-005.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2011-hl-t1iib-1280-light-normal-paper-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "f78bb8d2419904582d051f15af74b0c8927a7351b94bc72d7f8402f527dca097",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.072082+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/run-47158094166/higher-sheets/1280-source-006.png",
+      "images": [
+        "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2011-hl-t1iib-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+      ],
+      "sha256": "54aa519cb7e820f4a99b4201a5be041aa286302a0419b38cee0952b675f41fc5",
+      "nativePixelsNoScaling": true,
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T17:17:15.072139+00:00",
+      "finding": "Complete laptop approved two-column card and own source-reader sequence viewed. Mantinea pending/zero/25/40 and Agis unpriced guidance remain correct in normal/Study light/dark. Source text ends and both original guidance pages present; no confirmed clipping or unreadable controls."
+    }
+  ],
+  "acceptance": "PASS_OWNER_WHOLE_ACTUAL_NATIVE_SHEET_INSPECTION",
+  "limits": "Approved-frame source/control overlay only, no production/authenticated persistence or native-device claim. Duplicate captures represented by exact SHA256; no inherited images in this pack."
+}

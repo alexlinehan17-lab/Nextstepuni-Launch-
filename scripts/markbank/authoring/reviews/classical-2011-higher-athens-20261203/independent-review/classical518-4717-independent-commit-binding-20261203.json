@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-03T17:02:10.853906+00:00",
+  "status": "PASS_EXACT_STABLE_COMMIT_BINDING_BEFORE_AND_AFTER_ALL_DECK_CAPTURE",
+  "head": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "bindings": {
+    "scripts/markbank/authored/classical-studies.json": "2ebeb5412cbc02ab94e37dbf0568c660d822d25061407fe750d228cd071876ad",
+    "components/MarkBank/cards/classical-studies/higher.ts": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+    "components/MarkBank/cards/sizes.json": "2ed735fb6415efd9a2b45b1455f5b063d7e312476ec5f97cf33a92000272ff0e",
+    "data/atlasModel/classical-studies.json": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+    "scripts/atlas-model/filings/classical-studies.json": "b8ea80ec0f427c7692b276c91ddc5c849d0dd07d747ef6514ff09d28a64c2a50",
+    "data/atlasModel/headings.json": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb",
+    "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+    "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+    "scripts/markbank/build-deck.mjs": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+    "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+    "test/fixtures/classicalConditionalAssessment2024.json": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7"
+  },
+  "sourceSha256": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+  "runtimeReceiptSha256": "8fe87eca9fbc758849d234e9f55c343badc2534a7910d14a45022c167946122a",
+  "scope": "Independent exact current commit/runtime source and full previous preservation only; own approved visual/latest-main/CI/live remain separate."
+}
