@@ -13,7 +13,7 @@
   "ordinary": 390,
   "canonicalDropped": 0,
   "oldCompleteObjectsAndOrderPreserved": 697,
-  "sourceReview": "Independent source/boundary/filing acceptance retained; diagram schema-only successor independently pending.",
+  "sourceReview": "Independent source/boundary/filing and exact diagram-schema successor PASS; all original wording, rows, allocations, images, filings preserved.",
   "checks": {
     "distinctTests": 532,
     "suites": 12,
