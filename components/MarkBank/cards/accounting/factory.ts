@@ -3,9 +3,7 @@ import type { AccountingRubric, CardSourceMaterial, SecRubricCard } from '../../
 import { resolveCurriculumSpecification } from '../../../../curriculumRegistry';
 import authored from './authored.json';
 import lifted from './rows.json';
-import sourceOnlyIds from './source-only.json';
 const ROWS = lifted.cards as Record<string, { how: string; rows: AccountingRubric['rows'] }>;
-const SOURCE_ONLY = new Set(sourceOnlyIds);
 
 type SourceRegion = { p: number; r: [number, number, number, number]; rotate?: 0 | 90 | 180 | 270 };
 type AuthoredTask = Omit<(typeof authored.cards)[number], 'level' | 'schemeRegions' | 'paperRegions'> & {
@@ -58,7 +56,6 @@ const makeCard = (task: AuthoredTask): SecRubricCard => {
     rubric: {
       system: 'accounting', solution, allocationNote: task.allocationNote, taskFocus: task.taskFocus ?? undefined,
       ...(ROWS[task.id] ? { rows: ROWS[task.id].rows } : {}),
-      ...(SOURCE_ONLY.has(task.id) ? { sourceOnlyAssessment: true } : {}),
       ...((task as { schemeOmitsTask?: boolean }).schemeOmitsTask ? { unprintedAnswer: { citation: DEFERRED_SCHEME_NOTE } } : {}),
     },
   };

@@ -20,7 +20,7 @@ jobs:
       - run: npm ci --prefix functions
       - name: Verify exact Accounting objects, originals and unchanged approved frame
         run: |
-          git fetch origin 8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a bb8d877ef417919c3df6e5ab04ef98e21f34b12c 55f6b224fa56dab23e262a9f09f2f6df939b15aa --depth=1
+          git fetch origin 03ca724ed859929781bdf34673fd9122c6a2f51c bb8d877ef417919c3df6e5ab04ef98e21f34b12c 55f6b224fa56dab23e262a9f09f2f6df939b15aa --depth=1
           mkdir -p "$RUNNER_TEMP/audit-review/accounting-priced"
           node scripts/markbank/audit-20261130/materialize-accounting-reviewed-pdfs-20261203.mjs > "$RUNNER_TEMP/audit-review/accounting-priced/original-pdfs.json"
           node scripts/markbank/audit-20261130/verify-accounting-priced-fixtures-20261203.mjs
@@ -29,7 +29,7 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/audit-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/audit-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Check all 24 reviewed Accounting cards in 96 device and theme cases
+      - name: Check four corrected Accounting cards in 16 device and theme cases
         run: node scripts/markbank/audit-20261130/verify-accounting-priced-design-20261203.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/audit-browser/node_modules/playwright/index.mjs

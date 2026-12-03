@@ -1,25 +1,22 @@
 {
-  "at": "2026-12-03T19:07:14.493Z",
-  "status": "FROZEN_REVIEW_INPUT_NOT_VISUAL_ACCEPTANCE",
-  "sourceHead": "8e28acf33a1f2c065a270ab2d14a2a97a9c3fd4a",
+  "at": "2026-12-03T21:25:28.794Z",
+  "status": "FROZEN_FOUR_SOURCE_CORRECTIONS_NOT_VISUAL_ACCEPTANCE",
+  "sourceHead": "03ca724ed859929781bdf34673fd9122c6a2f51c",
   "qaBaseline": "bb8d877ef417919c3df6e5ab04ef98e21f34b12c",
   "latestApprovedDesign": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
   "sources": {
-    "components/MarkBank/cards/accounting/authored.json": "9d6cc09bdf9a024abe728c61de357f3fd9a8b19c80878f280119d8f6c8c6d0b9",
-    "components/MarkBank/cards/accounting/rows.json": "f990ede78ad96350647b6c308ad8cb24b0305ccc8601911e55f67bedc20067fe",
-    "components/MarkBank/cards/accounting/source-only.json": "f726e8f90a4c1d5efc2b1fe505484ab198a39a15366a93b9c0f942a5bd99e259",
-    "components/MarkBank/cards/accounting/factory.ts": "15ed30e816f273285a9c026e7db454f252ea4e3f55c67a41dcab4c1b3d4a0040",
+    "components/MarkBank/cards/accounting/authored.json": "4d30ae8a2b24ec376ea857c46e4561f7c1f76a4b0fdc7fa5098ece6105d383f9",
+    "components/MarkBank/cards/accounting/rows.json": "fc356fb6e6744b8298a48a5531c0788c9cd8fc5bd6f131778d3ae25ef37dc7d1",
+    "components/MarkBank/cards/accounting/factory.ts": "6f44282fa7e11de81af61914a65b071bb7bb59356a3995a724e734d8a544ce4f",
     "components/MarkBank/cards/accounting/higher.ts": "70a17ae9efd917c3c115e463eb1295caa1504cfe1124459b2633f1ed4d0d0dae",
     "components/MarkBank/cards/accounting/ordinary.ts": "0dac37bd085ab08418ba05eacf8564be5291abf703ba0c44edbff659647f5d05"
   },
   "sourceEvidence": {
-    "scripts/markbank/audit-20261130/accounting-source-only.json": "0dc8ce09599e0c1e5c00794135d79626a0f6418bae7f6b8840363856436731f2",
-    "scripts/markbank/audit-20261130/accounting-confirmed.json": "716edca7ad5911d0b49dc72bede1ca949e6ab0a9f6aaee6cddab0cbfaf6d80cf",
-    "scripts/markbank/audit-20261130/accounting-original-issue.json": "9c591df47e9997a0848feb54177657367b2fd24dc4a744cf5fa0f442489f8c8c",
-    "scripts/markbank/audit-20261130/accounting-boundaries-20261203/port-receipt.json": "ab0864fe8f0000ba6d8dacd75be21e1478fcc9f96c5a35fe6a8bbf4b49510ec9",
-    "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-canonical-preservation.json": "b669b3548039deeedbcaab67502b3d40faded196d68dae45d2a75834f1502cd2",
-    "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-runtime-preservation.json": "99b263aeb629a14f7cc3c1bf1a320b610b9bc2b6654168ba27c1a33960ec69fc",
-    "scripts/markbank/audit-20261130/accounting-boundaries-20261203/twentyfour-boundary-negative-checks.json": "2be99d791bbd2731ac4bac5a9ac9a7b061a72ab7d398bd63ff977d0c2cb0ce90"
+    "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/two-source-findings.json": "597fd2e0e1192c02354234490d968294e5413b49f48ca1a6bd0e68da745f8f92",
+    "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/additional-source-note-findings.json": "355db05e80402cc4d2f05c99c1fb81f4f5e4d473d4676da5025a7d9bc02a488f",
+    "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/expected-runtime-cards.json": "b816edae29bac02ecb31aae10ea57b7da7ef8f477d7feeb676857cc941d4f6a8",
+    "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/checks.json": "7ae867e278f36f2cb2081a085eddbc750f33f5bf22953c3b415c53e7df585fc9",
+    "scripts/markbank/audit-20261130/accounting-reviewed-release-20261203/source-successor/checkpoint.json": "098d8eb142452855129269248b9998513512cc8f65c4bf562bfe7f57221c0e8f"
   },
   "frameHashes": {
     "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
@@ -73,11 +70,11 @@
   "runtimeDecks": {
     "higher": {
       "cards": 798,
-      "sha256": "b581c46793a1b6073d176a446a12d6dcff4e3c0edb9a9e7a0b9f36d5c0148be2"
+      "sha256": "cddac67d8beff6996ba9fed70f8cee1de564b181da7b7783d0bc5115c0fb8d03"
     },
     "ordinary": {
       "cards": 644,
-      "sha256": "ba2fa25a3dec0b3add77ac4e3bb4701398c44b8428c7cfc8b8f2856b1737ea0f"
+      "sha256": "71fae6679442f53c2376d10b3a75a20cd2214aff18b38c2ebaf6d40f122c6505"
     }
   },
   "reviewIds": [
@@ -552,7 +549,7 @@
           "attribution": "© State Examinations Commission",
           "presentationNote": "Original SEC marking scheme, including the workings associated with this task. Page numbers refer to the PDF."
         },
-        "allocationNote": "The SEC scheme allocates 40 marks to this task.",
+        "allocationNote": "The SEC scheme allocates 40 marks to this task. Source discrepancy: the scheme prints an annual shortfall of €5,620, but its stated interest of €12,800 less dividends of €7,280 is €5,520. The published wording and eight-mark Dividend Policy allocation are retained.",
         "rows": [
           {
             "id": "r1",
@@ -1060,6 +1057,15 @@
               0.11045131,
               0.96938952,
               0.84441805
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.33769028,
+              0.09026128,
+              0.7980243,
+              0.11045131
             ]
           },
           {
@@ -2617,7 +2623,7 @@
           "attribution": "© State Examinations Commission",
           "presentationNote": "Original SEC marking scheme, including the workings associated with this task. Page numbers refer to the PDF."
         },
-        "allocationNote": "The SEC scheme allocates 35 marks to this task.",
+        "allocationNote": "The SEC scheme allocates 35 marks to this task. Source discrepancy: W1 prints a 6/12 multiplier for €47,000 at 12.5%, which would give €2,937.50. Its stated €5,875 follows the paper’s full-year depreciation rule. The original workings, €7,375 total depreciation and published marks are retained.",
         "rows": [
           {
             "id": "r7",
@@ -2989,7 +2995,7 @@
           "attribution": "© State Examinations Commission",
           "presentationNote": "Original SEC marking scheme, including the workings associated with this task. Page numbers refer to the PDF."
         },
-        "allocationNote": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024.",
+        "allocationNote": "The SEC scheme allocates 58 marks to this task. Its heading says July to December 2023; its columns and figures follow the paper’s January to June 2024. Source discrepancies: January net cash is printed as (€150,560), but €47,040 less €203,600 is (€156,560), consistent with the closing balance. February total payments is printed as €110,570; the listed payments sum to €110,870, consistent with net cash of (€4,310). Original figures and all 58 marks are retained; the February payments total has no separate mark.",
         "rows": [
           {
             "id": "r1",
@@ -4432,8 +4438,15 @@
     }
   ],
   "limitations": [
-    "Twenty-three repaired priced tasks and the original2015 issue, all24 with reviewed exact source boundaries. The124 retained manual tasks remain a separate review scope.",
-    "Original source boundaries are hash-bound to22 actual source-review receipts; all rendered question/scheme regions still require actual approved-frame inspection.",
-    "Only the exact reviewed Accounting source files differ from the acceptedQA baseline; approved application components/frame/styles remain exact. Preserve original source and earlier failed evidence."
+    "Four affected cards need fresh four-mode source-reader and card review. The other20 complete objects and all24 published row allocations are unchanged from prior QA295fb.",
+    "All1442 runtime objects now bind to the narrow release. No shared production components or approved QA frame/style changes.",
+    "Original295fb captures and partial actual-review record are retained. Neither a frozen fixture nor automated capture is visual acceptance."
+  ],
+  "priorQa": "295fbf4bf3eb707ed74e6813c67708d6d9953531",
+  "affectedReviewIds": [
+    "acc-2013-hl-q5(b)",
+    "acc-2017-hl-q5(b)",
+    "acc-2022-hl-q7(b)",
+    "acc-2023-hl-deferred-q9(a)"
   ]
 }

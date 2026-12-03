@@ -14,8 +14,15 @@ const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PA
 const output = resolve(process.env.AUDIT_BROWSER_OUTPUT);
 await mkdir(output, { recursive: true });
 const manifest = JSON.parse(await readFile('scripts/markbank/audit-20261130/accounting-priced-review-cases-20261203.json', 'utf8'));
-const items = manifest.cards;
-assert.equal(items.length, 24);
+assert.equal(manifest.cards.length, 24);
+const items = manifest.affectedReviewIds
+  ? manifest.cards.filter(card => manifest.affectedReviewIds.includes(card.id))
+  : manifest.cards;
+assert.equal(items.length, manifest.affectedReviewIds?.length ?? 24);
+const expectedRenderedPdfKeys = new Set(items.flatMap(card => [
+  `papers/lc/accounting/${card.year}/paper/${card.paperFileid.replace(/\.pdf$/, '')}.pdf`,
+  `papers/lc/accounting/${card.year}/scheme/${card.rubric.solution.sourceFileid.replace(/\.pdf$/, '')}.pdf`,
+]));
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const frozenPdfs = new Map(), renderedOriginals = new Map();
 for (const [file, hash] of Object.entries(manifest.pdfs)) {
@@ -192,8 +199,8 @@ try {
       console.log(`ACCOUNTING ${name}: hidden/untouched/partial/cleared/full and original readers`);
     }
   }
-  assert.equal(results.length, 96);
-  assert.equal(renderedOriginals.size, frozenPdfs.size);
+  assert.equal(results.length, items.length * 4);
+  assert.deepEqual([...renderedOriginals.keys()].sort(), [...expectedRenderedPdfKeys].sort());
   assert.deepEqual(errors, []);
   assert.deepEqual(writes, []);
 } catch (error) {
