@@ -250,5 +250,17 @@
     "md5": "bbcb35297b39af85dadc86f5f61e8457",
     "alt": "Image M: the complete original painting of Aeneas and his family escaping Troy.",
     "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-q11a-image-y": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
+    "md5": "d7462c0919362e1f8ce88239f1639da3",
+    "alt": "Image Y: The Theatre of Dionysos. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-q11a-image-z": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
+    "md5": "33850dbbab3721add9464ebfd14802aa",
+    "alt": "Image Z: The Parthenon. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission."
   }
 }

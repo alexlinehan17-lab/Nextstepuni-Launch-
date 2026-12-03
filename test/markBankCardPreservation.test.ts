@@ -2905,11 +2905,13 @@ const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY]
   .map(card => card.id));
 // Original2022 scheme separately prices scansion6 and metre4; old IDs remain.
 const ancientGreekAuditAdditionIds = new Set(['agr-2022-hl-b-q3-ii-g-metre']);
-// Keep the previous377 Ordinary identities frozen; pin the eleven new tasks separately.
+// Keep the previous377 Ordinary identities frozen; pin eleven guidance tasks
+// and the two complete Q11(a) labelling alternatives separately.
 const classical2023OrdinaryAdditionIds = new Set([
   'clas-2023-ol-q1b', 'clas-2023-ol-q1d', 'clas-2023-ol-q4b', 'clas-2023-ol-q4d',
   'clas-2023-ol-q5b', 'clas-2023-ol-q7c', 'clas-2023-ol-q8b', 'clas-2023-ol-q8c',
   'clas-2023-ol-q9b', 'clas-2023-ol-q10b', 'clas-2023-ol-q15',
+  'clas-2023-ol-q11ai', 'clas-2023-ol-q11aii',
 ]);
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
@@ -3042,10 +3044,10 @@ const peAdditions = {
 } as const;
 
 describe('Mark Bank card preservation', () => {
-  it('pins the eleven 2023 Ordinary additions beside all377 previous Classical identities', () => {
+  it('pins the thirteen 2023 Ordinary additions beside all377 previous Classical identities', () => {
     expect(CLAS_ORDINARY.filter(card => classical2023OrdinaryAdditionIds.has(card.id)).map(card => card.id).sort())
       .toEqual([...classical2023OrdinaryAdditionIds].sort());
-    expect(CLAS_ORDINARY).toHaveLength(388);
+    expect(CLAS_ORDINARY).toHaveLength(390);
   });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {
     const added = LCVP_COMMON.filter(card => lcvpAdditionIds.has(card.id));

@@ -1,0 +1,18 @@
+{
+  "classical-studies-2023-ol-q11a-image-y": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
+    "md5": "d7462c0919362e1f8ce88239f1639da3",
+    "sha256": "6c0aa9314d5b2c4ee778eb3ce838c3acca9990cc80788d748a92b4f9668d2795",
+    "alt": "Image Y: The Theatre of Dionysos. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+    "reviewSource": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/image-y.png"
+  },
+  "classical-studies-2023-ol-q11a-image-z": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
+    "md5": "33850dbbab3721add9464ebfd14802aa",
+    "sha256": "8c19fd548a0dc2eab83bedcbd39712fc5efad2efd10d010c584a64513b1d5d25",
+    "alt": "Image Z: The Parthenon. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+    "reviewSource": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/image-z.png"
+  }
+}
