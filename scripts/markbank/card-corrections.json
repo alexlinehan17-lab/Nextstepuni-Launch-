@@ -59300,31 +59300,72 @@
    "replacementId": "agsci-2025-hl-q12a"
   },
   "agsci-2021-hl-q14ci": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14cii": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14ciii": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged.",
    "set": {
     "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
    }
   },
   "agsci-2021-hl-q14civ": {
-   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026.",
+   "reason": "The stem shortened and reworded the printed Beef HealthCheck report and its score key (the four Q14(c) cards each carried a different shortening). Restored word for word from the 2021 Higher Level paper, page 28, in the paper's order: the opening, the score key (liver 1-5, lung 1-4, with each printed explanation), the report, its sex key and its source line; only the separators that set the two printed tables on one line are the app's (lift_card_faults_20261129.py). Found by the audit decisions page, 29 Nov 2026. Source review 1 Dec: replace flattened report transcription with the complete original report, score explanations, seven-row data table, sex key and attribution, followed by this part only. Typed assessed question unchanged. The published pool and its explanations appear once in the original scheme. The explicit 3(2) allocation becomes a bounded 0/2/4/6 assessment; three ambiguous repeated-pool claim rows retire without reusing their saved keys.",
    "set": {
-    "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)"
+    "stem": "The following is a Beef HealthCheck report. The report is to assist farmers and their veterinary practitioners to control losses due to liver fluke and pneumonia through capture, analysis and reporting of abattoir data from post mortem meat inspections. Analyse and interpret the report and answer the questions that follow. Beef HealthCheck Report — Liver results (Liver lesions result in reduced performance) — 1 Normal liver: No liver abnormalities detected. 2 Liver damage by fluke but no live fluke: Fluke may not be observed because the animal was (i) treated and cured, (ii) has undergone ‘self ‐ cure’ or (iii) live fluke may have been present but not observed. 3 Liver damage by fluke and live fluke: Fluke may be present because the animal was (i) not treated, (ii) re‐infected after a previous treatment, (iii) treated with a product that only kills adult fluke, leaving young fluke alive, (iv) given a product to which the fluke have become resistant. 4 Liver other: Liver damage due to other causes, e.g. tumours. 5 Liver abscess: may occur following gut damage from a high grain diet or as an infection from a ‘navel ill’ or other infection. Lung Results (Lung lesions result in reduced performance) — 1 Normal lung: No lung abnormalities detected. 2 Limited lung damage: This animal had limited lung damage as a result of pneumonia (viral / bacterial infection). 3 Extensive lung damage: This animal had extensive lung damage as a result of pneumonia (viral / bacterial infection). 4 Lung other: Lung damage due to other causes, e.g. abscess or tumour. Beef HealthCheck Report — Tag | Sex | Age (months) | Carcase (kg) | Liver Score | Lung Score: IE 1234567-8-0001 | E | 20 | 330 | 1 | 3 · IE 1234567-8-0002 | C | 22 | 360 | 3 / 5 | 1 · IE 1234567-8-0003 | D | 40 | 400 | 2 | 1 · IE 1234567-8-0004 | B | 44 | 500 | 1 | 2 · IE 1234567-8-0005 | E | 19 | 340 | 3 | 1 · IE 1234567-8-0006 | C | 20 | 350 | 2 | 4 · IE 1234567-8-0007 | D | 56 | 410 | 4 | 1. A = young bull | B = bull | C = steer | D = cow | E = heifer. (Adapted from Animal Health Ireland, 2019)",
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "displayInline": true,
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Health-plan recommendations and conditions",
+      "pages": [
+       27
+      ],
+      "regions": [
+       {
+        "p": 27,
+        "r": [
+         0.18816573,
+         0.23634204,
+         0.89882737,
+         0.63539192
+        ]
+       }
+      ],
+      "sourceFileid": "LC024ALP000EV",
+      "attribution": "SEC Agricultural Science 2021 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "Complete published recommendation pool, supporting explanations and life-cycle condition for this part."
+     }
+    ],
+    "rows": [
+     {
+      "id": "recommendations-count",
+      "kind": "criterion",
+      "verbatim": "Provide health plan with three recommendations",
+      "marks": 6,
+      "permittedMarks": [
+       0,
+       2,
+       4,
+       6
+      ],
+      "contextNote": "Award 2 marks for each distinct recommendation supported by the report, up to three recommendations (6 marks). Use the complete guidance above. Liming, draining, ducks or geese, and fencing off water require reference to the liver fluke life cycle. Count each recommendation once."
+     }
+    ]
    }
   },
   "agsci-2025-hl-q1a": {
-   "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning.",
+   "reason": "29 Nov 2026: the \"A: Aberdeen Angus\" row carried a description of both bull photographs written for the app (\"Two bulls photographed side by side. A is solid black ...\"), which the scheme does not print. The rows are now the scheme's own lines only, from the 2025 Higher Level marking scheme, page 12, Q1(a): \"A: Aberdeen Angus\", \"B: Hereford\", marked \"5+1\" (lift_card_faults_2_20261129.py). The photographs still ship as the card's figure with their own description; marks unchanged. Found by the audit decisions page; Alex approved 29 Nov 2026. 1 Dec source review: isolate the complete printed Q1(a), retain its two photographs, and apply the general first-correct 5+1 rule. The old static row keys retire; no existing saved claim changes meaning. 2 Dec: preserve the approved source-only presentation and original 5+1 scheme link; do not restore the superseded duplicate question image.",
    "set": {
     "rows": [
      {
@@ -59349,8 +59390,33 @@
     ],
     "figureKey": null,
     "labelKey": null,
-    "questionFigureKey": "agricultural-science-2025-HL-q1a-only-20261201",
-    "questionFigureIncludesPrompt": true
+    "questionFigureKey": null,
+    "questionFigureIncludesPrompt": null,
+    "additionalSourceMaterials": [
+     {
+      "kind": "marking-scheme",
+      "documentKind": "scheme",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "Cattle breeds — published 5+1 award",
+      "pages": [
+       12
+      ],
+      "regions": [
+       {
+        "p": 12,
+        "r": [
+         0.11760358,
+         0.13776722,
+         0.89882737,
+         0.21377672
+        ]
+       }
+      ],
+      "sourceFileid": "LC024ALP000EV",
+      "attribution": "SEC Agricultural Science 2025 Higher Level marking scheme — © State Examinations Commission.",
+      "presentationNote": "Original answers and shared tariff; the general first-correct-answer direction is on scheme pages 3–4."
+     }
+    ]
    }
   }
  },
