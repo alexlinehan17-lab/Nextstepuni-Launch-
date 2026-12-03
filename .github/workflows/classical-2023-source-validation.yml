@@ -1,0 +1,45 @@
+name: Classical 2023 source validation
+permissions:
+  contents: read
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/classical-source-validation-20261203]
+jobs:
+  exact-source-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 1773715192e50076bf2e8add39063a5799a31c39
+          fetch-depth: 2
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm ci --prefix functions
+      - name: Verify complete old objects and exact new source inputs
+        run: node scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/verify-preservation.cjs
+      - name: Rebuild through canonical generators and require byte equality
+        run: |
+          node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
+          node scripts/atlas-model/build-ask-topics.mjs classical-studies
+          node scripts/build-subject-showcase.mjs
+          git diff --exit-code -- components/MarkBank/cards data/atlasModel/classical-studies.json components/landing/subjectShowcase.json
+      - name: Verify source, marks, old identities and topic joins
+        run: npx --no-install vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/classical2023OrdinaryGuidance.test.tsx test/classicalStudiesExamTopics.test.ts test/markBankCoverage.test.ts --maxWorkers=1
+      - name: Check application and test types
+        run: |
+          npm run typecheck
+          npm run typecheck:test
+      - name: Check changed tests
+        run: npx --no-install eslint test/classical2023OrdinaryGuidance.test.tsx test/markBankCardPreservation.test.ts
+      - name: Save exact generated-object receipt
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: classical-2023-source-validation
+          path: scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/preservation-proof.json
+          retention-days: 7
