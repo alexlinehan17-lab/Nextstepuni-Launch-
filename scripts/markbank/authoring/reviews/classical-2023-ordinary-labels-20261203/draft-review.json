@@ -26,5 +26,18 @@
   },
   "approvedEightModeReview": "PENDING",
   "latestHeadCI": "PENDING",
-  "live": "PENDING"
+  "live": "PENDING",
+  "updatedAt": "2026-12-03T10:03:14.873204+00:00",
+  "approvedReview": {
+    "status": "HELD: phone Atlas own ask visually invisible under long reference",
+    "qaHead": "c51e5c9481cc51717b999c2827f13dc3bba761cf",
+    "run": 47080134970,
+    "browserCasesPassed": 8,
+    "sourceComponentTestsPassed": 4,
+    "visualSheetsActuallyInspected": 4,
+    "wholeVisualAccepted": false,
+    "finding": "approved-review/atlas-long-reference-finding.json",
+    "successorHarness": "c4b28c2f0 requires visible real ask width and no row overflow",
+    "sharedOwner": "Requested via STATUS; no app or CSS changed by Classical"
+  }
 }
