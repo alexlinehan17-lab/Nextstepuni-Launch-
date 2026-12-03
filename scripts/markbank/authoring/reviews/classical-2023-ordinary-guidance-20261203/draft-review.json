@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-03T00:28:32.712577+00:00",
-  "status": "Draft697; independent source/filing and approved44-mode review pending",
+  "at": "2026-12-03T00:32:02.843654+00:00",
+  "status": "Draft source successor: exact Q15 foreign-peoples canonical node corrected; remote canonical regeneration and final validation pending",
   "sourceCards": 11,
   "oldCardsFullyPreserved": 686,
   "sourceSourceChecks": "3 originalPDFs,23 fullpages,33 finalregions actually inspected; original packet hashes retained",
@@ -24,5 +24,6 @@
   "remoteChecks": "PENDING",
   "releaseAccepted": false,
   "sharedNumericCorrection": "Audit-owned, pending integration",
-  "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass."
+  "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass.",
+  "latestSuccessor": "q15-filing-successor.json"
 }

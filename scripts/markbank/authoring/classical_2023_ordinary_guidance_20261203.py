@@ -88,6 +88,7 @@ def main():
         permitted = [json.loads(original(path)), after]
         if path == MANIFEST:
             permitted.append(before + read('cards-before-layout-successor.json'))
+            permitted.append(before + read('cards-before-q15-filing-successor.json'))
         assert json.loads((ROOT / path).read_text()) in permitted, path
     if args.write:
         suffix = json.dumps(cards, ensure_ascii=False, indent=2)[1:-1].strip('\n')

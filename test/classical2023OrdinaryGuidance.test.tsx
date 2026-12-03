@@ -83,6 +83,7 @@ describe('2023 Ordinary exact questions and complete published guidance', () => 
 
   it('keeps Q15’s flexible30+20 and complete overall50 descriptors without the other questions’ subdivision cap', () => {
     const c = find('q15');
+    expect(c.topicId).toBe('classical-studies-2-3');
     expect(c.questionText).toBe('Discuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered. Support your answer with examples of how the conquered were treated.');
     expect(c.rows.map(row => row.marks)).toEqual([30, 20]);
     expect(c.rows.every(row => row.parts === undefined)).toBe(true);
