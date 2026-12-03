@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T14:39:47.727667+00:00",
+  "status": "PASS_OWNER_WHOLE_AND_EVIDENCE_SUCCESSOR_BINDING",
+  "evidenceHead": "ef2ad0c5ceda9ce9d5dbd705173991dd55f9b66e",
+  "sourceHead": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+  "nonEvidenceChanges": 0,
+  "evidenceChanges": [
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/approved-image-manifest.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/approved-visual-review.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/independent-artifact-binding.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/independent-bounded-visual-review.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/independent-source-review.json"
+  ],
+  "ownerReceipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-years-20261203/approved-unit-count-years-visual-review-20261203.json",
+  "ownerSha256": "2da3e393b27a9d41faa4deb4ae0d50f6b08a3a460f8b8b3460f27624a81793ec",
+  "manifestSha256": "1ddd58e16e371a4ec0d997a1bb3a8893c06b81b4c98e487ab06c033d10395ba2",
+  "resultsSha256": "b09d0e978f6eb44e889b9a984a2cf6becad621a1b836bb039eed02b09afe4fc7",
+  "ownerDeclaredActualSheets": 347,
+  "ownerDeclaredDistinct": 956,
+  "duplicateHashes": 226,
+  "ownIndependentActualOriginals": 20,
+  "independentPeerReceipts": {
+    "conditional-unit-count-own-years-07cc-independent-source-binding-20261203.json": "6296f9e4697939e88491acaa0c19c83750fa9a086f534fb66c6d5e4a7ce4e9b9",
+    "conditional-unit-count090-independent-artifact-binding-20261203.json": "c2a98e4c0279b184f0138ca75517bb96e2b59d821fcb14889044e7faa6581194",
+    "conditional-unit-count090-independent-approved-review-20261203.json": "5e7029a79a6878e21e3535738dd8a6c39116baf784c604e9bc2b51f6ec5cd7f4"
+  },
+  "scope": "Owner whole-review declaration and all cited receipts bound; own earlier20 original-image review remains bounded. Four fixtures only, future canonical union/runtime and release gates required."
+}

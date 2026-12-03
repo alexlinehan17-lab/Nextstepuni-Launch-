@@ -2936,6 +2936,10 @@ const classicalReviewedAdditionIds = new Set([
   'clas-2023-hl-q13',
   'clas-2023-hl-q14',
   'clas-2023-hl-q16',
+  'clas-2024-hl-q14',
+  'clas-2024-hl-q16',
+  'clas-2025-hl-q12',
+  'clas-2026-hl-q15',
 ]);
 const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   const ids = cards.map(card => card.id);
@@ -3071,7 +3075,7 @@ describe('Mark Bank card preservation', () => {
   it('pins all reviewed additions beside all686 previous Classical identities', () => {
     expect([...CLAS_HIGHER, ...CLAS_ORDINARY].filter(card => classicalReviewedAdditionIds.has(card.id)).map(card => card.id).sort())
       .toEqual([...classicalReviewedAdditionIds].sort());
-    expect(CLAS_HIGHER).toHaveLength(329);
+    expect(CLAS_HIGHER).toHaveLength(333);
     expect(CLAS_ORDINARY).toHaveLength(398);
   });
   it('retains the exact reviewed LCVP union beside the original 314 identities', () => {

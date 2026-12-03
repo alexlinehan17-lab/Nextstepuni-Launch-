@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-03T17:22:01.033383+00:00",
+  "status": "HOLD_PUSHED_GENERATED_FILES_DO_NOT_MATCH_ACCEPTED_RUNTIME_OR_OWNER_RECEIPT",
+  "head": "5f7c4dc0c1219d63202a0f3c6de6b9e91adc6cab",
+  "acceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "main": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+  "ownerAcceptanceSha256": "ef3c354ce134e8efb1f9c00a977607abbbab58125c8ffda578cab4094087cea9",
+  "paths": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "pushedSha256": "dd5bfef419414c64622286b663ec4ee3ff4edc38335a6065b3dba53c7becfa7d",
+      "accepted8b4eSha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "diskSha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H components/MarkBank/cards/classical-studies/higher.ts"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "pushedSha256": "d0fa1ae90103863d72da10b552873f29824db6a10d36dd40508e9049c8a4a66c",
+      "accepted8b4eSha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "diskSha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H components/MarkBank/cards/classical-studies/ordinary.ts"
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "pushedSha256": "360547c22b3a3dcc5dd46feb264dd205ceab395df9b0e814b3a36c68b75bcb8c",
+      "accepted8b4eSha256": "6097ee6714fcced725d344e50f1e26de0bf37a2c84db5ed57511afd465d7b0ba",
+      "diskSha256": "6097ee6714fcced725d344e50f1e26de0bf37a2c84db5ed57511afd465d7b0ba",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H components/MarkBank/cards/sizes.json"
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "pushedSha256": "f728f382de16ed91def8b4edd39b483455a0b2ff051b3a6c473168c8dbf8f7e3",
+      "accepted8b4eSha256": "3116aea529268ad5776dc53b27b9e77c1718975152b64e14bed5737239395965",
+      "diskSha256": "3116aea529268ad5776dc53b27b9e77c1718975152b64e14bed5737239395965",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H components/landing/subjectShowcase.json"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "pushedSha256": "f4f3b3c56cb052390db0566d537301ec4f472b2e4fe4daf7f183fb545fac255a",
+      "accepted8b4eSha256": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "diskSha256": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H data/atlasModel/classical-studies.json"
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "pushedSha256": "e972c0e9595edae2e7278d2669144fa788d734bbf8c17a972b40d93441c488f5",
+      "accepted8b4eSha256": "70872ae936d91559f2724b1e54f56985f339aca7caa9e7b27d8ea12a5662a2b5",
+      "diskSha256": "70872ae936d91559f2724b1e54f56985f339aca7caa9e7b27d8ea12a5662a2b5",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H scripts/markbank/coverage-baseline.json"
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "pushedSha256": "336fe475384cf5ee961a31333095eef78e806d1eee17acc37bf07d8ec63f35c3",
+      "accepted8b4eSha256": "103e2f2f088fe6cb7adbf988ea0e52ae45b4dfcb3f0ba155934517264f29b381",
+      "diskSha256": "103e2f2f088fe6cb7adbf988ea0e52ae45b4dfcb3f0ba155934517264f29b381",
+      "pushedEqualsMain": true,
+      "diskEqualsAccepted8b4e": true,
+      "diskEqualsPushed": false,
+      "indexFlags": "H test/fixtures/atlasModelKnownMisses.json"
+    }
+  ],
+  "finding": "Pushed generated decks/models/sizes/coverage remain previous727card main while local rebuilt files match accepted731card8b4e. Owner receipt validates disk, not immutable pushed head. Four additions and12 repairs not present in reviewed release commit runtime.",
+  "required": "Retain failure evidence, commit the canonical rebuilt generated files and correct receipt to bind exact committed bytes; fresh latest-head CI and independent binding. Do not hand-merge generated output or relax expectations."
+}

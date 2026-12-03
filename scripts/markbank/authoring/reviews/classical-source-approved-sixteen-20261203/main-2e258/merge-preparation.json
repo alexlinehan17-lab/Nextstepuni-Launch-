@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T17:04:23.066656+00:00",
+  "before": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "incomingMain": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+  "cleanBefore": true,
+  "rule": "Preserve exact accepted731 source/runtime/controls; take incoming513 test corrections; seed generatedfiles frommain andcanonicalrebuild, nevermanualmerge."
+}

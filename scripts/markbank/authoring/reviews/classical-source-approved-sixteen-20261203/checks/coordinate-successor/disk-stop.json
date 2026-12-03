@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T15:26:15.792391+00:00",
+  "stoppedBefore": "lint",
+  "reason": "Shared plan guard free disk below8GiB after test types passed",
+  "freeBytes": 8244379648,
+  "allOwnTemporaryAliasesRemoved": true,
+  "sparseFlagsRestored": true,
+  "tests": 306,
+  "applicationTypes": "PASS",
+  "testTypes": "PASS"
+}

@@ -1,0 +1,240 @@
+{
+  "at": "2026-12-03T14:35:08.446706+00:00",
+  "status": "ORIGINALS_FIRST_BOUNDARIES_SCORING_FILINGS_FROZEN",
+  "independence": "Independently extracted and rendered original2025Ordinary paper/scheme; all seven full pages actually inspected before reading author proposal, source-page manifest, filings or boundary decisions. STATUS named questions11b/12–16 and flagged Q12 cross-heading preference as a question, without giving an answer; disclosed. Prior other-year and other2025task review exists, so not claimed corpus-blind.",
+  "fullPagesActuallyViewed": [
+    {
+      "kind": "paper",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/paper-14.png",
+      "imageSha256": "263d44b6e14e38b53f075e17be8fcb98ffafc4ce5c935d320afce732db0de54a"
+    },
+    {
+      "kind": "paper",
+      "pdfPage": 15,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/paper-15.png",
+      "imageSha256": "c2ef41b08f999556751fe1687de8bd6578beaa48315f4cb8f970c5fe063f8e56"
+    },
+    {
+      "kind": "paper",
+      "pdfPage": 17,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/paper-17.png",
+      "imageSha256": "a0ab22c27bedc17fa86bd678ffe0788bf8278b4fa52d46c3f6b5e3e64a275821"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/scheme-3.png",
+      "imageSha256": "5b8bf633f3c55789d4ffe7221da8bf9b6b480518194d36ba1076ecb155acee42"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/scheme-12.png",
+      "imageSha256": "fe3f5f03e0ba2f3b07711501b50d34f17c0b8857dfeb6546a50635ec1ad94402"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 13,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/scheme-13.png",
+      "imageSha256": "9ffdeeee42d6207b317f7dbd530949cd4a447a2c195509799046f5711acd0570"
+    },
+    {
+      "kind": "scheme",
+      "pdfPage": 14,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sourceSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/scheme-14.png",
+      "imageSha256": "101a4deaa48ec49e8053ad20561256ccbcf487d9c0792b141522deca62c83ff0"
+    }
+  ],
+  "tasks": [
+    {
+      "q": "11b",
+      "marks": 30,
+      "boundary": "One whole choose-one task, all three choices, Horace living well with at least one poem OR Crito most important message with reasons OR preferred Horace/Socrates views with own source choice. Page14 passage is expressly needed for11a lines/explanation;11b is self-contained and asks about independently studied poems/Crito, without a reference back to this extract. Do not import11a20 or wholeQ1150.",
+      "topicIds": [
+        "classical-studies-3-3"
+      ],
+      "headings": [
+        "Philosophy"
+      ]
+    },
+    {
+      "q": "12",
+      "marks": 50,
+      "boundary": "Single whole personal-preference question: Greek OR Roman entertainment, at least ONE type. Do not split Greek/Roman into separate priced questions or require both. The response can be reached from both Greek Drama and Roman Spectacle while remaining one shared50mark card.",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-3"
+      ],
+      "headings": [
+        "Greek Drama",
+        "Roman Spectacle"
+      ]
+    },
+    {
+      "q": "13",
+      "marks": 50,
+      "boundary": "Whole religion question, ancient Greece AND Rome, support from ANY strands. Core religion/gods filing does not prescribe chosen evidence or require every optional temple/funeral source.",
+      "topicIds": [
+        "classical-studies-3-0"
+      ],
+      "headings": [
+        "Mythology"
+      ]
+    },
+    {
+      "q": "14",
+      "marks": 50,
+      "boundary": "Whole better-role-model judgement, Aeneas OR Odysseus with examples from either epic. No mandatory comparison of both invented.",
+      "topicIds": [
+        "classical-studies-0-0",
+        "classical-studies-0-3",
+        "classical-studies-0-4"
+      ],
+      "headings": [
+        "World of Heroes"
+      ]
+    },
+    {
+      "q": "15",
+      "marks": 50,
+      "boundary": "Whole treatment of foreign peoples choosing Alexander/Persians OR Caesar/Gauls, examples from selected leader. Not military tactics2-1.",
+      "topicIds": [
+        "classical-studies-2-3"
+      ],
+      "headings": [
+        "Power and Identity"
+      ]
+    },
+    {
+      "q": "16",
+      "marks": 50,
+      "boundary": "Whole judgement on Chorus importance choosing Medea OR Philoctetes; examples from play AND/OR performance. Greek-tragedy function and prescribed plays both explicit.",
+      "topicIds": [
+        "classical-studies-1-0",
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "Greek Drama"
+      ]
+    }
+  ],
+  "scoring": {
+    "q11b": {
+      "whole": 30,
+      "developmentMax": 20,
+      "unitMax": 10,
+      "units": 2,
+      "unitAwards": [
+        0,
+        4,
+        7,
+        10
+      ],
+      "qualityMax": 10,
+      "qualityBands": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "note": "Own2025unitlabels developed/basic/verybasic; no2026 specific/general extensions appended as if quoted."
+    },
+    "q12to16": {
+      "whole": 50,
+      "developmentMax": 30,
+      "indicativeUnits": [
+        [
+          15,
+          15
+        ],
+        [
+          10,
+          10,
+          10
+        ],
+        [
+          8,
+          8,
+          7,
+          7
+        ]
+      ],
+      "developmentUnitBands": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "qualityMax": 20,
+      "qualityBands": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "combinedDescriptorsPage": 14,
+      "combinedBands": [
+        [
+          41,
+          50
+        ],
+        [
+          31,
+          40
+        ],
+        [
+          21,
+          30
+        ],
+        [
+          1,
+          20
+        ]
+      ],
+      "note": "Complete own50mark overall descriptors retained for12–16 only, not30mark11b; zero annotation source3."
+    },
+    "conditional": "No missing-subpart hardcap NB on this2025Ordinary rubric. Lowquality is guidance, not inherited2024one-unit cap."
+  },
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

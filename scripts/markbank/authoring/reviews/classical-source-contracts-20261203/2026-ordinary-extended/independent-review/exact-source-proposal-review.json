@@ -1,0 +1,270 @@
+{
+  "at": "2026-12-03T14:32:09.026893+00:00",
+  "status": "PASS_EXACT_SIX_SOURCE_PROPOSALS_2026_ORDINARY_RUNTIME_PENDING",
+  "proposalSha256": "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643",
+  "independentFreezeSha256": "1dc8290fdfb053a6c64af12b60dcd57e976927bc6777c6eac1a67128f10ee950",
+  "filingReconciliationSha256": "20d1d6a9e1acb553dee39543f1d41b9b94ff3d827dde5e4ac718a375d3385af4",
+  "independence": "Before author proposals/filings/boundary freeze: independently extracted originals with PyMuPDF and actually inspected five complete original-page renders. Source-page manifest was read to locate images and included author findings; this is disclosed, so not a fully blind review. The original paper text and preliminary boundaries/scoring had already been read independently before those findings. Prior other-year source exposure and registry legacy headings through2025 exist; no2026 per-question legacy mapping used. Canonical IDs from curriculum.ts; current proposed packet remains unread.",
+  "fullPagesActuallyViewed": 5,
+  "nativeRegionsActuallyViewed": [
+    {
+      "key": "q11b-question",
+      "sha256": "d35e40d646419dcff30e33e97d5a040580b2c8e547e8b7ca3e1a86713adb04c5"
+    },
+    {
+      "key": "q12-question",
+      "sha256": "79539491934cb0237768676f7e0a9752211b4e7406dd9e23c1abe756deaf1ab9"
+    },
+    {
+      "key": "q13-question",
+      "sha256": "3206de1b95f8779ea3bb93afb22560de4e781a973685a7e26675c5687c13cb0a"
+    },
+    {
+      "key": "q14-question",
+      "sha256": "85576446976f7cd47604f51ced75a5378678e185f00d3557fd3c22001e537f0d"
+    },
+    {
+      "key": "q15-question",
+      "sha256": "de19dcbe6a0df188196f81a5318997d7a4cc295579c8ed09a43fb84079e40bb6"
+    },
+    {
+      "key": "q16-question",
+      "sha256": "45069647f869560eaadbcb3d299bd672f2272a8b7e0c8c75137b75a58c6fa0f6"
+    },
+    {
+      "key": "q11b-allocation",
+      "sha256": "2d24f2b58d416542762097e47d4de2df80886fada63c6b3dc539fd883de905bb"
+    },
+    {
+      "key": "q11b-development",
+      "sha256": "1dd36b19eba7d245760c563baab4e69f10c7590c82ffaaf2ac6ba49c74aafdd5"
+    },
+    {
+      "key": "q11b-quality",
+      "sha256": "fb777619e0ccdc550c2b058040b0f8e60fad8108bdb062dcb0e1afba4217f4d8"
+    },
+    {
+      "key": "optional-allocation",
+      "sha256": "5d1f07ebe745bc1841eaf559ef1ca6ff7f2497ce3d9de3499671b4b6b857f81f"
+    },
+    {
+      "key": "development",
+      "sha256": "c97f7da261ea22c6fa2d6dab81eae561168c5cad520e977f23b986f7ce2c35f7"
+    },
+    {
+      "key": "quality",
+      "sha256": "0aba54a70d7f942dacad1c659e9f71670066360c36b6768653e46a06a99fec70"
+    },
+    {
+      "key": "zero-annotation",
+      "sha256": "7efad3f992f20a4b0fd706f3909ba38459e53a24fb3bcadc80e9dd46c11a70bf"
+    }
+  ],
+  "independentPDFExtractionMatches": 13,
+  "checks": [
+    {
+      "id": "clas-2026-ol-q11b",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "009c51816b4b0f1aa8bbcdc14a55b1f29fd0fdde68c35a2430ab584e5b22397e"
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "7b478abfd3c93aec299481380eb05ef868e0b74e80338c7f9aa48da8d82acfb5"
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "a8c819ee921a7cf21eab5d5df0a1839ab54dbaaf216e59da804d6ef4d9124318"
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "5253933344543fab8f67f384604d029480fe8f98af4ed3ba603c43a255f35d13"
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "00d6943c27f2560e318d36ad8c38256f2cde517e12f9a2e8e8a27905d1decea0"
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionsAndScoringExact": true,
+      "fullCardSha256": "d21d7dde9638e175e81a558a4b5a9001aa6d7d8b5df7a780cd26cd732af3e61e"
+    }
+  ],
+  "findings": [
+    "Q11b exactly two10-mark units each0/4/7/10 plus quality0–10; full choose-one three-option pool and optional examples retained.",
+    "Five50-mark tasks retain development0–30 with all three indicative structures and own complete band descriptions; quality0–20 includes15–20Good and1–14Low. No other-year incomplete-answer hardcap or Higher80 descriptors added.",
+    "Whole question and scheme punctuation verified against exact original PDF regions; only layout whitespace ignored. Original11bi/11bii/11bii typo retained.",
+    "Q12oneevent/openleader, Q13optionaltempleaspects, Q14anytwocharacters/textchoice, Q15atleastonepoem, Q16Greekand/orRoman and any-four-strands evidence remain complete.",
+    "Corrected zero-region shows full0symbol and complete Zero marks awarded wording. All question and guidance crops visibly complete."
+  ],
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Two original2026Ordinary English PDFs pinned by full byte SHA and exact fileID. No listening/video; public routes and hosted PDF checks remain release gates.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Five complete original pages and thirteen regions actually inspected. First zero-annotation crop clipped the symbol, corrected to full row and inspected; both predecessor and correction retained. Runtime source-reader navigation remains unaccepted.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "No required illustration in these six tasks. Full original question print available with own mark headings for12–16 and whole printed11b choice pool; phone/laptop fit and200percent readers remain to verify.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Q11b retains all three choices, each full example list and both ORs. Q12 retains optional four bullets; Q13 all four suggested dimensions; Q14 examples-from-text requirement; Q15 at least one poem; Q16 any written/visual evidence and permission for any strand.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six whole tasks: Q11b one30 choose-one pool, others five50 choices. Open female/relationship character choices, open military event and poem choice are not enumerated combinations. Same-heading and same-scheme choices remain together.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gaps or word banks. Every printed word and punctuation retained, ignoring only layout whitespace and separately displayed question-number/50mark labels.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Q12 bullet list exact; Q11b example lists exact. Scheme indicative structures15+15,10+10+10,8+8+7+7 retained as guidance rather than a forced two-unit layout.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Published Q11b has exactly TWO10mark units, each permitted0/4/7/10, plus quality10. These are units of development, not one row per printed option or named character. Optional50 tasks use full development30 with flexible indicative structures.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Q11b development guidance repeated for its two units; common allocation carried once. Optional full guidance retained. No factual-answer pool incorrectly added or scored.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Product guidance contains original allocation/development/quality plus explicit zero; no review/authoring notes inserted. Original scheme typo11bi,11bii,11bii preserved in its quoted allocation; review explanation remains external.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact Q11b30=10+10+10; Q12–16 50=30+20. No scheme cap for missing parts is printed here; no conditions imported from2023/24. Own Good/Low quality ranges8–10/1–7 for11b and15–20/1–14 for12–16.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawing required; explicit original zero annotation retained. No unrelated PaperX illustration included.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All six tasks are published scored responses. Guidance is not model factual answers, and discretionary quality is explicit numeric self-assessment with source wording.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Whole extended-response wording remains. No invented answer or sample prose; flexible development guidance retained.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Every source row/paragraph assigned to its own Q11b or12–16 scheme, not another year. No combined80 descriptor table fromHigher and no extra50 descriptor table invented.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Complete11b choice pool and guidance pages inspectable in readers; full phone200percent horizontal/vertical endings remain browser gates. No passage beyond the printed source task is required.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No maths or formula; exact original print remains available.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original apostrophes, slash forms, bullet glyphs, literalOR, and/or and comparison punctuation preserved. No unsupported vector content.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting content. Original Odysseus’, Homer’s, Virgil’s, Euripides’ and Sophocles’ apostrophes retained.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealed numeric rows and complete guidance require approved phone/laptop light/dark review. Source crop inspection does not count as product acceptance.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No app-added underlining or new frame. Original print emphasis preserved; no decorative side stripe.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Fixed30 or50 denominator per whole task. Q11b outer choice is one response; two units describe scoring, not separate option cards. Flexible optional development30 is not misrepresented as two mandatory15 allocations.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Q14 relationship and evidence stay one50 response; Q15 judgement and support stay one50 response. No invented price for a reason, example, confirmation or optional bullet.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "All numeric totals and Q11b discrete unit values explicitly published. Optional development band guidance retained in full with aggregate30. Author boundary/filing decisions frozen before peer; independent reconciliation required.",
+      "runtimeAccepted": false
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Q11b unit values only0/4/7/10; quality0–10. Optional development0–30 and quality0–20 preserve published flexible range. Explicit zero comes from original annotation. Pending, partial/full and no-bypass behavior remain runtime gates.",
+      "runtimeAccepted": false
+    }
+  ],
+  "requiredBeforeRuntime": [
+    "Import exact six approved full source objects through authoritative builder, preserve preceding full records and filings, retain stable IDs.",
+    "Verify exact numeric0/partial/full awards, fixed30/50 totals, incomplete versus explicitzero, no full-mark bypass. Flexible development30 remains one aggregate assessment with complete unit guidance.",
+    "Own Atlas/Practice links and originalPDF paths; approved phone/laptop light/dark question, long guidance and fit/200percent source readers including complete final lines.",
+    "Required latest-main CI and serialized production/full live acceptance."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

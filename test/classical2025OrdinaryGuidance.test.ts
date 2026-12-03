@@ -76,18 +76,19 @@ describe('Classical 2025 Ordinary complete own-task guidance', () => {
 
   it('keeps all three philosophy choices and exact two-unit development plus quality', () => {
     const c = find('q11b');
-    expect(c.questionText.match(/\bOR\b/g)).toHaveLength(2);
-    expect(c.questionText).toContain('(i) What did you learn about the importance of ‘living well’');
-    expect(c.questionText).toContain('(ii) In your opinion, what is the most important message of Plato’s Crito?');
-    expect(c.questionText).toContain('(iii) Whose views on ‘living well’ do you relate to more');
+    const question = c.questionText.replace(/\s+/g, ' ').trim();
+    expect(question.match(/\bOR\b/g)).toHaveLength(2);
+    expect(question).toContain('(i) What did you learn about the importance of ‘living well’');
+    expect(question).toContain('(ii) In your opinion, what is the most important message of Plato’s Crito?');
+    expect(question).toContain('(iii) Whose views on ‘living well’ do you relate to more');
     expect(c.questionText).not.toMatch(/Optional Planning Space|Which lines in this extract|Question 12/);
-    expect(c.rows.map(r => [r.id, r.marks])).toEqual([['development', 20], ['quality', 10]]);
+    expect(c.rows.map(r => [r.id, r.marks])).toEqual([['p1', 10], ['p2', 10], ['quality', 10]]);
     expect(c.rows[0].contextNote).toContain('10 marks for each unit of development');
     expect(c.rows[0].contextNote).not.toContain('(specific)');
     for (const a of [0, 4, 7, 10]) for (const b of [0, 4, 7, 10]) for (let quality = 0; quality <= 10; quality++) {
-      expect(marksClaimed(c, { 'development:unit-1': a, 'development:unit-2': b, quality })).toBe(a + b + quality);
+      expect(marksClaimed(c, { p1: a, p2: b, quality })).toBe(a + b + quality);
     }
-    expect(marksClaimed(c, { 'development:unit-1': 6, 'development:unit-2': 9, quality: 11 })).toBe(0);
+    expect(marksClaimed(c, { p1: 6, p2: 9, quality: 11 })).toBe(0);
   });
 
   it.each(['q12', 'q13', 'q14', 'q15', 'q16'])('%s keeps all overall descriptors without counting the combined-total guide again', key => {
@@ -96,9 +97,9 @@ describe('Classical 2025 Ordinary complete own-task guidance', () => {
     expect(c.rows.map(r => [r.id, r.marks])).toEqual([['development', 30], ['quality', 20]]);
     expect(c.rows.every(r => !r.parts)).toBe(true);
     expect(c.rows[0].contextNote).toContain('(15 + 15), (10+10+10), (8+8+7+7)');
-    const guide = c.rows[1].contextNote ?? '';
+    const guide = (c.rows[1].contextNote ?? '').replace(/\s+/g, ' ').trim();
     expect(guide).toContain('Guidance for the combined total: 50 marks across development and quality.');
-    for (const text of ['41-50 marks: Very Good/Full', '31-40 marks: Good/Partial', '21-30 marks: Basic', '1-20 marks: Very Basic',
+    for (const text of ['41-50 Very Good/ Full', '31-40 Good/ Partial', '21-30 Basic', '1-20 Very Basic',
       'Most ideas and/or points are purposeful and relevant.', 'Some ideas and/or points are purposeful and relevant.',
       'Few ideas and/or points are purposeful and relevant.', 'Most or all ideas and/or points lack purpose and relevance.']) expect(guide).toContain(text);
     expect(guide.match(/Demonstrates /g)).toHaveLength(4);

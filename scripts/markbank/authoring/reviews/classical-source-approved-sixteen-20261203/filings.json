@@ -1,0 +1,142 @@
+[
+  {
+    "id": "clas-2025-ol-q11b",
+    "topicId": "classical-studies-3-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-philosophy"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q12",
+    "topicId": "classical-studies-1-0",
+    "additionalTopicIds": [
+      "classical-studies-1-3"
+    ],
+    "headings": [
+      "classical-studies-ordinary-greek-drama",
+      "classical-studies-ordinary-roman-spectacle"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q13",
+    "topicId": "classical-studies-3-0",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-mythology"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q14",
+    "topicId": "classical-studies-0-4",
+    "additionalTopicIds": [
+      "classical-studies-0-3"
+    ],
+    "headings": [
+      "classical-studies-ordinary-world-of-heroes"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q15",
+    "topicId": "classical-studies-2-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-power-and-identity"
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q16",
+    "topicId": "classical-studies-1-0",
+    "additionalTopicIds": [
+      "classical-studies-1-2"
+    ],
+    "headings": [
+      "classical-studies-ordinary-greek-drama"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q11b",
+    "topicId": "classical-studies-0-3",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ],
+    "headings": [
+      "classical-studies-ordinary-world-of-heroes"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q12",
+    "topicId": "classical-studies-2-1",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-power-and-identity"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q13",
+    "topicId": "classical-studies-3-1",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-temples"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q14",
+    "topicId": "classical-studies-1-2",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-greek-drama"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q15",
+    "topicId": "classical-studies-3-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-philosophy"
+    ]
+  },
+  {
+    "id": "clas-2026-ol-q16",
+    "topicId": "classical-studies-3-2",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-ordinary-funerary-practices"
+    ]
+  },
+  {
+    "id": "clas-2024-hl-q14",
+    "topicId": "classical-studies-3-0",
+    "additionalTopicIds": [
+      "classical-studies-3-3"
+    ],
+    "headings": [
+      "classical-studies-higher-mythology",
+      "classical-studies-higher-philosophy"
+    ]
+  },
+  {
+    "id": "clas-2024-hl-q16",
+    "topicId": "classical-studies-1-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-higher-roman-spectacle"
+    ]
+  },
+  {
+    "id": "clas-2025-hl-q12",
+    "topicId": "classical-studies-2-3",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-higher-power-and-identity"
+    ]
+  },
+  {
+    "id": "clas-2026-hl-q15",
+    "topicId": "classical-studies-3-1",
+    "additionalTopicIds": [],
+    "headings": [
+      "classical-studies-higher-temples"
+    ]
+  }
+]
