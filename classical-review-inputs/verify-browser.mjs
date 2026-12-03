@@ -728,8 +728,29 @@ try {
       const returnHref = await practice.getAttribute('href');
       const ids = new URL(returnHref, origin).searchParams.get('cards').split(',');
       assert.deepEqual([...ids].sort(), expected.map(candidate => candidate.id).sort(), `${name}: practice includes all and only this heading's parts`);
+      const filedAskGeometry = [];
       if (!card.reviewAtlasOwnQuestion) {
-      for (const candidate of expected) assert.ok(normal(await parts.innerText()).includes(normal(candidate.questionText)), `${name}: complete filed ask ${candidate.id}`);
+        for (const candidate of expected) {
+          assert.ok(normal(await parts.innerText()).includes(normal(candidate.questionText)), `${name}: complete filed ask ${candidate.id}`);
+          const ask = parts.locator('.ta-parts-text').filter({ hasText: candidate.questionText });
+          assert.equal(await ask.count(), 1, `${name}: exactly one filed ask`);
+          await ask.scrollIntoViewIfNeeded();
+          const geometry = await ask.evaluate(el => {
+            const box = el.getBoundingClientRect();
+            const row = el.closest('.ta-parts-row');
+            const reference = row.querySelector('.ta-parts-ref').getBoundingClientRect();
+            return { width: box.width, left: box.left, right: box.right, height: box.height,
+              viewport: window.innerWidth, rowClient: row.clientWidth, rowScroll: row.scrollWidth,
+              referenceWidth: reference.width, text: el.textContent };
+          });
+          filedAskGeometry.push({ id: candidate.id, ...geometry });
+          await page.screenshot({ path: resolve(output, `${name}-atlas-own-ask-visible.png`), animations: 'disabled' });
+          await writeFile(resolve(output, `${name}-atlas-own-ask-geometry.json`), JSON.stringify(filedAskGeometry, null, 2));
+          assert.ok(geometry.width > 0 && geometry.left >= 0 && geometry.right <= geometry.viewport + 1,
+            `${name}: filed ask has real visible width within viewport: ${JSON.stringify(geometry)}`);
+          assert.ok(geometry.rowScroll <= geometry.rowClient + 1,
+            `${name}: own filed reference, question and marks fit the row: ${JSON.stringify(geometry)}`);
+        }
       }
       await practice.scrollIntoViewIfNeeded();
       await page.screenshot({ path: resolve(output, `${name}-atlas-parts-practice.png`), animations: 'disabled' });
@@ -744,7 +765,7 @@ try {
       const returnedLink = practiceDialog.getByTestId('mb-atlas-link');
       assert.equal(new URL(await returnedLink.getAttribute('href'), origin).searchParams.get('topic'), card.reviewAtlasHeading);
       await page.screenshot({ path: resolve(output, `${name}-atlas-returned-practice.png`), animations: 'disabled' });
-      atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, presentation: card.reviewAtlasOwnQuestion ? 'printed-own-question' : 'filed-parts', practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id };
+      atlasNavigation = { outwardHref, returnHref, heading: card.reviewAtlasHeading, presentation: card.reviewAtlasOwnQuestion ? 'printed-own-question' : 'filed-parts', practiceIds: ids, actualPracticeClick: true, firstReturnedCard: first.id, filedAskGeometry };
     }
     const themeEnd = await readTheme();
     results.push({ id: card.id, width, theme, themeStart, themeEnd, exactQuestion: true, printedSourceSha256, questionTail, geometry, renderedPages, expectedRenders, renderedRegions, source: card.sourceMaterial, additionalReaders, schemeReadersHiddenBeforeReveal: additional.filter(isScheme).length, figureEnlarged, panning, readerBottom, readerPages, revealed: true, claims, assessmentChecks, atlasNavigation });
