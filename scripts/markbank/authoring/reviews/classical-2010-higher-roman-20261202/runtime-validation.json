@@ -1,0 +1,110 @@
+{
+  "at": "2026-12-02T19:01:36.945337+00:00",
+  "base": "1d69e6f20c4483810f0d9d6a0f907b3263fc04db",
+  "cards": 680,
+  "priorFullObjectsAndOrderExact": 666,
+  "newCards": 14,
+  "newPrintedPracticeMarks": 200,
+  "sourceBindings": 69,
+  "originalPDFs": 3,
+  "figures": 4,
+  "explicitArtFilings": 9,
+  "tests": 570,
+  "suites": 13,
+  "affectedRetest": 41,
+  "applicationAndTestTypes": "PASS",
+  "scopedLint": "PASS",
+  "sourceCanonicalAtlasFinalIntegrity": "PASS",
+  "failureAndCorrection": {
+    "log": "roman14-types.log",
+    "error": "Test helper returned SecPointCard, which also includes SecDiagramCard without questionFigure",
+    "fix": "Require the actual question kind in the fixture guard; no assertion removed, no app/card/source/scoring change",
+    "successorExits": [
+      {
+        "at": "2026-12-02T18:58:27.683772+00:00",
+        "step": "focused-tests",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T18:59:38.024812+00:00",
+        "step": "types",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T18:59:38.945021+00:00",
+        "step": "lint",
+        "exitCode": 0
+      },
+      {
+        "at": "2026-12-02T18:59:39.266328+00:00",
+        "step": "final-integrity",
+        "exitCode": 0
+      }
+    ]
+  },
+  "logs": {
+    "roman14-baseline.log": {
+      "sha256": "f869dc7333f4d88d3b490662a56939bdf81d2762dd38f0ef10253fb500073c63",
+      "bytes": 508
+    },
+    "roman14-types-successor-lint.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "roman14-types-successor-focused-tests.log": {
+      "sha256": "1b4c75c6c885cb53225bd0e895f53dbb633c7c4eec1aff98435ef72f7fb3e614",
+      "bytes": 263
+    },
+    "roman14-showcase.log": {
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b",
+      "bytes": 81
+    },
+    "roman14-types-successor-types.log": {
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "bytes": 143
+    },
+    "roman14-canonical.log": {
+      "sha256": "e1088546fee0e67c394105f5c16016e8b3bc5f0d1c0ae53373a7d88d6077b3e5",
+      "bytes": 577
+    },
+    "roman14-types.log": {
+      "sha256": "584efad78299feef2ee2120e31a21e701768814f2ed227144cdf2fb5df4ef282",
+      "bytes": 589
+    },
+    "roman14-atlas.log": {
+      "sha256": "d43db9e8c18db783b8be8dc9c9cee4e6334f357de5fa3b6076bf05b420b28504",
+      "bytes": 797
+    },
+    "roman14-verify.log": {
+      "sha256": "ac9320b3f2a02135387f70cee6cd24917359a0c98002723e3296c54a372eee22",
+      "bytes": 840
+    },
+    "roman14-types-successor-final-integrity.log": {
+      "sha256": "ac9320b3f2a02135387f70cee6cd24917359a0c98002723e3296c54a372eee22",
+      "bytes": 840
+    },
+    "roman14-tests.log": {
+      "sha256": "93a6e665cb5f92c1a935b7093c18fdfd04b66508e9842fdb8676fc917982b032",
+      "bytes": 272
+    },
+    "roman14-pins.log": {
+      "sha256": "ac9320b3f2a02135387f70cee6cd24917359a0c98002723e3296c54a372eee22",
+      "bytes": 840
+    },
+    "roman14-atlas-presence.log": {
+      "sha256": "e3dd13014f18ece988cfd86d7a493ba2fa00d59b29814e31e330c12abb6a02fd",
+      "bytes": 276
+    }
+  },
+  "visualAccepted": false,
+  "released": false,
+  "diffCheck": {
+    "codeAndData": "PASS",
+    "unchangedArchivedSourceException": "scripts/markbank/authoring/reviews/classical-2010-higher-roman-20261202/original-scheme-text.txt",
+    "reason": "Exact retained PDF text extraction includes published/source extraction line-end whitespace; original evidence kept byte-for-byte, not normalized for Git style.",
+    "sha256": "d27c472bcc10c08f36fcb06880f7658df1feef57744e1713483208e3e6c94378",
+    "identicalSourcePaths": [
+      "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-roman-next-20261202/concrete-drafts/original-scheme-text.txt"
+    ]
+  }
+}

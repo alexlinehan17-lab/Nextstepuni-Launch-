@@ -87,7 +87,12 @@ describe('Ways In across the Mark Bank corpus', () => {
       expect(payload, card.id).not.toHaveProperty('schemeCitation');
       expect(payload, card.id).not.toHaveProperty('tariffModel');
       expect(payload, card.id).not.toHaveProperty('schemeRegion');
-      expect(Object.keys(source.answerShape ?? {}), card.id).toEqual(['totalMarks']);
+      expect(payload, card.id).not.toHaveProperty('unpricedSection');
+      // Shared section allocations are not this question's own mark total.
+      // Preserve the exact individual total only for cards that have one.
+      expect(source.answerShape, card.id).toEqual(
+        card.totalMarks === 0 ? {} : { totalMarks: card.totalMarks },
+      );
     }
   }, CORPUS_TEST_TIMEOUT_MS);
 

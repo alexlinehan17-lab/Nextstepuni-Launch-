@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T16:49:06.374Z",
+  "scope": "Unchanged schemeText matcher against original SEC PDF text, read-only; no runtime generation or guard exception.",
+  "extraction": "PyMuPDF19originalpages; pdftotext was unavailable, initial command failed without producing output.",
+  "sourceSha256": "4e41ab144e5ba9d636256a2886dcfb65994da17b158ac9474e181f77225ee964",
+  "draftSha256": "ec00e9ecc104d9f5f20bfef2a738c91b70eaa287003d096c0bf76e9f1c56721b",
+  "results": [
+    {
+      "id": "clas-2010-ol-t10iiic",
+      "claims": [
+        {
+          "claim": "25 marks. (9,8,8) Three significant differences required.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    }
+  ]
+}

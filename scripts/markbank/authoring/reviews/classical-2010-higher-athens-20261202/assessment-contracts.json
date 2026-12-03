@@ -1,0 +1,139 @@
+{
+  "at": "2026-12-02T18:02:26.861463+00:00",
+  "tasks": [
+    {
+      "id": "t1i",
+      "futureCardId": "clas-2010-hl-t1i",
+      "marks": 50,
+      "question": "Athens was a democracy where all important matters were decided by the citizens in the Assembly. In your opinion, did this form of government help or hinder the Athenians in their conduct of the war against Sparta and her allies? Support your answer with reference to the text.",
+      "completeOwnPrintedGuidance": "50 marks.  Impression. \n \nWhile candidates may favour one option over the other, or give each equal weight, \nthey must be able to support their views by reference to the events in Thucydides.  \nCandidates do not have to show a detailed knowledge of the workings of the \nAthenian democracy. \n \nA number of general points can be made in favour of the democracy.  It enabled the \nAssembly to elect year after year as general Pericles, the most able and the most \nselfless of Athenians.  Thucydides describes Athens as a democracy led by its first \ncitizen.  It can also be said that the Athenian system was one of total democracy \n(apart from the exclusion of women).  It gave every male citizen the right and the \nopportunity of participating in debate and of voting on every decision.  This will \nhave helped develop solidarity and cohesion. \n \nOn the other hand, the Assembly at certain times could be badly led and act out of \ngreed, ignorance and foolishness.   \n \nThe episodes which most clearly reflect the strengths and weaknesses of the \ndemocracy include: \n \n \nThe decision to accept the Corcyraeans into a defensive alliance \n \nThe Mytilene debate where the Assembly showed its good side and its \ndangerous side \n \nThe determination to keep going through some of the worst disasters \n \nThe prosecution of Pericles \n \nThe Pylos-Sphacteria affair shows the early signs of the Assembly dividing \ninto factions (Cleon – Nicias; later it was Nicias – Alcibiades)   \n \nSicilian Expedition – the Assembly foolishly forced Nicias to become joint \nleader against his wishes and then agreed to a dangerously inflated size of \nthe forces.  It also ignored his pleas to abort the expedition later on. \n \nFinally, the Assembly was torn apart and rendered useless by the events leading up \nto and during the Oligarchic Coup. \nIt could be said that the democracy functioned well when it had good leaders who \ncommanded the respect of the citizens. \n",
+      "questionSourceNames": [
+        "t1i-question"
+      ],
+      "schemeSourceNames": [
+        "t1i-scheme-1",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        3
+      ],
+      "proposedContract": "whole-response reference"
+    },
+    {
+      "id": "t1iia",
+      "futureCardId": "clas-2010-hl-t1iia",
+      "marks": 35,
+      "question": "Give an account of the part played by Alcibiades, the Athenian statesman and general, in the Peloponnesian War.",
+      "completeOwnPrintedGuidance": "35 marks.  (12,12,11) \n \n \nThe events in which Alcibiades played an important role are: \n \n His determined support for the Sicilian expedition and for his own \nleadership of it.  This brought him into conflict with Nicias \n The mutilation of the Hermae and the suspicion that fell upon him \n\n His defection to Sparta after a short spell in command in Sicily \n The help he gave the Spartans \n His role in the events leading up to and during the Oligarchic Coup \n \nCandidates should cover all of these though not necessarily at equal length or in \nequal detail.  Nor need they be given completely separate treatment as the second, \nthird and fourth items flow one from the other.  Only a general knowledge of the \nOligarchic Coup is required. \n \n",
+      "questionSourceNames": [
+        "t1iia-question"
+      ],
+      "schemeSourceNames": [
+        "t1iia-scheme-1",
+        "t1iia-scheme-2",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        3,
+        4
+      ],
+      "proposedContract": "Explicit allocation requires independent contract; no whole-total shortcut",
+      "publishedAllocation": [
+        12,
+        12,
+        11
+      ],
+      "allocationConcern": "All five events required; second/third/fourth may flow together. Never any3of5 or arbitrary sentence prices. Two own scheme pages retain the complete qualification."
+    },
+    {
+      "id": "t1iib",
+      "futureCardId": "clas-2010-hl-t1iib",
+      "marks": 15,
+      "question": "Do you admire Alcibiades or not? Give reasons for your answer.",
+      "completeOwnPrintedGuidance": "15 marks.  (8,7) \nCandidates may take either side in this question but must be able to support their \npoints by reference to the text.  \n \nMany will find his behaviour not at all admirable: his showmanship, overweening \nambition and scheming; his defection to Sparta and the active help he provided \nthem which did untold damage to his native city; his lengthy deception of the \nAthenians prior to the Oligarchic Coup.  On the other hand, he was a man of \nexceptional talents and his loss to the Sicilian expedition was a cruel blow. \n",
+      "questionSourceNames": [
+        "alcibiades-named-context",
+        "t1iib-question"
+      ],
+      "schemeSourceNames": [
+        "t1iib-scheme-1",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        4
+      ],
+      "proposedContract": "Explicit allocation requires independent contract; no whole-total shortcut",
+      "namedContext": "Alcibiades, the Athenian statesman and general",
+      "publishedAllocation": [
+        8,
+        7
+      ],
+      "allocationConcern": "Either stance allowed with evidence; complete positive and negative guidance. Concrete two-response contract must not force a stance or split compound source phrases."
+    },
+    {
+      "id": "t1iiia",
+      "futureCardId": "clas-2010-hl-t1iiia",
+      "marks": 35,
+      "question": "Give an account of the battle.",
+      "completeOwnPrintedGuidance": "35 marks.  Impression. \n \n \nA clear, connected account is needed for high marks. \n \n \nCandidates should show knowledge of the positions and movements of both \nCleon’s and Brasidas’ forces prior to the actual engagement.  The account should \ninclude the deaths of the two leaders. \n",
+      "questionSourceNames": [
+        "battle-context",
+        "t1iiia-question"
+      ],
+      "schemeSourceNames": [
+        "t1iiia-scheme-1",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        4
+      ],
+      "proposedContract": "whole-response reference",
+      "namedContext": "The Battle of Amphipolis took place in 422 BC."
+    },
+    {
+      "id": "t1iiib",
+      "futureCardId": "clas-2010-hl-t1iiib",
+      "marks": 15,
+      "question": "How did the outcome of the battle affect the course of the war?",
+      "completeOwnPrintedGuidance": "15 marks. \nThucydides remarks that the Battle of Amphipolis removed the two leaders ‘the \nmen on both sides most opposed to peace’.  Their deaths made the Peace of Nicias \nmuch easier to achieve.  The loss of Amphipolis made the Athenians more willing \nto do a deal with Sparta while the Spartans were still desperate to get back the men \nwho had surrendered at Sphacteria. \n",
+      "questionSourceNames": [
+        "battle-context",
+        "t1iiib-question"
+      ],
+      "schemeSourceNames": [
+        "t1iiib-scheme-1",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        4
+      ],
+      "proposedContract": "whole-response reference",
+      "namedContext": "The Battle of Amphipolis took place in 422 BC."
+    },
+    {
+      "id": "t1iv",
+      "futureCardId": "clas-2010-hl-t1iv",
+      "marks": 50,
+      "question": "“My work is not a piece of writing designed to meet the taste of the immediate public but was done to last forever.” (Thucydides, History of the Peloponnesian War) In your view, what are the qualities which make Thucydides a great historian? Support your answer by reference to the text.",
+      "completeOwnPrintedGuidance": "50 Marks.  Impression. \n \n(The Introduction to the Penguin translation of Thucydides deals very well with his \noutstanding qualities as an historian.) \n \nThucydides is the first historian who went to great lengths to find out the truth of \nthe events which he is describing and he refuses to accept the first story that he \nhears.  He is devoted to achieving accuracy.  This means that he is not interested in \nmyths and legends of gods and heroes but only in the facts that he can establish.  A \ngood example is in his account of the plague where he dismisses the popular trust \nin omens and oracles. \n\nHis use of speeches lends great drama to the events and is his way of showing \nmotives and personalities and issues behind the events. \n \nThucydides is cold and clinical.  He very seldom intrudes himself into his account \nwhich remains mostly impersonal and dispassionate. \n \nHe is master in his treatment of the really dramatic episodes – the disaster in Sicily, \nthe plague, Mytilene, Spacteria to name a few.  He does this by piling detail on \ndetail thus building up an irresistible and overwhelming picture. \n",
+      "questionSourceNames": [
+        "t1iv-question"
+      ],
+      "schemeSourceNames": [
+        "t1iv-scheme-1",
+        "t1iv-scheme-2",
+        "general-valid-points"
+      ],
+      "schemePages": [
+        4,
+        5
+      ],
+      "proposedContract": "whole-response reference"
+    }
+  ],
+  "printedAsks": 6,
+  "optionalPracticeMarks": 200,
+  "originalExamTotal": 100,
+  "originalExamChoice": "Answer any two of four fifty-mark questions.",
+  "runtimeAuthored": false
+}

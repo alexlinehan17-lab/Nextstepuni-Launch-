@@ -202,5 +202,35 @@
     "md5": "df2cfda02f527c1ea84f4ac1c891a7ee",
     "alt": "Photograph H. The complete mosaic shown on Paper X.",
     "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+  },
+  "classical-studies-2010-ol-photograph-e": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-ol-photograph-e.png",
+    "md5": "aadf0db8629cc9ce99b7f9c45ae0252d",
+    "alt": "Photograph E. The complete Roman theatre at Sabratha shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson."
+  },
+  "classical-studies-2010-hl-photograph-e": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-e.png",
+    "md5": "8ce5c422db48bc0510cf86d83732da2c",
+    "alt": "Photograph E. The complete plan of Palmyra shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson."
+  },
+  "classical-studies-2010-hl-photograph-f": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-f.png",
+    "md5": "6717d40c60cb232d4d4087a7690f5e3b",
+    "alt": "Photograph F. The complete view of the Pantheon shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson."
+  },
+  "classical-studies-2010-hl-photograph-g": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-g.png",
+    "md5": "45947edcc2c845b6a22246bfdb1cf5dc",
+    "alt": "Photograph G. The complete monument shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson."
+  },
+  "classical-studies-2010-hl-photograph-h": {
+    "src": "/exam-figures/classical-studies/classical-studies-2010-hl-photograph-h.png",
+    "md5": "35a573cfa9da28e4e5b02005aee56231",
+    "alt": "Photograph H. The complete painting shown on Paper X.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson."
   }
 }

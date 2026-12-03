@@ -1,0 +1,62 @@
+{
+  "base": "20d849839d1b0a35342d820719939e53b17fed49",
+  "source": {
+    "role": "paper",
+    "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+    "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "pdfPages": 28,
+    "officialFileid": "LC008ALP000EV.pdf",
+    "renderDpi": 108,
+    "renders": "tmp/pdfs/classical-2023-hl"
+  },
+  "pdfPage": 12,
+  "fullPageVisuallyInspected": true,
+  "status": "Exact source-authoring overlay; current approved-render acceptance remains pending.",
+  "records": [
+    {
+      "id": "clas-2023-hl-q10a",
+      "before": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "after": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "changedField": "stem",
+      "wordingUnchanged": true,
+      "sourceBoundary": "intro + complete Text A + complete Text B, ending before part(a); Q10(b) retains its already-approved neutral dependency label, not a second ask.",
+      "identity": {
+        "id": "clas-2023-hl-q10a",
+        "year": 2023,
+        "level": "higher",
+        "questionRef": "2023 HL Q10(a)",
+        "topicId": "classical-studies-0-3"
+      }
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "before": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\nContext from part (a):\nthe feature of epic poetry found in both Text A and Text B.",
+      "after": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?\n\nContext from part (a):\nthe feature of epic poetry found in both Text A and Text B.",
+      "changedField": "stem",
+      "wordingUnchanged": true,
+      "sourceBoundary": "intro + complete Text A + complete Text B, ending before part(a); Q10(b) retains its already-approved neutral dependency label, not a second ask.",
+      "identity": {
+        "id": "clas-2023-hl-q10b",
+        "year": 2023,
+        "level": "higher",
+        "questionRef": "2023 HL Q10(b)",
+        "topicId": "classical-studies-0-3"
+      }
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "before": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below. Text A: The Odyssey Tell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will. Text B: The Aeneid I sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "after": "Read the opening lines of the Odyssey and the Aeneid in Text A and Text B below.\n\nText A: The Odyssey\n\nTell me, Muse, the story of that resourceful man who was driven to wander far and wide after he had sacked the holy citadel of Troy. He saw the cities of many people and he learnt their ways. He suffered great anguish on the high seas in his struggles to preserve his life and bring his comrades home. But he failed to save those comrades, in spite of all his efforts. It was their own transgression that brought them to their doom, for in their folly they devoured the oxen of Hyperion the sun God and he saw to it that day would never return. Tell us this story, goddess daughter of Zeus, beginning at whatever point you will.\n\nText B: The Aeneid\n\nI sing of arms and of the man, fated to be an exile, who long since left the land of Troy and came to Italy to the shores of Lavinium; and a great pounding he took by land and sea at the hands of the heavenly gods because of the fierce and unforgetting anger of Juno. Great too were his sufferings in war before he could find his city and carry his gods into Latium. This was the beginning of the Latin race, the Alban fathers and the high walls of Rome. Tell me, muse, the causes of her anger. How did he violate the will of the queen of the gods? What was his offence? Why did she drive a man famous for his piety to such endless hardship and suffering? Can there be so much anger in the hearts of the heavenly gods?",
+      "changedField": "stem",
+      "wordingUnchanged": true,
+      "sourceBoundary": "intro + complete Text A + complete Text B, ending before part(a); Q10(b) retains its already-approved neutral dependency label, not a second ask.",
+      "identity": {
+        "id": "clas-2023-hl-q10c",
+        "year": 2023,
+        "level": "higher",
+        "questionRef": "2023 HL Q10(c)",
+        "topicId": "classical-studies-0-3"
+      }
+    }
+  ]
+}

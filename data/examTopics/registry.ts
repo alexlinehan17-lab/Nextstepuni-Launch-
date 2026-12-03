@@ -3210,17 +3210,34 @@ const classicalStudiesTopics: ExamTopicDefinition[] = classicalStudiesLevels.fla
   }),
 );
 
+// Current NCCA objectives include analysis of art and material culture (pp.6–7),
+// also a research-study area (p.21). This shared practice heading accommodates
+// independently reviewed formal-art asks without inventing a fifth strand or
+// a second old-course menu. The original source's canonical identities remain.
+// It has no provider question associations: only explicit per-card filings may
+// place an ask here, never a broad inference from an entire legacy Topic8/10.
+const classicalStudiesSourceTopics: ExamTopicDefinition[] = classicalStudiesLevels.map(level => ({
+  id: `classical-studies-${level}-art-and-material-culture`,
+  label: 'Art and material culture',
+  level,
+  sourcePath: 'https://www.curriculumonline.ie/getmedia/4f756b6f-29c2-4651-bf1e-06739dee2106/Leaving_Certificate_Specification-Classical_Studies_EN.pdf',
+  officialQuestionKeys: [],
+  mockQuestionCount: 0,
+  curriculumNodeIds: ['classical-studies-legacy-8', 'classical-studies-legacy-10'],
+}));
+
 const CLASSICAL_STUDIES_TAXONOMY: ExamTopicTaxonomy = {
   subjectId: classicalStudiesAudit.subjectId,
   capturedAt: classicalStudiesAudit.capturedAt,
-  referenceProvider: classicalStudiesAudit.reference.provider,
+  referenceProvider: `${classicalStudiesAudit.reference.provider}; NCCA/SEC source-reviewed practice heading`,
   groups: classicalStudiesLevels.map((level) => ({
     id: `classical-studies-${level}`,
     label: classicalStudiesAudit.levels[level].label,
     level,
-    topicIds: classicalStudiesAudit.levels[level].topics.map(topic => topic.id),
+    topicIds: [...classicalStudiesAudit.levels[level].topics.map(topic => topic.id),
+      ...classicalStudiesSourceTopics.filter(topic => topic.level === level).map(topic => topic.id)],
   })),
-  topics: classicalStudiesTopics,
+  topics: [...classicalStudiesTopics, ...classicalStudiesSourceTopics],
 };
 
 /**
@@ -4698,7 +4715,8 @@ for (const paper of PAPER_TOPIC_TAGS) {
 }
 
 const classicalTopicsByCanonicalNode = new Map<string, string[]>();
-for (const topic of CLASSICAL_STUDIES_TAXONOMY.topics) {
+// Source-reviewed additions use explicit ask filings, not whole-paper defaults.
+for (const topic of classicalStudiesTopics) {
   for (const curriculumNodeId of topic.curriculumNodeIds) {
     const scopedKey = `${topic.level}|${curriculumNodeId}`;
     const ids = classicalTopicsByCanonicalNode.get(scopedKey) ?? [];
@@ -4737,8 +4755,8 @@ const classicalTopicIds = (
 
 // The reference retains useful fragments of the retired ten-topic course but
 // omits whole valid questions when their former topic has no exact modern
-// equivalent. Keep the eight-bucket menu intact and conservatively cross-list
-// those questions in the closest surviving practice buckets.
+// equivalent. Preserve these historical fallback associations; reviewed ask
+// filings, rather than a whole-topic inference, use the additional art heading.
 const CLASSICAL_LEGACY_FALLBACKS: Record<string, string[]> = {
   '1': ['power-and-identity'],
   '2': ['power-and-identity'],

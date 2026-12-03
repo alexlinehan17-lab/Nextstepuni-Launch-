@@ -1,0 +1,245 @@
+{
+  "checkedAt": "2026-12-02T16:34:13.284Z",
+  "scope": "New supported source contract, no authored card changes",
+  "source": "SEC2010 Ordinary Classical physical scheme page18, Topic10(iii)(c)",
+  "allocation": [
+    9,
+    8,
+    8
+  ],
+  "requirement": "25 marks. (9,8,8) Three significant differences required.",
+  "generator": "Explicit empty open-answer groups only; incomplete named lists, exact terms and per-option allocations remain rejected. Complete requirement still passes the unchanged scheme quote matcher.",
+  "runtime": "Existing bounded other-answer slots; complete instruction remains visible.0/9/17/25, invalid/duplicate saved selections and remove/reclaim are checked.",
+  "existingAuthoredScan": {
+    "cards": 58135,
+    "groups": 12832,
+    "files": [
+      {
+        "path": "scripts/markbank/authored/agricultural-science.json",
+        "sha256": "cfc6cee5d397f4b8d03eaaa0f237e48909944bfacf11382ca19de1d843c96917"
+      },
+      {
+        "path": "scripts/markbank/authored/ancient-greek.json",
+        "sha256": "711fcd5558343c7a313689a316fc88db8d15c623327fff23916197e0b198b50d"
+      },
+      {
+        "path": "scripts/markbank/authored/applied-maths.json",
+        "sha256": "ac2bd4470c731e92a3232bc5d7159673ffef4971ebf4fad20ec967345e23b035"
+      },
+      {
+        "path": "scripts/markbank/authored/arabic.json",
+        "sha256": "47036fa34f9425bef32dae66930bd8244492418de222aa7b2236a93e18883b40"
+      },
+      {
+        "path": "scripts/markbank/authored/biology.json",
+        "sha256": "e84e6e63e4e941ec418cafefde6a4d3f68cb366045a734178f05978d3f194d57"
+      },
+      {
+        "path": "scripts/markbank/authored/bulgarian.json",
+        "sha256": "0af93d1277b0d1e88aed86e5369b28540582891057e51e88bc8d10aeed4207d9"
+      },
+      {
+        "path": "scripts/markbank/authored/business-held.json",
+        "sha256": "5c3327b087c4d20c2345942543fcc68372260135345346b3a5520de698ad3bf0"
+      },
+      {
+        "path": "scripts/markbank/authored/business.json",
+        "sha256": "895c4bd6ecb451d5e22716c88754958e3283d44f443053ce44fbd1310dfc6aa9"
+      },
+      {
+        "path": "scripts/markbank/authored/chemistry.json",
+        "sha256": "b97671e074c9799ca4f5ebdd6e0b98d9c8d71cd01461b58da893e973687d5fac"
+      },
+      {
+        "path": "scripts/markbank/authored/classical-studies.json",
+        "sha256": "5e82d19cf226a3e95242e5f239b821eb1b8c6519583741550fd82acf62d297c5"
+      },
+      {
+        "path": "scripts/markbank/authored/computer-science.json",
+        "sha256": "a00c25901564bb52905b3152132f009d38e5d3313dedfa4b5bea519ed6f3e6c8"
+      },
+      {
+        "path": "scripts/markbank/authored/construction-studies.json",
+        "sha256": "92f59244c3236a86f0a094c87da23715de8aa7bfe7e11999ab6e684afcd2750d"
+      },
+      {
+        "path": "scripts/markbank/authored/croatian.json",
+        "sha256": "bbc72b7821782cab31d2f95d2ea0b8f0bebae854e821222acd814f9fd72d4826"
+      },
+      {
+        "path": "scripts/markbank/authored/czech.json",
+        "sha256": "31191b57b28a672e16260bfdb64232469114ff20ab106372d05e177458789eac"
+      },
+      {
+        "path": "scripts/markbank/authored/danish.json",
+        "sha256": "96be0eaa537f1a8d82e6b8bd34057ba42d11203483a2a52d73b270c378c440a9"
+      },
+      {
+        "path": "scripts/markbank/authored/dcg.json",
+        "sha256": "cd087e969d59d4528aa3e31c947fd9723c7f7eb6b907f703f3fb778a390c4091"
+      },
+      {
+        "path": "scripts/markbank/authored/dutch.json",
+        "sha256": "ed970f52cbf8c6bcd7439b6b0382cca3eaafe923f58f2d7db36c6987b47769e8"
+      },
+      {
+        "path": "scripts/markbank/authored/economics.json",
+        "sha256": "3f27eb7262f5647ce9c107dd8686c6d37b15b6643076e259bb661b887f30b95c"
+      },
+      {
+        "path": "scripts/markbank/authored/engineering.json",
+        "sha256": "f4acdf00b841bba4993862391c446c6d4c5f53ce21ca04c1bf9ff6b474237591"
+      },
+      {
+        "path": "scripts/markbank/authored/estonian.json",
+        "sha256": "7c656917e982c566a66c3a4702fba410d38db05841009c00f008a53afc0d7bdb"
+      },
+      {
+        "path": "scripts/markbank/authored/finnish.json",
+        "sha256": "75b0abe1058a1dc56f42f82a24b3f58060eb0d4a42f0599ce0df166862b7ba25"
+      },
+      {
+        "path": "scripts/markbank/authored/french.json",
+        "sha256": "db77c2d1d32da70a88c5718d8e1a094881cc8f9694f01f1ef0cd95f7b283a289"
+      },
+      {
+        "path": "scripts/markbank/authored/german.json",
+        "sha256": "b3852894454f7cc8475cefc1804955c68484da87621c6a5e4b4acc996420cd30"
+      },
+      {
+        "path": "scripts/markbank/authored/history.json",
+        "sha256": "955cf0abb7d296df4accdd2ffc403ee6f605150079363b4c4e81bc50d5489fe8"
+      },
+      {
+        "path": "scripts/markbank/authored/home-economics-held.json",
+        "sha256": "30df0c9c3fcd9561a6a4441f8d31170cfb119fa18a08ffb7f3f45931344637f5"
+      },
+      {
+        "path": "scripts/markbank/authored/home-economics.json",
+        "sha256": "04ea3b0e167af6df98a4495805bb39b8134dfc1bdad36970db01f6d0d983c53f"
+      },
+      {
+        "path": "scripts/markbank/authored/hungarian.json",
+        "sha256": "8f2ac52e94e19d7b7dbb6813bfd56b80f00f6d1fc8342d40955fd9653002b0de"
+      },
+      {
+        "path": "scripts/markbank/authored/italian.json",
+        "sha256": "c58b30e8af23d81e5cbff5cc637e6c1a1235bcd951c0b025228a764e14b0e612"
+      },
+      {
+        "path": "scripts/markbank/authored/japanese.json",
+        "sha256": "35bc3397d86b505b6f423adf542976ce3aa7519e6bd0fa686ed9da0698db5673"
+      },
+      {
+        "path": "scripts/markbank/authored/latin.json",
+        "sha256": "5197b80aeb862d0e75c39fb2c10d33d93b70d5fe45abb2af8694d42dcb8d7ab2"
+      },
+      {
+        "path": "scripts/markbank/authored/latvian.json",
+        "sha256": "d4c55a4225fa641be38bd3bd8aa461628ec64c28b11279eaa26710e40bb5e904"
+      },
+      {
+        "path": "scripts/markbank/authored/lcvp.json",
+        "sha256": "6c6eef9442161169fe03d99a8dcc97e1f35c8e915dc4b18880af06614acab3e8"
+      },
+      {
+        "path": "scripts/markbank/authored/lithuanian.json",
+        "sha256": "988db68abf835e2638ae2f2ac32310e0622d73ad4fa0af51e4e569945f920da9"
+      },
+      {
+        "path": "scripts/markbank/authored/maltese.json",
+        "sha256": "a90258e3ef252fc523c74dd99c8b862657180afe46738d55859b0874708c56d6"
+      },
+      {
+        "path": "scripts/markbank/authored/mandarin-chinese.json",
+        "sha256": "bf8425cdad929b605cab469f2527306c6f3ad89df6ee4917262f36041ee53470"
+      },
+      {
+        "path": "scripts/markbank/authored/maths.json",
+        "sha256": "a2f1d103d18c684b92fca9ee1b7dc1daacb9989730152592d38057b65ad8dc4a"
+      },
+      {
+        "path": "scripts/markbank/authored/modern-greek.json",
+        "sha256": "b2b28ee92ad43a7d107459c2a2ef9c394bafb7c98209eef3ceb2ed980af95cf0"
+      },
+      {
+        "path": "scripts/markbank/authored/music.json",
+        "sha256": "8d85de6d670bfaa5d1d25b5e23d4e2b8c1b8c583503b1233f2bd9e736eb57d3e"
+      },
+      {
+        "path": "scripts/markbank/authored/physical-education.json",
+        "sha256": "48c58a725c17594537c6f7c1eb49ac2d523b9326577cd92f97e171d4f9783813"
+      },
+      {
+        "path": "scripts/markbank/authored/physics.json",
+        "sha256": "d6e54ec78ea8272155d519b663456089986dcc823a03079e3cd134b0216025c7"
+      },
+      {
+        "path": "scripts/markbank/authored/polish.json",
+        "sha256": "ad1a240524cdb286d1a66bf879088486caa9579bfd7a24b6c3fadcea934782ba"
+      },
+      {
+        "path": "scripts/markbank/authored/portuguese.json",
+        "sha256": "f3b8c2d8c4251b56ea540df1fcafb72088e8fab89313fc2fd7363cde1efc9f42"
+      },
+      {
+        "path": "scripts/markbank/authored/romanian.json",
+        "sha256": "c0f87483d78cf6e8f281d7355b1433bc7f419f3786c86be7772e70ef9314e255"
+      },
+      {
+        "path": "scripts/markbank/authored/russian-reviewed.json",
+        "sha256": "100384168ea2c9b14764662eb16697c387a68972016701bd31e65b7a179c621f"
+      },
+      {
+        "path": "scripts/markbank/authored/russian.json",
+        "sha256": "074537903390fa66dfd7fff9451799fb4788846e0cb8e463d8f4f3d6685966ad"
+      },
+      {
+        "path": "scripts/markbank/authored/slovakian.json",
+        "sha256": "d27bf01d4a2bba8c0bc4f68f2bc5b12c91cd98ba2796d279a184abe151363dfa"
+      },
+      {
+        "path": "scripts/markbank/authored/slovenian.json",
+        "sha256": "265b6fc38b1f966bcf7367eef55b6929ed46106dcd21ad1499f6ae7a433cf11c"
+      },
+      {
+        "path": "scripts/markbank/authored/spanish.json",
+        "sha256": "dc8e6febcc69e853d308abf2656c24b181aa480e4d1239a1cd1e99028b11a8b3"
+      },
+      {
+        "path": "scripts/markbank/authored/swedish.json",
+        "sha256": "f18c432a34e919473479eb5785133ac7b67105f663c00563c75331db1fbfcb03"
+      },
+      {
+        "path": "scripts/markbank/authored/technology.json",
+        "sha256": "c777acd6ae57eae03792ad32ba87443e42c4f26f659c5b825f9fcc0fa0cd14bf"
+      },
+      {
+        "path": "scripts/markbank/authored/ukrainian.json",
+        "sha256": "e30e159049c882ff2e526e428477a72a353acc52979e049bb5f586c78f0a16f1"
+      }
+    ],
+    "affected": []
+  },
+  "localChecks": {
+    "tests": 299,
+    "suites": 6,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "javascriptSyntax": "PASS"
+  },
+  "sourceOwnerNext": "Independent full-card authoring/canonical/source/four-mode verification; no invented examples. Shared helper is not a new card type.",
+  "visualAcceptance": "pending source owner actual-card review",
+  "release": "pending; separate from495",
+  "explicitOptIn": "group.unlistedAnswersOnly:true; absent on every scanned original authored row",
+  "retainedFailureEvidence": {
+    "firstRuntime": "/tmp/markbank-unlisted-tests-first.log: hidden requirement plus raw-text comparator fixture error",
+    "initialBroadInventory": "/tmp/markbank-unlisted-inventory-first.log: four incomplete Home Economics rows; revised to explicit opt-in so these remain unchanged"
+  },
+  "checkLogSha256": {
+    "markbank-unlisted-tests3.log": "24ba03aafd44d7a342345ce8cdf8af1b445ea02a97807f3b46a2c594fc9ba60b",
+    "markbank-unlisted-types3.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+    "markbank-unlisted-lint3.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markbank-unlisted-inventory2.log": "e7f842b082ff2ced00b4aa4e46be4e91e904cf27c06ba46bd0186352decf3d41"
+  }
+}

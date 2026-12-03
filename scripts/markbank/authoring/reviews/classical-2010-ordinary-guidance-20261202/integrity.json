@@ -1,0 +1,32 @@
+{
+  "base": "dbb6dfcc3674767021d5c284805e875398183cbe",
+  "cards": 658,
+  "previousFullObjectsExact": 644,
+  "additions": [
+    "clas-2010-ol-t9ia",
+    "clas-2010-ol-t9ib",
+    "clas-2010-ol-t9ic",
+    "clas-2010-ol-t9iib",
+    "clas-2010-ol-t9iiia",
+    "clas-2010-ol-t9iiib",
+    "clas-2010-ol-t9iva",
+    "clas-2010-ol-t9ivb",
+    "clas-2010-ol-t10ib",
+    "clas-2010-ol-t10ic",
+    "clas-2010-ol-t10iic",
+    "clas-2010-ol-t10ivb-chariot",
+    "clas-2010-ol-t10ivb-horseback",
+    "clas-2010-ol-t10iiic"
+  ],
+  "acceptedSourceObjects": 14,
+  "ownSourceRegionsReplayed": 60,
+  "atlasJoins": 658,
+  "unplaced": 0,
+  "previousJoinsExact": 644,
+  "addedFigures": [
+    "classical-studies-2010-ol-photograph-e"
+  ],
+  "independentSourceAndFilingsAccepted": true,
+  "visualAcceptance": false,
+  "released": false
+}

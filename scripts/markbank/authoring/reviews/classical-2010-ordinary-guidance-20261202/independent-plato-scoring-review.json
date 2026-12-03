@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-02T15:50:25.739570+00:00",
+  "status": "SOURCE_SCORING_CONTRACTS_ACCEPTED_NOT_RUNTIME_OR_RELEASE",
+  "draftCardsSha256": "919c0e9f00de39f0b1366e6c7566ffc9b880a1596864b6cc7333bcf79eed28b8",
+  "assessmentContractsSha256": "785d93890e582d6a83b0cd088e2cd2693f568947b963301bcedd5a6256689f59",
+  "actuallyViewedSheets": [
+    {
+      "file": "t9ia-review.png",
+      "sha256": "557ebef6d159d2b66b109eb0862a9916ce21a61750e4aa0898dc4393d3128edf"
+    },
+    {
+      "file": "t9ib-review.png",
+      "sha256": "532ebb643ae9f3e0e721c0b903c4f88f73d12b8153cebdc5a4964b8528f8534b"
+    },
+    {
+      "file": "t9ic-review.png",
+      "sha256": "1e45ceed8f99948f4ddcde3630bb980e5f7f24ff25cfa247619b7df8b3c47ffc"
+    },
+    {
+      "file": "t9iia-review.png",
+      "sha256": "2b8861cadd325dc06342b92a10e3fe16ef6efb3fc03a81bf7eccf3942174322f"
+    },
+    {
+      "file": "t9iib-review.png",
+      "sha256": "7c32c091ab9d5a32adf627427fdad876ccea5ed16dd63364260353e04bfc1b33"
+    },
+    {
+      "file": "t9iiia-review.png",
+      "sha256": "986c0e79388961b11a5cba3be2ae53ba5fd3a160e92f705f2e6e2ec6f585846f"
+    },
+    {
+      "file": "t9iiib-review.png",
+      "sha256": "eb9a3815f677af1b3d1ca36c7ba90bbff283e00a986455c0e60ab3deea9cd2c5"
+    },
+    {
+      "file": "t9iva-review.png",
+      "sha256": "35a253d8862cf5b48b00677defc0b8c4f45bbacd04309374279f5f758606d547"
+    },
+    {
+      "file": "t9ivb-review.png",
+      "sha256": "b5b19bc2e22ebcc84c540289cde33d3613562b349971a20d17859418f75f03a4"
+    }
+  ],
+  "actuallyViewedUniqueOwnCrops": 20,
+  "all20CropAnd2OriginalPdfHashesReplayed": true,
+  "sevenReferences": [
+    "clas-2010-ol-t9ia",
+    "clas-2010-ol-t9ic",
+    "clas-2010-ol-t9iib",
+    "clas-2010-ol-t9iiia",
+    "clas-2010-ol-t9iiib",
+    "clas-2010-ol-t9iva",
+    "clas-2010-ol-t9ivb"
+  ],
+  "referenceContract": {
+    "tariffModel": "questionTotal",
+    "answerPresentation": "reference",
+    "rows": "complete original guidance, marks null; original general valid-other instruction",
+    "results": "confidence only, marksAwarded=0, marksAvailable=0; historical row ticks ignored",
+    "prerequisite": "Combined audit PR495, 9fbd66037a5adda3e45e73024f07beb7d16c91a2, not yet main/live"
+  },
+  "singlePoint": {
+    "cardId": "clas-2010-ol-t9ib",
+    "marks": 10,
+    "allocation": "One point is needed.",
+    "fullGuidanceExact": true,
+    "validOthersRetained": true
+  },
+  "pending": {
+    "cardId": "clas-2010-ol-t9iia",
+    "printedAllocation": [
+      15,
+      15
+    ],
+    "reason": "Connected response must retain published allocation; no invented sentence prices or whole-total substitution accepted."
+  },
+  "allEightQuestionsAndOwnGuidanceExactIgnoringWhitespace": true,
+  "section11": "Own question/answer only. Named Myth or Simile retained as needed context, without earlier Outline ask/answer. Seven whole totals have no invented subdivision.",
+  "runtimeConditions": [
+    "Authoring-only notes must not reach students.",
+    "Own documentKind:scheme readers remain hidden until reveal; existing SessionScreen isSchemeSource uses documentKind.",
+    "Retain full paragraphs and all required aspects; do not make guidance phrases into independently priced claims.",
+    "Final generated objects, original-source replay, scoring and phone/laptop light/dark checks remain with owner."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "live": false
+}

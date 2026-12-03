@@ -1,0 +1,135 @@
+{
+  "at": "2026-12-02T16:19:37.138473+00:00",
+  "status": "PASS_SOURCE_SCOPE_SIX_CANONICAL_THREE_EXPLICIT_GAPS",
+  "readerAFilingsRead": false,
+  "originalPdfHashesReplayed": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f"
+  },
+  "ownCropHashesReplayed": 19,
+  "dependencyCropHashesReplayed": 8,
+  "actuallyViewedImages": 16,
+  "viewedScope": "Nine final unscaled question/context/scheme sheets, four original E/F/G/H photographs, original question page6 and scheme PDFpage18, and photograph-credit crop. All19 new own crop images appear on the viewed sheets.",
+  "tasks": [
+    {
+      "id": "t10ia",
+      "futureCardId": "clas-2010-ol-t10ia",
+      "marks": 30,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Architecture of a Roman performance venue; the named theatre and its functional spaces are the own task.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source30(10,10,10) and allfour architectural references accepted. Shared allocation remains pending; not any3of4, not four10awards, not a whole-total shortcut."
+    },
+    {
+      "id": "t10ib",
+      "futureCardId": "clas-2010-ol-t10ib",
+      "marks": 10,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Entertainment performed in Roman theatres, with the printed Eastern qualification retained.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source whole10 reference guidance accepted: full unpriced list with the Eastern qualification. Depends on495reference contract; no per-item prices invented."
+    },
+    {
+      "id": "t10ic",
+      "futureCardId": "clas-2010-ol-t10ic",
+      "marks": 10,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Comparison of Roman and modern theatre design or function.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source whole10 and anytwo requirement accepted. No examples or5+5prices are printed. Reference may display only that honest published requirement, subject to audit contract decision; do not fabricate model answers."
+    },
+    {
+      "id": "t10iic",
+      "futureCardId": "clas-2010-ol-t10iic",
+      "marks": 15,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-power-and-identity",
+      "reason": "Representation of the emperor in public religious imagery; Augustus and his sacrificial role are the own source explanation.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source whole15 reference guidance accepted, retaining both covered-head/sacrifice and nototherwise singledout explanations. Depends on495."
+    },
+    {
+      "id": "t10iid",
+      "futureCardId": "clas-2010-ol-t10iid",
+      "marks": 25,
+      "legacyTopic": "10",
+      "canonicalTopic": null,
+      "reason": "Formal relief technique, composition, variety and depth. None of the eight canonical Ordinary headings faithfully covers this art-technique task; not a temple or an emperor-identification question.",
+      "status": "CANONICAL_FILING_GAP",
+      "sourceContractDisposition": "Source25 explicitly divides15variety/10depth. Full two-clause guidance and original image required; formalart canonical gap and splitcontract stillpending. Do not assign prices to individual poses."
+    },
+    {
+      "id": "t10iiic",
+      "futureCardId": "clas-2010-ol-t10iiic",
+      "marks": 25,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Comparison of Roman amphitheatre architecture, Colosseum and the pictured Pompeii venue.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source25(9,8,8), three significant differences, no published examples. Open-response scoring contract remains pending; no invented examples or confidence-only shortcut."
+    },
+    {
+      "id": "t10ivb",
+      "futureCardId": "clas-2010-ol-t10ivb",
+      "marks": 10,
+      "legacyTopic": "10",
+      "canonicalTopic": "classical-studies-ordinary-power-and-identity",
+      "reason": "Identification of the two historical rulers in the Alexander/Darius battle image; no mythological identification.",
+      "status": "ACCEPTED_OWN_ASK_UMBRELLA",
+      "sourceContractDisposition": "Source10(5,5) accepted. Independently verified Darius is centralchariot and Alexander is mountednearlefttree; the scheme list is reversed relative to question order. Two separatelypriced clauses may retain eachown5marks with exact source wording/context; audit/runtime split acceptance separate."
+    },
+    {
+      "id": "t10ivc",
+      "futureCardId": "clas-2010-ol-t10ivc",
+      "marks": 15,
+      "legacyTopic": "10",
+      "canonicalTopic": null,
+      "reason": "Mosaic-making craft technique, preparation of the base and tesserae. No faithful canonical art-technique heading; do not infer a political task from the image dependency.",
+      "status": "CANONICAL_FILING_GAP",
+      "sourceContractDisposition": "Source whole15 reference guidance accepted, preserving both basepreparation andlayingtesserae. Canonical arttechnique gap and495 remain."
+    },
+    {
+      "id": "t10ivd",
+      "futureCardId": "clas-2010-ol-t10ivd",
+      "marks": 15,
+      "legacyTopic": "10",
+      "canonicalTopic": null,
+      "reason": "Artistic depiction of tumult and terror through composition, expression and colour. The actual ask is formal artwork analysis, not a named ruler or historical campaign; no faithful existing art-analysis heading.",
+      "status": "CANONICAL_FILING_GAP",
+      "sourceContractDisposition": "Source whole15 reference guidance accepted with both tumultandterror mandatory and entire unpriced illustrationlist. Canonical formalartanalysis gap and495 remain."
+    }
+  ],
+  "canonicalFilable": 6,
+  "canonicalGaps": 3,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "readerAComparedAfterBlindFreeze": true,
+  "filingAgreement": "9/9 including all3gaps",
+  "sourceTextChecks": "All9fullquestions match own croptext modulo whitespace; all9completeguidance rows equal own scheme croptext modulo whitespace.",
+  "figureIdentity": {
+    "centralFigureInChariot": "Darius",
+    "manOnHorsebackNearTree": "Alexander",
+    "method": "Actually inspected original PhotographH; independently browsed government heritage catalogue and Oxford commentary. Mapping is an inference from those explicit positional descriptions and original image, not the SEC list order.",
+    "sources": [
+      {
+        "url": "https://catalogo.cultura.gov.it/detail/HistoricOrArtisticProperty/1500572905",
+        "summary": "Government catalogue describes a drawing after the same House of the Faun mosaic (MANN10020): Alexander mounted on the left with the leafless tree behind; Darius standing near the centre in his chariot."
+      },
+      {
+        "url": "https://www.cabinet.ox.ac.uk/alexander-mosaic-0",
+        "summary": "Oxford commentary identifies the same accession10020 and describes Alexander on the left charging toward Darius on the right in a turning chariot."
+      }
+    ]
+  },
+  "examScope": "LegacyTopic10 remains anytwo50markquestions/100exammarks. These9separatelypriced source tasks total155optional practice marks; never report155asone exam attempt.",
+  "remaining": [
+    "Audit supported allocation and splitcontracts",
+    "Three faithful canonical artheading gaps",
+    "Concrete source-bound runtimeobjects and verification",
+    "Approveddesign fourmodes and finalrelease/native checks"
+  ]
+}

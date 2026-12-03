@@ -1,0 +1,126 @@
+{
+  "at": "2026-12-02T18:03:04.191101+00:00",
+  "status": "FOUR_FILABLE_SOURCE_OBJECTS_ACCEPTED_PANTHEON_SCORING_REJECTED_NINE_FILINGS_PENDING",
+  "draftSha256": "68e08ac6a1384ef74c314d2bd7ac0e34344f6689258f9f31dccff7d987c03dc0",
+  "sourceRecordsSha256": "1b7bee85bf545460a12ad45117655e26ca8b004fd6088fa6645ea1211309aeb2",
+  "originalPdfHashes": 3,
+  "unchangedAcceptedCropHashes": 38,
+  "exactReaderBindings": 69,
+  "cards": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "marks": 20,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "marks": 30,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": false
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "marks": 25,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "marks": 30,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "marks": 10,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true,
+      "sourceAssessmentAccepted": true
+    }
+  ],
+  "currentlyFilableSourceAccepted": [
+    "clas-2010-hl-t10ic",
+    "clas-2010-hl-t10iia",
+    "clas-2010-hl-t10iib",
+    "clas-2010-hl-t10iiib"
+  ],
+  "currentlyFilableOptionalMarks": 45,
+  "priorActualVisualReview": "classical-2010-higher-roman-independent-20261202.json",
+  "visualScope": "Same38exact accepted source regions; inherited23actually inspected original/source images. No new runtime screenshot or repeated visual inspection claimed.",
+  "pantheonDecision": "Reject three compound example strings as three priceable claims. Four response awards8+8+7+7 cannot be mapped to the three source prose chunks, nor to invented fragments of them. Preserve complete conditional affirmative guidance, general valid-other instruction and four supported response slots. Neutral valid-point assessment must allow reasoned disagreement without fabricating negative examples. Audit owns the isolated responseSlotsOnly implementation.",
+  "remainingRequirements": [
+    "Authoring-only notes must never reach students.",
+    "Concrete no-example20 must use the reviewed unlistedAnswersOnly contract and retain all source guidance.",
+    "Nine art/material-culture filings remain pending the separately claimed shared heading dependency.",
+    "All13 other source-assessment shapes accepted within their existing published boundaries; this is not runtime/canonical/approved-design/live acceptance.",
+    "Owner must replay all25audit categories/section11 and actual card routes after integration."
+  ]
+}

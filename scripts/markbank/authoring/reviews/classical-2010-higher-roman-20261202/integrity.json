@@ -1,0 +1,36 @@
+{
+  "base": "1d69e6f20c4483810f0d9d6a0f907b3263fc04db",
+  "cards": 680,
+  "priorFullObjectsAndOrderExact": 666,
+  "additions": [
+    "clas-2010-hl-t10ia",
+    "clas-2010-hl-t10ib",
+    "clas-2010-hl-t10ic",
+    "clas-2010-hl-t10iia",
+    "clas-2010-hl-t10iib",
+    "clas-2010-hl-t10iic",
+    "clas-2010-hl-t10iiia",
+    "clas-2010-hl-t10iiib",
+    "clas-2010-hl-t10iiic",
+    "clas-2010-hl-t10iiid",
+    "clas-2010-hl-t10iva",
+    "clas-2010-hl-t10ivb",
+    "clas-2010-hl-t10ivc",
+    "clas-2010-hl-t10ivd"
+  ],
+  "sourceClaims": 50,
+  "sourceBindings": 69,
+  "originalPDFs": 3,
+  "newFigures": [
+    "classical-studies-2010-hl-photograph-e",
+    "classical-studies-2010-hl-photograph-f",
+    "classical-studies-2010-hl-photograph-g",
+    "classical-studies-2010-hl-photograph-h"
+  ],
+  "priorHeadingMeaningAndJoinsExact": 666,
+  "allOtherSubjectHeadingsExact": true,
+  "explicitNewArtFilings": 9,
+  "emptyExampleResponseSlots": "four8/8/7/7",
+  "visualAccepted": false,
+  "released": false
+}

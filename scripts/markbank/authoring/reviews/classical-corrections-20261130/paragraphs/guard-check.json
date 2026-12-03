@@ -1,0 +1,5 @@
+{
+  "idempotence": true,
+  "unrelatedManualScoringRetained": true,
+  "invalidInputProbesRejected": 4
+}

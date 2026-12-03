@@ -1,0 +1,32 @@
+[
+  {
+    "id": "clas-2010-hl-t1i",
+    "wordsExact": true,
+    "blankLineBoundariesPreserved": true,
+    "bulletGlyphMapping": "PDF Symbol private-use U+F0B7 to equivalent displayed bullet U+2022"
+  },
+  {
+    "id": "clas-2010-hl-t1iib",
+    "wordsExact": true,
+    "blankLineBoundariesPreserved": true,
+    "bulletGlyphMapping": null
+  },
+  {
+    "id": "clas-2010-hl-t1iiia",
+    "wordsExact": true,
+    "blankLineBoundariesPreserved": true,
+    "bulletGlyphMapping": null
+  },
+  {
+    "id": "clas-2010-hl-t1iiib",
+    "wordsExact": true,
+    "blankLineBoundariesPreserved": true,
+    "bulletGlyphMapping": null
+  },
+  {
+    "id": "clas-2010-hl-t1iv",
+    "wordsExact": true,
+    "blankLineBoundariesPreserved": true,
+    "bulletGlyphMapping": null
+  }
+]

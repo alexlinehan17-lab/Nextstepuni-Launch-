@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-02T17:30:42.366160+00:00",
+  "reviewer": "Codex audit terminal",
+  "scope": "Eight 2010 Higher Plato source-only whole-response drafts; 200 optional marks, original select two of four 50-mark questions/100 preserved as examination evidence.",
+  "verdict": "source, own-question boundaries, scoring contract and blind filing accepted; runtime/design/live separate",
+  "draftSha256": "73cd18ec4818607b532533787d65ec6b1a6515e0403ae2130e6c663449917e71",
+  "sourceRecordsSha256": "457668218760fbbbbb14d057ee9343a1b87c55d43b05dc60defbd163a4d0f332",
+  "pdfsReplayed": 2,
+  "cropHashesReplayed": 21,
+  "sourceRowsMatched": 17,
+  "exactReaderBindings": 29,
+  "actuallyViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/paper-06.png",
+      "sha256": "912a98254671f9b09fb8a2d992877fd6bae90f6642c69da055ffb9dbe6379bda"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/scheme-17.png",
+      "sha256": "dd713627288ff3ca74e419589c90d47799f36996d9473561a4ad72c7094f582c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/scheme-18.png",
+      "sha256": "f7f333208ecae8e1850a0ca639f6763c6412a0a3f1f679c9bf3bc434ba6b088b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/scheme-19.png",
+      "sha256": "5559a990d9e8dd5470fc685daaff46d02d2c2eb1c33e66419db09d049b7cf4a2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/t9ia-review.png",
+      "sha256": "eb58a2b8568db53c20395a27d4134467d12b9780ebc07a6ebbb92fcd56be5c5b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9ib-review.png",
+      "sha256": "893433397f25ba9e585f60cbd88a3e863f38e5d6dca405d46cba00d855b46dd2"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iia-review.png",
+      "sha256": "4a2210bdf702557c3278667ca7fb5aeef7c25d03cc15a280bb431e79f108bacf"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iib-review.png",
+      "sha256": "ed6e5b804a63311b13580e0b36db65c1af3688487e27da374615bf7b6424ba42"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iic-review.png",
+      "sha256": "193ac3a0b953790d6b9b5a40376e182e5c664c676c201ecd9a5ec114e148882d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iiia-review.png",
+      "sha256": "9d74cc4534a01d0ff85c330c00ecfdf8dad99505b524d16d8dfe693e9d3db09c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iiib-review.png",
+      "sha256": "273a79313afb6fbcfce7cabc4435770723b5d717389dce94d9594763532da348"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../t9iv-review.png",
+      "sha256": "49fa7037813b4468da23bc4541960b0c718492316cf33dda2a9005b244191ffa"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-plato-next-20261202/crop-successor/../general-valid-points.png",
+      "sha256": "871c5aeb28a9191f853c321e92d10062628fe3d8aabdf1b977d9921b9cb7c84c"
+    }
+  ],
+  "sourceFindings": [
+    "All eight own questions, original totals and complete own guidance retained. No adjacent task or answer in any crop.",
+    "Named Republic, Cave and role-of-women phrases supply necessary context without repeating a preceding outline task or its answer.",
+    "Corrected shared overlap crop has a clean white boundary; the original instruction remains available on both i(a) and i(b), without the neighbouring answer.",
+    "All rows unpriced under opt-in whole-response reference contract; no invented allocation or part ticks.",
+    "Full general valid-other-points instruction preserved on every card."
+  ],
+  "filing": {
+    "readerBFrozenBeforeA": true,
+    "readerBSha256": "c50a127bf2799a316026034b99d42c3576a9d1e40b6a2387c07a6ddc81fe9cc2",
+    "readerASha256": "e94fd6c4f93189b13dae5315a933f76226cf6fe73d56527fa4987b8a68c0af9f",
+    "agreement": 8,
+    "heading": "classical-studies-higher-philosophy",
+    "legacyTopic": "9"
+  },
+  "runtimeRequirements": [
+    "Preserve original paragraph break before Socrates does allow in i(a) and before On the other hand in (iv), inside the same unpriced guidance row. Recheck words and sources after this whitespace-only adjustment.",
+    "Verify exact-source canonical generation, 0/0 confidence grading without part controls, own readers after reveal, complete guidance readable in approved phone/laptop light/dark."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

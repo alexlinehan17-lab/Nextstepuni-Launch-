@@ -1,0 +1,143 @@
+{
+  "reason": "Exact source extraction evidence retains original whitespace; executable/data/documentation files still pass git diff --check. No source text normalized to silence lint.",
+  "files": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/alcibiades-named-context.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/alcibiades-named-context.txt",
+      "sha256": "74fa24db27a1e471ad3c8ab21ffef95e6e2c2f9d405f5c1f227336d4213c1060",
+      "bytes": 49
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/battle-context.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/battle-context.txt",
+      "sha256": "d542a9d79e62202cc84eee3ebfc4baf56dda203af890c4786d6998df51ecdcd8",
+      "bytes": 54
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/general-valid-points.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/general-valid-points.txt",
+      "sha256": "4deda712dd65cc1b51fe69232cbb93564e07bb37673d151291d326db1134544b",
+      "bytes": 64
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/initial-named-context/alcibiades-named-context.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/initial-named-context/alcibiades-named-context.txt",
+      "sha256": "a6763ca9860b3fd3b39c231674b52b64c9d0480c06d7f90ae0cc28567faaf829",
+      "bytes": 47
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/original-scheme-text.txt",
+      "source": "scripts/markbank/authoring/reviews/classical-2010-higher-roman-20261202/original-scheme-text.txt",
+      "sha256": "d27c472bcc10c08f36fcb06880f7658df1feef57744e1713483208e3e6c94378",
+      "bytes": 43905
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/paper-02.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/paper-02.txt",
+      "sha256": "a70af4b4c077432c9d4c7762cf5c42adf4522faffdae52eaf949bdee4919acb0",
+      "bytes": 2598
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/scheme-03.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-03.txt",
+      "sha256": "8f269889ce3ad966abc911f4ade138c9dc176cb1e97cf52edca689248c4e46aa",
+      "bytes": 2382
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/scheme-04.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-04.txt",
+      "sha256": "f46e0fd9739f37ac7816f1fb094219fe0c2ede0ae7a0aacc2c6b3f8a1d6925c0",
+      "bytes": 2313
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/scheme-05.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/scheme-05.txt",
+      "sha256": "dfbaf6516fea4054b8a22f4de927aaef57eb971282f86901da83f61360f96da0",
+      "bytes": 2579
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1i-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1i-question.txt",
+      "sha256": "6062b41e14e781a4ecd9b2bc8f90b8513418d7caeeed2c01e8c921ceeeaa5574",
+      "bytes": 295
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1i-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1i-scheme-1.txt",
+      "sha256": "ddc2c84bfdd1a358b239e7ebcbb6e8884cf98424084725e232f1f78518057f72",
+      "bytes": 1970
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iia-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iia-question.txt",
+      "sha256": "8234fa3323dd395611261f8d480a879904b4f98712f44038bf6aeea9701f4a7b",
+      "bytes": 133
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iia-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iia-scheme-1.txt",
+      "sha256": "27e81cc6315fd21eaef9b807e97f239ffa072dc8e04e82a1f573d1b2052959df",
+      "bytes": 307
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iia-scheme-2.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iia-scheme-2.txt",
+      "sha256": "7deb8b882da3b40b11c3e92427666e9e08db7d503b5cc653115578d8b9f5ef7d",
+      "bytes": 461
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iib-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iib-question.txt",
+      "sha256": "9e6400779e27583057aa629cbc07c19961e4525ace5a11ee192f010e295677e7",
+      "bytes": 74
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iib-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iib-scheme-1.txt",
+      "sha256": "1af32caba62fca15586d9e6e36df0325ab3837685059797dae2d0f56dce67dde",
+      "bytes": 540
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iiia-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiia-question.txt",
+      "sha256": "f7f896ff4c2ef07b5e88403f86e23d04669ed955159d7b676e3294875171a733",
+      "bytes": 42
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iiia-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiia-scheme-1.txt",
+      "sha256": "749e9cb85e58135c9ebca3d42195603a789342016f4fe2de5191d5b60ccc0227",
+      "bytes": 297
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iiib-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiib-question.txt",
+      "sha256": "f52497050491733bdb06b137f151bf74feee1593f047fe8b92426165bf8933c6",
+      "bytes": 78
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iiib-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iiib-scheme-1.txt",
+      "sha256": "8c28f94ea009367e24f784a862362cf93b69c73ecf7e1fa5fe58d6cbabb5ce6b",
+      "bytes": 384
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iv-question.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iv-question.txt",
+      "sha256": "de6cd980de084dc48796d2bf66fc6be2ac48b65a3b4fba3acc6960bed23328da",
+      "bytes": 315
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iv-scheme-1.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iv-scheme-1.txt",
+      "sha256": "8e67e5fdad4ff8c78665c13e8ebd2f7f0e747e0b633ff26e4d39cfd42b62968e",
+      "bytes": 609
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/t1iv-scheme-2.txt",
+      "source": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/t1iv-scheme-2.txt",
+      "sha256": "64a4eb3f2ba769dcba4de960f327466c4fa815d3718b56a82636f2621a3269b4",
+      "bytes": 516
+    }
+  ]
+}

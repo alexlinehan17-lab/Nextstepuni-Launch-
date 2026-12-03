@@ -1,0 +1,26 @@
+✔ accepts exact source parity at 16346 cards (82.314917ms)
+✔ accepts exact source parity at 16388 cards (86.531708ms)
+✔ rejects missing deck (45.7355ms)
+✔ rejects duplicate deck (42.146792ms)
+✔ rejects same total but substituted full object (48.627083ms)
+✔ rejects duplicate identity (48.671791ms)
+✔ rejects stale advertised size (46.799834ms)
+✔ rejects loaded count detached from captured objects (45.687333ms)
+✔ rejects wrong listening count (43.356542ms)
+✔ rejects missing menu route (45.033334ms)
+✔ rejects topic resolves different cards (43.698458ms)
+✔ rejects missing Studio route (43.110583ms)
+✔ rejects missing route evidence (47.025042ms)
+✔ rejects different menu heading (43.10775ms)
+✔ rejects different card filing (46.472417ms)
+✔ rejects different Studio structure (41.917666ms)
+✔ rejects invalid source counts even when the approved capture repeats them (41.82525ms)
+✔ copies Classical registry and manifest changes only (14.680459ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 900.125125

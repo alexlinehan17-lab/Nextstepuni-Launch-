@@ -1,0 +1,221 @@
+{
+  "at": "2026-12-02T18:21:30.812465+00:00",
+  "status": "ALL14_SOURCE_ASSESSMENT_CONTRACTS_ACCEPTED_THREE_CANONICAL_ID_CORRECTIONS_REQUIRED",
+  "draftSha256": "a88d5b6f836361f319f7e8e19b51aa1f4d6da4b33b24bd636709a02edc690533",
+  "previousDraftSha256": "68e08ac6a1384ef74c314d2bd7ac0e34344f6689258f9f31dccff7d987c03dc0",
+  "sharedContractCommit": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+  "sharedHeadingCommit": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "exactUnchangedCards": 13,
+  "onlyChangedCard": "clas-2010-hl-t10iic",
+  "sourceChanges": "Only the declared empty options/responseSlotsOnly and source-only notes; exact all questions, prose, totals, contexts, figures and69bindings.",
+  "originalPdfHashes": 3,
+  "unchangedAcceptedCropHashes": 38,
+  "exactReaderBindings": 69,
+  "cards": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "marks": 20,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "marks": 30,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "marks": 25,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "marks": 15,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "marks": 30,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "marks": 5,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "marks": 10,
+      "exactQuestionAndRows": true,
+      "exactOwnReaderBindings": true
+    }
+  ],
+  "pantheonAssessment": "Complete conditional prose remains unpriced; four distinct supported response slots at8,8,7,7. No prescribed agreement stance, invented negative model, priced prose fragments or whole-total fallback. Exact shared f352 contract inspection and its retained311test proof cover generic behavior; concrete runtime/approved-design interactions still required.",
+  "canonicalFilings": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "One required matching task identifies the mixed urban plan and its material structures, including forum, colonnades and fort; no single temple/performance label covers the whole ask."
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask identifies Orientalising urban architectural features, including street decoration and spaces beyond temples."
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "headingId": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask describes the Temple of Bel and its enclosure; retain the more specific existing temple heading."
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "headingId": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Own ask explicitly identifies the responsible emperor; retain prior source-based emperor-identity adjudication."
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "headingId": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask describes the Pantheon exterior; keep the specific existing temple heading."
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "headingId": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask evaluates the Pantheon interior, with complete conditional original prose; keep the temple heading."
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask identifies the pictured architectural/sculptural monument; historical imperial setting is not a request for ruler/conquest knowledge."
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "headingId": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Own ask concerns the conquest commemorated by the column; keep the specific political/military heading."
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask describes continuous narrative in sculpture and how it works, rather than retelling the depicted conquest."
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask evaluates the sculptor's perspective technique."
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask identifies a Pompeian wall-painting style."
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask describes formal features of the painting style; theatrical scenery is a visual feature, not a Greek Drama task."
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Own ask explains the decorative spatial purpose of domestic painting."
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "headingId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Open choice and reasoned appreciation of another painting, with no required mythological or political subject."
+    }
+  ],
+  "freshBlindSha256": "1b7766670f9afb333fc508aa0a9b73bc1ab1fc529b1dea33383799886bec0508",
+  "freshReaderAExactAgreement": 11,
+  "semanticHeadingAgreement": 14,
+  "invalidReaderAIds": [
+    {
+      "id": "clas-2010-hl-t10ic",
+      "acceptedCanonicalId": "classical-studies-higher-temples",
+      "readerAId": "classical-studies-higher-temples-and-buildings"
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "acceptedCanonicalId": "classical-studies-higher-temples",
+      "readerAId": "classical-studies-higher-temples-and-buildings"
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "acceptedCanonicalId": "classical-studies-higher-temples",
+      "readerAId": "classical-studies-higher-temples-and-buildings"
+    }
+  ],
+  "artFilings": 9,
+  "templeFilings": 3,
+  "powerFilings": 2,
+  "priorActualVisualReview": "classical-2010-higher-roman-independent-20261202.json",
+  "visualScope": "Replayed all38unchanged source crop hashes and3originalPDFs; inherited23actually inspected source/original images. No repeated inspection or runtime screenshot claim.",
+  "remainingRequirements": [
+    "Owner must retain frozen ReaderA and correct the three nonexistent temple IDs in an explicit successor before authoring.",
+    "Only the checked central art heading may be used, with these nine explicit own-ask filings; no whole Topic10 inference.",
+    "Source-only authoring notes stay out of student content. Generated runtime must retain perOption equal to first published step as required by its type/factory.",
+    "Carry only the isolated shared dependencies, regenerate canonically against actual owner base, preserve allpriorobjects, and pass all25audit categories/section11/source/design/current-main/live checks."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

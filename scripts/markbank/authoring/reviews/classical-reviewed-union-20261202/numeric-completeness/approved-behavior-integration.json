@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-03T08:11:06.969855+00:00",
+  "sourceHead": "c3c73a00ad269ccb39c32fe524901d4518c7c8e7",
+  "ownerCommit": "3721e24dc4844ae59f4eb1e41e17f33787237206",
+  "sourceSessionSha256": "c623d460e08d3653bf4949fbb8199ac1d3109439a1362e3b823633ed4dd8e29b",
+  "qaSessionBefore": "83f3218d5a2e633556d99c3001782a7881d587bb5798af25adab4dd677901d27",
+  "qaSessionAfter": "7386854036e360201fd4f60bd404675db6e79bb4a0b38eb42812a17b1b29b2c6",
+  "changes": [
+    {
+      "old": "export function committedRoute(\n  card: SecCard,\n  claims: Record<string, RowClaim>,\n  picks: Record<string, number[]> = {},\n): string | null {\n  if (!isPointCard(card)) return null;\n  // A ticked point commits first, so reopened work keeps the route its ticks\n  // were scored on; a menu pick commits only where nothing is ticked.\n  for (let i = 0; i < card.rows.length; i++) {\n    const r = card.rows[i];\n    if (r.route && isClaimed(claims, rowId(r, i))) return r.route;\n  }\n  for (let i = 0; i < card.rows.length; i++) {\n    const r = card.rows[i];\n    const id = rowId(r, i);\n    if (r.route && menuPicks(r, picks, id) > 0) return r.route;\n  }\n  return null;\n}\n\n",
+      "new": "export function committedRoute(\n  card: SecCard,\n  claims: Record<string, RowClaim>,\n  picks: Record<string, number[]> = {},\n): string | null {\n  if (!isPointCard(card)) return null;\n  // A ticked point commits first, so reopened work keeps the route its ticks\n  // were scored on; a menu pick commits only where nothing is ticked.\n  for (let i = 0; i < card.rows.length; i++) {\n    const r = card.rows[i];\n    if (r.route && !r.parts?.length && isClaimed(claims, rowId(r, i))) return r.route;\n  }\n  // Component controls store their awards under the part IDs, not the row.\n  // Positive credit commits that route; clearing every part to zero releases it.\n  for (let i = 0; i < card.rows.length; i++) {\n    const r = card.rows[i];\n    if (r.route && partsMarksClaimed(r, rowId(r, i), claims) > 0) return r.route;\n  }\n  for (let i = 0; i < card.rows.length; i++) {\n    const r = card.rows[i];\n    const id = rowId(r, i);\n    if (r.route && menuPicks(r, picks, id) > 0) return r.route;\n  }\n  return null;\n}\n\n/** Numeric controls need an explicit valid award, including a deliberate zero.\n * Unchecked points and unchosen menu options retain their existing meaning. */\nexport function numericPlacementComplete(\n  card: SecPointCard,\n  claims: Record<string, RowClaim>,\n  picks: Record<string, number[]> = {},\n): boolean {\n  if (!showsRowMarks(card)) return true;\n  const awarded = (id: string, permitted: number[]) => claims[id] === 'yes'\n    || (typeof claims[id] === 'number' && permitted.includes(claims[id] as number));\n  const numeric = (row: MarkRow) => Boolean(row.parts?.length || row.permittedMarks?.length);\n  const complete = (row: MarkRow, id: string) => {\n    // A published dependency can make this control unavailable and worth zero.\n    if (row.dependsOn && (claims[row.dependsOn] ?? 'no') === 'no') return true;\n    if (row.parts?.length) return row.parts.every(part => awarded(partClaimId(id, part.id), part.permittedMarks));\n    return !row.permittedMarks || awarded(id, row.permittedMarks);\n  };\n  const rows = card.rows.map((row, i) => ({ row, id: rowId(row, i) }))\n    .filter(({ row }) => !isNoticeRow(row, card.rows) && numeric(row));\n  if (!rows.filter(({ row }) => !row.route).every(({ row, id }) => complete(row, id))) return false;\n  if (card.questionBonus && numeric(card.questionBonus)\n    && !complete(card.questionBonus, card.questionBonus.id)) return false;\n  const routed = rows.filter(({ row }) => row.route);\n  if (!routed.length) return true;\n  const route = committedRoute(card, claims, picks);\n  if (route) return routed.filter(({ row }) => row.route === route).every(({ row, id }) => complete(row, id));\n  // A completely assessed zero-credit route has no positive claim to commit it.\n  // It is still assessed; untouched alternative routes need no invented zero.\n  return [...new Set(routed.map(({ row }) => row.route))].some(candidate =>\n    routed.filter(({ row }) => row.route === candidate).every(({ row, id }) => complete(row, id)));\n}\n\n"
+    },
+    {
+      "old": "  const suggested = assessmentCard\n    ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'\n      : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)\n    : 'shaky';\n  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)\n    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {\n      const value = claims[partClaimId(row.id, part.id)];\n      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));\n    })));\n  const reportAssessment = embedded?.onAssessment;\n  useEffect(() => {\n    if (!reportAssessment || !card) return;\n    reportAssessment({\n      cardId: card.id, grade: suggested, marksClaimed: allocationPlacementPending ? 0 : got,\n      marksAvailable: allocationPlacementPending ? 0 : reportableTotal(card), touched: schemeInteracted && !allocationPlacementPending,\n    });\n  }, [reportAssessment, card, suggested, got, schemeInteracted, allocationPlacementPending]);\n",
+      "new": "  const allocationPlacementPending = Boolean(assessmentCard && isPointCard(assessmentCard)\n    && assessmentCard.rows.some(row => isPublishedAllocationRow(row) && row.parts!.some(part => {\n      const value = claims[partClaimId(row.id, part.id)];\n      return value !== 'yes' && !(typeof value === 'number' && part.permittedMarks.includes(value));\n    })));\n  const numericAssessmentPending = Boolean(assessmentCard && isPointCard(assessmentCard)\n    && !numericPlacementComplete(assessmentCard, claims, picks));\n  const assessmentPending = numericAssessmentPending || allocationPlacementPending || Boolean(assessmentCard && isRubricCard(assessmentCard)\n    && assessmentCard.rubric.system === 'politics' && !politicsPlacementComplete(assessmentCard.rubric, rubricScores));\n  const suggested = numericAssessmentPending ? 'shaky' : assessmentCard\n    ? mathematicsCard ? got === total ? 'got' : got > 0 ? 'shaky' : 'missed'\n      : isRubricCard(assessmentCard) ? suggestRubricGrade(assessmentCard, rubricScores) : suggestGrade(assessmentCard, rowClaims, picks)\n    : 'shaky';\n  const reportAssessment = embedded?.onAssessment;\n  useEffect(() => {\n    if (!reportAssessment || !card) return;\n    reportAssessment({\n      cardId: card.id, grade: suggested, marksClaimed: assessmentPending ? 0 : got,\n      marksAvailable: assessmentPending ? 0 : reportableTotal(card), touched: schemeInteracted && !assessmentPending,\n    });\n  }, [reportAssessment, card, suggested, got, schemeInteracted, assessmentPending]);\n"
+    },
+    {
+      "old": "import PoliticsRubricPanel, { politicsMarks, type PoliticsScoreId } from './PoliticsRubricPanel';",
+      "new": "import PoliticsRubricPanel, { politicsMarks, type PoliticsScoreId } from './PoliticsRubricPanel';\nimport { politicsPlacementComplete } from './politicsScoring';"
+    },
+    {
+      "old": "  const placementPending = allocationPlacementPending || Boolean(",
+      "new": "  const placementPending = assessmentPending || Boolean("
+    },
+    {
+      "old": "marksClaimed: allocationPlacementPending ? 0 : got, marksAvailable: referenceAnswer || allocationPlacementPending ? 0 : total",
+      "new": "marksClaimed: assessmentPending ? 0 : got, marksAvailable: referenceAnswer || assessmentPending ? 0 : total"
+    },
+    {
+      "old": "marksClaimed: allocationPlacementPending ? 0 : memberGot,",
+      "new": "marksClaimed: assessmentPending ? 0 : memberGot,"
+    },
+    {
+      "old": "marksAvailable: allocationPlacementPending ? 0 : reportableTotal(member),",
+      "new": "marksAvailable: assessmentPending ? 0 : reportableTotal(member),"
+    },
+    {
+      "old": "card, got, hasCombinedListeningAssessment, listeningAssessmentCards, allocationPlacementPending,",
+      "new": "card, got, hasCombinedListeningAssessment, listeningAssessmentCards, assessmentPending,"
+    },
+    {
+      "old": ": allocationPlacementPending ? 'Assessment not finished.",
+      "new": ": assessmentPending ? 'Assessment not finished."
+    },
+    {
+      "old": "commit(allocationPlacementPending ? 'shaky' : suggested)",
+      "new": "commit(assessmentPending ? 'shaky' : suggested)"
+    },
+    {
+      "old": "                      : isRubricCard(assessmentCard)\n                        ? placementPending",
+      "new": "                      : numericAssessmentPending && !allocationPlacementPending\n                        ? <>Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.</>\n                      : isRubricCard(assessmentCard)\n                        ? placementPending"
+    }
+  ],
+  "frameStylesUnchanged": true,
+  "neverMergeQA": true,
+  "scope": "Numeric completeness behavior through existing approved SessionScreen. Exact final generated686deck; preserve published allocation guard. Separate native acceptance not claimed."
+}

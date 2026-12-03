@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T18:29:08.820163+00:00",
+  "base": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "finding": "Actual original scheme reader in run46935744400 shows a paragraph break before At the other extreme.",
+  "changedCard": "clas-2010-ol-t9iiib",
+  "predecessor": "pre-wealth-paragraph-drafts.json",
+  "predecessorSha256": "2a7b1f7f34da933a893269fab36d388443614d0840afc053cc8ed881be09b4b2",
+  "successorSha256": "12a7af091b93298c038d4625820e58d651d9cea3b6e03fb4a5ff1c1035fa4070",
+  "transformation": "Restore only the original paragraph break before At the other extreme within the same unpriced guidance row. All words, marks, source bindings and other cards remain exact.",
+  "wordSequenceExact": true,
+  "visualSuccessorPending": true
+}

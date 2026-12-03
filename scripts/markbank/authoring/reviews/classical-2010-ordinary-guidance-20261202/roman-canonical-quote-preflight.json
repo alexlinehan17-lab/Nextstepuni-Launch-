@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-02T16:49:06.372Z",
+  "scope": "Unchanged schemeText matcher against original SEC PDF text, read-only; no runtime generation or guard exception.",
+  "extraction": "PyMuPDF19originalpages; pdftotext was unavailable, initial command failed without producing output.",
+  "sourceSha256": "4e41ab144e5ba9d636256a2886dcfb65994da17b158ac9474e181f77225ee964",
+  "draftSha256": "9eeb1fce0d96d1aeaa4470749594d80b15fa756e297de1378fa7565a187ad64c",
+  "results": [
+    {
+      "id": "clas-2010-ol-t10ib",
+      "claims": [
+        {
+          "claim": "10 marks.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "Plays, pantomimes, concerts were all performed as were gladiatorial shows in the East.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "claims": [
+        {
+          "claim": "10 marks.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "Any two differences either in design or in function.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "claims": [
+        {
+          "claim": "15 marks.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "Augustus is shown with his head covered as he is the one going to offer sacrifice. He is in no other way singled out or made to appear more important.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10ivc",
+      "claims": [
+        {
+          "claim": "15 marks.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "A clear description including the preparation of the base and the laying of the tesserae.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10ivd",
+      "claims": [
+        {
+          "claim": "15 marks.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "Candidates must cover both “tumult” and “terror” basing answers on the mosaic with its confusion of men and horses, the emotions seen on the faces, the forest of spears, the dramatic colours.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-chariot",
+      "claims": [
+        {
+          "claim": "Darius.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-horseback",
+      "claims": [
+        {
+          "claim": "Alexander",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10iid-variety",
+      "claims": [
+        {
+          "claim": "15 for variety;",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "The different positions and poses of the characters lend variety as they face different ways and hold their arms differently.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t10iid-depth",
+      "claims": [
+        {
+          "claim": "10 for depth.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "The use of low relief and the contrast with high relief gives depth.",
+          "passesCanonicalMatcher": true
+        },
+        {
+          "claim": "NB Answers may contain valid points other than those listed.",
+          "passesCanonicalMatcher": true
+        }
+      ]
+    }
+  ]
+}

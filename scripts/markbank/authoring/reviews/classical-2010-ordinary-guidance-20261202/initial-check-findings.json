@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T17:01:18.633625+00:00",
+  "canonicalFirst": "648built/10dropped for standalone allocation-only rows; retainedinitial-canonical.log andinitial-atlas.log; source-onlyparagraphsuccessor resolves withoutguardrelaxation.",
+  "firstFullTests": {
+    "passed": 499,
+    "failed": 25,
+    "suites": 14,
+    "log": "initial-tests.log"
+  },
+  "failures": {
+    "coverageGrammar": 1,
+    "newStudyTestMissingCallbackParameter": 10,
+    "newReaderTestsWrongSourceRoleOrNeverResolvingPdfFixture": 14
+  },
+  "fixes": [
+    "Canonical citationQmarker preservedsameoriginaladdresses, strictgrammarunchanged.",
+    "PassVitestit.eachidparameter tostudytest.",
+    "Assert absence/presence ofbothRead/Open originalscheme actions, retainingexactsource regions. ResolvePDFmockasexistingown-reader tests soCropViewcanrender."
+  ],
+  "sourceAnswersAndMarkingUnchanged": true,
+  "next": "Canonicalregeneration/coveragepins,focused36+coverage,configuredtypes/lint; previouslypassingother499checksretained.",
+  "focusedRetest": {
+    "tests": 203,
+    "suites": 2,
+    "passed": true
+  },
+  "configuredTypesFirst": {
+    "errors": 14,
+    "cause": "Source draft section metadata used fullletterorbareTopic, outside existing TopicN(roman) enum. Corrected section addresses using exact original topic/roman prefix; no type/assertion waiver.",
+    "log": "initial-types.log"
+  }
+}

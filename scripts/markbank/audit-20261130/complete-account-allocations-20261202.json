@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-02T19:08:05.699806+00:00",
+  "status": "SHARED_CONTRACT_CHECKED_CONCRETE_CARD_NOT_AUTHORED",
+  "baseCommit": "1c2eaaee4ee029294e8232294b2d5ebd525a34a9",
+  "sourceProposal": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/audit-complete-account-allocation-proposal-20261202.json",
+    "sha256": "ba8560cccbea6159ece84c5fab77ee6922d1fdeec3481beeebf5e0afc950ccf8"
+  },
+  "independentSourceAcceptance": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-higher-athens-next-20261202/owner-complete-account-allocation-review-20261202.json",
+      "sha256": "6c5c9ffad7e29614e2e05745363b10b23472179b23cdc16cecf240e51b1ff454"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2010-higher-athens-complete-account-independent-20261202.json",
+      "sha256": "7e7ccaa9e0a13c14c99d01665c235fb113ac048bf3cb110654fb5bf7e819c5ad"
+    }
+  ],
+  "contract": {
+    "flag": "MarkRow.publishedAllocations:true",
+    "kind": "criterion",
+    "guidance": "Complete original own guidance in row.verbatim, paragraphs preserved and before controls. No event prices or selectable event fragments.",
+    "total": 35,
+    "maxima": [
+      12,
+      12,
+      11
+    ],
+    "parts": "Three unique parts quote only the printed maxima as verbatim; controls use app labels First/Second/Third published allocation. Each explicit integer choice0..max is a user self-assessment, not a source-published descriptor band.",
+    "sourceGuard": "Complete guidance must trace without dash truncation; ordered numeric notation must occur in that guidance. Reject mixed groups/routes/point/ask/open-list contracts, nonnumeric source labels, duplicate parts, incomplete ranges or mismatched totals.",
+    "appInstruction": "Rendered by shared control, separate from the source guidance. No new card practiceNote field.",
+    "state": "Untouched distinct from deliberatezero. No mark-based grade suggestion until allthree explicit allocations placed; user can still choose own grade.",
+    "scoring": "Existing part-claim path; no event mapping/any3of5/Valid point slots/allfivegate/omissioncap/questionTotal fallback."
+  },
+  "validation": {
+    "testsPassed": 306,
+    "suites": 7,
+    "configuredApplicationAndTestTypes": "PASS",
+    "configuredChangedFileLint": "PASS",
+    "generatorSyntax": "PASS",
+    "noAuthoredOrGeneratedCardChanged": true,
+    "meaningfulCases": "0/21/35 totals; invalid/fractional/stale/out-of-range claims;15 malformed contracts; complete guidance; no event buttons; unplaced,zero,partial andfull UI/grade payload.",
+    "logs": [
+      "/tmp/markbank-allocations-tests3.log",
+      "/tmp/markbank-allocations-types3.log",
+      "/tmp/markbank-allocations-lint4.log"
+    ],
+    "earlierFindings": "Test negative-role regex inadvertently matched guidance in each numeric control aria-label; anchored it. Typecheck caught nonexistent practiceNote on fixture; actual app instruction now renders in shared control and is asserted. Lint initially included configured-ignored generator, so configured source lint and generator syntax are recorded separately. Earlier logs retained."
+  },
+  "changedSource": [
+    {
+      "path": "types/markBank.ts",
+      "sha256": "aba59ace53cf6f967a2977c3f9d60d05d4374c793193e1add69f792a5d8422c9"
+    },
+    {
+      "path": "utils/markBankPublishedAllocations.mjs",
+      "sha256": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "7f244038834b62bd85a4f264f72982e25cdec2d5c5ca566a63c2163bd7e11d49"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "ebdba6d8d956a6e6bc60b911f49b966c2c07faa121cbc7d968c57397a91608a2"
+    },
+    {
+      "path": "test/markBankPublishedAllocations.test.tsx",
+      "sha256": "b509ebd706d7225f2204290bfbc92a3c4b563e98c72d3836efa6d842217c78a7"
+    }
+  ],
+  "runtimeCardAccepted": false,
+  "approvedFourModeAccepted": false,
+  "live": false
+}

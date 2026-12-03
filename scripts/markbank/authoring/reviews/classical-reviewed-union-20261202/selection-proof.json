@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-02T22:02:35.589733+00:00",
+  "status": "Prepared source selection only; not generated, committed, released or live",
+  "approvalReceipt": "../classical-design-20261201/alex-total-approvals-20261202.json",
+  "acceptedRepairSource": "906ea667581b8d7b5072714dedde89b2d982e48a",
+  "authoredAdditionSource": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
+  "selectedIds": [
+    "clas-2021-ol-t8iia",
+    "clas-2021-ol-t8iib",
+    "clas-2021-ol-t8iic",
+    "clas-2021-ol-t8iid",
+    "clas-2022-hl-t10ivc",
+    "clas-2022-ol-t3ivb",
+    "clas-2023-hl-q10a",
+    "clas-2023-hl-q10b",
+    "clas-2023-hl-q10c",
+    "clas-2023-hl-q9a",
+    "clas-2023-hl-q9b",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2024-ol-q8c",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-ol-q10a",
+    "clas-2025-ol-q10c",
+    "clas-2025-ol-q10d"
+  ],
+  "cards": 686,
+  "selectedFullObjectsExact": 28,
+  "otherFullObjectsExact": 658,
+  "allIdsAndOrderPreserved": true,
+  "preimageCheck": "All28 target objects equal their accepted abe060 preimages",
+  "selectedSha256": "7c52ed0d1e7e10bdcd06bb6825e06e2d86969dcd7068acc06972a677cf8dff0f",
+  "proposedUnionSha256": "83d89006feb3003ad8061f4538816f41c029f60604a2a9947f520cd5e61f2a07",
+  "approvedTotalChanges": [
+    {
+      "id": "clas-2023-ol-q9a",
+      "before": 4,
+      "after": 10
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "before": 20,
+      "after": 4
+    }
+  ],
+  "remaining": [
+    "Current main integration with whole-subject preservation",
+    "Reproducible authoring helpers and canonical generation",
+    "Exact final tests/CI",
+    "Approved-frame evidence compatibility",
+    "Serialized release and live readback"
+  ],
+  "preparationCorrection": "Initial read treated the 631-card prepared-authored file as a 26-card selection; cardinality assertion stopped before mutation. Corrected to explicit selected IDs in the independent selection receipt."
+}

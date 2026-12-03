@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-02T17:41:46.821839+00:00",
+  "acceptedSourceSha256": "73cd18ec4818607b532533787d65ec6b1a6515e0403ae2130e6c663449917e71",
+  "paragraphSuccessorSha256": "de8471726d9c2da0ca82e62317af7a15665d57ecdc8c17caaac131379fc7927b",
+  "servingReceiptSha256": "c2472dfd0919712eac4a3899912f43f5c130b8910335e0ed732f66f25cf9050c",
+  "auditReceiptSha256": "4353fadce07a53bb8f06ec3d9b8c6be30bf1815fc50460e68b0a1a52df0219e5",
+  "authorFilingsSha256": "e94fd6c4f93189b13dae5315a933f76226cf6fe73d56527fa4987b8a68c0af9f",
+  "blindFilingsSha256": "943bed8e1d71f3078202776442e630b5a2ab466ada874af9db6074884b3305ac",
+  "allEightFilingsAgree": true,
+  "sourcePdfs": 2,
+  "crops": 21,
+  "readerBindings": 29,
+  "originalWordsUnchanged": true,
+  "allNonParagraphFieldsExact": true
+}

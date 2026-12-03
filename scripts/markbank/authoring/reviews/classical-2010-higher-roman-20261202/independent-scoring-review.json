@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-02T18:01:01.247700+00:00",
+  "reviewer": "Codex audit independent exact-object review",
+  "draftSha256": "68e08ac6a1384ef74c314d2bd7ac0e34344f6689258f9f31dccff7d987c03dc0",
+  "sourceRecordsSha256": "1b7bee85bf545460a12ad45117655e26ca8b004fd6088fa6645ea1211309aeb2",
+  "sourceProofSha256": "da81ee1b2e1b9fb22f77d2d1bc6ba0a9e1c9e8353284023df9c6de524078cb3d",
+  "acceptedPriorSourceReviewSha256": "ed313cc06d5d69dcf43cd171d7b830f232ade65b64487893253303e1bc35c09e",
+  "replayedPdfHashes": 3,
+  "replayedReaderBindings": 69,
+  "unchangedAcceptedCropCount": 38,
+  "actualVisualBasis": "Unchanged 38 own crops and 23 actually viewed source images recorded in prior audit-source-assessment-review; no new rendering claimed.",
+  "cards": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "sourceAndBindings": "PASS",
+      "assessment": "REVISE_RESPONSE_SLOTS"
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "sourceAndBindings": "PASS",
+      "assessment": "ACCEPTED_SOURCE_CONTRACT"
+    }
+  ],
+  "currentlyFilableAccepted": [
+    "clas-2010-hl-t10ic",
+    "clas-2010-hl-t10iia",
+    "clas-2010-hl-t10iib",
+    "clas-2010-hl-t10iiib"
+  ],
+  "pantheonDecision": {
+    "status": "Reject the three compound-example selectable options",
+    "reason": "The source publishes four paid responses at8+8+7+7 but does not equate its semicolon/comma chunks with those responses. Three checkboxes collapse dome/opening/coffered ceiling into one priced response; selecting all supplied affirmative guidance yields only23/30 and forces an invented fourth other slot. Splitting the words into individually priced fragments is not justified either.",
+    "requiredContract": "Keep the complete conditional original guidance as unpriced reference text within this fixed30 card, then four independent valid-response slots with printed ordered prices8,8,7,7. Slots count distinct supported points in the student answer, not named prose chunks. No mandatory agreement or invented negative model. Retain the general valid-other instruction and all own readers.",
+    "sharedImplementation": "Audit lane will provide a separately opt-in responseSlotsOnly contract with empty selectable example list, complete verbatim source checking and neutral Valid point slot labels; do not reuse unlistedAnswersOnly, whose source promise is no published examples.",
+    "checksRequired": [
+      "0,8,16,23,30 exact",
+      "duplicate/out-of-range/stale claims ignored",
+      "all original guidance visible",
+      "four slots available for supported agreement or disagreement",
+      "all existing groups unchanged",
+      "approved phone/laptop light/dark review"
+    ]
+  },
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}
