@@ -8,6 +8,9 @@ import { pathToFileURL } from 'node:url';
 const integration = JSON.parse(await readFile('conditional-review-inputs/integration.json'));
 const replay = JSON.parse(await readFile('conditional-review-inputs/replay.json'));
 const cards = JSON.parse(await readFile('conditional-review-inputs/cards.json'));
+assert.equal(cards.length, 1);
+assert.equal(cards[0].id, 'clas-2024-ol-q13');
+assert.deepEqual(cards[0].conditionalMarks.rows.map(row => row.maximumWithoutAll), [15, 14]);
 const hash = data => createHash('sha256').update(data).digest('hex');
 for (const [file, expected] of Object.entries({ ...integration.frame, ...integration.application })) assert.equal(hash(await readFile(file)), expected, file);
 assert.equal(hash(await readFile('conditional-review-inputs/cards.json')), integration.cardsSha256);
@@ -150,9 +153,9 @@ try {
       const checks = conditions.getByRole('checkbox'); assert.equal(await checks.count(), 2);
       assert.equal(await full.isDisabled(), true);
       assert.equal(await groups.nth(0).getByRole('button', { name: /^Award 16 marks/ }).count(), 0);
-      assert.equal(await groups.nth(1).getByRole('button', { name: /^Award 11 marks/ }).count(), 0);
-      await award(0, 15); await award(1, 10); await captureControls('lower-25');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 25 of 50 marks/ : /25 \/ 50 self-assessed marks/);
+      assert.equal(await groups.nth(1).getByRole('button', { name: /^Award 15 marks/ }).count(), 0);
+      await award(0, 15); await award(1, 14); await captureControls('lower-29');
+      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 29 of 50 marks/ : /29 \/ 50 self-assessed marks/);
       await checks.nth(0).click(); assert.equal(await full.isDisabled(), true);
       for (let i = 0; i < 2; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
       await conditions.scrollIntoViewIfNeeded(); await capture(`${name}-one-confirmation`);
@@ -181,7 +184,7 @@ try {
     results.push({ name, card: card.id, width, theme, flow, geometry, expected });
     await writeFile(resolve(output, 'progress.json'), JSON.stringify({ integration, results, errors, writes, images }, null, 2));
   }
-  assert.equal(results.length, 40); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
+  assert.equal(results.length, 8); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
 } catch (error) { errors.push(error.stack || String(error)); if (page) await page.screenshot({ path: resolve(output, 'failure.png') }).catch(() => {}); throw error;
 } finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ integration, results, errors, writes, images, serverLog }, null, 2)); await browser.close(); server.kill('SIGTERM'); }
 console.log(JSON.stringify({ cases: results.length, images: images.length, errors, writes }));

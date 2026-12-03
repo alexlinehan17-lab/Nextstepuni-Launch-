@@ -1,6 +1,6 @@
 {
   "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
-  "sourceCommit": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce",
+  "sourceCommit": "e8f0ebc107b34f18f42c906ec5a900eeeafb8c18",
   "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
   "frame": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
@@ -33,19 +33,23 @@
     "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
     "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
     "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
-    "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916"
+    "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916",
+    "test/fixtures/classicalConditionalAssessment2024.json": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+    "test/conditionalAssessment2024.test.tsx": "e89234a14f00ebefcb4cbec270a132cd24848067dfe7d75a417cc35011e70c4e"
   },
   "application": {
     "components/MarkBank/SessionScreen.tsx": "58f015c78c481624d347a3aa26d96070bd783d198937e53190abba7ab120b16b",
     "types/markBank.ts": "5171e9ff84fd87d3fdd3516b2959287ea605c1fcc96641d58e52deffaab04c57",
     "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32"
   },
-  "cardsSha256": "dd6fc357632b51ebd1203657eddde1676dec3c8bf703c0c979b7752827c289d4",
-  "sourceFixtureSha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
-  "scope": "Five exact canonical proposals; four conditional50 and one unchanged30. Real approved Session and source readers, normal/Study, no account writes. QA branch must never merge.",
+  "cardsSha256": "634a9e9b1ee7dc1f95ed2bc0bb892db7d455876dc13288ab0a505d6e2851f666",
+  "sourceFixtureSha256": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+  "scope": "One exact 2024 Ordinary Q13 canonical fixture, with its own 15/14 lower limits and fixed 50. Same approved Session and settled all-region source readers in normal/Study and four modes. No application/frame change; QA branch must never merge.",
   "retainedFailure": {
     "run": 47087854216,
     "scope": "56 tests passed, four stale numeric callback assertions failed before browser capture.",
     "correction": "Copy exact tested numeric callback expectations from source8301/Studio55cd: preserve assessmentPending and touched-on-interaction. No application or frame change."
-  }
+  },
+  "previousAcceptedQa": "81d271a54dcb2213a72b8da4522086fd8a84d608",
+  "implementationCommit": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce"
 }
