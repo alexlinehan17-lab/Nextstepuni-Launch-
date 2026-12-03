@@ -1,0 +1,48 @@
+[
+  {
+    "check": "coverage-remeasure",
+    "command": [
+      "python3",
+      "scripts/markbank/authoring/reconcile.py",
+      "business",
+      "--baseline",
+      "write",
+      "--json",
+      "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation/business-coverage.json"
+    ],
+    "exitCode": 0,
+    "seconds": 2.34,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation/coverage-remeasure.log",
+    "sha256": "50d4a72206a26897351c5beb83ab7ecb7631683f79dcd0db5e96b252c3442fb6"
+  },
+  {
+    "check": "whole-object-preservation",
+    "command": [
+      "node",
+      "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+    ],
+    "exitCode": 0,
+    "seconds": 3.17,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation/whole-object-preservation.log",
+    "sha256": "2f9e2919e23ba9938c9c9a97311f6b76ae8e9119ae217f2d01c41eb5cdd2b58f"
+  },
+  {
+    "check": "affected-and-required-tests",
+    "command": [
+      "node",
+      "--max-old-space-size=6144",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "test/markBankAnswerClarity.test.ts",
+      "test/markBankCoverage.test.ts",
+      "test/markBankCardPreservation.test.ts",
+      "test/curriculumRegistry.test.ts",
+      "test/markBankDeck.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exitCode": 1,
+    "seconds": 59.0,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation/affected-and-required-tests.log",
+    "sha256": "3e2e94071a24e22fb3d5636683acd9ba33520eee5977f54e50e8953be9ab19f1"
+  }
+]
