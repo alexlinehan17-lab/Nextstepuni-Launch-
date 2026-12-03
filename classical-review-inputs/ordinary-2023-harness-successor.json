@@ -6,5 +6,10 @@
   "untouchedCorrection": "The existing approved footer distinguishes untouched No marks selected yet from partially assessed Your assessment is not finished. Assert the exact untouched copy, zero selected controls, no numeric result and no suggested grade; retain explicit-zero and complete assessment checks.",
   "sourceAndUiChanged": false,
   "originalArtifactsRetained": "REVIEW/classical-2023-ordinary-next-20261202/approved/run-47068830794",
-  "acceptance": "PENDING rerun and actual full visual inspection"
+  "acceptance": "PENDING rerun and actual full visual inspection",
+  "secondRun": 47069746105,
+  "guidanceAcceptedAutomated": "All44cases PASS with128 original viewport captures; visualinspectionpending",
+  "browserFinding": "First10cases PASS; Q15 expected heading omitted its existing common essay marking scheme qualifier. Actual failure viewport inspected: exact Question15 print,50marks and oneowncard Practice action correct. Expected full loadedlabel corrected, not app/label behavior.",
+  "guidanceInputsUnchangedByLabelSuccessor": true,
+  "updatedAt": "2026-12-03T08:54:52.479863+00:00"
 }
