@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-03T12:11:03.154219+00:00",
+  "status": "PASS_EXACT_FOUR_REFERENCE_METADATA_SUCCESSORS",
+  "checks": [
+    {
+      "year": 2023,
+      "predecessorPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/cards-before-reference-format-successor.json",
+      "predecessorSha256": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+      "successorSha256": "af65c8e59ef3eeb1304e3c02664abd47d73c5eac0314ea3307efe0ec83cb5a27",
+      "exactChange": {
+        "id": "clas-2023-hl-q11b",
+        "field": "questionRef",
+        "before": "2023 HL Q11b",
+        "after": "2023 HL Q11(b)"
+      },
+      "allOtherFieldsAndOrderExact": true
+    },
+    {
+      "year": 2024,
+      "predecessorPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/cards-before-reference-format-successor.json",
+      "predecessorSha256": "125af0f98032eb5b1fde4f40aa6d0f8f080841d4d1164be5cb8963ff03e5dd58",
+      "successorSha256": "cfaefc6b306b6df9f8d8810768efa410c862cd29980055721fd3ede3c29f8cb9",
+      "exactChange": {
+        "id": "clas-2024-hl-q11b",
+        "field": "questionRef",
+        "before": "2024 HL Q11b",
+        "after": "2024 HL Q11(b)"
+      },
+      "allOtherFieldsAndOrderExact": true
+    },
+    {
+      "year": 2025,
+      "predecessorPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/cards-before-reference-format-successor.json",
+      "predecessorSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+      "successorSha256": "17312d5b4cac1f341f2b875f9b1e0ef827221496e6e48837e2a0270193ac2795",
+      "exactChange": {
+        "id": "clas-2025-hl-q11b",
+        "field": "questionRef",
+        "before": "2025 HL Q11b",
+        "after": "2025 HL Q11(b)"
+      },
+      "allOtherFieldsAndOrderExact": true
+    },
+    {
+      "year": 2026,
+      "predecessorPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/cards-before-reference-format-successor.json",
+      "predecessorSha256": "8441e851a0ced9f2b2b58cae33daab8a4fdff2d42229020062da3f015fe9cfde",
+      "successorSha256": "88ea099f73b2b5ab4d939925d9f8a0de64895a2c153ff18381b2451413a29e84",
+      "exactChange": {
+        "id": "clas-2026-hl-q11b",
+        "field": "questionRef",
+        "before": "2026 HL Q11b",
+        "after": "2026 HL Q11(b)"
+      },
+      "allOtherFieldsAndOrderExact": true
+    }
+  ],
+  "interpretation": "Question11 part(b) is retained with conventional parentheses. Source question wording, context, full scoring/guidance, all identity/concept IDs, topic filings and document bindings unchanged. No parser relaxation or source content change.",
+  "scope": "Source successor acceptance only. Three imported references need canonical rebuild/preservation and coverage tests; 2026 not imported. Existing runtime/visual/main/CI/live gates still apply."
+}
