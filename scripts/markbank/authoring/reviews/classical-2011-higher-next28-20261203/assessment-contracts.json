@@ -1,0 +1,570 @@
+[
+  {
+    "id": "clas-2011-hl-t2i",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t2i-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2i-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 13,13,12,12. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "arrian-quotation",
+      "t2iia-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t2iib-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iiia",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t2iiia-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Exactly one published developed-point criterion, maximum10. Complete possible reasons remain unpriced guidance. Integer placements are student assessments within the published maximum, not invented SEC bands, fixed fact prices or a5+5 split. Explicit pending/zero/partial/full control proof required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iiib",
+    "totalMarks": 40,
+    "questionRegions": [
+      "t2iiib-question"
+    ],
+    "contextEvidenceRegion": "t2iiia-question",
+    "schemeRegions": [
+      "t2iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      14,
+      13,
+      13
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 14,13,13. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2iva",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t2iva-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2iva-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 7,7,6. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t2ivb",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t2ivb-question"
+    ],
+    "contextEvidenceRegion": null,
+    "schemeRegions": [
+      "t2ivb-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls with exact maxima 10,10,10. Intermediate integers are student assessment placements, not source-published band descriptors or named-example prices. No any-N checklist. Shared2011 control extension and approved visual acceptance required before runtime import.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3ia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t3ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3ia-scheme-1",
+      "t3ia-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3ib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t3ib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiia",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t3iiia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiib",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t3iiib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t3iiia-question"
+    ],
+    "schemeRegions": [
+      "t3iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. ",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iiic",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t3iiic-question"
+    ],
+    "contextEvidenceRegions": [
+      "t3iiia-question",
+      "t3iiib-question"
+    ],
+    "schemeRegions": [
+      "t3iiic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      5,
+      5
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Two qualities assessed in one response; all possible qualities retained. Two5-mark allocation controls, not five priced compulsory facts.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t3iv",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t3iv-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t3iv-scheme-1",
+      "t3iv-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Any three/four factors discussed with understanding; four published maxima are not a requirement for exactly four named factors.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4ib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t4ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t4ia-question"
+    ],
+    "schemeRegions": [
+      "t4ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. Opinion required for full marks; two printed allocations8/7.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4iiib",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t4iiib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Published whole10 with no component split: questionTotal/reference. Opinion AND explanation guidance retained; no invented5+5, partial bands or automatic numeric award.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t5ib",
+    "totalMarks": 30,
+    "questionRegions": [
+      "oedipus-quotation",
+      "t5ib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t5ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Agreement, disagreement, mixed stance or a well-argued malevolent-fate-only view all allowed. Full support from play required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t5iii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t5iii-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t5iii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. At least FOUR supported character aspects; full indicative alternatives, no finite choose-combination cards or named-trait prices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6ia",
+    "totalMarks": 30,
+    "questionRegions": [
+      "t6ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Three of full four indicative event groups, one30mark account and three10mark allocations; no combination cards.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6ib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "t6ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t6ia-question"
+    ],
+    "schemeRegions": [
+      "t6ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Opinion required for full marks; preserve full contrast and optional Calypso example.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t6iia",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t6iia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t6iia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Intermediate integers are user assessment placements, not SEC bands or named-example prices. Shared2011 control acceptance and actual approved browser proof required. Books2to6 in question, mainly2/3/6 in scheme; preserve all role/destiny guidance.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9ia",
+    "totalMarks": 25,
+    "questionRegions": [
+      "t9ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t9ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      9,
+      8,
+      8
+    ],
+    "proposedAssessment": "Full magnificent-myth account: earth/mother, metals/classifications andchildrenqualities; no named-factprices. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9ib",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t9ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t9ia-question"
+    ],
+    "schemeRegions": [
+      "t9ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      5,
+      5
+    ],
+    "proposedAssessment": "Full common-good/brotherhood/harmony/loyalty guidance, two allocations notfixednamedclauses. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9ic",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t9ic-question"
+    ],
+    "contextEvidenceRegions": [
+      "t9ia-question"
+    ],
+    "schemeRegions": [
+      "t9ic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Impression15: opinion/text-backedjustification, agreeordisagree; wholeunpricedguidance, no invented7+8/5+10 ornumericpartialbands. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9iiia",
+    "totalMarks": 15,
+    "questionRegions": [
+      "education-stem",
+      "t9iiia-question"
+    ],
+    "contextEvidenceRegions": [
+      "education-stem"
+    ],
+    "schemeRegions": [
+      "t9iiia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      5,
+      5,
+      5
+    ],
+    "proposedAssessment": "Full banned-story pool, gods/heroes/deception/harm/fear/death/laughter/Underworld, specifics required; nofixednamedthreecheckboxes. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9iiib",
+    "totalMarks": 20,
+    "questionRegions": [
+      "education-stem",
+      "t9iiib-question"
+    ],
+    "contextEvidenceRegions": [
+      "education-stem"
+    ],
+    "schemeRegions": [
+      "t9iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      7,
+      7,
+      6
+    ],
+    "proposedAssessment": "Full formative-influence/education/common-good justification, no arbitraryspecificstoryprices. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9iiic",
+    "totalMarks": 15,
+    "questionRegions": [
+      "education-stem",
+      "t9iiic-question"
+    ],
+    "contextEvidenceRegions": [
+      "education-stem"
+    ],
+    "schemeRegions": [
+      "t9iiic-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Personaltext-backedopinion, agreeordisagree withatleastTWOreasons. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9iva",
+    "totalMarks": 35,
+    "questionRegions": [
+      "t9iva-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t9iva-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      12,
+      12,
+      11
+    ],
+    "proposedAssessment": "Full ideal-statefeasibility/paintinganalogy/practiceversustheoryargument, sourcequotationretained. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t9ivb",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t9ivb-question"
+    ],
+    "contextEvidenceRegions": [
+      "t9iva-question"
+    ],
+    "schemeRegions": [
+      "t9ivb-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Whole15agreeordisagreewithatleastonegoodtext-supportedreason; no publishedallocationorpartialbands, no inventedopinion/reasonsplit. Whole unpriced reference for the two no-split15mark tasks; exact neutral published allocations for the other seven. All original guidance/qualifications retained. Shared acceptance and own runtime/approved UI proof remain required.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

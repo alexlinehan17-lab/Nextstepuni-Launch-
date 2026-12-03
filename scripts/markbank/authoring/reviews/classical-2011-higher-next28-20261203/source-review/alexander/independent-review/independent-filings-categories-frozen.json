@@ -1,0 +1,288 @@
+{
+  "at": "2026-12-03T17:20:37.530249+00:00",
+  "status": "FROZEN_INDEPENDENT_FILINGS_AND25_SOURCE_CATEGORY_REVIEW_BEFORE_AUTHOR_DECISIONS",
+  "boundaryFreezeSha256": "ece30d27a505baa260df7f4c391a9ae5614cb921ca5ebfb43f2380416b65b96a",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "7eefbf837fb9d9a9642ce7089d0905eaaee9823921c827dbabc43c9f90f27e9a",
+  "standaloneHeadingCatalogSha256": "6d6bec630ecdb931b207a03cc14aebdf5fcf9a1be5686f0352f0c2b2f2782f7a",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Alexander’s character and relationships with women, including Olympias, are an assessment of a historical ruler’s identity and conduct; incidental named deities do not make this a mythology task."
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Darius’s military leadership is evaluated against Arrian’s judgement using historical evidence; belongs with power, command and historical identity, not philosophy merely because opinion is requested."
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Darius’s capture and death concern the end of a ruler’s power and competing historical accounts. No burial custom or funeral practice is assessed, so Funerary Practices is misleading."
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Strategic, symbolic and reputational importance of Alexander taking Aornos; Heracles is a reference explaining significance, not an independently assessed mythological narrative."
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Leadership, engineering, strategy and motivation overcoming Aornos’s military challenges: historical command and power. No modern architecture or temple design assessed."
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Tactical preparations and unopposed Hydaspes crossing; specific historical military power, no generic epic hero characteristics."
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "canonicalTopicId": "classical-studies-legacy-2",
+      "canonicalReason": "2011 ten-topic syllabus, printed Topic2 Alexander the Great; do not relabel to the2023 specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Analysis of Alexander’s victory over Porus and military decisions; historical power and command."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2011 Higher original PDFs verified. No recording/video; public routes require later concrete card check."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Own questionPDF2, schemePDF5/6 and general-valid-points PDF3. All14 own endpoint crops actually inspected; reader routing and final card regions remain to bind."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Original own questions all readable in source crops; later phone/laptop rendering still required."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Full Arrian quote/attribution forii(a); Aornos fortress identity restored explicitly foriii(b). Prescribed-text instructions retained. No unrelated sibling command/priced scope copied."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Seven separately assessed tasks within fouroptional50mark questions. Keep original labels, verbs and full instructions; no app-created choice restriction."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill questions."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No question table/grid. Printed allocations and named tactical lists retained in guidance, not invented independently priced facts."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Women other thanOlympias are possible alternatives; Darius death can be both or either account; valid other points permitted throughout. One developed point atAornos(a) is not three compulsory reasons."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Complete guidance once for each own task. Six allocation contracts assess full response; one10markdevelopedpoint remains single assessment."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Keep evaluator instructions, source qualifications and printedhistoricaluncertainty; no maintenance notes in studentflow."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact50/30/20/10/40/20/30; allocations13+13+12+12,10+10+10,10+10,one10markpoint,14+13+13,7+7+6,10+10+10.200practice total notwholepaper."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No scheme drawing dependency; textual scheme revealed after attempt."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Allseven have publishedguidance/prices; nofalseunscored/no-modelnotice. Sourcehumanassessmentnotautomatedkeywordcredit."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Guidance examples and narratives complete; notmodelanswerswithfixedpricepersentence. Preserve analysis/evaluation requirements."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Each correct source page/task content complete; Aornos(b) allthreeparagraphs and Hydaspes(b) bothparagraphs. No answers fromneighbourTopic3."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long women/Darius/Aornos guidance must stay readable andscrollableinactualapprovedUI; no UIacceptancefromsourceimages."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "NotMaths; noMaths visual-first-specificissue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Original apostrophes/quotes/italics inspected; no unsupported glyph substitution inferred."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "NoAccounting-specificcopyapplicability."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Allown sourceguidancecrops readable; finalrevealedappanswerandcontrolviews pending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No decorativeunderlines; no meaningfulprintedunderliningsuppressed."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Onlyowntasktotal assessed; no parent50 for30/20or10/40. Allocationflexibilitydoesnotmultiplytotal."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No separatelypricedopinion/reasonpair. Evaluationrequires supportbutnoinventedtariffdependency."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Sourceprintedallocationmaximaonly, notfixednamed-factprices; one developedpoint10noinventedsubdivision/bands."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Futurecontrolsneedexplicit pending/zero/partial/full proof, integerboundedmarks and fullsum. NeveruntoucheddefaultzeroorBooleanasmarks."
+    }
+  ],
+  "actualOriginalCropReview": [
+    {
+      "image": "t2i-question-own-original.png",
+      "sha256": "93dbe835804f388610ba301ed2fe328a5629b1700887a535c072dbf0dce86b40",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2i-scheme-own-original.png",
+      "sha256": "fcb8248b407802f9ea87ecfecbb9dfb535a8f82c3dfa4039dba0cd122b954ab8",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iia-question-own-original.png",
+      "sha256": "d1a55a3bffdabbd36f655730cfaac4d58406e0d91d202637cd2ed01912a474f6",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iia-scheme-own-original.png",
+      "sha256": "605fb973365249d30b0bddc44f6a3d42cc9abfa6d34c53f5a379279b7b561888",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iib-question-own-original.png",
+      "sha256": "455e0ca29fb08bb947bce71c908a45fd6360f0b3559ed6120692bf3738f49246",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iib-scheme-own-original.png",
+      "sha256": "4c629e36d83859cf153020239e46ef2869b06b35b4c19471db60b1b5605cceed",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iiia-question-own-original.png",
+      "sha256": "69fb2ce0704f6af9cff3cf9188b205e21ca57c3469a6b4a30e206ec72e573b19",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iiia-scheme-own-original.png",
+      "sha256": "e367c58bb576e6a29ca680e6ed1227bbe5210e4c0f4d5ba2cf3a89417f921078",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iiib-question-own-original.png",
+      "sha256": "b2fa2d8084aaea2eee1fa95249354e9b018397ca90bd0886eb6e5623c5193241",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance with no neighbouring assessed task, endpoints and marks readable. Own Aornos(b) excerpt needs the separately recorded context sentence."
+    },
+    {
+      "image": "t2iiib-scheme-own-original.png",
+      "sha256": "8efbe5506fee49a842416279d12f2010c5b3abb7065ad7e22fe6989fa01e8221",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iva-question-own-original.png",
+      "sha256": "9196fb8bf7780d6e8cbd8cae0c030a33ed33cd669194636f5a9ae793a8d44c6f",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2iva-scheme-own-original.png",
+      "sha256": "0d6f399f6e6db85df5c9d54ee7d6a48eca863b70d63d26ece962b8681c6eee37",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2ivb-question-own-original.png",
+      "sha256": "56d19ede37509a43095c0ae28c7d2fe2e023119770509393189d984e89b82457",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    },
+    {
+      "image": "t2ivb-scheme-own-original.png",
+      "sha256": "a997274c7753ce1212c0d9ab6254b9dda829618aef82fa8be8aca87af7c4b452",
+      "actuallyViewed": true,
+      "finding": "Complete own task/guidance and printed marks; no clipping or neighbouring assessed task."
+    }
+  ],
+  "independence": "All original boundaries/qualifications frozen before any registry, author proposal or per-question Atlas inspection. Then standalone legacy registry and eight discovery labels used. One diagnostic accidentally printed an existing catalog prefix with other-question examples ending around2013; no2011Topic2 existing placement or author decision was shown/consulted. Filing rationales derive independently from the seven original asks. No author packet read.",
+  "limits": "Source-only independent freeze. Future author reconciliation, runtime controls, approved whole visual, final-main checks and live are still required."
+}

@@ -1,0 +1,199 @@
+{
+  "at": "2026-12-03T18:10:30.214607+00:00",
+  "status": "PASS_FIVE_SOURCE_PROPOSALS_CONTEXT_FILINGS_DESCRIPTOR_EXTENSION_AND_RUNTIME_PENDING",
+  "pins": {
+    "cards-source-proposal.json": "9fc259be5eeefc0d6010b9fa15f13e5f848edc4c9aacfc566fa448525ced2168",
+    "assessment-contracts.json": "53f185082dfb113167abab4dc1555298b06027316eaa409cf6242f117b0ffc2a",
+    "regions.json": "186e470859fc712825f89f2fe097f0a4ba88554afd96c1c32e875a89426b9525"
+  },
+  "boundaryFreezeSha256": "5005d71012e22503c957cfcbdae1dec88335430f3e691b32ff8f94da58d362f4",
+  "filings25CategoryFreezeSha256": "23b84ec93fe6e7702c74e771e9133292fedf2b504eae255b0bae6e3017ac31d3",
+  "authorBoundarySha256": "66c179260ceb7ab66381bfae7d4cbf77443523228fdbd4d1646f3f55ed409a4f",
+  "authorFilingsSha256": "1d5ce600276630bc2ef4739d95336fe470ba1cacb2101c8d313812bcac8e7206",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "oedipus-quotation",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/oedipus-quotation.png",
+      "sha256": "b9b0f86ff7e230554fae72c220302dae900538a8d5e9a4d5a5512939be39afa1",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ia-question.png",
+      "sha256": "ce1c1e70f30d930181c142935cd3d81afa7387c099ce6f073a98382bc9e773e5",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ib-question.png",
+      "sha256": "140e7d74014a967b02aff4c50d229768aa76672710b3dcaf766c804c7e1b5faf",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ii-question.png",
+      "sha256": "cdf5df46df8553237918458e306e9fae16ae4abb4ad7b17994cb02cf922a571b",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5iii-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iii-question.png",
+      "sha256": "49d923c3cd909c187f21fe898beff7c32d476fcce6b81e71e9dc3675a58e794d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5iv-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-question.png",
+      "sha256": "fffebdd5bc77fc7b53be552eab8e0c0ddfb09f6270113bb926799ab83aa76168",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ia-scheme.png",
+      "sha256": "e383e48aba871e5454f54ad0f9656c653ef296e60cbef0d5c87e2cd065a51d68",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ib-scheme.png",
+      "sha256": "17ce89b75c8be92f09f3660c79824facf492ee1ec817390363dfb20987f7ea3c",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5ii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5ii-scheme.png",
+      "sha256": "aa55469c39981b5b5cf3b81e1857078a67f3af2703db5d3c23505e65620959ee",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5iii-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iii-scheme.png",
+      "sha256": "6768cf6c8fc4a6ece3421800f9633332e8ad2f3ecc308c34be614421b552d2b0",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5iv-scheme-1",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-scheme-1.png",
+      "sha256": "7551b59292875ee82477e18805af1f804c2b39a06652cc80e86ae9e1315516f9",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t5iv-scheme-2",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/t5iv-scheme-2.png",
+      "sha256": "1c8099ca18ad8b1f92c43231a81f33ee6be759ab28520b2c364cf9afa9c12b94",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 18,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t5ia",
+      "totalMarks": 20,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10
+      ],
+      "allocationCount": 2,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t5ib",
+      "totalMarks": 30,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "“You cannot equal the gods ... but we do rate you first of men.” (Sophocles, Oedipus the King).",
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t5ii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        18,
+        17,
+        15
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t5iii",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationCount": 4,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    },
+    {
+      "id": "clas-2011-hl-t5iv",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 4,
+      "canonicalMatchesOriginalFreeze": true,
+      "discovery": "SOURCE_SUPPORTED",
+      "publishedAllocationMaxima": [
+        17,
+        17,
+        16
+      ],
+      "allocationCount": 3,
+      "assessmentSourceContract": "Full own guidance before flexible published allocations. No named-example prices; all substantive source qualifications preserved."
+    }
+  ],
+  "contextReconciliation": "Both Oedipus tasks retain exactsharedquotation/Sophocles/playattribution and own task only. Prometheus fullquotation/playattribution retained withinquestion; PDF10/11 guidancecomplete.",
+  "sourceLabelConflict": "Original Prometheus scheme prints(iii) again afterJason; original images retain thatlabel while cardidentity follows paper(iv) andunambiguous matchingPrometheusguidance. No silent source rewriting.",
+  "all25Categories": "All25 source dispositions in23b84 applied. Oedipus agreement/disagreement/mixed orwell-arguedfate-only alternative, Frogs bothcharacters/chorus, Jason at leastfour supportedaspects andPrometheus fullrange/mortality/Io retained.",
+  "filingsDecision": "All five canonicallegacy5/discoveryGreekDrama basedonassessed dramatictext, notnames,warorfunerals.",
+  "sharedControlRequirements": [
+    "Literal Two developed points follows10,10; literal Three developed points precedes18,17,15 or17,17,16. Do notrewrite source tofitparser.",
+    "Controls up to18 remain bounded, complete andreadable withuntouched/zero/partial/full proof. No fixednamedexampleprices or stance restrictions."
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, duplicated scheme label and proposed filings were visible in STATUS summaries; no blindness claim. Scheme9/general3 already actually viewed in Topic4 review. Eight standalone discovery labels already known.",
+  "limits": "Source-only. All five allocation tasks awaitsharedwholeQA anddescriptorcontract acceptance plusowncanonical/runtime/approvedUI/latestmainCI/live checks. No import, UIcompletion ornativeclaim."
+}

@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-03T18:11:37.466003+00:00",
+  "status": "ORIGINALS_RENDERED_NOT_YET_VISUALLY_REVIEWED",
+  "inputs": [
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "pdfPage": 4,
+      "pageSize": [
+        0.0,
+        0.0,
+        595.219970703125,
+        842.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/question-original-pdf-page-4.png",
+      "renderSha256": "9ee2496964212be8ccd528712f8c1810431b0c14eb0be0efd1c11f4ea2b589ec",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/question-original-pdf-page-4.txt",
+      "textSha256": "8fb6c65c7052753f5c47abcd6752cb170fa1e82250a0a5a4836dd8c1b9b95093"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 11,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/scheme-original-pdf-page-11.png",
+      "renderSha256": "3813699ea71a0fdc56df5e1672a299f3cff39ba3ec664c4f3662d58e4b93b49c",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/scheme-original-pdf-page-11.txt",
+      "textSha256": "151b27216dc0e33d9299b7fa46151d71229bd7bbb6da90baa7e9c70164fd7358"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 12,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/scheme-original-pdf-page-12.png",
+      "renderSha256": "c329cf8e2f0ac6e6c583f09306af4bc01b2f46449b17797fcc88c72354d97149",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/scheme-original-pdf-page-12.txt",
+      "textSha256": "3d5b71ae8abbf5a8e1287083cb8899ce10ceca5fdc512f539e278a050ce656e9"
+    },
+    {
+      "original": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+      "pdfSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pdfPage": 3,
+      "pageSize": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "render": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/general-original-pdf-page-3.png",
+      "renderSha256": "64ea3d123c3155aebedf20f7e7eab8cbeea15f888d9cdd8451b7a96211711529",
+      "text": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2011-higher-epic-independent-20261203/general-original-pdf-page-3.txt",
+      "textSha256": "df596179195eef0aff9351f0e60a3e14d30468ef1b0e856734f0445d592003d5"
+    }
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, unusual4+3/4+3 notation and proposed filings were visible in STATUS summaries; no blindness claim. Paper4/scheme11/general3 were already actually viewed in Topic5 source review; scheme12 first read here. Eight standalone discovery labels already known."
+}

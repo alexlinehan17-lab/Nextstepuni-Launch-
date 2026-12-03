@@ -1,0 +1,391 @@
+{
+  "at": "2026-12-03T18:19:18.954597+00:00",
+  "status": "ORIGINAL_DERIVED_BOUNDARIES_FROZEN_BEFORE_AUTHOR_PACKET_OR_CURRENT_MAPS",
+  "originalManifestSha256": "91105ea6661e75b5ea95beacd1d7779bd0fda8a785fad3df41553c15d92c4f72",
+  "actualFullPagesViewed": [
+    "questionPDF4",
+    "schemePDF11",
+    "schemePDF12",
+    "generalPDF3"
+  ],
+  "independence": "Original PDFs only before author packet/current per-question map comparison. Candidate task counts, unusual4+3/4+3 notation and proposed filings were visible in STATUS summaries; no blindness claim. Paper4/scheme11/general3 were already actually viewed in Topic5 source review; scheme12 first read here. Eight standalone discovery labels already known.",
+  "scope": "Six separately assessed tasks in four optional50mark questions;200practice coverage is not wholepaper300.",
+  "globalDirection": "Candidates may make valid points other than those listed in these notes (schemePDF3).",
+  "sourceReader": "QuestionPDF4; own schemePDF11/12; generalPDF3. No external recording, table or figure dependency.",
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t6ia",
+      "printedTask": "ia",
+      "title": "Odysseus among the Phaeacians",
+      "maxMarks": 30,
+      "allocations": [
+        10,
+        10,
+        10
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "",
+      "sourceQualifications": "THREE of the listed episodes, not all four required. Full meeting/games/dispute/Demodocus/departure and marriage-refusal guidance retained.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            397.0,
+            565.0,
+            419.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.47149643705463185,
+            0.9492289032785197,
+            0.497624703087886
+          ],
+          "text": " \n(i) \n(a) Give a brief account of Odysseus’ stay among the Phaeacians in Homer’s Odyssey. \n(30) \n \n ",
+          "image": "t6ia-question-page4-own-original.png",
+          "sha256": "830bc44c65f705c98a2eca9dcacccbf9b2764c15dc480e1ddf2cab1f14057d05"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 11,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            186.0,
+            542.0,
+            272.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.23484848484848486,
+            0.8856209150326797,
+            0.3434343434343434
+          ],
+          "text": " \n(i) \n(a)  \n30 marks \n10, 10, 10 \n \nAn account of Odysseus’ stay with the Phaeacians should include three of the following: \nhis meeting with Nausicaa and then with Arete and Alcinous; the games, including the \ndispute; the song of the bard Demodocus; Odysseus’ departure and refusal of the offer of \nmarriage to Nausicaa.  \n ",
+          "image": "t6ia-scheme-page11-own-original.png",
+          "sha256": "d1fb0217d4e50c1bf0396b6e6e52b9db174a1d1c0b2bcd231b006c16629ef0ca"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t6ib",
+      "printedTask": "ib",
+      "title": "Phaeacian life unsuited to Odysseus",
+      "maxMarks": 20,
+      "allocations": [
+        10,
+        10
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "Own question states Odysseus rejects the offer to stay in Phaeacia; preserve that sentence. Odyssey identity from preceding own-source context may be neutrally supplied without sibling command.",
+      "sourceQualifications": "Candidate opinion required for full marks. Complete fairy-tale/dream-world/reality/challenges explanation; Calypso immortality parallel is possible, not mandatory.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            423.0,
+            565.0,
+            457.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.502375296912114,
+            0.9492289032785197,
+            0.5427553444180523
+          ],
+          "text": " \n \n \n(b) Odysseus rejects the offer to stay in Phaeacia.  In your opinion, what aspects of the Phaeacian  \n \n \nway of life do not suit Odysseus? \n \n(20) \n ",
+          "image": "t6ib-question-page4-own-original.png",
+          "sha256": "98f05a895ba2284c9c82989a41a62e26edeba5bbae2bb59668503e40e43ceda2"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 11,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            277.0,
+            542.0,
+            414.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.34974747474747475,
+            0.8856209150326797,
+            0.5227272727272727
+          ],
+          "text": " \n \n(b)  \n20 marks \n10, 10 \n \nThis question calls for the opinion of the candidate. For full marks, the candidate must \nengage with that. \n \nThe Phaeacians live in a kind of fairy-tale world, away from the challenges and \nhardships of reality. They almost inhabit a dream-world which is luxurious and trouble-\nfree. Odysseus is very rooted in the real world and does not belong here. A parallel \nmight be drawn with his refusal to stay with Calypso, even when she offers him \nimmortality.   \n \n ",
+          "image": "t6ib-scheme-page11-own-original.png",
+          "sha256": "d2df76b7d96f552850cf5bb3691518920f3f1e2ab7623a8e00a12f182e91943b"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t6iia",
+      "printedTask": "iia",
+      "title": "Role of Anchises in Aeneid Books2 to6",
+      "maxMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Paper specifies Books2 to6; scheme highlights Books2,3,6. Preserve both without silently narrowing the exam command. Complete obstacle/Troy/advice/Underworld/destiny guidance.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            474.0,
+            565.0,
+            495.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5629453681710214,
+            0.9492289032785197,
+            0.5878859857482185
+          ],
+          "text": " \n \n(ii) \n(a) Outline the role of Anchises in Books 2 to 6 of Virgil’s Aeneid. \n                                                  (25) \n ",
+          "image": "t6iia-question-page4-own-original.png",
+          "sha256": "952d9908eacdb905c31e1b5721512e49f9fd5e943f28c682d5edbff30ef7c92c"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 11,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            431.0,
+            542.0,
+            530.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.5441919191919192,
+            0.8856209150326797,
+            0.6691919191919192
+          ],
+          "text": " \n(ii) \n(a)  \n25 marks \n9, 8, 8 \n \nThe main source here is Books 2,3 and 6. Although he was an obstacle to the beginning \nof Aeneas’ mission, Anchises is vital to the story of the leaving of Troy in Book 2, his \nconstant advice and support to his son and his key role in Aeneas’ visit to the \nUnderworld and Anchises’ role in explaining the significance of what he sees there. He \nis also vital in the revealing of Aeneas’ destiny.  \n \n \n ",
+          "image": "t6iia-scheme-page11-own-original.png",
+          "sha256": "2cb826767a4d2366215ab1f37174735c9b1aa3f4967001927b2513c6012e2317"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t6iib",
+      "printedTask": "iib",
+      "title": "Importance of fathers in the Aeneid",
+      "maxMarks": 25,
+      "allocations": [
+        9,
+        8,
+        8
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Literal Three developed points9,8,8. Discussion of importance required, not narrative only. Full fatherhood examples through Iarbas/Jupiter retained; not a mandatory three named fathers or one mandatory relationship per allocation.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            499.0,
+            565.0,
+            521.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.5926365795724465,
+            0.9492289032785197,
+            0.6187648456057007
+          ],
+          "text": " \n \n(b) Discuss the importance of fathers in Virgil’s Aeneid. \n \n                  (25) \n ",
+          "image": "t6iib-question-page4-own-original.png",
+          "sha256": "4ca153e4badaf9d1c885803cd8241b646d76670f3c0b9d0f500c2df1287dd070"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 11,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            535.0,
+            542.0,
+            737.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.6755050505050505,
+            0.8856209150326797,
+            0.9305555555555556
+          ],
+          "text": " \n \n \n(b)  \n25 marks \n Three developed points 9,8,8. \n \nThis question calls for discussion of the importance of fathers.  Candidates will be \nexpected to engage with that aspect of the question for high marks. \n \nVirgil shows enormous respect for the importance of fatherhood through Aeneas’ \nreverence and love for Anchises. He will not leave Troy without him and would rather \ndie. He carries him out on his back. He holds games for him and even goes to the \nUnderworld to see him. Anchises has great influence on Aeneas and directs him towards \nItaly and his great destiny. The relationship between Aeneas and Ascanius is important \ntoo – Aeneas is devoted to his son and it is this that gets him to move on from Dido. \nAeneas the father of the Trojans (Pater Aeneas) Evander and the pathos of his loss of \nPallas could be included here too. Latinus, father of Lavinia. Mention is made of Daunus \nfather of Turnus. Lausus takes the place of his wounded father in the encounter with \nAeneas. Also, Iarbas’ appeal to Jupiter.     ",
+          "image": "t6iib-scheme-page11-own-original.png",
+          "sha256": "40d62d3d64d0d05d85a7e37e5a0c64e8fae25b7f94db896022b1c0b0cbe61981"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t6iii",
+      "printedTask": "iii",
+      "title": "Comparison and difference between epic voyages",
+      "maxMarks": 50,
+      "allocations": [
+        12,
+        12,
+        12,
+        14
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Retain full literal Four well-developed points12,12,12,14(4+3/4+3); the accumulation of minor points will also merit marks. Both comparisons AND differences expected. Preserve all qualification and optional summary approach. Do not discard minor-point credit or turn parenthetical notation into invented separately assessed tasks, fixed fact prices or an unexplained parser rewrite. Runtime must demonstrate faithful manual whole-response scoring, otherwise unpriced whole-total reference remains the fallback.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            537.0,
+            565.0,
+            571.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6377672209026128,
+            0.9492289032785197,
+            0.6781472684085511
+          ],
+          "text": " \n(iii) \nExplain how the voyages of Odysseus in Homer’s Odyssey compare with and differ from the voyages \n          made by Aeneas in Virgil’s Aeneid. \n(50) \n ",
+          "image": "t6iii-question-page4-own-original.png",
+          "sha256": "b0954baaf6666351758842447d527da2a17ad74dcd42d7c8409f4af9af7b4120"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 12,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            70.0,
+            542.0,
+            337.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.08838383838383838,
+            0.8856209150326797,
+            0.4255050505050505
+          ],
+          "text": "(iii)  \n50 marks \nFour well-developed points 12,12,12, 14 (4+3/4+3); the \naccumulation of minor points will also merit marks. \n \nThis question calls for a comparison and a difference to be explained by the candidates.  \nEngagement with those aspects of the question will be expected for high marks. There \nare significant points of comparison and difference, and some points which are of less \nsignificance. \n \nCandidates may approach the question by giving a summary of the voyages of the \nheroes, Odysseus and Aeneas, showing how they compare and how they differ.  Troy the \nstarting point for both; in common they have an enemy god (Juno for Aeneas, Poseidon \nfor Odysseus), trying to stop them reaching their goal ; both are ship-wrecked and \ncaught in storms; both distracted from their goal by women; both encounter the Cyclops, \nScylla and Charybdis; both refer to Helen and Troy;  both visit the Underworld. As for \ndifferences: one departs Troy as victor the other as the vanquished.  Odysseus longs to \nget home to his wife and son whom he loves, while Aeneas has a huge destiny on his \nshoulders in search of a new home, the identity of which is only gradually revealed to \nhim. Odysseus is sole commander of the fleet, Aeneas has the guiding hand of Anchises. \nThere is discord between Odysseus and his fellow voyagers, no such disharmony on the \nTrojan voyages.     \n ",
+          "image": "t6iii-scheme-page12-own-original.png",
+          "sha256": "45a3a9bf9b824880d449f30db727defd40869deb74f7700d40538d92dee4af6c"
+        }
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t6iv",
+      "printedTask": "iv",
+      "title": "Primary oral epic in Tain and Odyssey",
+      "maxMarks": 50,
+      "allocations": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "allocationContract": "Published whole-response maxima; preserve all descriptors and qualifications, including minor-point credit and parenthetical notation for(iii). No named fact prices.",
+      "requiredContext": "",
+      "sourceQualifications": "Literal Four features13,13,12,12. Examples required from BOTH epics. Full hallmarks list remains illustrative under general valid-other-points direction, not all features required or a separate question per epic.",
+      "sourceRegions": [
+        {
+          "role": "question",
+          "pdfPage": 4,
+          "pageSize": [
+            595.219970703125,
+            842.0
+          ],
+          "rectPoints": [
+            32.0,
+            588.0,
+            565.0,
+            609.0
+          ],
+          "normalizedXYXY": [
+            0.05376163699984537,
+            0.6983372921615202,
+            0.9492289032785197,
+            0.7232779097387173
+          ],
+          "text": " \n(iv) \nCompare the features of the Táin and Homer’s Odyssey which are typical of primary (oral) epic. \n(50) \n \n \n \n ",
+          "image": "t6iv-question-page4-own-original.png",
+          "sha256": "059f106a02314b6f6a82444331c6b36fcaa9a7a2e65d35eb418e10a194801ea4"
+        },
+        {
+          "role": "scheme",
+          "pdfPage": 12,
+          "pageSize": [
+            612.0,
+            792.0
+          ],
+          "rectPoints": [
+            102.0,
+            354.0,
+            542.0,
+            453.0
+          ],
+          "normalizedXYXY": [
+            0.16666666666666666,
+            0.44696969696969696,
+            0.8856209150326797,
+            0.571969696969697
+          ],
+          "text": " \n (iv)  \n50 marks \nFour features 13,13,12,12. \n \nCandidates should show that they are familiar with the hallmarks of primary epic: \nformulas; catalogues; repetition; epithets; stories within stories; free-flowing tales with \nno definite beginning or end point; heroism and warfare; elements of supernatural; \nemphasis on place names; elements of folklore.  Examples of these should be given from \nboth epics. \n ",
+          "image": "t6iv-scheme-page12-own-original.png",
+          "sha256": "140fd6e5e2734f7c12850f1d151194208599790c9e3f47a8a54b67ff98d114c8"
+        }
+      ]
+    }
+  ],
+  "remaining": "Own12crop actual inspection, filing/25categoryfreeze, authorcomparison, descriptor and unusual notation control review, ownruntime/approvedUI/latestmainCI/live."
+}

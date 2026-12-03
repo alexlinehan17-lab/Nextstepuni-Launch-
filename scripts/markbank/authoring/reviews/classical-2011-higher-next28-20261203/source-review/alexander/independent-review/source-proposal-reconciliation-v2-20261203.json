@@ -1,0 +1,230 @@
+{
+  "at": "2026-12-03T17:40:29.358991+00:00",
+  "status": "PASS_SOURCE_PROPOSALS_CONTEXT_REGIONS_AND_PROPOSED_ASSESSMENT_CONTRACTS_RUNTIME_QA_PENDING",
+  "pins": {
+    "cards-source-proposal.json": "5c555808e5035b2674a196ae1a780b9d7c6c0db9cdf4f48a73d30ca6ca6d9554",
+    "assessment-contracts.json": "23c0020c86e2a0b502649f33754b9090b87f931705f3528a81d179ff784f8099",
+    "regions.json": "7a54c87e79fe5fc9276be454e46bfdc681fb26948d9011cc43d3f4e0fa5aaf2d"
+  },
+  "boundaryFreezeSha256": "ece30d27a505baa260df7f4c391a9ae5614cb921ca5ebfb43f2380416b65b96a",
+  "filings25CategoryFreezeSha256": "60d7c8e4a7e75a3e1ae4501419aa6c2c4201947be548627d09b8fdc790e6cf2f",
+  "authorFreezeReconciliationSha256": "8d903870ce6207d28943b41506312f654720fe2d623f62c58f78398ebb3bf3b0",
+  "actualOriginalSourceCrops": [
+    {
+      "key": "t2i-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2i-question.png",
+      "sha256": "f5f404207854e0dda7a2bdd38b6aebdbe8406b4b81ae6d9324b60260aa0759f4",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "arrian-quotation",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/arrian-quotation.png",
+      "sha256": "ef08e3c878184b81dd645beb311772b19bcd58132e2c7f92356b606369314b6d",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iia-question.png",
+      "sha256": "f35761f19aaa8f2b05e1903b15318f51478305c9c5d1a985388caa4168b64212",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iib-question.png",
+      "sha256": "ab96bb656557dcef55a265947823c7591483a5d3cd5d7e6bcc8987b949cc7c55",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iiia-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiia-question.png",
+      "sha256": "416354065194762c6aee5ac2993ab70a2d65a395a56bbb7250e110cb189a630a",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iiib-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiib-question.png",
+      "sha256": "251a6c589fc655e4c8688e170131efc045fee26045088dfb68805e57a820deb8",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iva-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iva-question.png",
+      "sha256": "2d0296a3c06881f76b1db03871b10a0b37f269758ded73473a6dd2e56ec11265",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2ivb-question",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2ivb-question.png",
+      "sha256": "720c8812fe566160c13c01edfc77645991eb67b3b86980c69849196f8c5cb57f",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "general-valid-points",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/general-valid-points.png",
+      "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2i-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2i-scheme.png",
+      "sha256": "8458712889513ef2f570cf598769d7de163c7dafe0e26c31dcc5acb145652187",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iia-scheme.png",
+      "sha256": "7696fc0080d28bc527e332f979b87379f7355e0fc4f92cece1f3d4034ba3f8c7",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iib-scheme.png",
+      "sha256": "9b31b1c06351fcf4c52957535a0f4f7f7a0b5a579aa3035d3e0177f6f23c5d5c",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iiia-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiia-scheme.png",
+      "sha256": "cfdb72844944e61fe2c0157e8270d26f30573af10f305f4b22c223669cc4e1dc",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iiib-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iiib-scheme.png",
+      "sha256": "075f5b7a6d5b8a0f9524b5d46ee52827abb2eb689a06a127c3215c5d6cdf0ee2",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2iva-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2iva-scheme.png",
+      "sha256": "4890a4edb9005c6e1c9eba9db3862e4a8ded1e50d04dfdad0b3bf5ff08ad9d13",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    },
+    {
+      "key": "t2ivb-scheme",
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/t2ivb-scheme.png",
+      "sha256": "5659fda0c68f8683fe284011b0753cbfd45229bd67d0045bce7f49840ec93d39",
+      "actualServingView": true,
+      "normalizedEndpointsAndOriginalTextExact": true
+    }
+  ],
+  "regionReferencesChecked": 22,
+  "tasks": [
+    {
+      "id": "clas-2011-hl-t2i",
+      "totalMarks": 50,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "4 published whole-response allocations (13 + 13 + 12 + 12); no named-example prices.",
+      "publishedAllocationMaxima": [
+        13,
+        13,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iia",
+      "totalMarks": 30,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "“In military matters Darius was the feeblest and most incompetent of men.” (Arrian, Campaigns of Alexander)",
+      "sourceRegionReferences": 4,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "3 published whole-response allocations (10 + 10 + 10); no named-example prices.",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iib",
+      "totalMarks": 20,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "2 published whole-response allocations (10 + 10); no named-example prices.",
+      "publishedAllocationMaxima": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iiia",
+      "totalMarks": 10,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "One developed point,10maximum, explicitmanualintegerassessment0..10. These are student placements, not SEC published intermediate bands. No5+5,closedfactlist orautomaticmarkinference."
+    },
+    {
+      "id": "clas-2011-hl-t2iiib",
+      "totalMarks": 40,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": "Context: The fortress is the Rock of Aornos.",
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "3 published whole-response allocations (14 + 13 + 13); no named-example prices.",
+      "publishedAllocationMaxima": [
+        14,
+        13,
+        13
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2iva",
+      "totalMarks": 20,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "3 published whole-response allocations (7 + 7 + 6); no named-example prices.",
+      "publishedAllocationMaxima": [
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "clas-2011-hl-t2ivb",
+      "totalMarks": 30,
+      "exactQuestionAndCompleteGuidance": true,
+      "contextAccepted": null,
+      "sourceRegionReferences": 3,
+      "canonicalDiscoveryMatchesIndependentFreeze": true,
+      "assessmentSourceContract": "3 published whole-response allocations (10 + 10 + 10); no named-example prices.",
+      "publishedAllocationMaxima": [
+        10,
+        10,
+        10
+      ]
+    }
+  ],
+  "all25Categories": "Applied all25sourcecategorydispositions fromindependent60d7; no concreteproposal contradicts them. Publicroutes, rendererreadability andcontrolcallbacks remain pendingimplementation tests.",
+  "assessmentDecision": "Aornos(a) single10mark developed-point criterion accepted as explicit human selfassessment withguidance beforecontrol andpending/zero/partial/full proof stillrequired. Sixother contracts need31472extension wholeapprovedacceptance beforeimport. No inferred SEC partialband semantics.",
+  "limits": "Source-only proposals accepted; no runtime/UIcompletion orreleaseclaim. Keep original600feet/three-days andhistoricalqualifiers exactlyasprinted. Every newcard requiresfinalruntimepreservation, approvedphone/laptop/light/dark normalStudy review, latestmain/CIandlivegates.",
+  "correction": {
+    "at": "2026-12-03T17:52:53.863927+00:00",
+    "priorReceiptSha256": "36a19347c9a9fcfe80b006b757523897d017a84feca5af83dc4d09841b474d78",
+    "reason": "Classical correctly noted reviewer prose conflated six tasks with six slots per task. Replace only six task descriptions with exact original allocation counts4/3/2/3/3/3 and maxima. Original receipt retained; all source files, exact vectors checked by original verifier, context, single10mark criterion and acceptance scope unchanged."
+  }
+}
