@@ -1,0 +1,97 @@
+{
+  "at": "2026-12-03T17:42:43.766559+00:00",
+  "status": "AUTHOR_TOPIC4_FILINGS_FROZEN_BEFORE_CURRENT_MAP_OR_PEER",
+  "boundaryFreezeSha256": "ec034c4fc1abd0be3a171e3957d1726a3c8afd85dba796902eb955d210de5694",
+  "curriculumRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "discoveryCatalogIdsLabels": [
+    {
+      "id": "classical-studies-higher-funerary-practices",
+      "label": "Funerary Practices"
+    },
+    {
+      "id": "classical-studies-higher-greek-drama",
+      "label": "Greek Drama"
+    },
+    {
+      "id": "classical-studies-higher-mythology",
+      "label": "Mythology"
+    },
+    {
+      "id": "classical-studies-higher-philosophy",
+      "label": "Philosophy"
+    },
+    {
+      "id": "classical-studies-higher-power-and-identity",
+      "label": "Power and Identity"
+    },
+    {
+      "id": "classical-studies-higher-roman-spectacle",
+      "label": "Roman Spectacle"
+    },
+    {
+      "id": "classical-studies-higher-temples",
+      "label": "Temples"
+    },
+    {
+      "id": "classical-studies-higher-world-of-heroes",
+      "label": "World of Heroes"
+    }
+  ],
+  "basis": "Originalownasks andlegacyregistry; explicitid/labelallowlistonly. Priorother-topiccatalogexposuredisclosed inboundaryfreeze; noTopic4existingper-questionmap consulted.",
+  "filings": [
+    {
+      "id": "clas-2011-hl-t4ia",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "HistoricalSejanus politicalcareer andexerciseofpower underTiberius."
+    },
+    {
+      "id": "clas-2011-hl-t4ib",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "HistoricalSejanus influenceoverTiberius, politicalrelationship andcharacter."
+    },
+    {
+      "id": "clas-2011-hl-t4ii",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "EvaluationofhistoricalRomanemperors governance; powerandidentity, notphilosophymerelybecauseevaluation."
+    },
+    {
+      "id": "clas-2011-hl-t4iiia",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Livia roleinhistoricalrulers livesandsuccession, politicalfamilyidentity."
+    },
+    {
+      "id": "clas-2011-hl-t4iiib",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Tacitus portraitofhistoricalLivia, characterandinfluence; no abstractphilosophicalquestion."
+    },
+    {
+      "id": "clas-2011-hl-t4iv",
+      "topicId": "classical-studies-legacy-4",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "HistoricalAugustus characterandpoliticalidentity; incidentalfuneralreference doesnotassessfunerarypractices."
+    }
+  ]
+}

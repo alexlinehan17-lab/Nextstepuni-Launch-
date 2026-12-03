@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T17:40:49.254456+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 7,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "f6686fdc5cf5aefa9f6f6d287349f0a34702cdb8aba5620011010adfe53c7abb",
+  "sourceRegionsSha256": "e2cf7245db239c4f42796a5e5572a46514e06e93ab88e129612b0f88bbb7b948",
+  "authorBoundaryFreezeSha256": "b01d2db026159d7a4bebe04f651a68e8ea2f84682715726df0187ec2c5bb8033",
+  "authorFilingFreezeSha256": "3113b7a020adc8c981be6aba35951bd051f359e2ce4d7ad8ea387c2c7e1c7f5e",
+  "allocationContractsSha256": "cb095c6141cf90fe07eacf5de253af42f359f3163d5587b3a9a16faecc469204",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "filingGate": "All canonical legacy3; six proposed PowerIdentity, Catullus discovery unresolved. Metadata diagnostic accidental heading exposure disclosed in filing freeze; independent original-first peer reconciliation required."
+}

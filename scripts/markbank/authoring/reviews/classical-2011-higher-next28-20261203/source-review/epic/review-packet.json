@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T17:55:51.121812+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 6,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "7e569376cb81c1880548702846355b290e0407eb632f5a0e95b7a59de354c544",
+  "sourceRegionsSha256": "cc99baf8409218825b944e0e302243724c512dc9fe2fae15773aca1828861f53",
+  "authorBoundaryFreezeSha256": "feae3f3272fd056094ecb974049243c765afd8fb1103d725bb05ea68f8d133b2",
+  "authorFilingFreezeSha256": "bbf070c66566b61a8834ebbd89af485a465e3bb97ff6fbfb801fa8bf7154cfff",
+  "allocationContractsSha256": "d80e57491c9132c19d736d87f78b85c8f435a80045d42a421dbe6a6bedfc18a2",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Literal descriptor/punctuation and voyage(4+3/4+3)/minor-point-credit contracts require independent source and shared-owner acceptance. No runtime import."
+}

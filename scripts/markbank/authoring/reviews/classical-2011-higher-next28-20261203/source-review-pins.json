@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-03T20:04:33.817948+00:00",
+  "status": "ALL_28_FROZEN_SOURCE_FIXTURES_AND_SIX_PEER_RECONCILIATIONS_REHASHED_NOT_CONTROL_ACCEPTANCE",
+  "preparationSha256": "e22a49d845a68f6e67efc78e2f1011cdfa5db8f34a0d3b6efeffbb90c3fdf12b",
+  "sourcePins": 36,
+  "fixturePins": [
+    {
+      "file": "cards-source-fixture.json",
+      "sha256": "e201d9aa01e722c20bce14837bfa8f5f50962ff009f48eb18342d795a4d84808"
+    },
+    {
+      "file": "filings-source-fixture.json",
+      "sha256": "e6055b630e399df10877afeae51e39322ba2204bc915ae2422b3d0b4b8d724ca"
+    },
+    {
+      "file": "assessment-source-fixture.json",
+      "sha256": "7cbbdeab4aa26d8156a309eeabaafa3083eee7a5d0eb00dc2ab3352aa189f51e"
+    }
+  ],
+  "independentSourceReceipts": [
+    {
+      "topic": "alexander",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-alexander-next-20261203/independent-review/source-proposal-reconciliation-v2-20261203.json",
+      "sha256": "22fc3520dc382afac5160a1b5de11706e8ea81b83363f5f08136da71274f7801"
+    },
+    {
+      "topic": "drama",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-drama-next-20261203/independent-review/source-proposal-reconciliation-20261203.json",
+      "sha256": "ef5fc8b296465fb3c93ff022755dee91bfb9c2ccd6f3b4cca7f97a1ab93902dc"
+    },
+    {
+      "topic": "epic",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-epic-next-20261203/independent-review/source-proposal-reconciliation-20261203.json",
+      "sha256": "6ae309d1452a3f73c338346835dc0389422a29b137f97b59961b9ef2d6cab34a"
+    },
+    {
+      "topic": "historians",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-historians-next-20261203/independent-review/source-proposal-reconciliation-20261203.json",
+      "sha256": "993f11a47ccf6485ebc4f1f557f68cb4879311889e23dcd825a1963b70d07ed8"
+    },
+    {
+      "topic": "philosophy",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-philosophy-next-20261203/independent-review/independent-source-reconciliation.json",
+      "sha256": "9e3488584d7e7f5e8ddd832e1fc412cfd6f64a8548e1d3c5f9b25ae511376bf3"
+    },
+    {
+      "topic": "republic",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-republic-next-20261203/independent-review/source-proposal-reconciliation-20261203.json",
+      "sha256": "44436b3146b00d6ec8ee4947fdb1a2c37263a1c45b857413906c933e3c142864"
+    }
+  ],
+  "runtimeImported": false,
+  "sharedEligibilityAccepted": false,
+  "ownUiAccepted": false
+}

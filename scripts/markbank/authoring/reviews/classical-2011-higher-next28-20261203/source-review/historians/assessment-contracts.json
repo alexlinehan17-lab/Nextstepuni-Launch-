@@ -1,0 +1,124 @@
+[
+  {
+    "id": "clas-2011-hl-t4ia",
+    "totalMarks": 35,
+    "questionRegions": [
+      "t4ia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      12,
+      12,
+      11
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. Three developed points12/12/11; preserve the literal descriptor before the vector.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4ib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "t4ib-question"
+    ],
+    "contextEvidenceRegions": [
+      "t4ia-question"
+    ],
+    "schemeRegions": [
+      "t4ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. Opinion required for full marks; two printed allocations8/7.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4ii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t4ii-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4ii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. FIVE allocations10 each. At least three reasons for the chosen better emperor and at least one point on the other; remaining allocation not assigned to a particular emperor. Full both-emperors question stays one choice card.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4iiia",
+    "totalMarks": 40,
+    "questionRegions": [
+      "t4iiia-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4iiia-scheme-1",
+      "t4iiia-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. Four points10 each, at least one on EACH emperor; no invented2+2 split. Literal descriptor and full two-page guidance retained.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4iiib",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t4iiib-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4iiib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Published whole10 with no component split: questionTotal/reference. Opinion AND explanation guidance retained; no invented5+5, partial bands or automatic numeric award.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t4iv",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t4iv-question"
+    ],
+    "contextEvidenceRegions": [],
+    "schemeRegions": [
+      "t4iv-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete own guidance before neutral controls with exact printed maxima. Integer placements are user assessments, not published SEC bands or named-example prices. Shared-owner parser/control acceptance required without rewriting source text to satisfy the parser. Four developed points13/13/12/12. Preserve50 marks. and the literal descriptor before the vector.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]
