@@ -12,22 +12,24 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 1773715192e50076bf2e8add39063a5799a31c39
-          fetch-depth: 2
+          ref: eb23c07f56b83a029b408733bac89a5a0ab06406
+          fetch-depth: 8
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npm ci --prefix functions
-      - name: Verify complete old objects and exact new source inputs
-        run: node scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/verify-preservation.cjs
-      - name: Rebuild through canonical generators and require byte equality
+      - name: Rebuild the corrected canonical filing off Mac
         run: |
           node scripts/markbank/build-deck.mjs scripts/markbank/authored/classical-studies.json
           node scripts/atlas-model/build-ask-topics.mjs classical-studies
           node scripts/build-subject-showcase.mjs
-          git diff --exit-code -- components/MarkBank/cards data/atlasModel/classical-studies.json components/landing/subjectShowcase.json
+          reconcile_exit=0
+          python3 scripts/markbank/authoring/reconcile.py classical-studies --baseline write --json "$RUNNER_TEMP/classical-measurement.json" || reconcile_exit=$?
+          test "$reconcile_exit" -eq 120
+      - name: Verify complete old objects and exact new source inputs
+        run: node scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/verify-preservation.cjs
       - name: Verify source, marks, old identities and topic joins
         run: npx --no-install vitest run test/markBankCardPreservation.test.ts test/curriculumRegistry.test.ts test/markBankDeck.test.ts test/classical2023OrdinaryGuidance.test.tsx test/classicalStudiesExamTopics.test.ts test/markBankCoverage.test.ts --maxWorkers=1
       - name: Check application and test types
@@ -36,10 +38,30 @@ jobs:
           npm run typecheck:test
       - name: Check changed tests
         run: npx --no-install eslint test/classical2023OrdinaryGuidance.test.tsx test/markBankCardPreservation.test.ts
-      - name: Save exact generated-object receipt
+      - name: Package exact canonical outputs for readback
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess
+          files = ['components/MarkBank/cards/classical-studies/ordinary.ts',
+                   'components/MarkBank/cards/sizes.json', 'data/atlasModel/classical-studies.json',
+                   'components/landing/subjectShowcase.json', 'scripts/markbank/coverage-baseline.json']
+          changed = subprocess.check_output(['git', 'diff', '--name-only'], text=True).splitlines()
+          assert set(changed) <= set(files), changed
+          out = pathlib.Path(os.environ['RUNNER_TEMP'])
+          report = {'sourceCommit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
+                    'generatedBy': 'build-deck, build-ask-topics, build-subject-showcase, reconcile',
+                    'files': {p: hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest() for p in files}}
+          (out / 'classical-canonical-manifest.json').write_text(json.dumps(report, indent=2) + '\n')
+          subprocess.run(['tar', '-czf', str(out / 'classical-canonical.tgz'), *files], check=True)
+          PY
+      - name: Save exact generated outputs and receipts
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
           name: classical-2023-source-validation
-          path: scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/preservation-proof.json
+          path: |
+            scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/preservation-proof.json
+            ${{ runner.temp }}/classical-measurement.json
+            ${{ runner.temp }}/classical-canonical-manifest.json
+            ${{ runner.temp }}/classical-canonical.tgz
           retention-days: 7
