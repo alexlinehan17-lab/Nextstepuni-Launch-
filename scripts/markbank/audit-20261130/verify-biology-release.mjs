@@ -11,6 +11,12 @@ const root = process.cwd(), base = process.env.AUDIT_RELEASE_BASE || 'ca06b9785b
 const temporary = await mkdtemp(join(tmpdir(), 'markbank-own-union-'));
 const manifest=JSON.parse(await readFile('scripts/markbank/audit-20261130/biology-release-review-cases-20261202.json','utf8'));
 const ids=manifest.cards.map(c=>c.id);assert.equal(ids.length,18);
+const visualPath='scripts/markbank/audit-20261130/biology-visual-review-20261202.json';
+const visualBytes=await readFile(visualPath),visual=JSON.parse(visualBytes.toString('utf8'));
+assert.equal(visual.status,'PASS_SCOPED_APPROVED_DESIGN');
+assert.deepEqual([...visual.scope].sort(),[...ids].sort());
+assert.deepEqual(visual.errors,[]);assert.deepEqual(visual.writes,[]);
+
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === 'object'
   ? Object.fromEntries(Object.keys(value).sort().map(key => [key,stable(value[key])])) : value;
 const serial = value => JSON.stringify(stable(value));
@@ -44,7 +50,7 @@ try {
  }
  assert.deepEqual(changes.map(c=>c.id).sort(),[...ids].sort());
  const total=decks.reduce((n,x)=>n+x.cards,0);assert.equal(total,6597);
- const receipt={at:new Date().toISOString(),base,qaHead:'0ce550035e133b821e6f3bc3faf09517fb4f9a81',qaApplicationHead:'3d149a772cd4b4f3911394088e1ab9e7a25cf837',reviewWorkflow:46991232256,cards:total,unchangedFullObjects:total-changes.length,changed:changes.length,identitiesAndOrderExact:true,allChangedObjectsExactApprovedInputs:true,decks,changes};
+ const receipt={at:new Date().toISOString(),base,approvedVisualAcceptance:{status:visual.status,receipt:visualPath,receiptSha256:createHash('sha256').update(visualBytes).digest('hex'),qaHead:visual.qaHead,run:visual.run,manifestSha256:visual.manifestSha256},cards:total,unchangedFullObjects:total-changes.length,changed:changes.length,identitiesAndOrderExact:true,allChangedObjectsExactApprovedInputs:true,decks,changes};
  await writeFile('scripts/markbank/audit-20261130/biology-release-preservation-20261202.json',JSON.stringify(receipt,null,2)+'\n');
  console.log(JSON.stringify({cards:total,unchangedFullObjects:total-changes.length,changed:changes.length,idsAndOrderExact:true,approvedInputsExact:true}));
 } finally { await rm(temporary,{recursive:true,force:true}); }
