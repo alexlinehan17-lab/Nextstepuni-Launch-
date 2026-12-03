@@ -1,0 +1,103 @@
+{
+  "status": "APPROVED_DESIGN_REPRESENTATIVE_VISUAL_PASS",
+  "at": "2026-12-03T10:45:43.985512+00:00",
+  "qaHead": "51ef3d7e40d920d420c7fc0ce7dd82d4540ba058",
+  "run": 47086444719,
+  "browserCases": 44,
+  "componentTestsInThisRun": 4,
+  "frameFiles": 26,
+  "frameReference": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "source11CompleteObjectsExact": true,
+  "rawCaptures": 1464,
+  "distinctCaptures": 869,
+  "newDistinctActuallyViewed": 69,
+  "nativeSheetsActuallyViewed": 28,
+  "selectedIdenticalToPreviouslyInspected": 268,
+  "rawRepresentedByActualInspectionHashes": 830,
+  "distinctRepresentedByActualInspectionHashes": 331,
+  "geometry": [
+    {
+      "path": "ordinary2023Guidance/clas-2023-ol-q7c-1280-dark-atlas-own-ask-geometry.json",
+      "sha256": "0c6fb5c058b74a14da55790a4baff4aba0bda2139f362f619df9878656450611",
+      "values": [
+        {
+          "id": "clas-2023-ol-q7c",
+          "width": 583.46875,
+          "left": 620,
+          "right": 1203.46875,
+          "height": 42,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 64,
+          "text": "In your opinion, are the types of public entertainment in Ireland today like the ones in ancient Greece or Rome? Give reasons for your answer."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Guidance/clas-2023-ol-q7c-1280-light-atlas-own-ask-geometry.json",
+      "sha256": "0c6fb5c058b74a14da55790a4baff4aba0bda2139f362f619df9878656450611",
+      "values": [
+        {
+          "id": "clas-2023-ol-q7c",
+          "width": 583.46875,
+          "left": 620,
+          "right": 1203.46875,
+          "height": 42,
+          "viewport": 1280,
+          "rowClient": 688,
+          "rowScroll": 688,
+          "referenceWidth": 64,
+          "text": "In your opinion, are the types of public entertainment in Ireland today like the ones in ancient Greece or Rome? Give reasons for your answer."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Guidance/clas-2023-ol-q7c-390-dark-atlas-own-ask-geometry.json",
+      "sha256": "17f8d3d43ad74c0ddd0279b6e8e7449362aa665443478f631065b56fdb60f3b4",
+      "values": [
+        {
+          "id": "clas-2023-ol-q7c",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 84,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 313.46875,
+          "text": "In your opinion, are the types of public entertainment in Ireland today like the ones in ancient Greece or Rome? Give reasons for your answer."
+        }
+      ]
+    },
+    {
+      "path": "ordinary2023Guidance/clas-2023-ol-q7c-390-light-atlas-own-ask-geometry.json",
+      "sha256": "17f8d3d43ad74c0ddd0279b6e8e7449362aa665443478f631065b56fdb60f3b4",
+      "values": [
+        {
+          "id": "clas-2023-ol-q7c",
+          "width": 342,
+          "left": 24,
+          "right": 366,
+          "height": 84,
+          "viewport": 390,
+          "rowClient": 342,
+          "rowScroll": 342,
+          "referenceWidth": 313.46875,
+          "text": "In your opinion, are the types of public entertainment in Ireland today like the ones in ancient Greece or Rome? Give reasons for your answer."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Q7c ownfiled row readable with wholeprompt and9marks in four modes; nozero-width oroverflow. Remaining10cards useprinted-own-question presentation and exactown Practice grouping.",
+    "All44 actual Practiceclicks, originalreader boundaries, themes and numericassessment checks PASS; noerrors/writes.",
+    "Previous111-sheet source/MarkBank and39-page long-guidance reviews remain scoped; onlyidentical capture hashes reused. Elementfullquestion screenshots are supplementary and may have stickyoverlap; actualscrolledviewports establish contentvisibility."
+  ],
+  "notClaimed": [
+    "Remaining distinctcaptures allmanuallyinspected",
+    "LatestmainCI or live/native acceptance"
+  ],
+  "previousReceiptSha256": "9e45dd334a34a3c881468059c6f6d8e6530aaf98e7057b7ccc180709f6afdb03",
+  "visualManifestSha256": "871d9cc92cf23f729e549f2d8b48e3bb0f64fde6a06312bc208e0f0598684a34"
+}
