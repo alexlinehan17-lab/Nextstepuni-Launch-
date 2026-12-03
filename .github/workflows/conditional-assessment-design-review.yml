@@ -1,9 +1,9 @@
-name: Conditional unit count own-year approved review
+name: Published allocations 2011 approved review
 permissions:
   contents: read
 on:
   push:
-    branches: [codex/markbank-unit-count-years-design-qa-20261203]
+    branches: [codex/markbank-published-allocations-2011-design-qa-20261203]
 jobs:
   conditional-review:
     runs-on: ubuntu-latest
@@ -17,14 +17,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: git fetch origin 61112f0197da9e75e0c52bb97b62501f8e733b96 --depth=1
+      - run: git fetch origin 0906265a5b022a84b25fe75222824c2b20c6ff2d --depth=1
       - name: Check scoring inside the approved component
-        run: npx --no-install vitest run test/conditionalUnitCountYears.test.tsx test/conditionalUnitCount.test.tsx test/conditionalAssessment2024.test.tsx test/conditionalAssessment.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/markBankPublishedAllocations2011.test.tsx test/markBankPublishedAllocations.test.tsx test/conditionalUnitCountYears.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/conditional-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/conditional-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Verify own conditions, source readers and callback states in four approved modes
+      - name: Verify printed allocations, complete guidance, source readers and callbacks in four approved modes
         run: node conditional-review-inputs/verify.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/conditional-browser/node_modules/playwright/index.mjs

@@ -1,0 +1,36 @@
+{
+  "baseline": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "hunks": [
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "old": "import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';",
+      "new": "import { isPublishedAllocationRow, publishedAllocationLabel, publishedAllocationInstruction } from '../../utils/markBankPublishedAllocations.mjs';"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "old": "Assess the complete account against the guidance above. The scheme prints {row.parts.map(part => part.marks).join(' + ')}; it does not assign those marks to individual events. Cover all required events and follow the guidance on combined treatment.",
+      "new": "{publishedAllocationInstruction(row)}"
+    },
+    {
+      "file": "components/MarkBank/SessionScreen.tsx",
+      "old": "Your complete-account assessment is not finished.",
+      "new": "Your assessment is not finished."
+    },
+    {
+      "file": "types/markBank.ts",
+      "old": "Reviewed complete-account split, without a price for each event in its",
+      "new": "Reviewed complete-response split, without a price for each example in its"
+    },
+    {
+      "file": "types/markBank.ts",
+      "old": "Parts quote the three printed maxima; their integer choices are",
+      "new": "Parts quote two to four printed maxima; their integer choices are"
+    },
+    {
+      "file": "types/markBank.ts",
+      "old": "unpriced and above all three controls.",
+      "new": "unpriced and above all allocation controls."
+    }
+  ],
+  "initialPatchFailure": "git apply --check rejected source-context styles; applied only exact unique import/text/comment replacements in accepted approved component. No source component/frame replacement."
+}

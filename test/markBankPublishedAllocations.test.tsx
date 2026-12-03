@@ -72,7 +72,7 @@ describe('complete account with published allocations', () => {
     choose(0, 0);
     expect(within(allocation(0)).getByRole('button', { name: /^Award 0 marks/ })).toHaveAttribute('aria-pressed', 'true');
     expect(within(allocation(1)).getByRole('button', { name: /^Award 0 marks/ })).toHaveAttribute('aria-pressed', 'false');
-    expect(screen.getByText(/Your complete-account assessment is not finished/)).toBeInTheDocument();
+    expect(screen.getByText(/Your assessment is not finished/)).toBeInTheDocument();
     expect(screen.queryByText(/You claimed 0 of 35 marks/)).not.toBeInTheDocument();
     choose(1, 0); choose(2, 0);
     expect(screen.getByText(/You claimed 0 of 35 marks/)).toBeInTheDocument();
@@ -109,9 +109,9 @@ describe('complete account with published allocations', () => {
   it('reports an embedded numeric assessment only when every allocation is placed', () => {
     const onAssessment = vi.fn();
     render(<SessionScreen cards={[card]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} embedded={{ onAssessment }} />);
-    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false, assessmentPending: true });
     choose(0, 6);
-    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: false });
+    expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 0, marksAvailable: 0, touched: true, assessmentPending: true });
     choose(1, 8); choose(2, 7);
     expect(onAssessment.mock.lastCall![0]).toMatchObject({ marksClaimed: 21, marksAvailable: 35, touched: true });
   });

@@ -1,0 +1,369 @@
+{
+  "baseline": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "restored": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-athens-20261202/inputs.json",
+      "sha256": "ca6af12266d66b0a02b9d9a2ac2309422c5b4f0c7a12cb69a2078ce18dc52755"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-plato-20261202/inputs.json",
+      "sha256": "851c7a2ca4d16440be9410a47e8b7bc0d171f02c6fbe408f3507a510f11e5ec8"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-higher-roman-20261202/inputs.json",
+      "sha256": "dc4c9618faa36914042abd7f386719a42a483953a74cbfc3853844f7c3a7747d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2010-ordinary-guidance-20261202/inputs.json",
+      "sha256": "b56a7d2bec87bff434dddb500ecae5aded065da29aed4d410672d4ccbd1d4e0c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2019-hl-ev.json",
+      "sha256": "7292b86c9003ccccf126fc8d2f2f6b9191050d01ec3ca52b89e750eb8317e707"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2019-ol-ev.json",
+      "sha256": "40c67b7dd4735c0ca415af32b4cdcea4e91d39d7be51c7ee4665dcf853075c2e"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2020-hl-ev.json",
+      "sha256": "685979dfee9062385202a74982a2c961998348c7b88a3d50673cc45e20cc6d13"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2018-hl-ev.json",
+      "sha256": "0248aa23661e43687b0ad259f61e364e66b415f0412223fe0441b11f44e0d895"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2018-ol-ev.json",
+      "sha256": "02ef568bcb8599625f3bb8f084564773f3daecdb2cf05ec5759938d6afd7cc60"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2017-hl-ev.json",
+      "sha256": "84b4c30f27b2cbea381160aa72abd1e74cafd24c35dbcd712d96ea6d6da33e94"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2017-ol-ev.json",
+      "sha256": "3ff300da78aa1f4220f606d1601447246028b435db8ea86e1f50b37e8ee5ce44"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2016-hl-ev.json",
+      "sha256": "54c9bd439d26d5c771ad9edbbf8769252fa93450bfccb7622c164288d4d734b4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2016-ol-ev.json",
+      "sha256": "4132d177e8c099a4bcd3013b5203376228196fe1ab3560a9a76c4fcd036d50fa"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2015-hl-ev.json",
+      "sha256": "bace230f55cd2bf947facc97fd5ef821037fa76d16809f0eb0a4be0c0891d131"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2015-ol-ev.json",
+      "sha256": "1bfb21b2eb3e28a52ce28bd6a625932fa606014933560f361efc3b3b1dd22367"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2014-hl-ev.json",
+      "sha256": "6c30664bf2c38d480f2ceac07545fc3cfa780a4a477eb2d7dae0a678b1a2b8f5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2014-ol-ev.json",
+      "sha256": "ce7a4d28511c3214c39bcda9b5805be7c523483d9a0f4de02e46732b33a2ee13"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2013-hl-ev.json",
+      "sha256": "85f64cf53fd31ce04f952ddb00abc1197601b33446fc297f99f151d3206a5c5a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2013-ol-ev.json",
+      "sha256": "f6d0efa0679b51ba5e2424d8c68191b4a1bcbffde6297b099f5a2fc566b812a5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2012-hl-ev.json",
+      "sha256": "2ae927418c43a8df3a6a34b2bb87ca8959507a0ea52d0c0ed2a35620e94a59cd"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2012-ol-ev.json",
+      "sha256": "998c5bd5e091498df51fbc5f8422565ec3f5472cba4bd0db068cac80b181098e"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2011-hl-ev.json",
+      "sha256": "2eb838bd1545f72d312f0ec1a8b639788e223e4bf441b7a9ece74363beb51320"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2011-ol-ev.json",
+      "sha256": "63c3566bd1cf2f1617c2082b5db63f150b0d20aaf67518d30e5555974dd98461"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2010-hl-ev.json",
+      "sha256": "93392483aa1209c28940454c29280e6307b5a0113fab8960c9df0844397ec288"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2010-ol-ev.json",
+      "sha256": "107650346f7633f7637cad040d07edd80b62d737bb6750c2d70c24b5363b7f9f"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2022-hl-deferred-ev.json",
+      "sha256": "513620a63554ea0860910bc6101b67b91b410ddc5707aa12dd707157594fa977"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2021-hl-ev.json",
+      "sha256": "13ae1e7c468d931aa74661cbbdce21da26acb465ca99ae0fac12ee5e52d72305"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2021-ol-ev.json",
+      "sha256": "f0fe0b5c20a8065929c1ea9c484dfd749e3631df0bdffda37dd74e47af359d0a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2022-hl-ev.json",
+      "sha256": "1fba5ff80b7cc7a9635965ec847f762a20c742ac2b210adbb8f85fac0d23ddc5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2022-ol-ev.json",
+      "sha256": "406911dd920b54911b519f5a0df7adf2b58a59c22d7b32ad0779706aa6141a4d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2022-ol-iv.json",
+      "sha256": "7be5f56c95b19510800af981c21258d768749c2bf22b99494206c3d62fa89579"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2022-hl-iv.json",
+      "sha256": "9619c3f0b4b85637d1150c5bb2e66dcee67e0e0a1e7d3e86e52a9b22f6f0d93d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2023-hl-ev.json",
+      "sha256": "e14130f671cc00ca278e7acfb10660a434681397eeb8fa0732ddb0436aabde28"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2023-hl-iv.json",
+      "sha256": "2d6018bc87587bef5184a18533ccbdf39e6caf912c9015b45bb105c560e7f8df"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2023-ol-ev.json",
+      "sha256": "a12335caf4cd193379bfe9aa5364ee28ee41515201cc38ee26f21f9ad62d92e5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2023-ol-iv.json",
+      "sha256": "4162727e097122da3ccf70f429cf41aa3314da8a10583373ae5e82cc1016850d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2024-hl-ev.json",
+      "sha256": "8896e7e8668de69d600d75921c4e95978ce6ba5d2dd538f1986c141467c6b7bf"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2024-hl-iv.json",
+      "sha256": "1f2e01338847ae90fdcb00f780011f81c48370d03d320602816b681a16fce412"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2024-ol-ev.json",
+      "sha256": "d02ab9666c6bbcc90ed03f4c61952b0326bcc38fda8a50cd4b39f1e2118a70e3"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2024-ol-iv.json",
+      "sha256": "bfd6fda1d0d89b5b49dd8daeab84218b974bcc3282d6d8f299532a9a4298e969"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2025-hl-ev.json",
+      "sha256": "b8e728de83a87d7234401c5774d6ecc1fcdf7d5a1e8a15b4c65f0b5e9cbdf1e5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2025-ol-ev.json",
+      "sha256": "6206afc310407d9d58210398c0a6656ab64198fde742a2075de7a521d4dac221"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2026-hl-ev.json",
+      "sha256": "464687c3f4b55ada4794502f67889f0cf33d33eccc7ae626cbbb0aa4e63f08d9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/economics-2026-ol-ev.json",
+      "sha256": "50b8845ffb096958b81f335c1fada8e091e1f7ef973108959d7775e705dc94db"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2010-hl-census.json",
+      "sha256": "0bdb86e5d9f3ba5ffadd25c1770f7f38ba65d2fa63fa5f778ff549b09244e138"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2010-ol-census.json",
+      "sha256": "f7a138386768a84c56894c9b10ea2acb4850a365c52db1201f9de5655d27bb10"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2010-ol-glyph-proof.json",
+      "sha256": "894474c82580094a4770049164af224f060837ce8807aca5c4eba7ece1a77eca"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2011-hl-census.json",
+      "sha256": "3c16ef548e66c5eba6c726fa6fcb653d8c109443391e0b9e3c571f443451440c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2011-ol-census.json",
+      "sha256": "963f69a0b4a6ad1d2db01f30975b3b7564dffc1d91b3aec647feecbb305cb484"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2012-hl-census.json",
+      "sha256": "de43d5d72ef9bfabc67d9b6df53f0a993614a5dd02c8755559335e3cf4ef9a7a"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2012-ol-census.json",
+      "sha256": "323c006ba9c8da2b1e53b995e12c570901c3974ca5d25236c9255c5b80b296db"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2013-hl-census.json",
+      "sha256": "1f5e10bc87e812c495c3e2df8dd9fdb68683ff475323f9660aa9caf712fee3a7"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2013-ol-census.json",
+      "sha256": "ad1f6276bfc8fda9d2c9c6eb4cd33e1190aef77b0e51a64b5df808d0fd895056"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2014-hl-census.json",
+      "sha256": "6ff0b18ab8730887fe04a67b5639b94dac6ca3822f4448ce9005e67b6c6205cc"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2014-ol-census.json",
+      "sha256": "f98392f72113a86de1d9c219771be7f0c13b9e16c1ae40055c3a3be14f3a1615"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2015-hl-census.json",
+      "sha256": "5b68692d0f1f2a0bfc753bdb14d09bbd009ddec53feeaffd917931f37d9b49b6"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2015-ol-census.json",
+      "sha256": "61b18eebd216bc44fe7ef5917bf8c9074fe4e0aa65c541babc893ced96c4d2c4"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2016-hl-census.json",
+      "sha256": "960c6d9e75dec837aa5e22755ff6b01429bbf4e4e9476c55205e34c2ab19a235"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2016-ol-census.json",
+      "sha256": "dad4a67e390d7707735f8ffd19f7615e715ef56328368441362ef5523fd70b4c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2017-hl-census.json",
+      "sha256": "a3c90bc11b8716d9a2bab9fe434e82f6c2df6ba5395199e29c0313fa328d7ffe"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2017-ol-census.json",
+      "sha256": "c7e8f25dc47740f5a32ec5c3ee636037edef4cd7808efa2826b2ed803a4ccce9"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2018-hl-census.json",
+      "sha256": "84fd1c9daba3d61301f17fa2098034d097bc996f7df6585745b7c73f8e91d602"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2018-ol-census.json",
+      "sha256": "920f5cc9b4a124c5d9dcb80c44b3727f960ef9c37b43a06492bd24a642cba6b0"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2019-hl-census.json",
+      "sha256": "ac41d7290e7602de8cdffb434da6d45ef898ea58dcf7f245397253c2c889e043"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2019-ol-census.json",
+      "sha256": "b8af0375647e0784a49b0c3430e59de5f162fcbacfde59f9c0bfd39065011fdb"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2020-hl-census.json",
+      "sha256": "5c6f09ba0f6039b7e186f8729ba2abcf341423859c0e55c1e79be46315d67a30"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2021-hl-census.json",
+      "sha256": "51699ef5ef3022d9df71a3c401d0d2842f71c0f45bcd1c78202a59281e0686c5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2021-hl-resolved-exclusions.json",
+      "sha256": "1c54e02440b6261c15cd8a0333bfe71e78231b31ceb6d4baf9ed44a2ca5adb1b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2021-ol-census.json",
+      "sha256": "fd1066991caab1031b58c49df1fca6fe49b405581478ba151560610ef53c8d30"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2021-ol-resolved-exclusions.json",
+      "sha256": "b182325db854dd7637d3399352b4f1f90aec24ed878e2ba6f774289d66b9db61"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2022-hl-census.json",
+      "sha256": "f4abb0a7e33320a7bdd531bb434c7ab6b9a2313675f07787be25bd9fde541bb5"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2022-hl-resolved-exclusions.json",
+      "sha256": "a35619bebe41d6fc4da2ae9186f04d95d952c39916ca141ba5698486ddfefc9c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2022-ol-census.json",
+      "sha256": "dff898f736d9843e4ab752d84f4d1ef0ba6011e4698022fb81e74982adcec74b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2022-ol-resolved-exclusions.json",
+      "sha256": "aa9463e5e4afde13d025af4a323c24c69aba2226f248a7020dc5ac1940142086"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-hl-census.json",
+      "sha256": "ff1460f4de834d5aea151b6ee3ed66b36a3c29cd70a66f1c218ad0f68fb49ae6"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-hl-resolved-exclusions.json",
+      "sha256": "1cac5ff0667bb21944b5e23f35f1f104bb2e913900f32b46ecfef83e986cd529"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-ol-census.json",
+      "sha256": "32302ac18148afc79ce384d4c05c0e7db878e8a830de576d36f4eee8ec707abf"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-ol-resolved-exclusions.json",
+      "sha256": "a599aa7e11c7182a2a2429ef3d542f25ac4fdc8848136ad768b87b02855d8e19"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2024-hl-census.json",
+      "sha256": "bf896c3aee2df2a41c40cbe81d572dd6e3b842274f715c8c2c8bbd6961bfdf8c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2024-hl-resolved-exclusions.json",
+      "sha256": "a9401ef9e573cfbb59f2d287e000f8a692130924c4f32a8fdf02e96963072c92"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2024-ol-census.json",
+      "sha256": "9770abbd96bbb1c40d4bc5ff900a522fbd4e9bce50f532f21375c52d36dcb005"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2024-ol-resolved-exclusions.json",
+      "sha256": "c2a774c0e83e184871841725a13143235a0eac78bc861bee704dc806ac8a8389"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2025-hl-census.json",
+      "sha256": "d44f302b16fe8237f8b5dce99c7d84dbe91faedb399430c3cd85ae45469101f1"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2025-hl-resolved-exclusions.json",
+      "sha256": "82cd14a1e0d318b550c602a07e53ce0b94b8534c3cb9357f220711f9c8206fd2"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2025-ol-census.json",
+      "sha256": "8ad09a486f2cd41fd043a49abef2f312503d199e21d535852053cebb7ac1767b"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2025-ol-resolved-exclusions.json",
+      "sha256": "7674cf2812421905235e6bf3ee5dea29517671fcae5f22e84fc577645b5213ed"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2026-hl-census.json",
+      "sha256": "3db5a3fbb61eef2f8e2ff439e8e0c1bb3adebf6ea1e0acbde4b219ffe322c209"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2026-ol-census.json",
+      "sha256": "b3dec58baa8e9e2f6cbee060bacc417b3216e1cb826ce2d64e6b6d8a73decc1c"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-ol.json",
+      "sha256": "66f76977720c2cdc222a7dad08698f1496987c10af909c1be40102844c31467d"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2023-hl.json",
+      "sha256": "bbb79673809002b29275985c58324b4abed871fc993f06230a6e2e5492a9d2fc"
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/japanese-2019-hl.json",
+      "sha256": "b626cdd92f89ef4e5200ed286bc8857d7f384983cfc7340f2e1c280fc9cefefe"
+    }
+  ]
+}

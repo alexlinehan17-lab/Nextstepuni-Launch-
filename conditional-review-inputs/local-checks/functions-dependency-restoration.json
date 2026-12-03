@@ -1,0 +1,8 @@
+{
+  "path": "/Users/alexlinehan/Nextstepuni-MarkBank-Embedded-Solution-Design-QA-20261203/functions/node_modules",
+  "target": "/Users/alexlinehan/Documents/Nextstepuni-LCVP-Release-20261119/functions/node_modules",
+  "exactManifests": {
+    "functions/package.json": "7de38330a5de19f7e4b676b07a574055415af99befe2b16af41cd97c6a3c7bbd",
+    "functions/package-lock.json": "1f281639af182594fcc6b7ad78a0d8659b25bed6b0fb11cddcab64d431582f68"
+  }
+}

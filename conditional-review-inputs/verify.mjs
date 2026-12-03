@@ -5,19 +5,16 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { assertApprovedSourceReader } from './assert-approved-source-reader.mjs';
 const integration = JSON.parse(await readFile('conditional-review-inputs/integration.json'));
-const replay = JSON.parse(await readFile('conditional-review-inputs/replay.json'));
+const replay = JSON.parse(await readFile('conditional-review-inputs/published-allocation-overlay.json'));
 const cards = JSON.parse(await readFile('conditional-review-inputs/cards.json'));
-assert.deepEqual(cards.map(card => card.id), ['clas-2024-hl-q14', 'clas-2024-hl-q16', 'clas-2025-hl-q12', 'clas-2026-hl-q15']);
-const ownQualityLimit = card => card.year === 2025 ? 12 : 10;
-for (const card of cards.filter(card => card.conditionalMarks)) {
-  assert.deepEqual(card.conditionalMarks.rows.map(row => row.maximumWithoutAll), [ownQualityLimit(card)]);
-  assert.deepEqual(card.conditionalMarks.unitGroups[0].rowIds, ['p1', 'p2', 'p3', 'p4']);
-  assert.equal(card.conditionalMarks.unitGroups[0].maximumPositiveWithoutAll, 3);
-}
 const hash = data => createHash('sha256').update(data).digest('hex');
+assert.equal(cards.length, 5);
+assert.equal(cards.filter(card => card.year === 2011).length, 4);
 for (const [file, expected] of Object.entries({ ...integration.frame, ...integration.application })) assert.equal(hash(await readFile(file)), expected, file);
 assert.equal(hash(await readFile('conditional-review-inputs/cards.json')), integration.cardsSha256);
+assert.equal(hash(await readFile('conditional-review-inputs/published-allocation-overlay.json')), integration.overlaySha256);
 for (const file of new Set(replay.hunks.map(hunk => hunk.file))) {
   let original = execFileSync('git', ['show', `${integration.qaBaseline}:${file}`], { encoding: 'utf8' });
   for (const hunk of replay.hunks.filter(hunk => hunk.file === file)) {
@@ -25,7 +22,7 @@ for (const file of new Set(replay.hunks.map(hunk => hunk.file))) {
   }
   assert.equal(await readFile(file, 'utf8'), original, file);
 }
-const changed = execFileSync('git', ['diff', '--name-only', integration.qaBaseline, '--', 'components', 'types', 'design', 'index.css'], { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
+const changed = execFileSync('git', ['diff', '--name-only', integration.qaBaseline, '--', 'components', 'types', 'utils', 'design', 'index.css'], { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
 assert.ok(changed.every(file => integration.application[file]), JSON.stringify(changed));
 const { chromium } = await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE_PATH).href);
 const output = resolve(process.env.CONDITIONAL_BROWSER_OUTPUT);
@@ -43,18 +40,36 @@ const capture = async name => {
   images.push({ file, sha256: hash(await readFile(resolve(output, file))) });
 };
 const sweep = async (frame, name) => {
-  const pane = frame.locator('.mb-session-workspace');
-  const bounds = await pane.evaluate(el => ({ height: el.clientHeight, total: el.scrollHeight, width: el.clientWidth, scrollWidth: el.scrollWidth }));
-  assert.ok(bounds.height > 100 && bounds.scrollWidth <= bounds.width + 2, JSON.stringify(bounds));
-  const steps = Math.max(1, Math.ceil(bounds.total / (bounds.height * .8)));
-  assert.ok(steps < 65, JSON.stringify(bounds));
-  for (let i = 0; i < steps; i++) { await pane.evaluate((el, y) => { el.scrollTop = y; }, i * bounds.height * .8); await capture(`${name}-${i}`); }
-  return bounds;
+  const coverage = [];
+  for (const selector of ['.mb-session-workspace', '[data-testid="mark-bank-question-pane"]', '.mb-scheme-pane']) {
+    const scroll = frame.locator(selector);
+    if (await scroll.count() !== 1) continue;
+    const dim = await scroll.evaluate(el => ({ h: el.clientHeight, total: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth }));
+    if (dim.h <= 0) continue;
+    assert.ok(dim.sw <= dim.w + 2, name + ': no horizontal overflow');
+    const steps = Math.max(1, Math.ceil(dim.total / (dim.h * .8)));
+    assert.ok(steps < 65, name + ': bounded card');
+    const positions = [];
+    for (let i = 0; i < steps; i++) {
+      await scroll.evaluate((el, y) => { el.scrollTop = y; }, i * dim.h * .8);
+      await frame.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+      positions.push(await scroll.evaluate(el => ({ top: el.scrollTop, total: el.scrollHeight, height: el.clientHeight })));
+      const pane = selector.includes('workspace') ? 'workspace' : selector.includes('question') ? 'question' : 'answer';
+      await capture(`${name}-${pane}-${i}`);
+    }
+    assert.ok(positions.every(pos => pos.total === dim.total), name + ': stable scroll extent');
+    const last = positions.at(-1);
+    assert.ok(last.top + last.height >= last.total - 1, name + ': complete vertical coverage');
+    coverage.push({ selector, dimensions: dim, positions });
+    await scroll.evaluate(el => { el.scrollTop = 0; });
+  }
+  return coverage;
 };
 const readSource = async (frame, card, material, name) => {
   const trigger = frame.getByRole('button', { name: new RegExp(`^Read ${material.label}`) });
   await trigger.click();
   const dialog = frame.locator('.mb-source-reader-dialog'); await dialog.waitFor();
+  await assertApprovedSourceReader(frame, name);
   for (let i = 0; i < material.pages.length; i++) {
     if (i) await dialog.getByRole('button', { name: 'Next source page', exact: true }).click();
     const slide = dialog.getByRole('region', { name: `Source page ${i + 1} of ${material.pages.length}`, exact: true });
@@ -133,7 +148,7 @@ try {
   await page.route(`${origin}/__conditional-frame?*`, route => {
     const q = new URL(route.request().url()).searchParams;
     const href = '/conditional-assessment-review.html?' + new URLSearchParams({ theme: q.get('theme'), flow: q.get('flow'), card: q.get('card') });
-    return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Isolated approved conditional assessment review" data-app-preview="${q.get('device')}" src="${href}"></iframe></body></html>` });
+    return route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;width:100%;height:100%}iframe{display:block;width:100%;height:100%;border:0}</style></head><body><iframe title="Isolated approved published allocation review" data-app-preview="${q.get('device')}" src="${href}"></iframe></body></html>` });
   });
   for (const width of [390, 1280]) for (const theme of ['light', 'dark']) for (const card of cards) for (const flow of ['normal', 'study']) {
     const name = `${card.id}-${width}-${theme}-${flow}`;
@@ -141,66 +156,63 @@ try {
     await page.goto(`${origin}/__conditional-frame?${new URLSearchParams({ theme, flow, card: card.id, device: width === 390 ? 'mobile' : 'desktop' })}`);
     const frame = await (await page.locator('iframe').elementHandle()).contentFrame();
     await frame.getByTestId('mark-bank-question-pane').waitFor();
+    await frame.evaluate(() => document.fonts.ready);
+    assert.deepEqual(await frame.evaluate(() => JSON.parse(JSON.stringify(window.__conditionalReview.card))), card);
     assert.equal(await frame.evaluate(() => document.documentElement.classList.contains('dark')), theme === 'dark');
     const text = await frame.getByTestId('mark-bank-question-text').innerText();
     assert.equal(text.replace(/\s+/g, ' ').trim(), card.questionText.replace(/\s+/g, ' ').trim());
-    if (flow === 'normal') { await sweep(frame, `${name}-question`); await readSource(frame, card, card.sourceMaterial, `${name}-paper`); }
+    if (card.stem) assert.ok((await frame.getByTestId('mark-bank-question-pane').innerText()).replace(/\s+/g, ' ').includes(card.stem.replace(/\s+/g, ' ')));
+    const hidden = await sweep(frame, `${name}-question`);
+    if (flow === 'normal') await readSource(frame, card, card.sourceMaterial, `${name}-paper`);
+    assert.equal(await frame.getByRole('group', { name: /^Marks for .* published allocation ·/ }).count(), 0);
     await frame.getByRole('button', { name: 'Reveal the marking scheme', exact: true }).click();
-    const groups = frame.getByRole('group', { name: /^Marks for / }); assert.equal(await groups.count(), 5);
-    const full = frame.getByRole('button', { name: 'Select full marks', exact: true });
+    const row = card.rows[0], maxima = row.parts.map(part => part.marks);
+    const groups = frame.getByRole('group', { name: /^Marks for .* published allocation ·/ });
+    assert.equal(await groups.count(), maxima.length);
+    assert.equal(await frame.getByText(row.verbatim, { exact: true }).count(), 1);
+    const instruction = frame.getByText(card.year === 2010 ? /^Assess the complete account against/ : /^Assess your complete response against/);
+    assert.equal(await instruction.count(), 1);
+    assert.ok((await instruction.innerText()).includes(maxima.join(' + ')));
+    if (card.year === 2011) assert.equal(await frame.getByText(/Cover all required events/).count(), 0);
+    for (let i = 0; i < maxima.length; i++) {
+      assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
+      assert.equal(await groups.nth(i).getByRole('button').count(), maxima[i] + 1);
+    }
     const guidance = flow === 'normal' ? frame.locator('#mark-bank-grade-guidance') : frame.locator('.sq-question-actions > span');
     const award = async (index, mark) => groups.nth(index).getByRole('button', { name: new RegExp(`^Award ${mark} marks for `) }).click();
-    const captureControls = async state => { for (let i = 0; i < 5; i++) { await groups.nth(i).scrollIntoViewIfNeeded(); await capture(`${name}-${state}-control-${i}`); } };
-    if (flow === 'normal') { await sweep(frame, `${name}-scheme-untouched`); for (const material of card.additionalSourceMaterials) await readSource(frame, card, material, `${name}-scheme-reader`); }
-    if (card.conditionalMarks) {
-      const qualityLimit = ownQualityLimit(card);
-      const conditions = frame.getByRole('region', { name: 'Conditions for the published marks' });
-      const checks = conditions.getByRole('checkbox'); assert.equal(await checks.count(), 2);
-      for (let i = 0; i < 2; i++) assert.equal(await checks.nth(i).getAttribute('aria-label'), card.conditionalMarks.requirements[i].label);
-      assert.equal(await full.isDisabled(), true);
-      assert.equal(await groups.nth(4).getByRole('button', { name: new RegExp(`^Award ${qualityLimit} marks`) }).count(), 1);
-      assert.equal(await groups.nth(4).getByRole('button', { name: new RegExp(`^Award ${qualityLimit + 1} marks`) }).count(), 0);
-      // Three positive units exhaust the published count even at only 9 marks.
-      await award(0, 3); await award(1, 3); await award(2, 3);
-      assert.equal(await groups.nth(3).getByRole('button').count(), 1);
-      const blocked = frame.getByText('Only 3 units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.', { exact: true });
-      await blocked.scrollIntoViewIfNeeded(); await capture(`${name}-three-low-units-block-fourth`);
-      await award(3, 0); await award(4, qualityLimit);
-      assert.match(await guidance.innerText(), new RegExp(flow === 'normal' ? `You claimed ${9 + qualityLimit} of 80 marks` : `${9 + qualityLimit} / 80 self-assessed marks`));
-      // Credit a different unit explicitly; neither a fourth low award nor a silent best-three choice.
-      await award(0, 0); await award(3, 15); await award(1, 15); await award(2, 15);
-      assert.equal(await groups.nth(0).getByRole('button').count(), 1);
-      await captureControls(`reassigned-three-units-${45 + qualityLimit}`);
-      assert.match(await guidance.innerText(), new RegExp(flow === 'normal' ? `You claimed ${45 + qualityLimit} of 80 marks` : `${45 + qualityLimit} / 80 self-assessed marks`));
-      await checks.nth(0).click(); assert.equal(await full.isDisabled(), true);
-      for (let i = 0; i < 5; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
-      await conditions.scrollIntoViewIfNeeded(); await capture(`${name}-one-confirmation`);
-      await checks.nth(1).click(); assert.equal(await full.isDisabled(), false);
-      await full.click(); await captureControls('both-full-80');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 80 of 80 marks/ : /80 \/ 80 self-assessed marks/);
-      await checks.nth(0).click();
-      for (let i = 0; i < 5; i++) assert.equal(await groups.nth(i).locator('button[aria-pressed="true"]').count(), 0);
-      assert.match(await guidance.innerText(), /assessment is not finished|Assessment not finished/);
-      await guidance.scrollIntoViewIfNeeded(); await capture(`${name}-changed-pending`);
-      for (let i = 0; i < 5; i++) await award(i, 0);
-      await captureControls('explicit-zero');
-    } else {
-      assert.equal(await frame.getByRole('region', { name: 'Conditions for the published marks' }).count(), 0); assert.equal(await full.isDisabled(), false);
-      await full.click(); await captureControls('unconditional-full-80');
-      assert.match(await guidance.innerText(), flow === 'normal' ? /You claimed 80 of 80 marks/ : /80 \/ 80 self-assessed marks/);
-    }
-    await guidance.scrollIntoViewIfNeeded();
+    const captureControls = async state => {
+      for (let i = 0; i < maxima.length; i++) { await groups.nth(i).scrollIntoViewIfNeeded(); await capture(`${name}-${state}-control-${i}`); }
+      await guidance.scrollIntoViewIfNeeded(); await capture(`${name}-${state}-guidance`);
+    };
+    const untouched = await sweep(frame, `${name}-scheme-untouched`);
+    if (flow === 'normal') for (const material of card.additionalSourceMaterials) await readSource(frame, card, material, `${name}-scheme-reader`);
+    // One unplaced allocation keeps the whole response unassessed.
+    for (let i = 0; i < maxima.length - 1; i++) await award(i, maxima[i]);
+    assert.match(await guidance.innerText(), /assessment is not finished|Assessment not finished/);
+    await captureControls('last-allocation-pending');
+    // Deliberate zeros differ from untouched controls.
+    for (let i = 0; i < maxima.length; i++) await award(i, 0);
+    assert.match(await guidance.innerText(), new RegExp(flow === 'normal' ? `You claimed 0 of ${card.totalMarks} marks` : `0 / ${card.totalMarks} self-assessed marks`));
+    await captureControls('explicit-zero');
+    const partialMarks = maxima.map(mark => Math.floor(mark / 2));
+    for (let i = 0; i < maxima.length; i++) await award(i, partialMarks[i]);
+    const partial = partialMarks.reduce((sum, mark) => sum + mark, 0);
+    assert.match(await guidance.innerText(), new RegExp(flow === 'normal' ? `You claimed ${partial} of ${card.totalMarks} marks` : `${partial} / ${card.totalMarks} self-assessed marks`));
+    await captureControls('partial');
+    for (let i = 0; i < maxima.length; i++) await award(i, maxima[i]);
+    assert.match(await guidance.innerText(), new RegExp(flow === 'normal' ? `You claimed ${card.totalMarks} of ${card.totalMarks} marks` : `${card.totalMarks} / ${card.totalMarks} self-assessed marks`));
+    await captureControls('full');
     const geometry = await guidance.evaluate(el => { const r = el.getBoundingClientRect(); const hit = document.elementFromPoint(r.left + Math.min(r.width / 2, 70), r.top + r.height / 2); return { top: r.top, bottom: r.bottom, viewport: window.innerHeight, unobscured: Boolean(hit && el.contains(hit)), overflow: document.documentElement.scrollWidth > window.innerWidth + 1, font: getComputedStyle(el).fontFamily }; });
     assert.ok(geometry.top >= 0 && geometry.bottom <= geometry.viewport && geometry.unobscured && !geometry.overflow, JSON.stringify(geometry)); assert.match(geometry.font, /Diatype/);
-    await capture(`${name}-final-guidance`);
+    assert.equal(await frame.evaluate(() => window.__conditionalReview.grades.length), 0);
     await frame.getByRole('button', { name: flow === 'normal' ? 'Got it' : 'See review summary', exact: true }).click();
-    const expected = { cardId: card.id, grade: flow === 'normal' || !card.conditionalMarks ? 'got' : 'missed', marksClaimed: card.conditionalMarks ? 0 : 80, marksAvailable: card.totalMarks };
+    const expected = { cardId: card.id, grade: 'got', marksClaimed: card.totalMarks, marksAvailable: card.totalMarks };
     const observed = await frame.evaluate(() => ({ grades: window.__conditionalReview.grades, finishes: window.__conditionalReview.finishes }));
     assert.deepEqual(observed, { grades: [expected], finishes: [[expected]] });
-    results.push({ name, card: card.id, width, theme, flow, ownQualityLimit: ownQualityLimit(card), geometry, expected });
+    results.push({ name, card: card.id, width, theme, flow, maxima, partial, hidden, untouched, geometry, expected });
     await writeFile(resolve(output, 'progress.json'), JSON.stringify({ integration, results, errors, writes, images }, null, 2));
   }
-  assert.equal(results.length, 32); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
+  assert.equal(results.length, 40); assert.deepEqual(errors, []); assert.deepEqual(writes, []);
 } catch (error) { errors.push(error.stack || String(error)); if (page) await page.screenshot({ path: resolve(output, 'failure.png') }).catch(() => {}); throw error;
 } finally { await writeFile(resolve(output, 'results.json'), JSON.stringify({ integration, results, errors, writes, images, serverLog }, null, 2)); await browser.close(); server.kill('SIGTERM'); }
 console.log(JSON.stringify({ cases: results.length, images: images.length, errors, writes }));

@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Embedded-Solution-Design-QA-20261203
+
+
+ Test Files  5 passed (5)
+      Tests  94 passed (94)
+   Start at  16:58:59
+   Duration  9.10s (transform 566ms, setup 98ms, import 2.93s, tests 4.79s, environment 1.05s)
+
