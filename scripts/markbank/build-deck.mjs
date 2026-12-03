@@ -44,6 +44,7 @@ import { videoMaterialFault } from './videoMaterial.mjs';
 import { withLiveConceptId } from './liveConceptIds.mjs';
 import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
+import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -2071,6 +2072,8 @@ for (const c of cards) {
 
   const badVariants = answerVariantsFault(c);
   if (badVariants) { dropped.push(`${c.id}: ${badVariants}`); continue; }
+  const badConditionalMarks = conditionalMarksFault(c);
+  if (badConditionalMarks) { dropped.push(`${c.id}: ${badConditionalMarks}`); continue; }
 
   const badAudio = audioMaterialFault(c, SUBJECT_ID);
   if (badAudio) { dropped.push(`${c.id}: ${badAudio}`); continue; }
@@ -2206,6 +2209,9 @@ for (const c of cards) {
   const scheme = c.noScheme ? null : schemeFor(SUBJECT_ID, c);
   if (!c.noScheme && !scheme) { dropped.push(`${c.id}: no scheme on disk for ${c.year} ${c.level}`); continue; }
   const untraceable = [];
+  if (c.conditionalMarks && !claimMatches(scheme, c.conditionalMarks.sourceText)) {
+    untraceable.push('conditional marks: published condition is not found in the scheme');
+  }
   for (const r of c.noScheme ? [] : [c.rows, ...(c.answerVariants ?? []).map(variant => variant.rows), ...(c.questionBonus ? [[c.questionBonus]] : [])].flat()) {
     if (r.unprinted) {
       /* A printed ask whose scheme prints NO answer row (Biology 2010 Ordinary
@@ -2389,7 +2395,7 @@ for (const c of cards) {
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
-    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
+    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}
     ],${c.mathematicsScale ? `\n    mathematicsScale: ${JSON.stringify(c.mathematicsScale)},` : ''}${c.taskGroups ? `\n    taskGroups: ${JSON.stringify(c.taskGroups)},` : ''}${c.questionBonus ? `\n    questionBonus: ${JSON.stringify(c.questionBonus)},` : ''}${c.answerVariants ? `\n    answerVariants: ${JSON.stringify(c.answerVariants, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.sourceMaterial ? `\n    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.audioMaterial ? `\n    audioMaterial: ${JSON.stringify(c.audioMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.videoMaterial ? `\n    videoMaterial: ${JSON.stringify(c.videoMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.additionalSourceMaterials?.length ? `\n    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},` : ''}${questionFigure ? `\n    questionFigure: ${JSON.stringify(questionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${figure ? `\n    figure: ${JSON.stringify(figure, null, 6).replace(/\n/g, '\n    ')},` : ''}${labelKey ? `\n    labelKey: ${JSON.stringify(labelKey)},` : ''}

@@ -1,0 +1,7 @@
+{
+  "sourceProposalSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+  "sourceProposalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/extended-remaining/cards-source-proposal.json",
+  "sharedReviewPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/extended-remaining/audit-shared-contract-20261203.json",
+  "fixtureSha256": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+  "contentChanges": "Exactly conditionalMarks metadata added to four source-reviewed proposals; all five underlying source objects unchanged. Test fixtures only; no authored/live cards changed."
+}
