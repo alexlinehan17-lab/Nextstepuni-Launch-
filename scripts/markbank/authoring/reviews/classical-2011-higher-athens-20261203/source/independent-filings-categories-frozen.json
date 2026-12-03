@@ -1,0 +1,192 @@
+{
+  "at": "2026-12-03T15:44:49.673926+00:00",
+  "status": "FROZEN_INDEPENDENT_FILINGS_AND25_SOURCE_CATEGORY_REVIEW_BEFORE_AUTHOR_DECISIONS",
+  "boundaryFreezeSha256": "cee5d2d7efb116ad4f06f77fbf48a69db6dcf120d587925a4402834069a6698a",
+  "catalogSha256": "c3dc62cfe10e8c7926293407bd8f634e62a1163c5e60fa7a24077994f0881bbe",
+  "standaloneRegistrySha256": "241811f04b5bab5e581a18bee5eba43d78b97f06cbb9deac93fc78988e644e69",
+  "standaloneHeadingCatalogSha256": "8a67d6fa0a125a31c2f7e8b650e3e5f9dfc5f3b12b719d6eeb7521deaf97390e",
+  "filings": [
+    {
+      "ref": "Topic1(i)(a)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Plague effects on Athenian society, civic order and authority during war. Broad Power and Identity discovery is closest existing collection; mentions of bodies/gods are supporting historical effects, not separate funerary/mythology tasks."
+    },
+    {
+      "ref": "Topic1(i)(b)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Assessment of an historian as evidence-maker and witness in a civic historical account. Existing discovery catalog has no historiography heading. Power and Identity is the least misleading historical-source collection; this is a reasoned broad discovery placement, not a claim that the ask is military narrative. No philosophical text or heroic narrative is assessed."
+    },
+    {
+      "ref": "Topic1(ii)(a)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Spartan military victory, line-up, progress and conclusion: historical conflict and power."
+    },
+    {
+      "ref": "Topic1(ii)(b)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Political reputation and authority of King Agis after victory, rather than mythology or generic epic hero characteristics."
+    },
+    {
+      "ref": "Topic1(iii)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Historical leadership and responsibility for failed Sicilian military enterprise, with an open judgement. Broad historical Power and Identity matches actual assessment."
+    },
+    {
+      "ref": "Topic1(iv)",
+      "canonicalTopicId": "classical-studies-legacy-1",
+      "canonicalReason": "2011 ten-topic syllabus, actual printed Topic1 Athens at War; not retagged as2023 Alexander/Caesar specification.",
+      "discoveryHeadings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Persian geopolitical and naval/financial influence on war outcome; historical power, intervention and identity."
+    }
+  ],
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Own2011 Higher paper/scheme hashes verified. No recording/video; public route verification pending concrete card."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "QuestionPDF2 own task plus sharedquote; schemePDF3/4 own contiguous content; ii(a) needs two pages. Exact crop/renderer endpoints must be verified."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Text and originalprint must remain complete/readable in later UI checks; no UI acceptance yet."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Carry sharedThucydidesquote for(i), needed date/place for historianask, fullBuryMeiggsquote for(iii), whole scheme continuations; no missing prescribedbook falsely treated as suppliedextract."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six separately markedtasks; no within-task finiteoptionpool. Keep printedlabels/commands and quotedqualifications."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill in these tasks."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No questiontables/grid; scheme allocations preserved as criteria/slots rather than inventedtabledata."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Flexible analytical contributions are not compulsory named facts. Fixed line-up/progress/conclusion criteria only where published."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Full shared guidance and validotherpoints printed once per actual assessment scope; each response retains distinct source allocation."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Preserve officialdisclaimers/evaluationrequirements/sourceapparenterrors; no maintenancenotes in product."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact published35/15/40/10/50/50; each rowallocation ownyear. No inferred extra cap or marks from layout."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No solutiondrawing required; source scheme prose revealed only after question."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "All six tasks have publishedguide/allocation, so no false no-model notice. No borrowedyear bands or untouchedzero default."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Long scheme explanations are guidance, not independently priced sentences. Preserve full passages and otheranswers allowance."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "No cutoff; ii(a) PDF3-to4continuation essential; every quoted qualifier/requirement retained."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long scheme for(i)(a) complete and readable afterreveal. Originalquestionquotes available beforeanswer."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "Not a Maths task; no mathematicalprintsubstitution issue."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Compare originalquotes/apostrophes/dates with actual renderedPDF; no guessed glyphrepair."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting sharedcopy applicability."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealedguidance readable before scoringchoice; actualUIpending."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No decorativeunderlines; no meaningful printedunderlining in these six tasks."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Publishedrowallocations sum ownsubpart. Do not exposeparent50for35/15or40/10; keep wholeaccounts withinonecard."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No pricedposition/reasonpair. Analytical opinion requires support in fullsourceguidance; no invented dependency tariff."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "All allocations ownsource, flexible pointsequence not fixednameprice; no equaldivision or provisionalmarks."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Sourcepublished maxima and totals pin controlcaps; zero/partial/fullimplementation needs explicitproof later."
+    }
+  ],
+  "limitations": "No2011 author source packet/allocation contract or legacy question mapping read before this freeze. Discoverycatalog has no exacthistoriography heading; noted explicit broadhistorical fit for(i)(b), subject to reasoned reconciliation. No runtime, actualrender, sourcecrop or release acceptance yet."
+}

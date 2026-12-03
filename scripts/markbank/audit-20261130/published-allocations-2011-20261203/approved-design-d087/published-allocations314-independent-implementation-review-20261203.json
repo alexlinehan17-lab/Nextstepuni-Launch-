@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-03T17:08:39.861Z",
+  "status": "PASS_BOUNDED_IMPLEMENTATION_SOURCE_AND_CURRENT_MAIN_COMPATIBILITY_APPROVED_QA_PENDING",
+  "head": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "baseline": "ef2ad0c5ceda9ce9d5dbd705173991dd55f9b66e",
+  "currentMain": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+  "productPaths": [
+    "components/MarkBank/SessionScreen.tsx",
+    "types/markBank.ts",
+    "utils/markBankPublishedAllocations.mjs"
+  ],
+  "sessionChangesOnly": "One import, allocation guidance helper call, generic pending sentence. All scoring/control functions and other rendered markup byte-exact predecessor.",
+  "ownerLocalSha256": "bea67d0db4bd08fa96daa000a989ea16228d5781294a7ff3cc20500a6d0b00fc",
+  "rawLocalLogsRehashed": 6,
+  "ownerDistinctTests": 355,
+  "ownerSuites": 8,
+  "compilerReceiptSha256": "dddf63d005380179f7e6c1f66b80fe380017ec13197467678bdd069b45a84132",
+  "compilerLogsRehashed": 5,
+  "isolatedCompilerOwnerEvidence": {
+    "priorObjects": 700,
+    "added": 4,
+    "runtime": 704,
+    "validDrops": 0,
+    "malformedExperimentsDropOne": 3
+  },
+  "sourceFixtureSha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+  "sourceAcceptanceSha256": "22da3637d9ef10160b398f1e639a6bd3c071c7a4b5f525a3fb1c5ea0440c192f",
+  "currentMainAuthoredCards": 718,
+  "currentMainRowsCompared": 2915,
+  "existingPublishedContracts": [
+    "clas-2010-hl-t1iia"
+  ],
+  "allCurrentPredicateResultsIdentical": true,
+  "existing2010InstructionExact": true,
+  "independentMalformedContractsRejected": 80,
+  "fixtureChecks": [
+    {
+      "id": "clas-2011-hl-t1ia",
+      "total": 35,
+      "maxima": [
+        12,
+        12,
+        11
+      ],
+      "sourceHeader": "35 marks 12, 12, 11.",
+      "label": "Third published allocation",
+      "instruction": "Assess your complete response against the guidance above. The scheme prints 12 + 12 + 11. Place a mark for each published allocation; these are not prices for individual examples in the guidance.",
+      "sourceFieldsCanonicalExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1ib",
+      "total": 15,
+      "maxima": [
+        8,
+        7
+      ],
+      "sourceHeader": "15 marks 8,7.",
+      "label": "Second published allocation",
+      "instruction": "Assess your complete response against the guidance above. The scheme prints 8 + 7. Place a mark for each published allocation; these are not prices for individual examples in the guidance.",
+      "sourceFieldsCanonicalExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1iii",
+      "total": 50,
+      "maxima": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "sourceHeader": "50 marks 13,13,12,12.",
+      "label": "Fourth published allocation",
+      "instruction": "Assess your complete response against the guidance above. The scheme prints 13 + 13 + 12 + 12. Place a mark for each published allocation; these are not prices for individual examples in the guidance.",
+      "sourceFieldsCanonicalExact": true
+    },
+    {
+      "id": "clas-2011-hl-t1iv",
+      "total": 50,
+      "maxima": [
+        17,
+        17,
+        16
+      ],
+      "sourceHeader": "50 marks 17, 17, 16.",
+      "label": "Third published allocation",
+      "instruction": "Assess your complete response against the guidance above. The scheme prints 17 + 17 + 16. Place a mark for each published allocation; these are not prices for individual examples in the guidance.",
+      "sourceFieldsCanonicalExact": true
+    }
+  ],
+  "scope": "Independent exact helper executions, source/compiler fixture comparison and code review; owner355tests/type/lint and five compiler logs read/rehashed. No new UI scoring run or actual screenshot inspection claimed. Production authored/generated files unchanged.",
+  "remaining": "Approved40-case normal/Study phone/laptop light/dark artifact binding and actual visual review; source import and eventual final-main/latestCI/serializedlive remain gated."
+}

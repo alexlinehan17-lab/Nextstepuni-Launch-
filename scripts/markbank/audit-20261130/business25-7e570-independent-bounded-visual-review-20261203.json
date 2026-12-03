@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-03T16:00:04.310267+00:00",
+  "status": "PASS_BOUNDED_ACTUAL_PEER_VISUAL_NOT_OWNER_WHOLE_OR_RELEASE",
+  "qa": "7e57040f28f472667bffaa28d7d4fadbeee040d1",
+  "runtimeBindingSha256": "d28e2629f5abdc2812ecbe879586ae43cc8f3669a6a681dadeb91034e703fb5c",
+  "ownerWholeBindingSha256": "c5e40ac8f500787b5b0746f1add9b1b95c892422f361cf518941bacd4fffb89d",
+  "uiImages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2018-hl-s3-q6c-iv-390-light-published-partial-workspace-3.png",
+      "sha256": "107856f2011dac640e2d1a5c603399ec3169f9d1af048e4c5f3d6517a08b77b6",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2016-hl-s3-q6c-ii-1280-dark-complete-response-selected-answer-0.png",
+      "sha256": "6d0ee2645f73b5840ddc29ae04cab7ae60b6f22ffaa548aee18bcfa3096a301f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2012-ol-s2-q8bii-390-dark-answer-untouched-workspace-1.png",
+      "sha256": "a89c80b4fc63694618ab78f72e222465bc12a0bdb81960397b85d257a62efa00",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2025-hl-s3-q8ciii-1280-light-published-full-workspace-1.png",
+      "sha256": "d1a6acb543f154b54140be35c9141f54e081b0a6d05d6d14ebcc7801d1245743",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2022-hl-deferred-s3-q7aiv-390-light-answer-untouched-workspace-2.png",
+      "sha256": "3928f69f4d0b762fb7ff88ea21d758a356b8d5f4fef69ee1a70a7788e882a039",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2023-hl-s3-q1bii-1280-dark-question-workspace-0.png",
+      "sha256": "536e4621a41f88910372e6a53e8f8c0814010f6aaa74ea9deacb9579228923be",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2016-hl-s3-q6c-ii-1280-dark-complete-response-selected-workspace-3.png",
+      "sha256": "808dfd1db64221cf5e3cb065689dc710a95d3e0f75ec8f6688ed8bd175c9683d",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2012-ol-s2-q1di-390-light-answer-untouched-workspace-3.png",
+      "sha256": "958084c035918e045d21b169f912135ba601e2abf516d5019713bedd5ab6d2eb",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2022-hl-deferred-s3-q7aiv-1280-light-question-reader-100-page1-0-left.png",
+      "sha256": "6ded19f10620e360033020cf46495e86608aa53202220d3365c2f1f098d87cce",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2018-hl-s3-q6c-iv-1280-light-question-reader-100-page1-0-left.png",
+      "sha256": "8730eeb52aca57f2ca413c5e3d1346e4356afb2c7227c6b6981040e7627eb4ad",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2012-ol-s2-q8bii-1280-dark-scheme-reader-100-page1-0-left.png",
+      "sha256": "f9732c715ea8b24cd60d4675303e040154fd2ffb997145ddde1d2a16a346688f",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/audit-business-7e57040f-20261203/business-allocation/bus-2023-hl-s3-q1bii-1280-dark-published-full-workspace-2.png",
+      "sha256": "897950a926dc23503e450c286b731716f6a90899891d12731138370c27b632b2",
+      "actuallyViewed": true
+    }
+  ],
+  "sourceImages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2016-hl-s3-q6c-ii-scheme-own-award.png",
+      "sha256": "0ff07ca740c8ad532d1971aa6fbd6d7eb4d5ede9d395ddb30c0262f829ef1370",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2016-hl-s3-q6c-ii-scheme-own-answer.png",
+      "sha256": "126e98a976fe7e86849d3165e17c679d105cda0c834a22b86f537cb2d3c8fc83",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2018-hl-s3-q6c-iv-paper-context.png",
+      "sha256": "1b500d14e1ee4c386d3e6308c31604d7a0f5c3b9f8d380a35f64c37ccdaf88d1",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2018-hl-s3-q6c-iv-scheme-own-answer.png",
+      "sha256": "3f332329a59238db9ffec89c555a092566630203d8fccaf3ee8b4c00ee3ed03e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2022-hl-deferred-s3-q7aiv-paper-context.png",
+      "sha256": "8abe1c13de2c2b88fd91e6c14599edb699b203f1a993f613fa4a7b9222c01e8e",
+      "actuallyViewed": true
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-allocation-25-20261203/crop-drafts/bus-2022-hl-deferred-s3-q7aiv-scheme-own-calculation.png",
+      "sha256": "0ef197d44df51ab76815699b55ef1f3ef496d4266bc9c7519c6b4aae76bf4af1",
+      "actuallyViewed": true
+    }
+  ],
+  "findings": [
+    "Ben original voucher/tax table preserved; 36742.91 receives2 and alternate41742.91 only1; inspected selected1/2 Shaky.",
+    "Breakeven one complete limitation preserves full alternatives and whole5mark selection without fragment tariffs.",
+    "Distribution diagram preserves all four boxes and arrows, whole7 marks.",
+    "McCann full table and industry comparison retained, own acid-test58560/54200=1.08:1 with whole5 marks.",
+    "P&G calculation400000 whole4/4; chart/calculation routes not double counted.",
+    "Consumer agency reference example retains32k/62k mileage; explanation OR reference whole10.",
+    "Cooling-off own ask and full14/30day reference retained, whole2mark manual assessment.",
+    "No confirmed product defect in inspected captures."
+  ],
+  "limits": [
+    "Twelve UI and six original-source images actually inspected; not a claim that peer viewed all4038 images. Owner full coverage independently bound separately.",
+    "No native device or authenticated persistence claim.",
+    "Six-card review, bounded release exact-object/control preservation, final-main CI and serialized live gates remain separate.",
+    "Initial attempted six-original image output was truncated and not counted; all six re-opened and actually inspected after continuation."
+  ]
+}

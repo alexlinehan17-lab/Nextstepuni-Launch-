@@ -1,0 +1,288 @@
+{
+  "at": "2026-12-03T18:47:45.388588+00:00",
+  "directories": [
+    {
+      "path": "public/exam-figures/agricultural-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/agricultural-economics",
+      "trackedPaths": 1,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/agricultural-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/agricultural-science",
+      "trackedPaths": 448,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/ancient-greek",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/ancient-greek",
+      "trackedPaths": 1,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/applied-mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/applied-mathematics",
+      "trackedPaths": 1,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/applied-maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/applied-maths",
+      "trackedPaths": 68,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/arabic",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/arabic",
+      "trackedPaths": 60,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/art",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/art",
+      "trackedPaths": 17,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/biology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/biology",
+      "trackedPaths": 1029,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/business",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/business",
+      "trackedPaths": 141,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/chemistry",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/chemistry",
+      "trackedPaths": 1355,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/computer-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/computer-science",
+      "trackedPaths": 380,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/construction-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/construction-studies",
+      "trackedPaths": 1261,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/dcg",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/dcg",
+      "trackedPaths": 420,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/design-and-communication-graphics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/design-and-communication-graphics",
+      "trackedPaths": 185,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/economics",
+      "trackedPaths": 683,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/engineering",
+      "trackedPaths": 1069,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/geography",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/geography",
+      "trackedPaths": 355,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/german",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/german",
+      "trackedPaths": 1,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/history",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/history",
+      "trackedPaths": 4,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/home-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/home-economics",
+      "trackedPaths": 232,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/home-economics-s-and-s",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/home-economics-s-and-s",
+      "trackedPaths": 15,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/japanese",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/japanese",
+      "trackedPaths": 326,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-applied-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-applied-technology",
+      "trackedPaths": 68,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-business-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-business-studies",
+      "trackedPaths": 8,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-engineering",
+      "trackedPaths": 28,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-geography",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-geography",
+      "trackedPaths": 55,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-history",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-history",
+      "trackedPaths": 4,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-home-economics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-home-economics",
+      "trackedPaths": 10,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-irish",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-irish",
+      "trackedPaths": 7,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-mathematics",
+      "trackedPaths": 49,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-maths",
+      "trackedPaths": 5,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-science",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-science",
+      "trackedPaths": 69,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/jc-wood-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/jc-wood-technology",
+      "trackedPaths": 60,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-agriculture-horticulture",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-agriculture-horticulture",
+      "trackedPaths": 13,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-engineering",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-engineering",
+      "trackedPaths": 132,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-graphics-and-construction-studies",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-graphics-and-construction-studies",
+      "trackedPaths": 62,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-information-and-communication-tech",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-information-and-communication-tech",
+      "trackedPaths": 10,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-mathematical-applications",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-mathematical-applications",
+      "trackedPaths": 29,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/lca-technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/lca-technology",
+      "trackedPaths": 133,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/mathematics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/mathematics",
+      "trackedPaths": 184,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/maths",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/maths",
+      "trackedPaths": 8276,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/music",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/music",
+      "trackedPaths": 1210,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/physical-education",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physical-education",
+      "trackedPaths": 4,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/physics",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physics",
+      "trackedPaths": 1280,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/physics-and-chemistry",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/physics-and-chemistry",
+      "trackedPaths": 185,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/politics-and-society",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/politics-and-society",
+      "trackedPaths": 33,
+      "targetUnchanged": true
+    },
+    {
+      "path": "public/exam-figures/technology",
+      "target": "/Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130/public/exam-figures/technology",
+      "trackedPaths": 1335,
+      "targetUnchanged": true
+    }
+  ],
+  "action": "Only own symlinks unlinked; borrowed source trees retained."
+}

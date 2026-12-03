@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T16:03:07.074293+00:00",
+  "initialVerifierSha256": "6f5d8cfd8769da0881d200527770cda58b95dde5f4eb5f66491b01dfcd552629",
+  "failure": "Strict byte equality of original portable manifest failed; no acceptance output written.",
+  "finding": "Local original SHA38aa01b3 and committed3b30a2b8 differ in JSON serialization only. Complete parsed objects including all image/sheet hashes, markers and observations equal. Both exact byte hashes now pinned; supplemental manifest byte-identical.",
+  "correctedVerifierSha256": "2260173377e59a706bf0bfe8cf53f63b56fc47e3c4a9a2f9f8e3f6d7d7251882"
+}

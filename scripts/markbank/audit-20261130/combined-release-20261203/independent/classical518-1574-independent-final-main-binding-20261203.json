@@ -1,0 +1,171 @@
+{
+  "at": "2026-12-03T18:18:03.546413+00:00",
+  "status": "PASS_FINAL_MAIN_IMMUTABLE_INTEGRATION_BINDING",
+  "head": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "integrationHead": "37ef1566475a6913192a1693ce0e1093ece3213d",
+  "integrationParents": [
+    "806e48af53ce8a71aa71f104e3754315b4eada25",
+    "fc47f4713c5728a380a7872a43e59a0f5a048636"
+  ],
+  "mainIntegratedOnce": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "tree": "7ab3b17481f5ecc2236eb8ca726cc2588fb995ee",
+  "evidenceOnlySuccessor": [
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/main-fc47/ci-retarget.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/main-fc47/immutable-commit-verification.json",
+    "scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/main-fc47/index-verification.json"
+  ],
+  "ownerAcceptanceSha256": "285db04e484606018daa514a38673db159fee0edac976cbe9fafe08cf27772bd",
+  "nonEvidenceChanges": [
+    "test/classical2024OrdinaryGuidance.test.ts",
+    "test/classical2025OrdinaryGuidance.test.ts",
+    "test/classical2026OrdinaryExtended.test.ts",
+    "test/fixtures/studyclixModelTopicDifferences.json"
+  ],
+  "incomingTestsAndParityExactMain": true,
+  "allOtherNonEvidenceFilesExactlyAcceptedPredecessor": true,
+  "acceptedImmutableInputsRehashed": 16,
+  "generatedPathsExplicitlyBound": [
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/fixtures/atlasModelKnownMisses.json"
+  ],
+  "rawLogsRehashed": [
+    {
+      "file": "merge.log",
+      "sha256": "b6d7ac4be4612049067db79fd9e6ec49cb51292ce7c91e03da515ac8ab2a4dd5"
+    },
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "753f83a5b6f4badc37babb6155acac30f4da26d4e0a1966646a3924ca73b12a3"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "bcd74d5c3a0e545d3ee9f714f01048c4a9c8ec8ae26ce86e7ffd67bc857915cc"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "a5c4b1725c9fbf5c5f5fe9163becdd1815fdca02cabfe9c15ffed9738f60f83a"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "8632dfdac40efa38e039731e42da66f5d1d0d69e988c8fbfabe1c29034306b4b"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "e33e6138d776ee3687412c2b3454b3f3fc49bd33e4fb30c8752557be9a7dfdd6"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-parity-regenerate.log",
+      "sha256": "76360464697b2643e7c80e130b5776ec64d50826b6769eca8e961ba19f10ff45"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "485d7be1cfd2d9be829cc01aef8d8ac0e176163c13eb91ce0bb82721d39db43c"
+    }
+  ],
+  "checkExits": [
+    {
+      "at": "2026-12-03T18:06:08.458238+00:00",
+      "step": "deck",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:06:10.237817+00:00",
+      "step": "atlas",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:06:11.232749+00:00",
+      "step": "showcase",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:06:12.320651+00:00",
+      "step": "full-object-proof",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:06:13.033943+00:00",
+      "step": "baseline",
+      "exitCode": 120
+    },
+    {
+      "at": "2026-12-03T18:06:35.469286+00:00",
+      "step": "atlas-presence",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:06:37.969211+00:00",
+      "step": "parity-regenerate",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:08:39.715463+00:00",
+      "step": "tests",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:09:21.982396+00:00",
+      "step": "application-types",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:10:25.986885+00:00",
+      "step": "test-types",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T18:10:26.853099+00:00",
+      "step": "lint",
+      "exitCode": 0
+    }
+  ],
+  "tests": {
+    "passed": 1188,
+    "suites": 54,
+    "existingSkipped": 1,
+    "atlasPresenceSeparatePassed": 1
+  },
+  "conflictsBound": 14,
+  "resolutionRecordsBound": 16,
+  "canonicalRebuild": "Owner raw rebuild logs and complete immutable product byte identity independently bound. No independent regeneration claimed.",
+  "preservation": {
+    "previousClassicalFullObjectsAndOrder": 731,
+    "sourceAdditions": 2,
+    "classicalTotal": 733,
+    "priorFilings": 731,
+    "decks": 95,
+    "subjects": 55,
+    "cards": 81675
+  },
+  "dependenciesRehashed": {
+    "classical518-806e-independent-owner-whole-binding-20261203.json": "c020814e1bf970e8baf9fbe18c512db0db595e9543bb12d626d67cdc1bb06960",
+    "classical518-4717-source-20261203.json": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+    "classical518-4717-public-links-inputs-20261203.json": "e2ea33e58936de35619ba4e7ababaf851de088ca8e99ef56a63ff470fc3cefbe",
+    "classical518-4717-independent-source-local-binding-20261203.json": "17daad407813690b03ec2d19621e2765f4c86bbf191f26c51426390455d398d1",
+    "classical518-de32-independent-artifact-binding-20261203.json": "aac4ce6a637aa9872129fbc399825266b67a64f0ef0f4d8729df8c35de3924fa",
+    "classical518-de32-peer-actual-visual-20261203.json": "cf97e1c85f2c90e539c30bb7c8b5c7be14cf51be484c0fd8260a43c0b0132dbe"
+  },
+  "visualScope": "Exact accepted runtime/control/frame bytes retain owner whole159 distinct images on55 native sheets plus independent28 actual views. No new visual inspection claimed.",
+  "remaining": "Latest-head required CI;515 both live gates must close before serialized518 merge. Then production and owner plus independent live verification. Four other Athens tasks remain outside runtime."
+}

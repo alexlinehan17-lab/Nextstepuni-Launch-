@@ -2,6 +2,7 @@
 import { taskGroupsFault } from './taskGroups.mjs';
 import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
+import { sourceMaterialRegionsFault } from './sourceMaterialRegions.mjs';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -1737,7 +1738,7 @@ function sourceMaterialFault(source, field = 'sourceMaterial') {
   if (new Set(source.pages).size !== source.pages.length) {
     return `${field}.pages repeats a page`;
   }
-  return null;
+  return sourceMaterialRegionsFault(source, field);
 }
 
 function answerVariantsFault(card) {
@@ -1818,6 +1819,20 @@ function relabelDistractors(c) {
 const questionIdentity = c => SUBJECT_ID === 'maths'
   ? JSON.stringify([reviewedMathematicsSource(c.id)?.paperFileid ?? null, c.questionRef, c.mathematicsScale?.practiceInstruction ?? null])
   : c.questionRef;
+// Invalid crop geometry must stop the build before any deck is written, not
+// quietly remove the affected card through the ordinary candidate filters.
+for (const card of cards) {
+  const sources = [
+    ['sourceMaterial', card.sourceMaterial],
+    ...(card.additionalSourceMaterials ?? []).map((source, i) => [`additionalSourceMaterials[${i}]`, source]),
+    ['rubric.solution', card.rubric?.solution],
+  ];
+  for (const [field, source] of sources) {
+    const fault = sourceMaterialRegionsFault(source, field);
+    if (fault) throw new Error(`${card.id}: ${fault}`);
+  }
+}
+
 const byQuestion = new Map();
 for (const c of cards) {
   const key = questionIdentity(c);

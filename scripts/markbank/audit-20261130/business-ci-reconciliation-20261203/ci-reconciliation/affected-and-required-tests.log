@@ -1,0 +1,33 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203
+
+ ❯ test/markBankAnswerClarity.test.ts (14 tests | 1 failed) 1072ms
+     × Business: the responses the scheme prints for a part are rows on the card, each lifted from the cited scheme page 219ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/markBankAnswerClarity.test.ts > answer clarity: priced answers are rows, not prose > Business: the responses the scheme prints for a part are rows on the card, each lifted from the cited scheme page
+AssertionError: bus-2021-hl-s3-q7biii/e3: "Total Revenue 450,000" is not lifted from the 2021 scheme: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ test/markBankAnswerClarity.test.ts:962:148
+    960|             }
+    961|           } else {
+    962|             expect(corpus.includes(normalise(piece)), `${card.id}/${it…
+       |                                                                                                                                                    ^
+    963|           }
+    964|         }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 442 passed (443)
+   Start at  16:43:12
+   Duration  58.58s (transform 15.90s, setup 137ms, import 16.98s, tests 39.84s, environment 1.35s)
+

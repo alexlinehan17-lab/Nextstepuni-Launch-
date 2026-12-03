@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-03T18:14:46.144006+00:00",
+  "reason": "PR518 initially targeted the prior515 branch. After515merged, retargeted to main. Main-only CI workflows require a subsequent synchronize event; this evidence-only commit records verified index/immutable integration and starts those workflows. No source/runtime/control/frame change.",
+  "reviewedIntegratedHead": "37ef1566475a6913192a1693ce0e1093ece3213d",
+  "main": "fc47f4713c5728a380a7872a43e59a0f5a048636"
+}

@@ -1,0 +1,87 @@
+{
+  "at": "2026-12-03T18:11:47.989940+00:00",
+  "status": "ALL_GENERATED_AND_SOURCE_CONTROL_INDEX_BYTES_EXACT_ACCEPTED_806e",
+  "paths": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "e4d62bbb33b95731f078bea191f239674cb10e1d54f602b033105803c405e003",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "sha256": "2ed735fb6415efd9a2b45b1455f5b063d7e312476ec5f97cf33a92000272ff0e",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "sha256": "9269e1b8d5e0400cdc607d4978e95e2ba04e22adfb96512b3698b31c0c8f4c1d",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "f25bdba0f5dc6a0af01206aa2f8543a0f509ca05cd3482bd44bb27f4878e8f2c",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "sha256": "bb0777a817b5662c63fd399a58339a47577babf92590374bbc272a4197c8af09",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "sha256": "575fc679545d01c1574ded2c2b12d39cd1c8f6184f2223de8ca94809af844438",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "sha256": "2ebeb5412cbc02ab94e37dbf0568c660d822d25061407fe750d228cd071876ad",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "sha256": "b8ea80ec0f427c7692b276c91ddc5c849d0dd07d747ef6514ff09d28a64c2a50",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "sha256": "1960f6ef0b53c3b69d948835db989f52db2c479c00c765a3343331326261bd47",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "utils/markBankPublishedAllocations.mjs",
+      "sha256": "3c44fe348af6cb3f2e67bb73533e5e07bdb470ef35d8811174d12c748fc7438d",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "1407439342bf9bc6c1f09cb5421337d62112f6891895b8e9a61f06fdcd19791d",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    },
+    {
+      "path": "components/MarkBank/figures-classical-studies.json",
+      "sha256": "62dd963f710b0aaac0a13af7970919575cef0ea6ffca8330d72f5e2dd14928cc",
+      "exactAcceptedHead": "806e48af53ce8a71aa71f104e3754315b4eada25"
+    }
+  ],
+  "acceptanceSha256": "285db04e484606018daa514a38673db159fee0edac976cbe9fafe08cf27772bd"
+}

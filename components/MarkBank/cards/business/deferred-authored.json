@@ -1782,7 +1782,7 @@
       ],
       "sourceTitle": "West Shore Adventure Centre",
       "questionRef": "2022 HL Section 2 ABQ(B)(i) — Deferred sitting",
-      "questionText": "Explain the term Public Relations (PR).",
+      "questionText": "West Shore Adventure Centre\nWest Shore Adventure Centre in Kilshee is an outdoor activity centre, run by Thomas and Martha Farrell, two surfers who turned their hobby into a business ten years ago. The centre provides a range of outdoor activities, including stand up paddle boarding, surfing, kayaking and hill walking. It caters for a wide range of clients including companies, clubs, students and tourists. The business has grown over the years and now has seven full time employees. Additional part time students are employed for the summer months from the surrounding areas. The centre owns a building which has a restaurant and accommodation for fifty residential guests. Thomas and Martha invested heavily in purchasing the most modern and safe equipment for their customers. They own two jeeps that are used to transport the equipment to the various activity locations.\n\nThe policy of the centre is to provide value for money: the price of residential visits includes three meals a day and a supervised activity programme. They have established a good reputation as they source most of their food products from local producers. They have a contract with the local bus company to transport guests to and from the train station. The Adventure Centre works with the community in protecting nearby walkways from overuse. They have also helped to revive Kilshee by volunteering to help with community clean‐ups. Recently Emma Hughes, TV celebrity and West Shore Adventure Centre Ambassador with 130,000 Instagram followers, posted a photo asking people to get involved at the weekly community clean‐up. The business is renowned for sponsoring the local GAA teams.\n\nWest Shore Adventure Centre was affected by the COVID‐19 pandemic. As a result of national restrictions and high unemployment rates, bookings decreased. To survive the business had to avail of government supports during the pandemic. As the economy recovered and COVID‐19 restrictions were eased, sales and bookings have increased. The level of growth in the economy surpassed Thomas and Martha’s expectations. This, coupled with availability of low‐cost credit from financial institutions has encouraged them to expand the business. However, surging costs has highlighted the need to raise prices in order to reach their profit forecasts.\n\n(B) (i) Explain the term Public Relations (PR).",
       "totalMarks": 6,
       "topicId": "business-4-17",
       "conceptId": "public-relations-term",
@@ -1792,7 +1792,8 @@
           "Explain the term for 6 marks."
         ],
         "guidance": [
-          "The scheme prints the part at “6 marks” with no split."
+          "The scheme prints the part at “6 marks” with no split.",
+          "Link: “volunteering to help with local community clean ups”"
         ],
         "responses": [
           {
@@ -1837,18 +1838,42 @@
               "detail": [
                 "e.g. press conferences/sponsorship related to creating a good public image for the product or service amongst its stakeholders. It aims to achieve favourable publicity and build a good corporate image for the business in the public eye in the long run. The activity may be carried out by the company’s own Public Relations Officer (PRO) or by a specialist PR agency."
               ]
-            },
-            {
-              "id": "e3",
-              "text": "Link:",
-              "detail": [
-                "“volunteering to help with local community clean ups”"
-              ]
             }
           ],
           "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 12,
+            "r": [
+              0.09744297,
+              0.06294537,
+              0.90890768,
+              0.37292162
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.15558195,
+            0.91730793,
+            0.70546318
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.08736266,
+            0.75890736,
+            0.51913581,
+            0.77909739
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-hl-deferred-s2-abq-b-ii",
@@ -5911,16 +5936,61 @@
           "items": [
             {
               "id": "e1",
-              "text": "Net Profit X 100 Sales 1"
+              "text": "Net Profit / Sales × 100 / 1"
+            },
+            {
+              "id": "e3",
+              "text": "33,150 / 155,000 × 100 / 1"
             },
             {
               "id": "e2",
               "text": "= 21.4%"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13440409,
+              0.18764846,
+              0.76442328,
+              0.30047506
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.13182898,
+            0.91562788,
+            0.39548694
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.40142518,
+            0.48385473,
+            0.42042755
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.13608414,
+            0.42042755,
+            0.34777059,
+            0.43705463
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-hl-deferred-s3-q7aii",
@@ -5977,16 +6047,57 @@
           "items": [
             {
               "id": "e1",
-              "text": "Net Profit X 100 Capital Employed"
+              "text": "Net Profit / Capital Employed × 100 / 1"
             },
             {
               "id": "e2",
-              "text": "(300,000 + 30,000 + 180,000) 1 = 6.5%"
+              "text": "33,150 / (300,000 + 30,000 + 180,000) × 100 / 1 = 6.5%"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13104399,
+              0.32660333,
+              0.75938312,
+              0.43942993
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.13182898,
+            0.91562788,
+            0.39548694
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.40142518,
+            0.48385473,
+            0.42042755
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.13608414,
+            0.43824228,
+            0.38137161,
+            0.45486936
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-hl-deferred-s3-q7aiii",
@@ -6054,9 +6165,50 @@
               "text": "= 1.47:1"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13776419,
+              0.46555819,
+              0.76106317,
+              0.56175772
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.13182898,
+            0.91562788,
+            0.39548694
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.40142518,
+            0.48385473,
+            0.42042755
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.13608414,
+            0.45605701,
+            0.31416957,
+            0.47268409
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-hl-deferred-s3-q7aiv",
@@ -6128,9 +6280,50 @@
               "text": "= 1.08:1"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
+        },
+        "schemeRegions": [
+          {
+            "p": 35,
+            "r": [
+              0.13776419,
+              0.57007126,
+              0.75770307,
+              0.70071259
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.13182898,
+            0.91562788,
+            0.39548694
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.40142518,
+            0.48385473,
+            0.42042755
+          ]
+        },
+        {
+          "p": 8,
+          "r": [
+            0.13608414,
+            0.47387173,
+            0.32256982,
+            0.49049881
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-hl-deferred-s3-q7b",
@@ -15132,7 +15325,10 @@
         "taskRequirements": [
           "One medium: 5 marks."
         ],
-        "guidance": [],
+        "guidance": [
+          "Accept any appropriate answer such as those in part (ii).",
+          "The additional media named in the support notes include local newspapers, Internet/social media, radio, cinema, posters and billboards, and direct mail/flyers. This part asks for the medium only."
+        ],
         "responses": [
           {
             "id": "response-1",
@@ -15156,8 +15352,8 @@
         ],
         "schemeFileid": "LC033GLP000EV-deferred",
         "schemePages": [
-          7,
-          30
+          30,
+          7
         ],
         "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
         "expected": {
@@ -15165,16 +15361,102 @@
           "items": [
             {
               "id": "e1",
-              "text": "Television, newspapers, magazines"
+              "text": "Television"
             },
             {
-              "id": "e2",
-              "text": "Accept any appropriate answer such as those in part (ii)."
+              "id": "e3",
+              "text": "newspapers"
+            },
+            {
+              "id": "e4",
+              "text": "magazines"
+            },
+            {
+              "id": "e5",
+              "text": "Local newspapers"
+            },
+            {
+              "id": "e6",
+              "text": "Internet/Social media"
+            },
+            {
+              "id": "e7",
+              "text": "Radio"
+            },
+            {
+              "id": "e8",
+              "text": "Cinema"
+            },
+            {
+              "id": "e9",
+              "text": "Posters and billboards"
+            },
+            {
+              "id": "e10",
+              "text": "Direct mail/flyers"
             }
           ],
           "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 30,
+            "r": [
+              0.2234468,
+              0.09738717,
+              0.89210716,
+              0.1543943
+            ]
+          },
+          {
+            "p": 30,
+            "r": [
+              0.08400256,
+              0.04869359,
+              0.79970435,
+              0.08669834
+            ]
+          },
+          {
+            "p": 7,
+            "r": [
+              0.10080307,
+              0.86698337,
+              0.77450358,
+              0.88836105
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.13539192,
+            0.75770307,
+            0.25415677
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0.76274322,
+            0.11638955,
+            0.91394783,
+            0.25296912
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.44774347,
+            0.85178594,
+            0.48931116
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2022-ol-deferred-s2-q9eii",
@@ -16438,8 +16720,8 @@
         ],
         "schemeFileid": "LC033ALP000EV-deferred",
         "schemePages": [
-          4,
-          11
+          11,
+          4
         ],
         "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
         "expected": {
@@ -16459,8 +16741,39 @@
             }
           ],
           "lifted": "slice"
+        },
+        "schemeRegions": [
+          {
+            "p": 11,
+            "r": [
+              0.22512685,
+              0.10451306,
+              0.91730793,
+              0.18052257
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.15456471,
+              0.54038005,
+              0.75602302,
+              0.55819477
+            ]
+          }
+        ]
+      },
+      "sourceRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.91562788,
+            0.17814727
+          ]
         }
-      }
+      ]
     },
     {
       "id": "bus-2023-hl-deferred-s1-q7ii",

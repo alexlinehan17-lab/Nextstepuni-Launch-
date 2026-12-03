@@ -1,0 +1,44 @@
+Auto-merging components/MarkBank/cards/classical-studies/higher.ts
+CONFLICT (content): Merge conflict in components/MarkBank/cards/classical-studies/higher.ts
+Auto-merging components/MarkBank/cards/sizes.json
+CONFLICT (content): Merge conflict in components/MarkBank/cards/sizes.json
+Auto-merging components/landing/subjectShowcase.json
+CONFLICT (content): Merge conflict in components/landing/subjectShowcase.json
+Auto-merging data/atlasModel/classical-studies.json
+CONFLICT (content): Merge conflict in data/atlasModel/classical-studies.json
+Auto-merging scripts/atlas-model/filings/classical-studies.json
+CONFLICT (content): Merge conflict in scripts/atlas-model/filings/classical-studies.json
+Auto-merging scripts/markbank/authored/classical-studies.json
+CONFLICT (content): Merge conflict in scripts/markbank/authored/classical-studies.json
+Auto-merging scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json
+Auto-merging scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json
+Auto-merging scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json
+Auto-merging scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json
+Auto-merging scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md
+Auto-merging scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json
+CONFLICT (add/add): Merge conflict in scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json
+Auto-merging scripts/markbank/coverage-baseline.json
+CONFLICT (content): Merge conflict in scripts/markbank/coverage-baseline.json
+Auto-merging test/fixtures/atlasModelKnownMisses.json
+Auto-merging test/markBankCardPreservation.test.ts
+CONFLICT (content): Merge conflict in test/markBankCardPreservation.test.ts
+Recorded preimage for 'components/MarkBank/cards/classical-studies/higher.ts'
+Recorded preimage for 'components/MarkBank/cards/sizes.json'
+Recorded preimage for 'components/landing/subjectShowcase.json'
+Recorded preimage for 'data/atlasModel/classical-studies.json'
+Recorded preimage for 'scripts/atlas-model/filings/classical-studies.json'
+Recorded preimage for 'scripts/markbank/authored/classical-studies.json'
+Resolved 'scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json' using previous resolution.
+Resolved 'scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json' using previous resolution.
+Resolved 'scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json' using previous resolution.
+Recorded preimage for 'scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/preservation-proof.json'
+Recorded preimage for 'scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md'
+Recorded preimage for 'scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json'
+Recorded preimage for 'scripts/markbank/coverage-baseline.json'
+Recorded preimage for 'test/markBankCardPreservation.test.ts'
+Automatic merge failed; fix conflicts and then commit the result.

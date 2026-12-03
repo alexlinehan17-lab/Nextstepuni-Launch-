@@ -1,0 +1,4 @@
+{"at": "2026-12-03T16:51:02.828754+00:00", "step": "full-object-proof", "exitCode": 0}
+{"at": "2026-12-03T16:51:24.631107+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-03T16:52:05.867264+00:00", "step": "application-types", "exitCode": 0}
+{"at": "2026-12-03T16:53:19.486209+00:00", "step": "test-types", "exitCode": 2}

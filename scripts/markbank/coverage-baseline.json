@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "5d7825b237a0ffd9",
+    "contentHash": "11ee3d403ff419d2",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -153,19 +153,19 @@
     "refsHash": "d5b9f16a1e1b4af7"
   },
   "classical-studies": {
-    "cards": 731,
-    "contentHash": "0d9381ec64c02248",
-    "coveragePct": 29.8,
-    "covered": 765,
+    "cards": 737,
+    "contentHash": "4978433659469522",
+    "coveragePct": 30.0,
+    "covered": 771,
     "excluded": 9,
     "leaves": 2599,
-    "open": 1825,
+    "open": 1819,
     "orphans": 0,
     "papers": {
       "count": 66,
       "hash": "ef7a7a0650f38bef"
     },
-    "refsHash": "7945fea646482164"
+    "refsHash": "c18735cf4add0d7c"
   },
   "computer-science": {
     "cards": 582,

@@ -1,0 +1,77 @@
+[
+  {
+    "check": "coverage-remeasure",
+    "command": [
+      "python3",
+      "scripts/markbank/authoring/reconcile.py",
+      "business",
+      "--baseline",
+      "write",
+      "--json",
+      "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/business-coverage.json"
+    ],
+    "exitCode": 0,
+    "seconds": 2.36,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/coverage-remeasure.log",
+    "sha256": "2f2142d970a40eb33c10349633b39074cd05b78e55672adc6e650e4991918892"
+  },
+  {
+    "check": "whole-object-preservation",
+    "command": [
+      "node",
+      "scripts/markbank/audit-20261130/verify-business-release-20261203.mjs"
+    ],
+    "exitCode": 0,
+    "seconds": 3.19,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/whole-object-preservation.log",
+    "sha256": "2f9e2919e23ba9938c9c9a97311f6b76ae8e9119ae217f2d01c41eb5cdd2b58f"
+  },
+  {
+    "check": "affected-and-required-tests",
+    "command": [
+      "node",
+      "--max-old-space-size=6144",
+      "node_modules/vitest/vitest.mjs",
+      "run",
+      "test/markBankAnswerClarity.test.ts",
+      "test/markBankCoverage.test.ts",
+      "test/markBankCardPreservation.test.ts",
+      "test/curriculumRegistry.test.ts",
+      "test/markBankDeck.test.ts",
+      "--maxWorkers=1"
+    ],
+    "exitCode": 0,
+    "seconds": 58.97,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/affected-and-required-tests.log",
+    "sha256": "f1be6d006fc989e62f08e28fcbff9600114afdcefdfcf284d3448dc0b90aacb7"
+  },
+  {
+    "check": "test-types",
+    "command": [
+      "node",
+      "--max-old-space-size=12288",
+      "node_modules/typescript/bin/tsc",
+      "--noEmit",
+      "-p",
+      "tsconfig.test.json"
+    ],
+    "exitCode": 0,
+    "seconds": 61.8,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/test-types.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "check": "changed-test-lint",
+    "command": [
+      "node",
+      "node_modules/eslint/bin/eslint.js",
+      "test/markBankAnswerClarity.test.ts",
+      "--max-warnings",
+      "0"
+    ],
+    "exitCode": 0,
+    "seconds": 0.52,
+    "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/business-release-20261203/ci-reconciliation-source-bound/changed-test-lint.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

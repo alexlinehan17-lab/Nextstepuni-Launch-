@@ -1,0 +1,115 @@
+[
+  {
+    "id": "clas-2011-hl-t1ia",
+    "totalMarks": 35,
+    "questionRegions": [
+      "plague-quotation",
+      "t1ia-question"
+    ],
+    "schemeRegions": [
+      "t1ia-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      12,
+      12,
+      11
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls. Source publishes maxima 12,12,11; intermediate integer practice placements are explicit user assessments, not printed SEC descriptors or assigned prices for named examples. No any-N checklist.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t1ib",
+    "totalMarks": 15,
+    "questionRegions": [
+      "plague-quotation",
+      "t1ib-question"
+    ],
+    "schemeRegions": [
+      "t1ib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      8,
+      7
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls. Source publishes maxima 8,7; intermediate integer practice placements are explicit user assessments, not printed SEC descriptors or assigned prices for named examples. No any-N checklist.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t1iia",
+    "totalMarks": 40,
+    "questionRegions": [
+      "t1iia-question"
+    ],
+    "schemeRegions": [
+      "t1iia-scheme-1",
+      "t1iia-scheme-2",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      10,
+      20,
+      10
+    ],
+    "proposedAssessment": "One40-mark account with exactly three named published criteria10/20/10. Complete two-page guidance appears before assessment. No separate cards or sentence prices.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t1iib",
+    "totalMarks": 10,
+    "questionRegions": [
+      "t1iib-question"
+    ],
+    "schemeRegions": [
+      "t1iib-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [],
+    "proposedAssessment": "Published whole10 with no component split: questionTotal/reference. No invented per-sentence award or fake model point.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t1iii",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t1iii-question"
+    ],
+    "schemeRegions": [
+      "t1iii-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      13,
+      13,
+      12,
+      12
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls. Source publishes maxima 13,13,12,12; intermediate integer practice placements are explicit user assessments, not printed SEC descriptors or assigned prices for named examples. No any-N checklist.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  },
+  {
+    "id": "clas-2011-hl-t1iv",
+    "totalMarks": 50,
+    "questionRegions": [
+      "t1iv-question"
+    ],
+    "schemeRegions": [
+      "t1iv-scheme",
+      "general-valid-points"
+    ],
+    "publishedAllocations": [
+      17,
+      17,
+      16
+    ],
+    "proposedAssessment": "Complete task before neutral published allocation controls. Source publishes maxima 17,17,16; intermediate integer practice placements are explicit user assessments, not printed SEC descriptors or assigned prices for named examples. No any-N checklist.",
+    "wholeTaskAndCompleteGuidance": true,
+    "independentAcceptance": false
+  }
+]

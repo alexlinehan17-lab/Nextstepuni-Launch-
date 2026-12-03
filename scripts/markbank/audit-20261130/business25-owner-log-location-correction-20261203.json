@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T15:53:42.941149+00:00",
+  "status": "VERIFIER_LOCATION_ERROR_NO_ACCEPTANCE_WRITTEN",
+  "cause": "Assumed owner logs paths relative to repository audit directory; receipt paths are relative to its external source evidence directory. Git lookup failed before receipt output.",
+  "failedScriptSha256": "cada5574d216f056559c965ff11006c0910d3b0691f49b156fbbd2dea8cb2f6d",
+  "correction": "Read exact S/logs files, require each recorded SHA unchanged; no check relaxed."
+}

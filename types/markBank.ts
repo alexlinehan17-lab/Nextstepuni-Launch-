@@ -145,10 +145,10 @@ export interface MarkRow {
    * (cards/construction-studies: construction_rows.py).
    */
   parts?: MarkRowPart[];
-  /** Reviewed complete-account split, without a price for each event in its
-   * guidance. Parts quote the three printed maxima; their integer choices are
+  /** Reviewed complete-response split, without a price for each example in its
+   * guidance. Parts quote two to four printed maxima; their integer choices are
    * user self-assessments, not invented source-published bands. The complete
-   * guidance stays in verbatim, unpriced and above all three controls. */
+   * guidance stays in verbatim, unpriced and above all allocation controls. */
   publishedAllocations?: true;
   /** Alternatives the scheme prints explicitly. */
   accepts?: string[];
@@ -1476,6 +1476,9 @@ export interface BusinessExpected {
   /** The scheme page the items were read from. */
   page: number;
   items: BusinessExpectedItem[];
+  /** Source-reviewed examples or workings that do not each map to one full
+   * response allocation. Read them alongside the published mark controls. */
+  presentation?: 'reference';
   /**
    * Read from the page's word positions rather than its text layer (bus_expected.py stage B): a table's rows, a
    * tick under a column header, "True"/"False" beside a statement. Every word is one the page prints; an item

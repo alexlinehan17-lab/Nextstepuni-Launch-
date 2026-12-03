@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T17:35:33.173Z",
+  "status": "PASS_BOUNDED_ELLIPSIS_HARNESS_CORRECTION_FRESH_WHOLE40CASE_PENDING",
+  "head": "d087747320e45c020759a496e2ad38faa4116b2d",
+  "predecessor": "872fbb23fae988980bf42b5a874233984992c894",
+  "changedPaths": [
+    "conditional-review-inputs/assert-pane-geometry.mjs",
+    "conditional-review-inputs/ellipsis-successor-20261203/actual-1280-bottom.png",
+    "conditional-review-inputs/ellipsis-successor-20261203/actual-390-bottom.png",
+    "conditional-review-inputs/ellipsis-successor-20261203/failed-872-qa.log",
+    "conditional-review-inputs/ellipsis-successor-20261203/failed-results.json",
+    "conditional-review-inputs/ellipsis-successor-20261203/failure.png",
+    "conditional-review-inputs/ellipsis-successor-20261203/lint.log",
+    "conditional-review-inputs/ellipsis-successor-20261203/markbank-published-geometry-matrix-20261203.mjs",
+    "conditional-review-inputs/ellipsis-successor-20261203/published-allocations872-independent-harness-successor-review-20261203.json",
+    "conditional-review-inputs/ellipsis-successor-20261203/receipt.json",
+    "conditional-review-inputs/ellipsis-successor-20261203/results.json"
+  ],
+  "ownerReceiptSha256": "d4059a566312c9c7420f1ee7a27f786ce51ab168757898fb0d96cda42fc93788",
+  "helperSha256": "8d38469dd7a81d1de99a004782f92b2c29bfab7e46ff2a687a4eb919a76fe47a",
+  "allSourceProductFrameUnchanged": true,
+  "evidenceItemsRehashed": 8,
+  "actualPeerScreensViewed": [
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/failure.png",
+      "sha256": "87ec4267854894f3586bc185bdeed054f67155f694ce40c8dd5053c7ba9acbda",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/actual-390-bottom.png",
+      "sha256": "821ea81bd2d63ebf7478ae28845fa695c9d3d4a1fc8c30fef63067037bf3bd64",
+      "actuallyViewed": true
+    },
+    {
+      "file": "conditional-review-inputs/ellipsis-successor-20261203/actual-1280-bottom.png",
+      "sha256": "4af74c86286d6adb6c0428986af2b597a6fc15de8a300f7cb3cbbaf4f86c6074",
+      "actuallyViewed": true
+    }
+  ],
+  "actualFinding": "Failure phone screenshot shows intended ellipsis on source-launchlabel, while questionfits; phone/laptop bottom captures show complete three allocations and finalfull35controls inside theirpanes. This is diagnosticvisualreview only.",
+  "ownerReportedBrowserCases": 40,
+  "ownerReportedBrowserStates": 80,
+  "independentlyReplayedPaneAssertions": 240,
+  "ownerOverflowingGuidanceNegativeRejected": true,
+  "independentSyntheticAllowedSourceTitle": 1,
+  "independentSyntheticInvalidExceptionsRejected": 7,
+  "scope": "Exact helper executed with ownerrecordedrealbrowsergeometry and synthetic DOM boundarycases; no independentnewbrowserrun claimed. Three actualcaptures inspected. Prior3pxhitarea proof and nine invalid geometrycases retained in1e27. FullCI/source-reader/wholevisual acceptance remainsrequired; no runtimeimport."
+}

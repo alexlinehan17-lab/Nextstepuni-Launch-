@@ -1,0 +1,217 @@
+{
+  "at": "2026-12-03T18:55:10.406192+00:00",
+  "status": "PASS_EXACT_DISJOINT_REVIEWED_IMPLEMENTATIONS_AND_FRAME",
+  "athens": "37894721286229b67030d0c8714ca5fb57105e65",
+  "business": "65979e789a1ac25ef560b84886d71999b5baf035",
+  "bindings": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "a958c28f06be090c1b23a83fc0419c5634dc194954fd9884c5f2fb0a7df021b3",
+      "exactReviewedAthensPlusPatch": "8caf5f6b0104aac414e985fb748b0cac5ac87565",
+      "patchSha256": "b79cec2a7ac0337ca4102d090e33ad9e8bb375fe95aa13e51648d9cd7c1a1095",
+      "exactHunks": 1
+    },
+    {
+      "path": "scripts/markbank/build-deck.mjs",
+      "sha256": "e7e5ee04516ccc23d7233310b3371eb106d6b421ce3ab9040beb40a464891d5b",
+      "exactReviewedAthensPlusPatch": "0b3f27654f4041ab89508e761b7686ebab6798ac",
+      "patchSha256": "421ed46fc99b926e4f0ac60a4ee88acbe50f69ed7c9b1b2f7ecbf16b371cd857",
+      "exactHunks": 3
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "dff3d5c86471151f49e0f15061f0522204e44177741259a729d16823ed0f3303",
+      "exactReviewedAthensPlusPatch": "9056fd6612b82689a29d0ed19ec1d7c4d30f71a3",
+      "patchSha256": "eb450f8a7dbe02d6224fe71bbdda8d3b289ecd24696a25e21446edb0af06f595",
+      "exactHunks": 1
+    },
+    {
+      "path": "components/MarkBank/BusinessRubricPanel.tsx",
+      "sha256": "c26129d044f022ef3c67d016c03e679e1dffd347a00cd11c2b48d4ace5fc6dc3",
+      "exactReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035"
+    },
+    {
+      "path": "components/MarkBank/businessRubric.ts",
+      "sha256": "ad96f66a5b8b102476fc260e4ad04da299cc22916a892421dc4166b91b96ba77",
+      "exactReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035"
+    },
+    {
+      "path": "components/MarkBank/cards/business/rubric.ts",
+      "sha256": "3ebcc3021f7b06d7a39e7ea964cd54763e15a843e3657efb543c3e007dcf06d0",
+      "exactReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035"
+    },
+    {
+      "path": "components/MarkBank/cards/business/rubric-authored.json",
+      "sha256": "34bfa93a0ac4ebd41447b6b856f4ddd9b0a06530a8fca8a31653f2b7b9e2e4c2",
+      "exactReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035"
+    },
+    {
+      "path": "components/MarkBank/cards/business/deferred-authored.json",
+      "sha256": "0c70b4318fc35218b66b80fe03f77b70ddd0f6f99bf3b53a9ff3f3c1b90c6357",
+      "exactReviewedHead": "65979e789a1ac25ef560b84886d71999b5baf035"
+    },
+    {
+      "path": "scripts/markbank/sourceMaterialRegions.mjs",
+      "sha256": "bc679ae32178a2998d16c587d12303ea929a7be32907307df2eec1094b833c53",
+      "exactReviewedHead": "0b3f27654f4041ab89508e761b7686ebab6798ac"
+    },
+    {
+      "path": "test/markBankSourceRegions.test.ts",
+      "sha256": "ae018ebc97032b8f0ac0206b6fb69217500b542c413ad0cc3c2aa6f342597e5d",
+      "exactReviewedHead": "0b3f27654f4041ab89508e761b7686ebab6798ac"
+    },
+    {
+      "path": ".github/workflows/markbank-serving.yml",
+      "sha256": "b084fcde1f43a3fb57ac75ea03e810fee253121276e802fb5b2324eeb1f78817",
+      "exactReviewedHead": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/approved-data-overlay-validation-20261203.json",
+      "sha256": "c1f65bce1f537b9387f7e10fbcf75708f839cf571e3f2c3b8cffcb045c0440c8",
+      "exactReviewedHead": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/approved-provenance.test.mjs",
+      "sha256": "c0ac0eea272bc8a26c00f6185c661a21c13ae70ef0bba38fb070e192a152d8b6",
+      "exactReviewedHead": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a"
+    },
+    {
+      "path": "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs",
+      "sha256": "4c651825397e8cf35966ebd6762016b94aca48143735e2f5a3134e2a0a94a5e3",
+      "exactReviewedHead": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a"
+    },
+    {
+      "path": "utils/markBankPublishedAllocations.mjs",
+      "sha256": "c6ead3cf8ebd39b7d810996d83dd89a21f7e19357b303f387791b74e177139b2",
+      "exactReviewedHead": "37894721286229b67030d0c8714ca5fb57105e65"
+    },
+    {
+      "path": "test/fixtures/classicalPublishedAllocations2011.json",
+      "sha256": "a4183ca498c6d35c47e94990510bd85299aa84e3ae27896db1396cb4dce9ddc4",
+      "exactReviewedHead": "37894721286229b67030d0c8714ca5fb57105e65"
+    }
+  ],
+  "frame": [
+    {
+      "path": "components/MarkBank/MarkBankLibrary.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/PdfRuler.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/FigureZoom.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/RouteHeading.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/WaysInPanel.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/questionEmphasis.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/questionParts.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/mark-bank-library.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/mark-bank-session-paper.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/source-reader-7.css",
+      "present": false,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/claim-rows.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/figure-zoom.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/route-heading.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/waysInPanel.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/PaperTrail/CropView.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/PaperTrail/storage.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/PaperTrail/vaultDocs.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "utils/bodyScrollLock.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/ui/Button.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/ui/Frame.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "design/postcss-hover-only.js",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "design/quiet-focus.css",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "design/tokens.ts",
+      "present": true,
+      "exactReviewedProduction": true
+    },
+    {
+      "path": "components/MarkBank/SourceMaterialReader.tsx",
+      "present": true,
+      "exactReviewedProduction": true
+    }
+  ],
+  "scope": "Merged Session has only exact reviewed Music hunk atop exact reviewed314 Athens implementation; merged types only reviewed Business extension; compiler only reviewed crop guard atop current Classical compiler. No CSS/frame changes or QA/design branch merged. Whole source/runtime and CI remain separate."
+}

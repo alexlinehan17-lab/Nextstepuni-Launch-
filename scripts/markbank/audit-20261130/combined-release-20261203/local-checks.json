@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-03T18:56:54.110665+00:00",
+  "results": [
+    {
+      "name": "required-and-affected-tests",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "test/businessExpected.test.tsx",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/businessSourcePresentation.test.tsx",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "test/businessGlyphs.test.ts",
+        "test/businessExamTopics.test.ts",
+        "test/markBankAnswerClarity.test.ts",
+        "test/markBankCoverage.test.ts",
+        "test/listeningStudioSolutionFigures.test.tsx",
+        "test/listeningStudioMarkBank.test.tsx",
+        "test/listeningStudio.smoke.test.tsx",
+        "test/markBankSourceRegions.test.ts",
+        "test/sourceBindingRegions.test.ts",
+        "test/markBankSourceMaterialReader.test.tsx",
+        "test/classical2011HigherAthensAllocations.test.tsx",
+        "test/classical2011HigherAthens.test.tsx",
+        "test/markBankPublishedAllocations2011.test.tsx",
+        "test/markBankPublishedAllocations.test.tsx",
+        "test/conditionalUnitCountYears.test.tsx",
+        "test/conditionalAssessment.test.tsx",
+        "test/atlasQuestionAliases.test.tsx",
+        "test/markBankServing.test.ts",
+        "test/atlasModelChecks.test.ts",
+        "test/studyclixQuestionParity.test.ts",
+        "--maxWorkers=1",
+        "--reporter=dot"
+      ],
+      "exitCode": 0,
+      "seconds": 110.83,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/required-and-affected-tests.log",
+      "sha256": "ef6da1daa50f85146e14ca90c48c998ffcf881ec7930993d3d7940121b50e84f"
+    },
+    {
+      "name": "serving-provenance",
+      "command": [
+        "node",
+        "--test",
+        "scripts/markbank/serving-audit/approved-provenance.test.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.97,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/serving-provenance.log",
+      "sha256": "62d1115097b50740768b26b6c4dab4c07dc916687c246e9b5d9432eaef6e7d67"
+    },
+    {
+      "name": "app-types",
+      "command": [
+        "node",
+        "--max-old-space-size=8192",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "seconds": 39.74,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/app-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 2,
+      "seconds": 59.67,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/test-types.log",
+      "sha256": "1cf3c212447d884a29510ad0cba7fdfad359ac66a8cb0689509fc2ae5281e4cc"
+    },
+    {
+      "name": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "components/MarkBank/SessionScreen.tsx",
+        "components/MarkBank/BusinessRubricPanel.tsx",
+        "components/MarkBank/businessRubric.ts",
+        "components/MarkBank/cards/business/rubric.ts",
+        "types/markBank.ts",
+        "utils/markBankPublishedAllocations.mjs",
+        "test/businessExpected.test.tsx",
+        "test/businessAllocationSourceRepairs.test.tsx",
+        "test/businessSourcePresentation.test.tsx",
+        "test/markBankBusinessCompletion.test.tsx",
+        "test/markBankBusinessImageAnswers.test.ts",
+        "test/markBankAnswerClarity.test.ts",
+        "test/listeningStudioSolutionFigures.test.tsx",
+        "test/markBankSourceRegions.test.ts",
+        "test/classical2011HigherAthensAllocations.test.tsx",
+        "test/markBankPublishedAllocations2011.test.tsx",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.81,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/local-checks/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

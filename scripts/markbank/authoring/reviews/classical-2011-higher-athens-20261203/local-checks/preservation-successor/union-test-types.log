@@ -1,0 +1,17 @@
+
+> nextstepuni-app@0.0.0 typecheck:test
+> node --max-old-space-size=12288 ./node_modules/typescript/lib/tsc.js --noEmit -p tsconfig.test.json
+
+functions/src/anonymousFeedback.ts(6,53): error TS2307: Cannot find module 'firebase-admin/firestore' or its corresponding type declarations.
+functions/src/anonymousFeedback.ts(7,36): error TS2307: Cannot find module 'firebase-functions/v2/https' or its corresponding type declarations.
+functions/src/islandProjectionSync.ts(18,32): error TS2307: Cannot find module 'firebase-admin/firestore' or its corresponding type declarations.
+functions/src/legalAgreements.ts(1,58): error TS2307: Cannot find module 'firebase-functions/v2/https' or its corresponding type declarations.
+functions/src/legalAgreements.ts(2,42): error TS2307: Cannot find module 'firebase-admin/firestore' or its corresponding type declarations.
+functions/src/paperIsland.ts(1,36): error TS2307: Cannot find module 'firebase-functions/v2/https' or its corresponding type declarations.
+functions/src/paperIsland.ts(2,42): error TS2307: Cannot find module 'firebase-admin/firestore' or its corresponding type declarations.
+functions/src/security.ts(9,25): error TS2307: Cannot find module 'firebase-admin/auth' or its corresponding type declarations.
+functions/src/security.ts(10,30): error TS2307: Cannot find module 'firebase-admin/firestore' or its corresponding type declarations.
+functions/src/security.ts(11,28): error TS2307: Cannot find module 'firebase-functions/v2/https' or its corresponding type declarations.
+functions/src/security.ts(12,31): error TS2307: Cannot find module 'firebase-functions/params' or its corresponding type declarations.
+functions/src/signInDiagnostics.ts(17,24): error TS2307: Cannot find module 'firebase-functions/v2/https' or its corresponding type declarations.
+functions/src/signInDiagnostics.ts(18,24): error TS2307: Cannot find module 'firebase-functions/v2' or its corresponding type declarations.

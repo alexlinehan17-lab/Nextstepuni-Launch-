@@ -1,0 +1,279 @@
+{
+  "at": "2026-12-03T08:33:26.805Z",
+  "status": "PASS_SCOPED_SOURCE_RUNTIME_PRESERVATION",
+  "baseline": "f6b931041dd94968cf7dfed9efb785c3b534ea2f",
+  "sourceDecisionSha256": "53355aa9bdc01dc5a0fdd3e08267eec4eeeed62496c11c9bab5fa9b3817ec0ba",
+  "cards": 2163,
+  "changed": 25,
+  "unrelatedFullObjectsUnchanged": 2138,
+  "everyIdAndOrderPreserved": true,
+  "everyPublishedAllocationPreserved": true,
+  "decks": [
+    {
+      "name": "higher",
+      "cards": 984,
+      "sha256": "867a4e434a0f5f345312cdfcce313e6ab7fb71aca9e643ae2c18616371df5c2a"
+    },
+    {
+      "name": "ordinary",
+      "cards": 1179,
+      "sha256": "49312e0b311e56bc658fade8d733402a25a404ff13f7308fdda2817bea712f14"
+    }
+  ],
+  "changes": [
+    {
+      "id": "bus-2015-hl-s3-q5b-i",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "a96e392e44e80aaef800962161381dbd1ec8eb03e72d0d7d8ed4987908eacc72",
+      "afterSha256": "621d5e72bea52768aebf1b2c29d88feb998c939bf6676090c9c48fd025d480f7"
+    },
+    {
+      "id": "bus-2016-hl-s3-q6c-ii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "a072d13cf9c38e3896cc3cd3aed2be5b679ff782234567a2c03d9d1724745cf8",
+      "afterSha256": "ffa33193ee0aa981b2da15587f897e825064a68715bc22f52150add51ffef8cb"
+    },
+    {
+      "id": "bus-2018-hl-s3-q6c-iv",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "3bf4d4c68e1b293db3863ee32ee3b74d4e90bf9e01238638e3a6c70583663696",
+      "afterSha256": "7997b8d3fac53763228253461b403764f14236b09e9232943d56df939d79c63e"
+    },
+    {
+      "id": "bus-2019-hl-s1-q10iii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "486a3ab7eb6bb4668be81be4513aa7d61422e0fc52e26f843ec3418a4da4b9ad",
+      "afterSha256": "c5288882830f155ebf30be3377e1a9702c1fdce5bdf9e3dde0f17a964877dae1"
+    },
+    {
+      "id": "bus-2020-hl-s1-q3a",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "75ad75d863785c8b59adbb8f1e55c337b53c990363c1202f971b520de72b96af",
+      "afterSha256": "fd4f35cb48be44887a2c5ff7b904f6b0745a6553a37e8c521703ee4761831f57"
+    },
+    {
+      "id": "bus-2021-hl-s3-q7bi",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "4322257adab83e3d5ab36fbf3fa064201140477c773e1c405d7b983190ed517e",
+      "afterSha256": "ff8bd0f51d6a69b361baee274f92d3455e7c62d1e84fdb92b768024142af0db6"
+    },
+    {
+      "id": "bus-2021-hl-s3-q7bii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "3ff0f06c1de6f63c184ba610aa7a602bd88e5a576d2203efb242c072b3a1fcae",
+      "afterSha256": "54d735e7ee9e08f80e29ad4a6c9e82e5def15a8ad7d0909f3ad76e314b8a08ed"
+    },
+    {
+      "id": "bus-2021-hl-s3-q7biii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "212965873419cc80962777ea89cc6dd57dc59757c613341021e37daed0945640",
+      "afterSha256": "2a78f8ecee379449e5c118f55f13ff2dc99912463c370e02172127259f0cc178"
+    },
+    {
+      "id": "bus-2022-hl-s2-abq-c-ii",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "8af31566758c14f4c0e8f7503cfc52ebde474f3276b51c9b95b1b2ebbd8708da",
+      "afterSha256": "75540b0753b35ec7e199926f5d901d2c1d8e1ff0e573ac9c6b26074b05ed8322"
+    },
+    {
+      "id": "bus-2023-hl-s3-q1bii",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "99c151df95e655a2a1f3ace3b4941dfa250b0c9962c1e27a75ea28db152bd604",
+      "afterSha256": "8810eca1f38023fb99cafa4984f181645c03701dec1b01d5d99afa71b19de8d0"
+    },
+    {
+      "id": "bus-2025-hl-s2-abq-b-ii",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "abdd8b27fd586604f3ddd1e3d824e7be4e95a5b5de70f96403111169bc12f855",
+      "afterSha256": "4aa3c6fdcaf22fab69c51e83f1c80d584cd7e9c5aa26ca5889cea273ae14a8ba"
+    },
+    {
+      "id": "bus-2025-hl-s3-q6ciii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "d3da8e72f99d6cc774025c5221479c7c034cce36648c45307f6dc7cc40112c2a",
+      "afterSha256": "4f39f0e0ff6577ade542601b05d86dfb4e8e62fe04bc25a395f629116069cdb7"
+    },
+    {
+      "id": "bus-2025-hl-s3-q8ciii",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "0a5c2ffde1ce573e245d21a78f7d4134950e4397b877d7a7746c0ec3fe6652a9",
+      "afterSha256": "35132963530019193a3fbf81494b6deaa400ea463553005e81da108ee7d1759c"
+    },
+    {
+      "id": "bus-2022-hl-deferred-s2-abq-b-i",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "rubric"
+      ],
+      "beforeSha256": "307baffe39d389fc4b1f03d545616a6ec515927f93835f13db963c3c5eb716fd",
+      "afterSha256": "89cff18badfbabc7b12920f72008822195bddff830303f4f1cbc248698ffb5af"
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7ai",
+      "fields": [
+        "sourceMaterial",
+        "rubric"
+      ],
+      "beforeSha256": "16c78132f03c47d220a25b6082e6d37e58c32a0bd3d23aa2060265ae62469291",
+      "afterSha256": "176b4afa1aa956ee965ada7cfa5ee590393d8273cacf31c526ab789f75f5b818"
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aii",
+      "fields": [
+        "sourceMaterial",
+        "rubric"
+      ],
+      "beforeSha256": "ac741b6ae96d905d3706590a830a100c2f5971a64889f7254e30d1f8cea2547a",
+      "afterSha256": "8da8ffc56a87cd5aef9bd9550f7a79560ecb26c8f7405ad6a4b7263a18083d80"
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aiii",
+      "fields": [
+        "sourceMaterial",
+        "rubric"
+      ],
+      "beforeSha256": "546cf1ecedeb94374e1cb6de03878822aa2c1b7d9bb0803b62c54690e3a89cd0",
+      "afterSha256": "0e38da98f07623ef9e06334630c7fb66835bb61b6588c1a35177ad946b345dde"
+    },
+    {
+      "id": "bus-2022-hl-deferred-s3-q7aiv",
+      "fields": [
+        "sourceMaterial",
+        "rubric"
+      ],
+      "beforeSha256": "5cda2553aeb6803635e30dbc2c2924b977489443b1ec0df7a787ec6d28efda03",
+      "afterSha256": "4e0b0138d3e8b3eb3cda6620561616f34b2887a64f533663286ac3b0c2be2160"
+    },
+    {
+      "id": "bus-2023-hl-deferred-s1-q7i",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "4868c06e074df03cc58274486937234a538c97aebb0c65cb831736010a341631",
+      "afterSha256": "0d1c497476707df049029269a2842d45c85853511ac77d08fac0b81d24fd94d4"
+    },
+    {
+      "id": "bus-2011-ol-s2-q6di",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "00c3bfcb4055d4deec932ffbd61a300a46bb6f703bc06eeddffa8b64f17c1ed4",
+      "afterSha256": "2ce8de910a78dcf168c9c2c601b5f4448f269b0a92c3cbb0533f7b69adf0e867"
+    },
+    {
+      "id": "bus-2012-ol-s2-q1di",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "cca1855766f4ef479905869cd74c7f58b7de56a70af1df9155acf5df30bbd02a",
+      "afterSha256": "d1971e017fa7434242cd3ac4ab2e9692617859682b884e16b696deb52098494d"
+    },
+    {
+      "id": "bus-2012-ol-s2-q8bii",
+      "fields": [
+        "questionText",
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "1a24c3fdbd6d962358098a0895e4986d653ed103fa5ee1c5836e99694712a828",
+      "afterSha256": "a8a84920d99a76934a04007726d9b6213a68d35dd7dfe312da4bbf4384c99b06"
+    },
+    {
+      "id": "bus-2017-ol-s2-q8d",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "9a9e88771cf9bd39f1e1841062a54c3652f94331b2c44bcb6d153f85298cb423",
+      "afterSha256": "58c622c558e00d6c0ac2588de10cd4fb22a814926bbaa02520e1d8b844d8879a"
+    },
+    {
+      "id": "bus-2021-ol-s2-q6c",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "d2a005192ada04561159b69e93eda8d11d010860247dc8e8bcdaa744c67c27b0",
+      "afterSha256": "c2e05d67b7ede509ed49837281965ccafd6b22c2e21e9778cec43a7007ade4f5"
+    },
+    {
+      "id": "bus-2022-ol-deferred-s2-q9ei",
+      "fields": [
+        "sourceMaterial",
+        "schemeCitation",
+        "rubric"
+      ],
+      "beforeSha256": "22be1415f172528c860f9077387e0863419feba18da5c6d405a5d451e1a0bfc5",
+      "afterSha256": "af64a0121bf3806179b36f4da8705b941b29303a729de72838f4c739bfe08429"
+    }
+  ],
+  "limitation": "Approved-design browser, final release integration and live acceptance are separate gates."
+}
