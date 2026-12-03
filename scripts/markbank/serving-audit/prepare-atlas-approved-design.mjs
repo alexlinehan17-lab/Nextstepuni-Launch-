@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { applyOwnQuestionPractice } from './apply-own-question-practice.mjs';
+import { assertClassicalHeadingScope } from './approved-source-scope.mjs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -32,7 +33,18 @@ assert.deepEqual(await readFile(resolve(source, modelPath)), await readFile(reso
 // or edit generated counts. Only the reviewed subjects are accepted below.
 const classicalFiles = git(source, 'ls-tree', '-r', '--name-only', 'HEAD', '--',
   'components/MarkBank/cards/classical-studies', 'public/exam-figures/classical-studies').split('\n').filter(Boolean);
-const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json', 'components/MarkBank/cards/sizes.json'];
+const registryPath = 'data/examTopics/registry.ts';
+const headingsPath = 'data/atlasModel/headings.json';
+// The lazy model stores topic indices into the eager heading manifest. Both
+// that manifest and the Atlas registry must accompany the exact current data.
+assertClassicalHeadingScope(
+  await readFile(resolve(approved, registryPath), 'utf8'),
+  await readFile(resolve(source, registryPath), 'utf8'),
+  JSON.parse(await readFile(resolve(approved, headingsPath), 'utf8')),
+  JSON.parse(await readFile(resolve(source, headingsPath), 'utf8')),
+);
+const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json',
+  'components/MarkBank/cards/sizes.json', registryPath, headingsPath];
 const trackedData = new Set(git(approved, 'ls-tree', '-r', '--name-only', 'HEAD', '--', ...additionalData).split('\n'));
 const expectedDataChanges = additionalData.filter(path => trackedData.has(path)
   && git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`));

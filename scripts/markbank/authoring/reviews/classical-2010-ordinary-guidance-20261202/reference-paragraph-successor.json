@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-02T16:57:59.941863+00:00",
+  "originalDraftsSha256": "f25346b1b3469587f9f6888e1c969809c1df6285f2232e1c7c6ebabf6de8d163",
+  "successorDraftsSha256": "1e25f95cf42101efa0d9a1369dc86f86d603700300bf0124531628ed8ce5fa03",
+  "cause": "Unchanged generator correctly rejected10standalone marks-only rows as content-free. Initial output648/drop10 retained; not accepted.",
+  "transform": "Only reference cards: original rows0allocation +1guidance become one guidance row with original text concatenated by one space; subsequent rows unchanged.",
+  "allFourteenSourceWordSequencesExact": true,
+  "changes": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t10ib",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "change": "Combine standalone original allocation and its own guidance into one unpriced paragraph; exact original word sequence, total, question, source readers and all other fields unchanged."
+    }
+  ],
+  "newScoringRules": false,
+  "guardChanges": false,
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

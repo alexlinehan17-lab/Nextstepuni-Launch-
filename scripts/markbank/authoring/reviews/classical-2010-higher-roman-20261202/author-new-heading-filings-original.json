@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-02T18:19:01.415800+00:00",
+  "sharedHeadingCommit": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "frozenBeforeIndependentNewHeadingReview": true,
+  "priorBlindDecisionsRetained": "../reader-a-filings.json",
+  "filings": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Identification of five urban features in the Palmyra plan, rather than a historical narrative or the individual temple-description task beside it."
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Architectural and urban orientalising features of Palmyra; own formal material-culture interpretation."
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "topicId": "classical-studies-higher-temples-and-buildings",
+      "legacyTopic": "10",
+      "reason": "Retain the previously independently reviewed explicit own-ask filing; no subject-wide inference."
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "topicId": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Retain the previously independently reviewed explicit own-ask filing; no subject-wide inference."
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "topicId": "classical-studies-higher-temples-and-buildings",
+      "legacyTopic": "10",
+      "reason": "Retain the previously independently reviewed explicit own-ask filing; no subject-wide inference."
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "topicId": "classical-studies-higher-temples-and-buildings",
+      "legacyTopic": "10",
+      "reason": "Retain the previously independently reviewed explicit own-ask filing; no subject-wide inference."
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Identification of the illustrated monument itself; commemorated conquest is separately asked in iii(b)."
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "topicId": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Retain the previously independently reviewed explicit own-ask filing; no subject-wide inference."
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Continuous narrative technique and how it works in relief sculpture; own formal-art question."
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Sculptural treatment of perspective in the relief, rather than the separate campaign-history ask."
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Identification of the painting style shown; formal visual-art classification."
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Features of that painting style visible in the pictured work."
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Roman purpose of decorative wall paintings, a material-culture interpretation."
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "topicId": "classical-studies-higher-art-and-material-culture",
+      "legacyTopic": "10",
+      "reason": "Identification and reasoned appreciation of another course painting; the student chooses the work."
+    }
+  ]
+}

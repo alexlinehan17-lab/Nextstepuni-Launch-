@@ -1,0 +1,151 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Ordinary-20261202
+
+stdout | test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'untouched' study=false does not invent unassessed marks
+{"probe":"untouched","study":false,"actual":{"cardId":"clas-2023-hl-q10b","grade":"got","marksClaimed":0,"marksAvailable":6},"expected":{"got":0,"available":0}}
+
+stdout | test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'untouched' study=true does not invent unassessed marks
+{"probe":"untouched","study":true,"actual":{"cardId":"clas-2023-hl-q10b","grade":"missed","marksClaimed":0,"marksAvailable":6},"expected":{"got":0,"available":0}}
+
+stdout | test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'only-first-component' study=false does not invent unassessed marks
+{"probe":"only-first-component","study":false,"actual":{"cardId":"clas-2023-hl-q10b","grade":"got","marksClaimed":1,"marksAvailable":6},"expected":{"got":0,"available":0}}
+
+stdout | test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'only-first-component' study=true does not invent unassessed marks
+{"probe":"only-first-component","study":true,"actual":{"cardId":"clas-2023-hl-q10b","grade":"shaky","marksClaimed":1,"marksAvailable":6},"expected":{"got":0,"available":0}}
+
+ ❯ test/classicalCriterionUnassessedProbe.test.tsx (8 tests | 4 failed) 506ms
+     × 'untouched' study=false does not invent unassessed marks 210ms
+     × 'untouched' study=true does not invent unassessed marks 47ms
+     × 'only-first-component' study=false does not invent unassessed marks 43ms
+     × 'only-first-component' study=true does not invent unassessed marks 35ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'untouched' study=false does not invent unassessed marks
+AssertionError: expected "vi.fn()" to be called once with arguments: [ { …(4) } ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+    {
+      "cardId": "clas-2023-hl-q10b",
+      "grade": "got",
+-     "marksAvailable": 0,
++     "marksAvailable": 6,
+      "marksClaimed": 0,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ test/classicalCriterionUnassessedProbe.test.tsx:34:21
+     32|     console.log(JSON.stringify({ probe: key, study, actual: onGrade.mo…
+     33|     const result = { cardId: card.id, grade, marksClaimed: got, marksA…
+     34|     expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+       |                     ^
+     35|     expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+     36|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'untouched' study=true does not invent unassessed marks
+AssertionError: expected "vi.fn()" to be called once with arguments: [ { …(4) } ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+    {
+      "cardId": "clas-2023-hl-q10b",
+-     "grade": "shaky",
+-     "marksAvailable": 0,
++     "grade": "missed",
++     "marksAvailable": 6,
+      "marksClaimed": 0,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ test/classicalCriterionUnassessedProbe.test.tsx:34:21
+     32|     console.log(JSON.stringify({ probe: key, study, actual: onGrade.mo…
+     33|     const result = { cardId: card.id, grade, marksClaimed: got, marksA…
+     34|     expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+       |                     ^
+     35|     expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+     36|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'only-first-component' study=false does not invent unassessed marks
+AssertionError: expected "vi.fn()" to be called once with arguments: [ { …(4) } ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+    {
+      "cardId": "clas-2023-hl-q10b",
+      "grade": "got",
+-     "marksAvailable": 0,
+-     "marksClaimed": 0,
++     "marksAvailable": 6,
++     "marksClaimed": 1,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ test/classicalCriterionUnassessedProbe.test.tsx:34:21
+     32|     console.log(JSON.stringify({ probe: key, study, actual: onGrade.mo…
+     33|     const result = { cardId: card.id, grade, marksClaimed: got, marksA…
+     34|     expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+       |                     ^
+     35|     expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+     36|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  test/classicalCriterionUnassessedProbe.test.tsx > concrete Classical source-only assessment completeness probe > 'only-first-component' study=true does not invent unassessed marks
+AssertionError: expected "vi.fn()" to be called once with arguments: [ { …(4) } ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+    {
+      "cardId": "clas-2023-hl-q10b",
+      "grade": "shaky",
+-     "marksAvailable": 0,
+-     "marksClaimed": 0,
++     "marksAvailable": 6,
++     "marksClaimed": 1,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ test/classicalCriterionUnassessedProbe.test.tsx:34:21
+     32|     console.log(JSON.stringify({ probe: key, study, actual: onGrade.mo…
+     33|     const result = { cardId: card.id, grade, marksClaimed: got, marksA…
+     34|     expect(onGrade).toHaveBeenCalledExactlyOnceWith(result);
+       |                     ^
+     35|     expect(onFinish).toHaveBeenCalledExactlyOnceWith([result]);
+     36|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  4 failed | 4 passed (8)
+   Start at  00:07:53
+   Duration  2.18s (transform 518ms, setup 51ms, import 1.21s, tests 506ms, environment 349ms)

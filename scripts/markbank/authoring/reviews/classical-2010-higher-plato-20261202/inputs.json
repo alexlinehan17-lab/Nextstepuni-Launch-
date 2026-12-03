@@ -1,0 +1,127 @@
+{
+  "at": "2026-12-02T17:41:46.821839+00:00",
+  "base": "9f1e7c499932d3540b8ccefa6b2b6074567f2ed6",
+  "priorCards": 658,
+  "draftAdditions": 8,
+  "draftTotal": 666,
+  "newPrintedPracticeMarks": 200,
+  "referenceCards": 8,
+  "ids": [
+    "clas-2010-hl-t9ia",
+    "clas-2010-hl-t9ib",
+    "clas-2010-hl-t9iia",
+    "clas-2010-hl-t9iib",
+    "clas-2010-hl-t9iic",
+    "clas-2010-hl-t9iiia",
+    "clas-2010-hl-t9iiib",
+    "clas-2010-hl-t9iv"
+  ],
+  "newFigures": [],
+  "filings": [
+    {
+      "id": "clas-2010-hl-t9ia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9ib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iic",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iiia",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iiib",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    },
+    {
+      "id": "clas-2010-hl-t9iv",
+      "heading": "classical-studies-higher-philosophy",
+      "legacyTopic": "9",
+      "reason": "The own task examines or evaluates Socrates/Plato philosophical account of the ideal state, moral or political reasoning, knowledge, property or sex roles in the Republic."
+    }
+  ],
+  "sharedReferenceOriginalCommit": "3bb188ae85de0ec208fcf3014b896a08421d319a",
+  "releasePrerequisites": [
+    495,
+    497,
+    496,
+    498
+  ],
+  "pending": [
+    "Current approved four-mode checks",
+    "Current-main integration and final CI",
+    "Live verification"
+  ],
+  "runtimeChecks": {
+    "uniqueChecks": 556,
+    "suites": 17,
+    "mainTests": 549,
+    "atlasPresence": 1,
+    "otherAtlasTestsNotRun": 5,
+    "types": "PASS",
+    "scopedLint": "PASS",
+    "originalSourceReplay": "PASS",
+    "sourceBindings": 29,
+    "originalRows": 17,
+    "canonical": 666,
+    "higher": 289,
+    "ordinary": 377,
+    "drops": 0,
+    "previous658FullObjectsAndJoins": "EXACT",
+    "censusFlagsUnchanged": 1072,
+    "coverage": {
+      "covered": 680,
+      "leaves": 2599,
+      "historicExclusions": 65,
+      "open": 1854
+    },
+    "visualAccepted": false,
+    "exactScaleSuccessor": {
+      "tests": 314,
+      "suites": 8,
+      "types": "PASS",
+      "lint": "PASS",
+      "sourceReplay": "PASS",
+      "uniqueCumulativeChecks": 556,
+      "uniqueCumulativeSuites": 17,
+      "newChecks": "3exact CropView regressions and3source-reader regressions beyond initial550checks"
+    }
+  },
+  "originalAuthoringBase": "ce368f6a5fe74d9a3d8ba9bab1a8bd18050f1c07",
+  "visualFindingsIntegration": {
+    "source": "9f1e7c499932d3540b8ccefa6b2b6074567f2ed6",
+    "previousOwnHead": "5ecc6f42d6cbabac7d8ae2df0aa8704025ffa3a3",
+    "changedEarlierCards": [
+      "clas-2010-ol-t10iiic",
+      "clas-2010-ol-t9iiib"
+    ],
+    "allEightHigherPlatoObjectsUnchanged": true
+  }
+}

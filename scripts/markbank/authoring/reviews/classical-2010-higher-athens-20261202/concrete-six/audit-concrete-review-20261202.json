@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-02T19:32:08.844699+00:00",
+  "status": "SOURCE_CONCRETE_SIX_ACCEPTED",
+  "draftSha256": "b7e41ab8b7bb3837ec9a405d2f00c4edb1c4886e70e4694b88d9a6ddf62f62e4",
+  "sourceProofSha256": "0a0883c27ad4f8bd45619a0efb3d98465659c2f195b0c062615c13e981b44913",
+  "previousFiveFullObjectsExact": true,
+  "newCard": "clas-2010-hl-t1iia",
+  "completeQuestionGuidanceParagraphsAndFiveEventsExact": true,
+  "neutralAllocations": [
+    12,
+    12,
+    11
+  ],
+  "totalMarks": 200,
+  "readerBindings": 23,
+  "newCardReaderBindings": 4,
+  "distinctPriorReviewedCrops": 17,
+  "originalPdfHashesReplayed": 2,
+  "newImagesViewedInReplay": 0,
+  "callbackDependency": [
+    "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+    "8c86381c8c1d8d6617b21915fbb077521734815d"
+  ],
+  "callbackEvidence": "318 tests/8 suites plus configured types/lint passed; actual normal/study/embedded untouched, partial, completed-zero and complete submissions. Owner independent replay still required.",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

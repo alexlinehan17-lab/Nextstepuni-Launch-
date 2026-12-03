@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-02T16:13:10.883544+00:00",
+  "recordedBeforeIndependentReview": true,
+  "canonicalSource": "/Users/alexlinehan/Documents/Nextstepuni-Classical-2010-Higher-20261202/data/examTopics/classical-studies.json",
+  "canonicalSourceSha256": "104f0a8291a82c99e967dab010b23969191f90ffa5a8f21394f2f2dc8ed66f76",
+  "decisions": [
+    {
+      "id": "clas-2010-ol-t10ia",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Roman theatrical/amphitheatre architecture, entertainment or differences in venues: directly concerns public spectacle.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10ib",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Roman theatrical/amphitheatre architecture, entertainment or differences in venues: directly concerns public spectacle.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Roman theatrical/amphitheatre architecture, entertainment or differences in venues: directly concerns public spectacle.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Representation or identification of named historical political/military leaders; retain legacyRomanArt scope.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10iid",
+      "heading": null,
+      "reason": "Own ask assesses sculptural variety/depth, generic mosaic technique or visual expression of battle, rather than a historical leader/event or specified temple. Faithful general Romanart heading not present; leave canonical decision pending.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10iiic",
+      "heading": "classical-studies-ordinary-roman-spectacle",
+      "reason": "Roman theatrical/amphitheatre architecture, entertainment or differences in venues: directly concerns public spectacle.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10ivb",
+      "heading": "classical-studies-ordinary-power-and-identity",
+      "reason": "Representation or identification of named historical political/military leaders; retain legacyRomanArt scope.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10ivc",
+      "heading": null,
+      "reason": "Own ask assesses sculptural variety/depth, generic mosaic technique or visual expression of battle, rather than a historical leader/event or specified temple. Faithful general Romanart heading not present; leave canonical decision pending.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    },
+    {
+      "id": "clas-2010-ol-t10ivd",
+      "heading": null,
+      "reason": "Own ask assesses sculptural variety/depth, generic mosaic technique or visual expression of battle, rather than a historical leader/event or specified temple. Faithful general Romanart heading not present; leave canonical decision pending.",
+      "retainedLegacyTopic": "classical-studies-legacy-10"
+    }
+  ]
+}

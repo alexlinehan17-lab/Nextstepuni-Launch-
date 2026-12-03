@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-02T15:30:07.791978+00:00",
+  "recordedBeforeIndependentReview": true,
+  "canonicalSource": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Ordinary-Grid-20261201/data/examTopics/classical-studies.json",
+  "canonicalSourceSha256": "104f0a8291a82c99e967dab010b23969191f90ffa5a8f21394f2f2dc8ed66f76",
+  "canonicalHeading": {
+    "id": "classical-studies-ordinary-philosophy",
+    "label": "Philosophy",
+    "sourcePath": "/leaving-certificate/classical-studies/ordinary/philosophy",
+    "officialQuestionHeadings": [
+      "2025 - Section B - Question 11",
+      "2025 - Section B - Question 13",
+      "2024 - Section A - Question 8",
+      "2024 - Section B - Question 15",
+      "2023 - Paper - Section A - Question 10",
+      "2023 - Sample Paper - Section A - Question 9",
+      "2021 - Section 2 - Question 7 - Part (ii)",
+      "2015 - Section 1 - Question 7 - Part (ii)",
+      "2012 - Section 1 - Question 7 - Part (iv)",
+      "2010 - Section 1 - Question 7 - Part (i)"
+    ],
+    "mockQuestionCount": 0
+  },
+  "decisions": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iia",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "heading": "classical-studies-ordinary-philosophy",
+      "legacyTopic": "9",
+      "reason": "This own ask examines Socrates/Plato philosophical claims in the Republic, including the ideal state, moral belief, old age, wealth or democracy; its assessed content fits Philosophy."
+    }
+  ]
+}

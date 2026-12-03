@@ -1,0 +1,42 @@
+{
+  "priorFrozenReaderA": "../reader-a-filings.json",
+  "historiographyAdjudication": "../../../serving-review/classical-2010-higher-athens-historiography-adjudication-20261202.json",
+  "filings": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own evaluation of Athenian democratic government and its conduct of war."
+    },
+    {
+      "id": "clas-2010-hl-t1iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Assesses the role of the named Athenian statesman/general Alcibiades in the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own reasoned evaluation of the named Athenian statesman and his political/military actions; either stance allowed."
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own account of the named Battle of Amphipolis and its military events."
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own political consequences of the named battle for the course of the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Explicit official historical-writing/source-analysis dimension of Power and Identity, independently adjudicated after initial blind gap; retains2010legacy1."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T18:36:36.755260+00:00",
+  "draftSha256": "fd0aef39b83f4849b11fdd484f7591ba091bcabd6c804be42f7b7eedb29737ab",
+  "sourceProofSha256": "8386868daf89d29e572d68fb6d20694cce0bd32fab77099406108960b24bedb0",
+  "acceptedOriginalContractsSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7",
+  "cards": 5,
+  "printedPracticeMarks": 165,
+  "ownReaderBindings": 19,
+  "sharedResponseContract": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+  "wholeReferenceIDs": [
+    "clas-2010-hl-t1i",
+    "clas-2010-hl-t1iiia",
+    "clas-2010-hl-t1iiib",
+    "clas-2010-hl-t1iv"
+  ],
+  "responseSlotsCard": "clas-2010-hl-t1iib",
+  "allocation": [
+    8,
+    7
+  ],
+  "paragraphPresentation": "Whitespace-only linewrap cleanup preserves blank lines and each original bullet; PDF Symbol bullet maps to displayedbullet. Two-page fullguidance stays contiguous. Quote/prompt in t1iv separated at original logical boundary. No word changes.",
+  "requiredReview": [
+    "All own question/source boundaries and named context; no neighbouring ask.",
+    "Every original paragraph, bullet, condition and general instruction; no allocation-only row.",
+    "Four whole references0/0 and two neutral supported-response slots8/7 with either stance/evidence, no arbitrary sentence prices.",
+    "Per-ask filing follows retained blind decisions and explicit historiography adjudication; no whole-topic inference."
+  ],
+  "heldSeparate": "t1iia35 all-five-events allocation12/12/11 awaits distinct contract; no genericthreepoints or fallback.",
+  "runtimeAuthored": false,
+  "visualAccepted": false
+}

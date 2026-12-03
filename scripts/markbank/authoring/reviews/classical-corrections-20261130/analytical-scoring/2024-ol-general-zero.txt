@@ -1,0 +1,41 @@
+Online Marking Annotations 
+Symbol 
+Description 
+Denoting 
+Vertical Wavy 
+A page/ section without candidate material has been 
+seen by the examiner 
+NR 
+No Response 
+A full question that has not been not attempted 
+Tick (blank) 
+A page has been read and any candidate material has 
+been considered towards the mark awarded for the 
+relevant question 
+X 
+Incorrect material 
+Tick with number 
+The number of marks awarded (e.g. 5 marks) 
+Zero 
+Zero marks awarded 
+Square brackets 
+Material counted towards each unit of development 
+(point) for Questions 11b - 16 
+P1, P2, P3, P4 
+Each unit of development (point) awarded marks in 
+Questions 11b-16 
+Q 
+The mark for Overall Quality in Questions 11b-16 
+ 
+Arrow 
+When a unit of development (point) continues onto an 
+additional or supplementary page in Questions 11b-16 
+K 
+The mark awarded for the RSR Knowledge Descriptor 
+A 
+The mark awarded for the RSR Analysis Descriptor 
+E 
+The mark awarded for the RSR Evidence Descriptor 
+OC 
+The mark awarded for the RSR Overall Coherence 
+Descriptor 

@@ -1,0 +1,8 @@
+{"at": "2026-12-02T11:27:38.894163+00:00", "step": "build", "exitCode": 0}
+{"at": "2026-12-02T11:27:40.595805+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-02T11:27:41.667364+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-02T11:27:42.036546+00:00", "step": "source", "exitCode": 0}
+{"at": "2026-12-02T11:28:40.366119+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-02T11:29:53.345540+00:00", "step": "types", "exitCode": 0}
+{"at": "2026-12-02T11:30:49.789277+00:00", "step": "source-file-proof", "exitCode": 1, "cause": "Generic helper assumed additions-only figures-classical-studies.json exists on516-card repair source. It exists in neither acceptedeb26nor working tree. Corrected to prove both absences, without importing new assets or weakening card comparisons."}
+{"at": "2026-12-02T11:30:50.020254+00:00", "step": "source-file-proof-retry", "exitCode": 0}

@@ -1,0 +1,27 @@
+{
+  "reviewedAt": "2026-12-02T17:02:31.306641+00:00",
+  "reviewer": "Codex audit terminal",
+  "originalDraftsSha256": "f25346b1b3469587f9f6888e1c969809c1df6285f2232e1c7c6ebabf6de8d163",
+  "successorDraftsSha256": "1e25f95cf42101efa0d9a1369dc86f86d603700300bf0124531628ed8ce5fa03",
+  "allFourteenObjectsExactExceptSpecifiedParagraphJoin": true,
+  "tenReferenceIds": [
+    "clas-2010-ol-t9ia",
+    "clas-2010-ol-t9ic",
+    "clas-2010-ol-t9iib",
+    "clas-2010-ol-t9iiia",
+    "clas-2010-ol-t9iiib",
+    "clas-2010-ol-t9iva",
+    "clas-2010-ol-t9ivb",
+    "clas-2010-ol-t10ib",
+    "clas-2010-ol-t10ic",
+    "clas-2010-ol-t10iic"
+  ],
+  "exactOriginalWordSequenceAndSourceBindings": true,
+  "fourNonReferenceObjectsExact": true,
+  "noNewMarksOrScoringRules": true,
+  "sourceContractAccepted": true,
+  "scope": "Paragraph successor only. Every original word and source region matches previously reviewed inputs; no new visual inspection or runtime/release acceptance is inferred. Any later generator-reference metadata changes require their own owner checks.",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "live": false
+}

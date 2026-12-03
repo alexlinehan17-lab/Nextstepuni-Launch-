@@ -40,6 +40,14 @@ describe('Construction 2013 Q4 sketch and annotation credit', () => {
     const onGrade = vi.fn();
     render(<SessionScreen cards={[card]} subjectLabel="Construction Studies" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
     fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    fireEvent.click(screen.getByRole('button', { name: `Award 1 marks for ${expectedRow.verbatim}` }));
+    expect(screen.getByText(/Your assessment is not finished/)).toBeInTheDocument();
+    // Assess the remaining independent allocations explicitly. Leaving them
+    // blank cannot turn this sketch/annotation award into a completed total.
+    for (const row of card.rows.filter(row => row.id !== record.rowId)) {
+      const labels = row.parts ? row.parts.map(part => `${part.verbatim} · ${row.verbatim}`) : [row.verbatim];
+      for (const label of labels) fireEvent.click(screen.getByRole('button', { name: `Award 0 marks for ${label}` }));
+    }
     const group = screen.getByRole('group', { name: `Marks for ${expectedRow.verbatim}` });
     for (const award of [1, 3, 7, 35, 36]) {
       const button = within(group).getByRole('button', { name: `Award ${award} marks for ${expectedRow.verbatim}` });

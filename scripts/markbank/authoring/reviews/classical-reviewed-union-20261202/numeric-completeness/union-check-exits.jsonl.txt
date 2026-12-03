@@ -1,0 +1,5 @@
+{"at": "2026-12-03T08:09:21.492383+00:00", "step": "tests", "exitCode": 1}
+{"at": "2026-12-03T08:10:38.695266+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-03T08:11:24.404523+00:00", "step": "application-types", "exitCode": 0}
+{"at": "2026-12-03T08:12:31.779075+00:00", "step": "test-types", "exitCode": 0}
+{"at": "2026-12-03T08:12:32.904830+00:00", "step": "lint", "exitCode": 0}

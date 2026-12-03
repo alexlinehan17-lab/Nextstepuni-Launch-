@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-02T23:07:20.634964+00:00",
+  "verdict": "PASS_ROMAN_APPROVED_DESIGN_SCOPE",
+  "source": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "originalQA": "40ca2e526810b57abed7a6944d4fe34f808dbba6",
+  "originalRun": 46958497339,
+  "guidanceQA": "b6f3aa3588363c34f4992d09649c064ddb947789",
+  "guidanceRun": 46981903274,
+  "cards": 14,
+  "modes": 56,
+  "errors": [],
+  "studentWrites": [],
+  "inventories": [
+    {
+      "file": "content-inventory.json",
+      "sha256": "a66b4bc3e916993a8befa9bd1d8dac79b43dec9732de0896588131eae3d525f8",
+      "actuallyInspectedCount": 56
+    },
+    {
+      "file": "extra-viewport-inventory.json",
+      "sha256": "0c941c38b6a0e8d8f7b5087f6726d5165d35231caf8dba0d461f5058f6902224",
+      "actuallyInspectedCount": 44
+    },
+    {
+      "file": "source-focused-inventory.json",
+      "sha256": "bc4fdde7714569dd840378b25c2c543b41f84f95be3979296a4e931e21235be1",
+      "actuallyInspectedCount": 28
+    }
+  ],
+  "supplementaryRawActuallyInspected": 90,
+  "supplementaryInventorySha256": "3acefc15958efc333ae29bd916a11d2165513f0713b06f5a9812833663ef2713",
+  "guidanceReceipt": "../run-46981903274/guidance-visual-review.json",
+  "findings": [
+    "Own wording and necessary context retained; only own printed asks and own guidance in readers.",
+    "All response slots/options and final reference paragraphs reachable above fixed footer in the separate 56-case guidance scroll run.",
+    "Photographs E/F/G/H complete in fit views; letter labels, image details, phone zoom pans and laptop source tails inspected.",
+    "All three explicit headings retain exactly their 9/3/2 card IDs and actual in-place Practice returns in all modes; no student grade submitted.",
+    "Approved neutral outlined controls, white paper, left-close source reader and readable light/dark cards retained."
+  ],
+  "qualification": "Phone fit-width source text is small; representative 200% pans inspected. Tall art Atlas element screenshot includes blank off-viewport area/sticky bars: it is not treated as a full-phone-page capture. Separate actual phone Practice viewport, returned card and full text assertions supply that route evidence. All original captures retained.",
+  "notClaimed": [
+    "Athens final visual acceptance",
+    "Current-main combined CI or production acceptance",
+    "Native authenticated UI acceptance",
+    "Permission to merge the QA/design branch"
+  ]
+}

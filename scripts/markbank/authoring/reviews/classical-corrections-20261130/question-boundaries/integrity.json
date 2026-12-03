@@ -1,0 +1,134 @@
+{
+  "checkedAt": "2026-12-01T22:34:11.607Z",
+  "base": "7d4f7c02f229f6d0b914568db7d033f5f5f7cac0",
+  "runtimeCards": 516,
+  "authoredCards": 516,
+  "changedSourceBindings": 23,
+  "unchangedFromPriorHead": 493,
+  "cumulativeChangedFromMain": 28,
+  "unchangedFromMain": 488,
+  "allQuestionTextRowsTotalsAndIdentitiesPreserved": true,
+  "visuallyInspectedDistinctRegions": 12,
+  "oldContentHash": "aaec9460b3157233",
+  "contentHash": "cfe044c6c6999bd6",
+  "fingerprints": [
+    {
+      "id": "clas-2022-ol-t3ivb",
+      "auditBaselineFingerprint": "14656707898c69f6b3c5660635b0e8a03d37428d75e7e888cbd384c30b591c51",
+      "currentRuntimeFingerprint": "88578ca0a47cc456b9a86728cecd72202b430acca8bb90f177c3aff6a7e1dac1"
+    },
+    {
+      "id": "clas-2023-hl-q10a",
+      "auditBaselineFingerprint": "053a8a7eb687dd0dd6f1b542bde06692cfd357c0550cad12f6658485c5f41430",
+      "currentRuntimeFingerprint": "871fdc72299a88fbf8ad9ab5b6167fc8b9e3ee1ca8c3f56407ac659a4c8abb63"
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "auditBaselineFingerprint": "a3070a52530475fc7ccc987c32a4ac7e5e6aa571fc98de78d0cee7f6133001ce",
+      "currentRuntimeFingerprint": "c2d58d92ab3fb4ba8982d790a0ea8eef0290f1768a5118b1cee5497ac90c9012"
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "auditBaselineFingerprint": "1887e9b620ca721b393f2bdf84e69094cd55ae55524386d52444178616c55744",
+      "currentRuntimeFingerprint": "03fed384c6f8835d5b749824a8c429e231bb32c045c8c9e056e310a977cb5623"
+    },
+    {
+      "id": "clas-2023-hl-q9a",
+      "auditBaselineFingerprint": "81180e6468a9d012c711d61aff2cd28dcb1084f7d409660e7d00f0424005c3f4",
+      "currentRuntimeFingerprint": "4e24f630533a05463158f65c903a940df4fb6e76b802e7f7988c42d484fb540b"
+    },
+    {
+      "id": "clas-2023-hl-q9b",
+      "auditBaselineFingerprint": "08ffc133c8c622726445fb4d37144aed03d1fb69b551c7f7cd9b185cbfe778d3",
+      "currentRuntimeFingerprint": "8f8dcfafb906bdd7d352bdc4bad3a9a50b016afa13287a676aef86c13c823ebf"
+    },
+    {
+      "id": "clas-2023-ol-q9a",
+      "auditBaselineFingerprint": "6ea2998646241dfc114a1dc882b9bc0f940371e07855f0455618096f5a7f5dc7",
+      "currentRuntimeFingerprint": "d745d0abe8d3562d36b9268a8324ea6d8be747997c23b14c40b34cfcc45a84eb"
+    },
+    {
+      "id": "clas-2023-ol-q9c",
+      "auditBaselineFingerprint": "8aa87d31aaf41c07e35becf5bea1c882fffe39891f543548d094202a250a400f",
+      "currentRuntimeFingerprint": "77158fd56d6f48f4c93d60e09a065610a5b9430674d7f277a14642f0e0bfad0c"
+    },
+    {
+      "id": "clas-2024-ol-q7a",
+      "auditBaselineFingerprint": "6c09aeae580762bddd7b232ec920de854c3ea5437bc16fc69cd31c475b9684ab",
+      "currentRuntimeFingerprint": "c5fd009af2b9b385f9d9c1228868dd766eed79f05f0b748eca9ef3a6c1d74b99"
+    },
+    {
+      "id": "clas-2024-ol-q7b",
+      "auditBaselineFingerprint": "64d78a762d58decf0e7c4a591deb11f379a567c2062b5a458ecc391795f27af0",
+      "currentRuntimeFingerprint": "dd0f4c9754db356da45b0b82a351851dce02c5e85275aa88979783d7a75419c4"
+    },
+    {
+      "id": "clas-2024-ol-q8c",
+      "auditBaselineFingerprint": "0b76c634c01a252a0ed9f3cd1c1480dad795a2be415cd76ff57e000d924a36e3",
+      "currentRuntimeFingerprint": "da1925155f75792ec4b9c72a1f4c6bbbbd9934065a3b1187e7da317aae5484c1"
+    },
+    {
+      "id": "clas-2025-hl-q11ai",
+      "auditBaselineFingerprint": "f831adc5cb5843252295843661ccf922da90769fe2d94de64009dce55ce31815",
+      "currentRuntimeFingerprint": "76e60a72c6764d44101a54cd5c8227c736666c9f4bf9c7dc964659539f7cb504"
+    },
+    {
+      "id": "clas-2025-hl-q11aii",
+      "auditBaselineFingerprint": "13900b9e654f4a84da6a6da9126bbbceadeced9c2c95fbfe5665579e89ad371a",
+      "currentRuntimeFingerprint": "1b61c006aa92bb644ecf3cd01eb9f2b80f741216713878655e0a35c213c4da5d"
+    },
+    {
+      "id": "clas-2025-hl-q3a",
+      "auditBaselineFingerprint": "22cd8df78835ce8e6bfd886238530c12cc9f3959462fe31fc5197e4f7e37a0ac",
+      "currentRuntimeFingerprint": "27030571aa20fdc1d2183d9dadf3903458f2c4a55a216b1bb95d5c1aa1ee41be"
+    },
+    {
+      "id": "clas-2025-hl-q3c",
+      "auditBaselineFingerprint": "02edb9dc74338e22a111c472dee4c467b82ab482c25d355eb46ec9d2643e254d",
+      "currentRuntimeFingerprint": "bfc3eda9a0e93ec30333449404221fcf7751d582a48d00fefbcf66abc22a2bb0"
+    },
+    {
+      "id": "clas-2025-hl-q4a",
+      "auditBaselineFingerprint": "494cb918fa73d61b2d6c8dfd451635aceeb3b3c8417c9340f315bc409cc416d5",
+      "currentRuntimeFingerprint": "62f51f9ba9257dabc29e791ac37fa18e6078039beb5dc811d31fec8bdfc87f8a"
+    },
+    {
+      "id": "clas-2025-hl-q4b",
+      "auditBaselineFingerprint": "d5700bdd020996a053329999a2b20ce1cb684fd16afb9df7dfd138495f912a8e",
+      "currentRuntimeFingerprint": "9373e77e07edf45d232a900d5274e9219202c5c4b7b3a078e3de778482a02a16"
+    },
+    {
+      "id": "clas-2025-hl-q6a",
+      "auditBaselineFingerprint": "7ea8955f0d509b12b25d6008b51cb16ac320f4c28a792df224fdbdca60f506cd",
+      "currentRuntimeFingerprint": "0679d4f6f4a4217a680289fe2e0cd360a8482f74fab661e41affefd63b06b21f"
+    },
+    {
+      "id": "clas-2025-hl-q6b",
+      "auditBaselineFingerprint": "ec5394968ebcce4b78067043a78aa1c271a25afdc9b0a00fef8a0a21d3e2ac50",
+      "currentRuntimeFingerprint": "84ca503aa5a5bb63fdd95bb68dd1f5e4c6c6dd4187c0fab6153d75580af2d367"
+    },
+    {
+      "id": "clas-2025-hl-q8a",
+      "auditBaselineFingerprint": "dbc36a7be45a2becf394e59fc53eb412a9be778b730f11cb8af92095807a59fc",
+      "currentRuntimeFingerprint": "a7f086877259d8b8b1dc64647adaf6b74d52ecde2e379de97f8547cd1ad9b16c"
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "auditBaselineFingerprint": "d29fc3149c62346396fd24f83e8c2463ce23bf9076597a4c1ae5e51feff90b59",
+      "currentRuntimeFingerprint": "be721891d7537ae327718fa6cfb3b85a4c5f01485026ec2611be4cf152853589"
+    },
+    {
+      "id": "clas-2025-ol-q10c",
+      "auditBaselineFingerprint": "48be31e1060f94f0f50d8a7a029588a6ecc9ee9c4abe29a5a638d115612bc945",
+      "currentRuntimeFingerprint": "5ac30215a47a376690909229161f88f59771534e9974626b369575c6a29e3820"
+    },
+    {
+      "id": "clas-2025-ol-q10d",
+      "auditBaselineFingerprint": "f36ae07df4871020af5726f05a2f35e38805779f1e4096af1e8f136255b4a3ba",
+      "currentRuntimeFingerprint": "eaa65f2d4d373cc713b7a08aed02e699c54994ba904df1ba23d2dabf45068193"
+    }
+  ],
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}

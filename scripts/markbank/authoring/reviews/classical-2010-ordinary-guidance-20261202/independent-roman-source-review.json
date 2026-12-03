@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-02T16:41:31.173516+00:00",
+  "status": "PASS_NINE_FINAL_SOURCE_OBJECTS_SEVEN_ORIGINAL_ASKS",
+  "draftSha256": "9eeb1fce0d96d1aeaa4470749594d80b15fa756e297de1378fa7565a187ad64c",
+  "sourceRecordSha256": "0ef3a6dacc7bdecde1298016a2800fe5c7e98a2bb9ffd9b90c865b7c75cce5c4",
+  "draftObjects": 9,
+  "originalAsks": 7,
+  "optionalPracticeMarks": 100,
+  "actuallyViewedFinalUnscaledSheets": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ib-source-review.png": "15da7c5ceb0fbff8223d793e46a10af4a290fc134a9095b021b242c0e389650e",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ic-source-review.png": "db11e00ecd002280882be6bf2883af5d6aec51ba528d6edeede58579c7377146",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10iic-source-review.png": "a5da6aee46187bd73728690c4cc7c4ab406f737cd8ea026ae20e560757429770",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ivc-source-review.png": "8a76b5f89d246f59d6a4cb8dd537469ebf3ec5a7b990953846b57c04172da643",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ivd-source-review.png": "993fa48b79ddc84fc5e0232b15082cfeac997775b647d3a91d0dc19f8a51e82f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ivb-chariot-source-review.png": "74d3ecf933758d3e93ed6d2731e696968543e623db295a04e79b7527c22ea378",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10ivb-horseback-source-review.png": "deb2eafdef9f2d06473b153667aaf3dd5c90d7e587aab2620fd0a1309b229a1a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10iid-variety-source-review.png": "4242955bf2b27ff8a8af030ac37ee32fe62181988380916c51ebdc5fa2dc4b9f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/roman-next/remaining-nine/draft-successor/clas-2010-ol-t10iid-depth-source-review.png": "e838be78cb7a11edec65cebaf33a223755c0c7fa1d6151596e4d4dbc752b2193"
+  },
+  "newOriginalFragmentsRepresented": 18,
+  "allUsedCropHashesReplayed": 34,
+  "originalSourcesReplayed": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94"
+  },
+  "exactOwnReaderBindings": 55,
+  "acceptedContracts": [
+    "Five whole reference responses preserve every own published guidance word, requirements, original context, photograph and exam tariff; no invented examples or criterion prices.",
+    "Two distinct figure identifications preserve original clause wording and explicit5+5, correctly bound to Darius in the chariot and Alexander horseback; prior independent original-image/government-catalogue evidence remains the identity proof.",
+    "Variety15 and depth10 are separately priced response clauses in the original scheme. Each draft preserves its own original words and complete corresponding guidance; no pose, arm or relief detail is independently priced.",
+    "The original combined instruction to cover both applies to the combined25mark response. Its complete original source remains preserved in predecessor evidence; the independent15/10 cards each cover their own full clause."
+  ],
+  "canonicalFilings": "Previous blind filings remain unchanged. Five drafts fit existing RomanSpectacle/PowerIdentity; four drafts from three original art asks retain explicit canonical art-heading gaps.",
+  "conditions": [
+    "Seven references require495 support and zero assessed/available marks in confidence-based practice.",
+    "Four canonical heading gaps must be settled before those cards are served.",
+    "Theatre30allocation and comparison25no-example contracts remain separate pending work.",
+    "Runtime, approved-design, interaction, production and whole-paper-completeness acceptance remain separate."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

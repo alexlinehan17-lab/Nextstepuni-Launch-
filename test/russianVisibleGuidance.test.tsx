@@ -212,16 +212,26 @@ describe('Russian source directions visible in the practice session',()=>{
   it('resets 2016 dimensions when changing the chosen pool',async()=>{
     const card=REVIEWED_CARDS.find(c=>c.id==='ru-2016-ol-ir2-v');
     if(!card)throw new Error('Missing pool card');
-    render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    const onGrade=vi.fn();
+    render(<SessionScreen cards={[card]} subjectLabel="Russian" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
     signalRenderedMediaReady();
     fireEvent.click(screen.getByRole('button',{name:'Big pool'}));
     fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
     fireEvent.click(screen.getByRole('button',{name:'Award 2 marks for length: 50 m'}));
+    await waitFor(()=>expect(screen.getByText(/Your assessment is not finished/)).toBeVisible());
+    fireEvent.click(screen.getByRole('button',{name:'Award 0 marks for width: 21 m'}));
     await waitFor(()=>expect(screen.getByText(/You claimed 2 of 4 marks/)).toBeVisible());
     fireEvent.click(screen.getByRole('button',{name:'kids’ pool'}));
     expect(screen.getByRole('button',{name:'Award 2 marks for length: 10m'})).toHaveAttribute('aria-pressed','false');
     expect(screen.queryByRole('button',{name:'Award 2 marks for length: 50 m'})).not.toBeInTheDocument();
     expect(screen.getByText(/do not combine dimensions from different pools/)).toBeVisible();
+    expect(screen.getByRole('button',{name:'Award 0 marks for width: 6m'})).toHaveAttribute('aria-pressed','false');
+    fireEvent.click(screen.getByRole('button',{name:'Award 2 marks for length: 10m'}));
+    await waitFor(()=>expect(screen.getByText(/Your assessment is not finished/)).toBeVisible());
+    fireEvent.click(screen.getByRole('button',{name:'Award 0 marks for width: 6m'}));
+    await waitFor(()=>expect(screen.getByText(/You claimed 2 of 4 marks/)).toBeVisible());
+    fireEvent.click(screen.getByRole('button',{name:'Shaky'}));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({cardId:card.id,grade:'shaky',marksClaimed:2,marksAvailable:4});
   });
   it('shows the 2016 whole-exercise dialogue limit and already-complete question',async()=>{
     reveal('sd','ol',2016);

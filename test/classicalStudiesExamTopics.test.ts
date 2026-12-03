@@ -7,6 +7,7 @@
 
 import { describe, expect, it } from 'vitest';
 import { CURRICULUM } from '../curriculum';
+import { resolveCurriculumSpecification, specificationContainsId } from '../curriculumRegistry';
 import classicalStudiesBaselineJson from './fixtures/classicalStudiesTopicQuestionBaseline.json';
 import { subjectAtlasStats, topicsForPaper, topicsForSubject } from '../components/PaperTrail/topics';
 import {
@@ -26,6 +27,7 @@ const topicLabels = [
   'Roman Spectacle',
   'Temples',
   'World of Heroes',
+  'Art and material culture',
 ];
 
 type Baseline = Array<{
@@ -41,12 +43,12 @@ describe('Classical Studies exam-topic registry', () => {
   const taxonomy = examTopicTaxonomyFor('classical-studies')!;
   const baseline = classicalStudiesBaselineJson as Baseline;
 
-  it('pins the exact eight-topic menu at both levels', () => {
+  it('retains the eight existing headings and adds one shared art-practice heading at both levels', () => {
     expect(taxonomy).not.toBeNull();
     expect(taxonomy.groups.map(group => group.label)).toEqual(['Higher Level', 'Ordinary Level']);
     expect(taxonomy.topics.filter(topic => topic.level === 'higher').map(topic => topic.label)).toEqual(topicLabels);
     expect(taxonomy.topics.filter(topic => topic.level === 'ordinary').map(topic => topic.label)).toEqual(topicLabels);
-    expect(topicsForSubject('classical-studies')).toHaveLength(16);
+    expect(topicsForSubject('classical-studies')).toHaveLength(18);
   });
 
   it('crosswalks every exam bucket to existing official-curriculum nodes', () => {
@@ -56,7 +58,30 @@ describe('Classical Studies exam-topic registry', () => {
     for (const topic of taxonomy.topics) {
       const ids = curriculumNodeIdsForExamTopic(topic.id);
       expect(ids.length, `${topic.id} has no curriculum crosswalk`).toBeGreaterThan(0);
+      if (topic.id.endsWith('-art-and-material-culture')) {
+        // Historical art questions keep their own official specification IDs;
+        // a cross-cutting navigation label does not create a current strand.
+        expect(ids).toEqual(['classical-studies-legacy-8', 'classical-studies-legacy-10']);
+        const specification = resolveCurriculumSpecification('classical-studies', 2010)!;
+        expect(ids.every(id => specificationContainsId(specification, id))).toBe(true);
+        continue;
+      }
       expect(ids.filter(id => !canonicalIds.has(id)), `${topic.id} has orphaned curriculum ids`).toEqual([]);
+    }
+  });
+
+  it('does not infer art filings from whole legacy topics or fabricate provider associations', () => {
+    const additions = taxonomy.topics.filter(topic => topic.id.endsWith('-art-and-material-culture'));
+    expect(additions).toHaveLength(2);
+    for (const topic of additions) {
+      expect(topic.officialQuestionKeys).toEqual([]);
+      expect(new URL(topic.sourcePath).hostname).toBe('www.curriculumonline.ie');
+      for (let year = 2010; year <= 2026; year++) {
+        for (let question = 1; question <= 16; question++) {
+          expect(examTopicIdsForQuestion('classical-studies', topic.level, year, 'main', String(question)))
+            .not.toContain(topic.id);
+        }
+      }
     }
   });
 
@@ -123,7 +148,7 @@ describe('Classical Studies exam-topic registry', () => {
   it('surfaces all 378 distinct local questions without inflating translations', () => {
     expect(subjectAtlasStats('classical-studies')).toMatchObject({
       questions: 378,
-      topics: 16,
+      topics: 18,
       yearMin: 2010,
       yearMax: 2026,
     });

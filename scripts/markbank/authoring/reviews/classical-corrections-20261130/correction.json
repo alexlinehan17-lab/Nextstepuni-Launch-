@@ -1,0 +1,135 @@
+{
+  "id": "clas-2025-ol-q10a",
+  "sitting": "2025-ol",
+  "before": {
+    "id": "clas-2025-ol-q10a",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-1-2",
+    "conceptId": "character-who-speaking-chosen",
+    "questionRef": "2025 OL Q10(a)",
+    "questionText": "Give the name of the character who is speaking in your chosen extract.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 20,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Medea or Philoctetes",
+        "marks": null
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "for any valid lines",
+        "marks": null
+      }
+    ],
+    "notes": "The scheme prints '20 marks: 5 marks for any valid lines' for this ask. Partial credit: + 15 marks for explanation, banded • based on level of understanding 15: partial/full 10: basic/incomplete 5: very basic.",
+    "stem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, aba",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+    }
+  },
+  "paperPage": 12,
+  "schemePage": 11,
+  "sourceSupportedTaskMarks": 4,
+  "sourceExcerpt": "(a) 4 marks: Medea or Philoctetes.",
+  "foreignGuidanceSource": {
+    "question": "Q11(a)",
+    "schemePage": 12
+  },
+  "requiredTreatment": "The scheme gives the character identification four marks with Medea or Philoctetes as alternatives. Existing row 2 and its twenty-mark note belong to Q11(a). Retain both complete extracts and the printed choose-one direction. The two alternative identities cannot be added together.",
+  "paperAndCorrectSchemeImageChecks": [
+    {
+      "path": "paper-12.png",
+      "sha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+    },
+    {
+      "path": "scheme-11.png",
+      "sha256": "80721d47e25819c9b6426ab41506d7d62f9dd6ffd2b10393fade854321ee1e01"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "role": "paper",
+      "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "pdfPages": 28,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108
+    },
+    {
+      "role": "scheme",
+      "path": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "pdfPages": 16,
+      "officialFileid": "LC008GLP000EV.pdf",
+      "renderDpi": 108
+    }
+  ],
+  "after": {
+    "id": "clas-2025-ol-q10a",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-1-2",
+    "conceptId": "character-who-speaking-chosen",
+    "questionRef": "2025 OL Q10(a)",
+    "questionText": "Give the name of the character who is speaking in your chosen extract.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Medea or Philoctetes.",
+        "marks": 4
+      }
+    ],
+    "notes": "",
+    "stem": "Extract A is from Euripides’ Medea. Extract B is from Sophocles’ Philoctetes. Answer the questions about either Extract A or Extract B. Tick the box to indicate which extract you have chosen. Extract A: Euripides’ Medea This blow that has fallen on me was not to be expected. It has crushed my heart. Life has no pleasure left, dear friends. I want to die. Jason was my whole life; he knows that well. Now he has proved himself the most contemptible of men. Extract B: Sophocles’ Philoctetes Do not be frightened and shrink Away because of my wild appearance. No, Pity a miserable wretch – alone, abandoned, Severely injured, without a friend to help. I think you have come as friends. Say something to me.",
+    "sourceMaterial": {
+      "kind": "source-text",
+      "label": "OFFICIAL EXTRACT",
+      "title": "The printed passage",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Classical Studies 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+    }
+  },
+  "provenance": {
+    "sourceReviewCommit": "89a7e20c46d377939d2f37fc9c805800afa455d9",
+    "sourceReviewPr": 460,
+    "applicationBase": "cd09d2ef4d7e42557aaf396ae381ad9d1b4c7c7d",
+    "visuallyChecked": "2026-11-30",
+    "pageTexts": {
+      "paper": {
+        "path": "paper-page.txt",
+        "sha256": "e8714e5eeb7869098f4f2ea94e9508b61618a5f29ecba84d0f28d35901912872",
+        "pdfPage": 12
+      },
+      "scheme": {
+        "path": "scheme-page.txt",
+        "sha256": "024525125971eeff75ed26efa27cefa6555f4c9d5d063d6b23c9de7d11d70bb0",
+        "pdfPage": 11
+      }
+    }
+  }
+}

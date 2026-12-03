@@ -1,0 +1,620 @@
+{
+  "cards": 19,
+  "quotedLines": 102,
+  "failures": [],
+  "checks": [
+    {
+      "card": "clas-2021-ol-t8iib",
+      "field": "verbatim",
+      "text": "The sculpture is on the pediment of the temple.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2021-ol-t8iib",
+      "field": "contextNote",
+      "text": "(Sketch can be used here.)",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2021-ol-t8iic",
+      "field": "verbatim",
+      "text": "This belongs to the Early Archaic period. C.660-580 BC.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q9a",
+      "field": "verbatim",
+      "text": "Speaker: Creusa",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q9a",
+      "field": "verbatim",
+      "text": "Addressee: Aeneas",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10a",
+      "field": "verbatim",
+      "text": "An invocation to the muse:",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10a",
+      "field": "contextNote",
+      "text": "* in medias res also accepted for full marks",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10c",
+      "field": "verbatim",
+      "text": "A coherent explanation referencing one text:",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10c",
+      "field": "contextNote",
+      "text": "11-12: Full explanation. At least two developed points relating to later events in the chosen epic associated with opening lines. Coherent links made; a full, accurate explanation of ideas.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10c",
+      "field": "contextNote",
+      "text": "8-10: At least two points relating to later events in the chosen epic associated with opening lines. Reference to text provided to support opinion presented. Links made, and partial explanation given.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10c",
+      "field": "contextNote",
+      "text": "5-7: A reference to a relevant event from later in the epic, connection with text provided and explained to some extent.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-hl-q10c",
+      "field": "contextNote",
+      "text": "1-4: Mention of event(s), not engaging with accuracy of opening lines. No reference to text A or B.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9a",
+      "field": "verbatim",
+      "text": "for expression of valid emotion",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9a",
+      "field": "contextNote",
+      "text": "(e.g. fear, sadness, despair, overwhelmed, guilt, wants to die, etc.)",
+      "method": "separate printed total column excluded"
+    },
+    {
+      "card": "clas-2023-ol-q9a",
+      "field": "verbatim",
+      "text": "phrase from each text conveying the emotion.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9a",
+      "field": "contextNote",
+      "text": "3 + 3 marks for phrase from each text conveying the emotion.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "verbatim",
+      "text": "Opinion given",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "verbatim",
+      "text": "clear explanation about one hero (may include both), supported by evidence.",
+      "method": "separate printed total column excluded"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "contextNote",
+      "text": "12 marks for explanation, banded.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "contextNote",
+      "text": "Full: 11-12",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "contextNote",
+      "text": "Partial: 7-10",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2023-ol-q9c",
+      "field": "contextNote",
+      "text": "Very Basic: 1-6",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7a",
+      "field": "verbatim",
+      "text": "big change in tone from beginning to end; from love to hate.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7a",
+      "field": "contextNote",
+      "text": "12 marks, banded:",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7a",
+      "field": "contextNote",
+      "text": "1-6: very basic; 7-10: basic/incomplete; 11-12: partial/full (quality of analysis/ use of evidence from Text A and Text B).",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7b",
+      "field": "verbatim",
+      "text": "Duty to Rome, stayed in Carthage making Dido think he would stay, Dido’s role as Queen before Aeneas arrived, role of gods/fate.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7b",
+      "field": "contextNote",
+      "text": "8 marks, banded:",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7b",
+      "field": "contextNote",
+      "text": "1-4: very basic/basic (general); 5-8: partial/full (specific details, link to wider context of Aeneid).",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2024-ol-q7b",
+      "field": "contextNote",
+      "text": "Blame can be one sided, must be supported by reference not simply personal response.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3a",
+      "field": "verbatim",
+      "text": "Jupiter",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3a",
+      "field": "verbatim",
+      "text": "Venus",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3c",
+      "field": "verbatim",
+      "text": "One other example explained with specific significance to Augustan policy.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3c",
+      "field": "contextNote",
+      "text": "11- 12 marks: full, valid example, very good explanation, clear understanding of significance.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3c",
+      "field": "contextNote",
+      "text": "8 - 10 marks: partial, valid example, good explanation, significance addressed .",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3c",
+      "field": "contextNote",
+      "text": "5-7 marks: incomplete, valid example, some explanation, significance not addressed.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q3c",
+      "field": "contextNote",
+      "text": "1- 4 marks: valid example of propaganda",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4a",
+      "field": "verbatim",
+      "text": "Analysis of language in any line or phrase, linked to plot development.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4a",
+      "field": "contextNote",
+      "text": "11- 12 marks: full - phrase/sentence, very good explanation, clear understanding of importance in wider context of plot development, good analysis.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4a",
+      "field": "contextNote",
+      "text": "8 - 10 marks: partial - phrase/sentence, good explanation, addresses importance in context of plot development, some analysis.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4a",
+      "field": "contextNote",
+      "text": "5-7 marks: incomplete - phrase/sentence, at least one good point, importance lacks specificity to plot development, some analysis.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4a",
+      "field": "contextNote",
+      "text": "1- 4 marks: basic – phrase/sentence with at least one point made",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4b",
+      "field": "verbatim",
+      "text": "One insight with specific reference to the extract.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4b",
+      "field": "contextNote",
+      "text": "8 marks – full, detailed answer.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4b",
+      "field": "contextNote",
+      "text": "6 marks – partial, lacking detail.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q4b",
+      "field": "contextNote",
+      "text": "4 marks – very basic / generic, no detail, link to extract is lacking.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "verbatim",
+      "text": "Must refer to specific points from the extract and other studied evidence for top band.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "contextNote",
+      "text": "11- 12 marks: full - very good discussion, high-level of development, supported by extract and other studied evidence",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "contextNote",
+      "text": "8 - 10 marks: partial - good discussion, good development, supported by extract and other studied evidence",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "contextNote",
+      "text": "5-7 marks: incomplete - good discussion, supported by extract or other studied evidence",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "contextNote",
+      "text": "Or attempt at discussion, some development, supported by both",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6a",
+      "field": "contextNote",
+      "text": "1- 4 marks: basic – at least one valid point, supported by extract or other studied evidence",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "verbatim",
+      "text": "One developed point for full marks.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "contextNote",
+      "text": "May agree or disagree and can refer to any form of modern, public entertainment.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "contextNote",
+      "text": "8 marks – full, good point, some development, reference to political importance",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "contextNote",
+      "text": "6 marks – partial, more general point(s), attempt at development",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "contextNote",
+      "text": "4 marks – very basic, one valid point",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q6b",
+      "field": "contextNote",
+      "text": "1 mark – only a yes or no answer, no other valid point made.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q8a",
+      "field": "verbatim",
+      "text": "Any two characteristics of Alexander or Caesar with analysis of the extract.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q8a",
+      "field": "contextNote",
+      "text": "1-5 marks for each characteristic, based on quality of analysis.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q8a",
+      "field": "contextNote",
+      "text": "5 marks: full, valid characteristic, very good analysis of extract",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q8a",
+      "field": "contextNote",
+      "text": "3 marks: partial, valid characteristic, good analysis of extract",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q8a",
+      "field": "contextNote",
+      "text": "1 marks: basic, valid characteristic",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "verbatim",
+      "text": "11 ai Descriptors",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "22-25 Excellent/ Comprehensive",
+      "method": "inspected left-hand table cell; extraction interleaves columns"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Demonstrates a thorough and very detailed knowledge of the material.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Selects excellent examples or evidence to support ideas /opinions.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Addresses the question asked in a sustained and coherent manner.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "All ideas and/or points are purposeful and relevant.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Two valid phrases/ sentences identified, excellent analysis",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "19-21 Very Good / Full",
+      "method": "inspected left-hand table cell; extraction interleaves columns"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Demonstrates very good knowledge of the material.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Selects very good examples or evidence.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Addresses the question asked, but not always in a coherent manner.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Most ideas/ points are purposeful and relevant.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Two valid phrases/ sentences identified, very good analysis",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "13-18 Good / Partial",
+      "method": "inspected left-hand table cell; extraction interleaves columns"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Demonstrates a good knowledge of the material, but some is not relevant.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Selects good sources or evidence, but often not supportive of opinions /ideas.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Some aspects of the question are not addressed in a coherent manner.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Some ideas/ points are purposeful and relevant.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Two valid phrases/ sentences identified, good analysis",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "7-12 Basic",
+      "method": "inspected left-hand table cell; extraction interleaves columns"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Demonstrates some knowledge or understanding of the material.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Selects few or no examples or evidence to support points/ opinions.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Most or all aspects of the question are not addressed, and there is no structure.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Many ideas/ points lack purpose and relevance.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Two valid phrases/ sentences identified, very limited analysis",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "1-6 Very Basic",
+      "method": "inspected left-hand table cell; extraction interleaves columns"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Lack of understanding of the material; irrelevant or no details.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "No examples or evidence to support points.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "Most or all ideas/ points lack purpose and relevance.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11ai",
+      "field": "contextNote",
+      "text": "One valid phrase/ sentence identified, no analysis",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "verbatim",
+      "text": "Personal response, with reference to Horace’s poetry.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "contextNote",
+      "text": "May agree or disagree.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "contextNote",
+      "text": "15 marks – full; opinion given and explanation fully developed.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "contextNote",
+      "text": "10 marks – partial; opinion given, explanation includes specific points",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "contextNote",
+      "text": "5 marks – basic; opinion give, limited explanation, mostly generic points",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-hl-q11aii",
+      "field": "contextNote",
+      "text": "1 mark – only answers yes or no, no other valid point made.",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-ol-q10d",
+      "field": "verbatim",
+      "text": "based on development of opinion or amount of knowledge, at least one clear example",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-ol-q10d",
+      "field": "contextNote",
+      "text": "10 marks: partial/full",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-ol-q10d",
+      "field": "contextNote",
+      "text": "5 marks: very basic",
+      "method": "direct whitespace-normalized source match"
+    },
+    {
+      "card": "clas-2025-ol-q10d",
+      "field": "contextNote",
+      "text": "Indicative Material: How chosen character is treated by others, relationship with the Chorus, why did they act as they did.",
+      "method": "direct whitespace-normalized source match"
+    }
+  ],
+  "scope": "Text fidelity only; original page inspection, scoring and own-question boundary checks remain separate evidence."
+}
