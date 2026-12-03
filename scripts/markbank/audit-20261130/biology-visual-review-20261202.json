@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-02T23:26:57.106365+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "qaHead": "0ce550035e133b821e6f3bc3faf09517fb4f9a81",
+  "applicationHead": "3d149a772cd4b4f3911394088e1ab9e7a25cf837",
+  "run": 46991232256,
+  "runOverall": "success",
+  "artifact": 15666285645,
+  "artifactSha256": "fdf3cf4d38d2dd2ff1026ce43c6eb072f006ac267e193892f68bfc4b69e8e2bc",
+  "cases": 72,
+  "errors": [],
+  "writes": [],
+  "rawScreenshots": 1576,
+  "actuallyViewedNewSheets": 188,
+  "newDistinctPixels": 520,
+  "exactDuplicates": 1001,
+  "identicalToActuallyViewedCaptures": 55,
+  "manifestSha256": "71f87bb2736b9bc4f5b22b17359123b00b1642b1b922efdcb094bde3e9469f07",
+  "scope": [
+    "bio-2012-ol-q1",
+    "bio-2017-hl-q12-b-i",
+    "bio-2017-hl-q12-b-ii",
+    "bio-2020-ol-q5-a",
+    "bio-2020-ol-q5-b",
+    "bio-2020-ol-q5-c",
+    "bio-2020-ol-q5-d",
+    "bio-2020-ol-q5-e",
+    "bio-2020-ol-q5-f",
+    "bio-2020-ol-q5-g",
+    "bio-2021-hl-q3-a-fig",
+    "bio-2021-hl-q3-b-fig",
+    "bio-2021-hl-q3-c-fig",
+    "bio-2021-hl-q3-d",
+    "bio-2021-hl-q3-e-fig",
+    "bio-2021-hl-q3-f",
+    "bio-2021-hl-q3-g",
+    "bio-2025-hl-q13-c-iii"
+  ],
+  "findings": [
+    "All 59 phone-card, 14 phone-reader, 3 phone-figure, 96 laptop-card, 1 laptop-reader and 15 laptop-figure sheets actually inspected at native capture resolution. No new visual defect found.",
+    "2012 nutrition retains all seven asks, complete answers and the whole 20-mark pool (2(1)+3(2)+2(6)); no per-answer scoring is invented. Surplus incorrect answer cancellation remains visible.",
+    "2017 natural selection retains its three points and the shared 27-mark scheme allocation. Haemophilia retains original cross, genotype baseline, dashes, two-unit gender limit and original scheme reader.",
+    "2020 cell cards retain the shared instruction, eight-word bank and bacteria example with only their own labelled cell. The full word bank transcript plus own letter remains readable; shared 20-mark allocation is not converted into per-cell marks.",
+    "2021 mitosis cards retain the complete original figure, X/chromosome labels, exact own questions and needed preceding context. Shared 20-mark scheme allocation remains unscored. Fit and zoomed pan captures cover the complete figure in both themes.",
+    "2025 enzyme card retains original context and underline, both own asks, and clear untouched versus full 3+3 assessment. No clipped controls or missing source tails observed.",
+    "All 72 browser modes passed with no console/page errors or student writes. Seventeen reference/shared-allocation cards emitted unscored 0/0 callbacks; enzyme emitted 6/6. Phone source readers were checked at 200%, laptop at 100%, with all recorded pan/scroll tails."
+  ],
+  "qualificationClosed": "Only these eighteen Biology card/source/assessment states in the approved design. This does not close the overall audit or establish native/authenticated/live acceptance.",
+  "live": false,
+  "reviewThreads": [
+    "01a238e9-5bfc-7c11-ab9c-02c3e12d5023"
+  ]
+}

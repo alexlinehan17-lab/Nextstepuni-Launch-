@@ -1,0 +1,72 @@
+import React from 'react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import SessionScreen, { marksClaimed } from '../components/MarkBank/SessionScreen';
+import { CARDS as HIGHER } from '../components/MarkBank/cards/biology/higher';
+import { CARDS as ORDINARY } from '../components/MarkBank/cards/biology/ordinary';
+import { tariffReconciles, unpricedSectionLine, type SecQuestionCard } from '../types/markBank';
+import confirmed from '../scripts/markbank/audit-20261130/confirmed-changes.json';
+import evidence from '../scripts/markbank/audit-20261130/biology-original-issues.json';
+vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn().mockResolvedValue({ getPage: async () => ({ getTextContent: async () => ({ items: [] }) }) }) }));
+vi.mock('../components/PaperTrail/CropView', () => ({ default: ({ region }: { region: unknown }) => <div data-testid="original-region">{JSON.stringify(region)}</div> }));
+afterEach(cleanup);
+const card = (id: string) => [...HIGHER, ...ORDINARY].find(c => c.id === id) as SecQuestionCard;
+const show = (c: SecQuestionCard, onGrade = vi.fn()) => render(<SessionScreen cards={[c]} subjectLabel="Biology" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
+describe('Biology original-source repairs', () => {
+  it.each(confirmed.filter(item => item.pool))('$cardId retains its published pool without an invented standalone price', item => {
+    const c=card(item.cardId);
+    expect(c.unpricedSection).toEqual(item.pool);
+    expect(c.totalMarks).toBe(0);
+    expect(tariffReconciles(c)).toBe(true);
+    expect(unpricedSectionLine(c.unpricedSection!)).toContain('The marking scheme allocates');
+    expect(marksClaimed(c,Object.fromEntries(c.rows.map(row=>[row.id,'yes'])))).toBe(0);
+  });
+  it.each('abcdefg'.split(''))('Q5(%s) retains the shared word bank/example and only its own cell', async part => {
+    const c = card(`bio-2020-ol-q5-${part}`);
+    const record = evidence.cards.find(x => x.cardId === c.id)!;
+    expect(c.questionFigure).toBeUndefined();
+    expect(c.sourceMaterial?.regions).toEqual(record.bindingAfter.regions);
+    expect(c.sourceMaterial?.regions).toHaveLength(3);
+    expect(c.sourceMaterial?.transcripts?.[5]).toContain('Root hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron');
+    expect(c.sourceMaterial?.transcripts?.[5]).toContain(`(${part})`);
+    for (const other of 'abcdefg') if (other !== part) expect(c.sourceMaterial?.transcripts?.[5]).not.toContain(`(${other})`);
+    const onGrade = vi.fn(); show(c, onGrade);
+    expect(await screen.findByTestId('original-region')).toHaveTextContent(JSON.stringify(record.bindingAfter.regions));
+    expect(screen.queryByTestId('mark-bank-question-text')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    expect(screen.getByText(c.rows[0].verbatim)).toBeInTheDocument();
+    expect(screen.getByText(/This question cannot be scored here/)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Shaky' }));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: c.id, grade: 'shaky', marksClaimed: 0, marksAvailable: 0 });
+  });
+  it('groups the seven nutrition asks as unscored reference guidance, with only Q1 sources', async () => {
+    const c = card('bio-2012-ol-q1'); const onGrade=vi.fn(); show(c,onGrade);
+    expect(c.totalMarks).toBe(20); expect(c.rows).toHaveLength(7);
+    expect(await screen.findByTestId('original-region')).toHaveTextContent(JSON.stringify(c.sourceMaterial!.regions));
+    expect(screen.queryByText('(e) — Metabolism')).not.toBeInTheDocument();
+    expect(screen.queryByText('ORIGINAL MARKING GUIDANCE')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal the marking scheme' }));
+    const guide=screen.getByRole('region',{name:'Published answer guidance'});
+    expect(within(guide).queryAllByRole('button')).toHaveLength(0);
+    expect(within(guide).getByText(/Crisps.*Butter.*not ‘spread’/)).toBeInTheDocument();
+    expect(within(guide).getByText(/Keratin.*Myosin.*Collagen/)).toBeInTheDocument();
+    expect(within(guide).getByText(/surplus wrong answer cancels/)).toBeInTheDocument();
+    await waitFor(()=>expect(screen.getAllByTestId('original-region').some(el=>el.textContent===JSON.stringify(c.additionalSourceMaterials![0].regions))).toBe(true));
+    fireEvent.click(screen.getByRole('button',{name:'Shaky'}));
+    expect(onGrade).toHaveBeenCalledExactlyOnceWith({cardId:c.id,grade:'shaky',marksClaimed:0,marksAvailable:0});
+  });
+  it('shows only its original genotype scheme after reveal, preserving baseline N/n and the shared pool',async()=>{
+    const c=card('bio-2017-hl-q12-b-ii');show(c);
+    expect(c.rows.map(r=>r.verbatim)).toContain('Father — XnY-');
+    expect(c.rows.map(r=>r.verbatim).join(' ')).not.toMatch(/[ⁿᴺ_]/);
+    expect(screen.queryByText('ORIGINAL MARKING GUIDANCE')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button',{name:'Reveal the marking scheme'}));
+    await waitFor(()=>expect(screen.getAllByTestId('original-region').some(el=>el.textContent===JSON.stringify(c.additionalSourceMaterials![0].regions))).toBe(true));
+    expect(c.unpricedSection?.totalMarks).toBe(27);
+    expect(marksClaimed(c,Object.fromEntries(c.rows.map(r=>[r.id,'yes'])))).toBe(0);
+  });
+  it('keeps the independently verified Q3(f) within the shared20-mark pool',()=>{
+    const c=card('bio-2021-hl-q3-f');expect(c.totalMarks).toBe(0);expect(c.unpricedSection?.totalMarks).toBe(20);
+    expect(marksClaimed(c,Object.fromEntries(c.rows.map(r=>[r.id,'yes'])))).toBe(0);
+  });
+});

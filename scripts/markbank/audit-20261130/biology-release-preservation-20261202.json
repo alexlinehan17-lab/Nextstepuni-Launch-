@@ -1,0 +1,266 @@
+{
+  "at": "2026-12-03T10:13:10.327Z",
+  "base": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "approvedVisualAcceptance": {
+    "status": "PASS_SCOPED_APPROVED_DESIGN",
+    "receipt": "scripts/markbank/audit-20261130/biology-visual-review-20261202.json",
+    "receiptSha256": "2a7f175d5368f934a13b533bb1ac37cef74a4d48d930f2c4a158457216180fc9",
+    "qaHead": "0ce550035e133b821e6f3bc3faf09517fb4f9a81",
+    "run": 46991232256,
+    "manifestSha256": "71f87bb2736b9bc4f5b22b17359123b00b1642b1b922efdcb094bde3e9469f07"
+  },
+  "cards": 6597,
+  "unchangedFullObjects": 6579,
+  "changed": 18,
+  "identitiesAndOrderExact": true,
+  "allChangedObjectsExactApprovedInputs": true,
+  "decks": [
+    {
+      "name": "bioHigher",
+      "cards": 3392,
+      "sha256": "b6a32b86dc1623f6c6320b9b51bf4f0198f5f636efbd07c1c8759cfcd8778025"
+    },
+    {
+      "name": "bioOrdinary",
+      "cards": 3205,
+      "sha256": "be722b9807443746de077e388d609b7cc8c721d2913528b8310b8564d2adecf2"
+    }
+  ],
+  "changes": [
+    {
+      "id": "bio-2025-hl-q13-c-iii",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "beforeSha256": "48643699878664799d95316a4bf326d1a1fb3ac6e8cfca013ec6f6712a4e439e",
+      "afterSha256": "d1b8d79aa945918131503a82d4e8279ac1943af4fedffa5b498351178d799637"
+    },
+    {
+      "id": "bio-2021-hl-q3-d",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "f1a7ef078ae6622bbff6fe760c37832c6e024a2700e3ac7e6f60abdf8a01480d",
+      "afterSha256": "d9ef91259c0e1dde639379c42df848f330c584434d548cf42fd44f4e7713b59f"
+    },
+    {
+      "id": "bio-2021-hl-q3-f",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "6ef0d1c5f30a24aeee5e70b961cd259347111fd80c13df46e2b70aacf20f821f",
+      "afterSha256": "63b8e36502a4fa18977f28ebb3a1ac2644887b5d5fae480e6cabcaa7a3dbcb49"
+    },
+    {
+      "id": "bio-2021-hl-q3-g",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "c040dc7e567e7f217b49bd3cb9e665851237129e00c41027c1d83d1377cd7a65",
+      "afterSha256": "713bf1764fdae6112bada4cc0d59894f999002d68b9052f7b8a1c998ff1f7ef2"
+    },
+    {
+      "id": "bio-2021-hl-q3-a-fig",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "ad3f5d83932a92554bd3b94b673472b861a476fcb7579ff3058f8314610a930a",
+      "afterSha256": "420355e1104af3a9dd3e7651ae42b70c563a8c22ef0166aed69491d112050507"
+    },
+    {
+      "id": "bio-2021-hl-q3-b-fig",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "ba607c12f8936048c9ed464379c3d5deacc0c86792b43fda5f7c7247735b8b7c",
+      "afterSha256": "1a2468b44ec4f888a3da5a406145da739b16e05ddf125e75da6a1f1584581403"
+    },
+    {
+      "id": "bio-2021-hl-q3-c-fig",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "5a21b28a4f9e7840c2681f4591e22205f7388945d7e6673f5311c8705253fd2e",
+      "afterSha256": "095169df1adcd056ff016272450339d2f7b65b509b70b3b0ea9f683005e654b1"
+    },
+    {
+      "id": "bio-2021-hl-q3-e-fig",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "898b1509a96b4e9be95e3b2bce6eb0d65ea4e062c4be039a6a4a4e33980cbdcd",
+      "afterSha256": "939c2e36148152a4ed9babd173ba0b10836cd0e4a178fac93e6a1e944447f829"
+    },
+    {
+      "id": "bio-2017-hl-q12-b-i",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection"
+      ],
+      "beforeSha256": "96616bb280041414f65e7db92af407e98e6a805d9bf7eabfa35a3813738a6d37",
+      "afterSha256": "ac198fbac66639f5b870d733710200caf3a43c190f8500597f18d5edba8be63c"
+    },
+    {
+      "id": "bio-2017-hl-q12-b-ii",
+      "fields": [
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "99e7c44a2250880d7033f7ad3a1254ce14bb7db6a97e49c22f1a59a8e3c27c2f",
+      "afterSha256": "aafe07b3418357ad5b5cf97b28aad2ade0cafd18678bc4b2ba7db6b9a909d519"
+    },
+    {
+      "id": "bio-2020-ol-q5-a",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "c351e55d123878645442a997f201ec9383fa514d6edfb04d2c8385e8e07f86c7",
+      "afterSha256": "56af281a75e941f0a04cb17f1b74efb6cf7000441a7049e4a6a864e3d0da28c8"
+    },
+    {
+      "id": "bio-2020-ol-q5-b",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "e16e186458cbfa1d9cbca8e634fe4c86ed6e1a6c79b6245c2f188fdf74494ad7",
+      "afterSha256": "865ab70c1ece319768ed881cf14b07ec8f0270be7455316e1c8edcf576a49f4d"
+    },
+    {
+      "id": "bio-2020-ol-q5-c",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "d628b464b551d8aca3728ea052728d24f7a0ea9ae90fd1c3847a88fff48a5a58",
+      "afterSha256": "95099baff8fed53804da87a1bfcc780d2be8d26f3ec233ade8637fc48f9eb750"
+    },
+    {
+      "id": "bio-2020-ol-q5-d",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "b7612aa11338f084fcf9c3ffbaaf2729685c63283b835f2c0857d91c3601a8b9",
+      "afterSha256": "defeae87045600f5b41771b6af262a123c3c3ac49a761ebe20f369066b7d8c79"
+    },
+    {
+      "id": "bio-2020-ol-q5-e",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "4f78feeffeb190d5eec2384190bf66621cd04db4fb861942d51c0b54ab4ca5dc",
+      "afterSha256": "297529edfb7b9fded24ce20ca9cf323b09056356aa34d89d19c5a8f06a178922"
+    },
+    {
+      "id": "bio-2020-ol-q5-f",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "ab3ee5338f42682fa806794a782d2cf440e210fc8a35968a109f64e2f3a80810",
+      "afterSha256": "de12a9d2ba3cae2e7221e3b0e666c75d33899bb29ca82fe0568867b78ce93d91"
+    },
+    {
+      "id": "bio-2020-ol-q5-g",
+      "fields": [
+        "stem",
+        "tariffModel",
+        "totalMarks",
+        "rows",
+        "questionFigure",
+        "practiceFocus",
+        "unpricedSection",
+        "sourceMaterial"
+      ],
+      "beforeSha256": "a185098d1e71f183d4491c56c0bc21e9822b6ffa5128a8340d97fe9431e32776",
+      "afterSha256": "136f1f13b9b2411cb0c995cd206c339f0283fce870cbb1d7d60602c962c6b7fb"
+    },
+    {
+      "id": "bio-2012-ol-q1",
+      "fields": [
+        "stem",
+        "rows",
+        "answerPresentation",
+        "sourceMaterial",
+        "additionalSourceMaterials"
+      ],
+      "beforeSha256": "d6c402bcf452247b2d502cdd440aa7f405dfe20cf83dfeb83f0036c250fd1209",
+      "afterSha256": "b8297dd086516e76316ac5b90e933d9323ba54b8188be09498f941cf409213b7"
+    }
+  ]
+}

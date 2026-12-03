@@ -129,12 +129,12 @@ describe('Listening Studio', () => {
     fireEvent.click(within(sitting).getByRole('button', { name: 'Mark my answers' }));
     fireEvent.click(within(sitting).getByText('Sean-nós'));
     // The four-mark numeric fusion response has no award until it is assessed.
-    // A deliberate zero adds its denominator and records that card as missed.
+    // A deliberate zero records that card as missed; the published section total stays 15.
     if (numericAward !== undefined) fireEvent.click(within(sitting).getByRole('button', {
       name: `Award ${numericAward} marks for The scheme prints no answer for this part.`,
     }));
     fireEvent.click(await within(sitting).findByRole('button', {
-      name: `Save ${1 + (numericAward ?? 0)} of ${numericAward === undefined ? 11 : 15} to Mark Bank`,
+      name: `Save ${1 + (numericAward ?? 0)} of 15 to Mark Bank`,
     }));
 
     expect(mocks.commitReview).toHaveBeenCalledTimes(numericAward === undefined ? 1 : 2);

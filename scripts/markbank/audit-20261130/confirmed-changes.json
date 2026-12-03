@@ -1,0 +1,198 @@
+[
+  {
+    "cardId": "bio-2025-hl-q13-c-iii",
+    "change": "original question and complete required context inline",
+    "sources": [
+      {
+        "src": "i/audit-bank-biology-underline-question-1.png",
+        "alt": "The original enzyme context sentence.",
+        "width": 1163,
+        "height": 40,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          80,
+          380,
+          545,
+          395.8
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      },
+      {
+        "src": "i/audit-bank-biology-underline-question-2.png",
+        "alt": "Part (iii) with denatured underlined exactly as printed, followed by both requested tasks.",
+        "width": 860,
+        "height": 118,
+        "source": "paper-trail-corpus/exampapers/2025/LC025ALP040EV.pdf",
+        "pdf_page": 4,
+        "rect": [
+          108,
+          467,
+          452,
+          514
+        ],
+        "source_sha256": "d56e7550c86a92f8d9285d7265fd6b0c316f266d1a5d74e75cae425684d9044b"
+      }
+    ]
+  },
+  {
+    "cardId": "bio-2021-hl-q3-d",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-f",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-g",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-a-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-b-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-c-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2021-hl-q3-e-fig",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q3",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "6(3) + 2"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-a",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-b",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-c",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-d",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-e",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-f",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2020-ol-q5-g",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q5",
+      "totalMarks": 20,
+      "allocationSource": "scheme"
+    },
+    "notation": "7+7+2+4(1)"
+  },
+  {
+    "cardId": "bio-2017-hl-q12-b-i",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q12(b)(i) and (ii)",
+      "totalMarks": 27,
+      "allocationSource": "scheme"
+    },
+    "notation": "3(4) + 3(3) + 3(2)"
+  },
+  {
+    "cardId": "bio-2017-hl-q12-b-ii",
+    "change": "remove invented standalone share of published pool",
+    "pool": {
+      "label": "Q12(b)(i) and (ii)",
+      "totalMarks": 27,
+      "allocationSource": "scheme"
+    },
+    "notation": "3(4) + 3(3) + 3(2)"
+  }
+]
