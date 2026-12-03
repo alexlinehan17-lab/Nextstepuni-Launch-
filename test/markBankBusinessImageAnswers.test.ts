@@ -49,13 +49,13 @@ describe('reviewed Business image answers', () => {
     }
   });
 
-  it('leaves all other Business reader regions and page order unchanged', () => {
+  it('uses the authored source bounds and page order for other Business cards', () => {
     const ids = new Set(Object.keys(reviewed.cards));
     for (const original of source.cards.filter(card => !ids.has(card.id))) {
       const card = [...higher, ...ordinary].find(card => card.id === original.id)!;
       if (card.kind !== 'rubric' || card.rubric.system !== 'business') throw new Error(card.id);
       expect(card.rubric.schemePages, card.id).toEqual(original.rubric.schemePages);
-      expect(card.rubric.schemeRegions, card.id).toBeUndefined();
+      expect(card.rubric.schemeRegions, card.id).toEqual('schemeRegions' in original.rubric ? original.rubric.schemeRegions : undefined);
       expect(card.sourceMaterial?.regions, card.id).toEqual('sourceRegions' in original ? original.sourceRegions : undefined);
     }
   });

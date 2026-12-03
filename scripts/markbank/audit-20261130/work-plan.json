@@ -60,7 +60,7 @@
         "T3",
         "T4"
       ],
-      "next": "All612 T3 triggers retain recorded dispositions. All25 remaining Business allocation candidates now have original-source dispositions after inspection of59 original pages; implement/replay source-faithful corrections, preserve valid alternatives and check all affected cards in the approved design. Generic numeric assessment completeness is being corrected for Classical504 with normal/Study/embedded regression coverage."
+      "next": "All612 T3 triggers retain dispositions. All25 remaining Business allocation candidates have source-faithful corrections,110 accepted own-source regions, exact2163-card/25-change preservation and773distinct localtests passing. Review all25 in the approved four-mode design and integrate all remaining Business repairs against live main. Generic numeric completeness397tests plus Classical8actual-card/32approved-mode acceptance pass in504; finalCI/live pending."
     },
     {
       "id": "shared-ui",
@@ -70,12 +70,12 @@
         "O3",
         "O4"
       ],
-      "next": "Retain previously accepted shared/media and actual-card scoped evidence. Numeric criterion completion follow-up is implemented in an isolated main6be1 branch; final tests/types/lint, Classical integration and approved-design review pending. Never merge432 or a design-QA branch."
+      "next": "Numeric completeness3721e24d integrated into Classical504; approved32-mode review accepted and latest combined04900d658 CI running. Preserve prior shared/media evidence. Never merge432 or design-QA."
     },
     {
       "id": "final-verification",
       "status": "queued",
-      "next": "499 is merged/live with exact delivered loader/Study consumer proof. Serialized queue:503 deployment proof held by Serving;504 Classical waits numeric completeness and approved-overlay corrections;505 Biology then506 Agricultural. Both audit batches have scoped approved visual/local acceptance; initial fullCI found stale test expectations now corrected locally. Integrate final main once, regenerate, pass latest-head required checks, merge and verify live."
+      "next": "499 and503 are live with exact full-object delivery proof. Serialized queue504latestcombinedCI running, then505Biology,506Agricultural. Both audit batches have scoped approved visual/local acceptance; initialfullCI stale expectations have local successors. Take finalmain once, regenerate, pass latest-head requiredchecks, merge and verifylive."
     }
   ],
   "visualBlocker": "Biology18 candidates:188 sheets/72cases accepted within scoped receipt. Agricultural8 candidates:146 sheets/40cases accepted within scoped receipt. Earlier29 reader boundaries and499DCG/LCVP/Politics accepted within their receipts. Native/authenticated inspection remains unavailable; no full audit/main/live acceptance.",
@@ -88,7 +88,7 @@
     "authority": "Alex 1 Dec 22:09 UTC, STATUS.md and CARD-STANDARD.md section 11",
     "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
     "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
-    "currentBatch": "Biology18 and Agricultural8 own-question/answer/source repairs have scoped approved visual acceptance; final release/live proof pending. All25 Business source dispositions now checked against59 original pages; bounded crops and repaired runtime objects still to prepare and inspect. All earlier repairs remain subject to section11."
+    "currentBatch": "Biology18/Agricultural8 have scoped approved acceptance, finalmain/livepending. Business25 repairs now have59originalpages and110ownregions accepted,773distincttests plus2163complete-card preservation; four-mode designreview pending. All earlierrepairs remain subject to section11."
   },
   "releaseBoundaryHandoffs": {
     "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",
@@ -101,6 +101,11 @@
     "shared-assessment-review.json"
   ],
   "sharedAssessmentEvidence": "shared-assessment-review.json",
-  "updatedAt": "2026-12-03T00:27:51.278705+00:00",
-  "businessSourceEvidence": "business-25-source-review-20261203.json"
+  "updatedAt": "2026-12-03T08:47:32.934914+00:00",
+  "businessSourceEvidence": "business-25-source-review-20261203.json",
+  "businessAllocationEvidence": {
+    "sourceAndRuntime": "business-allocation-25-repairs-20261203.json",
+    "preservation": "business-allocation-25-preservation-20261203.json",
+    "checks": "business-allocation-25-local-checks-20261203.json"
+  }
 }
