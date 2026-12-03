@@ -1,0 +1,168 @@
+{
+  "at": "2026-12-03T08:19:47.218746+00:00",
+  "status": "FROZEN_BEFORE_AUTHOR_FILINGS_OR_DRAFTS_OPENED",
+  "reviewer": "Serving",
+  "sourceRecordHashes": {
+    "source-records.json": "d33e45f7ccf4b5d1c7a575368e92bf5064ae797c226f6634fa1ab00c08bbaa67",
+    "section-b/q15-source-record.json": "7a802c1dee4eddc997986b7442d21007f6d5ab848fd743b07a06ef9b8367df85",
+    "available-ordinary-headings.json": "8326dfa8cf61b39546bf9ff14a31b3b087c2ce676fc8e77db4908ad83be10072"
+  },
+  "priorAwareness": "STATUS already disclosed Q15 canonical correction to Attitudes Towards Foreign Peoples. No author filing or concrete draft has been opened. Independent freeze covers displayed Atlas headings; Q15 canonical-node review is not claimed blind.",
+  "filings": [
+    {
+      "cardId": "clas-2023-ol-q1b",
+      "examTopicIds": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "reason": "Identifying a goddess through her attributes; the sculpture is evidence, not a formal-art analysis."
+    },
+    {
+      "cardId": "clas-2023-ol-q1d",
+      "examTopicIds": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "reason": "Supported comparison of female and male divine power."
+    },
+    {
+      "cardId": "clas-2023-ol-q4b",
+      "examTopicIds": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "A military event in the campaigns of Alexander or Caesar."
+    },
+    {
+      "cardId": "clas-2023-ol-q4d",
+      "examTopicIds": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Significance of that chosen military event; the prior event is required context."
+    },
+    {
+      "cardId": "clas-2023-ol-q5b",
+      "examTopicIds": [
+        "classical-studies-ordinary-funerary-practices"
+      ],
+      "reason": "Description of either Greek or Roman funeral image, one shared response."
+    },
+    {
+      "cardId": "clas-2023-ol-q7c",
+      "examTopicIds": [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "reason": "Public entertainment compared with today. The shared spectacle heading is the closest listed subject heading; the task allows Greece or Rome and is not specifically a drama analysis."
+    },
+    {
+      "cardId": "clas-2023-ol-q8b",
+      "examTopicIds": [
+        "classical-studies-ordinary-world-of-heroes"
+      ],
+      "reason": "Aeneas character inferred from his escape with family in the image; no formal-art analysis."
+    },
+    {
+      "cardId": "clas-2023-ol-q8c",
+      "examTopicIds": [
+        "classical-studies-ordinary-world-of-heroes"
+      ],
+      "reason": "Two moments prompting Aeneas to leave Troy form one open two-response task."
+    },
+    {
+      "cardId": "clas-2023-ol-q9b",
+      "examTopicIds": [
+        "classical-studies-ordinary-world-of-heroes"
+      ],
+      "reason": "Own-words interpretation of either epic extract, Odyssey or Aeneid."
+    },
+    {
+      "cardId": "clas-2023-ol-q10b",
+      "examTopicIds": [
+        "classical-studies-ordinary-philosophy"
+      ],
+      "reason": "Horace on living well, supported by poems and personal evaluation."
+    },
+    {
+      "cardId": "clas-2023-ol-q15",
+      "examTopicIds": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "reason": "Attitudes to conquered peoples and evidence of treatment; one discussion allowing Alexander and/or Caesar."
+    }
+  ],
+  "actuallyViewedFullPages": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-03.png",
+      "sha256": "081b041043fd2812d36c4d093703170f5c62be4c6f56d2786d1f81706b6f0da1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-07.png",
+      "sha256": "1dd7f183a9f627f9763809be4ae06a8a44c05d7683d92c8b59e7a14caa9e6d13"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-08.png",
+      "sha256": "d4092fdc6e5c2877e3c952a7e79d052ecd4a76f1e9a0ac1824d8807680a043ef"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-10.png",
+      "sha256": "a11939c132cda233aa14afe1aed536495e828414f4d74ae67c365143e5a8db79"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-11.png",
+      "sha256": "fa6dc6c4c7b6b2356808393e64d535f029e22fe8cec1c91483dbc856f81f630a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-12.png",
+      "sha256": "54b30347c44e82658bc38d21c0c1f143c9cae03f8c6842e9373a2f402677de3f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-14.png",
+      "sha256": "a3916b8aab1035e02d980ba3bb98b7b4ca0d24dc62b28417f6d73976e0ad06b1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-03.png",
+      "sha256": "2523069dc6e5bc8b02108428bc26ac01c3ed9843a28993fc2c21dbcfbcf66385"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-06.png",
+      "sha256": "afafd32eac2fd9a09ffef0afec555236a7b33cfaf701856c8b104523251d1f5d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-07.png",
+      "sha256": "abf43eec796ab1cc615f10427873588ac8b279dfc8f70944f40f125fb0697551"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-08.png",
+      "sha256": "aaff37856ac9e100253695a71f59664ecf2beaec1f4b49e58f0ff6878e43212d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-09.png",
+      "sha256": "f5849716612bee29ab27eb95ccdca268d037137356f4120e9a4a526a51e41d4d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-10.png",
+      "sha256": "08561f70839acf7ee09ed505253016b4517d860c1c2d3c8946f0d81f89890f89"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-01.png",
+      "sha256": "8c24a6dc19ea44a6b542cf0ac36cdc494401ff20c9bb009b08d170e9670c8dba"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-04.png",
+      "sha256": "64e05d910201fb97a3d524946ce4f3f69f56d5a47273cc7b7ab95753bb292111"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-06.png",
+      "sha256": "1c46de0b8510cd09539ca3357d2db79282ab64226c25d646d1a7d01397fbe294"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-21.png",
+      "sha256": "da97b413d75129ac4310ec3a12d9e3768bab4b4294ea8346459c27b286ea18e9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-12.png",
+      "sha256": "363e92988e0d8b0a1644a21acd9fa2176e5c41c8302c021f4aae484828ce721c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-13.png",
+      "sha256": "953850ec8629b78f05926cc43cc7aea41237dd1df774d40bd91d6ccafb0f9a99"
+    }
+  ]
+}

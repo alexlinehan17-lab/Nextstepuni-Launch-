@@ -1,6 +1,6 @@
 {
   "at": "2026-12-03T00:32:02.843654+00:00",
-  "status": "Draft source successor: precise Q15 canonical filing rebuilt through canonical generators; final local validation PASS; independent/source/approved review pending",
+  "status": "Independent source/filing review and canonical preservation accepted; approved runtime review and parent integration pending",
   "sourceCards": 11,
   "oldCardsFullyPreserved": 686,
   "sourceSourceChecks": "3 originalPDFs,23 fullpages,33 finalregions actually inspected; original packet hashes retained",
@@ -15,18 +15,31 @@
       "orphans": 0,
       "unparsed": 0
     },
-    "tests": "455 across6suites PASS on the corrected canonical filing",
-    "applicationTypes": "PASS",
-    "testTypes": "PASS",
+    "tests": "455 across6suites PASS after exact Q9 paired-text metadata successor",
+    "applicationTypes": "PASS at a192bb5cd; Q9 successor changes metadata only",
+    "testTypes": "PASS at a192bb5cd; final integrated CI remains required",
     "lint": "PASS",
     "generatedObjectProof": "PASS: every prior686 complete authored/runtime object and order unchanged; every new source field/figure exact; no other decks changed",
     "correctedQ15CanonicalNode": "classical-studies-2-3, Attitudes Towards Foreign Peoples",
-    "logs": "logs/q15-canonical-final"
+    "logs": "logs/q9-canonical-final",
+    "correctedQ9CanonicalNodes": [
+      "classical-studies-0-3",
+      "classical-studies-0-4"
+    ]
   },
   "remoteChecks": "Remote setup failed first on missing pinnedPyMuPDF, then on local-only paper-extract fixtures. No remote generated files imported. Mac AC power restored; exact verified local fixtures and canonical builders completed successfully.",
   "releaseAccepted": false,
   "sharedNumericCorrection": "Audit-owned, pending integration",
   "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass.",
-  "latestSuccessor": "q15-filing-successor.json",
-  "updatedAt": "2026-12-03T08:18:33.846830+00:00"
+  "latestSuccessor": "q9-filing-successor.json",
+  "updatedAt": "2026-12-03T08:36:01.762513+00:00",
+  "independentSourceReview": {
+    "status": "SOURCE_CONTRACT_AND_FILINGS_PASS",
+    "tasks": 11,
+    "marks": 138,
+    "receipt": "independent-review/q9-canonical-successor-review.json",
+    "fullPagesActuallyViewed": 19,
+    "finalRegionsActuallyViewed": 33,
+    "categories": 25
+  }
 }

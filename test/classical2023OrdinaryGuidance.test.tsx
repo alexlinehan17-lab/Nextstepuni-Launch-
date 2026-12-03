@@ -39,6 +39,8 @@ describe('2023 Ordinary exact questions and complete published guidance', () => 
     expect(find('q8b').questionFigure?.src).toBe('/exam-figures/classical-studies/2023/ordinary/guidance-image-m.png');
     expect(find('q9b').stem).toContain('Text A:');
     expect(find('q9b').stem).toContain('Text B:');
+    expect(find('q9b').topicId).toBe('classical-studies-0-3');
+    expect(find('q9b').additionalTopicIds).toEqual(['classical-studies-0-4']);
     expect(find('q10b').stem).toContain('Text A:');
     expect(find('q10b').stem).toContain('Text B:');
     expect(find('q10b').questionText).toContain('at least one poem in Horace’s Odes and Epodes');

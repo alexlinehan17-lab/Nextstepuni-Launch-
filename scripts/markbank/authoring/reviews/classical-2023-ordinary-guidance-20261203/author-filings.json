@@ -68,8 +68,10 @@
   },
   {
     "id": "clas-2023-ol-q9b",
-    "topicId": "classical-studies-0-2",
-    "additionalTopicIds": [],
+    "topicId": "classical-studies-0-3",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ],
     "headings": [
       "classical-studies-ordinary-world-of-heroes"
     ]

@@ -868,7 +868,7 @@
     "level": "ordinary",
     "year": 2023,
     "section": "A",
-    "topicId": "classical-studies-0-2",
+    "topicId": "classical-studies-0-3",
     "conceptId": "own-words-happening-either-text-text",
     "questionRef": "2023 OL Q9(b)",
     "questionText": "Describe in your own words what is happening in either Text A or Text B.",
@@ -952,7 +952,10 @@
         "documentKind": "scheme"
       }
     ],
-    "stem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\nText A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!”\n\nText B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”"
+    "stem": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid.\n\nText A: The Odyssey, Book 5. Odysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that I am, what will become of me after all? …Three and four times blessed are those countrymen of mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If only I too could have met my fate and died the day the Trojan hordes let fly at me with their bronze spears over Achilles’ corpse!”\n\nText B: The Aeneid, Book 1. At once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the stars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring walls of Troy—before their parents’ eyes! If only I’d gone down under your right hand— Diomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”",
+    "additionalTopicIds": [
+      "classical-studies-0-4"
+    ]
   },
   {
     "id": "clas-2023-ol-q10b",
