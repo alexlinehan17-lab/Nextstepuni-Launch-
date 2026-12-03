@@ -71,14 +71,26 @@ const readSource = async (frame, card, material, name) => {
           await capture(`${name}-settled-source-${i}-${zoomLabel}-${step}-${edge}`);
         }
       }
+      const bottom = await pan.evaluate(el => ({ y: el.scrollTop, maxY: el.scrollHeight - el.clientHeight }));
+      assert.ok(Math.abs(bottom.y - bottom.maxY) <= 1, `Source sweep must reach bottom: ${JSON.stringify(bottom)}`);
     };
     await inspectPage('fit');
     if (page.viewportSize().width === 390) {
+      // CropView retains the old canvas while the new zoom renders. The toolbar
+      // label and non-empty pixels alone do not prove the zoom is ready.
+      const fitCanvases = await slide.locator('canvas').evaluateAll(nodes => nodes.map(canvas => ({ width: canvas.width, height: canvas.height })));
+      const waitForZoomCanvas = async factor => frame.waitForFunction(({ index, fit, factor }) => {
+        const canvases = [...document.querySelectorAll('.mb-source-reader-slide')[index].querySelectorAll('canvas')];
+        return canvases.length === fit.length && canvases.every((canvas, at) =>
+          Math.abs(canvas.width - fit[at].width * factor) <= 2 && Math.abs(canvas.height - fit[at].height * factor) <= 2);
+      }, { index: i, fit: fitCanvases, factor });
       for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
       assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '200%');
+      await waitForZoomCanvas(2);
       await inspectPage('200');
       for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
       assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '100%');
+      await waitForZoomCanvas(1);
     }
   }
   assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0);
