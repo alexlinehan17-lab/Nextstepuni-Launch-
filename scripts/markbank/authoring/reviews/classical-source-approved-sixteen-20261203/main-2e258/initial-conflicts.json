@@ -1,0 +1,17 @@
+[
+  "components/MarkBank/cards/classical-studies/higher.ts",
+  "components/MarkBank/cards/sizes.json",
+  "components/landing/subjectShowcase.json",
+  "data/atlasModel/classical-studies.json",
+  "scripts/atlas-model/filings/classical-studies.json",
+  "scripts/markbank/authored/classical-studies.json",
+  "scripts/markbank/authoring/exclusions/classical-studies.json",
+  "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+  "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/preservation-proof.json",
+  "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+  "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+  "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+  "scripts/markbank/coverage-baseline.json",
+  "test/fixtures/atlasModelKnownMisses.json",
+  "test/markBankCardPreservation.test.ts"
+]

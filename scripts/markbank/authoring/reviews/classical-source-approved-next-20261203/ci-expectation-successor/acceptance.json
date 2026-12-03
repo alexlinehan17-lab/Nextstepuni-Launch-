@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-03T15:33:14.742358+00:00",
+  "status": "PASS_BOUNDED_TEST_EXPECTATIONS_SOURCE_RUNTIME_AND_VISUAL_UNCHANGED",
+  "base": "14afcb636b2e2025b2fb68397aaa6820a07ec5d2",
+  "failedFullCi": {
+    "run": 47129590077,
+    "passed": 13229,
+    "failed": 2,
+    "skipped": 139,
+    "rawLogSha256": "2598d1359aa0d323df73c7e0daa061c55a25c247a616808e4cb4697bcf6c62eb"
+  },
+  "obsoleteAbsenceAssertion": "Removed one old assertion that no2024Ordinary Q10b or Q13 could exist. The original23task tests remain; newQ10b tasks are already independently source-approved and covered in classicalSourceApproved2023To2025.test.tsx. This imposes no permanent absence constraint on future reviewedQ13.",
+  "generator": "STUDYCLIX_MODEL_DIFFERENCES_WRITE=1 STUDYCLIX_MODEL_REFILED=classical-studies vitest run test/studyclixQuestionParity.test.ts --maxWorkers=1",
+  "generationExit1": "Expected first invocation writes current fixture then compares in-memory old fixture and reports the same7 newly differing headings; subsequent normal test passes.",
+  "fixtureBeforeSha256": "e8d8dbaac28de219fa3acba380ce726fd3844e40bdf2123dd2358c60172fb62c",
+  "fixtureAfterSha256": "4e62b2150b854d1da7e302b9310b0a97ebb974428956510a36e7cc9b40548c35",
+  "differences": {
+    "classical-studies": {
+      "added": [
+        "classical-studies|classical-studies-higher-greek-drama|2023 - Paper - Section B - Question 12|LC008ALP000EV.pdf|Q12",
+        "classical-studies|classical-studies-higher-greek-drama|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
+        "classical-studies|classical-studies-higher-mythology|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
+        "classical-studies|classical-studies-higher-philosophy|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
+        "classical-studies|classical-studies-higher-power-and-identity|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
+        "classical-studies|classical-studies-ordinary-greek-drama|2023 - Paper - Section B - Question 13|LC008GLP000EV.pdf|Q13",
+        "classical-studies|classical-studies-ordinary-world-of-heroes|2023 - Paper - Section B - Question 13|LC008GLP000EV.pdf|Q13"
+      ],
+      "removed": [
+        "classical-studies|classical-studies-ordinary-greek-drama|2024 - Section A - Question 10|LC008GLP000EV.pdf|Q10",
+        "classical-studies|classical-studies-ordinary-power-and-identity|2024 - Section A - Question 10|LC008GLP000EV.pdf|Q10"
+      ]
+    }
+  },
+  "otherSubjectDifferenceSetsExact": true,
+  "generatorReorderedWithoutSetChanges": [
+    "irish",
+    "link-modules",
+    "mathematics"
+  ],
+  "sourceDecisions": [
+    {
+      "id": "clas-2023-ol-q13",
+      "questionText": "Answer (a) and (b).\n\n(a) Describe at least one moment when you felt a character was mistreated by fate or the gods. You may use examples from any Strand on your course.\n\n(b) What is your opinion of the role and nature of the gods? Support your answer with examples from at least one Strand on your course.",
+      "topicId": "classical-studies-3-0",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q12",
+      "questionText": "Discuss how a father-son relationship contributes to the overall narrative of at least one text you studied. You may use material from any of the four Strands on your course.",
+      "topicId": "classical-studies-0-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q10a",
+      "questionText": "Discuss this statement with reference to one of these men on your course. Aeneas; Odysseus; Neoptolemus; Jason; Creon.",
+      "topicId": "classical-studies-0-0",
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-world-of-heroes",
+        "classical-studies-ordinary-greek-drama"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "questionText": "Alexander 1:\n\nAlexander 2:",
+      "topicId": "classical-studies-2-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "questionText": "Caesar 1:\n\nCaesar 2:",
+      "topicId": "classical-studies-2-3",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q12",
+      "questionText": "Evaluate the impact of abandonment on any character(s) from your course.\nYou may use material from any Strand(s) on your course.",
+      "topicId": "classical-studies-0-2",
+      "additionalTopicIds": [],
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ]
+    }
+  ],
+  "basis": "User requires primary-source task filing; optional supporting evidence from any strand does not automatically add every possible strand heading. These three source-first decisions and 2024Q10 split were accepted before any StudyClix comparison. Two priorQ10 differences resolve because exact published tasks now reach Greek Drama and Power and Identity.",
+  "applicationAndRuntimeChanges": 0,
+  "tests": {
+    "passed": 57,
+    "suites": 3,
+    "lint": "PASS_changed_test",
+    "types": "Unchanged TypeScript types and assertions; previous app/testtypechecks retained, latest CI must pass."
+  },
+  "rawLogs": [
+    {
+      "file": "ci-47129590077-verify-web-failed.log",
+      "sha256": "2598d1359aa0d323df73c7e0daa061c55a25c247a616808e4cb4697bcf6c62eb"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-affected-tests.log",
+      "sha256": "586be25c018b4e851ac17f87de5ed53cb78e4f79a7807b87708930ff013e0744"
+    },
+    {
+      "file": "union-parity-write.log",
+      "sha256": "026319d694e6288d870573b617e453d4864ea7fedca77f8d1e3469ad4ab4daa6"
+    }
+  ],
+  "remaining": [
+    "Independent exact expectation/filing and successor binding",
+    "All requiredCI on newhead",
+    "Serialized owner and independent live verification"
+  ]
+}

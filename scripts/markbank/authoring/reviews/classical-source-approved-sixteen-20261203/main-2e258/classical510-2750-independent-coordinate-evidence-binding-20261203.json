@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-03T16:14:53.244475+00:00",
+  "status": "PASS_EVIDENCE_ONLY_COORDINATE_SUPERSESSION_BINDING_NOT_RUNTIME_OR_RELEASE",
+  "head": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+  "manifestSha256": "d5f71ded7c9f22b157b49db590694f65024a7433169938844b6b841280137241",
+  "allPortableFilesRehashed": 409,
+  "allHistorical405BytesAndRecordsUnchanged": true,
+  "newFourReceiptsExactLocalAndCommitted": [
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/source-region-correction/coordinate-contract.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/owner-coordinate-contract.json",
+      "sha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9",
+      "bytes": 48472
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-crop-endpoint-contract-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-endpoint-contract.json",
+      "sha256": "d537e28a7d7b737df42d0cf08b276a402a3dd544a257b03375a744a9ee236d3d",
+      "bytes": 35053
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-owner-crop-successor-binding-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-owner-successor-binding.json",
+      "sha256": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1",
+      "bytes": 1212
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-source-crop-contract-sibling-check-20261203.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-other-seven-packets-check.json",
+      "sha256": "f6fa1d1614b5964bf00a40806938cf7cea1f641886563f1a6f69c0aa4ef9fc34",
+      "bytes": 23467
+    }
+  ],
+  "changedPaths": [
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/README.md",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-endpoint-contract.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-other-seven-packets-check.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/independent-owner-successor-binding.json",
+    "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/ordinary-coordinate-correction/owner-coordinate-contract.json"
+  ],
+  "correction": {
+    "packets": [
+      "2025-ordinary-extended",
+      "2026-ordinary-extended"
+    ],
+    "uniqueOriginalRectangles": 27,
+    "correctedRuntimeReferences": 65,
+    "affectedCards": 12,
+    "requiredEncoding": "normalized x0,y0,x1,y1",
+    "implementationPullRequest": 515,
+    "correctedImplementationHead": "097bba85fe5e6681edf80f77c230770d0c686029",
+    "correctedCombined16CardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+    "historicalProposalBytesRetained": true,
+    "currentScope": "Source coordinate correction only; owner whole Ordinary visuals and release gates are separate and still open."
+  },
+  "limits": [
+    "Source evidence only. Historical wrong XYWH geometry is expressly rejected for runtime and original bytes retained, not repaired in place.",
+    "This binds previously independently accepted endpoints; it does not claim another original-first review or visual acceptance.",
+    "515 owner Ordinary whole review and final release gates remain separate; no design432 merge."
+  ]
+}

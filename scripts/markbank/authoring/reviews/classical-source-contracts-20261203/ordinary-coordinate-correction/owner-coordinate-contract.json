@@ -1,0 +1,2148 @@
+{
+  "at": "2026-12-03T15:21:35.002226+00:00",
+  "predecessorHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "predecessorCardsSha256": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+  "cause": "Both Ordinary source builders serialized x,y,width,height; approved CropView requires x0,y0,x1,y1. Original native images and extracted text were rendered from the correct absolute PDF rectangle.",
+  "scope": "Only region.r coordinates for all twelve Ordinary cards; complete question wording, scheme wording, score controls, identities, filenames, pages and filing metadata are unchanged. Four Higher objects remain exact.",
+  "coordinateContract": "Normalized x0,y0,x1,y1",
+  "rectangles": [
+    {
+      "year": 2025,
+      "key": "q11b-question",
+      "kind": "paper",
+      "pdfPage": 15,
+      "pdfRect": [
+        52.0,
+        54.0,
+        544.0,
+        266.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.251781
+      ],
+      "after": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.315914
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "6cad3aee0e3e87758b306ed09bcfc66909acddc877944cd4d7e007a7978c318e",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00041200000003982495
+    },
+    {
+      "year": 2025,
+      "key": "q12-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "pdfRect": [
+        52.0,
+        85.0,
+        545.0,
+        139.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.10095,
+        0.828265,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.10095,
+        0.915628,
+        0.165083
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "e9e723be772c4e7de1ed8f1780155cd91404f48393e3482b8cbb344a58931ec4",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0002023005371043496
+    },
+    {
+      "year": 2025,
+      "key": "q13-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "pdfRect": [
+        52.0,
+        175.0,
+        545.0,
+        227.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.207838,
+        0.828265,
+        0.061758
+      ],
+      "after": [
+        0.087363,
+        0.207838,
+        0.915628,
+        0.269596
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "a95ee430c5336b78058bacf3c4d18b2d4bbc083b5eba2e11426b0c54fc2b0b3a",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0004040000000031796
+    },
+    {
+      "year": 2025,
+      "key": "q14-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "pdfRect": [
+        52.0,
+        266.0,
+        547.0,
+        320.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.315914,
+        0.831625,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.315914,
+        0.918988,
+        0.380048
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "4d5084b2fde062b858259f6df503e531f121919882956062b8a47409382cb58e",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0004159999999728825
+    },
+    {
+      "year": 2025,
+      "key": "q15-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "pdfRect": [
+        52.0,
+        357.0,
+        547.0,
+        413.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.42399,
+        0.831625,
+        0.066508
+      ],
+      "after": [
+        0.087363,
+        0.42399,
+        0.918988,
+        0.490499
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "e8723ddda15b4c0ffe87991dfbe6bff998fc036775c9400b07ddc8a1b78b6ecb",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0004200000000196269
+    },
+    {
+      "year": 2025,
+      "key": "q16-question",
+      "kind": "paper",
+      "pdfPage": 17,
+      "pdfRect": [
+        52.0,
+        449.0,
+        545.0,
+        503.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.533254,
+        0.828265,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.533254,
+        0.915628,
+        0.597387
+      ],
+      "originalPdfSha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "previouslyInspectedNativeImageSha256": "68e4b4ea94cb84e295e77002a9481c2780c1ad9be3e79f130bcc6485c2b397a0",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0002023005371043496
+    },
+    {
+      "year": 2025,
+      "key": "q11b-allocation",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        274.0,
+        545.0,
+        387.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.325447,
+        0.828126,
+        0.134217
+      ],
+      "after": [
+        0.087348,
+        0.325447,
+        0.915474,
+        0.459664
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "f706e52a024f9d5f4674e41dd45e9da44fe1818915a218b92c9695de38890686",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003326781616124208
+    },
+    {
+      "year": 2025,
+      "key": "q11b-development",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        409.0,
+        545.0,
+        606.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.233989
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.719783
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "cf58f20a04be8fc1cc6c6f9232ddecc949a4094f0636e32cf9a8c69536fd7609",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00032382214357085104
+    },
+    {
+      "year": 2025,
+      "key": "q11b-quality",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        615.0,
+        545.0,
+        777.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.730473,
+        0.828126,
+        0.192417
+      ],
+      "after": [
+        0.087348,
+        0.730473,
+        0.915474,
+        0.922891
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "d321881114217a1635db810928045a101a40d97aa99b347a765fbefde0b76ca3",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003749479370753761
+    },
+    {
+      "year": 2025,
+      "key": "optional-allocation",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "pdfRect": [
+        52.0,
+        51.0,
+        545.0,
+        163.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "eccb053487bd784bc048c645b00c7817073549af2294c34e409c23b06d8fe8d0",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0001448847656249086
+    },
+    {
+      "year": 2025,
+      "key": "development",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "pdfRect": [
+        52.0,
+        187.0,
+        545.0,
+        360.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "fedd979c5f4607e3e30479b7b9dd5ef9a887f6a5a26855aba9824e00e8ddcdb4",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003106758422859457
+    },
+    {
+      "year": 2025,
+      "key": "quality",
+      "kind": "scheme",
+      "pdfPage": 13,
+      "pdfRect": [
+        52.0,
+        409.0,
+        545.0,
+        598.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "8c9898edc93918c5b765a1698f5e52677ebc9f852f07d1413affd70b3ae8b254",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00032382214357085104
+    },
+    {
+      "year": 2025,
+      "key": "combined-descriptors",
+      "kind": "scheme",
+      "pdfPage": 14,
+      "pdfRect": [
+        60.0,
+        79.0,
+        574.0,
+        422.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "3b451d9b161e7e1c515a5681c3956940f44156603e166249de17b075ecb3bbbf",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0002373660278180978
+    },
+    {
+      "year": 2025,
+      "key": "zero-annotation",
+      "kind": "scheme",
+      "pdfPage": 3,
+      "pdfRect": [
+        54.0,
+        297.0,
+        539.0,
+        344.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ],
+      "originalPdfSha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "previouslyInspectedNativeImageSha256": "2ddba2077abe4b25f191cfcdfc812eddbc53dd3edac6a37b08c52a59a499fcfb",
+      "originalManifestSha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003439999999841348
+    },
+    {
+      "year": 2026,
+      "key": "q11b-question",
+      "kind": "paper",
+      "pdfPage": 16,
+      "pdfRect": [
+        52.0,
+        54.0,
+        544.0,
+        314.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.308789
+      ],
+      "after": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.372922
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "d35e40d646419dcff30e33e97d5a040580b2c8e547e8b7ca3e1a86713adb04c5",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003239999999777865
+    },
+    {
+      "year": 2026,
+      "key": "q12-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "pdfRect": [
+        52.0,
+        85.0,
+        544.0,
+        214.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.10095,
+        0.826585,
+        0.153207
+      ],
+      "after": [
+        0.087363,
+        0.10095,
+        0.913948,
+        0.254157
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "79539491934cb0237768676f7e0a9752211b4e7406dd9e23c1abe756deaf1ab9",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0002023005371043496
+    },
+    {
+      "year": 2026,
+      "key": "q13-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "pdfRect": [
+        52.0,
+        270.0,
+        544.0,
+        323.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.320665,
+        0.826585,
+        0.062945
+      ],
+      "after": [
+        0.087363,
+        0.320665,
+        0.913948,
+        0.38361
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "3206de1b95f8779ea3bb93afb22560de4e781a973685a7e26675c5687c13cb0a",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00038000000000693035
+    },
+    {
+      "year": 2026,
+      "key": "q14-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "pdfRect": [
+        52.0,
+        377.0,
+        547.0,
+        432.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.447743,
+        0.831625,
+        0.065321
+      ],
+      "after": [
+        0.087363,
+        0.447743,
+        0.918988,
+        0.513064
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "85576446976f7cd47604f51ced75a5378678e185f00d3557fd3c22001e537f0d",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00039399999997158375
+    },
+    {
+      "year": 2026,
+      "key": "q15-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "pdfRect": [
+        52.0,
+        484.0,
+        544.0,
+        539.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.574822,
+        0.826585,
+        0.065321
+      ],
+      "after": [
+        0.087363,
+        0.574822,
+        0.913948,
+        0.640143
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "de19dcbe6a0df188196f81a5318997d7a4cc295579c8ed09a43fb84079e40bb6",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0004059999999981301
+    },
+    {
+      "year": 2026,
+      "key": "q16-question",
+      "kind": "paper",
+      "pdfPage": 19,
+      "pdfRect": [
+        52.0,
+        590.0,
+        544.0,
+        659.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.087363,
+        0.700713,
+        0.826585,
+        0.081948
+      ],
+      "after": [
+        0.087363,
+        0.700713,
+        0.913948,
+        0.78266
+      ],
+      "originalPdfSha256": "27e0c62436c75076b867e98fe82f1cb374271908f31c08552315397edf7acb47",
+      "previouslyInspectedNativeImageSha256": "45069647f869560eaadbcb3d299bd672f2272a8b7e0c8c75137b75a58c6fa0f6",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003460000000359287
+    },
+    {
+      "year": 2026,
+      "key": "q11b-allocation",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "pdfRect": [
+        52.0,
+        284.0,
+        545.0,
+        392.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.337324,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.337324,
+        0.915474,
+        0.465602
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "2d24f2b58d416542762097e47d4de2df80886fada63c6b3dc539fd883de905bb",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00037211706541029343
+    },
+    {
+      "year": 2026,
+      "key": "q11b-development",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "pdfRect": [
+        52.0,
+        413.0,
+        545.0,
+        604.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.490545,
+        0.828126,
+        0.226862
+      ],
+      "after": [
+        0.087348,
+        0.490545,
+        0.915474,
+        0.717408
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "1dd36b19eba7d245760c563baab4e69f10c7590c82ffaaf2ac6ba49c74aafdd5",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00036198333737047506
+    },
+    {
+      "year": 2026,
+      "key": "q11b-quality",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "pdfRect": [
+        52.0,
+        604.0,
+        545.0,
+        773.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.717408,
+        0.828126,
+        0.200732
+      ],
+      "after": [
+        0.087348,
+        0.717408,
+        0.915474,
+        0.91814
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "fb777619e0ccdc550c2b058040b0f8e60fad8108bdb062dcb0e1afba4217f4d8",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0004131091308181567
+    },
+    {
+      "year": 2026,
+      "key": "optional-allocation",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        51.0,
+        545.0,
+        159.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "5d1f07ebe745bc1841eaf559ef1ca6ff7f2497ce3d9de3499671b4b6b857f81f",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0001448847656249086
+    },
+    {
+      "year": 2026,
+      "key": "development",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        181.0,
+        545.0,
+        373.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "c97f7da261ea22c6fa2d6dab81eae561168c5cad520e977f23b986f7ce2c35f7",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00016752593995761345
+    },
+    {
+      "year": 2026,
+      "key": "quality",
+      "kind": "scheme",
+      "pdfPage": 12,
+      "pdfRect": [
+        52.0,
+        394.0,
+        545.0,
+        565.0
+      ],
+      "pageSize": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "0aba54a70d7f942dacad1c659e9f71670066360c36b6768653e46a06a99fec70",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.00012826873773974512
+    },
+    {
+      "year": 2026,
+      "key": "zero-annotation",
+      "kind": "scheme",
+      "pdfPage": 3,
+      "pdfRect": [
+        54.0,
+        289.0,
+        539.0,
+        343.0
+      ],
+      "pageSize": [
+        595.219970703125,
+        842.0
+      ],
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ],
+      "originalPdfSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "previouslyInspectedNativeImageSha256": "7efad3f992f20a4b0fd706f3909ba38459e53a24fb3bcadc80e9dd46c11a70bf",
+      "originalManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "reconstructedTextExact": true,
+      "maximumPointRoundingError": 0.0003540000000157306
+    }
+  ],
+  "changes": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q11b-question",
+      "before": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.251781
+      ],
+      "after": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.315914
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q11b-allocation",
+      "before": [
+        0.087348,
+        0.325447,
+        0.828126,
+        0.134217
+      ],
+      "after": [
+        0.087348,
+        0.325447,
+        0.915474,
+        0.459664
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "q11b-development",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.233989
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.719783
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "q11b-quality",
+      "before": [
+        0.087348,
+        0.730473,
+        0.828126,
+        0.192417
+      ],
+      "after": [
+        0.087348,
+        0.730473,
+        0.915474,
+        0.922891
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q12-question",
+      "before": [
+        0.087363,
+        0.10095,
+        0.828265,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.10095,
+        0.915628,
+        0.165083
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "combined-descriptors",
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 4,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q13-question",
+      "before": [
+        0.087363,
+        0.207838,
+        0.828265,
+        0.061758
+      ],
+      "after": [
+        0.087363,
+        0.207838,
+        0.915628,
+        0.269596
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "combined-descriptors",
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 4,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q14-question",
+      "before": [
+        0.087363,
+        0.315914,
+        0.831625,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.315914,
+        0.918988,
+        0.380048
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "combined-descriptors",
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 4,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q15-question",
+      "before": [
+        0.087363,
+        0.42399,
+        0.831625,
+        0.066508
+      ],
+      "after": [
+        0.087363,
+        0.42399,
+        0.918988,
+        0.490499
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "combined-descriptors",
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 4,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q16-question",
+      "before": [
+        0.087363,
+        0.533254,
+        0.828265,
+        0.064133
+      ],
+      "after": [
+        0.087363,
+        0.533254,
+        0.915628,
+        0.597387
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.133029
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.193605
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.222111,
+        0.828126,
+        0.205483
+      ],
+      "after": [
+        0.087348,
+        0.222111,
+        0.915474,
+        0.427594
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.485794,
+        0.828126,
+        0.224487
+      ],
+      "after": [
+        0.087348,
+        0.485794,
+        0.915474,
+        0.710281
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "combined-descriptors",
+      "before": [
+        0.100786,
+        0.093833,
+        0.863401,
+        0.407402
+      ],
+      "after": [
+        0.100786,
+        0.093833,
+        0.964187,
+        0.501235
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 4,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.352732,
+        0.814825,
+        0.055819
+      ],
+      "after": [
+        0.090723,
+        0.352732,
+        0.905548,
+        0.408551
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q11b-question",
+      "before": [
+        0.087363,
+        0.064133,
+        0.826585,
+        0.308789
+      ],
+      "after": [
+        0.087363,
+        0.064133,
+        0.913948,
+        0.372922
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q11b-allocation",
+      "before": [
+        0.087348,
+        0.337324,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.337324,
+        0.915474,
+        0.465602
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "q11b-development",
+      "before": [
+        0.087348,
+        0.490545,
+        0.828126,
+        0.226862
+      ],
+      "after": [
+        0.087348,
+        0.490545,
+        0.915474,
+        0.717408
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "q11b-quality",
+      "before": [
+        0.087348,
+        0.717408,
+        0.828126,
+        0.200732
+      ],
+      "after": [
+        0.087348,
+        0.717408,
+        0.915474,
+        0.91814
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q12-question",
+      "before": [
+        0.087363,
+        0.10095,
+        0.826585,
+        0.153207
+      ],
+      "after": [
+        0.087363,
+        0.10095,
+        0.913948,
+        0.254157
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q13-question",
+      "before": [
+        0.087363,
+        0.320665,
+        0.826585,
+        0.062945
+      ],
+      "after": [
+        0.087363,
+        0.320665,
+        0.913948,
+        0.38361
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q14-question",
+      "before": [
+        0.087363,
+        0.447743,
+        0.831625,
+        0.065321
+      ],
+      "after": [
+        0.087363,
+        0.447743,
+        0.918988,
+        0.513064
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q15-question",
+      "before": [
+        0.087363,
+        0.574822,
+        0.826585,
+        0.065321
+      ],
+      "after": [
+        0.087363,
+        0.574822,
+        0.913948,
+        0.640143
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "field": "sourceMaterial",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "q16-question",
+      "before": [
+        0.087363,
+        0.700713,
+        0.826585,
+        0.081948
+      ],
+      "after": [
+        0.087363,
+        0.700713,
+        0.913948,
+        0.78266
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 0,
+      "sourceKey": "optional-allocation",
+      "before": [
+        0.087348,
+        0.060576,
+        0.828126,
+        0.128278
+      ],
+      "after": [
+        0.087348,
+        0.060576,
+        0.915474,
+        0.188854
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 1,
+      "sourceKey": "development",
+      "before": [
+        0.087348,
+        0.214985,
+        0.828126,
+        0.22805
+      ],
+      "after": [
+        0.087348,
+        0.214985,
+        0.915474,
+        0.443035
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 2,
+      "sourceKey": "quality",
+      "before": [
+        0.087348,
+        0.467978,
+        0.828126,
+        0.203107
+      ],
+      "after": [
+        0.087348,
+        0.467978,
+        0.915474,
+        0.671085
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "field": "additionalSourceMaterials",
+      "materialIndex": 0,
+      "regionIndex": 3,
+      "sourceKey": "zero-annotation",
+      "before": [
+        0.090723,
+        0.34323,
+        0.814825,
+        0.064133
+      ],
+      "after": [
+        0.090723,
+        0.34323,
+        0.905548,
+        0.407363
+      ]
+    }
+  ],
+  "nativeSourceTextReconstructedExactly": true,
+  "failedQA": {
+    "head": "11482d5b5b7134a78a9d51872a9cebd4ce454ce2",
+    "run": 47134114772,
+    "ordinaryArchiveSha256": "44d8468b08f903b8bf1dbc464746039a0be79397c6f118e1f4e04b5d07d924d0",
+    "completedOrdinaryCases": 0
+  },
+  "independentReview": "PENDING",
+  "approvedVisual": "PENDING",
+  "correctedCardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f"
+}
