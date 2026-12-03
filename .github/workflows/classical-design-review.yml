@@ -6,9 +6,13 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  numeric-approved-review:
+  ordinary-2023-review:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        review: [browser, guidance]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
@@ -16,14 +20,16 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Verify the exact callback guards in the approved component
-        run: npx --no-install vitest run test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx test/markBankPublishedAllocations.test.tsx --maxWorkers=1
-      - name: Verify unchanged current approved frame and bounded behavior replay
+      - name: Verify the exact source controls in the approved component
+        if: matrix.review == 'browser'
+        run: npx --no-install vitest run test/classical2023OrdinaryGuidance.test.tsx test/numericAssessmentCompleteness.test.tsx test/classicalNumericAssessmentCompleteness.test.tsx test/markBankPublishedAllocations.test.tsx --maxWorkers=1
+      - name: Verify exact current approved frame and source overlays
         run: |
           python3 - <<'PYTHON'
           import json,hashlib,pathlib
-          report=json.load(open('classical-review-inputs/current-design-numeric-20261203.json'))
-          for file,expected in report['exactCurrentFrameFiles'].items():
+          for file,expected in json.load(open('classical-review-inputs/current-design-ordinary2023-20261203.json'))['exactCurrentFrameFiles'].items():
+            assert hashlib.sha256(pathlib.Path(file).read_bytes()).hexdigest()==expected,file
+          for file,expected in json.load(open('classical-review-inputs/ordinary-2023-provenance.json'))['exactSourceOverlays'].items():
             assert hashlib.sha256(pathlib.Path(file).read_bytes()).hexdigest()==expected,file
           replay=json.load(open('classical-review-inputs/numeric-completeness-integration-20261203.json'))
           assert hashlib.sha256(pathlib.Path('components/MarkBank/SessionScreen.tsx').read_bytes()).hexdigest()==replay['qaSessionAfter']
@@ -32,15 +38,21 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Verify normal and Study incomplete, zero and complete assessment in four modes
-        run: node classical-review-inputs/verify-numeric-assessment.mjs
+      - name: Verify all eleven cards in four modes
+        run: |
+          if [ '${{ matrix.review }}' = browser ]; then
+            node classical-review-inputs/verify-browser.mjs
+          else
+            node classical-review-inputs/verify-guidance-scroll.mjs
+          fi
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-numeric
-      - name: Retain actual viewports and callback evidence
+          CLASSICAL_BROWSER_OUTPUT: ${{ runner.temp }}/classical-ordinary2023
+          CLASSICAL_BATCH: ordinary2023Guidance
+      - name: Retain every actual viewport and assessment check
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-approved-numeric-assessment
-          path: ${{ runner.temp }}/classical-numeric
+          name: classical-approved-ordinary2023-${{ matrix.review }}
+          path: ${{ runner.temp }}/classical-ordinary2023
           retention-days: 7

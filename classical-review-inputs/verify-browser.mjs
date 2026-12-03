@@ -423,6 +423,10 @@ try {
       ? row.parts.map((part, index) => ({ ...part, publishedAllocation: row.publishedAllocations === true, groupLabel: `Marks for ${row.publishedAllocations ? ['First', 'Second', 'Third'][index] + ' published allocation' : part.verbatim} · ${row.verbatim}` }))
       : row.permittedMarks ? [{ ...row, groupLabel: `Marks for ${row.verbatim}` }] : []);
     if (criteria.length) {
+      const untouched = await frame.locator('#mark-bank-grade-guidance').innerText();
+      assert.ok(untouched.includes('assessment is not finished.'), `${name}: untouched numeric work is unscored`);
+      assert.ok(!untouched.includes('You claimed '));
+      assert.equal(await frame.locator('button[data-suggested="true"]').count(), 0);
       let total = 0;
       const occurrences = new Map();
       for (const [criterionIndex, criterion] of criteria.entries()) {
@@ -441,11 +445,11 @@ try {
           assert.equal(await button.getAttribute('aria-pressed'), 'true');
           assert.equal(await group.locator('button[aria-pressed="true"]').count(), 1);
           const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
-          if (criterion.publishedAllocation && criterionIndex < criteria.length - 1) {
-            assert.ok(guidance.includes('Your complete-account assessment is not finished.'), guidance);
+          if (criterionIndex < criteria.length - 1) {
+            assert.ok(guidance.includes(criterion.publishedAllocation ? 'Your complete-account assessment is not finished.' : 'Your assessment is not finished.'), guidance);
             assert.ok(!guidance.includes('You claimed '), `${name}: incomplete assessment has no numeric result`);
             assert.equal(await frame.locator('button[data-suggested="true"]').count(), 0);
-            if (criterionIndex === 0 && (mark === 0 || mark === 6)) {
+            if (criterionIndex === 0 && (mark === 0 || mark === criterion.marks)) {
               await page.screenshot({ path: resolve(output, `${name}-incomplete-first-allocation-${mark}.png`), animations: 'disabled' });
             }
           } else assert.ok(guidance.includes(`You claimed ${total + mark} of ${card.totalMarks} marks`), guidance);
@@ -453,6 +457,33 @@ try {
         }
         total += criterion.marks;
         assessmentChecks.push({ label: criterion.groupLabel, allowedAndSelected: selected });
+      }
+      if (batch === 'ordinary2023Guidance') {
+        const states = [];
+        for (const [label, values] of [
+          ['explicit-zero', criteria.map(() => 0)],
+          ['complete-partial', criteria.map((c, i) => i === 0 ? c.permittedMarks.find(mark => mark > 0) : 0)],
+          ['complete-full', criteria.map(c => c.marks)],
+        ]) {
+          const seen = new Map();
+          for (const [index, criterion] of criteria.entries()) {
+            const occurrence = seen.get(criterion.groupLabel) ?? 0; seen.set(criterion.groupLabel, occurrence + 1);
+            const group = scheme.getByRole('group', { name: criterion.groupLabel, exact: true }).nth(occurrence);
+            const button = group.getByRole('button', { name: new RegExp(`^Award ${values[index]} marks for `) });
+            if (await button.getAttribute('aria-pressed') !== 'true') await button.click();
+            assert.equal(await group.locator('button[aria-pressed="true"]').count(), 1);
+          }
+          const sum = values.reduce((a, b) => a + b, 0);
+          const guidance = await frame.locator('#mark-bank-grade-guidance').innerText();
+          assert.ok(guidance.includes(`You claimed ${sum} of ${card.totalMarks} marks`), `${name}: ${label} retains published denominator`);
+          assert.ok(!guidance.includes('assessment is not finished.'));
+          for (let index = 0; index < criteria.length; index++) {
+            await numericGroups.nth(index).scrollIntoViewIfNeeded();
+            await page.screenshot({ path: resolve(output, `${name}-${label}-group-${index + 1}.png`), animations: 'disabled' });
+          }
+          states.push({ label, values, marksClaimed: sum, marksAvailable: card.totalMarks, noGradeSubmitted: true });
+        }
+        assessmentChecks.push({ explicitNumericStates: states, untouchedAndPartialUnscored: true });
       }
       if (criteria.every(criterion => criterion.publishedAllocation)) {
         assert.ok(normal(await scheme.innerText()).includes('The scheme prints 12 + 12 + 11; it does not assign those marks to individual events.'));
@@ -664,7 +695,7 @@ try {
           return canvases.length > 0 && canvases.every(canvas => canvas.width > 0 && canvas.height > 0);
         }, card.id);
       }
-      const expected = cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading
+      const expected = card.reviewPracticeCards ?? cases.filter(candidate => candidate.reviewAtlasHeading === card.reviewAtlasHeading
         && (candidate.reviewAtlasQuestion ?? '10') === (card.reviewAtlasQuestion ?? '10'));
       const returnHref = await practice.getAttribute('href');
       const ids = new URL(returnHref, origin).searchParams.get('cards').split(',');
@@ -680,7 +711,7 @@ try {
       await practiceDialog.waitFor();
       const practicePane = practiceDialog.getByTestId('mark-bank-question-pane');
       await practicePane.waitFor();
-      const first = cases.find(candidate => candidate.id === ids[0]);
+      const first = expected.find(candidate => candidate.id === ids[0]);
       assert.ok(normal(await practicePane.innerText()).includes(normal(first.questionText)), `${name}: actual in-place Practice opens the scoped deck`);
       const returnedLink = practiceDialog.getByTestId('mb-atlas-link');
       assert.equal(new URL(await returnedLink.getAttribute('href'), origin).searchParams.get('topic'), card.reviewAtlasHeading);
