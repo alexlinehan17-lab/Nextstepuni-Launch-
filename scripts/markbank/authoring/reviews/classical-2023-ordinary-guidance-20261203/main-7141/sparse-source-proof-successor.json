@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-03T12:29:59.084686+00:00",
+  "initialFailure": "Proof script tried to read sparse-absent authored/agricultural-science.json as a regular file. It failed after all checks/log copies; shell continued to commit640211 because fail-fast was enabled after that block. No acceptance receipt was written by that failed script.",
+  "correction": "Now verified exact incoming source/runtime bytes in committed tree and index against7141, and actual local bytes where materialized. All five Classical inputs reverified against62d. No source, generated code, or tests changed; complete acceptance receipt added.",
+  "incomingProof": [
+    {
+      "path": "components/MarkBank/cards/agricultural-science/higher.ts",
+      "sha256": "ae0135b499eb5b4476835479dfb2feff19fe0e6e6c36555abe399e1e6431f97a",
+      "headAndIndexExactMain": true,
+      "sparseAbsent": false
+    },
+    {
+      "path": "scripts/markbank/authored/agricultural-science.json",
+      "sha256": "cfc6cee5d397f4b8d03eaaa0f237e48909944bfacf11382ca19de1d843c96917",
+      "headAndIndexExactMain": true,
+      "sparseAbsent": true
+    }
+  ]
+}
