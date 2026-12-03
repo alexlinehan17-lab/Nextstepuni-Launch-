@@ -1,0 +1,123 @@
+{
+  "at": "2026-12-03T18:52:46.205784+00:00",
+  "results": [
+    {
+      "name": "classical-deck",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/classical-studies.json"
+      ],
+      "exitCode": 0,
+      "seconds": 0.41,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-deck.log",
+      "sha256": "48a32c7f8c524dbc1bb10828e9d4817335ea2201756e98e2fab057517d52a062"
+    },
+    {
+      "name": "business-deck",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/business.json",
+        "--allow-incomplete-business-review"
+      ],
+      "exitCode": 0,
+      "seconds": 2.74,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-deck.log",
+      "sha256": "9ded0de1ba77a092fd75e41e3585022433853d7629f2b0b01280d0040d694701"
+    },
+    {
+      "name": "atlas",
+      "command": [
+        "node",
+        "scripts/atlas-model/build-ask-topics.mjs",
+        "classical-studies",
+        "business"
+      ],
+      "exitCode": 0,
+      "seconds": 1.9,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/atlas.log",
+      "sha256": "c5c499326b57e041bccdb546076aee988554ea384a3cb4104c349b766730afbc"
+    },
+    {
+      "name": "showcase",
+      "command": [
+        "node",
+        "scripts/build-subject-showcase.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.98,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "name": "classical-baseline",
+      "command": [
+        "python3",
+        "scripts/markbank/authoring/reconcile.py",
+        "classical-studies",
+        "--baseline",
+        "write",
+        "--json",
+        "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-measurement.json"
+      ],
+      "exitCode": 120,
+      "seconds": 0.72,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-baseline.log",
+      "sha256": "c6d1496bdf777cdef1c65341faf9b27e1ba296397ebd8e2829937981b543abc5"
+    },
+    {
+      "name": "business-baseline",
+      "command": [
+        "python3",
+        "scripts/markbank/authoring/reconcile.py",
+        "business",
+        "--baseline",
+        "write",
+        "--json",
+        "/Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203/scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-measurement.json"
+      ],
+      "exitCode": 0,
+      "seconds": 2.15,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/business-baseline.log",
+      "sha256": "18b629fb0f606f7aedd1599370edc73311672a19daf82e75f360e13c1d61775e"
+    },
+    {
+      "name": "atlas-presence",
+      "command": [
+        "env",
+        "ATLAS_MISSES_WRITE=1",
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/atlasModelChecks.test.ts",
+        "-t",
+        "runs both checks across every subject",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 22.08,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/atlas-presence.log",
+      "sha256": "f3afcfec059173bf5325d52fe0b329a0676aee77495ebb6e95ab84d8c334d865"
+    },
+    {
+      "name": "parity",
+      "command": [
+        "env",
+        "STUDYCLIX_MODEL_DIFFERENCES_WRITE=1",
+        "STUDYCLIX_MODEL_REFILED=classical-studies",
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/studyclixQuestionParity.test.ts",
+        "--maxWorkers=1"
+      ],
+      "exitCode": 0,
+      "seconds": 2.12,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/parity.log",
+      "sha256": "4914008ccf02eb17fecfa823b13bb409e471bd8b0c0c01bd8eee69c6df9161ff"
+    }
+  ]
+}

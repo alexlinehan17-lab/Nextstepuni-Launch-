@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-03T14:13:32.982217+00:00",
+  "status": "ARTIFACT_SOURCE_BINDING_PASS_NOT_VISUAL_ACCEPTANCE",
+  "head": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "qa": "f003300783a3b83870e992fb53d10a678fc6f831",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "62052001b7401cf4d070a16486c83e6b8cd97294",
+  "packs": {
+    "ordinary": {
+      "archiveSha256": "3655438312b2027c5abf9785719178714f6be02f852f2f3132389b92b1634450",
+      "resultsSha256": "6eeb643a44b9ec31a3f07331567c5dd10975daa8c94b7bc9644079967a19f5a0",
+      "frameFiles": 26,
+      "sourceOverlays": 12,
+      "cases": 8,
+      "cards": [
+        "clas-2024-ol-q13"
+      ],
+      "imagesVerified": 178,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 4,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    },
+    "higher": {
+      "archiveSha256": "5a0a0057145c02232621e6860531024ea78341bf13e21bb90265d6e02478bb51",
+      "resultsSha256": "dcca9406990bcd783ed94c8573fd00213f9f9a8e1041325a192be0df8d0ec6a6",
+      "frameFiles": 26,
+      "sourceOverlays": 12,
+      "cases": 44,
+      "cards": [
+        "clas-2023-hl-q13",
+        "clas-2023-hl-q14",
+        "clas-2023-hl-q16",
+        "clas-2026-hl-q11b",
+        "clas-2026-hl-q12",
+        "clas-2026-hl-q13",
+        "clas-2026-hl-q14",
+        "clas-2026-hl-q16"
+      ],
+      "imagesVerified": 1734,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 12,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    }
+  },
+  "allNineCanonicalQaObjectsMatchIndependentSourceHashes": true,
+  "scope": "All52case outputs,1912image hashes,26approvedframe files,12exact release input overlays and all9canonicalQA objects independently bound. Screens not accepted by hash inspection alone."
+}

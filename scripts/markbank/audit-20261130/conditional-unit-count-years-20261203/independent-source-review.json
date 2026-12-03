@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T13:40:13.324370+00:00",
+  "status": "PASS_EXACT_OWN_YEAR_SOURCE_FIXTURE_AND_UNCHANGED_APPLICATION_BINDING",
+  "head": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+  "acceptedApplication": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "fixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+  "sourceContractSha256": "5fb41d42e54ec6357d18cf06e906bbe5c37722824185ee86e301a7919db4cbb1",
+  "cards": [
+    {
+      "id": "clas-2024-hl-q14",
+      "year": 2024,
+      "qualityMaximumWithoutBothParts": 10,
+      "positiveUnitsMaximumWithoutBothParts": 3,
+      "incompleteMaximum": 55,
+      "fixedAvailableMarks": 80,
+      "originalSourceObjectPreserved": true,
+      "publishedConditionIndependentlyExtractedFromPDF": true
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "year": 2024,
+      "qualityMaximumWithoutBothParts": 10,
+      "positiveUnitsMaximumWithoutBothParts": 3,
+      "incompleteMaximum": 55,
+      "fixedAvailableMarks": 80,
+      "originalSourceObjectPreserved": true,
+      "publishedConditionIndependentlyExtractedFromPDF": true
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "year": 2025,
+      "qualityMaximumWithoutBothParts": 12,
+      "positiveUnitsMaximumWithoutBothParts": 3,
+      "incompleteMaximum": 57,
+      "fixedAvailableMarks": 80,
+      "originalSourceObjectPreserved": true,
+      "publishedConditionIndependentlyExtractedFromPDF": true
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "year": 2026,
+      "qualityMaximumWithoutBothParts": 10,
+      "positiveUnitsMaximumWithoutBothParts": 3,
+      "incompleteMaximum": 55,
+      "fixedAvailableMarks": 80,
+      "originalSourceObjectPreserved": true,
+      "publishedConditionIndependentlyExtractedFromPDF": true
+    }
+  ],
+  "productHashes": {
+    "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+    "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+  },
+  "verifiedLogHashes": 14,
+  "ownerReportedTests": {
+    "passed": 79,
+    "suites": 4,
+    "ownYearTests": 18
+  },
+  "canonicalFixturesPreserveAllAuthoredFieldsExceptExistingCoversAsksOmissionAndAddOnlySixPinnedStandardMetadataFields": true,
+  "committedChangesAreOnlyEvidenceAndFixturesAndTests": [
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/canonical-fixtures.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-config-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-pinned-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-settled-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-compiler-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-lint-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-coversasks-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-ledger-field-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-own-author-counts-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-test-types-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-test-types-before-config-path-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-tests-20261203.log",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/compiler-preservation.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/local-checks.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/peer-source-2024.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/peer-source-2025.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/peer-source-2026.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/prepare-fixtures.py",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/source-contract.json",
+    "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/verify-compiler.mjs",
+    "test/conditionalUnitCountYears.test.tsx",
+    "test/fixtures/classicalConditionalHigher2024to2026.json"
+  ],
+  "sourceReviewBasis": "Earlier independently viewed original questions, schemes and accepted exact proposals, plus fresh full-object comparison and independent PyMuPDF extraction of each own-year condition. No new whole-page visual review claimed here.",
+  "initialAttempts": [
+    "Stopped before PDF extraction because pdftotext is unavailable on this host. Used already-installed PyMuPDF.",
+    "Whole-fixture equality stopped on six standard compiler metadata fields. Inspected build-deck.mjs metadata/citation generation and now assert each added field exactly, preserve every authored field and require coversAsks omission. No product or fixture change."
+  ],
+  "remaining": "Own-card approved browser/artifact and visual review; later content import, latest-main CI and live proof. Not included in512."
+}

@@ -1,0 +1,685 @@
+[
+  {
+    "key": "q1b-question",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.339,
+      0.92,
+      0.36
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1b-question.png",
+    "imageSha256": "73d9ebe48bd71f984d531b4ed06f04b674ea5c4cf2c07373b466ffb8a47fb5e3",
+    "visuallyChecked": true,
+    "text": "(b) \nExplain how one detail from your chosen image helped you identify the goddess in part (a). \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1b-question.png"
+  },
+  {
+    "key": "q1d-question",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.739,
+      0.92,
+      0.76
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1d-question.png",
+    "imageSha256": "c53f97ebb7d3322cb0702fc7fbf11c215536c13ebcf3e9f36473f1c04911c029",
+    "visuallyChecked": true,
+    "text": "(d) \nDo you think Greek / Roman goddesses are as powerful as male gods? Explain your answer. \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1d-question.png"
+  },
+  {
+    "key": "q4b-question",
+    "role": "paper",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.067,
+      0.92,
+      0.105
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4b-question.png",
+    "imageSha256": "d36e76e85890fd86f634fd0d8e1348c09d27d8e699bc9417b2bdabc12b4237d4",
+    "visuallyChecked": true,
+    "text": " \n(b)  Name one military event from the campaigns of Alexander the Great or Julius Caesar.  \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4b-question.png"
+  },
+  {
+    "key": "q4d-question",
+    "role": "paper",
+    "pdfPage": 7,
+    "region": [
+      0.09,
+      0.38,
+      0.92,
+      0.419
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4d-question.png",
+    "imageSha256": "d980d61dad0cd4b29eee9e4da0a9ed1e454410bbcf0e555166d61784fcca8c05",
+    "visuallyChecked": true,
+    "text": "(d)  Why is the military event named in part (b) considered a key moment of this military \ncampaign? Give reasons for your answer.  \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4d-question.png"
+  },
+  {
+    "key": "q5b-question",
+    "role": "paper",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.385,
+      0.92,
+      0.405
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5b-question.png",
+    "imageSha256": "67c2da51b964cb77bb1866ddf9c4645e37a731510ad779be9dcfe515234155aa",
+    "visuallyChecked": true,
+    "text": "(b)\nChoose Image H or Image I and describe what is shown in the image.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5b-question.png"
+  },
+  {
+    "key": "q7c-question",
+    "role": "paper",
+    "pdfPage": 10,
+    "region": [
+      0.09,
+      0.648,
+      0.92,
+      0.688
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q7c-question.png",
+    "imageSha256": "10507d996ef27f320584033a3edbf58e7c18663beb1610f6eca3fbdacf4e4329",
+    "visuallyChecked": true,
+    "text": "(c)\nIn your opinion, are the types of public entertainment in Ireland today like the ones in\nancient Greece or Rome? Give reasons for your answer.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q7c-question.png"
+  },
+  {
+    "key": "q8b-question",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.33,
+      0.92,
+      0.37
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8b-question.png",
+    "imageSha256": "e4b9ff4b08ab9b5c709d17d74cd1b417b3d4ff8c792a2975c2d9c570b43e2ad1",
+    "visuallyChecked": true,
+    "text": "(b)\nWhat do the actions shown in Image M tell us about the character of Aeneas?\nSupport your answer with details from Image M.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8b-question.png"
+  },
+  {
+    "key": "q8c-question",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.533,
+      0.92,
+      0.555
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8c-question.png",
+    "imageSha256": "6b3d97a825e5a49cd55c27ca30f4d1a8e701dbf0b85ae21aa2268888a2efbfa4",
+    "visuallyChecked": true,
+    "text": "(c)\nDescribe two moments that influenced Aeneas’ decision to escape from Troy.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8c-question.png"
+  },
+  {
+    "key": "q9b-question",
+    "role": "paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.567,
+      0.92,
+      0.588
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9b-question.png",
+    "imageSha256": "93ef0a89233529c0411b917ffc58465ba98eb211a8148746ac75362397b0ade0",
+    "visuallyChecked": true,
+    "text": "(b)\nDescribe in your own words what is happening in either Text A or Text B.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9b-question.png"
+  },
+  {
+    "key": "q10b-question",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.09,
+      0.447,
+      0.92,
+      0.487
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10b-question.png",
+    "imageSha256": "e10930092cb96c92bcb962d6e727ffc9932389348a7266090584a1009bf88127",
+    "visuallyChecked": true,
+    "text": "(b)\nDo you agree with Horace’s views on how to live well? Support your answer with examples\nfrom at least one poem in Horace’s Odes and Epodes.\n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10b-question.png"
+  },
+  {
+    "key": "q1b-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.17,
+      0.258,
+      0.84,
+      0.297
+    ],
+    "textRegion": [
+      0.213,
+      0.258,
+      0.8,
+      0.297
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1b-scheme.png",
+    "imageSha256": "342058bd5ace7725eb674b5606d9d09576aea012e5d9f0bddca3084fea7daee5",
+    "visuallyChecked": true,
+    "text": "One detail with a brief explanation of how it helped identify the goddess. \n3 marks for detail, 2 mark for explanation.   \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1b-scheme.png"
+  },
+  {
+    "key": "q1d-scheme",
+    "role": "scheme",
+    "pdfPage": 6,
+    "region": [
+      0.17,
+      0.417,
+      0.84,
+      0.536
+    ],
+    "textRegion": [
+      0.213,
+      0.417,
+      0.8,
+      0.536
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1d-scheme.png",
+    "imageSha256": "c403cd1545efefdf2def720bff2b62575dcdea9f2f2e1336db7fb53e8bbc860f",
+    "visuallyChecked": true,
+    "text": "May agree or disagree.  \nAn opinion with a clear explanation, supported by evidence.  \n3 marks for opinion.  \n6 marks for explanation, banded.  \nFull: 6 \nPartial: 4-5  \nVery Basic: 1-3 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1d-scheme.png"
+  },
+  {
+    "key": "q4b-scheme",
+    "role": "scheme",
+    "pdfPage": 7,
+    "region": [
+      0.17,
+      0.706,
+      0.84,
+      0.729
+    ],
+    "textRegion": [
+      0.213,
+      0.706,
+      0.8,
+      0.729
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4b-scheme.png",
+    "imageSha256": "9d805e0149d42535d7b71b4b83fb84e0b60b4841f930d76b500e990f70e646f8",
+    "visuallyChecked": true,
+    "text": "Any valid military event named. 4 marks. \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4b-scheme.png"
+  },
+  {
+    "key": "q4d-scheme",
+    "role": "scheme",
+    "pdfPage": 7,
+    "region": [
+      0.17,
+      0.769,
+      0.84,
+      0.84
+    ],
+    "textRegion": [
+      0.213,
+      0.769,
+      0.8,
+      0.84
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4d-scheme.png",
+    "imageSha256": "f62304d99ea4ca719fa15073c622191ea3b6c282aa7b4458cfc631ef9fdf5dc6",
+    "visuallyChecked": true,
+    "text": "Reasons with explanation, supported by evidence. 8 marks, banded. \nFull (at least two reasons): 7-8 \nPartial (at least one reason): 4-6 \nVery Basic: 1-3 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4d-scheme.png"
+  },
+  {
+    "key": "q5b-scheme",
+    "role": "scheme",
+    "pdfPage": 8,
+    "region": [
+      0.17,
+      0.244,
+      0.84,
+      0.349
+    ],
+    "textRegion": [
+      0.213,
+      0.244,
+      0.8,
+      0.349
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5b-scheme.png",
+    "imageSha256": "cce0a00eaee8f5869d49f25f43f1d1929b77d465574598fe66799edf3b290ad2",
+    "visuallyChecked": true,
+    "text": "A description of event shown in Image H or I. Description may include \nreference to part (a), discussion of event,  and/or details from the image. \n12 marks.  \nFull: 11-12 \nPartial: 7-10  \nVery Basic: 1-6 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5b-scheme.png"
+  },
+  {
+    "key": "q7c-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.17,
+      0.323,
+      0.84,
+      0.426
+    ],
+    "textRegion": [
+      0.213,
+      0.323,
+      0.8,
+      0.426
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q7c-scheme.png",
+    "imageSha256": "75a7232246dd78cc0a385c028a7da95769041385bc16a1f9b544f27240e0ed05",
+    "visuallyChecked": true,
+    "text": "An opinion, with clear explanation, supported by evidence. \n2 marks for opinion.  \n7 marks for explanation, banded.   \nFull: 7 \nPartial: 5-6  \nVery Basic: 1-4 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q7c-scheme.png"
+  },
+  {
+    "key": "q8b-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.17,
+      0.53,
+      0.84,
+      0.617
+    ],
+    "textRegion": [
+      0.213,
+      0.53,
+      0.8,
+      0.617
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8b-scheme.png",
+    "imageSha256": "31eee5476c99636106828d09060816b7f3e59cd8c9e1cfb4c5e42d05b7f4b76a",
+    "visuallyChecked": true,
+    "text": "Any valid point in relation to Aeneas’ character that is shown in Image M.  \n12 marks, banded.  \nFull: 11-12 \nPartial: 7-10  \nVery Basic: 1-6 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8b-scheme.png"
+  },
+  {
+    "key": "q8c-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.17,
+      0.626,
+      0.84,
+      0.665
+    ],
+    "textRegion": [
+      0.213,
+      0.626,
+      0.8,
+      0.665
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8c-scheme.png",
+    "imageSha256": "abd0b9c5cbd788f448e6607ccf7491dbcf7da5a6c9d47d8c55924ed639a43a75",
+    "visuallyChecked": true,
+    "text": "Description/ account/ summary of any two moments that influenced \nAeneas’ decision, 1-5 marks for each moment.  \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8c-scheme.png"
+  },
+  {
+    "key": "q9b-scheme",
+    "role": "scheme",
+    "pdfPage": 9,
+    "region": [
+      0.17,
+      0.801,
+      0.84,
+      0.888
+    ],
+    "textRegion": [
+      0.213,
+      0.801,
+      0.8,
+      0.888
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9b-scheme.png",
+    "imageSha256": "9f1cd8c8ac36a4443b8dea256e12c629c1352a32ee5f5fcb4d723c76eab17ba8",
+    "visuallyChecked": true,
+    "text": "A clear, accurate description of either text in their own words. \n7 marks, banded.   \nFull: 7 \nPartial: 5-6  \nVery Basic: 1-4 \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9b-scheme.png"
+  },
+  {
+    "key": "q10b-scheme",
+    "role": "scheme",
+    "pdfPage": 10,
+    "region": [
+      0.17,
+      0.419,
+      0.84,
+      0.601
+    ],
+    "textRegion": [
+      0.213,
+      0.419,
+      0.8,
+      0.601
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10b-scheme.png",
+    "imageSha256": "7637f705f08b1f60bcae0acdb4c8ddf8799a38a36b73fcfdd726e2a07ac233a2",
+    "visuallyChecked": true,
+    "text": "Accept any valid opinion, with clear explanation, supported by evidence. \n2 marks for opinion.  \n10 marks for explanation, banded.  \nFull: 9-10 \nPartial: 6-8 \nVery Basic: 1-5 \nIndicative material for explanation and/ or evidence \nKnowledge of Horace’s views  \nKnowledge of text in Horace’s poems (including Text A/Text B) \nDiscussion of their own views/experiences. \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10b-scheme.png"
+  },
+  {
+    "key": "q1-intro",
+    "role": "paper",
+    "pdfPage": 3,
+    "region": [
+      0.09,
+      0.189,
+      0.92,
+      0.21
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1-intro.png",
+    "imageSha256": "ed739a0ba02dc5654683a6b31a808ba3170dbae8da2113ef11d3ed66092acb8d",
+    "visuallyChecked": true,
+    "text": "Image A, Image B, and Image C are sculptures of three different goddesses.   \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1-intro.png"
+  },
+  {
+    "key": "q5-intro",
+    "role": "paper",
+    "pdfPage": 8,
+    "region": [
+      0.09,
+      0.091,
+      0.92,
+      0.113
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5-intro.png",
+    "imageSha256": "32a8acde259c2be13bb4697d9e56a5fd47ea442d1382247972e59bc1a10bcba0",
+    "visuallyChecked": true,
+    "text": "Image H shows a funeral in ancient Greece. Image I shows a funeral in ancient Rome.   \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5-intro.png"
+  },
+  {
+    "key": "q8-intro",
+    "role": "paper",
+    "pdfPage": 11,
+    "region": [
+      0.09,
+      0.091,
+      0.92,
+      0.113
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8-intro.png",
+    "imageSha256": "9c7f2ad6bf4c16bdf6535b66aaf9cef6977d9ddd8f0c96556d1cf4c63a4af0d0",
+    "visuallyChecked": true,
+    "text": "Image M shows Aeneas and his family escaping Troy.  \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8-intro.png"
+  },
+  {
+    "key": "q9-passages",
+    "role": "paper",
+    "pdfPage": 12,
+    "region": [
+      0.09,
+      0.091,
+      0.92,
+      0.335
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9-passages.png",
+    "imageSha256": "30cdf0dc9af981b340384dedce4cc458a0eb375d3645c108cd50ceef68e7c25c",
+    "visuallyChecked": true,
+    "text": "Read Text A and Text B below, which are taken from the Odyssey and the Aeneid.   \nText A: The Odyssey, Book 5.  \nOdysseus’ knees shook and his spirit failed. In anguish he reflected deeply: “Poor wretch that \nI am, what will become of me after all? …Three and four times blessed are those countrymen \nof mine who fell long ago on the broad plains of Troy in loyal service to the sons of Atreus. If \nonly I too could have met my fate and died the day the Trojan hordes let fly at me with their \nbronze spears over Achilles’ corpse!”  \nText B: The Aeneid, Book 1. \nAt once Aeneas, limbs limp in the chill of fear, groaning and lifting both his palms toward the \nstars cries out: “Three and four times blessed, my comrades lucky to die beneath the soaring \nwalls of Troy—before their parents’ eyes! If only I’d gone down under your right hand—\nDiomedes, strongest Greek afield—and poured out my life on the battlegrounds of Troy!”   \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9-passages.png"
+  },
+  {
+    "key": "q10-passages",
+    "role": "paper",
+    "pdfPage": 14,
+    "region": [
+      0.09,
+      0.091,
+      0.92,
+      0.223
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10-passages.png",
+    "imageSha256": "b1ad97fe95696eb9946679bd8d58e5131030cc069bf00a1b364a92d6df8d7a93",
+    "visuallyChecked": true,
+    "text": "Read Text A and Text B below, which are taken from two different poems by Horace.    \nText A: A quotation from Ode 2.10  \n“Appear brave and in good spirits during difficult times.” \nText B: A quotation from Ode 1.36 \n“Now is the time to drink wine and drum the earth with our lively dancing.”  \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10-passages.png"
+  },
+  {
+    "key": "images-a-b-c",
+    "role": "illustrations",
+    "pdfPage": 1,
+    "region": [
+      0.12,
+      0.403,
+      0.87,
+      0.901
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+    "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-a-b-c.png",
+    "imageSha256": "98c89d7216b2454c24e30c1b7aae080c4d2b7b9e9903c26eb559d06e5d4d1b5b",
+    "visuallyChecked": true,
+    "text": "C \nA \nB \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/images-a-b-c.png"
+  },
+  {
+    "key": "images-h-i",
+    "role": "illustrations",
+    "pdfPage": 4,
+    "region": [
+      0.068,
+      0.125,
+      0.946,
+      0.9
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+    "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-h-i.png",
+    "imageSha256": "85b0f76e75aad8bea3c0d72b8aa6192365b1ba4869a2ab4a57d1739db9f5add9",
+    "visuallyChecked": true,
+    "text": "H \nI \n",
+    "correction": "Actual fullpage/crop comparison found clipped side edges on Image I and a cut header. Both full original images and labels retained; header omitted.",
+    "checkedAt": "2026-12-03T00:00:48.970564+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/images-h-i.png"
+  },
+  {
+    "key": "image-m",
+    "role": "illustrations",
+    "pdfPage": 6,
+    "region": [
+      0.12,
+      0.508,
+      0.8,
+      0.896
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP004BV.pdf",
+    "sourceSha256": "87e8d31836c142640e2d6950e9683e8a963dfad4e97dd9d9b3e722ac9efe3f6f",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/image-m.png",
+    "imageSha256": "7fa55e127bc0ad96bd6f0ca782468ad1fd985c65a96eae183937ac9bb18fbff7",
+    "visuallyChecked": true,
+    "text": "M \n",
+    "checkedAt": "2026-12-02T23:53:12.937662+00:00",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/image-m.png"
+  },
+  {
+    "key": "q15-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.641,
+      0.92,
+      0.706
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-question.png",
+    "imageSha256": "8df4dda5335ef007e82bc886f17aa7decc5fdf4ca47f54aeb72aa28fad93fa3a",
+    "visuallyChecked": true,
+    "text": "Question 15 \n \n \n \n \n \n \n \n \n \n(50 marks) \nDiscuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered.  \nSupport your answer with examples of how the conquered were treated.  \n",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-question.png"
+  },
+  {
+    "key": "q15-allocation",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.086,
+      0.88,
+      0.199
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-allocation.png",
+    "imageSha256": "b03b07aa6fa39e3cd6ff861aad711618137028ca25568095a346c4ca5913b808",
+    "visuallyChecked": true,
+    "text": "Each of these questions has the same marking scheme, which is \ndivided between two components:  \n•\nDevelopment of material required to fully answer the\nquestion (30 marks)\n•\nOverall quality of the answer (20 marks)\n50  \n",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-allocation.png"
+  },
+  {
+    "key": "q15-development",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.4,
+      0.8,
+      0.672
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-development.png",
+    "imageSha256": "018b0ee7033937c19b1af983a1408ee284a6aab2ff8f577d6d0bc0bfd06b8c53",
+    "visuallyChecked": true,
+    "text": "Development of Material (30 marks) \n•\nFeatures of a unit of development: candidate makes relevant\npoint, includes relevant evidence to support the point\n(knowledge/understanding) and makes development of the\npoint (analysis/elaboration/discussion).\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n• Each unit of development is marked based on the level of\ndevelopment:\n11-15 for a well-developed point\n8-10 for a developed point\n5-7 marks for a basic point\n1-4 marks for a very basic point\n",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-development.png"
+  },
+  {
+    "key": "q15-quality",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.208,
+      0.674,
+      0.8,
+      0.913
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-quality.png",
+    "imageSha256": "961b277e76f14884615e2f90828d7665d2cfd8fcd3e1934087e1c2c7ec798ce5",
+    "visuallyChecked": true,
+    "text": "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding\nof associated material\n \n11-20: Good Quality\n•\nFocuses on the question; points are structured and\nsupported by relevant and accurate evidence.\n1-10: Low Quality\n•\nLimited engagement with the question; attempt to\nmake points, but there is a lack of evidence/examples\nto support points made; relies mostly on narrative.\n",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-quality.png"
+  },
+  {
+    "key": "overall-descriptors",
+    "role": "scheme",
+    "pdfPage": 13,
+    "region": [
+      0.071,
+      0.11,
+      0.934,
+      0.521
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/overall-descriptors.png",
+    "imageSha256": "9db276259856ece17c47b450e7e22b8170970de4d0d7803afab09f1a508e7255",
+    "visuallyChecked": true,
+    "text": "Marks \nDescriptors for overall marks awarded to Questions 11b-16 \n41-50\nVery Good/ \nFull \nDemonstrates good knowledge of the material, but not all is relevant. \nSelects very good evidence to support their points.  \nAddresses the question asked, but not always in a sustained and coherent manner. \nMost ideas and/or points are purposeful and relevant.  \n31-40\nGood/  \nPartial \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points.  \nSome aspects of the question are not addressed.  \nSome ideas and/or points are purposeful and relevant.  \n21-30\nBasic \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects evidence, though does not adequately support points or opinions. \nMany aspects of the question are not addressed.  \nFew ideas and/or points are purposeful and relevant.  \n1-20\nVery Basic \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support points. \nMost or all aspects of the question are not addressed.  \nMost or all ideas and/or points lack purpose and relevance.  \n",
+    "originalReviewImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/overall-descriptors.png"
+  }
+]

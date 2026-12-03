@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T08:49:33.194246+00:00",
+  "sourceOnly": true,
+  "steps": [
+    "Read original paper16/17 and scheme11 then freeze independent displayed-heading/boundary decisions BEFORE author-filings-frozen.json/cards-proposal.json",
+    "Then inspect all8 originalregions and compare complete source wording/scoring/proposal; reconcile anydifference explicitly"
+  ],
+  "authorFreezeSha256": "479b138ea04440b5ff388f3ce01087828d14cf67eda0ec1e0d82a02e623c5678",
+  "originalSourceRoot": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130",
+  "regions": "regions.json",
+  "proposedCards": "cards-proposal.json",
+  "audit": "audit-25-source-checks.json",
+  "runtimeChanged": false,
+  "sourceIssue": "OriginalImageZ has purple horizontal image band (verifiedoriginal twoengines); no retouch permitted. Scheme says(a)/(b) wherepaperoptionsare(i)/(ii); retainexactsource."
+}

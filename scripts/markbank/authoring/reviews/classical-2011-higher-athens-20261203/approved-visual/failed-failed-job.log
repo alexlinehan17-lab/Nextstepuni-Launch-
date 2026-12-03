@@ -1,0 +1,27 @@
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	﻿2026-12-03T17:00:58.2648933Z ##[group]Run node classical-athens2011-review-inputs/verify.mjs
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2649461Z ^[[36;1mnode classical-athens2011-review-inputs/verify.mjs^[[0m
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2682865Z shell: /usr/bin/bash -e {0}
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2683126Z env:
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2683553Z   PLAYWRIGHT_MODULE_PATH: /home/runner/work/_temp/classical-browser/node_modules/playwright/index.mjs
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2684229Z   CLASSICAL_ATHENS2011_OUTPUT: /home/runner/work/_temp/classical-athens2011-higher
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2684649Z   CLASSICAL_ATHENS2011_LEVEL: higher
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:00:58.2684902Z ##[endgroup]
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7603892Z node:internal/modules/run_main:123
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7604505Z     triggerUncaughtException(
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7604951Z     ^
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7605132Z 
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7606173Z AssertionError [ERR_ASSERTION]: The input did not match the regular expression /assessment is not finished|Assessment not finished/. Input:
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7607084Z 
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7608084Z 'No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.'
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7609049Z 
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7609871Z     at file:///home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-athens2011-review-inputs/verify.mjs:161:14 {
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7610906Z   generatedMessage: true,
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7611524Z   code: 'ERR_ASSERTION',
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7612697Z   actual: 'No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.',
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7613642Z   expected: /assessment is not finished|Assessment not finished/,
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7614090Z   operator: 'match',
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7614354Z   diff: 'simple'
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7614594Z }
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7614695Z 
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7614787Z Node.js v22.23.5
+reviewed-athens2011 (higher)	Review exact cards in the approved frame and complete settled source readers	2026-12-03T17:01:44.7873629Z ##[error]Process completed with exit code 1.

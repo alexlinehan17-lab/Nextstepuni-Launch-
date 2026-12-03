@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-03T15:08:11.464700+00:00",
+  "basis": "Four complete original page renders actually inspected and six original-source boundaries reasoned before an accidental broad text search of minified data/atlasModel/classical-studies.json. That search exposed current per-question Atlas assignments across several years before this written freeze was saved. No2011 authored/runtime question objects were read, but this is explicitly NOT a blind author review. Independent reader must derive and freeze original-source decisions before author comparison.",
+  "tasks": [
+    {
+      "ref": "Topic1(i)(a)",
+      "marks": 35,
+      "boundary": "Separate plague impact task, carry full Thucydides quotation and attribution.",
+      "allocation": [
+        12,
+        12,
+        11
+      ],
+      "scoring": "Three development units; full indicative paragraph and general valid-other-points note. No invented answer-per-example or fixed symptom slots.",
+      "filingDemand": "Athens at War / plague in Peloponnesian War"
+    },
+    {
+      "ref": "Topic1(i)(b)",
+      "marks": 15,
+      "boundary": "Separate historical-method judgement, carry same full quotation and attribution; own question explicitly names plague.",
+      "allocation": [
+        8,
+        7
+      ],
+      "scoring": "Two development units, full historian-focused evidence paragraph.",
+      "filingDemand": "Athens at War / Thucydides as historian"
+    },
+    {
+      "ref": "Topic1(ii)(a)",
+      "marks": 40,
+      "boundary": "Whole separately marked account of Mantinea; do not split three rubric components into separate cards.",
+      "allocation": [
+        10,
+        20,
+        10
+      ],
+      "scoring": "Three named published components: Line-up10, Progress20, Conclusion10. Full guidance continues from PDF3 to4; preserve overlap/right-wing quotation, commanders and emphasis.",
+      "filingDemand": "Athens at War / Mantinea"
+    },
+    {
+      "ref": "Topic1(ii)(b)",
+      "marks": 10,
+      "boundary": "Separate significance for King Agis, self-contained question names Mantinea.",
+      "allocation": [
+        10
+      ],
+      "scoring": "Full exact single indicative answer paragraph.",
+      "filingDemand": "Athens at War / Mantinea and Agis"
+    },
+    {
+      "ref": "Topic1(iii)",
+      "marks": 50,
+      "boundary": "Whole critical discussion retaining complete Bury and Meiggs quote. No two rival-views cards.",
+      "allocation": [
+        13,
+        13,
+        12,
+        12
+      ],
+      "scoring": "Four development units with entire discussion-not-facts instruction and paragraph; must engage with nothing in enterprise itself and extent of Nicias responsibility.",
+      "filingDemand": "Athens at War / Sicilian Expedition"
+    },
+    {
+      "ref": "Topic1(iv)",
+      "marks": 50,
+      "boundary": "Whole significance of Persian role in final war phases, not a series of factual subquestions.",
+      "allocation": [
+        17,
+        17,
+        16
+      ],
+      "scoring": "Three development units; preserve discussion-not-facts instruction and complete paragraph. Original scheme ends Persian fleet; preserve published wording rather than silently correcting historical claim.",
+      "filingDemand": "Athens at War / Persian intervention"
+    }
+  ],
+  "wholePaper": "Six50mark questions from four chosen topics according to group distribution. This does not aggregate independently marked subparts or replicate combinations. Topic1 total question alternatives are not a required200-mark task.",
+  "sourceOnly": true,
+  "proposalPrepared": false,
+  "runtimeAccepted": false,
+  "disclosureAt": "2026-12-03T15:08:41.487448+00:00"
+}

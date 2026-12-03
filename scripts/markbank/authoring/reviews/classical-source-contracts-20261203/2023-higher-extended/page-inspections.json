@@ -1,0 +1,65 @@
+[
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "pdfPage": 14,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-14.png",
+    "imageSha256": "f7caf85f44340e7180a135774ee42b36852781261d95d113c9c0acb834410fe0",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "pdfPage": 15,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-15.png",
+    "imageSha256": "1cec4d553255ce8ddc6d056f3b357819db3997c0c3dc524b7bdf7b155d783aaa",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "pdfPage": 20,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-20.png",
+    "imageSha256": "e9de3704e45b116163b9db56b3366e0e7da0df7259e73b0308b5c158a625c20e",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+    "pdfPage": 13,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-13.png",
+    "imageSha256": "2c48258cd73686d6304ab1b83156fad7d8db620f424f8a72fc2c203091aba110",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+    "pdfPage": 14,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-14.png",
+    "imageSha256": "e2a753bb4dbdad99043fe0219962fde3544de4082dc3296a63cf1f01c13c727b",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+    "pdfPage": 15,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-15.png",
+    "imageSha256": "f7a293c5c8fbeca8c6ef26f35a0eebd94b96f81bd3ea2bbdac091d773bdde87c",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:56:46.183076+00:00"
+  },
+  {
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+    "sourceSha256": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+    "pdfPage": 3,
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-03.png",
+    "imageSha256": "2523069dc6e5bc8b02108428bc26ac01c3ed9843a28993fc2c21dbcfbcf66385",
+    "actuallyInspected": true,
+    "inspectionCompletedAt": "2026-12-03T09:58:16.893562+00:00"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T08:55:06.313837+00:00",
+  "frozenBeforeOpeningAuthorFilingsOrCards": true,
+  "sourcePagesActuallyViewed": [
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-16.png",
+      "sha256": "dd4ba1d491ab8aad7ebc203e9cabc2751aecc70cdb65ecb7110929b4337beca5"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-17.png",
+      "sha256": "1ab92a3792183bf590ecc3a205baf768d85c57283d4586defe3cf79ca6039cda"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-11.png",
+      "sha256": "ee5e87fe271c918a37749be9311ca65820d13037505eccbe0008f522b75409bd"
+    }
+  ],
+  "task": "2023 Ordinary Q11(a)",
+  "boundary": "One printed choice: select Image Y or Image Z and name its four labelled architectural elements. One 20-mark card, not two 20-mark cards or eight independent image-label cards. Four published 5-mark elements within the selected image. Q11(b) is separate and not included.",
+  "displayedHeadings": [
+    "classical-studies-ordinary-greek-drama",
+    "classical-studies-ordinary-temples"
+  ],
+  "canonicalTopics": [
+    "classical-studies-1-1",
+    "classical-studies-3-1"
+  ],
+  "filingReason": "The Theatre of Dionysos structure belongs to Context of Greek Tragedy/Greek Drama; the explicit alternative is the Parthenon under Temples. Preserve both routes for the one choice card.",
+  "sourceRequirements": [
+    "Complete labelled Y and Z images, titles and numbered arrow endpoints",
+    "Exact printed choose-Y-or-Z instruction and each i/ii wording",
+    "Four response positions and all alternative accepted terms per selected label",
+    "Shared published acceptance of valid English term or description; 4 x 5 marks",
+    "Preserve source inconsistency calling choices (a)/(b) in the scheme while paper calls them (i)/(ii)",
+    "Keep full-question 50 marks separate from this part 20 marks",
+    "Purple band in Image Z is present in the original inspected page and must not be retouched"
+  ],
+  "limitations": "STATUS disclosed source rendering issue and scheme lettering mismatch before this freeze; neither is claimed a blind discovery. No proposed card or author filing opened yet."
+}

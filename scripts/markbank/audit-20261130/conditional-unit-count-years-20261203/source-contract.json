@@ -1,0 +1,210 @@
+{
+  "at": "2026-12-03T13:20:20.213642+00:00",
+  "sourceOnly": true,
+  "status": "OWN_YEAR_SOURCE_BOUND_FIXTURES",
+  "baseAcceptedImplementation": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "baseWholeVisualEvidence": "96d33c96d",
+  "fixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+  "onlyAddedField": "conditionalMarks on the four selected source objects; all original fields, order, markings, context, quotations, source regions and filings retained exactly.",
+  "sources": [
+    {
+      "year": 2024,
+      "selectedCardIds": [
+        "clas-2024-hl-q14",
+        "clas-2024-hl-q16"
+      ],
+      "sourceProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/cards-source-proposal.json",
+      "sourceProposalSha256": "cfaefc6b306b6df9f8d8810768efa410c862cd29980055721fd3ede3c29f8cb9",
+      "reviewedPredecessorSha256": "125af0f98032eb5b1fde4f40aa6d0f8f080841d4d1164be5cb8963ff03e5dd58",
+      "peerSourceSha256": "e15fc5e194bfd0975a1516841164d3bd8acbb78d4c9d5ec03556108c13aa7361",
+      "referenceOnlySuccessorVerified": true,
+      "sourcePDFs": [
+        {
+          "kind": "paper",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2024/LC008ALP000EV.pdf",
+          "sha256": "f12c286ded053913fb009e3abb5383e17a851f2116fc15a59e413dd4f53f7ea9",
+          "pages": [
+            14,
+            15,
+            20
+          ]
+        },
+        {
+          "kind": "scheme",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008ALP000EV.pdf",
+          "sha256": "2fcf376f9e7d9ca72e55a207d492a245c865684e51a14dae23eec3d34fe096c8",
+          "pages": [
+            3,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "auditActuallyViewedOriginalPages": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/paper-20.png",
+          "sha256": "c0ba774080b61dbdc15e1c7bc562e1706acb19e51eb6d3214da40c61fc8da446",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/scheme-13.png",
+          "sha256": "c380452c081eb92d687fe4a4878928d0f57e164dcc764e7d7338b21dca9ba213",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/scheme-14.png",
+          "sha256": "7c4eed03e42396748af076ade64c9bd49d69aced3f50ee40b9aab77cfcd37695",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/scheme-15.png",
+          "sha256": "7b64be9c53d776b87cc92bf086b9e8f07d2fc331fcb73fb343d432361dd4dafa",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/scheme-03.png",
+          "sha256": "1766402c9a1ddf89d91495c7b50d81e79a390683b4c0eee16c62b0de08b3c12a",
+          "actuallyViewedByAudit": true
+        }
+      ],
+      "ownQualityMaximum": 10,
+      "sourceText": "NB: Subdivided questions, such as Question 14 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
+      "sourceConditionPDFPage": 13
+    },
+    {
+      "year": 2025,
+      "selectedCardIds": [
+        "clas-2025-hl-q12"
+      ],
+      "sourceProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/cards-source-proposal.json",
+      "sourceProposalSha256": "17312d5b4cac1f341f2b875f9b1e0ef827221496e6e48837e2a0270193ac2795",
+      "reviewedPredecessorSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+      "peerSourceSha256": "80a164fac7f08fe24e98d73e3936de27bc06e173265c091cc66bf9b0cde1e90a",
+      "referenceOnlySuccessorVerified": true,
+      "sourcePDFs": [
+        {
+          "kind": "paper",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+          "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+          "pages": [
+            16,
+            18,
+            23
+          ]
+        },
+        {
+          "kind": "scheme",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+          "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+          "pages": [
+            3,
+            11,
+            12
+          ]
+        }
+      ],
+      "auditActuallyViewedOriginalPages": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/paper-23.png",
+          "sha256": "6bbc14fd998498ceec85b43bee696c22d99824a82567871b01528f92b657ed9b",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/scheme-11.png",
+          "sha256": "4350c0c0058e2892204161316c0524bdac0e9b71331d029aca3f61767e26cfa5",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/scheme-12.png",
+          "sha256": "0c8fd73cd90cd408e50c583a1647ba1c1e3ee0f87222da299f883290b11c73f0",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/scheme-03.png",
+          "sha256": "5b8bf633f3c55789d4ffe7221da8bf9b6b480518194d36ba1076ecb155acee42",
+          "actuallyViewedByAudit": true
+        }
+      ],
+      "ownQualityMaximum": 12,
+      "sourceText": "NB: Subdivided questions, such as Question 12 in this examination paper:\n• Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered\nabove the Low Quality range\n• Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
+      "sourceConditionPDFPage": 11
+    },
+    {
+      "year": 2026,
+      "selectedCardIds": [
+        "clas-2026-hl-q15"
+      ],
+      "sourceProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/cards-source-proposal.json",
+      "sourceProposalSha256": "88ea099f73b2b5ab4d939925d9f8a0de64895a2c153ff18381b2451413a29e84",
+      "reviewedPredecessorSha256": "8441e851a0ced9f2b2b58cae33daab8a4fdff2d42229020062da3f015fe9cfde",
+      "peerSourceSha256": "fc24aed500ff57e7fca005988a1b48811032455ec934710358470ec1519f49a8",
+      "referenceOnlySuccessorVerified": true,
+      "sourcePDFs": [
+        {
+          "kind": "paper",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2026/LC008ALP000EV.pdf",
+          "sha256": "c6559c29f745bb561bbfebe14db7543a8aa0910e6bf30d15e1a4109702e67618",
+          "pages": [
+            17,
+            18,
+            24
+          ]
+        },
+        {
+          "kind": "scheme",
+          "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008ALP000EV.pdf",
+          "sha256": "10c44004ee415e7918ee760f5ab3d9032238ceef7b89aedc13232a25c9e2e9cc",
+          "pages": [
+            3,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "auditActuallyViewedOriginalPages": [
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/paper-24.png",
+          "sha256": "39e68de5cdc8bc07950baf244b6dd3b16bd26ae193d73f2afc8d5415eeca032d",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/scheme-12.png",
+          "sha256": "51900238322eed98abfb04c74ba136dd46bca1693a257b8ac9d249eeed6f5b39",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/scheme-13.png",
+          "sha256": "f4d592b4e99015433fb4fde399ddb7d879e99c22ddd142c10024f2bfdbbab3d7",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/scheme-14.png",
+          "sha256": "b16ec790091888191527cbecf7cdfe8a447c4ea3587564fead368593284e6ed8",
+          "actuallyViewedByAudit": true
+        },
+        {
+          "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/scheme-03.png",
+          "sha256": "a1f3e6aa55f64a8b91274f6572ab9a10cf904d21b1db33880375d0bf19c657a8",
+          "actuallyViewedByAudit": true
+        }
+      ],
+      "ownQualityMaximum": 10,
+      "sourceText": "NB: Subdivided questions, such as Question 15 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway that it is not counted twice.",
+      "sourceConditionPDFPage": 12
+    }
+  ],
+  "auditOriginalPagesActuallyViewed": 14,
+  "observations": [
+    "2024 Q14 retains god/goddess significance and full Horace Odes/Epodes divine-will/human-responsibility/fate task. Q16 retains full Tacitus quotation and both Roman spectacle and modern Irish comparison parts. Own incomplete quality10.",
+    "2025 Q12 retains civilised/barbarian concept and at-least-one-text discussion with any-four-strands choice. Own unit bands15/13–14/11–12/3–10 and quality18–20/13–17/1–12; incomplete total57 from three15 units plus quality12.",
+    "2026 Q15 retains architectural design of Parthenon OR Pantheon and significance of that SAME selected temple. Own incomplete quality10, full unit bands14–15/12–13/10–11/3–9, structured Good Quality wording and published support of wording retained.",
+    "All inspected schemes preserve unit extensions OR new point alternatives, all combined H1–H6–8 descriptors through last sentence, zero annotation, and no-double-count condition."
+  ],
+  "remaining": [
+    "Component and canonical compiler checks",
+    "Approved-design own-card browser and complete visual review",
+    "Authoritative content import, latest-main CI and live proof"
+  ]
+}

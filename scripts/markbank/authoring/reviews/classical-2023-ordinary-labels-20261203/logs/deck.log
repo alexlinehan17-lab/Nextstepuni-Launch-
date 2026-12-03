@@ -1,0 +1,6 @@
+Classical Studies: built 699 cards, dropped 0
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt
+  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question
+  higher: 309 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 390 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-03T15:15:57.746327+00:00",
+  "status": "ARTIFACT_SOURCE_BINDING_PASS_NOT_VISUAL_ACCEPTANCE",
+  "head": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "qa": "11482d5b5b7134a78a9d51872a9cebd4ce454ce2",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "packs": {
+    "higher": {
+      "archiveSha256": "c2791cc246e90341cf9b2e4eff567a96a226ac67c33cc278344058814f8d9ff4",
+      "resultsSha256": "bc312c2501526eea86c986946539e46093c147f02d30c1a8e1aa3b2656865aaf",
+      "frameFiles": 26,
+      "sourceOverlays": 11,
+      "cases": 32,
+      "cards": [
+        "clas-2024-hl-q14",
+        "clas-2024-hl-q16",
+        "clas-2025-hl-q12",
+        "clas-2026-hl-q15"
+      ],
+      "imagesVerified": 1182,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 16,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    }
+  },
+  "allFourHigherCanonicalQaObjectsMatchIndependentSourceHashes": true,
+  "scope": "Higher only: all32 case outputs, all image hashes,26 approved frame files,11 exact release input overlays and all4 Higher canonical QA objects independently bound. Every Higher task has normal and Study in phone/laptop light/dark. Ordinary failed and remains unaccepted. Screens not accepted by hash inspection alone."
+}

@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T15:22:27.063Z",
+  "base": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "authoredBefore": 727,
+  "authoredAfter": 731,
+  "all727PriorIdsConceptIdsAndOrderPreserved": true,
+  "exactUnrelatedPriorCompleteObjectsAndOrder": 715,
+  "exactNewSourceCards": 4,
+  "exactRepairedSourceCards": 12,
+  "priorFilingsOutsideRepairsUnchanged": 715,
+  "authoredCoverageCounts": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "coversAsks": 3
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "coversAsks": 3
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2024-hl-q14",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "coversAsks": 2
+    }
+  ],
+  "allOtherDecksUnchanged": true,
+  "rows": [
+    {
+      "level": "higher",
+      "before": 329,
+      "after": 333,
+      "sourceSha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8"
+    },
+    {
+      "level": "ordinary",
+      "before": 398,
+      "after": 398,
+      "sourceSha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df"
+    }
+  ],
+  "independentReview": "PENDING",
+  "approvedDesignReview": "PENDING",
+  "liveAccepted": false
+}

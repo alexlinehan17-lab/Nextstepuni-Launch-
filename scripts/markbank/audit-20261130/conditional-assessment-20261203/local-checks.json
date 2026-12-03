@@ -1,0 +1,103 @@
+{
+  "at": "2026-12-03T10:33:03.440501+00:00",
+  "status": "PASS_SOURCE_AND_LOCAL_IMPLEMENTATION_ONLY",
+  "baseline": "55cd9fb95fa6fb01781bf38c746915d27e8714dd",
+  "files": {
+    "components/MarkBank/SessionScreen.tsx": "6fb366f830f30e9ac1fc556e5930ddb7e48361bc3b62e49ececc9e16433a77bc",
+    "types/markBank.ts": "77ca0deeed70906cd7e07dbade079acbb3d66d064529df68f159dc419e091fb6",
+    "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
+    "utils/markBankConditionalMarks.mjs": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
+    "test/conditionalAssessment.test.tsx": "9c10ede3676d61aac43da43c91fcd0ca7a27c5c9d1b91f1be92b9c243cacbe62",
+    "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f"
+  },
+  "tests": {
+    "broadBeforeSharedCheckbox": {
+      "suites": 12,
+      "passed": 391,
+      "failed": 0
+    },
+    "finalSharedCheckbox": {
+      "suites": 1,
+      "passed": 30,
+      "failed": 0
+    }
+  },
+  "finalApplicationTypes": "PASS (8 GiB)",
+  "finalTestTypes": "PASS (12 GiB)",
+  "finalScopedLint": "PASS",
+  "compiler": {
+    "existingFullObjectsAndOrderExact": 686,
+    "addedProposals": 5,
+    "conditionalProposals": 4,
+    "validBuilt": 691,
+    "validDropped": 0,
+    "rejects": [
+      "invented condition absent from scheme",
+      "invalid lower cap",
+      "one requirement only"
+    ]
+  },
+  "generatedProductionChanges": false,
+  "logs": [
+    {
+      "path": "/tmp/markbank-conditional-final-tests-20261203.log",
+      "sha256": "e6d5a9ec14279646e4d5c1de8b87eab5feb4d4534dcd6cc1281444a2a6148f71"
+    },
+    {
+      "path": "/tmp/markbank-conditional-shared-checkbox-tests-20261203.log",
+      "sha256": "7dcf68026898b1e81c9650096af12a2cd54c0c4a4a999e8c8db09a4f6794c4d2"
+    },
+    {
+      "path": "/tmp/markbank-conditional-shared-checkbox-app-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "/tmp/markbank-conditional-shared-checkbox-test-types-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-conditional-shared-checkbox-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/markbank-conditional-final-compiler-preservation-20261203.log",
+      "sha256": "8d408843774f944b835ab92a9663a279087c2c6d1bb9e824a47e31f8e2ec907c"
+    },
+    {
+      "path": "/tmp/markbank-conditional-negative-compiler-final-20261203.log",
+      "sha256": "a18d955f58ab45e75ba6f3dc77902c6c68fddf85f954e96840e29c0e93865ba5"
+    }
+  ],
+  "retainedFailures": [
+    {
+      "name": "initial component cases",
+      "path": "/tmp/markbank-conditional-initial-20261203.log",
+      "reason": "Fixed own-part label extraction; animation-aware assertions and correct existing Study grade expectation."
+    },
+    {
+      "name": "first broad successor",
+      "path": "/tmp/markbank-conditional-successor-20261203.log",
+      "reason": "Confirmation claims were omitted from row scoring; propagated explicitly, then focused and broad successors passed."
+    },
+    {
+      "name": "first negative compiler harness",
+      "path": "/tmp/markbank-conditional-negative-compiler-20261203.log",
+      "reason": "Builder diagnostics use stderr; harness now captures both streams."
+    },
+    {
+      "name": "second negative compiler harness",
+      "path": "/tmp/markbank-conditional-negative-compiler-successor-20261203.log",
+      "reason": "Builder truncates sample failure messages; assertion now matches the complete stable diagnostic prefix and independently checks the invalid card is absent."
+    }
+  ],
+  "scope": [
+    "2023 Ordinary Q12,13,14,16: 15/10 lower caps, 30/20 after both own-part confirmations.",
+    "Q11b retains its own 30 marks and no conditional gate.",
+    "Only fixtures carry metadata; no authored production cards changed.",
+    "Scalar limits are per-sitting data. Higher maximum-three-of-four-unit scoring is NOT implemented by this contract."
+  ],
+  "remaining": [
+    "Approved phone/laptop light/dark screenshots and source-reader validation",
+    "Final main integration, required CI, serialized deployment and live verification"
+  ]
+}

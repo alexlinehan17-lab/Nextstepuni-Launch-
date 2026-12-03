@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-03T18:21:32.660102+00:00",
+  "status": "PASS_SOURCE_IMPLEMENTATION_COMPILER_AND_WHOLE_APPROVED_DESIGN_NOT_LIVE",
+  "implementation": "31472fa911ddff66b4f76e8c5f96884cc948c650",
+  "qa": "d087747320e45c020759a496e2ad38faa4116b2d",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "approvedReaderBaseline": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "run": 47163242970,
+  "job": 144456213750,
+  "artifact": 15753574814,
+  "archiveSha256": "dda7174a46dac4304ddf8bbd6fa0500ac6188c0b02ec9a8a473d94a90eb72f28",
+  "resultsSha256": "e1e382a39b9cd2dbf1739bb1923fd411601bc5ccd99f2887351215a59449e19e",
+  "actualVisualReview": {
+    "sheets": 190,
+    "distinctImages": 540,
+    "rawImages": 1434,
+    "exactDuplicates": 894,
+    "imageTreatment": "Unscaled native pixels pasted with filename captions; no screenshot resampling or content editing.",
+    "coverage": "All five cards in normal/Study, phone390 and laptop1280, light/dark. Complete original paper and scheme readers, phone fit/200% both pan edges and all vertical sweeps. Whole question/guidance/control sweeps; untouched, last allocation pending, explicit zero, partial and full marks."
+  },
+  "findings": [
+    "No new visible defect in the whole captured run. All guidance and scoring controls accessible; selected values clear; zero distinguished from unfinished.",
+    "2010 all-events/combined-treatment instruction retained. Four2011 neutral instructions preserve each original contract; allocations are not invented prices for individual examples.",
+    "Both reported geometry failures were harness-only: transparent approved hit-area and intentional source-title ellipsis. Exact bounded fixes independently reviewed; deliberately overflowing content still rejected. Original failures retained."
+  ],
+  "binding": {
+    "archiveFiles": 1436,
+    "frameFiles": 24,
+    "sourceFiles": 4,
+    "applicationFiles": 3,
+    "exactOverlayHunks": 6,
+    "fullCanonicalCards": 5,
+    "caseTuples": 40,
+    "rawImageHashes": 1434,
+    "allCurrentSourceAndQaFilesMatchImmutableCommits": true,
+    "allApprovedLocalLogsRehashed": true
+  },
+  "sourceAndCompiler": "Source31472 tests355/8suites and app8/test12 types/lint passed; isolated canonical700 to704, all700 previous whole objects/order unchanged, three malformed contracts rejected. Committed local/compiler/source receipts retained.",
+  "readerProvenance": "SourceMaterialReader retains accepted090626 bytes. Its dialog markup and source-reader-7.css agree with55f6;55f6 additionally carries embedded/transcript/retry/source-file features unused by these source readers. The rendered reader is checked for approved Diatype17px/close-first44px geometry in every open.",
+  "independentReview": "Implementation b657, both harness successors1e27/0c40, official artifact a313 and actual32-image peer2e4b read and hash verified. Independent whole closure may now bind this owner receipt; no new independent full-browser run claimed.",
+  "evidence": [
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocations314-independent-implementation-review-20261203.json",
+      "sha256": "b657effbd3e1c428783552cfdd6629ce23bf700da2a9efb2277c512e4ea767c1"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocations872-independent-harness-successor-review-20261203.json",
+      "sha256": "1e27e4c052a8369b35e9290040dcd11ac767924670d37bb83c385fc2e69d4a32"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-independent-harness-successor-review-20261203.json",
+      "sha256": "0c40e546e477190258772e6d04ec97fb50f470dd4d09de1eb2347aec4bb80c01"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-independent-artifact-binding-20261203.json",
+      "sha256": "a313b75f4dd7c28cef78657ece0c22d23f377c551f4ebd188c3821831f4dce9c"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/published-allocationsd087-peer-actual-visual-20261203.json",
+      "sha256": "2e4b39a009b67457a6bc9c69a9432dfb74c235e2b3dca9fc4d2a45c31eeaaf26"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/native-image-manifest.json",
+      "sha256": "250f3384db69aa815a7dc860692d00353b608c5848ef1e98923f4a031dd42654"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/official-job.log",
+      "sha256": "64fb4e4c2940b1215905941860fe828489477d2103fed6df9eb193b330bf0d75"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/published-allocations-2011-20261203/approved-design-d087/results.json",
+      "sha256": "e1e382a39b9cd2dbf1739bb1923fd411601bc5ccd99f2887351215a59449e19e"
+    }
+  ],
+  "next": "Classical may integrate source31472 (or its evidence-only successor) for these four exact2011 fixtures; preserve approved frame. Final current-main canonical/runtime preservation, required latest-head CI and owner/independent live proof remain required. Do not merge QA/design branch. Later descriptors/five-allocation contracts are outside this acceptance.",
+  "limitations": "Local/CI browser evidence, not authenticated production or native-device proof. No source cards imported into production by this implementation commit. Whole acceptance is limited to the exact five canonical fixtures and shared two-to-four allocation implementation."
+}

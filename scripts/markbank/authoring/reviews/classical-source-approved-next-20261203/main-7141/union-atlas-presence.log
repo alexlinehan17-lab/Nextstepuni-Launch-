@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Release-20261202
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  12:42:54
+   Duration  24.47s (transform 21.15s, setup 56ms, import 1.74s, tests 22.21s, environment 394ms)
+

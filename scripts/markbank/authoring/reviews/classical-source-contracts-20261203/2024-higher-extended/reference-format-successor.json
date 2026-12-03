@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T12:06:47.815619+00:00",
+  "status": "INDEPENDENT_REFERENCE_METADATA_REVIEW_REQUESTED",
+  "predecessorSha256": "125af0f98032eb5b1fde4f40aa6d0f8f080841d4d1164be5cb8963ff03e5dd58",
+  "successorSha256": "cfaefc6b306b6df9f8d8810768efa410c862cd29980055721fd3ede3c29f8cb9",
+  "changes": [
+    {
+      "id": "clas-2024-hl-q11b",
+      "field": "questionRef",
+      "before": "2024 HL Q11b",
+      "after": "2024 HL Q11(b)"
+    }
+  ],
+  "scope": "Only questionRef metadata parentheses. Original questionText, source words, all rows/guidance/marks, identity, filings, source bindings and order unchanged. Canonical coverage grammar accepts Q11(b), not Q11b. No parser relaxation requested."
+}

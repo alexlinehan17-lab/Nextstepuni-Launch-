@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-03T17:30:06.296883+00:00",
+  "status": "CANONICAL_GENERATED_FILES_EXPLICITLY_STAGED_AND_INDEX_VERIFIED",
+  "failedPredecessorHead": "5f7c4dc0c1219d63202a0f3c6de6b9e91adc6cab",
+  "acceptedRuntimeHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "mainIntegratedOnce": "2e2583e0380c43573fccb0b82b3e88f8df1947e0",
+  "failure": "Merge resolution seeded generated files in the index from incoming main. Canonical regeneration restored correct accepted731-card bytes on disk; staging based on git diff HEAD omitted files whose disk bytes matched pre-merge HEAD. The merge commit consequently retained stale727-card index entries. Previous local acceptance binds disk only and does not establish correctness of5f7c committed runtime.",
+  "correction": "Explicitly stage all seven canonically rebuilt outputs; verify every index blob against disk and accepted8b4e. No generated output was hand-merged. Immutable successor will be verified after commit, before push and independent review.",
+  "independentHold": {
+    "file": "classical515-5f7c-pushed-generated-mismatch-hold-20261203.json",
+    "sha256": "895305151b7cdc43b68684909fae30cb0336f2ec95d8ce6b02887aca5fef1448"
+  },
+  "previousDiskChecks": {
+    "file": "../acceptance.json",
+    "sha256": "ef3c354ce134e8efb1f9c00a977607abbbab58125c8ffda578cab4094087cea9",
+    "rawLogsRehashed": 13,
+    "distinctTestsPassed": 1179,
+    "suites": 53,
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "scopedLint": "PASS",
+    "notRerunReason": "The seven disk files are byte-identical to the files already exercised by these checks. This correction changes staging only."
+  },
+  "generatedFiles": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "sha256": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "sha256": "4b33845cf299e832030ab6d802d12e5ea80feb9e8ba424ae0ae3cbe29501f7df",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "sha256": "6097ee6714fcced725d344e50f1e26de0bf37a2c84db5ed57511afd465d7b0ba",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "sha256": "3116aea529268ad5776dc53b27b9e77c1718975152b64e14bed5737239395965",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "sha256": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "sha256": "70872ae936d91559f2724b1e54f56985f339aca7caa9e7b27d8ea12a5662a2b5",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "sha256": "103e2f2f088fe6cb7adbf988ea0e52ae45b4dfcb3f0ba155934517264f29b381",
+      "exactAcceptedHead": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+      "diskUnchangedSinceSuccessfulLocalChecks": true
+    }
+  ],
+  "canonicalCards": 731,
+  "requiredCI": "PENDING_CORRECTED_LATEST_HEAD",
+  "independentCommitBinding": "PENDING",
+  "release": "Wait for513 owner and independent live closure; latest-head required CI and corrected independent binding."
+}

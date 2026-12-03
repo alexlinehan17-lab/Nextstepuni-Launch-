@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-03T09:33:37.078625+00:00",
+  "status": "SOURCE_TO_DIAGRAM_SCHEMA_EQUIVALENCE_PASS",
+  "originalReview": "source-review.json",
+  "originalReviewSha256": "e745d40ed36875fe030b21ea14736608c283a80adace3e18bcba5802498257f8",
+  "predecessorProposalSha256": "9b85004d7401853385cf596cc9dd50fcfe24d95b5c3fcc97c181417b9f3f9b1c",
+  "successorPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Labels-20261203/scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/cards.json",
+  "successorSha256": "db1022a3f304d23de0d18bb309451d54d3a159ea8616b0648b66f7e9531be498",
+  "comparison": "Exact full-object equality after moving questionFigureKey to figureKey, removing false questionFigureIncludesPrompt and adding four labelKey items from the exact published rows. Every numbered label is asked; no duplicate questionFigure.",
+  "ids": [
+    "clas-2023-ol-q11ai",
+    "clas-2023-ol-q11aii"
+  ],
+  "examPartMarks": 20,
+  "alternativePracticeCards": 2,
+  "routeMarks": [
+    20,
+    20
+  ],
+  "allSourceWordsRowsMarksIdentityFilingsAndOrderExact": true,
+  "allEightPreviouslyInspectedSourceRegionHashesUnchanged": true,
+  "runtimeAccepted": false,
+  "releaseAccepted": false,
+  "pending": "Canonical/runtime label interactions, current approved frame in four modes, latest-head CI and live proof remain owner gates."
+}

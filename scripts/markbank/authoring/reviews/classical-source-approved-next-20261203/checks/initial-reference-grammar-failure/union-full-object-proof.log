@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-03T12:04:12.110Z",
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "authoredBefore": 699,
+  "authoredAfter": 718,
+  "exactPriorCompleteObjectsAndOrder": 698,
+  "authorizedRepairIDs": [
+    "clas-2024-ol-q10a"
+  ],
+  "exactNewSourceCards": 19,
+  "priorFilingsUnchanged": 698,
+  "allOtherDecksUnchanged": true,
+  "rows": [
+    {
+      "level": "higher",
+      "before": 309,
+      "after": 321,
+      "sourceSha256": "9cd2f7477fc2448e063132e2182417e9a4ccd7840040fc929e933d97d51dfd13"
+    },
+    {
+      "level": "ordinary",
+      "before": 390,
+      "after": 397,
+      "sourceSha256": "862a0a2ae729d4c404abb6e1b368cab678b81472d8bfa55e8a48293f4554a6aa"
+    }
+  ],
+  "independentReview": "PENDING",
+  "approvedDesignReview": "PENDING",
+  "liveAccepted": false
+}

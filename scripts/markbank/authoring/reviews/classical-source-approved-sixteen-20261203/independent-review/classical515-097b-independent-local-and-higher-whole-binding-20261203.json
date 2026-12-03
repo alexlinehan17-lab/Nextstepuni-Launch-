@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T15:40:20.160799+00:00",
+  "status": "PASS_EXACT_CORRECTED_RUNTIME_LOCAL_EVIDENCE_AND_HIGHER_OWNER_WHOLE_BINDING",
+  "head": "097bba85fe5e6681edf80f77c230770d0c686029",
+  "predecessor": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "nonEvidenceChangedPaths": [
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/classical_source_approved_sixteen_20261203.py",
+    "scripts/markbank/coverage-baseline.json",
+    "test/classicalSourceApprovedSixteen.test.tsx"
+  ],
+  "controlsAndHigherWholeObjectsUnchanged": true,
+  "ownerLocalReceiptSha256": "7cd44f8165967b559043570f329d4547a25f25132bd73e39b00c4939425a3789",
+  "rawLogsBound": [
+    {
+      "file": "checks/coordinate-successor/union-atlas-presence.log",
+      "sha256": "294fb5d907c3fff507b77bb1265d2d545642a7e65cbcae0b001c859a0ff8a78f"
+    },
+    {
+      "file": "checks/coordinate-successor/union-deck.log",
+      "sha256": "a0a8dcd44b5e23eb18158a13d40aecd3e6cd8541c9dd5ef9ff5bd3575f526e49"
+    },
+    {
+      "file": "checks/coordinate-successor/union-atlas.log",
+      "sha256": "e533c1adf886b2e8d98149377a74ec0474a2c2822eae6cbe5c90aada0234a840"
+    },
+    {
+      "file": "checks/coordinate-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "checks/coordinate-successor/union-full-object-proof.log",
+      "sha256": "eccaa2eb3266b4bd3bbc639b86ca73b7f07587efa6271a47e0583306b908b86d"
+    },
+    {
+      "file": "checks/coordinate-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "checks/coordinate-successor/union-tests.log",
+      "sha256": "a8c00014a9e13910ea115ea8dd3e6d0f8b8bc43ed0a3faa5e5120f71568e603c"
+    },
+    {
+      "file": "checks/coordinate-successor/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "checks/coordinate-successor/union-baseline.log",
+      "sha256": "6243447a955626cdb87257b7d77beddd517773f8d176db0567cfa54ad5b66be4"
+    },
+    {
+      "file": "checks/coordinate-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    }
+  ],
+  "ownerChecksBound": {
+    "affectedTestsPassed": 306,
+    "affectedSuites": 4,
+    "distinctCurrentTestsPassed": 883,
+    "totalSuites": 30,
+    "skipped": 0,
+    "basis": "Previous871 distinct tests passed, with all four affected suites rerun (306 including twelve new positive crop-extent checks); other26 suites and all application controls unchanged.",
+    "applicationTypes": "PASS8GiB",
+    "testTypes": "PASS12GiB",
+    "lint": "PASS_changed_test",
+    "baseline120": "Expected incomplete subject, no completion claim."
+  },
+  "runtimeReceiptSha256": "5d2b8486b8fcd73c86b229fc2ef0896c1fe482734a33aabdf29e5e1141d8fb6c",
+  "commitBindingSha256": "406a8f97ded0d043a6f10a5404d4fa726809b840dfdf3b59c94ec687c0274482",
+  "sourceCaptureSha256": "32cb6501857477416e21e0beaa911772d0a6c360f786aef8a167dee9a613ed40",
+  "ownerHigherReceiptSha256": "e44a4c35b540f189bef21646de28c5ae8e8f14d7c6c0f6692a9aee8c53536d6f",
+  "higherVisual": {
+    "manifestSha256": "6c23b86d0eef12c4f290404ac882d3e99f410b0df23828008e5ab8c58596882f",
+    "resultsSha256": "bc312c2501526eea86c986946539e46093c147f02d30c1a8e1aa3b2656865aaf",
+    "cases": 32,
+    "rawImages": 1182,
+    "distinctImages": 956,
+    "priorActuallyViewedExactInherited": 954,
+    "priorNativeSheetsRehashed": 347,
+    "newOwnerNativeSheets": 1,
+    "newImagesPreviouslyActuallyViewedByServing": 2,
+    "allImageRecordsAccounted": true
+  },
+  "scope": "Source correction and owner test evidence independently bound. Owner Higher whole review inherited from exact actually-viewed prior sheets and two new images; own bounded22 visual sample remains separate. No fresh screen view or fresh test run claimed here. Ordinary48-case actual whole/peer visual, current-main/latestCI and serialized live proof remain open."
+}

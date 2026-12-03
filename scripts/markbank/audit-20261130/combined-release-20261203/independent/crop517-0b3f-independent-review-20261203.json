@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-03T16:25:37.602Z",
+  "status": "PASS_INDEPENDENT_517_IMMUTABLE_INVENTORY_AND_NO_WRITE_FAILURE_PATH",
+  "head": "0b3f27654f4041ab89508e761b7686ebab6798ac",
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "stats": {
+    "authored": {
+      "files": 266,
+      "sources": 2599,
+      "regions": 3287
+    },
+    "runtime": {
+      "cards": 81641,
+      "sources": 7203,
+      "regions": 9445
+    }
+  },
+  "decks": 95,
+  "runtimeDependencies": 251,
+  "completeDeckObjectsExactOwnerInventory": true,
+  "sourceHashesExact": true,
+  "localLogHashesVerified": 8,
+  "historical27": {
+    "negativeExtentRejected": 20,
+    "positiveButWrongNotDetectable": 7,
+    "allCorrectedEndpointsAccepted": true
+  },
+  "incomingCorrected515": {
+    "sources": 32,
+    "regions": 97
+  },
+  "compilerFailures": [
+    {
+      "field": "sourceMaterial",
+      "status": 1,
+      "stderrSha256": "c13661ac5fd47bdbf30eecb5a12a15510cccdb64229ed0c7e0b5a896df69062c",
+      "writeAttempt": false,
+      "error": "Error: serving517-invalid-sourceMaterial: sourceMaterial.regions[0] must use [x0, y0, x1, y1] with positive width and height"
+    },
+    {
+      "field": "additionalSourceMaterials",
+      "status": 1,
+      "stderrSha256": "5da489f5e32a1bd3bd2fc0124a47d48013611ac2e5b1ed41fb9824d8d30148c7",
+      "writeAttempt": false,
+      "error": "Error: serving517-invalid-additionalSourceMaterials: additionalSourceMaterials[0].regions[0] must use [x0, y0, x1, y1] with positive width and height"
+    },
+    {
+      "field": "solution",
+      "status": 1,
+      "stderrSha256": "095554f7e35271553a6ac436cfbb945c44cdd10a51443f2af28705db3fcc9bc1",
+      "writeAttempt": false,
+      "error": "Error: serving517-invalid-solution: rubric.solution.regions[0] must use [x0, y0, x1, y1] with positive width and height"
+    }
+  ],
+  "limits": [
+    "Geometry is not source-content or visual acceptance;7historicalwrongXYWH rectangles still form positive endpoints and cannot be identified geometrically.",
+    "The new preflight governs the generic cards pipeline. Existing PE early delegated generator is outside this failure-path proof; Business rubric.schemeRegions uses its adapter and is not directly scanned as a named sourceMaterial object.",
+    "No content/runtime/style mutations or new UI claim. Finalmain inventory must be regenerated to include intervening Classical/Business releases, with latestCI/serializedrelease."
+  ]
+}

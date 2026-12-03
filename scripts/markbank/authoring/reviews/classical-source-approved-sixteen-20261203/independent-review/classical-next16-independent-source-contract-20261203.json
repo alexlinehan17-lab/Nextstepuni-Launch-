@@ -1,0 +1,230 @@
+{
+  "at": "2026-12-03T14:51:28.269465+00:00",
+  "status": "EXACT_SOURCE_ONLY_NEXT16_UNION_PINNED_NOT_RUNTIME_ACCEPTANCE",
+  "sourceInputs": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/cards-source-proposal.json",
+      "sha256": "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+      "cards": 6
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203/cards-source-proposal.json",
+      "sha256": "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643",
+      "cards": 6
+    },
+    {
+      "path": "test/fixtures/classicalConditionalHigher2024to2026.json",
+      "commit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
+      "sha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+      "cards": 4
+    }
+  ],
+  "sourceUnionPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-next16-independent-accepted-source-20261203.json",
+  "sourceUnionSha256": "ccbded50edc1ca6f511a11b03b7f69e6c9591b7184138ea1fe4294122ba4466d",
+  "priorRuntimeSha256": "3be449602c581da343d2545aab62e7c0afb8ef3fd7476b5549b9e2d0b6c3127e",
+  "sourceCards": 16,
+  "uniqueNewIds": 4,
+  "existingIdsToReconcile": 12,
+  "newIds": [
+    "clas-2024-hl-q14",
+    "clas-2024-hl-q16",
+    "clas-2025-hl-q12",
+    "clas-2026-hl-q15"
+  ],
+  "existingIds": [
+    "clas-2025-ol-q11b",
+    "clas-2025-ol-q12",
+    "clas-2025-ol-q13",
+    "clas-2025-ol-q14",
+    "clas-2025-ol-q15",
+    "clas-2025-ol-q16",
+    "clas-2026-ol-q11b",
+    "clas-2026-ol-q12",
+    "clas-2026-ol-q13",
+    "clas-2026-ol-q14",
+    "clas-2026-ol-q15",
+    "clas-2026-ol-q16"
+  ],
+  "predictedCardsIfExactlyImported": 81673,
+  "predictedClassicalCardsIfExactlyImported": 731,
+  "expected": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "sourceSha256": "21f8b55dddf6711c81de3c467803a2dd7324e143f2db148e1211f86f1b7bdd76",
+      "beforeRuntimeSha256": "05dfcc4f27d64b14264053693c02abce96d6c07575e823d145d429bd07f86813",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "coversAsks",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "sourceSha256": "61cdecc75d497d0f7d946ac71926241b603d344e1f74b281bdd0685f5a0bbfc1",
+      "beforeRuntimeSha256": "166ddb8b36ce4005ceea1a53fabed1d96f7bead6e0336651ea4de68b66b71385",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "sourceSha256": "c3832cedb2fdd2f981da3407b135deb00d6b3f145247f915e7fe750b0c2db9e8",
+      "beforeRuntimeSha256": "c6e3129d722276bdd8da838777851e57480f488b8bd54ae4870d6d3347d6baf2",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "sourceSha256": "e4fd752b15adc004febf4ee3917f2c7cbc40c94566b635b7d8aac5cdcd1f8401",
+      "beforeRuntimeSha256": "9164b3b0a95d6f046d11b88fe8f2870afe0b4caa9cf07d2409a649af658c75ad",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "sourceSha256": "011cb12ddfbc9c97a6307f8708c6b1e5fe848e02c0018d29c9e96aa8efcadd62",
+      "beforeRuntimeSha256": "5731c579de53ac8b1094e5e9c263cce917474a6ec4f98119d627daf789c1b498",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "sourceSha256": "51a9b5ecf4e2036e5026c8e4bb607ee9d18439da0575075d1cc94909d656a743",
+      "beforeRuntimeSha256": "b251d741ffc77aac81837ac7acf94b4158c4d21a28b815edfc0c4fb04360642d",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "sourceSha256": "009c51816b4b0f1aa8bbcdc14a55b1f29fd0fdde68c35a2430ab584e5b22397e",
+      "beforeRuntimeSha256": "97f03f52fb8762f25f14051c3dca19369c0e0973e5cec93dc56818f53810edd6",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "additionalTopicIds",
+        "conceptId",
+        "coversAsks",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "topicId"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "sourceSha256": "7b478abfd3c93aec299481380eb05ef868e0b74e80338c7f9aa48da8d82acfb5",
+      "beforeRuntimeSha256": "d3d31e37c26ebacb045c0b1ff9aef5a7694136801af2499575c66a5efbaa24ba",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "sourceSha256": "a8c819ee921a7cf21eab5d5df0a1839ab54dbaaf216e59da804d6ef4d9124318",
+      "beforeRuntimeSha256": "539bd6d2343f5d48e66ac5afb295bf5c7c2646b703e3ec3a8568786c1ed7d78c",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "sourceSha256": "5253933344543fab8f67f384604d029480fe8f98af4ed3ba603c43a255f35d13",
+      "beforeRuntimeSha256": "b6c7c14bfa6bd5764505b1c0125033e4399f3924b2a7e02ef3ac1ebd07a05279",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "sourceSha256": "00d6943c27f2560e318d36ad8c38256f2cde517e12f9a2e8e8a27905d1decea0",
+      "beforeRuntimeSha256": "46cb2fbdb1a50ea5ba72f1199f1d507eb25f371ab904e60399c6a8a1319b49de",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "sourceSha256": "d21d7dde9638e175e81a558a4b5a9001aa6d7d8b5df7a780cd26cd732af3e61e",
+      "beforeRuntimeSha256": "01a12ffa186062d791506ffdb501ca4d23e694a68544c25504ac4458920ba4b1",
+      "existingAuthoredFieldsChanged": [
+        "additionalSourceMaterials",
+        "conceptId",
+        "questionText",
+        "rows",
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q14",
+      "sourceSha256": "da3c42889535a6833d20bb5310f086805b749355ee9df5e64a698451c9e45c45",
+      "beforeRuntimeSha256": null,
+      "existingAuthoredFieldsChanged": null
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "sourceSha256": "d41ed5c412869f9e47ebce55fce7af624e4495d410965cf68e893315b0c8a7b3",
+      "beforeRuntimeSha256": null,
+      "existingAuthoredFieldsChanged": null
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "sourceSha256": "15e9972d2c98a0021fefb498b7658f1592ffdb4b3c090f54365140d6baae8476",
+      "beforeRuntimeSha256": null,
+      "existingAuthoredFieldsChanged": null
+    },
+    {
+      "id": "clas-2026-hl-q15",
+      "sourceSha256": "6b6455f76590d16ee307a1a6e18bad978fbdef08b905185f75ef997c34954838",
+      "beforeRuntimeSha256": null,
+      "existingAuthoredFieldsChanged": null
+    }
+  ],
+  "scope": "Whole original accepted source objects and all16 identities pinned before author next union. Initial verifier assumption that all16 were new was rejected by the immutable815b inventory: twelve Ordinary IDs already exist; four Higher are new. Predicted counts only; no actual compiled or live import is claimed. Final authoritative runtime must preserve prior81657 other whole objects/order and bind exact replacements/topics/headings, approved UI, requiredCI and live proof."
+}

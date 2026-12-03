@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T11:40:27.732756+00:00",
+  "scope": "2026Higher remainingextended tasks11b and12\u201316; originalsource boundariesfirst",
+  "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/source-inputs.json",
+  "sourcePages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/source-pages.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "Read seven ownoriginalpages andcanonicalheadinginventory, freeze independent boundaries/canonicalfilings/marks BEFOREauthor orlegacy associations. ReconcileQ11bfullchoicepool vs thirdAeneid-onlyoption andQ15onlyexplicitunitcap. Fullsourceproposals/regions follow. No runtimeimport.",
+  "authorFilingsSuccessor": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/author-filings.json",
+  "headingInventory": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/authoritative-heading-inventory.json",
+  "exactProposals": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/cards-source-proposal.json",
+  "exactProposalSha256": "8441e851a0ced9f2b2b58cae33daab8a4fdff2d42229020062da3f015fe9cfde",
+  "nativeRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/regions.json",
+  "audit25": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/audit-25-source-checks.json",
+  "exactQuestionChecks": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-higher-extended-next-20261203/exact-question-checks.json"
+}

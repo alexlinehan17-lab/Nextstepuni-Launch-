@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Business-Release-20261203
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  18:52:22
+   Duration  21.76s (transform 18.54s, setup 51ms, import 1.49s, tests 19.79s, environment 379ms)
+

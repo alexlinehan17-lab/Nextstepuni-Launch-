@@ -1,0 +1,1186 @@
+{
+  "rawCaptures": 128,
+  "uniqueOriginals": 103,
+  "exactDuplicates": 25,
+  "method": "Nativepixel originals, norescaling/nocontentcrop; whitespace labelmargin only",
+  "groups": [
+    {
+      "sha256": "abecee095318d91fd16ef77b7f050fafe87271b4b278c702dd500b176a17af30",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "5ec9b41dfdc2ce457606d6412cbdef260b0f6554e7ccc4059eb81aab42a4f67a",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-dark-row-1-wording-2.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-dark-row-1-wording-3.png"
+      ],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "f68c4ea8a614efb7fa2922dc050f0f2512a79be472b78fc5c1d03ef7d0d1b5d0",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "657ecfea477e742fb47e4fd53f617a7002936c29b20753ae7520f9852b692c0d",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-light-row-1-wording-2.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-light-row-1-wording-3.png"
+      ],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "88bdcdf083eeb68164bf889687f29731db1687a225d898c94ff95a73a641c4cd",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "77c97dc7045ee88c446d34b4346c05da1c8ac7318d99a4618f546d7b7aae7686",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c4e8ed200fe4a91544f7ab0a6118c95b93494974678a9d25d6eb8a9c4a8ed6ab",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "67f518680b1c1460957257f370cc0b7a75016807501ec4604cb75f1db8158df0",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "24e7b51ab12438c0da74ed5f50aa6d8fc8c6f2433a87f1bb41325a1119d3a5b9",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "a0265efccfa5a81b73dd63d609d90c2109249611d6fc22024c7cc03b2a48c4eb",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "869836da6f5098314ed6811e763cbe72d08b053d7612ef4d18ca32ddf9d89dbc",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "da02573e67c634a05eaa506e1dd4a4b33c04a432dfff947529af5361d3f696a9",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-2.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "233b8049ded96a3cb9899f2521940836eb5b1e00c33e7fef2e78cddfaf2c2494",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-3.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "01d548248ffcebb6264515fa9ab045d1979d2e52107f5dd90b191d6aa5287d9c",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-4.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "59da9461ed91c9930a293947c2c353761409cd37bb8fdf2999e21c276b5f30f9",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "a19c043d0bd286d2d7ffec9834cc4cc9178860cb7492f74234d48025cc925a36",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "cfe90e04a247e56f9dfa2ecb53719c10a89c84c21156b44628d2c704c0045cf4",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-10.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-5.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-6.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-7.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-8.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-9.png"
+      ],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "60b7d91e5b7ccbc184d2056fd9224db06dbb8f87d62fc32437b04a02a4c5c089",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-2.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "6eaa3072c8020454beedcf71a5231c0d6e83e05c7dae96bf3e5a0f072fe718aa",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-3.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "c230f5e1b6103bfa8ad789595e78763dbabfb222bd04a19458c871be0aa9f0d0",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-4.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "9cc8cb1bb31b92eb3785c943574d8abe24fcbb769f7e689fe6f7f621cdb9eb89",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "c285ceb8c36c4c5f696ed949c92853633826b4ed40b6a1751bf7ad5d5f45d467",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "37fc04108b68b4e185655c974a4fa6b34fc7d10b7809ed7cb8cd68cd1f3c02d6",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-2.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "64d40aa7fe5a62abc5abd6d43e2e72b96a0ec6d30f8a652bfd6f5f8217e94706",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-3.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "d58f9f64cf6f8f6af3512e8408e31f86fc8085bab79c62d977a0c2a260c0d0f7",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-4.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "617dc26ba67b72accccbdfe79729b80b7b280ce2160556910c17368c7469be8d",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "c0e653857cc5bcd63ca576b189d8d78de842e4f85db24a58e9c68926b42ba724",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "b9b6ab911e8b4c289bf84a979410fcdfa61c1d511cb7a3201995a2fb5ea01298",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-10.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-5.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-6.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-7.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-8.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-9.png"
+      ],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "14f9200c5644daaf6da6b902c5bd6342d2b914fecb92f633f2e3a127f2c1f3f2",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-2.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "ad962abc7e8d8425e5f809e77de529cad2e73a1027dba6f8fd22fa71dd81dfb7",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-3.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "e1dd145ac56a0d707a3e248aa45ecf347966656f08345bdf0e0c90ec8650e3f4",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-4.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "f8d2e737f4b5d6653b4dd7d4f09e936112d9a2f7bec603869f4d131565528522",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "c10e0c8f33c937bdf5af6860e8a52509d8eab1c9e3f9a018be9aabca4903f451",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "d995a674ebf41d1728af1f2922390ebd662957b71b1ee770a36f19e930e81388",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "dd99f7580961e886f060e14bad83767764821fd218341db8bf8c388a6078a8d9",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c5664e1bd3291a3aa43a3514c1ede4e88b3caee965fcd425d44147116ee5cfd4",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-4.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c2861f9f0cde2bb752067e79f4793890c2c04a5a9fa570451bb5df147c14e66c",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "a893f2e51a523affdcdc11f7de32b69c658a8d92cb24708da56b9e9388803ed6",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "df4a7abe6d3c200cb27f31ddf278debf619467e8764080b344fcb243418d56b7",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-10.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-8.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-9.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "7122f564d2b7c87dd3cd0fe0d2566c8a6f16c7c134885c0577629d27fe5e3340",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "1e2e12bdc1285f2d34bdbeda218cad35eb1c14c5a035d5fc3bd1dff843ffc044",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "d80e914da7c75c2c2868105b1f7a45c419a6636949240ce4fde84f1aed96b477",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-4.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "f3ad9e23845890ac6ca50e757c680adaefea67a1c5b7ac6aa2806eb01ff8e10b",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-5.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "0b31cc28ab08c39b2706e8f3c30c84d4ba21d1478b3df32306efc2028e36249f",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-6.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c3d7bc87153d49bd553a9fec7f59f810e4548901e67a174a5517a4460ea5adbc",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-7.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "85ef91955fe662fc618c2a5448db8adb03682f6b69d1d90e481fa108bb1a6510",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "edf8fc6dc92e0ae993d3cc791bc8cd8030195ea205cf50baa065f5f28e33dbcc",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "e504a2967be6d70e61db6912247f51585667294d3185590c479a44b23f3e8aed",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "13e3c49af92cda14f5142a8581b6c488e8033cb60bd3b7ccf50bed43cb120c3b",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c4fd1be628778b470253cb42f05329d5d17d7fd68cff35d7acd3a55826f90486",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-4.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "133cde499598d91c32ad1cd5db0016c99565b99a57edf2382d657262c1e076ae",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "045e4b568d31c6a77b7ea53d61c2e01e85c06e8b6c9e5c8dfae46af3d204a484",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "bfd5b99baea53e4517f1f231fbe57bdabd7963fa417a767ee57e66a0a73bc56e",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-10.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-8.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-9.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "2952ff4cc4b8a2c1ab3e9d247b12e512b68e98294af200d4941772a7a46161e9",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-2.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "887aafebc7a7a92b710e988e1d88d78873b46da812d17348260c8992188ce2b7",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-3.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "3fa0e97fd171e8f036141d2228656178772eee3ea087bb16aaba8cfc5aa7e7af",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-4.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "6391e47b613b8ffa52b8c4385cb5ec238fd6cbf1f443abf3e4e687d6bd6d11ad",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-5.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "60b6ee99c1b53bc7df53d10c2ce2e58f4f76a660372f6f6dfc531af77ed82188",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-6.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "dd9dd6348bb5d5e3aae8f293cf036bdfb1f1eecb85b084a2ada6addd3f49183f",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-7.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "9d6a9d564115c087e878cf5628862cfa5146281e678f67c44a3e5243e0c3383e",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "00a27d8c4c4d7e8efa619ebd357f267e4931a0810b23a6180d274bad0bae4692",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "338307c0a1fd96905c46b6edb108ba9b891ad43d6edb8e69a413ae46929ee1df",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "ee5a0d39ec87f2ef652689878665258c2dd78d35b26aaf9e490388aacf77c22a",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "442353b275d180de52fbf6d3cca55f161bfe2270b279d69b21e17258bdbce880",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "197388987adfbb0040bcf3fb879b1ae3178933c3bb2c0af02aaee0c6679a6b9f",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-dark-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "eef0650fe8beaa1490c29232436b7d7cfbdabf87c27741b8541d3d7da76fde64",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "c0a50e957327e171936e8ccea605a9842a61291e6338c38a80020fecc5ad4b65",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-light-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "99964c8deb77689c76104471d3a00f794d38e924171f3043b19c03c3b412daf8",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "ee351872990b4546d2c64245f0891905b622759dd78ba9c254d4abfcca2925ec",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-dark-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-dark-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "7da7a940dd25a6fb2c90c59f500c4aa835a53e855753eee1ec3a4fb94314ab91",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-light-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-light-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "71b9c9d2bd270806c12276c66bbc72400efa6b59b502ab352164497ad98122f5",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "9c8e820e02cb8a7a41405093467fa9c9ef3c5b3369771ceba6441313806f253d",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "2ba72a7fc6e7096a211f34e6d68a424a07d465015cc1555c0a516659b7ddb1c8",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "c893e37918f525bcf7912ed3fd16cf8edf694866641e2371586d533683e65509",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "dfb2605fc0ad73f72286994505d7c1a64056771e280ed328709ebe66118bed9e",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "9ff8ff0b3c1f1b229f88371d23e8c6e9e4c2c9da3af4e1dca9920065b0ea6dfd",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "1611e8ba27d2b991e331d2a3116fe6496bce7df9de6b793c590f5106c00c5875",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "7fce3b0a03b151f30db14d6ba44c15f73fb765ad628db93a4ee1b7e5ff940e35",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "23d9658e66838f1c1e24b13bdcb8429cbc9365819bbdba1bfd3805090460b52b",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "84d0f4039f7470b64240c06c4f66b6f56edcfda5b7f12da76a959d8cf8200206",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-dark-row-1-wording-2.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "4b8f72b189e888f8c8caa339ba84ee8faab3e6df3ee0f2358ac3d44ca5502fd5",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-light-row-1-wording-2.png"
+      ],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "deb389cf1a4b1c865f614303fb251479cd03365433225748c81b81ad70fd538a",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-dark-row-1-wording-2.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "86f930b5acbb3817420a7722bfe611795feb7609064c037c5d510b3a30a7d47d",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-light-row-1-wording-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-light-row-1-wording-2.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "a5f54e67e4aea2ec8c423aa4444bbe28f96ee55fffabddb3f340f7b049823537",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-dark-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "fbdea96446a1c16c9c46999d1e2a6d2993dc95a216ebe44bf7ce961149202bb6",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "af1c361ab301a7cc4a0ebe363e8bf22cec7f149c5a3879464f0f54d6df7b752b",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-light-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "55b9bd38d7481efe011b60b8e04518a8abdbd9d32882af9025ddf7eac9373b8f",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "e66cc81f03de0f055d259749b02fe3a0ae9ddf7109ff6038553786f4071422c0",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-dark-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-dark-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "ef1d2f159f7d27fb58485307032a45a58cb24d9924badd8faaae038a5e7c4487",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-light-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-light-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "7af44bca6ecb3d94fdd2f911433045f9cf87b495ee284a09c05ff407f38d8ae5",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "19111f96fe97ca815ba49f42d2b302102ae022acb05dce2238666b27e7a0633f",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "a44c510e0c57b77488dc8d93f93171362adff22ad7000b77b4cba1219765bba1",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "2b20bd4bc302ed74173fdd98cd1935874757e959519aa9df750f75c9bb9de3a2",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "cb57937a8e9b22280e1f5b1d7fbd4ab5a11cf441cf2bfe733f6336abcc2868a0",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "93da5749f0d4ab11e8bff94915598254b448ef5459efe891be14fbc6da4e6381",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "3fe298c197cf000902c245b3abe98c6500362a87304cd1b22859f60bc17c458c",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-390-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "a696fa3ed7e3bf5e1771393ea0fcfd0028fec696074b8dab40516ac7cce413b8",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-390-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "2ecfff48717c55906c46726c5bdf58494b45f7b5542c62f8515ba25b9a88c9b1",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-dark-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "cc46426b23dab11263f9d9ae13989b68e8290b8d099b556a144e4e3d626f3f28",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-dark-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "4979fc6c779a09e72892c78610f66d58110aec65908af6053d2c6169c7855abc",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-light-row-1-context-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "1fc1f96ba48be4154b140e5dd36536eac697a0f824e142f8bb877d1565211556",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-light-row-1-wording-1.png",
+      "exactDuplicates": [],
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "sha256": "9b3336cbffec0d468fdf9fad5822d6012bbec94034de0a2719f7898f5aa1df09",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-dark-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-dark-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    },
+    {
+      "sha256": "dbf8e34972bb5984bdcb46e2b3b9e58da706251d9206dcb79b6a5a7bb0d8149b",
+      "representative": "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-light-row-1-context-1.png",
+      "exactDuplicates": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-light-row-1-wording-1.png"
+      ],
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "sheets": [
+    {
+      "path": "guidance-inspection/390-01.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-dark-row-1-wording-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-1.png"
+      ],
+      "sha256": "eb2c145a4f570cf252f284cceb5fd58490c0695c2f3cf1c9d538fc744cfccd80",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-02.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-390-light-row-1-wording-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-2.png"
+      ],
+      "sha256": "6dbf942ffedaebc1d59adf4bfdeb0f944a5bc2a1d4bfd85287b15c34136388e2",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-03.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-context-4.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-1.png"
+      ],
+      "sha256": "231ef196e0437d47488cb3a9dcb7d8d471661658eefe53aec275f4c05401ba6f",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-04.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-10.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-4.png"
+      ],
+      "sha256": "80cf8a097a3c03211640511e2214f3ecfb5088853d38e976b83688466dafa5a8",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-05.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-5.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-6.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-context-7.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-dark-row-2-wording-1.png"
+      ],
+      "sha256": "130409eee8998a3eb443d9e4c1c2790a6f06cdd2d805911a1d48831a7f0ce705",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-06.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-context-4.png"
+      ],
+      "sha256": "267571d1d75e7dc4e3551d8e8796e884c5223ea48897fcf8d416a16eda56624c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-07.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-10.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-2.png"
+      ],
+      "sha256": "44f158c98d4cca0579e2e3d2c4dbc94f9b416f0b316fef8d5103ad7e13e9f9ab",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-08.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-4.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-5.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-6.png"
+      ],
+      "sha256": "df1a1e2e2f54471825dc34bf6a7d2a47a161ec0a2b369a217dcfe56b77da962f",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-09.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-context-7.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-390-light-row-2-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-390-light-row-1-wording-1.png"
+      ],
+      "sha256": "0796fda1c17f0ea93c2a19baa0e5285980b4a7f14e7741ab2198eab4da7acbd4",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-10.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-390-light-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-390-light-row-1-wording-1.png"
+      ],
+      "sha256": "288751a5c5f1c0c54d7dd8874e6b936e4008d5145596eb40a170147e510109d6",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-11.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-390-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-390-light-row-1-wording-1.png"
+      ],
+      "sha256": "e388b5e5b220a83974963f92661af50cb6c860f69faa8c16f6d05d4b3aae9355",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-12.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-390-light-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-390-light-row-1-wording-1.png"
+      ],
+      "sha256": "991d823e51c136a69113b5178eb1eb071d35ebe707300c65f7e6cc154c9f3136",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/390-13.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-390-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-390-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-390-light-row-1-context-1.png"
+      ],
+      "sha256": "d5b0c866109f573c620a6e98a01dbc336bd0f5b63ca5afd84ce382b05a78cc4f",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-01.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-dark-row-1-wording-2.png"
+      ],
+      "sha256": "4923aa7683cb795cafcef80394c0df65302b957e9940788355e6f350d0902f4f",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-02.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q10b-1280-light-row-1-wording-2.png"
+      ],
+      "sha256": "5779412dfe2a52e783c3fbfbf9481b2cb288db29318a4dbd0adb27b12376b7af",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-03.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-2.png"
+      ],
+      "sha256": "517e03c20a731eee2dee22da0e9f194c5336ea85d3e1d2f7baba3878ab614ab3",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-04.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-context-4.png"
+      ],
+      "sha256": "59233784fad139ae6a08f37c03f1eea2579f66b8d123de6bce5959b2d2654035",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-05.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-1.png"
+      ],
+      "sha256": "6f8d02f3a3e595e83bb010ddba353ce677b709fa6c1d7f46ffb9ba5ad77450a4",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-06.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-10.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-2.png"
+      ],
+      "sha256": "95b4d61fd07acfd14b82b25960ea3bfef01b7a9034fdec23eb06be8db65bb899",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-07.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-3.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-context-4.png"
+      ],
+      "sha256": "00b4679cc6f53625c0c30c7f1304bcde4d3781cf98c81c3c17a0f1c848f82b63",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-08.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-dark-row-2-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-1.png"
+      ],
+      "sha256": "e762d60d1989ed24472c5863af5807e4c3e2b01b4c8c1dbef469adf5f948b86b",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-09.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-3.png"
+      ],
+      "sha256": "8daa056064bb425256a9796b4e69c3546766b5c68349fa250b4b87dc2b288e80",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-10.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-context-4.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "b8a6f666ed9ac2591654d7b44e0aa1de1f49230cb94cb693742b4b68eae6093c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-11.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-10.png"
+      ],
+      "sha256": "070602f5ebb4195ecf5254f86c2ae1dc6b133d51e2db79ae4a3a432f75c59af3",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-12.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-2.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-3.png"
+      ],
+      "sha256": "995d3f1b20d679eca3e0bb646f462327f5b02c7d74dada1d61f91f0ba16f7582",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-13.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-context-4.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q15-1280-light-row-2-wording-1.png"
+      ],
+      "sha256": "ab6cf6ce40c54000ea63ce0007d9393bae1030139376ef88aec14ed7d7b6ff36",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-14.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1b-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "72ed7e453d5336b9701075aee1e862d56f59515cce0a35a64fdc88bdae082b3c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-15.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-dark-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-dark-row-1-wording-1.png"
+      ],
+      "sha256": "df6a7b6b7c1f3de0c8e60591289c769140ca253a66a53326f4e140a939628ca1",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-16.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-light-row-1-context-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q1d-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "bb0107f3625885d8a683c616082ea26423c99f86d2e5ae87382ad1091e033593",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-17.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4b-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "e7a68cedf9c09e8d6c18fa5d3fdcc426c274480da46a2de81b23093a2a68592d",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-18.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q4d-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "5b0fbe1aa26e1eb15ffe383aecd559897cc96ad7951bc055a80d7532f898c682",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-19.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-dark-row-1-wording-2.png"
+      ],
+      "sha256": "478c3dbac504f921d63e9e910ad65829271e217b4299bb6c2caf8dbfe859cd63",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-20.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q5b-1280-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-dark-row-1-context-1.png"
+      ],
+      "sha256": "1524b0eb2c9ab1ffd20a565e0b05bd378ed21ea625263d2e3a85d611aaad04a3",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-21.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-light-row-1-context-1.png"
+      ],
+      "sha256": "45c593862b27537e2282d606fc6bee13d6c2bd0a26600059a43ed96446d11e6c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-22.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q7c-1280-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-1280-dark-row-1-wording-1.png"
+      ],
+      "sha256": "243bd31245d0e8b6c7b70de50605d8a7a2d5a7e5634416fd8c1a535ac3094437",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-23.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8b-1280-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-1280-dark-row-1-wording-1.png"
+      ],
+      "sha256": "fedeff2a8c2d52f492b908c998648ae43946d8bc06244b468d4863a98d23e91a",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-24.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q8c-1280-light-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-dark-row-1-context-1.png"
+      ],
+      "sha256": "4616c992c87b2b32845955aa4eee0bc54d22051faf0ad243893f13e5223a868d",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-25.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-dark-row-1-wording-1.png",
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-light-row-1-context-1.png"
+      ],
+      "sha256": "e70073b0427149d990bb5438b43c79ad64d6413a23aacbca1e9c6d320bcb0583",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    },
+    {
+      "path": "guidance-inspection/1280-26.png",
+      "inputs": [
+        "classical-approved-ordinary2023-guidance/ordinary2023Guidance-guidance/clas-2023-ol-q9b-1280-light-row-1-wording-1.png"
+      ],
+      "sha256": "693dd37f8bc14c657a9b846284899fa58e5fa0ba6ff7dd8d62349a84705ef7b7",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T09:04:05.283657+00:00"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-03T14:25:37.804121+00:00",
+  "old": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "mainIntegratedOnce": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "incomingEquivalentNonEvidenceTo": "98972c028e4600d82d1c6a8679a00a1f1d22e8f3",
+  "evidenceOnlyIncomingPaths": [
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/acceptance.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/classical509-9897-independent-runtime-delta.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/finalize.py",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/initial-disk-guard-stop.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/merge-preparation.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/runtime-fixtures-union.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/sparse-alias-restoration.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-application-types.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-atlas-presence.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-atlas.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-baseline.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-check-exits.jsonl",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-deck.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-full-object-proof.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-lint.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-measurement.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-showcase.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-test-types.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/union-tests.log",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-4bc/verify-final.py",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json"
+  ],
+  "resolvedSourcesExactAccepted": [
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/exclusions/classical-studies.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "generatedSeededExactMainThenMustCanonicallyRebuild": [
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/fixtures/atlasModelKnownMisses.json"
+  ],
+  "incomingEvidenceExactMain": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+  "historicalSquashConflicts": [
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/markbank/authoring/exclusions/classical-studies.json",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/fixtures/atlasModelKnownMisses.json",
+    "test/markBankCardPreservation.test.ts"
+  ],
+  "diskFreeBytes": 10355064832
+}

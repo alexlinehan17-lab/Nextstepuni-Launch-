@@ -1,0 +1,138 @@
+{
+  "integration": {
+    "at": "2026-12-03T15:04:02.360576+00:00",
+    "qaBaseline": "f003300783a3b83870e992fb53d10a678fc6f831",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "sourceHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+    "sourceWorkingTree": false,
+    "cards": 16,
+    "additions": 4,
+    "repairs": 12,
+    "expectedCases": 80,
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986",
+      "components/MarkBank/SourceMaterialReader.tsx": "9ab53df197b33110ebcf2bef07b5aa2cc9da4308c19ca07335ac0fd3e9e74e4c",
+      "components/MarkBank/stemText.ts": "2695193ebee0d1f1e2acc79cc6233b9779bf7612e4a3206bbfce2cd658512c52",
+      "components/PaperTrail/atlas.css": "7567c8f74483443933acd04ce659f597e8dfabd1e3e43930f04e0604469b83cb"
+    },
+    "application": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "b2621a79b18f2a70093c25b1656c941d046447f262ad55b5395bd4c4d603b6c1",
+      "data/atlasModel/classical-studies.json": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867"
+    },
+    "exactSourceOverlays": {
+      "components/MarkBank/cards/classical-studies/higher.ts": "3ca3d402f15a6553ccda3c5e18ff415d2fc4a8fd5501c601a8a1b43b91a863d8",
+      "components/MarkBank/cards/classical-studies/ordinary.ts": "b2621a79b18f2a70093c25b1656c941d046447f262ad55b5395bd4c4d603b6c1",
+      "data/atlasModel/classical-studies.json": "ff03bfa42fcec9fe6c4476dc9344bf7d9e371af9eba4721ed5de287553f71ab9",
+      "scripts/atlas-model/filings/classical-studies.json": "d32d14795cb84e350dcd0aa017a3245232e9867704f72c7b6d8abe9f56968f1d",
+      "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/cards.json": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+      "test/classicalSourceApprovedSixteen.test.tsx": "bdf06597571d8cbec84bd1bb866869052ef43333e4ea7f10cbb51496e49fc17d",
+      "test/conditionalUnitCountYears.test.tsx": "4c7f0de7f586ae7896b2236cb96890dda4ec975cee232a021c9363fb2e4d5ad0",
+      "test/classical2025OrdinaryTopicFiling.test.ts": "9e2631da8ecd7666195b8a33bded40ecedae0859208199111d29425211167ce4",
+      "test/fixtures/classicalConditionalHigher2024to2026.json": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+      "types/markBank.ts": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+    },
+    "cardsSha256": "9e20197367ee2cbf9604a69641c6bb99957338b96a6e438646c7e1eead86d3d7",
+    "acceptedSessionSha256": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+    "acceptedConditionalQA": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+    "scope": "Four Higher additions and twelve stable-ID Ordinary repairs; all phone/laptop light/dark, four conditional tasks also Study. Own full questions/guidance/readers, max-three positive unit counts, quality10/12, fixed80/50/30, zero/reassignment and changed-pending. QA must never merge."
+  },
+  "results": [],
+  "errors": [
+    "locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator('.mb-source-reader-dialog').getByRole('region', { name: 'Source page 1 of 2', exact: true }).locator('canvas').first() to be visible\n\n    at waitForRenderedPage (/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-sixteen-review-inputs/verify.mjs:58:45)\n    at inspectPage (/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-sixteen-review-inputs/verify.mjs:76:13)\n    at readSource (/home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-sixteen-review-inputs/verify.mjs:91:11)\n    at async file:///home/runner/work/Nextstepuni-Launch-/Nextstepuni-Launch-/classical-sixteen-review-inputs/verify.mjs:145:139"
+  ],
+  "writes": [],
+  "images": [
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-question-0.png",
+      "sha256": "c46d61d1654aa9215af035a390ef75c928354d78acfcf04594548292380fbbbe"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-question-1.png",
+      "sha256": "38ad02879574e926bc7bbb759df59c7b0d328ceb1fc90325207c49ae6cdefbb2"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-question-2.png",
+      "sha256": "e5f9e76d6b8073b45600f0cc6f004f7f9af470e5116bc4a0f68e3bbce0968968"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "5ded19f999b343e4581163f908d4bdd92c861d9d75df6817e63ddf7eb7ad38c5"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "5ded19f999b343e4581163f908d4bdd92c861d9d75df6817e63ddf7eb7ad38c5"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "d464a9c92430e81b680be8ea73a4817929b94b7589fa5a3d1cb1641c927ebb71"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "707d82063b3f419deeb5ad1c690b167011a8fada30a734597413e876cff81948"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "d464a9c92430e81b680be8ea73a4817929b94b7589fa5a3d1cb1641c927ebb71"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "707d82063b3f419deeb5ad1c690b167011a8fada30a734597413e876cff81948"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-0.png",
+      "sha256": "2fcd3dbe1032b173ba5eea3dc738c8c37909a250eb6f0b0b775a65b6d76e3031"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-1.png",
+      "sha256": "653e19e752fe5a3f4147e9bdbb4814be774473c43669920a0553e578eba15e11"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-2.png",
+      "sha256": "d58feae474b57de7e8575d8141fb51b7252b5df12c2f5bdafc25a01cdcb58136"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-3.png",
+      "sha256": "e1ecde1adb24f921c93c216899ac23717b0e046af5ac0a92d1bf9f6471e81304"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-4.png",
+      "sha256": "cb5452613826ea6749e18bb625d1155edcaac8defdde3ac8ee7a91cc7761ff0a"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-5.png",
+      "sha256": "df77904fd32f2c297137db7d6e9afdac9ed8d3fedc9a32282b633418e400eda1"
+    },
+    {
+      "file": "clas-2026-ol-q11b-390-light-normal-scheme-untouched-6.png",
+      "sha256": "ac0e7c71fb29c5ea6d46a0debf688df3931d68fc3cc75b3a9bbcf86192cec64c"
+    }
+  ],
+  "serverLog": "\n  \u001b[32m\u001b[1mVITE\u001b[22m v6.4.4\u001b[39m  \u001b[2mready in \u001b[0m\u001b[1m448\u001b[22m\u001b[2m\u001b[0m ms\u001b[22m\n\n  \u001b[32m➜\u001b[39m  \u001b[1mLocal\u001b[22m:   \u001b[36mhttp://127.0.0.1:\u001b[1m5341\u001b[22m/\u001b[39m\n"
+}

@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-03T11:33:39.974427+00:00",
+  "status": "TWO_SOURCE_REPAIR_CONTRACTS_AGREE_AUTHOR_HEADING_SLUG_CORRECTION_REQUIRED",
+  "independentFreezeSha256": "f41c71a36ecf9c62e7c387cf7b0f1898f8d7b1b7f3f300fee54be76914d79aca",
+  "authorFreezeSha256": "d6fd4c197316df7e3e5f27018e9ff33e6ec0349b14ea82c6e69bfa3e32a8669d",
+  "actuallyViewedAdditionalPages": 7,
+  "boundariesCanonicalTopicsMarksAgree": true,
+  "stableIdsAndConceptIdsVerifiedFromExistingObjectsAfterFreeze": true,
+  "own10b": {
+    "marks": 18,
+    "canonicalTopicId": "classical-studies-3-1",
+    "headingCorrection": {
+      "author": "classical-studies-higher-temples-and-sanctuaries",
+      "required": "classical-studies-higher-temples",
+      "title": "Temples",
+      "evidence": "Current main8abe data/atlasModel/classical-studies.json has higher-temples; author slug absent."
+    },
+    "scoring": "Four correctly paired name/description awards5+5+4+4 in anyorder; name1, description1\u20133or4 with source anchors andzero. Preserve originalH andoptional drawingpage. Replace unrelated Section B row, no invented factual pool."
+  },
+  "ownOL6": {
+    "marks": 30,
+    "canonicalTopicId": "classical-studies-2-1",
+    "scoring": "Choose(a)OR(b), completeI/Jmapsandlegends,2responses20+10anyorder;0/5/15/20and0/5/10. Completebothleaderindicativeparagraphs remain unpriced. No Higher7 both-types14cap."
+  },
+  "remaining": [
+    "Correct author heading identifier before exactproposal/filing build.",
+    "Exactfive proposals/regions/25category review and source-bound shared contracts where needed.",
+    "Compiler preservation,current approvedfourmodes,latestmainCI,serializedliveproof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

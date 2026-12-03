@@ -52,6 +52,7 @@ import { CARDS as ART_ORDINARY } from '../components/MarkBank/cards/art/ordinary
 import { CARDS as ITALIAN_HIGHER } from '../components/MarkBank/cards/italian/higher';
 import { CARDS as ITALIAN_ORDINARY } from '../components/MarkBank/cards/italian/ordinary';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { CARDS as BUSINESS_HIGHER } from '../components/MarkBank/cards/business/higher';
 import { CARDS as TECHNOLOGY_HIGHER } from '../components/MarkBank/cards/technology/higher';
@@ -59,6 +60,8 @@ import { CARDS as TECHNOLOGY_ORDINARY } from '../components/MarkBank/cards/techn
 import technologyExclusions from '../scripts/markbank/authoring/exclusions/technology.json';
 import { CARDS as BUSINESS_ORDINARY } from '../components/MarkBank/cards/business/ordinary';
 import { businessExpectedLayout } from '../components/MarkBank/businessRubric';
+import businessReleaseReview from '../scripts/markbank/audit-20261130/business-release-review-cases-20261203.json';
+import businessCalculationProvenance from '../scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json';
 import { isPointCard, isRubricCard, rowPartsReconcile, type ArtRubric, type BusinessRubric, type GeographyAllocation, type IrishAllocation, type SecRubricCard } from '../types/markBank';
 import { geographyAchievable, geographyAllocationMax } from '../components/MarkBank/cards/geography/allocation';
 
@@ -932,13 +935,39 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,766 from the text layer (stage A), 15 from a hand-checked slice, 198 from the page's geometry (stage B: tables, ticks, rings, True/False columns).
+    // 1,765 from the text layer, 16 hand-checked slices (including the reviewed
+    // 2013 Higher Q4 True/False repair), 198 from page geometry.
     // The six cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts.
     // A deferred sitting's rows are cut from its scheme page at the printed headings (deferred_lib.py), so read as
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
     expect(lifted).toHaveLength(1979 + 55 + 68 + 49);
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(198);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(15 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(16 + 55 + 68 + 49);
+    expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
+    // Five reviewed calculation summaries join original table cells or replace
+    // the printed x with ×. Bind each exact string to its own page and reviewed crop,
+    // rather than treating an app explanation as a contiguous source quotation.
+    expect(businessCalculationProvenance.records.flatMap(record => record.pieces)).toHaveLength(5);
+    const calculationSources = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts/markbank/audit-20261130/business-allocation-25-repairs-20261203.json'), 'utf8')) as {
+      sourceCrops: Array<{ cardId: string; source: string; page: number; pdfSha256: string; imageSha256: string; review: string }>;
+    };
+    for (const record of businessCalculationProvenance.records) {
+      const expected = lifted.find(card => card.id === record.cardId)!.rubric.expected!;
+      expect(expected.page, record.cardId).toBe(record.page);
+      const item = expected.items.find(item => item.id === record.itemId)!;
+      for (const piece of record.pieces) expect([item.text, ...(item.detail ?? [])], record.cardId).toContain(piece);
+      const raw = readFileSync(resolve(__dirname, '..', record.schemeMarkdown), 'utf8');
+      const page = raw.split(`## Page ${record.page}\n`)[1]?.split(/^## Page /m)[0];
+      expect(page, record.cardId).toBeDefined();
+      for (const fragment of record.sourceFragments) expect(normalise(page!), record.cardId).toContain(normalise(fragment));
+      const source = calculationSources.sourceCrops.find(source => source.cardId === record.cardId
+        && source.source === record.source && source.page === record.page && source.imageSha256 === record.originalCropSha256);
+      expect(source, record.cardId).toMatchObject({ pdfSha256: record.pdfSha256, review: 'PASS_SCOPED_ORIGINAL_BOUNDARY' });
+      // The exact crop is committed; the original corpus PDF is an external
+      // authoring dependency whose hash and rendered crop were independently checked.
+      const crop = resolve(__dirname, '..', 'scripts/markbank/audit-20261130/business-ci-reconciliation-20261203', record.originalCrop);
+      expect(createHash('sha256').update(readFileSync(crop)).digest('hex'), record.cardId).toBe(record.originalCropSha256);
+    }
     for (const card of lifted) {
       const { text: corpus, cells } = schemeText(card.year, card.level, card.paperFileid?.endsWith('-deferred'));
       const expected = card.rubric.expected!;
@@ -947,6 +976,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       for (const item of expected.items) {
         expect(item.text.trim().length, `${card.id}/${item.id}`).toBeGreaterThan(0);
         for (const piece of [item.text, ...(item.detail ?? [])]) {
+          if (businessCalculationProvenance.records.some(record => record.cardId === card.id && record.itemId === item.id && record.pieces.includes(piece))) continue;
           if (expected.lifted === 'geometry' || expected.lifted === 'slice') {
             // A row rebuilt from word positions (or cut from a hand-checked slice of them): the text layer may hold its words in another order, but it holds every one.
             for (const word of piece.split(/\s+|\s—\s/)) {
@@ -961,10 +991,15 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         }
       }
     }
-    // A row sits under the response it names, or in one pool the responses draw from.
+    // Only the 18 individually source-reviewed cards use reference-only examples.
+    // The wider cumulative-example heuristic is outside this release.
+    expect(lifted.filter(card => businessExpectedLayout(card.rubric)?.kind === 'reference').map(card => card.id).sort())
+      .toEqual([...businessReleaseReview.explicitReferenceIds].sort());
+    // Four per-response and fourteen pool layouts become references; two other
+    // reviewed cards move from per-response to a pool. Every other layout is preserved.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15, 1721 + 157]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2, 1721 + 157 - 14 + 2]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;

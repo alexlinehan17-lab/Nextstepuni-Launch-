@@ -1,0 +1,73 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Ordinary-20261202
+
+ ❯ test/markBankCardPreservation.test.ts (137 tests | 2 failed) 313ms
+     × classical-studies:ordinary retains its complete stable card set 5ms
+     × protects the complete current bank 5ms
+ ❯ test/classical2023OrdinaryGuidance.test.tsx (17 tests | 1 failed) 437ms
+     × keeps all chosen images and complete alternative passages 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classical2023OrdinaryGuidance.test.tsx > 2023 Ordinary exact questions and complete published guidance > keeps all chosen images and complete alternative passages
+AssertionError: expected undefined to be 'classical-studies-2023-ol-guidance-im…' // Object.is equality
+
+- Expected:
+"classical-studies-2023-ol-guidance-images-a-b-c"
+
++ Received:
+undefined
+
+ ❯ test/classical2023OrdinaryGuidance.test.tsx:37:43
+     35|   it('keeps all chosen images and complete alternative passages', () =…
+     36|     expect(find('q1b').stem).toContain('one of Images A, B or C');
+     37|     expect(find('q1b').questionFigureKey).toBe('classical-studies-2023…
+       |                                           ^
+     38|     expect(find('q5b').questionFigureKey).toBe('classical-studies-2023…
+     39|     expect(find('q8b').questionFigureKey).toBe('classical-studies-2023…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > classical-studies:ordinary retains its complete stable card set
+AssertionError: classical-studies:ordinary: card count changed: expected 388 to be 377 // Object.is equality
+
+- Expected
++ Received
+
+- 377
++ 388
+
+ ❯ test/markBankCardPreservation.test.ts:3055:58
+    3053|   it.each(decks)('%s retains its complete stable card set', (name, car…
+    3054|     const frozen = frozenIds(name, cards);
+    3055|     expect(frozen.length, `${name}: card count changed`).toBe(count);
+       |                                                          ^
+    3056|     expect(new Set(frozen).size, `${name}: duplicate frozen card IDs`)…
+    3057|     expect(new Set(cards.map((card) => card.id)).size, `${name}: dupli…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  test/markBankCardPreservation.test.ts > Mark Bank card preservation > protects the complete current bank
+AssertionError: expected 29284 to be 29273 // Object.is equality
+
+- Expected
++ Received
+
+- 29273
++ 29284
+
+ ❯ test/markBankCardPreservation.test.ts:3863:12
+    3861|     expect(decks.reduce((total, [name, cards]) => (
+    3862|       total + cards.length - businessAdded(name, cards) + economicsFro…
+    3863|     ), 0)).toBe(24_087 + frenchAdditionIds.size + artNet + russianAddi…
+       |            ^
+    3864|       + appliedMathsDeferredTotal + peDeferredTotal + 170);
+    3865|     expect(decks.reduce((total, [, cards]) => total + cards.length, 0))
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  2 failed | 4 passed (6)
+      Tests  3 failed | 451 passed (454)
+   Start at  00:21:51
+   Duration  58.91s (transform 16.76s, setup 158ms, import 16.11s, tests 40.75s, environment 1.55s)

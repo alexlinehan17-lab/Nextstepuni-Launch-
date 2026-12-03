@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T09:26:23.076410+00:00",
+  "status": "THREE_BOUNDED_TEXT_CORRECTIONS_PREPARED",
+  "predecessorSha256": "e692afb3e66d9d1b529d35a9132d54b0ead90bf902bd41752c9527b5a33dd5ab",
+  "successorSha256": "d701b4c55cceb6c15c1eae7eb11af1660a937a64fbb0ede648dfad6154c01a5e",
+  "independentReviewSha256": "765cc27a350e031ee82a24291d5268ecbe87295217897bcbcfc55560b1ebe1a0",
+  "changes": [
+    "Removed only orphaned table total50 after no-double-count instruction in four development context notes. Whole task50 and exact original region retained.",
+    "Used exact accepted Q15 quality context, including explicit combined50 descriptor scope, for Q12/13/14/16.",
+    "Added explicit student-facing explanation of Q11b own10+20=30 versus later shared50table. Original wording, both pages and repeated11bii typo retained."
+  ],
+  "allQuestionTextRowsMarksIdentityFilingsAndSourceRegionsOtherwiseExact": true,
+  "sharedConditionalImplementation": "PENDING",
+  "runtimeChanged": false,
+  "releaseAccepted": false
+}

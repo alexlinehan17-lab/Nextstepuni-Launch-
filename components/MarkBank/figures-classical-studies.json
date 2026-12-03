@@ -232,5 +232,35 @@
     "md5": "35a573cfa9da28e4e5b02005aee56231",
     "alt": "Photograph H. The complete painting shown on Paper X.",
     "attribution": "SEC Leaving Certificate Classical Studies 2010 Higher Level — © State Examinations Commission. Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames and Hudson."
+  },
+  "classical-studies-2023-ol-guidance-images-a-b-c": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-images-a-b-c.png",
+    "md5": "a589b5745a35555675083475964b545d",
+    "alt": "Images A, B and C: the three original sculptures of goddesses.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-guidance-images-h-i": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-images-h-i.png",
+    "md5": "124c6d5f9ba80ebfafe335329956d70d",
+    "alt": "Images H and I: the complete Greek and Roman funeral images.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-guidance-image-m": {
+    "src": "/exam-figures/classical-studies/2023/ordinary/guidance-image-m.png",
+    "md5": "bbcb35297b39af85dadc86f5f61e8457",
+    "alt": "Image M: the complete original painting of Aeneas and his family escaping Troy.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level, Paper X — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-q11a-image-y": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-y.png",
+    "md5": "d7462c0919362e1f8ce88239f1639da3",
+    "alt": "Image Y: The Theatre of Dionysos. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission."
+  },
+  "classical-studies-2023-ol-q11a-image-z": {
+    "src": "/exam-figures/classical-studies/classical-studies-2023-ol-q11a-image-z.png",
+    "md5": "33850dbbab3721add9464ebfd14802aa",
+    "alt": "Image Z: The Parthenon. The original examination image with four numbered architectural pointers, 1, 2, 3 and 4.",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission."
   }
 }

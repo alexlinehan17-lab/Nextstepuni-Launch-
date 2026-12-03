@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-03T14:03:35.306315+00:00",
+  "status": "READY_FOR_INDEPENDENT_SOURCE_FIRST_REVIEW",
+  "sourceInputs": "source-inputs.json",
+  "sourcePages": "source-pages.json",
+  "regions": "regions.json",
+  "authorFrozen": "author-boundaries-filings-frozen.json",
+  "proposal": "cards-source-proposal.json",
+  "proposalSha256": "c28825bff97f9ea558b36d243551ba35fac49652c8dbdbb84e94bb3854214643",
+  "filings": "author-filings.json",
+  "filingsSha256": "0264ce6ff0e946ad0874932f138fa812883b16139dde5c8074b71d80a665d624",
+  "auditCategories": 25,
+  "originalFullPagesActuallyViewed": 5,
+  "originalRegionsActuallyViewed": 13,
+  "scope": "2026 Ordinary Q11(b) and12–16. Derive boundaries and canonical/discovery filings from original PDFs first, save decisions, then compare this author proposal. No legacy runtime/source proposal establishes correctness.",
+  "questionsForIndependentReview": [
+    "Q11b entire three-choice30 pool: same scheme and sameWorldofHeroes heading, canonical Odyssey plus Aeneid. Open anytwo female characters not finite expansion.",
+    "Q12 Alexander/Caesar within same Political/MilitaryExploits canonical node; one50 task.",
+    "Q14 relationship of anytwo characters in either prescribed tragedy; canonical PrescribedTragedy1-2, GreekDrama heading.",
+    "Q16 afterlife3-2 only despite anystrand support permission.",
+    "Q11b two10 discrete0/4/7/10 plus quality0–10; optional flexible30/20, no borrowed conditions or descriptors."
+  ],
+  "legacyExposureQualification": "Prior corpus work exposed some2026Ordinary stimulus records and broad exclusion references; this author packet is source-derived but no whole-corpus blindness claim. Independent original-first review required.",
+  "runtimeImported": false,
+  "wholeSubjectComplete": false
+}

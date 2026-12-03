@@ -1,0 +1,121 @@
+{
+  "at": "2026-12-03T17:00:06.164100+00:00",
+  "status": "SOURCE_RUNTIME_COVERAGE_PASS_CI_PORTABILITY_HOLD",
+  "head": "ea878b9d4ea5c8bf5f02a6044721aebf0c28069b",
+  "predecessor": "9056fd6612b82689a29d0ed19ec1d7c4d30f71a3",
+  "changedPaths": [
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2021-hl-s3-q7biii-scheme-own-calculation.png",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2021-ol-s2-q6c-scheme-own-answer.png",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/bus-2025-hl-s3-q6ciii-scheme-own-answer.png",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/business516-9056-ci-47147309995-failed-verify-web.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/affected-and-required-tests.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/business-coverage.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/changed-test-lint.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/checks.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/coverage-remeasure.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/test-types.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/whole-object-preservation.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation-source-bound/whole-object-preservation.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/affected-and-required-tests.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/business-coverage.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/checks.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/coverage-remeasure.log",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/whole-object-preservation.json",
+    "scripts/markbank/audit-20261130/business-ci-reconciliation-20261203/ci-reconciliation/whole-object-preservation.log",
+    "scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/markBankAnswerClarity.test.ts"
+  ],
+  "onlyNonEvidenceChanges": [
+    "scripts/markbank/coverage-baseline.json",
+    "test/markBankAnswerClarity.test.ts"
+  ],
+  "allSixProductFilesByteIdentical": true,
+  "ownerReceiptSha256": "be50ec5adeadff2f97fb2af3ab13c57ad162bd6d673d807e1848f96efd2e86da",
+  "ownerLogsRehashed": 9,
+  "ownerFinalChecks": {
+    "passed": 443,
+    "suites": 5
+  },
+  "coverageOnlyBusinessContentFingerprintChanged": true,
+  "coverageMetadata": {
+    "cards": 2163,
+    "contentHash": "11ee3d403ff419d2",
+    "coveragePct": 100.0,
+    "covered": 2366,
+    "excluded": 0,
+    "leaves": 2366,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 48,
+      "hash": "473899bda3fb160b"
+    },
+    "refsHash": "fe3ddea26ba3fb3e"
+  },
+  "actualSourceCrops": [
+    {
+      "cardId": "bus-2021-hl-s3-q7biii",
+      "source": "paper-trail-corpus/markingschemes/2021/LC033ALP000EV.pdf",
+      "page": 53,
+      "pdfSha256": "6c4ef5f517865b3736fef8d15ac1e2a239aa7910826ce558782d15637cddab80",
+      "cropSha256": "a465d0b92312be12b52398d01540e22206ef011e3944748e18cfc6627e41490c",
+      "exactPixelMatchToIndependentOriginalPdfRender": true,
+      "actuallyViewedByServing": true,
+      "pieces": [
+        "Total Revenue 450,000",
+        "Total Costs 350,000"
+      ],
+      "originalText": " \n(iii) Profit at Forecast Output: \n \n \n \nUnits \nSelling \nPrice \nVariable \nCosts \nFixed \nCosts \nTotal \nCosts \nTotal \nRevenue \nProfit \n0 \n15 \n0 \n200,000 \n200,000 \n0 \n-200,000 \n20000 15 \n100,000 \n200,000 \n300,000 \n300,000 \n0 \n30000 15 \n150,000 \n200,000 \n350,000 \n450,000 \n100,000 \n \nAnswer:  \u20ac100,000 \uf08f \n \nor \n \n \n0 \n20,000 \n30,000 \nVariable Costs (\u20ac5) \n0 \n100,000 \n150,000 \nFixed Costs \n200,000 \n200,000 \n200,000 \nTotal Costs \n200,000 \n300,000 \n350,000 \nTotal Revenue (\u20ac15) \n0 \n300,000 \n450,000 \nProfit \n0 \n0 \n100,000 \n"
+    },
+    {
+      "cardId": "bus-2021-ol-s2-q6c",
+      "source": "paper-trail-corpus/markingschemes/2021/LC033GLP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "b3e94fd299b226f210a4591c29369c0cc65b52978f0fbb66ad21db65aac04eae",
+      "cropSha256": "416c6eb4413f5a4003fe1f5811fdbb12127f60bb757984516399eccd9281e65d",
+      "exactPixelMatchToIndependentOriginalPdfRender": true,
+      "actuallyViewedByServing": true,
+      "pieces": [
+        "Workings: \u20ac490 \u00d7 6 weeks \u00d7 11 years = \u20ac32,340",
+        "The working steps carry 2 + 1 + 2 + 1 + 2 marks."
+      ],
+      "originalText": "C \nCalculate Tom\u2019s redundancy package from Dunmackey House Hotel. \n \nAnswer:  Tom will get a redundancy payment of \u20ac32,340 \n \nWorkings: \n \n\u20ac490 \nx \n6 weeks \nx \n11 years \n= \n\u20ac32,340 \n \n \n \n \n \n \n \n2 \n1 \n2 \n1 \n2 \n \n \n \n \n \n \n \n \n \n10m \n \n10 \n \n(If incorrect, \nallow up to    \n8 marks       \nfor good \nworkings) \n"
+    },
+    {
+      "cardId": "bus-2025-hl-s3-q6ciii",
+      "source": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf",
+      "page": 45,
+      "pdfSha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "cropSha256": "beb2b6f760e073ae1361b9b92bde5027d08b0df11daff7131db3321f8cb51065",
+      "exactPixelMatchToIndependentOriginalPdfRender": true,
+      "actuallyViewedByServing": true,
+      "pieces": [
+        "0\u00b704 \u00d7 75,000 = 3,000."
+      ],
+      "originalText": " \nPRSI \n \n \n2m \n0\u00b704 x 75,000 \n \n3,000 \n \n(iii) The total amount of PRSI paid \n \n \n3,000\u2777 \n"
+    }
+  ],
+  "exactSummaryStrings": 5,
+  "provenanceScope": "Only exact card/item/string triples skip contiguous-quotation check after exact source PDF/page/fragments checks. All other source checks preserved. Three crops independently re-rendered pixel-exact and actually inspected. No new product content.",
+  "independentRuntimeReceipt": "business516-ea878-independent-runtime-controls-20261203.json",
+  "independentRuntimeSha256": "7125a62c5b58d0d74ba2fdaec9d7b85e8fd4d67ea2137310e0d65ce9a6d8fff5",
+  "layoutCounts": {
+    "per-response": 267,
+    "pool": 1866,
+    "reference": 18
+  },
+  "layoutTransitions": {
+    "pool -> reference": 14,
+    "per-response -> reference": 4,
+    "per-response -> pool": 2
+  },
+  "failedLogQualification": {
+    "ownerSha256": "bd677741b749edfd2e5baf036eaaf3086476edb8e552911bebf7dd686eef8693",
+    "independentSha256": "c2beddf54e61ab59f71d61bafeb93f8ac0564a4357c759a038382891c286cb3f",
+    "difference": "Independent saved log has exactly one additional trailing newline; all other bytes identical."
+  },
+  "portabilityHold": "All three source PDFs are local-only and absent from the git tree. New unconditional test read cannot pass clean CI; see business516-ea878-ci-portability-hold-20261203.json. No complete successor acceptance.",
+  "remaining": "Portable source-provenance test successor; latest-head required CI, final current-main integration and serialized owner/independent live proof."
+}

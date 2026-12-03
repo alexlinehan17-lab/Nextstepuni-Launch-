@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T00:13:58.488716+00:00",
+  "status": "Source-only proposal",
+  "independentReading": "Read q15-source-record.json and parent available-ordinary-headings.json first; freeze own filing before author filing/draft.",
+  "sourceReview": "Seven full Section B pages and all five final Q15 crops actually viewed; superseded clipped heading/footer crops retained.",
+  "checks": "Exact prompt, published30+20, all source guidance/descriptors and no duplicate runtime ID PASS. All broader/runtime gates pending.",
+  "files": {
+    "regions.json": "3b40d1c5988bffa071d91a330340d9399bb458252f3301ec6ad3120715314692",
+    "source-page-inspections.json": "98a7ef3eeb3ccd8ffcbd3fbe269ff0a4fe129587263d8920ff3ede8a1d7cbf48",
+    "q15-concrete-source-draft.json": "8cbe5f9c904709b7f4d62304066b8cf141df0ad2f2b8b409cd308c66d9feb367",
+    "q15-author-filing-frozen.json": "b9959c6a900e670a840a73741a73ca326b409ec8c2c4eab511d9dc7fd8604100",
+    "q15-source-record.json": "7a802c1dee4eddc997986b7442d21007f6d5ab848fd743b07a06ef9b8367df85",
+    "section-b-source-findings.json": "9f681e7dc3cb7d8d54fdd1733a4e4ad122927911f452c185ad04cdcea94bf5b0",
+    "q15-audit-25-source-checks.json": "2ffc2b6a59ab9ebf4b0200fd9b071546818692c867da8111776f1fcee3120808"
+  }
+}

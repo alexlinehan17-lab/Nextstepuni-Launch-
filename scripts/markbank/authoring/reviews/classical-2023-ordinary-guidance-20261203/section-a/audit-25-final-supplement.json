@@ -1,0 +1,346 @@
+{
+  "at": "2026-12-02T23:55:01.916796+00:00",
+  "scope": "Ten source-only proposed2023Ordinary tasks; no runtime or visual/live acceptance",
+  "categories": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "All three exact original PDF hashes verified; no audio/video dependence.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Ten own question and scheme regions; five required context regions and three image regions. All28 final regions ACTUALLY inspected, including the complete H/I funeral successor; superseded clipped original retained.",
+      "acceptanceChecks": [
+        "Source-to-render coverage with exact page/region provenance.",
+        "Actual question plus required sources usable at phone/laptop sizes; no inert source labels.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "Own original print retained alongside exact typed prompts. Phone/laptop reader acceptance pending.",
+      "acceptanceChecks": [
+        "All original content retained; official source identity verified.",
+        "Default/enlarged phone and laptop views readable, complete and correctly ordered.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Chosen goddess and chosen military-event context remain neutral. Complete required A/B/C,H/I,M and both passage choices retained.",
+      "acceptanceChecks": [
+        "Per-card dependency checklist with source pages/regions.",
+        "Every repeated presentation and device preserves all required sources.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Choose-one H/I and TextA/B pools remain whole, all options present. Opinion and explanation remain linked within each response.",
+      "acceptanceChecks": [
+        "Exact word/part/option counts agree with source.",
+        "Both device renders preserve hierarchy and all supporting material.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gap-fill in these ten tasks.",
+      "acceptanceChecks": [
+        "Original gap count, sequence, word bank and instructions all retained.",
+        "Target-answer mapping checked against official scheme without tariff changes.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "No table/grid response required by these own tasks. Neighbouring independently assessed tables are omitted; image/passage choices complete.",
+      "acceptanceChecks": [
+        "Cell-by-cell content/structure matches the original.",
+        "All inputs readable; no solutions leak before reveal.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Detail/explanation, opinion/explanation and two moments retain exact separate published allocations; whole bands remain whole.",
+      "acceptanceChecks": [
+        "Read the subject-specific / and // convention, plus ANY/AND/OR and answer-count instructions.",
+        "Verify independent points, mutual exclusivity, response cap, whole-task scope and any partial award.",
+        "Check all accepted answers and parenthetical limitations survive. A repeated synonym must not increase the score.",
+        "Chemistry 2012: either accepted independent point alone earns3; both earn5; synonyms within one point count once.",
+        "Agricultural Science 2025: either first correct breed earns5 and the second1.",
+        "Engineering 2017: only the chosen alternative route counts, using3+2 within it.",
+        "No substring split changes wording, joins a qualification to the wrong alternative, or creates additional possible marks."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "One complete published guide per task, with no duplicate options or per-sentence marks.",
+      "acceptanceChecks": [
+        "Verify whether the pool is interchangeable across responses or tied to named categories, descriptions, drawings or text references.",
+        "Verify repeated language/partial-credit rules really have identical applicability.",
+        "Review guidance fields not covered by the detector before implementing the broader package claim.",
+        "Home Economics 2018 keeps all floor-covering descriptions paired with their correct properties; three chosen coverings score4+1+1 each.",
+        "Agricultural Science 2021 accepts pool appears once but still supports the source’s required distinct responses.",
+        "Japanese 2015 retains all seven options, anyfive selection and the content-dependent expression cap."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Preparation notes, provenance and boundary decisions stay outside student card fields.",
+      "acceptanceChecks": [
+        "Check complete condition antecedents, such as “If an answer is supplied in the wrong language”.",
+        "Verify any claimed per-detail marks against the published row and general allocation notes.",
+        "For source discrepancies, compare both paper and scheme and preserve the actual discrepancy rather than silently repairing the answer.",
+        "Russian 2021 conditional language rule remains conditional and retains the listening exception.",
+        "Japanese 2011 preserves the printed d.で discrepancy while allowing the actual paper option to be understood.",
+        "A note that no official per-detail allocation exists cannot coexist with an allegedly official per-detail score.",
+        "No answer or no standalone allocation uses confidence-only, with an honest whole-question total where established."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Exact own wording and source totals sum88 across ten practice tasks; no existing card mutation.",
+      "acceptanceChecks": [
+        "Check the original question grouping, printed per-part labels and total; shared presentation marks cannot be assigned to one part merely for implementation convenience.",
+        "Read general partial-credit rules and deductions as well as the local row.",
+        "Test every alternative method, partial outcome, cap and selection order against the source.",
+        "Chemistry one correct independent point3/two5; AgScience either first breed5/second1; Economics any first correct gap9/next4/next4.",
+        "DCG 2018 part(a)=15 with sharedwhole Q4 presentation2 separately identified; DCG 2017 whole assembly=42.",
+        "Biology 2021(f) and2020(d) do not claim guaranteed standalone3/7;2017full (b)=27 only with(i)+(ii).",
+        "Physics 2017 exposes7or4; AncientGreek scansion6+metre4; Mandarin number1+measureword1.",
+        "Business chart25 and calculations-only12 are alternative routes, never37.",
+        "Lithuanian discussion earns5 only with the source requirements; names/fragments alone cannot claim full5."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No marking-scheme drawings in the applicable ten entries; original question figures retained.",
+      "acceptanceChecks": [
+        "Compare full diagram and allocation together, including hidden detail, axes, section labels and alternative routes.",
+        "Ensure apparent scheme crops do not replace the original question diagram.",
+        "Verify the displayed mark total applies to the exact figure/task, not one component or the whole parent question.",
+        "Construction 2017 supplies complete slump and cube test alternatives with diagrams and note8+sketch8.",
+        "DCG 2017 completeassembly is42; a3-mark bracket alone is never shown as the whole answer.",
+        "Maths 2012 question retains its circle information and diagram; solution scale remains0/4/7/10.",
+        "No source labels, axes, alternatives or continuation disappear at phone width."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Full lower bands and qualifications retained. Zero supported by this same scheme annotation legend, not a fabricated band; untouched-state application check pending. Runtime completeness gate: real existing generic-criterion probe now reproduces untouched/partial counted marks; shared Audit owner claimed correction. Source proposal is not release acceptance.",
+      "acceptanceChecks": [
+        "Inspect source pages including introductions, adjacent continuations, and complete quality tables.",
+        "Check whether a notice-only claim is actually true for all relevant rows and rubric fields.",
+        "Verify generic English criteria correspond to the exact requested single text and subquestion.",
+        "Finnish 2011, Croatian 2016 and Music 2023 deferred Q2 do not borrow another essay/composition rubric; confidence-only where no published guide exists.",
+        "English retains full exact P/C/L/M criteria and task guidance, including unusual printed2015 overlapping bands.",
+        "Irish/French/German/Italian/Japanese/Russian complete lower bands and conditional caps remain available.",
+        "A title-only source is never represented as a model answer or selectable correct response."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "All illustrative/indicative text stays within complete guidance; no additive model-sentence boxes.",
+      "acceptanceChecks": [
+        "Read source headings and allocation, not just length or sample-like vocabulary.",
+        "Check whether examples are alternatives rather than cumulative required points.",
+        "Verify lower bands, opinion/text-reference requirements and cross-page continuation.",
+        "Croatian 2019 shows all seven illustrative responses at a whole-question total of 5, with no seven separate 5-mark items.",
+        "Portuguese 2015 includes page continuation and closing quotation; Polish 2019 and Romanian 2012 include all continuation paragraphs.",
+        "Classics analytical examples analytical prose retains whole-point structure instead of scoring each sentence.",
+        "Lithuanian 2026 earns5 for a discussed point with opinion/reference, not a copied fragment."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Q10(b) retains all three indicative lines and complete bands. Full own text matched geometrically, outside adjacent labels/entries.",
+      "acceptanceChecks": [
+        "Check exact question identity and full continuation; nearby material can belong to a different part.",
+        "Verify restored text does not acquire invented per-sentence marks or lose whole-task allocation.",
+        "Confirm labels such as Note/Sketch and table headers are functional source content.",
+        "Accounting 2011 and2019 rows contain the full published explanation while preserving whole 8 and no invented splits.",
+        "Every previously fake more/examples/criteria panel opens or displays the complete actual source content.",
+        "Accepted alternative Music answer4, Maths r² qualification and Russian conditional lead-in survive verbatim.",
+        "Question/answer scope and total remain correct after all text is restored."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Both complete epic passages and both Horace quotations are retained, with exact source readers; long-scroll application acceptance pending.",
+      "acceptanceChecks": [
+        "Entire passage/document/choice set verified against source and available before answer.",
+        "Opening the card reveals context needed to understand the task.",
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No maths task; every own printed question nevertheless preserved.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "Source punctuation, Greek/Roman names, slash and apostrophe glyphs preserved; application typography pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No global quote/apostrophe replacement. Exact extracted own words checked against actual print.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "Revealed-answer readability in approved phone/laptop light/dark remains pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No application-added underlining. Source scheme/table lines remain part of original images only.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "No invented pooled question totals or anyN expansion. Two moments have separate5mark capacities; three opinions have separately priced evidence components.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "Both opinions valid; complete source demands explanation/evidence matching the expressed position. No menu of unpaired Yes/No claims or invented stance model. Concrete callback/partial checks pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "All ten totals and every component allocation trace to the exact2023 source. No inferred mark split.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Source proposals enumerate only published capacities/bands plus assessed zero. Runtime zero/partial/full and cap checks pending.",
+      "acceptanceChecks": [
+        "Confirm the exact year, sitting, level, paper, section and subpart.",
+        "Preserve exam wording, all required context, source qualifications and stable card/concept IDs.",
+        "Check the whole question and revealed answer at phone and laptop sizes; screenshots are required only for representative cases and ambiguous changes.",
+        "Verify zero, partial and full-credit cases against the actual published scheme; do not infer a mark from the layout."
+      ],
+      "releaseAccepted": false
+    }
+  ],
+  "sourceReviewFinalizedAt": "2026-12-03T00:01:00Z"
+}

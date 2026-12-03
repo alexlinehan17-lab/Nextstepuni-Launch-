@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-03T13:40:49.853194+00:00",
+  "failure": "First full-object proof incorrectly assumed an omitted runtime coversAsks always implied authored1; accepted2026Q11(b) has authored3. Canonical compiler does not emit this authoring-only field.",
+  "evidence": "Compiler output template scripts/markbank/build-deck.mjs around2403 contains no coversAsks serialization. Whole authored source equality already verifies exact coverage values.",
+  "correction": "Assert runtime coversAsks absent and record exact authored coverage counts; preserve every other runtime field and every previous complete object/order comparison. Same correction made to not-yet-run source test. No source/control/compiler change.",
+  "initialLogsRetained": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/checks/initial"
+}

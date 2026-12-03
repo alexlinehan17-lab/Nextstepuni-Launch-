@@ -1,0 +1,7 @@
+{
+  "status": "INITIAL_BINDING_SCRIPT_STOPPED_BEFORE_RECEIPT_WRITE",
+  "failure": "FileNotFoundError for components/MarkBank/source-reader-7.css",
+  "cause": "Approved QA has styles deliberately not present on production main; initial loop incorrectly required every approved QA frame path to exist in the production checkout.",
+  "correction": "Check immutable approved QA bytes for all24paths, and separately verify each production path matches its base presence and bytes. Missing approved-only paths remain absent; no source or style changed.",
+  "initialScript": "bind-approved-fixtures-initial.py"
+}

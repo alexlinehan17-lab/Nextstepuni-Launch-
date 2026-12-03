@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T11:28:45.651960+00:00",
+  "rawDiffCheckExit": 2,
+  "findings": [
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/main-8abe/union-application-types.log:4: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/main-8abe/union-atlas-presence.log:9: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/main-8abe/union-test-types.log:4: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/main-8abe/union-tests.log:9: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-application-types.log:4: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-atlas-presence.log:9: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-test-types.log:4: new blank line at EOF.",
+    "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-tests.log:9: new blank line at EOF."
+  ],
+  "decision": "Preserve original hashed validation logs byte-for-byte; source and all non-log files must pass diff check. No code change or test relaxation."
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "clas-2025-hl-q10b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-0",
+    "conceptId": "four-different-architectural-elements-building-shown",
+    "questionRef": "2025 HL Q10(b)",
+    "questionText": "Describe four different architectural elements of the building shown in Image H. You may support your answer with a labelled diagram or drawing using the space on the next page. Name of architectural element 1: Description: Name of architectural element 2: Description: Name of architectural element 3: Description: Name of architectural element 4: Description:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Section B: Extended Answers",
+        "marks": 18
+      }
+    ],
+    "notes": "The scheme prints 'Any four architectural features named and described (18 marks: 5,5,4,4, in any order)' for this ask. Partial credit: 1 – 3 or 4 marks for each description based on quality of information 1 mark: basic description",
+    "stem": "Image H is a digital reconstruction of a building in ancient Greece.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Question 10",
+      "title": "Paper X — the printed images",
+      "pages": [
+        6
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2025 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
+  },
+  {
+    "id": "clas-2025-ol-q6",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "strategies-alexander-great-used-expand-his",
+    "questionRef": "2025 OL Q6",
+    "questionText": "(a) Explain two strategies that Alexander the Great used to expand his empire. In your answer refer to military, political or diplomatic strategies. (b) Explain two strategies that Julius Caesar used to expand his power in Rome. In your answer refer to military, political or diplomatic strategies. 1. 2.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 30,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "Alexander: Training from a young age, knowledge of war, led by example, success in battles due to planning of all aspects e.g. infantry, cavalry etc, Sieges – ability to overcome fortified places, using his coastal policy, policy of orientalism, getting others to side with him and give them rewards, generous to his men, gifts and money, sending money back to Macedonia",
+        "marks": null,
+        "openList": true
+      },
+      {
+        "id": "r-2",
+        "kind": "point",
+        "verbatim": "Specific military tactics or strategies in stated example of battle/ siege",
+        "marks": null,
+        "openList": true
+      },
+      {
+        "id": "r-3",
+        "kind": "point",
+        "verbatim": "Caesar: Well-connected family (Marius), education in Rhodes, treatment and defeat of pirates, followed cursus honorum, lavish spending as aedile, popular with people, pontifex maximus, strategic marriages, Triumvirate with Pompey and Crassus, success of Gallic wars, ability as general, loyalty of army, civil war with Pompey, appointment as dictator, assassination",
+        "marks": null,
+        "openList": true
+      },
+      {
+        "id": "r-4",
+        "kind": "point",
+        "verbatim": "Specific military tactics or strategies using an example of battle/ siege",
+        "marks": null,
+        "openList": true
+      }
+    ],
+    "notes": "The scheme prints '30 marks: any two valid strategies, 20 + 10 banded (in any order)' for this ask. Partial credit: any two valid strategies, 20 + 10 banded (in any order) • based on level of knowledge about strategy; what, how, and/or why) 20 marks: full 10 marks, partial/full 15 marks: partial 5 marks: very basic/ basic 5 marks: very basic/ basic",
+    "stem": "Image I shows the expansion of Alexander the Great’s empire. Image J shows the expansion of Roman territory by Julius Caesar. Tick the box next to the question you have chosen.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Question 6",
+      "title": "Paper X — the printed images",
+      "pages": [
+        5
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "SEC Classical Studies 2025 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination."
+    }
+  }
+]

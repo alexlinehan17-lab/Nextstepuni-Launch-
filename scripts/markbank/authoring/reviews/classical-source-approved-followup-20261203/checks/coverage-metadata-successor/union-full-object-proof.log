@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-03T13:40:55.177Z",
+  "base": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "authoredBefore": 718,
+  "authoredAfter": 727,
+  "exactPriorCompleteObjectsAndOrder": 718,
+  "exactNewSourceCards": 9,
+  "priorFilingsUnchanged": 718,
+  "authoredCoverageCounts": [
+    {
+      "id": "clas-2024-ol-q13",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-hl-q11b",
+      "coversAsks": 3
+    },
+    {
+      "id": "clas-2026-hl-q12",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-hl-q13",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-hl-q14",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2026-hl-q16",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2023-hl-q13",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2023-hl-q14",
+      "coversAsks": 1
+    },
+    {
+      "id": "clas-2023-hl-q16",
+      "coversAsks": 1
+    }
+  ],
+  "coverageMetadata": "Exact authored values preserved; canonical runtime generator omits coversAsks for all point cards.",
+  "allOtherDecksUnchanged": true,
+  "rows": [
+    {
+      "level": "higher",
+      "before": 321,
+      "after": 329,
+      "sourceSha256": "dd5bfef419414c64622286b663ec4ee3ff4edc38335a6065b3dba53c7becfa7d"
+    },
+    {
+      "level": "ordinary",
+      "before": 397,
+      "after": 398,
+      "sourceSha256": "d0fa1ae90103863d72da10b552873f29824db6a10d36dd40508e9049c8a4a66c"
+    }
+  ],
+  "independentReview": "PENDING",
+  "approvedDesignReview": "PENDING",
+  "liveAccepted": false
+}

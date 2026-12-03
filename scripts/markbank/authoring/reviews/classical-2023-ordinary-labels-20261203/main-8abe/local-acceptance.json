@@ -1,0 +1,161 @@
+{
+  "at": "2026-12-03T11:28:33.721450+00:00",
+  "status": "PASS_CURRENT_MAIN_AND_PARENT_LOCAL_CHECKS",
+  "base": "62d28bfd2d51879b3b6c133cbcd7c02de85947c5",
+  "includedMain": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+  "acceptedVisualSource": "bc398777108eeb2b1791edb3def287d314873cd2",
+  "authoredCards": 699,
+  "previousCompleteObjectsPreserved": 697,
+  "newCards": 2,
+  "testsPassed": 678,
+  "testSuitesPassed": 20,
+  "applicationTypes": "PASS_8GiB",
+  "testTypes": "PASS_12GiB",
+  "scopedLint": "PASS",
+  "canonicalRebuild": true,
+  "exactAcceptedSourceRuntimeFilings": [
+    "scripts/markbank/authored/classical-studies.json",
+    "scripts/atlas-model/filings/classical-studies.json",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/figures-classical-studies.json",
+    "data/atlasModel/classical-studies.json"
+  ],
+  "otherDecksExactParent": true,
+  "checks": [
+    {
+      "at": "2026-12-03T11:18:26.618278+00:00",
+      "step": "deck",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:18:28.318110+00:00",
+      "step": "atlas",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:18:29.333134+00:00",
+      "step": "showcase",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:18:30.048416+00:00",
+      "step": "baseline",
+      "exitCode": 120
+    },
+    {
+      "at": "2026-12-03T11:18:52.870366+00:00",
+      "step": "atlas-presence",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:18:54.150169+00:00",
+      "step": "full-object-proof",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:20:21.695377+00:00",
+      "step": "tests",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:21:04.120114+00:00",
+      "step": "application-types",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:22:10.017544+00:00",
+      "step": "test-types",
+      "exitCode": 0
+    },
+    {
+      "at": "2026-12-03T11:22:10.714414+00:00",
+      "step": "lint",
+      "exitCode": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/runtime-fixtures-union.json",
+      "sha256": "71c53251cc68b1b60c81e8f2fd1a91fc350cea64d91ba34c456b35baca1563db",
+      "bytes": 328505
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/sparse-alias-restoration.json",
+      "sha256": "32f546be2ef8e5e12fc03ce6d42091bec4785d66d5ba8a7ef6e005f6a09292d4",
+      "bytes": 176
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6",
+      "bytes": 115
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-atlas-presence.log",
+      "sha256": "316db85bcd36541123211ac39eaa633042dfc62233e7bc0feb4e71cde9908fbd",
+      "bytes": 274
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-atlas.log",
+      "sha256": "304597a5cf46600524a202e88a84e2c89db0bc6343efd1b3439ab1897683d2c8",
+      "bytes": 797
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-baseline.log",
+      "sha256": "a4bcfae4c7c73afe46120b9f11ab963a5e521a6f75b777bae2fde50f3146b75a",
+      "bytes": 572
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-check-exits.jsonl",
+      "sha256": "1237588c622af7546641c0cea6ed4181f0ec54ae7394ee17fbae9b3e6e494759",
+      "bytes": 794
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-deck.log",
+      "sha256": "4f447b56dd8c03dafb8b9b8279e7d5fb69186b0dc5ee30800d17210934efc679",
+      "bytes": 577
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-full-object-proof.log",
+      "sha256": "f8da13e63f8b4767ba8606fef6d3d94e5522708578085feba42403af0a68d812",
+      "bytes": 783
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-measurement.json",
+      "sha256": "6eae21102b8628a7bfd12a836a416287c2db370e92e91c9d5eaaa7dc663201e9",
+      "bytes": 59389
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b",
+      "bytes": 81
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+      "bytes": 143
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/union-tests.log",
+      "sha256": "2ee511234eda40a2e603946002139d6224cd1e429d55f5e38b26738194424774",
+      "bytes": 270
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/main-8abe/verify-final.py",
+      "sha256": "2c15813dbdf67fe2f7f137c8fd434a3f1df88c0542705e0cb64925db2c989465",
+      "bytes": 7569
+    }
+  ],
+  "approvedVisualReceipt": "../approved-review/atlas-restoration-47086444719/visual-review.json",
+  "independentAtlasReceipt": "../approved-review/atlas-restoration-47086444719/independent-atlas-row-review.json",
+  "remainingGates": [
+    "Latest-main changes if any before release",
+    "Required CI at final head",
+    "Serialized production and live proof"
+  ]
+}

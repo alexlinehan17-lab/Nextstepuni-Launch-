@@ -1,0 +1,29 @@
+[
+  {
+    "cardId": "clas-2025-hl-q7",
+    "key": "classical-studies-2025-hl-q7-maps-e-f",
+    "sourceRegionKey": "hl7-maps",
+    "sourceImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl7-maps.png",
+    "sha256": "053b885ec09308c27fd696e43ea7242211e0679aee28e7aaac125b4a4d9ef2e4",
+    "preservesOriginalImageLabelsLegends": true,
+    "runtimeAssetImported": false
+  },
+  {
+    "cardId": "clas-2025-hl-q10b",
+    "key": "classical-studies-2025-hl-q10b-image-h",
+    "sourceRegionKey": "hl10b-image-h",
+    "sourceImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/hl10b-image-h.png",
+    "sha256": "46def94330e5aab178aa77bc55bd9073fde92d143388e526cafda7b8d33bbf82",
+    "preservesOriginalImageLabelsLegends": true,
+    "runtimeAssetImported": false
+  },
+  {
+    "cardId": "clas-2025-ol-q6",
+    "key": "classical-studies-2025-ol-q6-maps-i-j",
+    "sourceRegionKey": "ol6-maps",
+    "sourceImagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/ol6-maps.png",
+    "sha256": "4737328e9db72cf5b0b047cd357b5a14f0e14628c65cab698b868f3f5586d27b",
+    "preservesOriginalImageLabelsLegends": true,
+    "runtimeAssetImported": false
+  }
+]

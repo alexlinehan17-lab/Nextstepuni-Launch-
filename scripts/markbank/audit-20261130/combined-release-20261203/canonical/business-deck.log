@@ -1,0 +1,62 @@
+DRAFT BUSINESS BUILD — source review is incomplete.
+{
+  "documents": 96,
+  "englishDocuments": 48,
+  "fullyReviewedDocuments": 48,
+  "authoredCards": 1988,
+  "documentsWithAuthoredCards": 48,
+  "documentsWithoutAuthoredCards": 48,
+  "missingPaperFiles": 0,
+  "missingSchemeBindings": 2,
+  "missingSchemeFiles": 0,
+  "selectionDirectives": 1467,
+  "reviewedSelectionDirectives": 750,
+  "unclassifiedSelectionDirectives": 717
+}
+717 unclassified Business selection directives
+Business: built 606 cards, dropped 0
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  CORRECTED bus-2021-ol-s1-q10: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s1-q4: attached its inspected official question-page source
+  CORRECTED bus-2023-ol-s1-q2: attached its inspected official question-page source
+  CORRECTED bus-2023-ol-s1-q4: attached its inspected official question-page source
+  CORRECTED bus-2023-ol-s1-q12: attached its inspected official question-page source
+  CORRECTED bus-2022-hl-s3-q8b: attached its inspected official question-page source
+  CORRECTED bus-2022-hl-s3-q8c: attached its inspected official question-page source
+  CORRECTED bus-2023-hl-s3-q8c1: This split card assesses the calculation component only, so its visible ask must not repeat the chart-drawing task assessed by its siblings.
+  CORRECTED bus-2023-hl-s3-q8c2: This split card assesses the chart setup only, so its visible ask is scoped to the title, revenue/cost axis and fixed-cost line.
+  CORRECTED bus-2023-hl-s3-q8c3: This split card assesses the substantive chart lines and readings only, instead of repeating the full task shown by both siblings.
+  CORRECTED bus-2024-hl-s3-q5bi: attached its inspected official question-page source
+  CORRECTED bus-2024-hl-s3-q5bii: attached its inspected official question-page source
+  CORRECTED bus-2024-hl-s3-q5c: attached its inspected official question-page source
+  CORRECTED bus-2025-hl-s3-q8c1: This split card assesses only the breakeven chart title and axes.
+  CORRECTED bus-2025-hl-s3-q8c2: This split card assesses only the three breakeven chart lines.
+  CORRECTED bus-2022-ol-s2-q1a: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q1b: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q1c: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q1d: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q1ei: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q1eii: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q2b: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q6ai: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q6b: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q7ci: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q7d: attached its inspected official question-page source
+  CORRECTED bus-2022-ol-s2-q7e: attached its inspected official question-page source
+  CORRECTED bus-2023-ol-s2-q4ai: attached its inspected official question-page source
+  CORRECTED bus-2023-ol-s2-q4b: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q4ci: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q4cii: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5a: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5b: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5c: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5d: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5ei: attached its inspected official question-page source
+  CORRECTED bus-2025-ol-s2-q5eii: attached its inspected official question-page source
+  CORRECTED bus-2021-hl-s2-abq-a: attached its inspected official question-page source
+  CORRECTED bus-2021-hl-s2-abq-b-i: attached its inspected official question-page source
+  CORRECTED bus-2022-hl-s2-abq-b: attached its inspected official question-page source
+  CORRECTED bus-2024-hl-s2-abq-a: attached its inspected official question-page source
+  CORRECTED bus-2024-hl-s2-abq-c: attached its inspected official question-page source
+  higher: 984 cards -> components/MarkBank/cards/business/higher.ts
+  ordinary: 1179 cards -> components/MarkBank/cards/business/ordinary.ts

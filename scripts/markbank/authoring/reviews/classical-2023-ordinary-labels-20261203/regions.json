@@ -1,0 +1,138 @@
+[
+  {
+    "key": "choice",
+    "role": "paper",
+    "pdfPage": 16,
+    "region": [
+      0.09,
+      0.187,
+      0.48,
+      0.21
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/choice.png",
+    "imageSha256": "af838f5aabbb6bdb3482f8f93274b50a20a30ba65d15841612fe46c0ec0c42c3",
+    "text": "(a)\nChoose Image Y or Image Z.\n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "image-y",
+    "role": "paper",
+    "pdfPage": 16,
+    "region": [
+      0.16,
+      0.232,
+      0.87,
+      0.61
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/image-y.png",
+    "imageSha256": "6c0aa9314d5b2c4ee778eb3ce838c3acca9990cc80788d748a92b4f9668d2795",
+    "text": "Image Y: The Theatre of Dionysos \n1. \n2. \n3. \n4. \n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "question-y",
+    "role": "paper",
+    "pdfPage": 16,
+    "region": [
+      0.13,
+      0.63,
+      0.91,
+      0.66
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/question-y.png",
+    "imageSha256": "220744799751e05a5afb62c948d1ade0f6194bf65bc69cf85f839287204307dd",
+    "text": "(i) \nWrite the names of the four architectural elements labelled in Image Y.\n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "image-z",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.09,
+      0.115,
+      0.93,
+      0.565
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/image-z.png",
+    "imageSha256": "8c19fd548a0dc2eab83bedcbd39712fc5efad2efd10d010c584a64513b1d5d25",
+    "text": "Image Z: The Parthenon  \n \n1. \n2. \n3. \n4.\n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "question-z",
+    "role": "paper",
+    "pdfPage": 17,
+    "region": [
+      0.13,
+      0.59,
+      0.91,
+      0.617
+    ],
+    "sourcePath": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/question-z.png",
+    "imageSha256": "6414d194d022ee8f34d6c53ff576b3a80a92a023c95e887478da93b1a5e2ef18",
+    "text": "(ii) \nWrite the names of the four architectural elements labelled in Image Z.\n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "common-guidance",
+    "role": "scheme",
+    "pdfPage": 11,
+    "region": [
+      0.21,
+      0.114,
+      0.84,
+      0.17
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/common-guidance.png",
+    "imageSha256": "b92e49d92bf123631d92a004713a1b142a8d595dc0676aa17337c9348eed9b7f",
+    "text": "Accurate labelling of all four elements from (a) or (b) for full marks.  \nAccept valid English term or description of element.  \n4 x 5 marks  \n20 \n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "theatre-guidance",
+    "role": "scheme",
+    "pdfPage": 11,
+    "region": [
+      0.215,
+      0.183,
+      0.57,
+      0.294
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/theatre-guidance.png",
+    "imageSha256": "89c785624bff9a56dceb882739dd18b71b0e6be1ee144d61f8b0381a5d0c37a5",
+    "text": "Indicative Answers:  \n(i) Theatre:\n1. theatron/ cavea/ auditorium/ seats\n2. orchestra/ chorus space\n3. parodos/ eisodos\n4. skene/ set/ stage building\n",
+    "actuallyInspected": true
+  },
+  {
+    "key": "parthenon-guidance",
+    "role": "scheme",
+    "pdfPage": 11,
+    "region": [
+      0.24,
+      0.305,
+      0.54,
+      0.398
+    ],
+    "sourcePath": "paper-trail-corpus/markingschemes/2023/LC008GLP000EV.pdf",
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/region-images/parthenon-guidance.png",
+    "imageSha256": "b3936ff57eb2f58302db702e65e125d7f93644e4fe3ae9bb51e8778c47f46616",
+    "text": "(ii) Parthenon:\n1. pediment\n2. cult statue/Athena Parthenos\n3. frieze/ Panathenaic Procession\n4. cella/ naos / place for worship\n",
+    "actuallyInspected": true
+  }
+]

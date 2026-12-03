@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-03T18:43:24.084923+00:00",
+  "status": "LOCAL_SOURCE_RUNTIME_CHECKS_PASS_APPROVED_WHOLE_INHERITANCE_BOUND_PENDING_INDEPENDENT",
+  "base": "15743d043ea063f4662ceb4dc4f322bb800184b6",
+  "canonicalCards": 737,
+  "higher": 339,
+  "ordinary": 398,
+  "sourceAdditions": 4,
+  "all733PreviousFullObjectsOrderAndFilingsExact": true,
+  "allOtherDecksUnchanged": true,
+  "tests": {
+    "passed": 1221,
+    "suites": 56,
+    "skipped": 0,
+    "atlasPresenceSeparatePassed": 1
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 771,
+    "excluded": 9,
+    "open": 1819
+  },
+  "rawLogs": [
+    {
+      "file": "local-checks/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "local-checks/union-atlas-presence.log",
+      "sha256": "60628489051e5f994f76055bd34f92418eb10594fbdc3404dd7407e0b5003227"
+    },
+    {
+      "file": "local-checks/union-atlas.log",
+      "sha256": "f8b6a359fe2e15db0fa05a91290b0b6ca66474f52d765294e53e096e5f68db96"
+    },
+    {
+      "file": "local-checks/union-baseline.log",
+      "sha256": "852f2158a8f68abced1dc13ce3dfdff850006145c4ab304592756bcb321d5ad1"
+    },
+    {
+      "file": "local-checks/union-deck.log",
+      "sha256": "fcec4ed2ac0715a40ff39e3ee321d02bd0ce358f169c6c1b29581c05ae156bfa"
+    },
+    {
+      "file": "local-checks/union-full-object-proof.log",
+      "sha256": "f4846a6d12aadcd77e7a73a95f6616cac628ab6d0a84412623a1059689238294"
+    },
+    {
+      "file": "local-checks/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "local-checks/union-parity-regenerate.log",
+      "sha256": "024d8f8589d6257fbe7912b257a5740aaa4b73015821531618bed24a8a3d63fe"
+    },
+    {
+      "file": "local-checks/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "local-checks/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "local-checks/union-tests.log",
+      "sha256": "954b4be7f40dd814100c9e108c33337ba7ccc9d0375620a459178e19319eb6a9"
+    }
+  ],
+  "approvedCanonicalBindingSha256": "db58f4e2f38d30b6d262eaa89e8d25d7690c11e63aba2896686a9d63843510cf",
+  "ownerWholeSha256": "727f245e170184c207827895339c62a4c221a925ff5490589d880dd2a8e83db7",
+  "independentWholeSha256": "735d264bc63e7432d28135c2a22a06c099c7fed20d3897e6dd63f2bcd08f7d87",
+  "remaining": "Independent immutable runtime and approved evidence binding, carrier finalmain/latestCI and serialized production owner+peer live. No new capture/visualinspection claimed, no design branch merge."
+}

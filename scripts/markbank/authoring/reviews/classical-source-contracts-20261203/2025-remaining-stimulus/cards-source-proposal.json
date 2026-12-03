@@ -1,0 +1,755 @@
+[
+  {
+    "id": "clas-2025-hl-q7",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "political-and-military-strategies-of-alexander-or-caesar",
+    "questionRef": "2025 HL Q7",
+    "questionText": "Image E shows the expansion of Alexander the Great’s empire.\nImage F shows the expansion of Roman territory by Julius Caesar.\n\nAnswer (a) or (b).\n\n(a) Explain three strategies that Alexander the Great used to expand his empire. In your answer refer to political and military strategy.\n\nOR\n\n(b) Explain three strategies that Julius Caesar used to expand his power in Rome. In your answer refer to political and military strategy.\n\n1.\n\n2.\n\n3.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 20,
+    "coversAsks": 2,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max\n\nZero \nZero marks awarded",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "parts": [
+          {
+            "id": "seven-mark-response-1",
+            "verbatim": "strategy",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "seven-mark-response-2",
+            "verbatim": "strategy",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "six-mark-response",
+            "verbatim": "strategy",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.09,
+            0.09,
+            0.92,
+            0.88
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "ORIGINAL ILLUSTRATIONS",
+        "title": "The original illustrations and their labels",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.07,
+              0.05,
+              0.95,
+              0.94
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          3
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.09,
+              0.56,
+              0.92,
+              0.78
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.3,
+              0.35,
+              0.91,
+              0.38
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "questionFigureKey": "classical-studies-2025-hl-q7-maps-e-f",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "clas-2025-hl-q9c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "women-specific-roles-greek-or-roman-funeral-practices",
+    "questionRef": "2025 HL Q9(c)",
+    "questionText": "(c) Why do you think that women had specific roles in ancient Greek or Roman funeral practices? Explain your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "(c) One developed point for full marks. (6 marks) \n6 marks – full, very detailed answer. \n4 marks – partial, detailed answer. \n2 marks – basic, generic answer. \n \n**max 3 marks if Greek and Roman roles/ practices are confused\n\nZero \nZero marks awarded",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.09,
+            0.581,
+            0.92,
+            0.628
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.14,
+              0.686,
+              0.92,
+              0.795
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.3,
+              0.35,
+              0.91,
+              0.38
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2025-ol-q3c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "ancient-and-modern-funerary-practices-two-similarities",
+    "questionRef": "2025 OL Q3(c)",
+    "questionText": "(c) Mention two ways that ancient Greek and Roman funerary practices are similar to funerary practices today.\n\n1.\n\n2.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "(c) 12 marks (9+3 banded, in any order), one valid point for each.\n\n9 marks: full\n4 marks: partial\n\n+\n\n3 marks: full\n1 mark: partial\n\nGeneral Information: \n- 0 marks given if an answer is not attempted or not valid according to marking scheme.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "nine-mark-point",
+            "verbatim": "9 marks",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              4,
+              9
+            ]
+          },
+          {
+            "id": "three-mark-point",
+            "verbatim": "3 marks",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.09,
+            0.543,
+            0.92,
+            0.873
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          7,
+          6
+        ],
+        "regions": [
+          {
+            "p": 7,
+            "r": [
+              0.09,
+              0.38,
+              0.92,
+              0.46
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.09,
+              0.12,
+              0.92,
+              0.165
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "id": "clas-2025-hl-q10b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "four-different-architectural-elements-building-shown",
+    "questionRef": "2025 HL Q10(b)",
+    "questionText": "(b) Describe four different architectural elements of the building shown in Image H. You may support your answer with a labelled diagram or drawing using the space on the next page.\n\nName of architectural element 1:\nDescription:\n\nName of architectural element 2:\nDescription:\n\nName of architectural element 3:\nDescription:\n\nName of architectural element 4:\nDescription:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "(b) Any four architectural features named and described (18 marks: 5,5,4,4, in any order)  \n1 mark for each correct name of feature and  \n1 – 3 or 4 marks for each description based on quality of information  \n3 or 4 marks: good description  \n1 mark:  basic description\n\nZero \nZero marks awarded",
+        "marks": 18,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "parts": [
+          {
+            "id": "feature-1-name",
+            "verbatim": "name of feature",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "feature-1-description",
+            "verbatim": "description",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "feature-2-name",
+            "verbatim": "name of feature",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "feature-2-description",
+            "verbatim": "description",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "feature-3-name",
+            "verbatim": "name of feature",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "feature-3-description",
+            "verbatim": "description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "feature-4-name",
+            "verbatim": "name of feature",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "feature-4-description",
+            "verbatim": "description",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        13,
+        14
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.09,
+            0.09,
+            0.92,
+            0.115
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.09,
+            0.19,
+            0.92,
+            0.879
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.09,
+            0.06,
+            0.92,
+            0.88
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "ORIGINAL ILLUSTRATIONS",
+        "title": "The original illustrations and their labels",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.07,
+              0.06,
+              0.94,
+              0.58
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          9,
+          3
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.14,
+              0.827,
+              0.92,
+              0.934
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.3,
+              0.35,
+              0.91,
+              0.38
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Image H is a digital reconstruction of a building in ancient Greece.",
+    "questionFigureKey": "classical-studies-2025-hl-q10b-image-h",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "clas-2025-ol-q6",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "strategies-alexander-great-used-expand-his",
+    "questionRef": "2025 OL Q6",
+    "questionText": "Answer (a) or (b). Tick the box next to the question you have chosen.\n\n(a) Explain two strategies that Alexander the Great used to expand his empire.\nIn your answer refer to military, political or diplomatic strategies.\n\nOR\n\n(b) Explain two strategies that Julius Caesar used to expand his power in Rome.\nIn your answer refer to military, political or diplomatic strategies.\n\n1.\n\n2.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "rows": [
+      {
+        "id": "response",
+        "kind": "criterion",
+        "verbatim": "6. 30 marks: any two valid strategies, 20 + 10 banded (in any order)\n\n• based on level of knowledge about strategy; what, how, and/or why)\n\n20 mark band\n20 marks: full\n15 marks: partial\n5 marks: very basic/ basic\n\n+\n\n10 mark band\n10 marks, partial/full\n5 marks: very basic/ basic\n\nIndicative Material, Alexander: Training from a young age, knowledge of war, led by example, \nsuccess in battles due to planning of all aspects e.g. infantry, cavalry etc, Sieges – ability to \novercome fortified places, using his coastal policy, policy of orientalism, getting others to side \nwith him and give them rewards, generous to his men, gifts and money, sending money back \nto Macedonia. Specific military tactics or strategies in stated example of battle/ siege. \nIndicative Material, Caesar: Well-connected family (Marius), education in Rhodes, treatment \nand defeat of pirates, followed cursus honorum, lavish spending as aedile, popular with \npeople, pontifex maximus, strategic marriages, Triumvirate with Pompey and Crassus, success \nof Gallic wars, ability as general, loyalty of army, civil war with Pompey, appointment as \ndictator, assassination. Specific military tactics or strategies using an example of battle/ siege.\n\nGeneral Information: \n- 0 marks given if an answer is not attempted or not valid according to marking scheme.",
+        "marks": 30,
+        "permittedMarks": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "parts": [
+          {
+            "id": "twenty-mark-strategy",
+            "verbatim": "20 mark band",
+            "marks": 20,
+            "permittedMarks": [
+              0,
+              5,
+              15,
+              20
+            ]
+          },
+          {
+            "id": "ten-mark-strategy",
+            "verbatim": "10 mark band",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              5,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.09,
+            0.09,
+            0.92,
+            0.875
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-illustration",
+        "label": "ORIGINAL ILLUSTRATIONS",
+        "title": "The original illustrations and their labels",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.08,
+              0.06,
+              0.93,
+              0.91
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP004BV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level, Paper X — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question."
+      },
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          8,
+          9,
+          6
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.09,
+              0.776,
+              0.92,
+              0.925
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.09,
+              0.06,
+              0.92,
+              0.27
+            ]
+          },
+          {
+            "p": 6,
+            "r": [
+              0.09,
+              0.12,
+              0.92,
+              0.165
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Ordinary Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ],
+    "stem": "Image I shows the expansion of Alexander the Great’s empire.\nImage J shows the expansion of Roman territory by Julius Caesar.",
+    "questionFigureKey": "classical-studies-2025-ol-q6-maps-i-j",
+    "questionFigureIncludesPrompt": false
+  }
+]

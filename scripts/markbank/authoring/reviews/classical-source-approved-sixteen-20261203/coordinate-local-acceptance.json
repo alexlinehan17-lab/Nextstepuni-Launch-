@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-03T15:28:45.950266+00:00",
+  "status": "PASS_COORDINATE_ONLY_LOCAL_CHECKS_ORDINARY_VISUAL_AND_INDEPENDENT_SUCCESSOR_OPEN",
+  "predecessorHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "cardsSha256": "90fa6c5e0db0dd0fff02043ee5bcdb369d5b18a10704f4425dad534bcab7010f",
+  "coordinateContractSha256": "625d2f003028e76649a639308be3c273841fb0a7717e7a8fa2daf5fd6737fea9",
+  "rectangles": 27,
+  "regionOccurrences": 65,
+  "affectedCards": 12,
+  "allOtherSourceFieldsExact": true,
+  "fourHigherCompleteObjectsAndControlsExact": true,
+  "canonicalCards": 731,
+  "previousIdsAndOrderPreserved": 727,
+  "otherPriorCompleteObjectsAndFilingsUnchanged": 715,
+  "otherDecksUnchanged": true,
+  "coverage": {
+    "covered": 765,
+    "excluded": 9,
+    "open": 1825,
+    "orphans": 0,
+    "unparsed": 0,
+    "dropped": 0
+  },
+  "checks": {
+    "affectedTestsPassed": 306,
+    "affectedSuites": 4,
+    "distinctCurrentTestsPassed": 883,
+    "totalSuites": 30,
+    "skipped": 0,
+    "basis": "Previous871 distinct tests passed, with all four affected suites rerun (306 including twelve new positive crop-extent checks); other26 suites and all application controls unchanged.",
+    "applicationTypes": "PASS8GiB",
+    "testTypes": "PASS12GiB",
+    "lint": "PASS_changed_test",
+    "baseline120": "Expected incomplete subject, no completion claim."
+  },
+  "rawLogs": [
+    {
+      "file": "checks/coordinate-successor/union-atlas-presence.log",
+      "sha256": "294fb5d907c3fff507b77bb1265d2d545642a7e65cbcae0b001c859a0ff8a78f"
+    },
+    {
+      "file": "checks/coordinate-successor/union-deck.log",
+      "sha256": "a0a8dcd44b5e23eb18158a13d40aecd3e6cd8541c9dd5ef9ff5bd3575f526e49"
+    },
+    {
+      "file": "checks/coordinate-successor/union-atlas.log",
+      "sha256": "e533c1adf886b2e8d98149377a74ec0474a2c2822eae6cbe5c90aada0234a840"
+    },
+    {
+      "file": "checks/coordinate-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "checks/coordinate-successor/union-full-object-proof.log",
+      "sha256": "eccaa2eb3266b4bd3bbc639b86ca73b7f07587efa6271a47e0583306b908b86d"
+    },
+    {
+      "file": "checks/coordinate-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "checks/coordinate-successor/union-tests.log",
+      "sha256": "a8c00014a9e13910ea115ea8dd3e6d0f8b8bc43ed0a3faa5e5120f71568e603c"
+    },
+    {
+      "file": "checks/coordinate-successor/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "checks/coordinate-successor/union-baseline.log",
+      "sha256": "6243447a955626cdb87257b7d77beddd517773f8d176db0567cfa54ad5b66be4"
+    },
+    {
+      "file": "checks/coordinate-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    }
+  ],
+  "retainedFailures": [
+    "Original first Ordinary scheme reader empty because width/height were serialized instead of right/bottom endpoints; source packet/failed artifact/results and blank capture retained.",
+    "Free disk guard stopped before lint after all306 tests and both type checks passed; APFS copy-on-write cloning of identical owned review images preserved every path and byte, regained0.66GiB, then lint passed."
+  ],
+  "higherOwnerReceiptSha256": "e44a4c35b540f189bef21646de28c5ae8e8f14d7c6c0f6692a9aee8c53536d6f",
+  "historicalAndHigherIndependentReceipts": {
+    "classical-next16-a561-20261203-independent-runtime-delta.json": "90bcbf06895623892d8b665f6b3245e78f94e469d9aab7ffac9c154dd2bc0957",
+    "classical-next16-a561-20261203-independent-commit-binding.json": "384da125c1b2f83445a0430ade04b17bb605f6bdc0a00dc5d014d7eb2a90c3fd",
+    "classical515-a561-independent-local-evidence-binding-20261203.json": "a307b865041f52eb42189a4f608bfc875f9617bd4088e9d39a804c335bdb1cdf",
+    "classical515-11482-higher-independent-artifact-binding-20261203.json": "00559666b0b4106ce7c4fa54cbc87f05b6a17d51a3f7b108a3bfd1974faf1c07",
+    "classical515-11482-higher-independent-approved-review-20261203.json": "0c40a9c75d5b7bdb7e2bc15e119716bca4a1439235c457a8482b463722f85ae3"
+  },
+  "remaining": [
+    "Independent coordinate and final runtime binding",
+    "Own48 Ordinary cases and complete actual visual review",
+    "Latest-main/requiredCI and serialized owner/independent live proof"
+  ]
+}

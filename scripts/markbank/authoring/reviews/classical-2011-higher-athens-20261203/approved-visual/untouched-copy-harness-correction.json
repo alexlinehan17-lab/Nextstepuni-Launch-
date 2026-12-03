@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T17:04:08.071257+00:00",
+  "status": "QA_HARNESS_ONLY_UNTOUCHED_COPY_EXPECTATION_CORRECTED",
+  "failedRun": 47156894395,
+  "qaHead": "20042d99e5daf173c68e2f1db35799b7af50da45",
+  "officialArchiveSha256": "67fdfcbb02baa45bdec60cfd9f4564b16dd8bb05db7eac123dab2338289884eb",
+  "resultsSha256": "c269cbdf85bd5afa05ddaf4a0fc07706b1057e952679fc7fc0b2148fa710788f",
+  "failureImageSha256": "2af7075749e062ab425fc509d6278136f76561d6af05a67a8cc4b9fe18ee7cf2",
+  "rawFailedJobSha256": "a29823cbd75c716ffa1951f353fa02e146d640b48338bc68a63abe8403999328",
+  "failureImageActuallyViewed": true,
+  "completedCases": 0,
+  "rawCapturedImages": 24,
+  "reason": "Normal untouched numeric cards intentionally show No marks selected yet; after an incomplete explicit placement they show Your assessment is not finished. Study uses Assessment not finished in both states. Corrected only first assertion and verified zero selected controls; second partial assessment assertion stays strict. Card/source/control/design bytes unchanged. No visual acceptance inferred from failed run."
+}

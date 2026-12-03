@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-03T11:47:46.996879+00:00",
+  "cardId": "clas-2024-ol-q13",
+  "sourceProposalSha256": "3c93232a20c8a8529b9cd181eed5c5fc67a0bd88f0a97695d56be94dcebf8f83",
+  "fixtureSha256": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+  "onlyAddedField": "conditionalMarks",
+  "originalFieldsExact": true,
+  "sourcePagesActuallyInspected": [
+    {
+      "role": "paper",
+      "pdfPage": 21,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/paper-21.png",
+      "imageSha256": "a1215928e01db309c4a954d194e488a29fad094660d7650bd6f5c013d5c39d85",
+      "actuallyInspectedByAudit": true
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 3,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-03.png",
+      "imageSha256": "a91d8adbf674278605626885da4bcacfc9d39c765b0767d4bdec3b0fb988ce00",
+      "actuallyInspectedByAudit": true
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-11.png",
+      "imageSha256": "176911c498bd8210c86606a737f6403d5cbad4c0b8a7af18543a85958460ec18",
+      "actuallyInspectedByAudit": true
+    },
+    {
+      "role": "scheme",
+      "pdfPage": 12,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "sourceSha256": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-ordinary-remaining-20261203/scheme-12.png",
+      "imageSha256": "547bfcd09ac93764872e240efe8f24dd0e93d4df7150e62b55f73c7a6291413f",
+      "actuallyInspectedByAudit": true
+    }
+  ],
+  "independentSourceReviewSha256": "3a04e397302ec24678a5dfbe868e832a665ba34e7e507d46a5cac797e17126d7",
+  "contract": "Whole 50; incomplete either own part means at most one development unit up to 15 and overall quality up to 14. Complete both allows 30+20. No automatic award, no silent clamp; requirement changes clear both awards.",
+  "scope": "Test fixture only; no authored production card import."
+}

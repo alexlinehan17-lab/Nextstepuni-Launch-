@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-03T16:31:37.479737+00:00",
+  "status": "ALL_SIX_SOURCE_TASKS_ACCEPTED_NOT_RUNTIME_OR_UI",
+  "proposalSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "predecessorProposalSha256": "a1335e7f1303d073624c01f879b21aa9937ed56461a7023a5b650b10182c8c0b",
+  "originalFirstReconciliationSha256": "6269bb5381b22d786f0464711f320fbc5839437bf43bf728436ef32e97cdc0e6",
+  "ownerContextSuccessorSha256": "057e4078f555c3fa49ea2117d1cbce6f0eba583e0d6c1430b9d8ecd8bf68236d",
+  "soleChange": {
+    "id": "clas-2011-hl-t1ib",
+    "field": "stem",
+    "prefix": "Context: The passage concerns the Great Plague of 430 BC in Athens."
+  },
+  "allOtherFieldsAndFiveCompleteTasksExactlyPreserved": true,
+  "originalSourceCropsRehashed": 15,
+  "sourceContextDecision": "The separate neutral date/place sentence supplies the independently frozen necessary context; exact(b) ask, full quotation/attribution,15marks8+7 and guidance remain unchanged. No(a) assessed command or35mark scope imported.",
+  "acceptedSourceTasks": [
+    "clas-2011-hl-t1ia",
+    "clas-2011-hl-t1ib",
+    "clas-2011-hl-t1iia",
+    "clas-2011-hl-t1iib",
+    "clas-2011-hl-t1iii",
+    "clas-2011-hl-t1iv"
+  ],
+  "filingDecision": {
+    "canonical": "classical-studies-legacy-1",
+    "discovery": [
+      "classical-studies-higher-power-and-identity"
+    ],
+    "agreedForAllSix": true,
+    "qualification": "Use independent per-task reasons from62b76b39. In particular(i)(b) is historian/source appraisal; broad discovery catalog has no historiography heading. This is not military narrative or automatic parent inheritance."
+  },
+  "assessmentReconciliation": [
+    "Published flexible contributions12/12/11,8/7,13/13/12/12,17/17/16 are maxima; manual integer practice placements are acceptable only as user judgement, not fabricated printed SEC bands or fixed prices for named facts. No any-N model-answer checklist.",
+    "Mantinea40 remains one task with published Line-up10/Progress20/Conclusion10 and complete guidance across PDF3/4.",
+    "KingAgis10 is whole reference/no invented point allocations.",
+    "Nicias discussion, possible disagreement, nothing-in-enterprise clause and full guidance preserved; no invented numeric penalty.",
+    "Persian significance discussion and apparent printed Persianfleet error retained exactly; no silent historical correction.",
+    "General valid-other-points direction preserved in allsix."
+  ],
+  "limits": [
+    "Source reconciliation only; no runtime import or UI acceptance. Original paper300 versus200optional task practice not confused.",
+    "All25source-category decisions remain frozen and later applicable UI/navigation/scoring/source-link checks must still run.",
+    "Full approved laptop/phone/light/dark review, runtime preservation, tests, finalmain/latestCI and serialized live gates remain.",
+    "Owner accidental crossyearfiling exposure retained in original packet; independent freezes completed before ownerproposal or current2011mapping exposure."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-03T16:42:56.161669+00:00",
+  "base": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "previousCount": 731,
+  "expectedCount": 733,
+  "addedCardIds": [
+    "clas-2011-hl-t1iia",
+    "clas-2011-hl-t1iib"
+  ],
+  "repairedCardIds": [],
+  "cardsSha256": "25b2ec7b246d4f12272a06a5926c7b10f11b4a5b4f26537bffbc00858a8e77a0",
+  "filingsSha256": "36b6803d722aca7b8c759f2324c6daa32682fee33f031e7369b6f8a3548c655e",
+  "sourceProposalSha256": "d4450db78e422c6343ab91400f0be41db2a1c67c6d583e45282d8d1df32b8a91",
+  "sourceAcceptanceSha256": "22da3637d9ef10160b398f1e639a6bd3c071c7a4b5f525a3fb1c5ea0440c192f",
+  "scope": "Two source-approved tasks using existing named criterion and reference controls. Four other source-approved 2011 tasks remain gated on shared published-allocation control extension and its own review. All731 previous objects/order/filings must remain exact. No UI, runtime or live acceptance claimed."
+}

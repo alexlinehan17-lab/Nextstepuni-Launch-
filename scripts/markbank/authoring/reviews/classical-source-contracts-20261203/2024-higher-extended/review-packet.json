@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T10:49:33.492454+00:00",
+  "scope": "Six remaining2024Higher extended tasks11b and12\u201316; no runtime changes",
+  "originalPages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/source-pages.json",
+  "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/source-inputs.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "Boundary and canonical sets reconciled. Independently compare all six full exact proposals with all14 original regions, scoring units/bands/continuation example/combined descriptors and25-category matrix. Runtime14/16 require separately supported Higher unit-count controls. No runtime import or visual acceptance.",
+  "runtimeImported": false,
+  "exactProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/cards-source-proposal.json",
+  "exactProposalSha256": "125af0f98032eb5b1fde4f40aa6d0f8f080841d4d1164be5cb8963ff03e5dd58",
+  "sourceRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/regions.json",
+  "questionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/question-text-verification.json",
+  "all25Categories": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2024-higher-extended-next-20261203/audit-25-source-checks.json",
+  "boundaryReceiptSha256": "a6d93a56cd0a3ff52ffc3f510e8e9dd736b31749c83e4eee3c708b9836ccc979"
+}

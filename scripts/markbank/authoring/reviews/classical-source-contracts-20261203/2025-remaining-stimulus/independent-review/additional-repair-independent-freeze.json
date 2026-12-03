@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-03T11:32:45.682122+00:00",
+  "status": "TWO_ADDITIONAL_REPAIR_SOURCE_BOUNDARIES_FROZEN_BEFORE_AUTHOR_OR_CANDIDATES",
+  "independence": "Read all seven additional original fullpage images and original source inputs; previous Higher scheme9/zero and Ordinaryzero pages already actually read. No additional author freeze or existing candidate objects read before this freeze.",
+  "sourceInputs": [
+    {
+      "kind": "higher-paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+      "pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "kind": "higher-images",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+      "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "kind": "ordinary-paper",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "kind": "ordinary-images",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP004BV.pdf",
+      "sha256": "ae187a2ab46c9dc44364dca42f596e62699f60ce5fac3a2f8f2cb76e82ac2306",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "kind": "ordinary-scheme",
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+      "pages": [
+        8,
+        9
+      ]
+    }
+  ],
+  "actuallyViewedAdditionalPages": [
+    {
+      "file": "higher-paper-13.png",
+      "sha256": "81c96614bf34bdb7bd0e3cb8438c6696caaf8bc59877c53efd84b8790f8b5f86"
+    },
+    {
+      "file": "higher-paper-14.png",
+      "sha256": "f46cb5aaa630da8e2d58d943ee44df83320b2aaa34b40a386a955e9a4eb43ead"
+    },
+    {
+      "file": "higher-images-06.png",
+      "sha256": "56b267dd9cc8cc21db63af7abfd5de5e5ab2420bc3cb89d58402dd075ffc1a8f"
+    },
+    {
+      "file": "ordinary-paper-08.png",
+      "sha256": "b10a6fe685fcf5bde3d0927977a260dc9a09d5a5649d1c375c111def3957987c"
+    },
+    {
+      "file": "ordinary-images-05.png",
+      "sha256": "a761a31a808c92f1f845da8ed224f9d2d378fde721ef634ee83970d281cf87ec"
+    },
+    {
+      "file": "ordinary-scheme-08.png",
+      "sha256": "6137cb0a0bda133c73607429fcf0fda4a70d1ece110e21cd4cccd9723b6bb32d"
+    },
+    {
+      "file": "ordinary-scheme-09.png",
+      "sha256": "c9c8ce28dcf87c84a37010801c8f0422b219bff3212579d41ff8ac5aef361b76"
+    }
+  ],
+  "previousSourcePages": [
+    "higher-scheme-09.png",
+    "higher-scheme-03.png",
+    "ordinary-scheme-06.png"
+  ],
+  "tasks": [
+    {
+      "ref": "2025 Higher10b",
+      "topicIds": [
+        "classical-studies-3-1"
+      ],
+      "heading": "Temples",
+      "wholeMarks": 18,
+      "boundary": "Own(b)complete four architectural elements task; not wholeQ10twenty and no unrelated Section B task. Retain imageH introduction, exact optional labelled-diagram/drawing permission, four name+description pairs and page14optional sketchspace.",
+      "context": "Full original temple reconstruction H, including pediments/frieze/column/platform/roof/sculptural detail, visible before reveal. No invented answerfeature pool.",
+      "scoring": "Four named/described features,5+5+4+4 in anyorder. Each correctname1, description1\u20133or4 basedonquality; source3or4good/1basic anchors. Explicit0. Preserve variable weights/ranges/anchors and own matching pairs, not fixedfirsttwo higherweightedresponses.",
+      "source": "Higher paper13\u201314,imagebooklet6,scheme9 andzeroPDF3."
+    },
+    {
+      "ref": "2025 Ordinary6",
+      "topicIds": [
+        "classical-studies-2-1"
+      ],
+      "heading": "Power and Identity",
+      "wholeMarks": 30,
+      "boundary": "One whole choose(a)OR(b) task and samegrid/topic, two explained strategies. Retain literal chooseinstruction,tickboxinstruction, OR,bothleaderalternatives and bothnumberedresponse slots.",
+      "context": "Full original I/Jmaps andalllegends; Alexander andCaesar indicativeparagraphs complete fromscheme9 continuation. No narrowexample selection or separatelypriced illustrativefacts.",
+      "scoring": "20+10banded in anyorder:20slot0/5/15/20;10slot0/5/10. Basedonknowledge what,how,and/orwhy. No printed requirement to covermultiple strategytypes.",
+      "distinctFromHigher7": "Ordinary prompt permits military,political OR diplomatic; do not copy Higher7 BOTH political/military condition or14cap.",
+      "source": "Ordinarypaper8,imagebooklet5,scheme8\u20139 andzeroPDF6."
+    }
+  ],
+  "stableIdentityRequirement": "When comparison to existing objects follows, preserve existing card/concept IDs and correct only source-grounded content/filing/scoring.",
+  "runtimeAccepted": false
+}

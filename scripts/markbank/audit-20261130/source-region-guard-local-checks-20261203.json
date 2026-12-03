@@ -1,0 +1,192 @@
+{
+  "at": "2026-12-03T16:20:28.352855+00:00",
+  "status": "PASS_SOURCE_REGION_GUARD_LOCAL_CHECKS",
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "files": {
+    "scripts/markbank/build-deck.mjs": "e2b37609b8ff3ed22eeedece41244248f524993fc9021c81b37d93cc2ba0b8bb",
+    "scripts/markbank/sourceMaterialRegions.mjs": "bc679ae32178a2998d16c587d12303ea929a7be32907307df2eec1094b833c53",
+    "test/markBankSourceRegions.test.ts": "ae018ebc97032b8f0ac0206b6fb69217500b542c413ad0cc3c2aa6f342597e5d"
+  },
+  "inventorySha256": "65e66e017e0e67b5b770241e729fce995bcf03c2e1c4172bd738168109aca0c3",
+  "checks": [
+    {
+      "check": "focused",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankSourceRegions.test.ts",
+        "test/sourceBindingRegions.test.ts",
+        "--maxWorkers=1",
+        "--reporter=dot"
+      ],
+      "exitCode": 0,
+      "seconds": 1.46,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/focused.log",
+      "sha256": "98ed9beca9ae83f1e309103191964c28c28ee54022e5da956f44ce5e0ee03771",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/focused.log"
+    },
+    {
+      "check": "canonical",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/classical-studies.json"
+      ],
+      "exitCode": 0,
+      "seconds": 0.48,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/canonical.log",
+      "sha256": "012b7d91d4657d4ede828c5cf3cd3d20d08ee581cfa6c1d21e7f9b66ae8781a7",
+      "generatedBefore": {
+        "components/MarkBank/cards/classical-studies/higher.ts": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+        "components/MarkBank/cards/classical-studies/ordinary.ts": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50",
+        "components/MarkBank/cards/sizes.json": "eac7def6a66d2e9f8f6f7af21861a1537a7f7e69b30bb7722a5a78f4a7578148"
+      },
+      "generatedAfter": {
+        "components/MarkBank/cards/classical-studies/higher.ts": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+        "components/MarkBank/cards/classical-studies/ordinary.ts": "7df8cb427408ef3436a206e4a02c30a41b26b77e076386fe4e043b97c4d66c50",
+        "components/MarkBank/cards/sizes.json": "eac7def6a66d2e9f8f6f7af21861a1537a7f7e69b30bb7722a5a78f4a7578148"
+      },
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/canonical.log"
+    },
+    {
+      "check": "inventory",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "scripts/markbank/audit-20261130/verify-source-region-guard-20261203.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.99,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/inventory.log",
+      "sha256": "7899b268e3be3443ebbc7fb7b341c3d58ed881477bfa1458bdbc90747db6345d",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/inventory.log"
+    },
+    {
+      "check": "regressions",
+      "command": [
+        "node",
+        "--max-old-space-size=6144",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "test/markBankCardPreservation.test.ts",
+        "test/curriculumRegistry.test.ts",
+        "test/markBankDeck.test.ts",
+        "test/markBankSourceMaterialReader.test.tsx",
+        "--maxWorkers=1",
+        "--reporter=dot"
+      ],
+      "exitCode": 0,
+      "seconds": 51.9,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/regressions.log",
+      "sha256": "e6d651636f49e67418f954c358eec2da69b159131cd915e6bd27ee9be8d9a020",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/regressions.log"
+    },
+    {
+      "check": "test-types",
+      "command": [
+        "node",
+        "--max-old-space-size=12288",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tsconfig.test.json"
+      ],
+      "exitCode": 0,
+      "seconds": 63.1,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/test-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/test-types.log"
+    },
+    {
+      "check": "lint",
+      "command": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        "test/markBankSourceRegions.test.ts",
+        "--max-warnings",
+        "0"
+      ],
+      "exitCode": 0,
+      "seconds": 0.48,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/lint.log"
+    },
+    {
+      "check": "compiler-syntax",
+      "command": [
+        "node",
+        "--check",
+        "scripts/markbank/build-deck.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.02,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/compiler-syntax.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/compiler-syntax.log"
+    },
+    {
+      "check": "helper-syntax",
+      "command": [
+        "node",
+        "--check",
+        "scripts/markbank/sourceMaterialRegions.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.02,
+      "log": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/source-region-guard-20261203/logs/helper-syntax.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "portableLog": "scripts/markbank/audit-20261130/source-region-guard-logs-20261203/helper-syntax.log"
+    }
+  ],
+  "historicalFailure": {
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-independent-crop-endpoint-contract-20261203.json",
+    "sha256": "d537e28a7d7b737df42d0cf08b276a402a3dd544a257b03375a744a9ee236d3d",
+    "sourceHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+    "reproducedRegion": {
+      "year": 2026,
+      "key": "q11b-quality",
+      "kind": "scheme",
+      "pdfPage": 11,
+      "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2026/LC008GLP000EV.pdf",
+      "sourceSha256": "d69ab0fd3a3059e3874f72bf344cbd21cab9070789505f00546378cd3dfc8c8e",
+      "committedRegionManifestPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended/regions.json",
+      "committedRegionManifestSha256": "6cb98945142a7e18ab35db2262317b417577b0c256602654fd2aea706561e281",
+      "pageSizePoints": [
+        595.3200073242188,
+        841.9199829101562
+      ],
+      "pdfRect": [
+        52.0,
+        604.0,
+        545.0,
+        773.0
+      ],
+      "rejectedXywh": [
+        0.087348,
+        0.717408,
+        0.828126,
+        0.200732
+      ],
+      "correctX0Y0X1Y1": [
+        0.087348,
+        0.717408,
+        0.915474,
+        0.91814
+      ],
+      "maximumReconstructionErrorPoints": 0.0004131091308181567,
+      "exactOriginalCropTextReextracted": true,
+      "priorActuallyViewedNativeCropSha256": "fb777619e0ccdc550c2b058040b0f8e60fad8108bdb062dcb0e1afba4217f4d8"
+    },
+    "scope": "Previously reviewed endpoint data used to reproduce the blank-reader failure. No new visual review claimed. Initial attempt assumed another receipt hash80d0b038; actual selected endpoint receipt rehashed as d537e28a and test comment corrected before testing."
+  },
+  "behaviour": "Invalid normalized endpoints, mixed encodings, orphan positional/page-tagged regions and invalid rotations fail before deck writes. sourceMaterialFault also applies the same shared geometry rule. Valid page-tagged subsets and empty/full-page or omitted trailing positional regions remain supported.",
+  "preservation": "All251 runtime loader dependencies byte-identical to baseline;95decks/81641complete card records captured.2599authored sources/3287regions and7203runtime sources/9445regions contain no guard faults. Canonical Classical rebuild changes no generated bytes.",
+  "limits": [
+    "Geometry does not establish crop completeness or source correctness. Incorrect XYWH data that happens to form a positive endpoint rectangle still requires original-source and visual review.",
+    "No runtime renderer or question content change. No new visual acceptance claimed.",
+    "Independent implementation binding, latest-main integration and CI pending."
+  ]
+}

@@ -1,0 +1,1862 @@
+{
+  "scope": "Representative native-pixel viewport review for both diagram routes in all four modes. Every automated label award and source boundary is checked; other distinct raw views are not claimed manually viewed.",
+  "rawCaptures": 300,
+  "distinctRawCaptures": 210,
+  "selectedRawCaptures": 116,
+  "selectedDistinctCaptures": 104,
+  "rawCapturesRepresentedByInspectedHashes": 187,
+  "sheets": [
+    {
+      "path": "inspection/390-01.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-returned-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-left.png"
+      ],
+      "sha256": "2a3f436a22a45d302b47625183a51701d881049d346a392180bee52b10e5cdc6",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:01:33.216257+00:00",
+      "finding": "Mark Bank diagram/labels/source/zoom readable; Atlas phone long questionRef makes own ask invisible. Overall visual acceptance held pending shared correction."
+    },
+    {
+      "path": "inspection/390-02.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-right.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-zero.png"
+      ],
+      "sha256": "be90eebef3a263ab8f66f6723f914e21ecfdfc9006a46ecd15bb0547c3716e1c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:01:33.216257+00:00",
+      "finding": "Mark Bank diagram/labels/source/zoom readable; Atlas phone long questionRef makes own ask invisible. Overall visual acceptance held pending shared correction."
+    },
+    {
+      "path": "inspection/390-03.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-question-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-region-3.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-region-2.png"
+      ],
+      "sha256": "1e8286efa4e5832270f66c020e6772505a2ab88b8ffd5c5957a4ee43fe9b73bc",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:01:33.216257+00:00",
+      "finding": "Mark Bank diagram/labels/source/zoom readable; Atlas phone long questionRef makes own ask invisible. Overall visual acceptance held pending shared correction."
+    },
+    {
+      "path": "inspection/390-04.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-selected-answer-viewport.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-returned-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-enlarged.png"
+      ],
+      "sha256": "eac0a73a4495e6a9e482f33502fb777dbdba09ce4b403a5df642053e8b495f87",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:01:33.216257+00:00",
+      "finding": "Mark Bank diagram/labels/source/zoom readable; Atlas phone long questionRef makes own ask invisible. Overall visual acceptance held pending shared correction."
+    },
+    {
+      "path": "inspection/390-05.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-left.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-right.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-20-of-20.png"
+      ],
+      "sha256": "9fd74f601dfdb0d10b6341fc8a97252324162eeb2044ac26b456b33544b0e972",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-06.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-zero.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-question-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-3.png"
+      ],
+      "sha256": "75660e3a01c332f9cc3a16ce4e2e7609b25f7592f848ef5d03dcb64bfaad84fd",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-07.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-selected-answer-viewport.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-returned-practice.png"
+      ],
+      "sha256": "ec8a0c90f099279fe5e0f18a9151735f8bbd4816a2e2934abf4629715d8c1211",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-08.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-left.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-right.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-10-of-20.png"
+      ],
+      "sha256": "4646271334645071717d13377030148ca274696773349d54e6ffd9d287624880",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-09.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-zero.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question-ask-visible.png"
+      ],
+      "sha256": "e89ed920cc8823f19e5216d40ed5e36a868cea833ab4339448e972a1e39da5bb",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-10.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-selected-answer-viewport.png"
+      ],
+      "sha256": "ee431c7c8211e0cad5627b3c1f0269afc4b298743c67c7a2f024150b40fc041e",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
+    },
+    {
+      "path": "inspection/390-11.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-returned-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-left.png"
+      ],
+      "sha256": "38ba53c312cd610cdd2bf3c2227e9943973f63fc69d4594c4dbb63a1775ef7af",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/390-12.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-right.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-zero.png"
+      ],
+      "sha256": "f699b27459a37ac5725f05295a0434e6bda949d437ee9c9316a9c599120ad0a4",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/390-13.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader.png"
+      ],
+      "sha256": "ab9e878e8f09bfde0f5f5dd5b9e1ff91885e6c2e899fc96f52e284475011d07e",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/390-14.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-selected-answer-viewport.png"
+      ],
+      "sha256": "5b4e024743de9bcf8fb50f7152a4ed476bd5c68f146621cd1586a352c9312ddb",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-01.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-returned-practice.png"
+      ],
+      "sha256": "9f519b252f04bd9af5d05c008b126d7a1c759ca61a673aa0f46dec50bca9e2bb",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-02.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-10-of-20.png"
+      ],
+      "sha256": "48eea1d678f40e830c6063308243e68ed7db1ed6987e9ed5317956d28e9682d7",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-03.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-zero.png"
+      ],
+      "sha256": "2afdf0fe8a7eda7d8bf5d8aca44ddfb0a1436b7121a5c2b39182e70dab9ede1f",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-04.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-ask-visible.png"
+      ],
+      "sha256": "3e4abf1a1519b2d0e5b73700381af5c5f462bfe69dbd54d016f281d4137c5eb1",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-05.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-page-1-region-3.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader.png"
+      ],
+      "sha256": "cc42b59550d6658ccc547b21f67da9fd247140f6556aa63264778dcab7d41017",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-06.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer-viewport.png"
+      ],
+      "sha256": "13de87764405193483f8c9c92d2b466d504da7765eaa52f24fd040e62c097ed9",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-07.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-returned-practice.png"
+      ],
+      "sha256": "ec8d307f5bcf53b793e95af86321df553b4da310bf0d11416f2b033bbf7327f1",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-08.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-10-of-20.png"
+      ],
+      "sha256": "6767dffea1b2d9e591c913548e5d79ba036fc1b94b323a27e6efada2b95cd980",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-09.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-zero.png"
+      ],
+      "sha256": "76dd8c51783bff9fb557dd702211d9503bdaa42acefb30520d03b01d5451396c",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-10.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question-ask-visible.png"
+      ],
+      "sha256": "3b5c077299bfdda5aaf202360ffa06c8f4429727e607e7e67bd25e1fcf9904df",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-11.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-page-1-region-3.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader.png"
+      ],
+      "sha256": "478fb2933f528a328bbbc93773090a039e52aa4482457c7f27c24aa5abda6925",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-12.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-selected-answer-viewport.png"
+      ],
+      "sha256": "5cfc803a3b0fc79e358d73fa3c43f6a912abb38f336e1de5a8850390fe92d936",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-13.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-parts-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-returned-practice.png"
+      ],
+      "sha256": "c475aa935f0c54beba698570ed629b35fe07b8017006f7227ee54e2cf2fce549",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-14.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-figure-1-enlarged.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-10-of-20.png"
+      ],
+      "sha256": "2ac3d0ec289e2794a4d2398ba38ad007536c5df330fd37690951b0966af5637b",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-15.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-20-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-zero.png"
+      ],
+      "sha256": "4691548a271841bd159396696677779b1391782cf84a7e0e0ec8155aa3b9b417",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-16.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-last-figure-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question-ask-visible.png"
+      ],
+      "sha256": "85e34e86aff92f74af704b779804fe8d6b360191e5d4fb2b7ebf0af3da24a660",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-17.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-2.png"
+      ],
+      "sha256": "ac1a5bd19b8667d80034b199a6ab1181d4fbd4ba43ada0742d49975505228ff5",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-18.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-2.png"
+      ],
+      "sha256": "4a47e96888ddbbdbde4ccb78026007ea39f3d0fdcd3fb4e9a794e8d8e4e317bc",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-19.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-selected-answer-viewport.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-parts-practice.png"
+      ],
+      "sha256": "0e8efc21012e2ca80b5f659fd492bc828133ebe0c3310de3196bc3b0ec2d6eff",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-20.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-returned-practice.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-figure-1-enlarged.png"
+      ],
+      "sha256": "ddebd179f4ef9bfcb7b0df9981438f27b999af5de0ade8f70e7294d198bbfc70",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-21.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-10-of-20.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-20-of-20.png"
+      ],
+      "sha256": "3590b9f9700a0047d2304a3dd6c5c851c228d9becdb428a2f943616977f92ffe",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-22.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-zero.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-last-figure-visible.png"
+      ],
+      "sha256": "159db2f2d1545f508e5af98ca1c3db62f1e13112b738ffc74e3339990c83ab9e",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-23.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-question-ask-visible.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-1.png"
+      ],
+      "sha256": "20142c9b21b8a08874cbf797ac2619c1088f6630a1e0fc15ff41295901078a16",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-24.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader.png"
+      ],
+      "sha256": "894d035709bfa02bc233c7a58a6fa5349fc60204300738b1ec0242db6e427a65",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    },
+    {
+      "path": "inspection/1280-25.png",
+      "inputs": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-selected-answer-viewport.png"
+      ],
+      "sha256": "f90fe67eea1c203cd472c04bdd0040488fb3c116d22cc767994f7aa1d676ee02",
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
+    }
+  ],
+  "groups": [
+    {
+      "sha256": "d39d194c6cb575d7fbac4f21fe7b78181ca82ae3a4b1e3ffc2e65a857394e747",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-answer-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-answer.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6bc054d773dbcf6f6892fe06adb9968fcc19a36c2bb27c160a9ec851f754f2fa",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "e69d63248633fd84e9302bea4db5ecf246f914bb4149a9f75b42e267098db826",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-outward-link.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-cleared.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "3d49aa5cd9f66818ce46c0468e760ea9fb93624f59034289493ae805d268f73d",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "a1b5d4f35ca85dbec9e5cb9c51b1ea83e9f1567fbf9fa6e431b65ba25b0c9cef",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "d54605e91978f12cafa24cecd3af74df30c92acb0256d1eaef25c33182dea25e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "fd3839ffaedef0a823a393c807d39fa3b86a46f3f9a295bb1cd971a4a82ae777",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "40d3e9d49af2ee53464ac15c9108cd0a19c18f39f211b3c5e5f4c0b96e4a7e3f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "e3b022976dc7ace1d6f4fef64a0e28802a8f9f1dd76491cbd93593b5633368bc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "291ab9f8763b0e3d730378fc4f1b1d4fbb51278d8202498b5da63f10c7374083",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "db43ddca590be6fc97f01681d1d79cb7502e9f52d1c54b4ba6057cb1d20bcedc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "5352d396a80ac24ea9db4180023751e457bc8ff9b383aba9670ec0dc739cb383",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "4c18ba3facabaea40d1d38b09804a6a134931314e9cb7fafa31a8b3a4bf39600",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1ad2c75e5817926debe6ea43c5e3b1415e2fab1f3f5eeb4eeaeea4fd291ee901",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "2704a90c037a9e160d2e7019253aa155cc0bc5411774dbd5a0f63b2a9b3b078b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "763d488e730d993b4bd3f3d88eb4d3a843c3961e11ccd1d0dbb35cd531bcfd69",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "90a5ad25c3521cf29d5bb11e0ee8bcb170f49fdf3679cdb742d3da3459ec6cf6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader-page-1-region-3.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "75176166b1cc7e6831692490dd1d7b890882c10803b0408799f0a4398cf3713b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8e26e7a419ec26619b09a8ecc8a959dc0e5825217cc4486c2e5a29a778ea1fc3",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "5a866e880c3542ec8bdd31e556b008eceed7ee9384de3e7f5c881487adc0d27f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "6c26666363d93038f4cbaa75a72e50a743906b207f69256537d1b5aca28ad412",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "804b2d46bf32cd00d9777c46441ca2838ef2ce89ac1c0f991b660537fe3dd3ee",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "18bf2db72c2e40f5ecebf7ac8540f1a1826c8aabe3005d46b0c6cd706b3c215b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-answer-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-answer.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "3ee81c13115784210eaef9d795164105549c5a62b905d076026b4e7c4ebe76ca",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "f71b7e6037297397dc93c6ea43212b737349dd5e29622afc2569f7463a0b0a18",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-outward-link.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-cleared.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-zero.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "f0d1793eb2a7627d2d75b2a1ff93eb674cc057d0e0d0586be703f98742674d47",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "c3303aff49dbb1779c9d6d8709a39f5727add7201e80cad8ca6c60a9810afec6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "42293f3f8ba1b11814ed673fa0ae50d3b8515c33b084117d2a493879c9146376",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "432f605ec1c8a1ab2e8206ebe10f4ed790d149eeae3ba6ff4a3da7cf9b892997",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "36fcd264f5bec2f23e896c78edc4cc8d4ab239fa36678688abb7048709082a7c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "9f716504ece25bcadf350c0f60fea2bc86b69c09ffb5531918c96f6920ec8485",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "b308cc5378910b1b81c593cacbc005740b78ad3e9051c408776bad15cbe2ed1a",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "e4fba979d2ba710bda5045741a455069b05c16b53ccae83c7efc177b93350057",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "caa550875cdf096b28f2ebdb64d6982eadb2991b77d94e583941bdfa63ef6665",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "50c551176b054bcc5dff72683a9872cacd8dd2c7e62538d481a386a11b0f8458",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "9a4933bff51c3e0c9799675b020f41f62cfb6296a9e9d53fdb4f0dbfaef1de33",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "39e35ecd9e7dedb515ee83b28f54fd385a778db5d0e0845d076d6933fcbe26e1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7b5ff488d0d70dc999af10589fed332055daac2e1099b40ee97016f23de03db6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader-page-1-region-3.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "b83c9fd67c5437a0b5ecafcb07172edafebec494b81a02a6b0521578ed41edeb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "57b4e1df3093884954c12d5b3dc31bbfa5292589ed01350226a7c70348bb3e16",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "93dee317237a79f801488ee502d8b87e541ae9feff9d41051f5b9c26496070f8",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "56182bb9b39dfa4695e245073ea91317910c78d49aeade93fece929fd0cd1d32",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bd75fd0096c81cb07056d3a7efaa5c3f5950fe3b7adb4389f965a7137e0e07ed",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bfb8e4ade9823edf7f94f010b16154a5ade09a4e969cd1da3ba32b37fb7011ba",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-answer-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "26dc6b24413f601ede1aa89b72ff35d90eef56e9801b50601349e7709ca2acb9",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "7c0313b6ede89a9d4b3f85eff9262add668dcc82513088928475a5f0993c325e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "692a6df758de157ff8b7625cbc2eaeeeeb6893a6b340f26ee4278940e0c5d402",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-outward-link.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "ad834dfc62906851baec7398e36ab48a049bed55d8c5d2d3de78f95a6ec684e8",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "cb0d23927b6b7fd82edc47f855d34d8563fdc326ffb17bc6b8329912dbaf6693",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8900039a90be600f575dfcd872949c140cab9e872858da6b94fc7190a5b2b155",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "0afdad683519bf0ee9a7a959adf491ff2aefe9208058e1a5ae9ebae37d8e7912",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-left.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "9f5644b789badd7307cf6b93d335b6b0afd8bdda47d8f168111d8d79cd9f2b82",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed-right.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "e7cf79f53ce7946f377a05a286971596086bf6b9131d3717199f9ced13bdd56e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "4141a1ef25f4acce488e437ad5f9d247467de0ca2da176bc0421133b0471ac08",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "7822ff61075209f093bfc98753813be5e9cedd0f49daa0b944b1d2e912b5f7d7",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6f457cc080e895493e4563b479822be085358073cacff3ff0bf63628cc6611e1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "1f4f2c98f0a1a6d0a454c189bf066e38b19f700fce75d48e760980c2d249d6d0",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "5f1d547b3f8b7b225612fe6f9237082f70992e6f43182a29228bb4914bc28f2e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "64af334ba8b7051809292892344709f6fc2683ef3c4dd5099bc586593e2ca2ea",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "c36e92fd21978f7d1fe9a7e5165ff65e4a6a03a7f773a2b31c129ad2d02b0456",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-cleared.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-labels-zero.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "6bcea857105a6fbbb9321feb4a4a75cbed4755a1bad0d0a1c7ed7f9a2a8839d7",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "15f5cdb656efabe01cd9a02c271fde1f2cbeb5d66b136c9af261af7dd10d2bf0",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "333165802fbc9a5352152406714a38bf7ce97990d986d07ecdf83988f25a3ee5",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-region-3.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "a92b00e309540fc06d29597f35b166e274b777a7222c09b747d0720a3c7c5755",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bbc2dc6c3044fc0385726b6399d02cc3b3c7a60d783dcab3bcf9eacc845d6be5",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-reader-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "4e0ca40e79cb8dec57b75af7355f53b9906f8fc13b208aba60be9e524eb32535",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "43881c8c1b1e996f2a46235900f8d7913582ae715f647ff9feed41d946d8eac9",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "8c16444bc0d5f1f6249505864fbe3c977af20f342b478434d1912638ad1ac445",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-scheme-reader-1-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "8f31e9fe12f8238919b99c0031d59b7430a7f8de3758124d6b7c3ea14381e6fc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "957dad23982b0ea38def094acc145e393e04c3042c3aa089d2e0e8e751a54bc2",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "d073799519d509c6e72d3ff903c204ca818419b40dbf947b79c28023529f7ef8",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-dark-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "49829f7076cf110f999bb105eb77dd3d76fdcf987de100350fddada714337ed4",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-answer-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "18cddc009c51e06406e203a5d9e4bd3c87014d369fb8ab2158da10a689275a0e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "cedbf42eeec8c671b4a125478ab8d12f93aaab564f46e117f40eb02b2434fca0",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "7da4f108ef35b84b21a9bb8277e418ac2bac9b5005f3497d9beb106c8e63651f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-outward-link.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "0310e7bbe5155266009c8071a73f5924ef1c121f8096a097948c6bc3bcc8a480",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7ab8f3ef842272a5f8b9d7407c582b2351c906c281255b4a70afc9c4054ab667",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "55ff3353ef08ddcc663889ec9142a018f8c427f30333e5f4441172bd167812ce",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "c65f4b95684c20dc7311cec451788154d26488a171dfc61d2117b7f1d9ac5ea0",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-left.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "b670d44f08d318fb0c406f2d02025c412fdb234736796384bf6d05212d31e699",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed-right.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "d605c5f0151070f1c4cc35887da50e83f3b32d2682fe1fc7387653793cb72ec6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "0a23cdec16a930b0cc60f3aae2325e917002fcf46e0ad7b9832f49bed74b892c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a8d848d5eec7989b82970b0d256b4f870dc1fe9a5c0546545c9eddff5fd3447b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "c2850cd4f484956dd7ec63a9b1dcd87b86fb9298d72bd6ee7ee2f6c543367222",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "67229de688ad4427d31266ad706ac07044941bb6429cd8fe26919a517adeee44",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "fb82a7300997df9750e5b0851f829ed554b0bf273e92075dfeb89c4f97c3fbdc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "1db9891b30e09bb5ca790e49460fd742516d305ec73ae281cd9625c7edd20a95",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "dae11188cbd506ba511156ff0f2dc7ca3541811c476ded9e1e90d0fa2feca4fb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-cleared.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "f1ed39978f9576895a373e23e9f19c19967121de4e880e5a31c796ad571223f8",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "0d5fad6fdb9e88e11b6d880f7c31136c444ac98c543f5924745f962cf565a6d7",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "377dd6e39999716d688f4e07a6edc5ef1befe5ea4652835f1b037def65fcc74b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "d22e1edf4b9275818904d34f3b3e123892b65403db401e5a88025bcfd8ffdafc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-3.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "20335ddec21cff4cf40b9419715b54162396f8bce59b55502b37100400ca82d1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "4e2ee41e2da20ec605e16e69fc49816287b4ae047802e1b07a1da91cd896b400",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "4ea88793fce1a40d27ebd169941235617d4529b052dd38ec9e65da725f1b3930",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "e0f672ca82536efffd3681ef27efb0f619a884b06144ea19b7528fae16ef9649",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "77ae4929c93b9483be7546a0bd78a0d694c1b00c90235b6432f11659717e3a61",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-scheme-reader-1-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6eda129cc734ab217e0c6482357cf978f70bbf5459b44929d4e15730560781c5",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "89786cd99e18ec5133e75d4d604b7a0239be13424cfb7eed51f9603f8453eedb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bb4612a72942ee4086820d864c51ace27e1b5cda89dbeef9f11d2c4a77d4d1e3",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11ai-390-light-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "f7a90e2aa978284c54662b4dbd04a44cac21b1c22a018308ce9c18e8c02ddceb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-answer-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-answer.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6e248421751c68b5b89c65ec67634fed61790162cfa77330df7b02b3f2658efb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "ac1664c69eae28630db6d1a7e0444a3ca7880d007d0181ca7bea0b73785e6813",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-outward-link.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-cleared.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "59dad2342ffa03e69e1f526c09282aaf02cd770d0c1534f16c257804470e0211",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "cbaf3593fabae005893d8c81fd6b2f65d2c4b06abb79f8201f395ca4beae7ceb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "9a28b470737ba966501005506f692913e238a4f81eb7c1aff2739e3f257325db",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "28c684caf7df4bc8c85c3e921dcc8ad80cdefeb95ebc119b21728cb167736149",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "2c5bd36bcc9734c1281c593cda0b4e48c8ba05b53118c69e00add79a042d13dc",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1869ef52c7d747fc6ddb9abaa5339c539621c39b221672a827ef39d94be406ef",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "2fff9f8864d0510f834397bcb324c1b0c6b97f13d3a6d36e4a481468cacec2b3",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "f716eb01ec87ccd04a32806fdfa5eb3bdd995aea6a32f74b0baffaeace25d07c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "15d60ca84ef2e03bbf2883103e8b0ad33d020790e1ebf12f9c787a0769562b8b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "1a02d0989f5bb1875cd7d05b1a8be979858bca43ced005d1d3d144035ba47849",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "ec3b6b8edf26c45e3d90bba153722e0e9ebd66c70ca661b9b4adcb6b07a9c1cb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7f72d1fad2300fb44fcea344e02b21308561349664564eadd7e60da589ae167b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "09685cf7a26e6f8f82e96f2ff6cc909d49f626d7a4826d0cf4805f5564e5f6ad",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "e3dadb7ca971332ff25d4ed4a786e172883e8478e9c94b66659d79188b8d00d1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-1-bottom.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "a24b5cf3af139b471e041083439b9e948804a2cf1817897f7f84bc27c4692cd3",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-2.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "6cda5f060a2ce30b30b4c0e3ed904ff798cea8d2b8d88735e9197cb452606753",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "13078729d1969e697d225fffcc0e9eccdd73c200f886c4e3ee513e0ea4b71ced",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a49f5b77d256c07eca61558340e3e7fb88e6a2d3a868a781691327120f726161",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "ec540c8ea69b52b47a78b88dba15585bf4e606b53a03964eea6fae8957a3684f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "88c2b5a2fc4c88a3374d999cffa0bb4fe90679019a35b06d466b57071f274f19",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "4cfcda61e17f743898ebbe9305d9af27fec1cf9d443ae0922d22a85d3bbcb3f4",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "5aad159c9ebea30c8164232c14e1978ba38e92c78de3595b176bd89c4a40f348",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-answer-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-answer.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "43886e5060c7aab6d66456759f5def72839fca4960343019a29691af48778d9c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "67f31b421e747f050cb447b930199f082db843e8c528ab1b87946c05165a3673",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-outward-link.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-cleared.png"
+      ],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a9a96a3b000eb360212b94a8e7c4b3fcdeceace689709116f5a5db19b01c85df",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "379337c2b2495bcf5f5ca0d645b68abacba0f02746410374ede4d1224f9770b4",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "38693359149ddfc8b1e39ab49572606e7e6350a561b0677ebfc1b67079604fcb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "d8d23d51cfc3911a7af26e028c5364a78c89b93912b52a5f3f2433baeff0f37a",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "90f7ff0a2ff019c7f79b685e1a85adc251ae63fb838be602b39d07dcc960fa6e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "c5d01f1feb2ad724fe08e4b02b86ea9f15c0d6be4e121586f388b9f9a19a632d",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "b0b3823878442aa74cee816a1edfd6c29cdabac78aeced41c729c904332d23b1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "809702e9db231506aa7529ca3fd1ce32f9dcbdff202cbff3d9924691a65c52bb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bb95b689872b528b8a1c57f206d54ec32549a25d25f4a8e5591fd8a245b4d544",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "17b977c51714a13fb39a48d6f0d54a18130e73c1fc566b09ff610b4991196b3e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "f2e596c8db92e1c8ef4553975ffbb2a2386690511e9beb3541bac63336c44b06",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "09b71c40d251ed1ebc2f7403b1a33fb09633acf25aad544b73f9c4336488c468",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7b67b885f524f8f3edc817ebd20d095109e50d920b468e07e1ecdb80071c7dde",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-question.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-stem-chunk-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "84b58ce8f517ce69b4d364cdd4a897ecbadd7ccf09017ffd16b5b319da2d405d",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-1-bottom.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7173d24858a9255be032e68a3cad17874c55db4ebcc17c437fb05dc45870f10e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-2.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "b4e5ddfefcf1f189e7e9c108000fc0ef6806137389c3353057eb1d00e2152c4f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "374ff29417818bdaac2bd0d270ba9a05fa7de0d791536e51c8148dbc6514da08",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bb65c8a92db6042f2ca354439a13280ab6f30f33a17878df0c176eed0f3e7a6f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "5f9d5d03b2413c0002daf00b4a4e9a3280054136abf2c927da883bf7ffcaed99",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "70d4fa4cc99f41307c8d546670f5786c6b63c2ac8193b360143ffb929a15b547",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1a2608d490fb7ecde2e146e53a06be61b68b8da0e0a7a2490e9ad5b45fea36eb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-answer-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "926bcd86de902b71aa661a10a5112dc29b952e7f35edfecec587ae27c7d1a9c6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "dcaede0fcf8dba4083c878a1f4ade26a5ff510c10bbaaa1928b91904da29db2c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1f1ccbd1563c61014452dabbd1d35eb12c5b7aae9c2f6e153ef96ee312581fb3",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-outward-link.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "81a608be00dc0469fe0be9ba870e50c812f7826ba8aab4d5cd27977b4eeb4323",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "11268f991d138814bd7f7ce80030155fceb8d7a64e614da0a21c25e064d67c8f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "0aeadfb0f0bb5d477352b4a6080b2d339dcedc707751d29d797f14d3dd176d33",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "5a098ac61ec19652435d96171c7e4061dd38bd42953d1d2193fd62baab8b9841",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-left.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "7f276d23374e5070eb232b8aab80c6a3d7c03466b5ac4301e65967743cbb18e6",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed-right.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "ab733f3e9fed67d3e8e43d6a8339da00b67c52cc2f59829f9ca9dd03e32c2323",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "2520394bff009f490637b1e1f6756ee86e907fd2a2bc8defe67c6dbf8e9f626c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6aa9ef8fb95138fa640340c14c65dad60652a1c13340dff68c823eee33688144",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "d66c47374d79185fbc2c81994f20f3f9e49f40124d3f60275911f5b4cca76f2b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "182cc9dbe95654f22a1ac8cbf73ce54d5d87f4b7b47374b19c4dc7234cedbb0d",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a21c3bde7d165fa996923a8a9620e69783d7377356b4a32b815077c72ddeefee",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "5bcee3e3713c0760a38636f6d3a1593a9dd65383395f3571b8c7fccbe050e84f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "32bfab0d0c53c6c82e452e006e51eff3f08e5f6f2760791fe5cb3ff712eab5aa",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-cleared.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1abf625c4b8a7767cb9f62045ef17c33f52ffc636d05b7436f54f62b35f28471",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8fb73ac6de395a35dc3180244100863670b79fc28491c50b3c26309ad95646e9",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "02e4c711c83372449dedb81d4f1e2748de2bd537b32a871bbf5ec08a4e56e1ff",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "47adf2149d6b993ef8298b796686cc77611f53732171259f36d8e3985a8f7cdb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-1-bottom.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "d347a41aff29e8ec678544c59d079c70a34d4ac2a0666ca792a9c4d563e6b494",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "0aafd5d80d3d15d6c53d97ef975237dc8077c945cccbb9c6f802231e6b279cbe",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "9b1dea6c5d5af95928f5497d2fc7364136c72939a0d180a358d34172477624e4",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a2722957c52be0e18c39000e2d3b9efa1aab7d862cbe1c362afec2e88f2b8e6b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "71bdedcf3d5ba89e517167d36c567813bfa216fec7af93c82d271e14c4d596a7",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-reader-page-2.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "b6326aec0732d01e12f553fac65fe30c4a36d6f797ca07d5c10668da04d96e41",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8895ac5b662b7b02b01745a081b7d04bf377c3cc2243af4a2346f482dc037594",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "7ceb4515d1348c5dcdad126ba099d40d7054fd0b9cc657e073024a3992ac67af",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-scheme-reader-1-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "a95bdc98e16dff936feaf5f386b131ba242601c42fd5faf068eabfe598ef3e6c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "73bf7d96edb249ec70a6894326c187825ad9214341d7c5151d2526c457d9dcc8",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "bb2bf949486a15bbfd1e81551d4970937ced78d913b0da0dc4c04a9de76a6336",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-stem-chunk-1.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "75a9bb8cc6371aeb3dff0b9d5e4839f0a7d341a0033c18173f7d48ed6b14f143",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-answer-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "e6b0fcde33f33e07ae1d7a7e8d74879ad61a0e1e9190055f025a6ef53fd57ebf",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "f3782cc6450e0ef75042a5016ce36b8e314cf33520d2489d06bb02adaf18c010",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-full-parts.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "13a7875f06d4e416ef6c763c683d6a0e62c7a47d15870e2e7f96449372086447",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-outward-link.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "29026e1be7d09500b3ef86371d92131aa8fe40203529cb49248b08247f9610cd",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-parts-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "cdc720eb59816d6753de3331aa8ad6061ec03da0a9d4fcac4b9acc5be81cf751",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-atlas-returned-practice.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "503ecde601e2f92ff17796699ac64f86995ad2865f7288d8f6d8347b0b3b9c33",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-enlarged.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "03dd287638f0f75e23b288b1c415759c85955e93032e3eb89ea404dc42590f41",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-left.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8c2dec039540810c80305f8f7453e8cb7c68a0f0f923d422b95117fccbec50d1",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-right.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "557a0d79bf04127dc78a443bd215e9578b3c8313181f460a0d75603a6c9ad4e5",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "0b0d7ee5ba344e45542cb07b93323d52fddbef5e61e7f95dfd044c07bcb3778c",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-full-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "13a22c2963914ca5d93d7007e12a906c1a05837977f577199fd502f068ed7322",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-full-question.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "47c2c02c97e6060dc28ec73c3cd48703e3e9a53ab173651ad9560ca73334b887",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-10-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "43efc79cb06b263bd37f118167f9c4bee41d22687aa2901e440f0fd04cd4901a",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-15-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "ef41a698c3d3767df6dec42f8883dd06af579cab5f75c17185bb0b61e501ad91",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-20-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "8ee0c47373608f2bef1791c3658bcfaddb949974aadfe1562c3a702eaadb53c2",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-5-of-20.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "e5e99ece8f363d5671a2d13260036d394ccc46980211efbca50c29f8328fa03b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-cleared.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "25477e0ff9630b45808a62f1eb794368c908bfab82e20f8f8e191edb692ea3f0",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-zero.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "ca68d54cd928e984e2788d6f996187e5c51ea70aa8acf766eb34a0a06c7e055e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-last-figure-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question-tail-visible.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "20378458d831b0c5a9841f5c825d42439d210c07430a0036d2387e0a18cf1f37",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question-ask-visible.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-question.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-stem-chunk-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "04227b4763100c449b72d3a9987685ef09e5416855d53f095aaec5d65acbc82d",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-1-bottom.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "6bc6852e84e8d98b12ddf54967faabdc1c42d82375c1ade6dacea4beac76b342",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "e823825d0afc961d39dc21e9a81151c6f0f543684c5f147b40535d86f67f12cb",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "6d6697a16edcff396c85b9d33c335b537806e5636f08aaa19763779f4f69f67e",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "631c81241148fbfe3672174a2b449e01b05e7a5fb8deebd6b48921f513d08b09",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "1bde7631423a4855e9fd0ea6ff77424af956706981201ae49637a59f2a1e8863",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader-page-2.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "f31e73594e6f6fa5bd67046ee53d56c853f3ce92e43ab93376a89fb65467bc6f",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-bottom.png",
+      "duplicates": [
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-region-1.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-region-2.png",
+        "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1.png"
+      ],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "307da3b5517bb15c96e4e1f920a3289eb83ccf695b24373c39aa0e09f3100023",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-200-left-top.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "491d66d474b8d7c644c158f57f1e852c7a32e8338e99a6d7d97ced288dd47a7b",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-scheme-reader-1-page-1-200-right-bottom.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    },
+    {
+      "sha256": "9031e5e39e4fe6715b1a3844ac9f5bee5355f84f46d1416faded0cd254aae4c2",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-selected-answer-viewport.png",
+      "duplicates": [],
+      "selectedForVisualReview": true
+    },
+    {
+      "sha256": "4851a3c48d0e9dc9eeeb3add1429240f52ae67baef892fe718711011863a5029",
+      "representative": "ordinary2023Labels/clas-2023-ol-q11aii-390-light-selected-answer.png",
+      "duplicates": [],
+      "selectedForVisualReview": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-03T12:04:38.553811+00:00",
+  "status": "PASS",
+  "sourceCommit": "e8f0ebc107b34f18f42c906ec5a900eeeafb8c18",
+  "implementationUnchangedSince": "8301ff8913b84417638b67e9f9a79a4b0b8a66ce",
+  "checks": {
+    "tests": "39 passed /2 suites",
+    "testTypes": "PASS12GiB",
+    "testESLint": "PASS",
+    "verifierSyntax": "PASS; scripts path ignored by ESLint configuration (warning retained).",
+    "compiler": "692/drop0; all691 prior full objects/order unchanged",
+    "approvedBrowser": "8 cases /69 tests in4 suites; zero errors/writes"
+  },
+  "logs": {
+    "/tmp/markbank-conditional-2024-tests-20261203.log": "7d545c6a11a567c1e849f0cd75fad508bcb4c8e8260ec1acc005ec52bd9d6984",
+    "/tmp/markbank-conditional-2024-test-types-20261203.log": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28",
+    "/tmp/markbank-conditional-2024-lint-20261203.log": "b63b4462b42776b9e2c6d71662ac6fbff1e522ef0c24d50cd9625b9bd22fdfb5",
+    "/tmp/markbank-conditional-2024-compiler-20261203.log": "90f88e35afadbab56992b02dbc896b6e4942dfacdb0bae4b0bdb72010f8a5062",
+    "/tmp/markbank-conditional-2024-compiler-proof-20261203.log": "782f0a3c8e1990f903fa100515dae77dab220058a195243685e5727a6a57efc9",
+    "/tmp/markbank-conditional-2024-verifier-syntax-20261203.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/tmp/markbank-conditional-2024-approved-qa-20261203.log": "f8919d74d1531f40793193059e8d7cd3a26ae1812c0526743f8d5ccc7db4cd47"
+  },
+  "retainedLimitations": [
+    "Initial compiler proof incorrectly expected coversAsks=1 to remain; successor explicitly permits only this standard elision, all other fields exact. Application code and approved frame unchanged.",
+    "No authored production import; Classical owns canonical import and subsequent latest-main/live gates."
+  ]
+}

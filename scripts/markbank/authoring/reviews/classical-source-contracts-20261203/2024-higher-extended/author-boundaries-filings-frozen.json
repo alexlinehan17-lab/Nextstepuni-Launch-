@@ -1,0 +1,81 @@
+{
+  "frozenAt": "2026-12-03T10:49:33.492454+00:00",
+  "basis": "Own reading of all seven original full pages before independent reader decisions. The existing canonical catalogue was inspected for labels and included commercial officialQuestionHeadings; author is therefore NOT blind to those legacy labels. Decisions below follow own printed tasks; independent reader must freeze before seeing this file or legacy headings.",
+  "tasks": [
+    {
+      "id": "clas-2024-hl-q11b",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-2-2",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Keep all three same-grid alternatives, the Strauss lead-in and quote, and the separate power statement in (iii). Character/qualities and political rise/tensions span2-2 and2-1 within the same heading.",
+      "conditional": false,
+      "additionalTopicIds": [
+        "classical-studies-2-1"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q12",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-0-2",
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Open abandonment impact on any character(s), any Strand(s); no named finite pool. Provisional narrative discovery under0-2, without narrowing answers or inventing a second genre. Request independent reconciliation.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2024-hl-q13",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-0-3",
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Own specified Odyssey anti-war evaluation and required textual evidence.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2024-hl-q14",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-3-0",
+      "headings": [
+        "classical-studies-higher-mythology",
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "Both (a) Roman god/goddess significance and (b) Horace religion/responsibility/divine will/fate are required. Whole dependent80 response, no invented40/40.",
+      "conditional": true,
+      "additionalTopicIds": [
+        "classical-studies-3-3"
+      ]
+    },
+    {
+      "id": "clas-2024-hl-q15",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-0-4",
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Own epic hero Aeneas attributes, modern relevance, and required evidence from Virgil’s Aeneid.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2024-hl-q16",
+      "marks": 80,
+      "boundary": "One complete 80-mark extended response",
+      "topicId": "classical-studies-1-3",
+      "headings": [
+        "classical-studies-higher-roman-spectacle"
+      ],
+      "reason": "Retain full Tacitus quotation, (a) source-supported Roman spectacle judgement and (b) comparison to modern Irish entertainment. Both parts required.",
+      "conditional": true
+    }
+  ],
+  "scoring": "Each task80 = four15-mark development units plus20quality. Units0 or3–15, quality0–20; keep complete bands, four-unit continuation example and combined80 descriptors. Questions14/16 incomplete full response: at most THREE development units and quality<=10, fixed80 denominator. Never four smaller units under45, no double count, no autoaward, confirmations unpriced and changed checks invalidate/reassess incompatible stored awards.",
+  "runtimeImported": false
+}

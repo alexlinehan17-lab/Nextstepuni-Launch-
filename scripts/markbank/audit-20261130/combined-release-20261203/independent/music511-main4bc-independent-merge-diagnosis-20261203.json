@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-03T13:34:10.597559+00:00",
+  "status": "READ_ONLY_MERGE_DIAGNOSIS",
+  "currentMain": "4bc56464c4bdc6c0106223c3160c7ee177181a96",
+  "musicHead": "48945b9794f4eeb7e01d81238649b7b372efd665",
+  "exitCode": 0,
+  "output": "688c097b58ddcf267cd88b362093d32aef6cc861\n\n",
+  "stderr": "",
+  "scope": "git merge-tree only; no refs, index or tracked worktree files changed; tree objects created in own common repository"
+}

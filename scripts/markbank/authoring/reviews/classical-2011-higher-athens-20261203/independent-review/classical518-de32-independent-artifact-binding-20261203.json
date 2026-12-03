@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-03T17:22:58.226915+00:00",
+  "status": "ARTIFACT_SOURCE_BINDING_PASS_NOT_VISUAL_ACCEPTANCE",
+  "head": "4717ffb877617a077a12c1b315e02462af0077c2",
+  "qa": "de32e1621492f23e57984eda695ec60dfb8d2fa1",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "packs": {
+    "higher": {
+      "archiveSha256": "02579cb52ce4d73965dc4334ea0b7b456034e2ee0e22f07edc8d75c80ffea10a",
+      "resultsSha256": "a217e367f7ef9848225b16f018a52e96ec38b5f866d49bd7667c2e9ff69fa511",
+      "frameFiles": 26,
+      "sourceOverlays": 10,
+      "cases": 16,
+      "cards": [
+        "clas-2011-hl-t1iia",
+        "clas-2011-hl-t1iib"
+      ],
+      "imagesVerified": 276,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 8,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    }
+  },
+  "bothCanonicalQaObjectsMatchIndependentSourceHashes": true,
+  "scope": "All16 cases,276 image hashes,26 approved frame files,10 exact source overlays and both canonical objects independently bound. Every task has normal/Study in phone/laptop light/dark. No actual peer screenshot acceptance from hashes alone."
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T15:23:49.662913+00:00",
+  "status": "PASS_HIGHER_WHOLE_ACTUAL_AND_HASH_EXACT_PRIOR_REVIEW_ORDINARY_OPEN",
+  "sourceHead": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "qaHead": "11482d5b5b7134a78a9d51872a9cebd4ce454ce2",
+  "run": 47134114772,
+  "cases": 32,
+  "rawImages": 1182,
+  "distinctImages": 956,
+  "priorActuallyViewedExactInherited": 954,
+  "newImagesActuallyViewed": 2,
+  "newNativeSheetsActuallyViewed": 1,
+  "manifestSha256": "6c23b86d0eef12c4f290404ac882d3e99f410b0df23828008e5ab8c58596882f",
+  "resultsSha256": "bc312c2501526eea86c986946539e46093c147f02d30c1a8e1aa3b2656865aaf",
+  "frameFilesExact": 26,
+  "sourceOverlaysExact": 11,
+  "independentReceipts": {
+    "classical515-11482-higher-independent-artifact-binding-20261203.json": "00559666b0b4106ce7c4fa54cbc87f05b6a17d51a3f7b108a3bfd1974faf1c07",
+    "classical515-11482-higher-independent-approved-review-20261203.json": "0c40a9c75d5b7bdb7e2bc15e119716bca4a1439235c457a8482b463722f85ae3"
+  },
+  "scope": "Higher only. Four complete source objects and all controls unchanged by subsequent Ordinary coordinate-only correction. No Ordinary visual, whole515, current-main or live acceptance."
+}

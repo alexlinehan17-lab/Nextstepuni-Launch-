@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-03T13:49:20.338267+00:00",
+  "status": "PASS_EXACT_NINE_PREVIOUSLY_ACCEPTED_SOURCE_OBJECTS_AND_FILINGS",
+  "cardsSha256": "ad0a0e74dd197bf7acc344ff38c157c03d07724b78f88172bb0d9efa249dc5ba",
+  "filingsSha256": "160acc6fea943c0048cd5a70bc0c44133ce8cfa5a864ad08d657a1238f9ca96d",
+  "selectionSha256": "b27690d52677343c50e6f7bdaf395c84da4e500855791f8ba7d8eb6111ca0e5b",
+  "ids": [
+    "clas-2024-ol-q13",
+    "clas-2026-hl-q11b",
+    "clas-2026-hl-q12",
+    "clas-2026-hl-q13",
+    "clas-2026-hl-q14",
+    "clas-2026-hl-q16",
+    "clas-2023-hl-q13",
+    "clas-2023-hl-q14",
+    "clas-2023-hl-q16"
+  ],
+  "comparisons": "One exact accepted2024OL Low14 fixture; five exact accepted2026HL source objects; three exact accepted2023HL unit-count fixtures. Complete objects compared, including quotes/choices/source regions/bands/conditional metadata. All nine filings match prior reconciled source categories.",
+  "scope": "Packet source-only verification; no new source interpretation or source-page viewing claimed. No stable runtime/union/visual/CI/live acceptance yet. Does not include own-year090 fixtures.",
+  "initialVerifierCorrection": "Low14 fixture is one card object rather than an array; normalized wrapping only, no fixture change.",
+  "expectedClassicalAfterImport": 727,
+  "sourceEvidence": {
+    "low14Fixture": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+    "unitCount2023Fixture": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+    "proposal2026": "88ea099f73b2b5ab4d939925d9f8a0de64895a2c153ff18381b2451413a29e84"
+  }
+}

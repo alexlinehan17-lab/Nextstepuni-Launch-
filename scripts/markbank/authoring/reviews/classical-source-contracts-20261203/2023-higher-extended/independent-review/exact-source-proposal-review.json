@@ -1,0 +1,289 @@
+{
+  "at": "2026-12-03T10:29:14.506017+00:00",
+  "status": "PASS_EXACT_SIX_SOURCE_PROPOSALS_RUNTIME_CONDITIONAL_GATE_REMAINS",
+  "proposalSha256": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+  "previousProposalSha256": "43b1e7d6eb87cefa815edd7706a05f6ed4431cecde0487c10598331a7e236ede",
+  "q12ThirdReaderSha256": "7bf68e338bb409cc9e561acebc5af902e5c848e55c6868c0c8491ccb55a78650",
+  "q12Reconciliation": "Only removal of provisional additional GreekDrama node; six full records/order otherwise exact predecessor. Primary HeroicNarratives/WorldOfHeroes is discovery filing; unrestricted any-four-Strands wording retained.",
+  "earlierIndependentBoundaryContractSha256": "dfe5541a196ed092914ff5a2733a0a0a79661985d9ea42d891b3ccb730385b90",
+  "fullPagesPreviouslyActuallyViewed": 7,
+  "regionsActuallyViewedThisReview": [
+    {
+      "key": "q11b-quotation",
+      "imageSha256": "3d00c7309a127157894d77fcc645fee386079a76c59fb613139ad6b1ea087a4d",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q11b-quotation.png"
+    },
+    {
+      "key": "q11b-question",
+      "imageSha256": "195f431eebc644227ca762622703bff974aaed41b7686eb25f6ca38a239485ee",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q11b-question.png"
+    },
+    {
+      "key": "optional-allocation",
+      "imageSha256": "b1558019ac938938e50a5c4c42cb7e7e27a9fa62c53a69ad929f62795ed7d372",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/optional-allocation.png"
+    },
+    {
+      "key": "q12-question",
+      "imageSha256": "0e31335184fcebd94a35c2ca92becd45f0a6f9563abe870de76019c38cbf163c",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q12-question.png"
+    },
+    {
+      "key": "q13-question",
+      "imageSha256": "117960b309d1900e0c3cb4b45e8307dabd515d5d7506d0e9a277e91dbf05dc6e",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q13-question.png"
+    },
+    {
+      "key": "q14-question",
+      "imageSha256": "871f2acd09b749689e9688c777d322095d39718f8cc1aab2778f4c719ba4f1d4",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q14-question.png"
+    },
+    {
+      "key": "q15-question",
+      "imageSha256": "abab7cee95dbc7799078dabb72ca140174fe044f0bf5c48e1e7fa39424b7e4a0",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q15-question.png"
+    },
+    {
+      "key": "q16-question",
+      "imageSha256": "d97339e6f10ed8bba20a54288e66b2b5a65ecde6da4c28e3336c9041e8e9d7d1",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/q16-question.png"
+    },
+    {
+      "key": "allocation-conditions",
+      "imageSha256": "a3530aa1a94cda304732bef8259da8f2f029eea9b31cd96d92a8bd06e58c42a3",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/allocation-conditions.png"
+    },
+    {
+      "key": "development",
+      "imageSha256": "2ebae9c5fc1bdcc4c5ccac71ea445d04622c0fc0feccdd31866071068c48637a",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/development.png"
+    },
+    {
+      "key": "quality",
+      "imageSha256": "59bdaec27b2c269374282694598e618650c7a16ff0de41ed4e9a45da2fa42dfb",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/quality.png"
+    },
+    {
+      "key": "unit-example",
+      "imageSha256": "9a000da1b7e1a3a7506364234975aea387f75bb82912f98757ea5e8e74af0ae7",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/unit-example.png"
+    },
+    {
+      "key": "combined-descriptors",
+      "imageSha256": "bfb522b1f303e9690a23a9047773b884229eaae21441e1b4425792ad2cef0d0b",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/combined-descriptors.png"
+    },
+    {
+      "key": "zero-annotation",
+      "imageSha256": "86b11bded6556193c008e5450c651cc0e2346554bd0c2f9dfa6c65df4644a050",
+      "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/zero-annotation.png"
+    }
+  ],
+  "checks": [
+    {
+      "id": "clas-2023-hl-q11b",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "e9e63ad46359a840a324672ad442c2244d1ada15bac60f296393d34750652177"
+    },
+    {
+      "id": "clas-2023-hl-q12",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "881c1ea87ca43f92b44c3b245501e6c66996f7a01c37864dd76bbe64462948c7"
+    },
+    {
+      "id": "clas-2023-hl-q13",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "e31ff8cf970d6995ceaaff78f8d1ba2ef67e3032e9aa851b952dfa3a26364508"
+    },
+    {
+      "id": "clas-2023-hl-q14",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "0ffdd196dab23b90061f8e439313a9a1a4c0ab7fd54134ac23465e5272b850de"
+    },
+    {
+      "id": "clas-2023-hl-q15",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "ceda0dbbfa076b46c5b6c331be6015f4378e2d1b6606abe3eb9bb1de23f0bc46"
+    },
+    {
+      "id": "clas-2023-hl-q16",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndPermittedValuesExact": true,
+      "cardSha256": "4459211bfc1a92568829206cc329730a5cf44d961958c861cc27d1bd5a2bfc4c"
+    }
+  ],
+  "guidanceReview": "Actually read all14 original regions. Four15-unit bands0,3–15, explicit zero annotation,20quality bands and all six combined80 descriptors match. Complete four-unit example permits continued development or new point; all conditional language and transfer-without-doublecount retained. Combined80 guidance labelled separately from quality20.",
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2023Higher paper/scheme IDs, pages and PDF hashes pinned; no audio/video. Live source links still need application validation.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Fourteen original regions actually inspected: quotation, all alternatives, each complete own question,80mark optional allocation, common scoring/conditions, full unit example and six combined grade bands; grouped scheme index includes zero annotation onPDF3.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "No required figures for these own asks. Complete original print remains available in source-reader proposals. Device readability remains untested.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Q11b retains Raeburn quotation and allthree alternatives. Q13 both temples/roles/architecture, Q14 both heroes/visits and values judgement, Q16 both themes and own judgement/reasons retained. Q12 all-four-Strands permission retained.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six whole80mark tasks, never invented allocations for subparts. Q11b one choose-one grid/topic. Q12 at-least-one text and Q15 at-least-one military event remain open response choices; no per-text/event fan-out.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gaps/wordbank in these questions; exact prompts preserved.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Four-unit example and all combined80mark descriptor table bands preserved in original source regions and complete guidance text; no table converted to separately priced answer rows.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Four independent15mark development units plus20quality. Continuing a previous point with new evidence/development is allowed. No invented requirement for four different themes.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Each unit exposes its exact unit bands; first unit carries common conditions and full four-unit example. Quality carries full quality bands plus clearly labelled combined80descriptors. Original source-reader includes all shared guidance.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Product explanation of printed numbering discrepancy is separated as a Source numbering note. Runtime gates and review metadata stay outside card text. No confidence/authoring labels added to student prompts.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "All six tasks80=4x15+20. Q11whole120 includes11a40 independently; alternativeQ12–16 are never summed as a480mark exam allocation. Full-question condition limits counted units, not only aggregate marks.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No marking-scheme drawings for these tasks. The original annotation Zero wording is retained; decorative annotation glyph excluded from bounded text region without altering text.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Explicit numeric unit awards0 or3–15, quality0–20. Conditional13/14/16 need shared unit-aware support before runtime. Untouched must remain pending and cannot save an assessed total.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "Complete published extended-response bands, example, conditional rule and combined80descriptor table included. Do not invent model essays or factual answer pools.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Every question text matched exact original region words/punctuation with whitespace only ignored; all source-reader references localize the correct task. Independent complete proposal review still pending.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "LongQ11b quotation/three choices and long common guidance need current approved phone/laptop light/dark scroll/reader review. No capture acceptance claimed yet.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No Maths content or formulas. Exact source print retained for these Classical tasks.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "No unsupported vectors. Curly apostrophes, slash forms, literalOR alternatives and printed Greek/Roman names preserved.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting content. Original apostrophes in author/text names retained exactly.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All five numeric rows, readable common guidance and source readers must pass current approved phone/laptop light/dark review; no visual acceptance yet.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No authored underline or custom style. Original source emphasis stays in original readers; approved shared design remains required.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Fixed whole80scope; independently assess four15mark units and20quality. Conditional maximumTHREEunits cannot be approximated by a45aggregate over four rows.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No position/matching task. Unpriced own-requirement confirmations for13/14/16 require shared unit-aware gate and reassessment on change; never prices for subparts.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Published4x15+20 is explicit. Scheme names13/16 as subdivided whilepaper13 has unlettered requirements and14/16 have(a)/(b); retain original and explain general rule. No silent source renumbering.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Unit permittedMarks exactly0,3–15; no invented1/2band. Quality0–20. Incomplete13/14/16 atmostTHREEunits and quality<=10, denominator80. Shared owner must prevent stale awards/full-marks bypass and test blank/zero/partial/full/condition changes.",
+      "scope": "Source-level reviewed; runtime/device acceptance not implied."
+    }
+  ],
+  "requiredBeforeRuntime": [
+    "For13/14/16 Audit supplies supported unit-aware metadata/controls: incomplete full task permits at most THREE development units and quality<=10, published denominator80. Four smaller awards under45 do not qualify. Confirmation changes invalidate/reassess incompatible stored awards, no full-mark bypass.",
+    "Verify exact compiler output/preservation, actual own-Atlas filing and Practice links.",
+    "Current approved phone/laptop light/dark question, long guidance, source-reader and scoring review.",
+    "Latest main/checks, serialized merge and live proof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false,
+  "authorMetadataNote": "The author25-category scope sentence predates Q12 adjudication; no remaining Q12 source-filing dispute. Shared runtime gate remains."
+}

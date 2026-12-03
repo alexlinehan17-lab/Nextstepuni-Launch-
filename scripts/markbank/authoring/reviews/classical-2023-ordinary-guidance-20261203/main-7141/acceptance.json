@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-03T12:29:59.084686+00:00",
+  "verifiedMergeCommit": "64021149c5117e87f815e725d7bef43a4d06918c",
+  "mainIntegratedOnce": "7141d4677abb7ed1f39bde9cc36d6e75e557a1aa",
+  "priorAcceptedHead": "62d28bfd2d51879b3b6c133cbcd7c02de85947c5",
+  "allFiveClassicalSourceRuntimeAndFilingInputsByteIdentical": true,
+  "incomingAgriculturalProof": [
+    {
+      "path": "components/MarkBank/cards/agricultural-science/higher.ts",
+      "sha256": "ae0135b499eb5b4476835479dfb2feff19fe0e6e6c36555abe399e1e6431f97a",
+      "headAndIndexExactMain": true,
+      "sparseAbsent": false
+    },
+    {
+      "path": "scripts/markbank/authored/agricultural-science.json",
+      "sha256": "cfc6cee5d397f4b8d03eaaa0f237e48909944bfacf11382ca19de1d843c96917",
+      "headAndIndexExactMain": true,
+      "sparseAbsent": true
+    }
+  ],
+  "canonicalCards": 697,
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "tests": {
+    "distinctPassed": 702,
+    "existingSkipped": 1,
+    "suites": 21,
+    "initialResult": "701 passed,1 failed,1 skipped; only failure was missing local sparse original PNG",
+    "successor": "Exact tracked original PNG restored without source/product changes; all7 affected suite tests passed"
+  },
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "scopedLint": "PASS",
+  "coverage": {
+    "covered": 711,
+    "excluded": 54,
+    "open": 1834
+  },
+  "requiredCI": "PENDING_LATEST_HEAD",
+  "release": "Wait for506 live slot; existing approved51ef review remains exact-source-bound",
+  "rawLogs": [
+    {
+      "file": "union-agricultural-fixture-tests.log",
+      "sha256": "87cc5403b215c7caf94ccd6f877b271d2c353da36dc097709efb5a6c30c31246"
+    },
+    {
+      "file": "union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "union-atlas-presence.log",
+      "sha256": "c6ce7f5eefa5fd97c96683a177e08dc146808813c55a33ba820407a41fd1fb15"
+    },
+    {
+      "file": "union-atlas.log",
+      "sha256": "bfab007d2445aa44b5b68b38141c5291f045c77719be27ac03db7108a7cc7473"
+    },
+    {
+      "file": "union-baseline.log",
+      "sha256": "25c1e853798b3639dd7aac4951efac5c7eebeafb56a9862f504407bd2f0a860c"
+    },
+    {
+      "file": "union-deck.log",
+      "sha256": "905a5a5b4fb3a674711255a6666971b9a4630d14d8ecbd6c97bdf8580fb4d8dc"
+    },
+    {
+      "file": "union-full-object-proof.log",
+      "sha256": "54ce31fba0956db6ef010b05b32bf649fdc9ec8bcf16ab70db7a177092b345e4"
+    },
+    {
+      "file": "union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "union-tests.log",
+      "sha256": "2dcb865c37332262f46ec9838ab04bf798409607d9432e7e255e1cb56f20c5c5"
+    }
+  ]
+}

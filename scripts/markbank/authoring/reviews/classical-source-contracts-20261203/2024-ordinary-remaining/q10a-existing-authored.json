@@ -1,0 +1,57 @@
+{
+  "id": "clas-2024-ol-q10a",
+  "subjectId": "classical-studies",
+  "level": "ordinary",
+  "year": 2024,
+  "section": "A",
+  "topicId": "classical-studies-0-3",
+  "conceptId": "statement-these-men-course-aeneas-odysseus",
+  "questionRef": "2024 OL Q10(a)",
+  "questionText": "Discuss this statement with reference to one of these men on your course. Aeneas; Odysseus; Neoptolemus; Jason; Creon.",
+  "tariffModel": {
+    "kind": "questionTotal"
+  },
+  "totalMarks": 20,
+  "rows": [
+    {
+      "id": "r-1",
+      "kind": "point",
+      "verbatim": "Discussion of how man\u2019s character or candidate\u2019s opinion of character relates to what they do as a leader/ person with power",
+      "marks": null,
+      "openList": true
+    },
+    {
+      "id": "r-2",
+      "kind": "point",
+      "verbatim": "term in (i) or (ii) - any valid term or accurate description of architectural element, e.g",
+      "marks": null,
+      "openList": true
+    },
+    {
+      "id": "r-3",
+      "kind": "point",
+      "verbatim": "arch, arcade, velarium, arena, emperor\u2019s box, etc",
+      "marks": null,
+      "openList": true
+    },
+    {
+      "id": "r-4",
+      "kind": "point",
+      "verbatim": "spina, obelisk, carceres, turning post, etc",
+      "marks": null,
+      "openList": true
+    }
+  ],
+  "notes": "The scheme prints '20 marks, 5 marks each term in (i) or (ii)' for this ask. Partial credit: 1-5: very basic/basic (general); 6-10: partial/full (specific points, level of detail, quality of",
+  "stem": "Read the statement below: The measure of a man is what he does with power.",
+  "sourceMaterial": {
+    "kind": "source-text",
+    "label": "OFFICIAL EXTRACT",
+    "title": "The printed passage",
+    "pages": [
+      14
+    ],
+    "attribution": "SEC Classical Studies 2024 Ordinary Level examination paper \u2014 \u00a9 State Examinations Commission.",
+    "presentationNote": "Read the exact source as it appeared in the examination paper, then answer the question above."
+  }
+}

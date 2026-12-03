@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T17:04:51.036350+00:00",
+  "pr": 518,
+  "subject": "classical-studies",
+  "sourceCapturePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical518-4717-source-20261203.json",
+  "sourceCaptureSha256": "344ef96b4b632dc8d833b80268d18ec51f8f20f92cce5acd8fc78f5e3ebadfcb",
+  "reviewedPinPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical518-4717-public-links-pin-20261203.json",
+  "reviewedPinSha256": "7d4e4790f53718ae9ff1aab1524471961e80f58950d83400d4e31436ee74a58a",
+  "cardIds": [
+    "clas-2011-hl-t1iia",
+    "clas-2011-hl-t1iib"
+  ],
+  "documents": [
+    {
+      "subject": "classical-studies",
+      "year": 2011,
+      "kind": "paper",
+      "file": "LC008ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Source-Contracts-20261203/scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/source/originals/exampapers/LC008ALP000EV.pdf",
+      "sha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+      "pages": [
+        2
+      ],
+      "cardIds": [
+        "clas-2011-hl-t1iia",
+        "clas-2011-hl-t1iib"
+      ]
+    },
+    {
+      "subject": "classical-studies",
+      "year": 2011,
+      "kind": "scheme",
+      "file": "LC008ALP000EV.pdf",
+      "localPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Source-Contracts-20261203/scripts/markbank/authoring/reviews/classical-2011-higher-athens-20261203/source/originals/markingschemes/LC008ALP000EV.pdf",
+      "sha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+      "pages": [
+        3,
+        4
+      ],
+      "cardIds": [
+        "clas-2011-hl-t1iia",
+        "clas-2011-hl-t1iib"
+      ]
+    }
+  ],
+  "figures": [],
+  "scope": "Prepared2owncardlinks/2originalPDFs only. Not executed against production. A later main union must be separately bound before use."
+}

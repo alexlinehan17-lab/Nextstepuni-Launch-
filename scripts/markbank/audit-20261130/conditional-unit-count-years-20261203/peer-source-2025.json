@@ -1,0 +1,279 @@
+{
+  "at": "2026-12-03T11:28:42.261750+00:00",
+  "status": "PASS_EXACT_SIX_SOURCE_PROPOSALS_2025_HIGHER_RUNTIME_PENDING",
+  "proposalSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+  "wordCorrectionVerified": "Exactly six quality.contextNote fields remove extra of; all other fields/order unchanged against pinned fba0 predecessor.",
+  "independentFreezeSha256": "bc3f156654dfff2401d6b5ea23f083943048f02a0cc384fb64a1486d2064b738",
+  "independence": "Read original six page images and extracted source text, source-inputs/review-packet, canonical curriculum labels and Atlas heading names only. Did not read author freeze, source proposals or legacy per-question assignments before this freeze. Earlier years and general unit-count issue known; own2025 bands independently read.",
+  "authorAgreement": "All six original-source boundaries and canonical nodes agree, including16GreekTragedy plus prescribed-text node. Author legacy exposure disclosed; peer freeze predates author read.",
+  "fullPagesActuallyViewed": 6,
+  "regionsActuallyViewed": [
+    {
+      "key": "q11b-quotation",
+      "imageSha256": "caee77562ab064088b90da5bc79a10260982492a16afa9b24adfc5de82a29f0f"
+    },
+    {
+      "key": "q11b-question",
+      "imageSha256": "e83fa87ce4532ac7640280b9789c946622001a712fb956441f0d8f075b95cdb9"
+    },
+    {
+      "key": "optional-allocation",
+      "imageSha256": "6ea3b20eb434b4ca70fef96c4f17b2acf45f00e74daecf31e453cce1e41d28aa"
+    },
+    {
+      "key": "q12-question",
+      "imageSha256": "fea00ed315a95d7d2d807565ab6d55e927561f07ec0a5230bdcc3c8947595d1d"
+    },
+    {
+      "key": "q13-question",
+      "imageSha256": "17456879f1effe677a1558dcfca9f3b70dbefd2bc18eb85f933ca74549e65ebf"
+    },
+    {
+      "key": "q14-question",
+      "imageSha256": "8aefcc3f4f75ad0c671e02e82caf9eb5f7abbfdd0feb3ac8091270c615138c8a"
+    },
+    {
+      "key": "q15-question",
+      "imageSha256": "981868bf11a26880a2625f991a06111d6e51fbb1d35ebba459f691a7bac92678"
+    },
+    {
+      "key": "q16-question",
+      "imageSha256": "9d31741e5763b73bc45f90f678104e881ae14f4db1d65125647d059649ace112"
+    },
+    {
+      "key": "allocation-conditions",
+      "imageSha256": "363332501609ee0bf01253823bdcb32c74658f6d3e9a8689eac50d7d9ff6adc0"
+    },
+    {
+      "key": "development",
+      "imageSha256": "9a0894c9b0cdd4184dd7f235e4d86b95cfcfb085273a35fe76f3e14dd12563a0"
+    },
+    {
+      "key": "quality",
+      "imageSha256": "6384afae289f45664f17b13e99938ac89475a058c9576decde39119669e6cdc9"
+    },
+    {
+      "key": "unit-example",
+      "imageSha256": "86b14d6a1f6b4c731e1498602ff36307ea27be6017e76f67c5a70083950f4a48"
+    },
+    {
+      "key": "combined-descriptors",
+      "imageSha256": "d64a6acfafc4492209d004bcf662668b8c240d740e6d0ceaea877659e81a0fcb"
+    },
+    {
+      "key": "zero-annotation",
+      "imageSha256": "420553410ad2dadc316f530de4c80c0c5b73162dbd392bdfbca28dd8a9247125"
+    }
+  ],
+  "independentPDFExtractionMatchesAll14Regions": true,
+  "checks": [
+    {
+      "id": "clas-2025-hl-q11b",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "7a157e827221423270a4eaa3358c64efced655ab10ad6dc4069e48e28d5d99bb"
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "89c8d8edd7bf7262814f17fe2e9e08f592b6e6471052713c301081c56d6731c7"
+    },
+    {
+      "id": "clas-2025-hl-q13",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "572dfc6f8fb3a27a47b3e91da3cfc143296ea1ff095b29df46fde06aaa94f9fa"
+    },
+    {
+      "id": "clas-2025-hl-q14",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "f8ef041dd0a78ce3db8d2ed564ae3e724cc15bca905e6aa31bf58ecf0f9ff580"
+    },
+    {
+      "id": "clas-2025-hl-q15",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "2958ab008a23c909bb107fddaa57ab5f7a1dc2b7fe6e1cbdbdeee67c13baf396"
+    },
+    {
+      "id": "clas-2025-hl-q16",
+      "questionExactIgnoringWhitespace": true,
+      "sourceRegionBindingsExact": true,
+      "marksAndFilingsMatchIndependentFreeze": true,
+      "cardSha256": "4ccf10676793f2abed5ea27847fac65e74f5a94db79e64c45880a097da9fa2c3"
+    }
+  ],
+  "guidanceReadAndVerified": [
+    "Own2025bands15/13–14/11–12/3–10 and18–20/13–17/1–12, zero annotation,4x15+20.",
+    "Complete development, quality and combined80descriptor words/punctuation verified against PDF region text; only whitespace/bullet layout normalized.",
+    "Four-unit continuation example retains previous-point extension OR new point; not four different compulsory themes.",
+    "FullHorace introduction/poem and allCritoalternatives; ownQ12two-parts/anyStrands; open temple/engagement choices; Odyssey evidence; fullAristotlequoteandtext/performance choice retained."
+  ],
+  "sourceCategoriesReviewed": [
+    {
+      "id": "S1",
+      "title": "Source links, recordings and video",
+      "sourceDisposition": "Exact2025 Higher paper and scheme file IDs/pages/PDF hashes pinned; no audio/video. Live source links remain a later gate.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S2",
+      "title": "Source pages open at the right question",
+      "sourceDisposition": "Fourteen original regions actually inspected: full Horace introduction and poem, all Crito choices, each complete own question,80-mark optional allocation, common scoring/conditions, full unit example and six combined grade bands; explicitZero schemePDF3.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S3",
+      "title": "Printed questions are readable",
+      "sourceDisposition": "No required figures for these own asks. Complete original print remains available in source-reader proposals. Device readability remains untested.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S4",
+      "title": "Required context stays with the question",
+      "sourceDisposition": "Q11b retains Horace introduction/poem and all three Crito alternatives. Q12 retains both concept and at-least-one-text discussion plus any-four-Strands permission. Q16 retains full Aristotle quote and text/performance permission. Q13/15 open temple/engagement choices and Q14 Odyssey evidence remain complete.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S5",
+      "title": "Parts, choices and instructions keep their shape",
+      "sourceDisposition": "Six whole80-mark tasks. Q11b remains one choose-one response with common scheme and Philosophy heading; optional comparative text does not create fixed genre combinations. Q12 parts have no separate prices. Q13 temples and Q15 engagements remain open response choices.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S6",
+      "title": "Complete gap-fill questions",
+      "sourceDisposition": "No gaps or word bank in these tasks; all exact prompts preserved.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S7",
+      "title": "Tables, grids and lists",
+      "sourceDisposition": "Four-unit continuation example and all combined 80-mark descriptor table bands preserved in original source regions and complete guidance text; no table converted to separately priced answer rows.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S8",
+      "title": "Alternatives and independent marking points",
+      "sourceDisposition": "Four independent 15-mark development units plus 20 quality. Continuing a previous point with new evidence/development is allowed. No invented requirement for four different themes.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S9",
+      "title": "Repeated guidance and answer pools",
+      "sourceDisposition": "Each unit exposes exact unit bands; first unit carries common conditions and full four-unit example. Quality carries full quality bands plus clearly labelled combined 80-mark descriptors. Original source-reader includes all shared guidance.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S10",
+      "title": "Useful instructions without authoring notes",
+      "sourceDisposition": "Runtime gates and author review metadata remain outside student content. Exact published instructions retained; no source numbering discrepancy is present in this sitting.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S11",
+      "title": "Correct marks, scope and terminology",
+      "sourceDisposition": "Published whole80=4x15development+20quality. This does not turn the six alternative tasks into a480-mark paper. Incomplete wholeQ12 permits maximumTHREEunits plusquality12, fixed80. SectionB exam selection andwholeQ11 remain distinct.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S12",
+      "title": "Scheme drawings appear with the answer",
+      "sourceDisposition": "No marking-scheme drawings required. Full scoring example/table remain original source materials, not invented answer figures.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S13",
+      "title": "Published guidance and unscored practice",
+      "sourceDisposition": "Explicit zero and complete2025 bands. Development15/13–14/11–12/3–10, no1/2. Quality18–20High/13–17Good/1–12Low. Q12 needs source-bound unit-aware gate before import; do not copy2023/24Low10.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S14",
+      "title": "Samples and extended answers",
+      "sourceDisposition": "All extended-response bands, continuation example, conditional rule and combined80 descriptors included. Do not invent model essays or factual answer pools.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S15",
+      "title": "Complete, correctly associated answer content",
+      "sourceDisposition": "Every question text matched exact original region words and punctuation, ignoring only whitespace and printed headings/allocation already represented. All source-reader bindings identify the correct task. Independent exact proposal review pending.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "S16",
+      "title": "Long sources and reading layout",
+      "sourceDisposition": "Long Q11b poem/choices and Q16 quotation plus full common guidance need current approved phone/laptop light/dark scrolling and source readers. No visual acceptance claimed.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "MATHS",
+      "title": "Maths uses original question print",
+      "sourceDisposition": "No Maths content or formulas. Exact source print retained for these Classical tasks.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O1",
+      "title": "Vector and unsupported glyphs",
+      "sourceDisposition": "No unsupported vectors. Curly quotes/apostrophes, slash forms, literalOR alternatives, poem line breaks and original ellipsis retained exactly.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O2",
+      "title": "Accounting apostrophe copy",
+      "sourceDisposition": "No Accounting content. Original apostrophes in author/text names, men’s and day’s retained exactly.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O3",
+      "title": "Readable revealed answers",
+      "sourceDisposition": "All five numeric rows, readable common guidance and source readers must pass current approved phone/laptop light/dark review; no visual acceptance yet.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "O4",
+      "title": "Remove app-added question underlining",
+      "sourceDisposition": "No authored underline, custom frame or decorative accent rail. Original source emphasis stays in original readers; approved shared design remains required.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T1",
+      "title": "Pooled and whole-question scoring scope",
+      "sourceDisposition": "Fixed whole80 scope; independently assess four15-mark units and20 quality. Conditional maximum THREE units cannot be approximated by a45 aggregate over four smaller positive awards.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T2",
+      "title": "Position plus matching reason",
+      "sourceDisposition": "No position/matching task. Unpriced own-requirement confirmations forQ12 require shared unit-aware controls and reassessment on change, never prices for parts.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T3",
+      "title": "Inferred or provisional allocations",
+      "sourceDisposition": "Published4x15+20 explicit. Own source filing frozen before peer decisions, with prior accidental legacy crosswalk exposure disclosed. Open any-course-text comparison in11biii does not require Greek Drama; Q12 is the foreign-peoples concept, Q16 needs GreekTragedy plus prescribed-text canonical nodes. Independent reconciliation pending.",
+      "scope": "Source review only"
+    },
+    {
+      "id": "T4",
+      "title": "Invalid numeric mark options",
+      "sourceDisposition": "Unit permittedMarks exactly0,3–15; quality0–20. IncompleteQ12 at mostTHREE positive units andquality<=12, denominator80. Shared owner must prevent stale awards/full-marks bypass and test blank/zero/partial/full/condition changes.",
+      "scope": "Source review only"
+    }
+  ],
+  "requiredBeforeRuntime": [
+    "Q12 incomplete requires at mostTHREE positive units andquality12, fixed80. Four lower positive units under45 must be rejected; no aggregate-only proxy.",
+    "Source-bound unpriced ownpart confirmations, reassessment afterchanges, explicitzero versuspending, no full-mark bypass, supported shared metadata.",
+    "Exact compiler/preservation, ownAtlas/Practice, approved phone/laptop light/dark guidance/readers/scoring, latest-main CI and serialized liveproof."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-03T08:44:39.706994+00:00",
+  "status": "Author own source reading frozen before independent answers",
+  "sourcePagesActuallyInspected": [
+    "paper16",
+    "paper17",
+    "scheme11"
+  ],
+  "proposals": [
+    {
+      "id": "clas-2023-ol-q11ai",
+      "questionRef": "2023 OL Q11(a)(i) \u2014 Image Y: The Theatre of Dionysos",
+      "topicId": "classical-studies-1-1",
+      "heading": "classical-studies-ordinary-greek-drama",
+      "reason": "Names theatre spaces used by audience, chorus and actors."
+    },
+    {
+      "id": "clas-2023-ol-q11aii",
+      "questionRef": "2023 OL Q11(a)(ii) \u2014 Image Z: The Parthenon",
+      "topicId": "classical-studies-3-1",
+      "heading": "classical-studies-ordinary-temples",
+      "reason": "Identifies architectural elements of the prescribed Parthenon."
+    }
+  ],
+  "choiceDisposition": "Two printed alternatives use distinct modern syllabus topics and displayed headings; repo AGENTS choose-one exception permits one complete 20-mark task per route. Preserve choose ImageY or ImageZ and exact own four-label question. Never sum route totals as an examination answer. All four labels are required inside each route, not a choice pool."
+}

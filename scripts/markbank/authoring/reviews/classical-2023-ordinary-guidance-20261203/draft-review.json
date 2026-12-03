@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-03T00:32:02.843654+00:00",
+  "status": "Independent source/filing, canonical preservation and approved44-mode browser/guidance review accepted; final parent/main integration, requiredCI and live pending",
+  "sourceCards": 11,
+  "oldCardsFullyPreserved": 686,
+  "sourceSourceChecks": "3 originalPDFs,23 fullpages,33 finalregions actually inspected; original packet hashes retained",
+  "localChecks": {
+    "canonicalBuild": "697cards/drop0",
+    "atlasAndShowcase": "PASS",
+    "coverage": {
+      "cards": 697,
+      "covered": 711,
+      "excluded": 54,
+      "open": 1834,
+      "orphans": 0,
+      "unparsed": 0
+    },
+    "tests": "528 across11suites PASS after final504 parent integration",
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "lint": "PASS",
+    "generatedObjectProof": "PASS: every prior686 complete authored/runtime object and order unchanged; every new source field/figure exact; no other decks changed",
+    "correctedQ15CanonicalNode": "classical-studies-2-3, Attitudes Towards Foreign Peoples",
+    "logs": "logs/integrated-final",
+    "correctedQ9CanonicalNodes": [
+      "classical-studies-0-3",
+      "classical-studies-0-4"
+    ]
+  },
+  "remoteChecks": "Remote setup failed first on missing pinnedPyMuPDF, then on local-only paper-extract fixtures. No remote generated files imported. Mac AC power restored; exact verified local fixtures and canonical builders completed successfully.",
+  "releaseAccepted": false,
+  "sharedNumericCorrection": "Integrated exact reviewed504 parent04900d658 (owner3721e24d, combined published-allocation/Politics/numeric guard)",
+  "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass.",
+  "latestSuccessor": "q9-filing-successor.json",
+  "updatedAt": "2026-12-03T09:48:26.039286+00:00",
+  "independentSourceReview": {
+    "status": "SOURCE_CONTRACT_AND_FILINGS_PASS",
+    "tasks": 11,
+    "marks": 138,
+    "receipt": "independent-review/q9-canonical-successor-review.json",
+    "fullPagesActuallyViewed": 19,
+    "finalRegionsActuallyViewed": 33,
+    "categories": 25
+  },
+  "parentIntegration": {
+    "parent": "04900d6584441b4ba8a02b1bb7e7ce1e7e4673ff",
+    "merge": "5379b6b43fb996867980ddf0e54af437bb98ea69",
+    "canonicalRebuild": "PASS; generated outputs unchanged from Q9 source successor",
+    "fullObjectProof": "All686 priorcomplete objects/order preserved;11newexactsourcecards;allotherdecksunchanged"
+  },
+  "approvedReview": {
+    "status": "PASS",
+    "qaHead": "cbab2aaf470775548f3ebfb1ee05ec6375daac9d",
+    "browserRun": 47070899810,
+    "guidanceRun": 47069746105,
+    "browserCases": 44,
+    "guidanceCases": 44,
+    "browserDistinctActuallyInspected": 306,
+    "browserNativeSheetsActuallyInspected": 111,
+    "browserRawCapturesRepresentedByInspectedHashes": 781,
+    "browserDistinctNotManuallyInspected": 575,
+    "guidanceDistinctActuallyInspected": 103,
+    "guidanceNativeSheetsActuallyInspected": 39,
+    "scope": "Representative browser visual inspection plus all44 automated cases; all guidance captures accounted. No live/authenticated acceptance. Tall element captures supplemental only.",
+    "evidence": "approved-review/"
+  }
+}

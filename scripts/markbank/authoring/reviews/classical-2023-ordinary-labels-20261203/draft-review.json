@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-03T09:28:22.973043+00:00",
+  "status": "DRAFT_SOURCE_AND_LOCAL_VALIDATION_PASS",
+  "base": "a1994ac8e02d5a308787ed7c69181f97557697e1",
+  "newTasks": 2,
+  "examPartMarks": 20,
+  "perAlternativeMarks": [
+    20,
+    20
+  ],
+  "authoredAndRuntimeCards": 699,
+  "higher": 309,
+  "ordinary": 390,
+  "canonicalDropped": 0,
+  "oldCompleteObjectsAndOrderPreserved": 697,
+  "sourceReview": "Independent source/boundary/filing and exact diagram-schema successor PASS; all original wording, rows, allocations, images, filings preserved.",
+  "checks": {
+    "distinctTests": 532,
+    "suites": 12,
+    "result": "PASS after preserving the original3stale addition-count failures and updating only the explicit2-ID inventory, retaining frozen377hash. Focused142testsPASS.",
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
+    "scopedLint": "PASS",
+    "canonicalDeckAtlasShowcaseCoverage": "PASS",
+    "completeObjectProof": "PASS"
+  },
+  "approvedEightModeReview": "PENDING",
+  "latestHeadCI": "PENDING",
+  "live": "PENDING",
+  "updatedAt": "2026-12-03T10:03:14.873204+00:00",
+  "approvedReview": {
+    "status": "HELD: phone Atlas own ask visually invisible under long reference",
+    "qaHead": "c51e5c9481cc51717b999c2827f13dc3bba761cf",
+    "run": 47080134970,
+    "browserCasesPassed": 8,
+    "sourceComponentTestsPassed": 4,
+    "visualSheetsActuallyInspected": 4,
+    "wholeVisualAccepted": false,
+    "finding": "approved-review/atlas-long-reference-finding.json",
+    "successorHarness": "c4b28c2f0 requires visible real ask width and no row overflow",
+    "sharedOwner": "Requested via STATUS; no app or CSS changed by Classical"
+  }
+}

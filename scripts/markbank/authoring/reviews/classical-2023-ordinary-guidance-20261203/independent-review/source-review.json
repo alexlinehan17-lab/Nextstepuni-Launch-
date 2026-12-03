@@ -1,0 +1,609 @@
+{
+  "at": "2026-12-03T08:25:14.361806+00:00",
+  "status": "SOURCE_CONTRACT_PASS_CANONICAL_FIX_REQUIRED",
+  "sourceHeadObserved": "a192bb5cde67dfc464e3b55c506794c68ff1c121",
+  "cards": 11,
+  "marks": 138,
+  "blindHeadingReceiptSha256": "c1c71a4359ef67fea8c7eeb9f5b2bfa890bb5e6e4fcdb9a88f4ba76869046a0b",
+  "reviewedCardsSha256": "ba290c73cd8adad72a145a33818285503f606e3d897ec94b6f5a24352a51c2cb",
+  "reviewedFiles": {
+    "cards.json": "ba290c73cd8adad72a145a33818285503f606e3d897ec94b6f5a24352a51c2cb",
+    "regions.json": "b733ff6a1598bc9c1d4518a41de3e7f6fa05de3733f545d01094ee2113952c61",
+    "author-filings.json": "4ed2458318af11e9c1faa7fcd296689ae71265cd91cb95b6957343222686ae9d",
+    "source-layout-successor.json": "27054667c11c558bbb067226746a36bddfa19d56b66e37988f27a119aeb20b8f",
+    "q15-filing-successor.json": "59b315ae48e1db5bfa4a4b7093d62adf68d06c8b384fece18c5752f4ae5df416",
+    "sources.json": "e56403fbc5636b16db69ef5b4230523e062e6ea8a1e14f5df4042eb68c3c2b10"
+  },
+  "cardChecks": [
+    {
+      "cardId": "clas-2023-ol-q1b",
+      "totalMarks": 5,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q1d",
+      "totalMarks": 9,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q4b",
+      "totalMarks": 4,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q4d",
+      "totalMarks": 8,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q5b",
+      "totalMarks": 12,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q7c",
+      "totalMarks": 9,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q8b",
+      "totalMarks": 12,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q8c",
+      "totalMarks": 10,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q9b",
+      "totalMarks": 7,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "ADD_AENEID_0_4"
+    },
+    {
+      "cardId": "clas-2023-ol-q10b",
+      "totalMarks": 12,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    },
+    {
+      "cardId": "clas-2023-ol-q15",
+      "totalMarks": 50,
+      "exactQuestionAndNecessaryContext": true,
+      "publishedMarkOptionsAndComponentCombinations": true,
+      "sourceContract": "PASS",
+      "canonicalStatus": "PASS"
+    }
+  ],
+  "actualRegionInspections": [
+    {
+      "key": "q1b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1b-question.png",
+      "sha256": "73d9ebe48bd71f984d531b4ed06f04b674ea5c4cf2c07373b466ffb8a47fb5e3",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q1d-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1d-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1d-question.png",
+      "sha256": "c53f97ebb7d3322cb0702fc7fbf11c215536c13ebcf3e9f36473f1c04911c029",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q4b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4b-question.png",
+      "sha256": "d36e76e85890fd86f634fd0d8e1348c09d27d8e699bc9417b2bdabc12b4237d4",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q4d-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4d-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4d-question.png",
+      "sha256": "d980d61dad0cd4b29eee9e4da0a9ed1e454410bbcf0e555166d61784fcca8c05",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q5b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5b-question.png",
+      "sha256": "67c2da51b964cb77bb1866ddf9c4645e37a731510ad779be9dcfe515234155aa",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q7c-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q7c-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q7c-question.png",
+      "sha256": "10507d996ef27f320584033a3edbf58e7c18663beb1610f6eca3fbdacf4e4329",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q8b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8b-question.png",
+      "sha256": "e4b9ff4b08ab9b5c709d17d74cd1b417b3d4ff8c792a2975c2d9c570b43e2ad1",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q8c-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8c-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8c-question.png",
+      "sha256": "6b3d97a825e5a49cd55c27ca30f4d1a8e701dbf0b85ae21aa2268888a2efbfa4",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q9b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9b-question.png",
+      "sha256": "93ef0a89233529c0411b917ffc58465ba98eb211a8148746ac75362397b0ade0",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q10b-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10b-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10b-question.png",
+      "sha256": "e10930092cb96c92bcb962d6e727ffc9932389348a7266090584a1009bf88127",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q1b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1b-scheme.png",
+      "sha256": "342058bd5ace7725eb674b5606d9d09576aea012e5d9f0bddca3084fea7daee5",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q1d-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1d-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1d-scheme.png",
+      "sha256": "c403cd1545efefdf2def720bff2b62575dcdea9f2f2e1336db7fb53e8bbc860f",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q4b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4b-scheme.png",
+      "sha256": "9d805e0149d42535d7b71b4b83fb84e0b60b4841f930d76b500e990f70e646f8",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q4d-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q4d-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q4d-scheme.png",
+      "sha256": "f62304d99ea4ca719fa15073c622191ea3b6c282aa7b4458cfc631ef9fdf5dc6",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q5b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5b-scheme.png",
+      "sha256": "cce0a00eaee8f5869d49f25f43f1d1929b77d465574598fe66799edf3b290ad2",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q7c-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q7c-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q7c-scheme.png",
+      "sha256": "75a7232246dd78cc0a385c028a7da95769041385bc16a1f9b544f27240e0ed05",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q8b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8b-scheme.png",
+      "sha256": "31eee5476c99636106828d09060816b7f3e59cd8c9e1cfb4c5e42d05b7f4b76a",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q8c-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8c-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8c-scheme.png",
+      "sha256": "abd0b9c5cbd788f448e6607ccf7491dbcf7da5a6c9d47d8c55924ed639a43a75",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q9b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9b-scheme.png",
+      "sha256": "9f1cd8c8ac36a4443b8dea256e12c629c1352a32ee5f5fcb4d723c76eab17ba8",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q10b-scheme",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10b-scheme.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10b-scheme.png",
+      "sha256": "7637f705f08b1f60bcae0acdb4c8ddf8799a38a36b73fcfdd726e2a07ac233a2",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q1-intro",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q1-intro.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q1-intro.png",
+      "sha256": "ed739a0ba02dc5654683a6b31a808ba3170dbae8da2113ef11d3ed66092acb8d",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q5-intro",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q5-intro.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q5-intro.png",
+      "sha256": "32a8acde259c2be13bb4697d9e56a5fd47ea442d1382247972e59bc1a10bcba0",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q8-intro",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q8-intro.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q8-intro.png",
+      "sha256": "9c7f2ad6bf4c16bdf6535b66aaf9cef6977d9ddd8f0c96556d1cf4c63a4af0d0",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q9-passages",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q9-passages.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q9-passages.png",
+      "sha256": "30cdf0dc9af981b340384dedce4cc458a0eb375d3645c108cd50ceef68e7c25c",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q10-passages",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/q10-passages.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q10-passages.png",
+      "sha256": "b1ad97fe95696eb9946679bd8d58e5131030cc069bf00a1b364a92d6df8d7a93",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "images-a-b-c",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/images-a-b-c.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-a-b-c.png",
+      "sha256": "98c89d7216b2454c24e30c1b7aae080c4d2b7b9e9903c26eb559d06e5d4d1b5b",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "images-h-i",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/images-h-i.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/images-h-i.png",
+      "sha256": "85b0f76e75aad8bea3c0d72b8aa6192365b1ba4869a2ab4a57d1739db9f5add9",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "image-m",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/image-m.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/image-m.png",
+      "sha256": "7fa55e127bc0ad96bd6f0ca782468ad1fd985c65a96eae183937ac9bb18fbff7",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q15-question",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-question.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-question.png",
+      "sha256": "8df4dda5335ef007e82bc886f17aa7decc5fdf4ca47f54aeb72aa28fad93fa3a",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q15-allocation",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-allocation.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-allocation.png",
+      "sha256": "b03b07aa6fa39e3cd6ff861aad711618137028ca25568095a346c4ca5913b808",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q15-development",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-development.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-development.png",
+      "sha256": "018b0ee7033937c19b1af983a1408ee284a6aab2ff8f577d6d0bc0bfd06b8c53",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "q15-quality",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/q15-quality.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/q15-quality.png",
+      "sha256": "961b277e76f14884615e2f90828d7665d2cfd8fcd3e1934087e1c2c7ec798ce5",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    },
+    {
+      "key": "overall-descriptors",
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/section-b/overall-descriptors.png",
+      "portablePath": "scripts/markbank/authoring/reviews/classical-2023-ordinary-guidance-20261203/region-images/overall-descriptors.png",
+      "sha256": "9db276259856ece17c47b450e7e22b8170970de4d0d7803afab09f1a508e7255",
+      "actuallyViewed": true,
+      "disposition": "Own task/context/figure or complete applicable marking guidance; no clipped necessary content or unrelated question."
+    }
+  ],
+  "actualFullPageInspections": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-03.png",
+      "sha256": "081b041043fd2812d36c4d093703170f5c62be4c6f56d2786d1f81706b6f0da1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-07.png",
+      "sha256": "1dd7f183a9f627f9763809be4ae06a8a44c05d7683d92c8b59e7a14caa9e6d13"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-08.png",
+      "sha256": "d4092fdc6e5c2877e3c952a7e79d052ecd4a76f1e9a0ac1824d8807680a043ef"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-10.png",
+      "sha256": "a11939c132cda233aa14afe1aed536495e828414f4d74ae67c365143e5a8db79"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-11.png",
+      "sha256": "fa6dc6c4c7b6b2356808393e64d535f029e22fe8cec1c91483dbc856f81f630a"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-12.png",
+      "sha256": "54b30347c44e82658bc38d21c0c1f143c9cae03f8c6842e9373a2f402677de3f"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/paper-14.png",
+      "sha256": "a3916b8aab1035e02d980ba3bb98b7b4ca0d24dc62b28417f6d73976e0ad06b1"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-03.png",
+      "sha256": "2523069dc6e5bc8b02108428bc26ac01c3ed9843a28993fc2c21dbcfbcf66385"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-06.png",
+      "sha256": "afafd32eac2fd9a09ffef0afec555236a7b33cfaf701856c8b104523251d1f5d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-07.png",
+      "sha256": "abf43eec796ab1cc615f10427873588ac8b279dfc8f70944f40f125fb0697551"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-08.png",
+      "sha256": "aaff37856ac9e100253695a71f59664ecf2beaec1f4b49e58f0ff6878e43212d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-09.png",
+      "sha256": "f5849716612bee29ab27eb95ccdca268d037137356f4120e9a4a526a51e41d4d"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/scheme-10.png",
+      "sha256": "08561f70839acf7ee09ed505253016b4517d860c1c2d3c8946f0d81f89890f89"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-01.png",
+      "sha256": "8c24a6dc19ea44a6b542cf0ac36cdc494401ff20c9bb009b08d170e9670c8dba"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-04.png",
+      "sha256": "64e05d910201fb97a3d524946ce4f3f69f56d5a47273cc7b7ab95753bb292111"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-ordinary-next-20261202/illustrations-06.png",
+      "sha256": "1c46de0b8510cd09539ca3357d2db79282ab64226c25d646d1a7d01397fbe294"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-21.png",
+      "sha256": "da97b413d75129ac4310ec3a12d9e3768bab4b4294ea8346459c27b286ea18e9"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-12.png",
+      "sha256": "363e92988e0d8b0a1644a21acd9fa2176e5c41c8302c021f4aae484828ce721c"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-13.png",
+      "sha256": "953850ec8629b78f05926cc43cc7aea41237dd1df774d40bd91d6ccafb0f9a99"
+    }
+  ],
+  "categoryDispositions": [
+    {
+      "id": "S1",
+      "sourceDisposition": "Three original SEC PDF identities and hashes verified. No recording/video dependence.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S2",
+      "sourceDisposition": "All33 exact final crops inspected against19 relevant full pages; own questions, images and applicable scheme guidance retained. App link-opening still needs approved browser acceptance.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S3",
+      "sourceDisposition": "Original question print is intact in supplied regions. Device rendering remains an independent gate.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S4",
+      "sourceDisposition": "Chosen goddess and military event carry neutral dependency context. Complete A/B/C, H/I, M, both epic passages and both Horace quotations are present.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S5",
+      "sourceDisposition": "All printed choices and dependent tasks remain complete. No combination expansion or shortened prompt.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S6",
+      "sourceDisposition": "Not applicable: these eleven tasks contain no gap-fill.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S7",
+      "sourceDisposition": "No table response is required by these tasks; neighbouring identification/matching grids are correctly excluded. Necessary images and all source band lists remain.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S8",
+      "sourceDisposition": "H/I and TextA/B are one choice under a shared tariff. Open moments and and/or Alexander/Caesar stay one task; no invented finite list.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S9",
+      "sourceDisposition": "Published indicative guidance is unpriced reading; no duplicate pool ticks. Flexible development structures remain illustrative.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S10",
+      "sourceDisposition": "Neutral dependency labels do not invent extra tasks or answers. No internal authoring notes in student text.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S11",
+      "sourceDisposition": "All11 exact source totals sum138; component and overall tariffs are distinguished, including Q15 development30+quality20.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S12",
+      "sourceDisposition": "No scheme drawing belongs to these answers; required question illustrations are complete.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S13",
+      "sourceDisposition": "Full published bands, qualification wording and indicative guidance are retained, including zero evidence from scheme annotation legend.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S14",
+      "sourceDisposition": "Open opinion/description tasks contain the original assessment guidance without invented exemplar responses.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S15",
+      "sourceDisposition": "Every answer guide belongs to its own printed task. Q4d retains at-least-two-reasons for7–8; Q10b retains all three indicative lines.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "S16",
+      "sourceDisposition": "Both complete epic extracts and both Horace quotations survive. Long-guidance readability/scrolling still requires approved phone/laptop review.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "MATHS",
+      "sourceDisposition": "Not applicable: Classical Studies tasks.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O1",
+      "sourceDisposition": "Accents/apostrophes, Greek/Roman names, labels and bands legible in inspected originals; actual app glyph rendering pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O2",
+      "sourceDisposition": "No Accounting apostrophe case. Original Classical apostrophes and quotations preserved.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O3",
+      "sourceDisposition": "Revealed-answer device readability remains pending. Source complete and successor sentence/context split preserves every word in order.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "O4",
+      "sourceDisposition": "No app-added underlining in authored data. Thin original answer-box/table boundaries visible in some question/guide crops are printed source geometry, not a new text style; device presentation remains pending.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T1",
+      "sourceDisposition": "Opinion+explanation kept as one dependent response with distinct3+6,2+7,2+10 components. Q8c stays two open5-mark responses; Q15 one flexible30+20 discussion. Historical split-reading record retained.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T2",
+      "sourceDisposition": "Position and supporting explanation are explicitly separate source-priced components inside the same answer. Runtime incomplete assessment must be rejected by the integrated numeric fix.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T3",
+      "sourceDisposition": "No mark inferred from typography; all tariffs/bands trace to the original scheme. Q15 combined descriptors explicitly concern the50 total, not the20 quality component.",
+      "releaseAccepted": false
+    },
+    {
+      "id": "T4",
+      "sourceDisposition": "Every numeric domain and component sum checked. Q1b only0/2/3/5; Q4b0/4. Deliberate zero supported by original annotation legend; untouched/partial callback acceptance remains pending.",
+      "releaseAccepted": false
+    }
+  ],
+  "headingReconciliation": {
+    "matchedInitially": 10,
+    "q7c": {
+      "blind": [
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "author": [
+        "classical-studies-ordinary-greek-drama",
+        "classical-studies-ordinary-roman-spectacle"
+      ],
+      "final": "ACCEPT_BOTH",
+      "reason": "Own wording explicitly permits Greece or Rome. Greek public theatre belongs to Context of Greek Tragedy (canonical1-1), Roman entertainment to1-3. One task cross-listed under both is accurate; initial conservative choice omitted the legitimate Greek route."
+    },
+    "q15": "Accept corrected canonical2-3 for treatment/attitudes toward conquered people; prior STATUS disclosure means canonical correction not claimed blind."
+  },
+  "requiredCorrection": {
+    "cardId": "clas-2023-ol-q9b",
+    "field": "additionalTopicIds",
+    "requiredValue": [
+      "classical-studies-0-4"
+    ],
+    "reason": "The exact own choice permits Odyssey Book5 OR Aeneid Book1. Current primary0-2 must retain additional0-4 for canonical reachability. Keep one7-mark task and the same WorldofHeroes Atlas heading."
+  },
+  "nextGates": [
+    "Author canonical-only successor and preserved source/marks/IDs/Atlas heading",
+    "Approved44-mode source, figures, reader, wording and assessment review",
+    "Latest integrated head preservation/CI and serialized deployment/live proof"
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}
