@@ -1,0 +1,69 @@
+{
+  "at": "2026-12-02T19:34:24.905415+00:00",
+  "base": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "integratedSharedHead": "d6cd5b585ae3a15789225daf0b54806e7a4bf006",
+  "priorCards": 680,
+  "draftAdditions": 6,
+  "draftTotal": 686,
+  "higher": 309,
+  "ordinary": 377,
+  "newPrintedPracticeMarks": 200,
+  "ids": [
+    "clas-2010-hl-t1i",
+    "clas-2010-hl-t1iia",
+    "clas-2010-hl-t1iib",
+    "clas-2010-hl-t1iiia",
+    "clas-2010-hl-t1iiib",
+    "clas-2010-hl-t1iv"
+  ],
+  "filings": [
+    {
+      "id": "clas-2010-hl-t1i",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own evaluation of Athenian democratic government and its conduct of war."
+    },
+    {
+      "id": "clas-2010-hl-t1iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Assesses the role of the named Athenian statesman/general Alcibiades in the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own reasoned evaluation of the named Athenian statesman and his political/military actions; either stance allowed."
+    },
+    {
+      "id": "clas-2010-hl-t1iiia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own account of the named Battle of Amphipolis and its military events."
+    },
+    {
+      "id": "clas-2010-hl-t1iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Own political consequences of the named battle for the course of the war."
+    },
+    {
+      "id": "clas-2010-hl-t1iv",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "1",
+      "reason": "Explicit official historical-writing/source-analysis dimension of Power and Identity, independently adjudicated after initial blind gap; retains2010legacy1."
+    }
+  ],
+  "sourceDraftSha256": "b7e41ab8b7bb3837ec9a405d2f00c4edb1c4886e70e4694b88d9a6ddf62f62e4",
+  "sourceProofSha256": "0a0883c27ad4f8bd45619a0efb3d98465659c2f195b0c062615c13e981b44913",
+  "sourceBindingCount": 23,
+  "newFigures": [],
+  "sharedCommits": [
+    "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+    "8c86381c8c1d8d6617b21915fbb077521734815d"
+  ],
+  "pending": [
+    "Current approved phone/laptop light/dark review including actual own-source reading and assessment controls",
+    "Actual-current-main final CI and serialized release/live readback"
+  ]
+}

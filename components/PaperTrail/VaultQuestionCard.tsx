@@ -148,6 +148,14 @@ const byPrintedOrder = (a: SecCard, b: SecCard) => {
   return 0;
 };
 
+const PracticeLink: React.FC<{ cardIds: string[] }> = ({ cardIds }) => (
+  <a href={markBankLinkForCards(cardIds)} target="_blank" rel="noopener noreferrer"
+    className="mt-3 inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] font-semibold"
+    style={{ color: INK, border: '1.5px solid #383838' }}>
+    Practise {cardIds.length === 1 ? 'this part' : `these ${cardIds.length} parts`} in the Mark Bank <ExternalLink size={12} />
+  </a>
+);
+
 /** The parts of a printed question filed under one heading (atlasModel.ts), lifted from their Mark Bank cards. */
 const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpenTopic?: (id: string) => void }> = ({ sibling, topicId, onOpenTopic }) => {
   const asks = useMemo(() => asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n), [sibling]);
@@ -215,11 +223,7 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
           ))}
         </div>
       )}
-      <a href={markBankLinkForCards(here.map(a => a.cardId))} target="_blank" rel="noopener noreferrer"
-        className="mt-3 inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13px] font-semibold"
-        style={{ color: INK, border: '1.5px solid #383838' }}>
-        Practise {here.length === 1 ? 'this part' : `these ${here.length} parts`} in the Mark Bank <ExternalLink size={12} />
-      </a>
+      <PracticeLink cardIds={here.map(a => a.cardId)} />
     </div>
   );
 };
@@ -228,12 +232,16 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   // The single model: when this question's parts sit under several headings, the card leads with the parts filed
   // under this one and keeps the whole printed question one tap away. So does an older row that lists a question
   // again (a question alias): its cards are filed on the question it stands for.
-  const splitParts = useMemo(() => {
-    if (!topicId || !isModelSubject(sibling.subjectId)) return false;
+  const practice = useMemo(() => {
+    if (!topicId || !isModelSubject(sibling.subjectId)) return { cardIds: [], splitParts: false };
     const asks = asksForQuestion(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n);
-    const here = asks.filter(a => a.topics.some(t => t.id === topicId)).length;
-    return here > 0 && (here < asks.length || isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n));
+    const here = asks.filter(a => a.topics.some(t => t.id === topicId));
+    return {
+      cardIds: here.map(a => a.cardId),
+      splitParts: here.length > 0 && (here.length < asks.length || isQuestionAlias(sibling.subjectId, sibling.year, sibling.level, sibling.fileid, sibling.n)),
+    };
   }, [sibling, topicId]);
+  const { splitParts } = practice;
   const [wholeOpen, setWholeOpen] = useState(false);
   const [visible, setVisible] = useState(false);
   const [state, setState] = useState<CardState>({ s: 'idle' });
@@ -348,6 +356,10 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
       </div>
 
       {/* Body */}
+      {/* Keep the printed question and its choice/marks intact when all its cards share one topic. */}
+      {!splitParts && practice.cardIds.length > 0 && (
+        <div className="px-4 pb-3"><PracticeLink cardIds={practice.cardIds} /></div>
+      )}
       {splitParts && topicId && <PartsOnThisTopic sibling={sibling} topicId={topicId} onOpenTopic={onOpenTopic} />}
       {splitParts && (
         <button type="button" onClick={() => setWholeOpen(v => !v)} aria-expanded={wholeOpen}

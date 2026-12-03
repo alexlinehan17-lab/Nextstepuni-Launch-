@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-02T19:32:16.257373+00:00",
+  "sourceCommits": [
+    "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+    "8c86381c8c1d8d6617b21915fbb077521734815d"
+  ],
+  "priorOwnHead": "86b90b74c2b1b2018ef3cca10937ef9b1d1088ec",
+  "integratedHead": "d6cd5b585ae3a15789225daf0b54806e7a4bf006",
+  "conflict": "One study footer line: retained existing whole-reference no-calculated-marks wording and added incoming incomplete-allocation wording; neither contract replaces the other. Allother shared hunks merged cleanly.",
+  "sessionSha256": "bb3787bb24939b2b49fe84615624bb8a65967f2a6ab7a68fd4b1eadb7320131d",
+  "runtimeCardsChanged": false,
+  "callbackTestsPendingInOwnerTree": true
+}

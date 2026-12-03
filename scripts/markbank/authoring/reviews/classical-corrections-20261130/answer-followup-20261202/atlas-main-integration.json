@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T11:30:49.993997+00:00",
+  "main": "eb96c1971bf16efe5b6e7ea3334e6c432519dc35",
+  "acceptedSource": "eb26f58b4f13ebe3f0f86321a456e508f35ca30f",
+  "cards": 516,
+  "allAcceptedObjectsOrderJoinsFiguresExact": true,
+  "incomingFilesExactMain": [
+    "components/PaperTrail/ReviseByTopic.tsx",
+    "components/PaperTrail/atlasModel.ts",
+    "components/PaperTrail/index.tsx",
+    "components/PaperTrail/topics.ts",
+    "scripts/serving/atlas-handoff-review-20261202.json",
+    "test/atlasSharedTopicLabel.test.ts",
+    "test/paperTrailNavigation.test.tsx",
+    "test/reviseByTopic.smoke.test.tsx"
+  ],
+  "checks": "atlas-main-check-exits.jsonl",
+  "liveVerified": false,
+  "tests": "393 across14suites",
+  "configuredTypes": "PASS",
+  "figureMap": "Absent in both acceptedeb26andcurrent repair source; only separate109addition batch introduces this map."
+}

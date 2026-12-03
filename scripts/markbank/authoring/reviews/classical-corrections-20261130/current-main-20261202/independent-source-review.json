@@ -1,0 +1,837 @@
+{
+  "checkedAt": "2026-12-02T04:01:00.858665+00:00",
+  "pr": 462,
+  "head": "c3e0fc3fc7388e3f2dc68ebc4b83bd1fe7ec2bda",
+  "independentReviewer": "Serving review terminal; no Classical edits",
+  "sourceReview": "PASS for the 28 scoped repairs",
+  "sourceFiles": {
+    "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf": "2f107d01a679d65f490b3fccf5102b7a58c397e3d85b2109547eca758cb2ff5d",
+    "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf": "cd4369906d10b02a069146d7daaf12f12cc35144fb4485113b78198d227baf3b",
+    "paper-trail-corpus/exampapers/2021/LC008GLP004EV.pdf": "cd6fedcce84bd3518d3d7df82ab58b0788caaec707234d017be87678dcb53eb7",
+    "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "paper-trail-corpus/exampapers/2022/LC008ALP000EV.pdf": "62ddb981e1dbb023535f86043257496451cc10fb43d3e9595bce60e7e5709361",
+    "paper-trail-corpus/exampapers/2022/LC008ALP004EV.pdf": "a721a5614f12bac8c9e0279adc317e78df13247315bafe7c3f2f5efa6ea3ab7e",
+    "paper-trail-corpus/markingschemes/2022/LC008ALP000EV.pdf": "f2f726db69ca9b74f3e22b9c3450f79ee1f9b75c680755e5a8a43cb82a3447c5",
+    "paper-trail-corpus/exampapers/2022/LC008GLP000EV.pdf": "464a4c4dc109b3b738581b9d4ee68b041f89d8f96d09b578dac4d0fadce5db55",
+    "paper-trail-corpus/markingschemes/2022/LC008GLP000EV.pdf": "7b467db8d597886e9cea469024fdb22334946f959906f909c6cecfd2daf50126",
+    "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf": "1125300b2b01fab336afc02c14b819ba9b8498f2a855646ce669f146b365043b",
+    "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf": "a09c6e182edea60b747a21f496d54889bc221b15ef17052482e1b5bf236d8e7d"
+  },
+  "originalPages": [
+    {
+      "file": "original-01.png",
+      "path": "paper-trail-corpus/exampapers/2021/LC008GLP000EV.pdf",
+      "page": 6,
+      "independentlyViewed": true,
+      "imageSha256": "253a0129bccf2e9ff3aea46de72340078421f50b8e3d4c40518d90fa6455baf8"
+    },
+    {
+      "file": "original-02.png",
+      "path": "paper-trail-corpus/exampapers/2021/LC008GLP004EV.pdf",
+      "page": 1,
+      "independentlyViewed": true,
+      "imageSha256": "777527390fc6a7764930ef4186c6821eabd20f41001b936dbae0c6be07fcd2b4"
+    },
+    {
+      "file": "original-03.png",
+      "path": "paper-trail-corpus/exampapers/2022/LC008ALP000EV.pdf",
+      "page": 8,
+      "independentlyViewed": true,
+      "imageSha256": "14d14422654a6f24e13d89bddb82b5507dd8e17e32cbb3130e8d8c905d7f5fb3"
+    },
+    {
+      "file": "original-04.png",
+      "path": "paper-trail-corpus/exampapers/2022/LC008ALP004EV.pdf",
+      "page": 7,
+      "independentlyViewed": true,
+      "imageSha256": "88c41e2301879270bb3990ef5f1b6e0a33093aaaeaf500ed69a2511eab4ff943"
+    },
+    {
+      "file": "original-05.png",
+      "path": "paper-trail-corpus/exampapers/2022/LC008GLP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "b2fc1fd2f2f9d9d96029e349f646bb4516cec6fc45d17b7ff49afa32d1592ad6"
+    },
+    {
+      "file": "original-06.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+      "page": 11,
+      "independentlyViewed": true,
+      "imageSha256": "76486cb86ccadda0629c785d1e7b711e087e3d9d8fc918ef10ea08513784e9fc"
+    },
+    {
+      "file": "original-07.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+      "page": 12,
+      "independentlyViewed": true,
+      "imageSha256": "ab202be83a5f4a55baf1040b63688cec97577bda0dc102aba59476d6ff42bb94"
+    },
+    {
+      "file": "original-08.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "page": 12,
+      "independentlyViewed": true,
+      "imageSha256": "d319bd51e4e49c20b5971b872a783662097133f7c2fa31b3a87bc72bf114de49"
+    },
+    {
+      "file": "original-09.png",
+      "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "page": 10,
+      "independentlyViewed": true,
+      "imageSha256": "f5079aed6ac7f0dc8e40d27add8ddb17db541b05c31d76763dd68c259c13cac7"
+    },
+    {
+      "file": "original-10.png",
+      "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "page": 12,
+      "independentlyViewed": true,
+      "imageSha256": "d9ba0d5c28d48ecb99efd1f146c30c529e3f0a5da95343fd1bb77465c08be048"
+    },
+    {
+      "file": "original-11.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 5,
+      "independentlyViewed": true,
+      "imageSha256": "ec98a10c157b8e59794688cfbb905927ccf0c5d1c12e5cccf20fdacac41a2af6"
+    },
+    {
+      "file": "original-12.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 6,
+      "independentlyViewed": true,
+      "imageSha256": "0d78272ff7de7bc4e6039624e32875e8c1db93f6ea1436cf7ec4ae0f7f63a3d0"
+    },
+    {
+      "file": "original-13.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 8,
+      "independentlyViewed": true,
+      "imageSha256": "36a2ba5007c60fac26795c4eac1f95cbaa4d2291c276e0a2d4d560f7a841a043"
+    },
+    {
+      "file": "original-14.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 10,
+      "independentlyViewed": true,
+      "imageSha256": "c6e970637c1c6127a871d92140bb19d7b9e57895cac8676066b91e700bbdc5e3"
+    },
+    {
+      "file": "original-15.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 16,
+      "independentlyViewed": true,
+      "imageSha256": "235e2f92285c7f361ecf5a08c1425a1f9bd909e0e5dd52da013e457ef27c2152"
+    },
+    {
+      "file": "original-16.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "page": 12,
+      "independentlyViewed": true,
+      "imageSha256": "a5254971bb0bf333611a059a0a77e9fdfaa7fd56be85401801bd13b6e8ebe7da"
+    },
+    {
+      "file": "original-17.png",
+      "path": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "8b9a2cff49f011f54f771170d6e4637b3a82f47c91d8ad221fd13a6a0b06dc6f"
+    },
+    {
+      "file": "original-18.png",
+      "path": "paper-trail-corpus/markingschemes/2021/LC008GLP000EV.pdf",
+      "page": 24,
+      "independentlyViewed": true,
+      "imageSha256": "4b3df8cd27d31c5b9f8c3262961b0cea68c162ca1d7fb75d435066ec8d446fed"
+    },
+    {
+      "file": "original-19.png",
+      "path": "paper-trail-corpus/markingschemes/2022/LC008ALP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "2e4fddde3c011a018e98c1d347fe7373a389700445f21fbc7b414c833f147cab"
+    },
+    {
+      "file": "original-20.png",
+      "path": "paper-trail-corpus/markingschemes/2022/LC008ALP000EV.pdf",
+      "page": 34,
+      "independentlyViewed": true,
+      "imageSha256": "be6d59a183f1eb958c41551ca640f90262ad510c12f75b4d963a4e43444675ca"
+    },
+    {
+      "file": "original-21.png",
+      "path": "paper-trail-corpus/markingschemes/2022/LC008ALP000EV.pdf",
+      "page": 35,
+      "independentlyViewed": true,
+      "imageSha256": "e3aadf0d9db2e258102cb9ce6d6686f4be8181da5244c19ce6c77037e8269494"
+    },
+    {
+      "file": "original-22.png",
+      "path": "paper-trail-corpus/markingschemes/2022/LC008GLP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "70e9a165c0d5a5853c5fe73ba60efa3a8d8cc6c63900594df26cb60b3f212848"
+    },
+    {
+      "file": "original-23.png",
+      "path": "paper-trail-corpus/markingschemes/2022/LC008GLP000EV.pdf",
+      "page": 13,
+      "independentlyViewed": true,
+      "imageSha256": "1563c1f5828968fc18381cedb40d2447f9a7dd2361bca92f6c0d92049a8c88e0"
+    },
+    {
+      "file": "original-24.png",
+      "path": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "20618b9466aad2ea3424a17523afaf93334352cd843d33d52690f3e33250cc16"
+    },
+    {
+      "file": "original-25.png",
+      "path": "paper-trail-corpus/markingschemes/2023/LC008ALP000EV.pdf",
+      "page": 10,
+      "independentlyViewed": true,
+      "imageSha256": "7b036d847b264b3c9ef7c0ce621f688167161eeb16c936e9af0449474cca0382"
+    },
+    {
+      "file": "original-26.png",
+      "path": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "page": 3,
+      "independentlyViewed": true,
+      "imageSha256": "7cc3539076adb601888bdea046e62721c16ad72796572c54e5eca981b3ed6637"
+    },
+    {
+      "file": "original-27.png",
+      "path": "paper-trail-corpus/markingschemes/2024/LC008GLP000EV.pdf",
+      "page": 8,
+      "independentlyViewed": true,
+      "imageSha256": "21b4900dd19b9bf9567c59f4cec2d844e4b5a2db220e484b8e1694a68a056f58"
+    },
+    {
+      "file": "original-28.png",
+      "path": "paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+      "page": 11,
+      "independentlyViewed": true,
+      "imageSha256": "80721d47e25819c9b6426ab41506d7d62f9dd6ffd2b10393fade854321ee1e01"
+    }
+  ],
+  "finalRegions": [
+    {
+      "file": "final-region-01.png",
+      "path": "paper-trail-corpus/exampapers/2021/LC008GLP004EV.pdf",
+      "page": 1,
+      "region": [
+        0.09,
+        0.575,
+        0.79,
+        0.885
+      ],
+      "cards": [
+        {
+          "id": "clas-2021-ol-t8iia",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2021-ol-t8iib",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2021-ol-t8iic",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2021-ol-t8iid",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "abf2cb27b3e7734d115b2b0233a23049aa0082264fed06492b39a5d71dbe9531"
+    },
+    {
+      "file": "final-region-02.png",
+      "path": "paper-trail-corpus/exampapers/2022/LC008ALP004EV.pdf",
+      "page": 7,
+      "region": [
+        0.09,
+        0.09,
+        0.9,
+        0.42
+      ],
+      "cards": [
+        {
+          "id": "clas-2022-hl-t10ivc",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "99bdf70332f9078fb1fd77735de49216f1d793b281f7749e7217d02df1872670"
+    },
+    {
+      "file": "final-region-03.png",
+      "path": "paper-trail-corpus/exampapers/2022/LC008GLP000EV.pdf",
+      "page": 3,
+      "region": [
+        0.09,
+        0.373,
+        0.92,
+        0.391
+      ],
+      "cards": [
+        {
+          "id": "clas-2022-ol-t3ivb",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "4e02245e1505c6d72b37cd460d73d836aec683c9b7193c0a1f76d6fc44b7d655"
+    },
+    {
+      "file": "final-region-04.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+      "page": 12,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.465
+      ],
+      "cards": [
+        {
+          "id": "clas-2023-hl-q10a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2023-hl-q10b",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2023-hl-q10c",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "d71a7fd005a9fdd5deb0de51008ffbb03d8f5ef8c580fd383a71f0987d4ec41f"
+    },
+    {
+      "file": "final-region-05.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+      "page": 11,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.31
+      ],
+      "cards": [
+        {
+          "id": "clas-2023-hl-q9a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2023-hl-q9b",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "c2caf4a5e87b24f6469ae841dbe2d77e6473a3370d8ae84a36facc84ded83ee3"
+    },
+    {
+      "file": "final-region-06.png",
+      "path": "paper-trail-corpus/exampapers/2023/LC008GLP000EV.pdf",
+      "page": 12,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.35
+      ],
+      "cards": [
+        {
+          "id": "clas-2023-ol-q9a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2023-ol-q9c",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "2a26e76ade0b61dfbb9f81d1af460f80f693edef9788e88da570c635d690ba31"
+    },
+    {
+      "file": "final-region-07.png",
+      "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "page": 10,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.382
+      ],
+      "cards": [
+        {
+          "id": "clas-2024-ol-q7a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2024-ol-q7b",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "3ba7d69c8f2831eaceeb2588fec0c2fcb99838f0ec110758f9edc4ff9d33ab93"
+    },
+    {
+      "file": "final-region-08.png",
+      "path": "paper-trail-corpus/exampapers/2024/LC008GLP000EV.pdf",
+      "page": 12,
+      "region": [
+        0.09,
+        0.645,
+        0.91,
+        0.665
+      ],
+      "cards": [
+        {
+          "id": "clas-2024-ol-q8c",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "fb617fda742ab9d124dd8ad9e0fdfbf369dd099e503933633c982dfde822adf4"
+    },
+    {
+      "file": "final-region-09.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 16,
+      "region": [
+        0.09,
+        0.14,
+        0.91,
+        0.495
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-hl-q11ai",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-hl-q11aii",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "90d933b7ba890623a87a8ae55c4c28ecb3cbab19ad7492bdaa9643491ad2b4ae"
+    },
+    {
+      "file": "final-region-10.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 5,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.255
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-hl-q3a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-hl-q3c",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "de4ab24a140057716e031d7d44c2955f9990d1dd98510cd6af3c4f7fdc569dee"
+    },
+    {
+      "file": "final-region-11.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 6,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.33
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-hl-q4a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-hl-q4b",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "a70dabe9a5a61548f9a92718f3398d829af7bc5d05cb35eefa67a1c2a7931bf4"
+    },
+    {
+      "file": "final-region-12.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 8,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.25
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-hl-q6a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-hl-q6b",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "1c1f69d262b5ed1a8ff52567038dd5b0cbe3147f08b7ff8abcea104139a89193"
+    },
+    {
+      "file": "final-region-13.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+      "page": 10,
+      "region": [
+        0.09,
+        0.09,
+        0.92,
+        0.63
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-hl-q8a",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "b319e6ec3f9a78c07163a534daf99b49f562888d4a6e4663e1d177eefe6aed70"
+    },
+    {
+      "file": "final-region-14.png",
+      "path": "paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+      "page": 12,
+      "region": [
+        0.09,
+        0.09,
+        0.91,
+        0.36
+      ],
+      "cards": [
+        {
+          "id": "clas-2025-ol-q10a",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-ol-q10c",
+          "kind": "sourceMaterial"
+        },
+        {
+          "id": "clas-2025-ol-q10d",
+          "kind": "sourceMaterial"
+        }
+      ],
+      "independentlyViewed": true,
+      "imageSha256": "1b27b07a913362b4d4bc24ec85bd8c2f5622a5f9b4864cc5e49f722cc38cf56c"
+    }
+  ],
+  "cards": [
+    {
+      "id": "clas-2021-ol-t8iia",
+      "authoredHash": "837b07772ae3a51832275d3845aa02e3fc0dfe72cf19f91cae834cbaff8a4c6a",
+      "changedFields": [
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t8iib",
+      "authoredHash": "ffc1abcc3a9c98ef8ae1d81dde82280162b5155c9773c5de1fa796d2af78c7c5",
+      "changedFields": [
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t8iic",
+      "authoredHash": "8a15406b5d411313231683ad1930d0e338b9ab61037b477aef9518dbba06ea7e",
+      "changedFields": [
+        "sourceMaterial"
+      ]
+    },
+    {
+      "id": "clas-2021-ol-t8iid",
+      "authoredHash": "9c0fee1aa1d1014ee5d8a600c234cb9808493d40a4f26053afeba14352e226c1",
+      "changedFields": [
+        "notes",
+        "rows",
+        "sourceMaterial",
+        "tariffModel"
+      ]
+    },
+    {
+      "id": "clas-2022-hl-t10ivc",
+      "authoredHash": "47d5addc1360af0fc2c8062c1746749b43eaa73a0a2c5e28f3825e2305f1d4ef",
+      "changedFields": [
+        "notes",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "tariffModel"
+      ]
+    },
+    {
+      "id": "clas-2022-ol-t3ivb",
+      "authoredHash": "c87b1c9ded3616153f1f40b59bd443165cbf22f968f4825f74117fb284981565",
+      "changedFields": [
+        "notes",
+        "rows",
+        "sourceMaterial",
+        "stem",
+        "tariffModel"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q10a",
+      "authoredHash": "07d7df06d83e2003adb0fb3898aa76c5804cc65ed7aabbb5c9e93f3423c2cb32",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q10b",
+      "authoredHash": "6b3304743252d4e989a031e6f439f2a9aace8c0acf17d9b7ea1ab596e1ee2ca3",
+      "changedFields": [
+        "notes",
+        "questionText",
+        "rows",
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q10c",
+      "authoredHash": "538420827b79745ac9b3b63a4c9fa6d64bb63adcc5768c052309d33f61017ed4",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q9a",
+      "authoredHash": "03c0791bc8d0b3f73e1773ab8a348d3b14fbeb2469074d0ff0bd36d5125bb02c",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-hl-q9b",
+      "authoredHash": "03075e8c4c2035f642260f9caa14a0f3c437853e04e26cba3990ce7c23c76123",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-ol-q9a",
+      "authoredHash": "ee67a0023f14645e46af0fb23cc549f5e75f91ccde0cceb0de467b6102ce8cc7",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2023-ol-q9c",
+      "authoredHash": "7b0a36e76ea3d11d08d5c93d33d1dc35c9f246cb4815d55b409445383721726b",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q7a",
+      "authoredHash": "f390c7adc45dbc4474799f675a4c186f65cfc0287a583d4871a0b650789e57b4",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q7b",
+      "authoredHash": "d59e28d7e437073494147e889852b1030e6f6643b5ddcae778d9fb57192614cb",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2024-ol-q8c",
+      "authoredHash": "547b22dc24b0d602b1ceb866ac9e502f502376ffe0550339bec7acfde6232a31",
+      "changedFields": [
+        "notes",
+        "rows",
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q11ai",
+      "authoredHash": "32616104035d43d4fc2e9dad00b03e8f72bd5de9f936973d1a3ba6d6dd41fcaf",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q11aii",
+      "authoredHash": "dfc866705f745ab6b97303a5bdacde6e302a09e49c9e44632c5f4a0c6970cecd",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q3a",
+      "authoredHash": "bf4007c98d3b1f5470a78b94b6f0f06964a5c87d244045c24de5ee1b9252798b",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q3c",
+      "authoredHash": "16456a69a26e5b68463f2565e05bec0e3362d2ed15746b6d187900f10772e63d",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q4a",
+      "authoredHash": "973a9cca03cfdc70a065d6311f5cb409c53035f98579ca799b9824a37589b277",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q4b",
+      "authoredHash": "c31b2f1e9efa4c6c8ced3481b991cbbe6f74eac2d4f271a42bf1a34222d9f130",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q6a",
+      "authoredHash": "cbac8187e4e2d59afbb1a5fe7b0d0d1df76d89426d2f474ca285226947ab0bb1",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q6b",
+      "authoredHash": "42ed4e71841ab2ddf7f36ce3b171d0a266342812450864519ab1d701fc0047af",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q8a",
+      "authoredHash": "f37966c407c60465309e03971c73fb124562bdd98411b7c310389ea8464921d0",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "authoredHash": "e28a54a01a7673887d0cd9c6a346a10c8cd6aa300771fd9aac3053653c2b7586",
+      "changedFields": [
+        "notes",
+        "rows",
+        "sourceMaterial",
+        "stem",
+        "tariffModel",
+        "totalMarks"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q10c",
+      "authoredHash": "662bb3701ce0f469c8ca7b10de7e5db81f5d49667083215abb9e2e2f33fd0e74",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    },
+    {
+      "id": "clas-2025-ol-q10d",
+      "authoredHash": "520e19c2e7e127bd9d8edc0d92e3a16e621f5fe8550e018088b193d301c2369b",
+      "changedFields": [
+        "sourceMaterial",
+        "stem"
+      ]
+    }
+  ],
+  "preservation": {
+    "identities": 516,
+    "fullObjectsUnchanged": 488,
+    "changed": 28
+  },
+  "findings": [
+    "All ten previously truncated source passages are complete. Whitespace/punctuation-normalized source word occurrence coverage matches the actual source-region text on all 21 cards after accounting for the visible PDF glyph mapping ambiɵous -> ambitious on 2025 Higher Q6(a)/(b); no source word is removed.",
+    "2025 Higher Q4 keeps each column heading with its own text; Q8(a) retains the full second extract and choose-one direction. 2023 Higher Q10 keeps the exact introduction, Text A and Text B paragraph boundaries.",
+    "All 14 final source-region geometries inspected against original pages. Photograph B and I are complete, with no neighbouring photograph; own Crito/Pompey question crops contain no sibling asks. Shared passages remain complete and prior-part context is neutral, explicitly labelled and contains no second assessed prompt.",
+    "The 2022 Higher painting is three developed reasons at 9+8+8, retaining the complete agree/disagree qualification and same-sitting full-range direction. The 2021 Ordinary sculpture is two developed points at 10+10, retaining complete indicative prose and full-range direction. No example sentence is separately priced.",
+    "2023 Higher Q10(b) is one technique from each text at 1-3 each plus explicit zero; the complete no-terminology requirement remains. 2022 Ordinary Pompey is one 10-mark analytical response with full-range guidance and exact necessary battle context.",
+    "2024 Ordinary Crito is 2 for the key message plus 10 banded for the explanation; both printed bands and indicative material are retained. The unrelated Horace passage is removed.",
+    "2025 Ordinary Q10(a) is unambiguously 4 marks in its own scheme line, one alternative identity (Medea OR Philoctetes), not the foreign Q11(a) 20-mark explanation. Original question gives 30 for all Q10; there is no source contradiction. This source finding is separate from the owner-recorded release authorization condition."
+  ],
+  "auditScope": {
+    "categoriesConsidered": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "MATHS",
+      "O1",
+      "O2",
+      "O3",
+      "O4",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "cardStandardSection11": true,
+    "scope": "Changed source passages, associations, boundaries and six changed assessment records. Previously unchanged scoring elsewhere is not re-certified by this report. Current-frame rendering/interaction and shared numeric-instruction dependencies remain with Classical/audit."
+  },
+  "limitations": [
+    "Not an approved-design or live-app acceptance report.",
+    "Latest main, canonical generation, mandatory CI and independent approved-frame interaction/viewport inspection remain required.",
+    "All unpublished/missing source questions and broader Classical authoring remain outside these 28 repairs."
+  ]
+}

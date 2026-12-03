@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-02T18:25:09.068825+00:00",
+  "draftSha256": "a88d5b6f836361f319f7e8e19b51aa1f4d6da4b33b24bd636709a02edc690533",
+  "previousAcceptedReviewSha256": "fcc70b00bdc22548b0b3bcbd61354d86d146196a8ee628dfb106dccf45654047",
+  "all13OtherObjectsExact": true,
+  "all69ReaderBindingsExact": true,
+  "originalPdfHashesReplayed": 3,
+  "unchangedAcceptedCropBindingsReplayed": 69,
+  "actualVisualBasis": "Unchanged38owncrops/23actuallyviewedsourceimages in priorreceipt; no new image/runtime claim.",
+  "pantheon": "ACCEPTED_SOURCE_CONTRACT: original conditional prose unchanged, four supported-response slots8/8/7/7, no named compound checkbox or stance gate; actualcard/four-mode verification pending.",
+  "blindBeforeA": true,
+  "readerBSha256": "7688f59ac6a46118954b7413a5c373fdf14bc43d5bdf8e4227054a044740b183",
+  "readerASha256": "4b91dcce78dd66aabdcf3749bd7fff8fa2bc82e37542038d118c7d21b0181e64",
+  "exactIdAgreement": 11,
+  "semanticAgreement": 14,
+  "idCorrectionsRequired": [
+    {
+      "id": "clas-2010-hl-t10ic",
+      "readerA": "classical-studies-higher-temples-and-buildings",
+      "readerB": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "readerA": "classical-studies-higher-temples-and-buildings",
+      "readerB": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "readerA": "classical-studies-higher-temples-and-buildings",
+      "readerB": "classical-studies-higher-temples"
+    }
+  ],
+  "headingDependency": "8a659 supplied packet; actual registry replay required at integration. Temple canonicalID retained from priorreview.",
+  "reviewScriptCorrection": "Initial script mistakenly looked for openList on group; actual contract and source correctly store it on row. Corrected assertion; no card changed.",
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

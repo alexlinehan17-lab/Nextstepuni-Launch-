@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-02T16:59:52.087158+00:00",
+  "status": "PASS_EXACT_TEN_REFERENCE_PARAGRAPH_TRANSFORMS",
+  "originalDraftsSha256": "f25346b1b3469587f9f6888e1c969809c1df6285f2232e1c7c6ebabf6de8d163",
+  "successorDraftsSha256": "1e25f95cf42101efa0d9a1369dc86f86d603700300bf0124531628ed8ce5fa03",
+  "cards": 14,
+  "optionalPracticeMarks": 240,
+  "referenceChanges": [
+    "clas-2010-ol-t9ia",
+    "clas-2010-ol-t9ic",
+    "clas-2010-ol-t9iib",
+    "clas-2010-ol-t9iiia",
+    "clas-2010-ol-t9iiib",
+    "clas-2010-ol-t9iva",
+    "clas-2010-ol-t9ivb",
+    "clas-2010-ol-t10ib",
+    "clas-2010-ol-t10ic",
+    "clas-2010-ol-t10iic"
+  ],
+  "nonReferenceCardsExact": 4,
+  "allNonRowFieldsExact": true,
+  "allOriginalRowWordSequencesExact": true,
+  "remainingRowsExact": true,
+  "sourcePacketInputDeltas": [
+    {
+      "id": "clas-2010-ol-t9ia",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9ib",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9ic",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9iib",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9iiia",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9iiib",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9iva",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t9ivb",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10ib",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10ic",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10iic",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-chariot",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10ivb-horseback",
+      "differentKeys": []
+    },
+    {
+      "id": "clas-2010-ol-t10iiic",
+      "differentKeys": []
+    }
+  ],
+  "sourceAcceptance": "Existing independently reviewed questions, own source boundaries, complete guidance and tariffs carry over because only the adjacent allocation/guidance paragraph boundary changes. All reference rows remain unpriced; no scoring formula/guard change.",
+  "scope": "Successor content-preservation confirmation only. Owner canonical/runtime/zero-score reference/approved-design/live checks remain required.",
+  "allOriginalFourteenInputsExactPreviouslyAcceptedPackets": true
+}

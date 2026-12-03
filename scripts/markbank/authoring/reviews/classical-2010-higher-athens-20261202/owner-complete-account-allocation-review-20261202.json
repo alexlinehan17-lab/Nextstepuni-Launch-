@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T18:42:31.697121+00:00",
+  "status": "OWNER_SOURCE_REVIEW_ACCEPTS_NEUTRAL_PUBLISHED_ALLOCATION_WITH_EXPLICIT_SCOPE",
+  "proposalSha256": "ba8560cccbea6159ece84c5fab77ee6922d1fdeec3481beeebf5e0afc950ccf8",
+  "sourceContractsSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7",
+  "actualSourceBasis": [
+    "Own full scheme pages3and4, previously visually inspected/replayed; full guidance exactly equals accepted source contract.",
+    "Allfiveevents explicitly required, second/third/fourth may flow together, unequal length/detail permitted, general knowledge of Coup sufficient.",
+    "Scheme prints12/12/11 but gives no event-to-component mapping, binary-only condition, grade band or intermediate descriptor."
+  ],
+  "decision": "Accept three neutral assessment allocations with maxima12/12/11, complete original unpriced guidance and the explicit all-five-events/combined-treatment instruction. This retains the published split without inventing event prices or three selectable content points.",
+  "partialValues": "Accept bounded integer user-entered self-assessment values0..maximum as a practice control. The original source establishes the maxima, not a published list of intermediate levels: do not label these as source-published bands/descriptors or automatically award intermediate marks. There is no source support for imposing a binary-only0/max rule.",
+  "implementationConditions": [
+    "Untouched remains unassessed; deliberate0 remains distinguishable.",
+    "No automatic suggested partial score from event ticks, model sentences, overall completeness, stance or invented criteria.",
+    "No event-to-allocation mapping or automatic all-five gate/omissioncap; the full source qualification stays visible.",
+    "Do not flatten12/12/11 into a questionTotal selector or substitute generic Valid point buttons.",
+    "Explicit userassessment is capped independently at12,12,11; noninteger/negative/outofrange/duplicate/stale values cannot inflate score.",
+    "Keep full source words/paragraphs and own-question boundary; test concrete student interaction in current four modes."
+  ],
+  "sourceOnly": true,
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

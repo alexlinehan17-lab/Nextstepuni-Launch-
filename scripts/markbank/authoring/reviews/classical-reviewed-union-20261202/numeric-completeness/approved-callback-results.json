@@ -1,0 +1,1546 @@
+{
+  "results": [
+    {
+      "name": "clas-2023-hl-q10b-1280-light-normal-untouched",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "state": "untouched",
+      "guidance": "No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 822,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-normal-partial",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "state": "partial",
+      "guidance": "Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 822,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-normal-deliberate-zero",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "state": "deliberate-zero",
+      "guidance": "You claimed 0 of 6 marks — that looks like Missed it.You decide. Tap any of the three.",
+      "placement": {
+        "top": 840,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-normal-complete",
+      "width": 1280,
+      "theme": "light",
+      "flow": "normal",
+      "state": "complete",
+      "guidance": "You claimed 3 of 6 marks — that looks like Shaky.You decide. Tap any of the three.",
+      "placement": {
+        "top": 840,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-study-untouched",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "state": "untouched",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-study-partial",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "state": "partial",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-study-deliberate-zero",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "state": "deliberate-zero",
+      "guidance": "0 / 6 self-assessed marks",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "missed",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "missed",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-light-study-complete",
+      "width": 1280,
+      "theme": "light",
+      "flow": "study",
+      "state": "complete",
+      "guidance": "3 / 6 self-assessed marks",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-normal-untouched",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "untouched",
+      "guidance": "No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 822,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-normal-partial",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "partial",
+      "guidance": "Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 822,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "deliberate-zero",
+      "guidance": "You claimed 0 of 6 marks — that looks like Missed it.You decide. Tap any of the three.",
+      "placement": {
+        "top": 840,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-normal-complete",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "complete",
+      "guidance": "You claimed 3 of 6 marks — that looks like Shaky.You decide. Tap any of the three.",
+      "placement": {
+        "top": 840,
+        "bottom": 876,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-study-untouched",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "state": "untouched",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-study-partial",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "state": "partial",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-study-deliberate-zero",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "state": "deliberate-zero",
+      "guidance": "0 / 6 self-assessed marks",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "missed",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "missed",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-1280-dark-study-complete",
+      "width": 1280,
+      "theme": "dark",
+      "flow": "study",
+      "state": "complete",
+      "guidance": "3 / 6 self-assessed marks",
+      "placement": {
+        "top": 853,
+        "bottom": 871,
+        "height": 900,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-normal-untouched",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "state": "untouched",
+      "guidance": "No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 688,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-normal-partial",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "state": "partial",
+      "guidance": "Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 688,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-normal-deliberate-zero",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "state": "deliberate-zero",
+      "guidance": "You claimed 0 of 6 marks — that looks like Missed it.You decide. Tap any of the three.",
+      "placement": {
+        "top": 706,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-normal-complete",
+      "width": 390,
+      "theme": "light",
+      "flow": "normal",
+      "state": "complete",
+      "guidance": "You claimed 3 of 6 marks — that looks like Shaky.You decide. Tap any of the three.",
+      "placement": {
+        "top": 706,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-study-untouched",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "state": "untouched",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 698,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-study-partial",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "state": "partial",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 698,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-study-deliberate-zero",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "state": "deliberate-zero",
+      "guidance": "0 / 6 self-assessed marks",
+      "placement": {
+        "top": 716,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "missed",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "missed",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-light-study-complete",
+      "width": 390,
+      "theme": "light",
+      "flow": "study",
+      "state": "complete",
+      "guidance": "3 / 6 self-assessed marks",
+      "placement": {
+        "top": 716,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-normal-untouched",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "untouched",
+      "guidance": "No marks selected yet. Use the guidance above for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 688,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-normal-partial",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "partial",
+      "guidance": "Your assessment is not finished. Choose marks for each remaining part for a mark-based suggestion, or choose your own grade now.You decide. Tap any of the three.",
+      "placement": {
+        "top": 688,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-normal-deliberate-zero",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "deliberate-zero",
+      "guidance": "You claimed 0 of 6 marks — that looks like Missed it.You decide. Tap any of the three.",
+      "placement": {
+        "top": 706,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-normal-complete",
+      "width": 390,
+      "theme": "dark",
+      "flow": "normal",
+      "state": "complete",
+      "guidance": "You claimed 3 of 6 marks — that looks like Shaky.You decide. Tap any of the three.",
+      "placement": {
+        "top": 706,
+        "bottom": 742,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "got",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "got",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-study-untouched",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "state": "untouched",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 698,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-study-partial",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "state": "partial",
+      "guidance": "Assessment not finished. You can continue without assessed marks.",
+      "placement": {
+        "top": 698,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 0,
+            "marksAvailable": 0
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 0,
+              "marksAvailable": 0
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-study-deliberate-zero",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "state": "deliberate-zero",
+      "guidance": "0 / 6 self-assessed marks",
+      "placement": {
+        "top": 716,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "missed",
+            "marksClaimed": 0,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "missed",
+              "marksClaimed": 0,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "clas-2023-hl-q10b-390-dark-study-complete",
+      "width": 390,
+      "theme": "dark",
+      "flow": "study",
+      "state": "complete",
+      "guidance": "3 / 6 self-assessed marks",
+      "placement": {
+        "top": 716,
+        "bottom": 734,
+        "height": 844,
+        "unobscured": true,
+        "overflow": false
+      },
+      "callbacks": {
+        "grades": [
+          {
+            "cardId": "clas-2023-hl-q10b",
+            "grade": "shaky",
+            "marksClaimed": 3,
+            "marksAvailable": 6
+          }
+        ],
+        "finishes": [
+          [
+            {
+              "cardId": "clas-2023-hl-q10b",
+              "grade": "shaky",
+              "marksClaimed": 3,
+              "marksAvailable": 6
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "writes": [],
+  "images": [
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-untouched-question.png",
+      "sha256": "279d364fb1cffcd603b11fb24a577d3aa77d4c4015fea65ba677ee7fe36cfd88"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-untouched-control-1.png",
+      "sha256": "e5bfd430b109e2706214b7f31cf59bd42e8868ad2087674c28b30241259b753a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-untouched-control-2.png",
+      "sha256": "e5bfd430b109e2706214b7f31cf59bd42e8868ad2087674c28b30241259b753a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-untouched-guidance.png",
+      "sha256": "e5bfd430b109e2706214b7f31cf59bd42e8868ad2087674c28b30241259b753a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-partial-control-1.png",
+      "sha256": "fd5ae0a197c624e4b98974d55ac3222784cbe4473c2c3bc0968114ef8829f3c9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-partial-control-2.png",
+      "sha256": "fd5ae0a197c624e4b98974d55ac3222784cbe4473c2c3bc0968114ef8829f3c9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-partial-guidance.png",
+      "sha256": "fd5ae0a197c624e4b98974d55ac3222784cbe4473c2c3bc0968114ef8829f3c9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-control-1.png",
+      "sha256": "e558f6b0b7632f7d32f6a7707fb144f6b085585f4856e4aa6fdbde047d4199db"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-control-2.png",
+      "sha256": "e558f6b0b7632f7d32f6a7707fb144f6b085585f4856e4aa6fdbde047d4199db"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-guidance.png",
+      "sha256": "e558f6b0b7632f7d32f6a7707fb144f6b085585f4856e4aa6fdbde047d4199db"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-complete-control-1.png",
+      "sha256": "5f10f66ad59be35009c02cdcdceb0c959b6f9625a59ee88286b21501b0c8a861"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-complete-control-2.png",
+      "sha256": "5f10f66ad59be35009c02cdcdceb0c959b6f9625a59ee88286b21501b0c8a861"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-normal-complete-guidance.png",
+      "sha256": "5f10f66ad59be35009c02cdcdceb0c959b6f9625a59ee88286b21501b0c8a861"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-untouched-question.png",
+      "sha256": "583391b7386cd385fe1e9703aa351968c657422810fbe3cd3cd0c2e21feebdc3"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-untouched-control-1.png",
+      "sha256": "0da1e6c87bd8f9ce6a93ba77146aa7b15a1138b36f68faf2a20ec7e5f094ba29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-untouched-control-2.png",
+      "sha256": "0da1e6c87bd8f9ce6a93ba77146aa7b15a1138b36f68faf2a20ec7e5f094ba29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-untouched-guidance.png",
+      "sha256": "0da1e6c87bd8f9ce6a93ba77146aa7b15a1138b36f68faf2a20ec7e5f094ba29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-partial-control-1.png",
+      "sha256": "848985bee60284646a8b449342741f987600c7e32aa2e6616137134757288701"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-partial-control-2.png",
+      "sha256": "848985bee60284646a8b449342741f987600c7e32aa2e6616137134757288701"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-partial-guidance.png",
+      "sha256": "848985bee60284646a8b449342741f987600c7e32aa2e6616137134757288701"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-deliberate-zero-control-1.png",
+      "sha256": "be77eae249c29adb54a1f4a3a0d73829e718a38811988ed2eba4ef08148c07a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-deliberate-zero-control-2.png",
+      "sha256": "be77eae249c29adb54a1f4a3a0d73829e718a38811988ed2eba4ef08148c07a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-deliberate-zero-guidance.png",
+      "sha256": "be77eae249c29adb54a1f4a3a0d73829e718a38811988ed2eba4ef08148c07a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-complete-control-1.png",
+      "sha256": "bef1835b127be4617d104e21e63adb0d375d1cbe175dee1e1d46351036971a98"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-complete-control-2.png",
+      "sha256": "bef1835b127be4617d104e21e63adb0d375d1cbe175dee1e1d46351036971a98"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-light-study-complete-guidance.png",
+      "sha256": "bef1835b127be4617d104e21e63adb0d375d1cbe175dee1e1d46351036971a98"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-untouched-question.png",
+      "sha256": "75be410f6d52abd52b0a4f56462d6309f329ca688afa7e7e844546b8be3d492a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-untouched-control-1.png",
+      "sha256": "6c72ec4c5d2deced4049c861f16ece7a7a1bf267a179b5d5007676f65de2137d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-untouched-control-2.png",
+      "sha256": "6c72ec4c5d2deced4049c861f16ece7a7a1bf267a179b5d5007676f65de2137d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-untouched-guidance.png",
+      "sha256": "6c72ec4c5d2deced4049c861f16ece7a7a1bf267a179b5d5007676f65de2137d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-partial-control-1.png",
+      "sha256": "cb5ff58d1ce0cd80528c6dad25afd24df1b31f6b661018f10f43a4ad25fe8c5d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-partial-control-2.png",
+      "sha256": "cb5ff58d1ce0cd80528c6dad25afd24df1b31f6b661018f10f43a4ad25fe8c5d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-partial-guidance.png",
+      "sha256": "cb5ff58d1ce0cd80528c6dad25afd24df1b31f6b661018f10f43a4ad25fe8c5d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-control-1.png",
+      "sha256": "a1062c8d5b88da1f2195c266f1d51959c7b30871461937969974b2f48e315d05"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-control-2.png",
+      "sha256": "a1062c8d5b88da1f2195c266f1d51959c7b30871461937969974b2f48e315d05"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-guidance.png",
+      "sha256": "a1062c8d5b88da1f2195c266f1d51959c7b30871461937969974b2f48e315d05"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-complete-control-1.png",
+      "sha256": "f6b8738720ccc46d68663712948b021b08c047a7de453870fda5b050f684f2f9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-complete-control-2.png",
+      "sha256": "f6b8738720ccc46d68663712948b021b08c047a7de453870fda5b050f684f2f9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-normal-complete-guidance.png",
+      "sha256": "f6b8738720ccc46d68663712948b021b08c047a7de453870fda5b050f684f2f9"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-untouched-question.png",
+      "sha256": "98b8a235fb4e2fbbe41ce64dd01a07c32697bbf021fd780ce333539f26d15832"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-untouched-control-1.png",
+      "sha256": "d1d2ee753f0bdde1da8ab1690ca47b9a2de4fc34b3258711f39897fc28a3e898"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-untouched-control-2.png",
+      "sha256": "d1d2ee753f0bdde1da8ab1690ca47b9a2de4fc34b3258711f39897fc28a3e898"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-untouched-guidance.png",
+      "sha256": "d1d2ee753f0bdde1da8ab1690ca47b9a2de4fc34b3258711f39897fc28a3e898"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-partial-control-1.png",
+      "sha256": "347539c1a7dd9a5c3f4b308e0720f99a355550b37b8595c7cae4e96c62562b9d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-partial-control-2.png",
+      "sha256": "347539c1a7dd9a5c3f4b308e0720f99a355550b37b8595c7cae4e96c62562b9d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-partial-guidance.png",
+      "sha256": "347539c1a7dd9a5c3f4b308e0720f99a355550b37b8595c7cae4e96c62562b9d"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-control-1.png",
+      "sha256": "8be093e1a665883ab1c4f381e0bfd3ef7b4791af2197629184dceb6ecf2da2c5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-control-2.png",
+      "sha256": "8be093e1a665883ab1c4f381e0bfd3ef7b4791af2197629184dceb6ecf2da2c5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-guidance.png",
+      "sha256": "8be093e1a665883ab1c4f381e0bfd3ef7b4791af2197629184dceb6ecf2da2c5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-complete-control-1.png",
+      "sha256": "b4c4dc8292eae4b89ef85613c7082a1ed999b131f269dc2ad06c3792dab21a33"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-complete-control-2.png",
+      "sha256": "b4c4dc8292eae4b89ef85613c7082a1ed999b131f269dc2ad06c3792dab21a33"
+    },
+    {
+      "file": "clas-2023-hl-q10b-1280-dark-study-complete-guidance.png",
+      "sha256": "b4c4dc8292eae4b89ef85613c7082a1ed999b131f269dc2ad06c3792dab21a33"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-untouched-question.png",
+      "sha256": "12ba915dc6c84b84a6413fec56f1822e01cac8572fedff2308eabb848215ed1f"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-untouched-control-1.png",
+      "sha256": "4994922bc0e611604f542492882807c56011e0e7bb145a713bc7ad16b8ed9b25"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-untouched-control-2.png",
+      "sha256": "4994922bc0e611604f542492882807c56011e0e7bb145a713bc7ad16b8ed9b25"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-untouched-guidance.png",
+      "sha256": "4994922bc0e611604f542492882807c56011e0e7bb145a713bc7ad16b8ed9b25"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-partial-control-1.png",
+      "sha256": "3cf3e83f9d26ebd7d03b213a3a7098640cdccbb18c730ed4ff8cbb1c6cfec0a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-partial-control-2.png",
+      "sha256": "3cf3e83f9d26ebd7d03b213a3a7098640cdccbb18c730ed4ff8cbb1c6cfec0a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-partial-guidance.png",
+      "sha256": "3cf3e83f9d26ebd7d03b213a3a7098640cdccbb18c730ed4ff8cbb1c6cfec0a7"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-deliberate-zero-control-1.png",
+      "sha256": "87b055af15aea5e8162e2326cb4dcad9821daf5c5fb259a4318907de2bdf2872"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-deliberate-zero-control-2.png",
+      "sha256": "87b055af15aea5e8162e2326cb4dcad9821daf5c5fb259a4318907de2bdf2872"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-deliberate-zero-guidance.png",
+      "sha256": "87b055af15aea5e8162e2326cb4dcad9821daf5c5fb259a4318907de2bdf2872"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-complete-control-1.png",
+      "sha256": "481cfcd93954219df6318adda600f5f6d014990ea86653612b8a28d3b2f21614"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-complete-control-2.png",
+      "sha256": "481cfcd93954219df6318adda600f5f6d014990ea86653612b8a28d3b2f21614"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-normal-complete-guidance.png",
+      "sha256": "481cfcd93954219df6318adda600f5f6d014990ea86653612b8a28d3b2f21614"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-untouched-question.png",
+      "sha256": "c17c1fd0389e68e4a47e64addf774d99a2ed7ec6b0785b6a5f1667f815329e73"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-untouched-control-1.png",
+      "sha256": "56da7712d856f329057c9896c1b5b87f718cfe3819e2914ef3e85f3189ceac90"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-untouched-control-2.png",
+      "sha256": "56da7712d856f329057c9896c1b5b87f718cfe3819e2914ef3e85f3189ceac90"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-untouched-guidance.png",
+      "sha256": "56da7712d856f329057c9896c1b5b87f718cfe3819e2914ef3e85f3189ceac90"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-partial-control-1.png",
+      "sha256": "d543d29d2e478a7be0006be6d7a008de37c53c907a943c069c8d1cbf6afeb560"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-partial-control-2.png",
+      "sha256": "d543d29d2e478a7be0006be6d7a008de37c53c907a943c069c8d1cbf6afeb560"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-partial-guidance.png",
+      "sha256": "d543d29d2e478a7be0006be6d7a008de37c53c907a943c069c8d1cbf6afeb560"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-deliberate-zero-control-1.png",
+      "sha256": "7ab49164a676197835dd5e68ab35c4d1b2a4b81547514266cf7ab325b6c0e6ef"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-deliberate-zero-control-2.png",
+      "sha256": "7ab49164a676197835dd5e68ab35c4d1b2a4b81547514266cf7ab325b6c0e6ef"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-deliberate-zero-guidance.png",
+      "sha256": "7ab49164a676197835dd5e68ab35c4d1b2a4b81547514266cf7ab325b6c0e6ef"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-complete-control-1.png",
+      "sha256": "f05aa8b86cf4f5aea1bc492f646402eb70e0d083c4ef1b606be69fe9765ac5e6"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-complete-control-2.png",
+      "sha256": "f05aa8b86cf4f5aea1bc492f646402eb70e0d083c4ef1b606be69fe9765ac5e6"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-light-study-complete-guidance.png",
+      "sha256": "f05aa8b86cf4f5aea1bc492f646402eb70e0d083c4ef1b606be69fe9765ac5e6"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-untouched-question.png",
+      "sha256": "acbab40b2781a0a20d5543af81ba353adf99b4286d88071e4bed01dbdc7dc276"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-untouched-control-1.png",
+      "sha256": "27ec54fa5d42ff88d440426c6c254608a03e6e7ff7092fa97dabb06a9cb98832"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-untouched-control-2.png",
+      "sha256": "27ec54fa5d42ff88d440426c6c254608a03e6e7ff7092fa97dabb06a9cb98832"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-untouched-guidance.png",
+      "sha256": "27ec54fa5d42ff88d440426c6c254608a03e6e7ff7092fa97dabb06a9cb98832"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-partial-control-1.png",
+      "sha256": "934f322ae2ea2c865f7185987d488510eb53f9f5bed961b217ac7fb0009a7a29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-partial-control-2.png",
+      "sha256": "934f322ae2ea2c865f7185987d488510eb53f9f5bed961b217ac7fb0009a7a29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-partial-guidance.png",
+      "sha256": "934f322ae2ea2c865f7185987d488510eb53f9f5bed961b217ac7fb0009a7a29"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-control-1.png",
+      "sha256": "c3f7cb6aa9e83d01cfd16026a4b0e5b1a85225dfe3f72da053d4eb1cb402dfd3"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-control-2.png",
+      "sha256": "c3f7cb6aa9e83d01cfd16026a4b0e5b1a85225dfe3f72da053d4eb1cb402dfd3"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-guidance.png",
+      "sha256": "c3f7cb6aa9e83d01cfd16026a4b0e5b1a85225dfe3f72da053d4eb1cb402dfd3"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-complete-control-1.png",
+      "sha256": "b0f8242557c217db83deeb45f22538bbc82f2c63abac935e89145f47ee292cbd"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-complete-control-2.png",
+      "sha256": "b0f8242557c217db83deeb45f22538bbc82f2c63abac935e89145f47ee292cbd"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-normal-complete-guidance.png",
+      "sha256": "b0f8242557c217db83deeb45f22538bbc82f2c63abac935e89145f47ee292cbd"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-untouched-question.png",
+      "sha256": "8517164046b730808caa68cf1ccfd357eaeea839bcfb4e58187438ed31b346ac"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-untouched-control-1.png",
+      "sha256": "4fc68f71f06dd2566636336b334fb54874717e54e3751d69a780ab360498d6a5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-untouched-control-2.png",
+      "sha256": "4fc68f71f06dd2566636336b334fb54874717e54e3751d69a780ab360498d6a5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-untouched-guidance.png",
+      "sha256": "4fc68f71f06dd2566636336b334fb54874717e54e3751d69a780ab360498d6a5"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-partial-control-1.png",
+      "sha256": "1b019b13416f4b6c6a810bd2985f67bf5e769516ec7a787a1d396eb255d3350a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-partial-control-2.png",
+      "sha256": "1b019b13416f4b6c6a810bd2985f67bf5e769516ec7a787a1d396eb255d3350a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-partial-guidance.png",
+      "sha256": "1b019b13416f4b6c6a810bd2985f67bf5e769516ec7a787a1d396eb255d3350a"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-deliberate-zero-control-1.png",
+      "sha256": "dedeaa8355c498dea7d9801f966c07c5d0d81215753c38019ad652b283072509"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-deliberate-zero-control-2.png",
+      "sha256": "dedeaa8355c498dea7d9801f966c07c5d0d81215753c38019ad652b283072509"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-deliberate-zero-guidance.png",
+      "sha256": "dedeaa8355c498dea7d9801f966c07c5d0d81215753c38019ad652b283072509"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-complete-control-1.png",
+      "sha256": "7831d6aa1e12fee36743c7871c754114ad7fc11de646b3d6270aa4edd8a47058"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-complete-control-2.png",
+      "sha256": "7831d6aa1e12fee36743c7871c754114ad7fc11de646b3d6270aa4edd8a47058"
+    },
+    {
+      "file": "clas-2023-hl-q10b-390-dark-study-complete-guidance.png",
+      "sha256": "7831d6aa1e12fee36743c7871c754114ad7fc11de646b3d6270aa4edd8a47058"
+    }
+  ],
+  "serverLog": "\n  \u001b[32m\u001b[1mVITE\u001b[22m v6.4.4\u001b[39m  \u001b[2mready in \u001b[0m\u001b[1m312\u001b[22m\u001b[2m\u001b[0m ms\u001b[22m\n\n  \u001b[32m➜\u001b[39m  \u001b[1mLocal\u001b[22m:   \u001b[36mhttp://127.0.0.1:\u001b[1m5275\u001b[22m/\u001b[39m\n",
+  "scope": "Exact generated card in approved SessionScreen, normal and Study props, isolated callback sink. No production or native-device claim."
+}

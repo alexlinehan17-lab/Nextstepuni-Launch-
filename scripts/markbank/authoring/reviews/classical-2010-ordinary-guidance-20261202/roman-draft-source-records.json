@@ -1,0 +1,213 @@
+[
+  {
+    "id": "clas-2010-ol-t10ib",
+    "originalAskId": "t10ib",
+    "questionFragments": [
+      "t10ib-question"
+    ],
+    "context": "theatre-context",
+    "ownSchemeFragments": [
+      "t10ib-scheme"
+    ],
+    "figure": "photograph-e",
+    "publishedMarks": 10,
+    "publishedSplit": null,
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": false
+  },
+  {
+    "id": "clas-2010-ol-t10ic",
+    "originalAskId": "t10ic",
+    "questionFragments": [
+      "t10ic-question"
+    ],
+    "context": "theatre-context",
+    "ownSchemeFragments": [
+      "t10ic-scheme"
+    ],
+    "figure": "photograph-e",
+    "publishedMarks": 10,
+    "publishedSplit": null,
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": false
+  },
+  {
+    "id": "clas-2010-ol-t10iic",
+    "originalAskId": "t10iic",
+    "questionFragments": [
+      "t10iic-question"
+    ],
+    "context": "t10ii-context",
+    "ownSchemeFragments": [
+      "t10iic-scheme"
+    ],
+    "figure": "photograph-f",
+    "publishedMarks": 15,
+    "publishedSplit": null,
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": false
+  },
+  {
+    "id": "clas-2010-ol-t10ivc",
+    "originalAskId": "t10ivc",
+    "questionFragments": [
+      "t10ivc-question"
+    ],
+    "context": "t10iv-context",
+    "ownSchemeFragments": [
+      "t10ivc-scheme"
+    ],
+    "figure": "photograph-h",
+    "publishedMarks": 15,
+    "publishedSplit": null,
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": true
+  },
+  {
+    "id": "clas-2010-ol-t10ivd",
+    "originalAskId": "t10ivd",
+    "questionFragments": [
+      "t10ivd-question"
+    ],
+    "context": "t10iv-context",
+    "ownSchemeFragments": [
+      "t10ivd-scheme"
+    ],
+    "figure": "photograph-h",
+    "publishedMarks": 15,
+    "publishedSplit": null,
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": true
+  },
+  {
+    "id": "clas-2010-ol-t10ivb-chariot",
+    "originalAskId": "t10ivb",
+    "questionFragments": [
+      "identify-chariot-question"
+    ],
+    "context": "t10iv-context",
+    "ownSchemeFragments": [
+      "identity-five-1",
+      "darius-answer"
+    ],
+    "figure": "photograph-h",
+    "publishedMarks": 5,
+    "publishedSplit": [
+      5,
+      5
+    ],
+    "referencePrerequisite495": false,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": false
+  },
+  {
+    "id": "clas-2010-ol-t10ivb-horseback",
+    "originalAskId": "t10ivb",
+    "questionFragments": [
+      "identify-verb",
+      "identify-horseback-clause"
+    ],
+    "context": "t10iv-context",
+    "ownSchemeFragments": [
+      "identity-five-2",
+      "alexander-answer"
+    ],
+    "figure": "photograph-h",
+    "publishedMarks": 5,
+    "publishedSplit": [
+      5,
+      5
+    ],
+    "referencePrerequisite495": false,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": false
+  },
+  {
+    "id": "clas-2010-ol-t10iid-variety",
+    "originalAskId": "t10iid",
+    "questionFragments": [
+      "variety-question-prefix",
+      "frieze-question-tail"
+    ],
+    "context": "t10ii-context",
+    "ownSchemeFragments": [
+      "variety-allocation",
+      "variety-guidance-1",
+      "variety-guidance-2",
+      "variety-guidance-3"
+    ],
+    "figure": "photograph-f",
+    "publishedMarks": 15,
+    "publishedSplit": {
+      "variety": 15,
+      "depth": 10
+    },
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": true
+  },
+  {
+    "id": "clas-2010-ol-t10iid-depth",
+    "originalAskId": "t10iid",
+    "questionFragments": [
+      "depth-question-prefix",
+      "depth-question-clause"
+    ],
+    "context": "t10ii-context",
+    "ownSchemeFragments": [
+      "depth-allocation",
+      "depth-guidance-1",
+      "depth-guidance-2"
+    ],
+    "figure": "photograph-f",
+    "publishedMarks": 10,
+    "publishedSplit": {
+      "variety": 15,
+      "depth": 10
+    },
+    "referencePrerequisite495": true,
+    "completeOwnGuidance": true,
+    "sourceOnly": true,
+    "finalObjectIndependentAcceptance": false,
+    "runtimeAcceptance": false,
+    "visualAcceptance": false,
+    "canonicalFilingGap": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-02T18:32:01.728217+00:00",
+  "base": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "changedCards": [
+    "clas-2010-ol-t10iiic",
+    "clas-2010-ol-t9iiib"
+  ],
+  "canonicalCards": 658,
+  "previousBase644FullObjectsAndJoinsExact": true,
+  "other656BatchPredecessorObjectsExact": true,
+  "sourceBindings": 60,
+  "allSourceFieldsUnchanged": true,
+  "instructionChecks": {
+    "tests": 325,
+    "suites": 8,
+    "types": "PASS",
+    "lint": "PASS"
+  },
+  "paragraphSuccessorChecks": {
+    "tests": 297,
+    "suites": 4,
+    "types": "PASS",
+    "lint": "PASS"
+  },
+  "sparseFlagsRestoredAfterGitBlobProof": 3443,
+  "approvedDesign": "901ec6850a14a0dfa882ef6b58613720b5a9186f",
+  "previousVisualRun": 46935744400,
+  "freshVisualAcceptancePending": true,
+  "released": false
+}

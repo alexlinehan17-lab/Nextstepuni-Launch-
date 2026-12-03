@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-02T23:57:01.715Z",
+  "main": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
+  "source": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
+  "repairs": "906ea667581b8d7b5072714dedde89b2d982e48a",
+  "totals": [
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "prior": 644,
+      "total": 686,
+      "unchanged": 616,
+      "added": 42,
+      "repaired": 28,
+      "sha256": "83d89006feb3003ad8061f4538816f41c029f60604a2a9947f520cd5e61f2a07"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "prior": 281,
+      "total": 309,
+      "unchanged": 266,
+      "added": 28,
+      "repaired": 15,
+      "sha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "prior": 363,
+      "total": 377,
+      "unchanged": 350,
+      "added": 14,
+      "repaired": 13,
+      "sha256": "c7b725c438868ba371d985f3a30e97168196e4186d2658be15aedc4d86f8ea59"
+    }
+  ],
+  "totalChanges": [
+    {
+      "id": "clas-2023-ol-q9a",
+      "from": 4,
+      "to": 10
+    },
+    {
+      "id": "clas-2025-ol-q10a",
+      "from": 20,
+      "to": 4
+    }
+  ],
+  "otherDeckFilesExactMain": true,
+  "filingsExactAcceptedSource": true,
+  "measurement": {
+    "cards": 686,
+    "covered": 700,
+    "open": 1834
+  },
+  "checks": "PASS exact full authored/runtime objects, identities/order, canonical coverage and other deck files",
+  "visualAccepted": false,
+  "released": false
+}

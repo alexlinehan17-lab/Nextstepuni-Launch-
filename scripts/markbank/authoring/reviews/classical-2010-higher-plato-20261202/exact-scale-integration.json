@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-02T17:58:42.285417+00:00",
+  "before": "fb6a38252a2f81260423298b2ea2a7c3a7724628",
+  "after": "f30f1314d6b09029302f9458710f82392e390b7a",
+  "dependency": "f7322cd8cb6cd388527811638fada2b6438c682d",
+  "cardAndAtlasFilesUnchanged": {
+    "scripts/markbank/authored/classical-studies.json": "594040a00062769671458741024f28b01c6ed1dc01ed42547f6b981d886404e9",
+    "components/MarkBank/cards/classical-studies/higher.ts": "fad4637a5c2d2f2551a4b4103073c3cc43b3b9d75d57949858d396de42a7a148",
+    "components/MarkBank/cards/classical-studies/ordinary.ts": "67dc2491d11836da0bd3ed0b06be473e2375c1f7d93f578aed23efb4e81fd1de",
+    "data/atlasModel/classical-studies.json": "dae19e520b0f700587b167298fa32b5030685ad4da37f39f25023d5fc9adb2ad"
+  },
+  "runtimeChecksPending": false,
+  "visualAccepted": false,
+  "successorChecks": {
+    "tests": 314,
+    "suites": 8,
+    "types": "PASS",
+    "lint": "PASS",
+    "sourceReplay": "PASS",
+    "uniqueCumulativeChecks": 556,
+    "uniqueCumulativeSuites": 17,
+    "newChecks": "3exact CropView regressions and3source-reader regressions beyond initial550checks"
+  },
+  "fixtureCleanup": {
+    "removedOwnAliases": 31,
+    "retainedTargetsVerified": 3443,
+    "absentSparseFlagsRestored": 3443
+  },
+  "receiptCorrection": "First summary assertion expected318; actual successful test log is314. No test failure or rerun; count corrected to actual log."
+}

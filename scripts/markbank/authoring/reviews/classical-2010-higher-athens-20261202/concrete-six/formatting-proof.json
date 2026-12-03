@@ -1,0 +1,7 @@
+{
+  "wordsExactAfterDeclaredBulletGlyphMapping": true,
+  "paragraphsAndFiveBulletsRetained": true,
+  "sameNormalizerAsAcceptedFive": true,
+  "previousFiveFullObjectsExact": true,
+  "sourceContractSha256": "a87e2c662b05e4fb4ae1626074159149db3c95dc6900be10b6bf98c7684a69a7"
+}

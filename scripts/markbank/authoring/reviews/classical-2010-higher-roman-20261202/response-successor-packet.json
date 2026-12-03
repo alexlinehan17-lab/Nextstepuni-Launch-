@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T18:19:01.416003+00:00",
+  "draft": "draft-cards.json",
+  "draftSha256": "a88d5b6f836361f319f7e8e19b51aa1f4d6da4b33b24bd636709a02edc690533",
+  "previousDraft": "../concrete-drafts/draft-cards.json",
+  "previousDraftSha256": "68e08ac6a1384ef74c314d2bd7ac0e34344f6689258f9f31dccff7d987c03dc0",
+  "unchangedCards": 13,
+  "changedCard": "clas-2010-hl-t10iic",
+  "changes": "Only empty options, responseSlotsOnly=true, and honest source-only notes on Pantheon30. Original prose, questions, sources, figures, bounds and69bindings unchanged.",
+  "sharedContractCommit": "f3526dc3db913719568dcdb0fabdbbb8b5e11cf4",
+  "sharedHeadingCommit": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "sourceProof": "../concrete-drafts/source-proof.json",
+  "sourceProofSha256": "da81ee1b2e1b9fb22f77d2d1bc6ba0a9e1c9e8353284023df9c6de524078cb3d",
+  "reviewRequest": [
+    "Replay concrete Pantheon successor against original conditional prose and exact four neutral response steps.",
+    "Freeze independent per-ask headings against the checked new art label before opening reader-a-new-heading-filings.json. Nine previous gaps may fit it based on their own asks; no inferred wholeTopic10 filing.",
+    "Keep original blind gaps/adjudication untouched. Four previously filable45mark and all other13assessment decisions retained."
+  ],
+  "runtimeAuthored": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

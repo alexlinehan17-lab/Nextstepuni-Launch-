@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-02T15:44:56.681771+00:00",
+  "status": "PASS_SOURCE_SCOPE_AND_BLIND_FILINGS_REFERENCE_PREREQUISITE_PENDING",
+  "contracts": 9,
+  "contractOptionalPracticeMarks": 200,
+  "draftObjects": 8,
+  "draftOptionalPracticeMarks": 170,
+  "originalExamTopicTotal": 100,
+  "originalExamChoice": "Answer any two50-mark questions; independent practice parts retain separately published tariffs, not an exam total of200.",
+  "draftSha256": "919c0e9f00de39f0b1366e6c7566ffc9b880a1596864b6cc7333bcf79eed28b8",
+  "sourceRecordsSha256": "5882d3a8a7f59b4313c7efa0509d4206b08aa959ddf7a0a8a7f31df364cd0109",
+  "actuallyViewedImages": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9ia-review.png": "557ebef6d159d2b66b109eb0862a9916ce21a61750e4aa0898dc4393d3128edf",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9ib-review.png": "532ebb643ae9f3e0e721c0b903c4f88f73d12b8153cebdc5a4964b8528f8534b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9ic-review.png": "1e45ceed8f99948f4ddcde3630bb980e5f7f24ff25cfa247619b7df8b3c47ffc",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9iia-review.png": "2b8861cadd325dc06342b92a10e3fe16ef6efb3fc03a81bf7eccf3942174322f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9iib-review.png": "7c32c091ab9d5a32adf627427fdad876ccea5ed16dd63364260353e04bfc1b33",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9iiia-review.png": "986c0e79388961b11a5cba3be2ae53ba5fd3a160e92f705f2e6e2ec6f585846f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9iiib-review.png": "eb9a3815f677af1b3d1ca36c7ba90bbff283e00a986455c0e60ab3deea9cd2c5",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9iva-review.png": "35a253d8862cf5b48b00677defc0b8c4f45bbacd04309374279f5f758606d547",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/plato-next/t9ivb-review.png": "b5b19bc2e22ebcc84c540289cde33d3613562b349971a20d17859418f75f03a4",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/exampapers-LC008GLP000EV-06.png": "b5659662c081fe92218c747e0ece63ba51560215a01b23c8efdf3880a2fcd087",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV-16.png": "4d5ddd91fedbbdc37208a167eee28aded69cd6a89c0f8311b1a6e59280162ffd",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/markingschemes-LC008GLP000EV-17.png": "8b9d0033b59a638e8e0ea66d5a498e9460727a06a13553d8c86264e69dd82b57",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2010-ordinary-next-20261202/general-valid-other-points.png": "e045941feffdcee9eb863e152ea7ff68e688be12e011abe655f5ebfe20c0a96d"
+  },
+  "ownCropsRepresentedInUnscaledSheets": 20,
+  "additionalGeneralInstructionActuallyViewed": true,
+  "originalSourceHashes": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f"
+  },
+  "exactOwnReaderBindingOccurrences": 27,
+  "blindFilings": "classical-2010-nine-plato-blind-filings-20261202.json",
+  "readerAFilingsRead": false,
+  "conditions": [
+    "All nine philosophical arguments/illustrative devices file under existing Ordinary Philosophy; retain2010legacy9.",
+    "Seven references retain full unpriced guidance and the published exam-context total, with confidence0/0 only after shared reference support is live.",
+    "One published10markpoint remains one point; original valid-other-points instruction applies.",
+    "Cephalus30(15,15) remains explicitly pending its shared allocation contract; no invented sentence prices or whole-total shortcut.",
+    "Named myth/simile context is retained without importing a preceding Outline task or leaking its answer.",
+    "Runtime must keep own scheme/general guidance after reveal, remove any authoring-only notes, and pass approved-frame/native/release checks."
+  ],
+  "scope": "Independent source, crop, complete wording, printed tariff and canonical umbrella acceptance. No runtime, interaction, approved-design, whole-paper-completeness or production acceptance."
+}

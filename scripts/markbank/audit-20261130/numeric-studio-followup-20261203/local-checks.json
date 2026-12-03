@@ -1,0 +1,71 @@
+{
+  "baseline": "04900d6584441b4ba8a02b1bb7e7ce1e7e4673ff",
+  "scope": "Eight final #504 regressions and Studio pending-assessment integration",
+  "changes": {
+    "components/ListeningStudio/StudioSitting.tsx": "2d98e34af77c79bd7f2b2fa8ad246199c0be8cd8543d2bd2b191207ec9eec213",
+    "components/MarkBank/SessionScreen.tsx": "ccb2cd113f8bda461522a5b093c2ce0dd36f99045788311c845f10525c4d91d3",
+    "test/classical2010HigherAthens.test.tsx": "9b001295d857208a8de8be6dac3b24e2d33757df3e79a9fe77b76ff0ce09973d",
+    "test/constructionMixedCredit.test.tsx": "2e3ec976db4fbc23492c1a2134a5bde7472e56471c45421c504751db0f4a382b",
+    "test/germanRouteLocks.test.tsx": "0160009b51fdbaa16f7ab2d6bcc20e2512cad4a9c571f9d7047bc4e7b65e2332",
+    "test/languagePointCredit.test.tsx": "d17af1c75aa2486dc9a9b56ad2b71fe70eb7dcfe7add95955cea2bf549b23a7a",
+    "test/listeningStudio.smoke.test.tsx": "a580171b2bac62422d34d69746898fac98feb16166b5ebe546a392631620d653",
+    "test/listeningStudioMarkBank.test.tsx": "83aaea577595c0f62a04990b5475fa3950e8739b4f007a1f7f6271ed15925548",
+    "test/markBankMediaAvailability.test.tsx": "db8c5cf9a51f8a2c73d28a110ffdb0e4838d2bf64c0e925277c4c29d0142ec8f",
+    "test/markBankPublishedAllocations.test.tsx": "286d6ccac49595011dfa5f454757b284d35829abb63d95a83a056d60504c4b6f",
+    "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916",
+    "test/politicsOwnQuestions.test.tsx": "f1c227713e1d3387591098f760b7c3a0ba2101cbf23012cef11f74b4b87f93d6",
+    "test/russianVisibleGuidance.test.tsx": "3dcf5a6e97f9a9b5b022a7905e00b8f8dfa46bb78321588ebdf7be8260f43ec3"
+  },
+  "validation": {
+    "tests": {
+      "status": "PASS",
+      "suites": 12,
+      "cases": 205
+    },
+    "appTypes": "PASS",
+    "testTypes": "PASS",
+    "lint": "PASS"
+  },
+  "logs": {
+    "reproduction": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-reproduction-20261203.log",
+      "sha256": "c81858e1d582cb20bee2a3923150b25f0c1ffcb88771e1e2dc8b0d155a7cba75"
+    },
+    "successor": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-successor-20261203.log",
+      "sha256": "b3b550d11a971b02fc0b078e19408fdbee45d95b877befb9063d3e0cf43879d1"
+    },
+    "successor2": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-successor2-20261203.log",
+      "sha256": "c6730984d7bcfadfb5e5e4546c02d895cdf5c4fb739cb80253e4632548433fcd"
+    },
+    "final": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-final-20261203.log",
+      "sha256": "74a49268549ddbc8289efb7709c78bf9df054e8502b3923d592e45f21b1e35f8"
+    },
+    "app-types": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-app-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    "test-types": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-test-types-20261203.log",
+      "sha256": "9b2c50f2f55aad6868ddbf4e654fdc09de999c75ee858adefcd1665ba11e246b"
+    },
+    "test-types-final": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-test-types-final-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    "lint": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/numeric-studio-followup-20261203/markbank-numeric-contract-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "preservation": "No authored cards, generated files, CSS, or normal/Study manual grade outputs changed. Embedded pending remains 0/0 and gains explicit assessmentPending; touched now means actual interaction. Studio uses published reportable total and excludes pending typed drafts.",
+  "initialFailures": [
+    "Exact04900 reproduced 8 failures /88 pass in six suites.",
+    "First successor138pass/2failed: pending footer animation timing and incorrect test assumption that a numeric award toggles off.",
+    "Second successor179pass/1assertion failure and one missing sparse fixture; initial untouched assertion corrected, exact HEAD fixture restored.",
+    "Initial test-types failed only on13 missing sparse source fixtures; restored exact HEAD bytes before PASS rerun."
+  ],
+  "approvedVisualReview": "PENDING in isolated bc4d36/55f6b224-derived Studio QA; no acceptance or live claim"
+}

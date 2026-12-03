@@ -1,0 +1,268 @@
+{
+  "reviewedAt": "2026-12-02T16:52:50.746270+00:00",
+  "status": "accepted_source_and_scoring_contract_only",
+  "packetSha256": "f46787928fb2ac1d7ae08673aee6591a27b6d5b85abe5222e3ffd0663180e46f",
+  "files": {
+    "draft-cards.json": "9eeb1fce0d96d1aeaa4470749594d80b15fa756e297de1378fa7565a187ad64c",
+    "draft-source-records.json": "0ef3a6dacc7bdecde1298016a2800fe5c7e98a2bb9ffd9b90c865b7c75cce5c4",
+    "own-clause-crops.json": "257d8f8ffee6b86e8bad6f15f4be2ecddbf7d26b6c6815a1a8fa96c709db242a"
+  },
+  "originalPdfHashes": {
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP000EV.pdf": "c9b4b53b51ef94c9a2f9c668ea9086c006c2fb27223e901339eaa4e6b3837506",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/markingschemes/2010/LC008GLP000EV.pdf": "7af7fa1b0bee08044f7c0f1947b259575eeb8f4987f047b0fcf2c643c8d1ed6f",
+    "/Users/alexlinehan/Documents/Nextstepuni-Maths-Launch-Integration-20261030/paper-trail-corpus/exampapers/2010/LC008GLP004EV.pdf": "b8e7329f9826312fda9768c346b7bf00289816c122ac96cba12af4acac2a3a94"
+  },
+  "ownCropCountIncludingGeneral": 35,
+  "newFragmentCount": 18,
+  "actuallyInspectedUnscaledSheets": [
+    "clas-2010-ol-t10ib-source-review.png",
+    "clas-2010-ol-t10ic-source-review.png",
+    "clas-2010-ol-t10iic-source-review.png",
+    "clas-2010-ol-t10ivc-source-review.png",
+    "clas-2010-ol-t10ivd-source-review.png",
+    "clas-2010-ol-t10ivb-chariot-source-review.png",
+    "clas-2010-ol-t10ivb-horseback-source-review.png",
+    "clas-2010-ol-t10iid-variety-source-review.png",
+    "clas-2010-ol-t10iid-depth-source-review.png"
+  ],
+  "boundReaderFragments": [
+    {
+      "cardId": "clas-2010-ol-t10ib",
+      "fragment": "theatre-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ib",
+      "fragment": "t10ib-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ib",
+      "fragment": "photograph-e"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ib",
+      "fragment": "t10ib-scheme"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ib",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ic",
+      "fragment": "theatre-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ic",
+      "fragment": "t10ic-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ic",
+      "fragment": "photograph-e"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ic",
+      "fragment": "t10ic-scheme"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ic",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iic",
+      "fragment": "t10ii-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iic",
+      "fragment": "t10iic-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iic",
+      "fragment": "photograph-f"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iic",
+      "fragment": "t10iic-scheme"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iic",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivc",
+      "fragment": "t10iv-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivc",
+      "fragment": "t10ivc-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivc",
+      "fragment": "photograph-h"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivc",
+      "fragment": "t10ivc-scheme"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivc",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivd",
+      "fragment": "t10iv-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivd",
+      "fragment": "t10ivd-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivd",
+      "fragment": "photograph-h"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivd",
+      "fragment": "t10ivd-scheme"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivd",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "t10iv-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "identify-chariot-question"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "photograph-h"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "identity-five-1"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "darius-answer"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-chariot",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "t10iv-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "identify-verb"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "identify-horseback-clause"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "photograph-h"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "identity-five-2"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "alexander-answer"
+    },
+    {
+      "cardId": "clas-2010-ol-t10ivb-horseback",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "t10ii-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "variety-question-prefix"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "frieze-question-tail"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "photograph-f"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "variety-allocation"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "variety-guidance-1"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "variety-guidance-2"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "variety-guidance-3"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-variety",
+      "fragment": "general-valid-other-points"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "t10ii-context"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "depth-question-prefix"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "depth-question-clause"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "photograph-f"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "depth-allocation"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "depth-guidance-1"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "depth-guidance-2"
+    },
+    {
+      "cardId": "clas-2010-ol-t10iid-depth",
+      "fragment": "general-valid-other-points"
+    }
+  ],
+  "drafts": 9,
+  "originalAsks": 7,
+  "optionalPracticeMarks": 100,
+  "findings": [
+    "Five complete whole-total references retain all own unpriced guidance and the general valid-other instruction; no example prices invented. Theatre contrast keeps its Any two requirement without introducing examples or a5+5 tariff.",
+    "Figure identity drafts bind the correct named figure to its own printed clause, with five marks apiece. Darius is central in the chariot; Alexander is horseback near the tree. Original H and primary independent corroboration reviewed in predecessor receipt; SEC name-list order is reversed.",
+    "Variety and depth are separately priced15and10 and separately answerable. Each draft reuses only the common original question prefix/tail plus its own clause, displaying complete corresponding guidance. Original paired question and both-requirement retained in predecessor evidence outside the cards. No sentence or example receives an invented score.",
+    "Nine final source sheets show only the appropriate own ask and marking guidance; necessary E/F/H figure and original context bindings remain. No adjacent question or answer imported."
+  ],
+  "remaining": [
+    "Seven references require495 and actual normal/study confidence0/0 verification.",
+    "Four drafts retain three formal-art canonical heading gaps; source acceptance does not resolve them.",
+    "Canonical generation, exact old-card preservation, runtime/scoring, approved phone/laptop light/dark and current-main/live acceptance remain with owner.",
+    "Theatre30 and comparison25 outside these nine. Shared no-example contract3091 separately available for latter."
+  ],
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

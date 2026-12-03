@@ -1,0 +1,31 @@
+{
+  "base": "cf46ce987a3c644e5fc70a911dcc5cfadea85128",
+  "cards": 516,
+  "unchangedFullObjects": 498,
+  "changedOnlySourceWhitespace": [
+    "clas-2023-hl-q9a",
+    "clas-2023-hl-q9b",
+    "clas-2023-ol-q9a",
+    "clas-2023-ol-q9c",
+    "clas-2024-ol-q7a",
+    "clas-2024-ol-q7b",
+    "clas-2025-hl-q3a",
+    "clas-2025-hl-q3c",
+    "clas-2025-hl-q4a",
+    "clas-2025-hl-q4b",
+    "clas-2025-hl-q6a",
+    "clas-2025-hl-q6b",
+    "clas-2025-hl-q8a",
+    "clas-2025-hl-q11ai",
+    "clas-2025-hl-q11aii",
+    "clas-2025-ol-q10a",
+    "clas-2025-ol-q10c",
+    "clas-2025-ol-q10d"
+  ],
+  "wordingMarksIdsAndAtlasUnchanged": true,
+  "sourceRegionsReverified": 12,
+  "contentHash": "43dc1eb561591b25",
+  "independentReview": false,
+  "approvedDesignVisualAcceptance": false,
+  "liveVerified": false
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-02T12:43:15.733841+00:00",
+  "main": "6f71917154833a229d3119e27b0e4a9aa0149f14",
+  "acceptedSource": "8f16c5b7ff1c359fe52a10c7bdc3cc53b80e330d",
+  "cards": 516,
+  "allAcceptedObjectsOrderJoinsFiguresExact": true,
+  "incomingFilesExactMain": [
+    "components/MarkBank/SessionScreen.tsx",
+    "components/MarkBank/cards/arabic/ordinary.ts",
+    "scripts/markbank/audit-20261130/arabic-original-issues.json",
+    "scripts/markbank/audit-20261130/arabic-preservation.json",
+    "scripts/markbank/audit-20261130/arabic-release-20261202.json",
+    "scripts/markbank/audit-20261130/arabic-release-preservation.json",
+    "scripts/markbank/audit-20261130/arabic-visual-20261202.json",
+    "scripts/markbank/authoring/arabic_audit_20261202.py",
+    "scripts/markbank/build-deck.mjs",
+    "scripts/markbank/card-corrections.json",
+    "scripts/markbank/card-source-bindings.json",
+    "scripts/markbank/coverage-baseline.json",
+    "test/arabicAuditSources.test.tsx",
+    "types/markBank.ts"
+  ],
+  "checks": "arabic-main-check-exits.jsonl",
+  "liveVerified": false
+}

@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-02T19:21:06.545163+00:00",
+  "status": "CHECKED_SHARED_SUCCESSOR",
+  "predecessor": "1d3c9d5cdea1d8a47dcceaf2f1bb24b15f22f63e",
+  "independentFinding": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-published-allocation-submit-review-20261202.json",
+    "sha256": "a41b67f959a3b5bca2ef1c73422f1cfe17c97a2674e1f92492e177347e1ef198"
+  },
+  "change": "Normal manual grades preserve the chosen grade but report0/0 until all three allocations are explicitly placed. Study continuation also reports0/0 while incomplete and uses existing unscored-practice Shaky convention, never an inferred Missed from unplaced marks. Its footer explicitly says the assessment is unfinished. Embedded running callback reports0/0 and touched:false untilcomplete.",
+  "sourceAndMaximaUnchanged": true,
+  "meaningfulRegressions": {
+    "normalAndStudy": [
+      "untouched\u2192unassessed0/0",
+      "first0\u2192unassessed0/0",
+      "first6\u2192unassessed0/0",
+      "explicit0,0,0\u2192assessed0/35",
+      "explicit6,8,7\u219221/35",
+      "explicit12,12,11\u219235/35"
+    ],
+    "normalManualGradePreserved": "Got it remains Got it in all six cases; no override.",
+    "studyInteraction": "Actual See review summary action, which uses a suggested grade rather than displaying manual grade buttons. Incomplete cases use the existing unscored Shaky default; completed marks keep existing suggestion.",
+    "embedded": "Untouched and first6 remain0/0,touched:false; complete6,8,7 reports21/35,touched:true."
+  },
+  "checks": {
+    "testsPassed": 318,
+    "suites": 8,
+    "applicationAndTestTypes": "PASS",
+    "configuredScopedLint": "PASS",
+    "logs": [
+      "/tmp/markbank-allocations-callback-tests2.log",
+      "/tmp/markbank-allocations-callback-types2.log",
+      "/tmp/markbank-allocations-callback-lint2.log"
+    ],
+    "firstTestFinding": "Initial317/318 passed; study test wrongly looked for manualGot it. Corrected to actual study summary action and explicitly tested its unscored behavior; original log retained."
+  },
+  "files": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "9baa964038af7a8808ecdb98172f1164ab477d33eb6ebfa78190a9978193ba3e"
+    },
+    {
+      "path": "test/markBankPublishedAllocations.test.tsx",
+      "sha256": "915e1731a79d16d99f2351a967879df0f0dc48d12d21ab5995cc6defe0e28364"
+    }
+  ],
+  "actualConcreteCardVisualAccepted": false,
+  "live": false
+}

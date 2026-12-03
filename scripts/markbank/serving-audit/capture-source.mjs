@@ -15,8 +15,8 @@ try {
       import { readFile, writeFile } from 'node:fs/promises';
       import { createHash } from 'node:crypto';
       import { builtDecks, deckSize, loadCards, SUBJECTS } from './components/MarkBank/deck';
-      import { registerAtlasModelFile } from './components/PaperTrail/atlasModel';
-      import { markBankCurriculumMenu, menuTopicIds } from './components/MarkBank/curriculumMenu';
+      import { askRecord, modelHeadingGroups, registerAtlasModelFile } from './components/PaperTrail/atlasModel';
+      import { cardsForMenuTopic, markBankCurriculumMenu, menuTopicIds } from './components/MarkBank/curriculumMenu';
       import { listeningSittings, LISTENING_SUBJECT_IDS } from './components/ListeningStudio/model';
       const canonical = value => Array.isArray(value) ? value.map(canonical)
         : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(k => [k, canonical(value[k])])) : value;
@@ -30,11 +30,23 @@ try {
         const written = cards.filter(c => !c.audioMaterial);
         const menu = markBankCurriculumMenu(subjectId, level, '2027-06-09', written);
         const topics = new Set(menu.strands.flatMap(g => g.topics.map(t => t.id)));
-        const studio = new Set(listeningSittings(cards).flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
+        const sittings = listeningSittings(cards);
+        const studio = new Set(sittings.flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
         decks.push({ subjectId, level, title: SUBJECTS.find(s => s.id === subjectId).title,
           advertisedCount: deckSize(subjectId, level), loadedCount: cards.length,
           writtenCount: written.length, listeningCount: cards.length - written.length,
           fallbackMenu: !menu.model,
+          routeHashes: {
+            // Approved Maths nests these exact headings under Paper 1/2.
+            // Compare the shared heading/ask semantics, preserving that UI.
+            menu: hash(modelHeadingGroups(subjectId, level)),
+            filings: hash(written.map(c => ({ id: c.id, ask: askRecord(c.id) }))),
+            studio: hash(sittings),
+          },
+          presentationMenuHash: hash(menu.strands),
+          misroutedMenuTopics: [...topics].filter(id =>
+            hash(cardsForMenuTopic(id, written, menu).map(c => c.id)) !==
+            hash(written.filter(c => menuTopicIds(c, menu).includes(id)).map(c => c.id))),
           missingFromMenu: written.filter(c => !menuTopicIds(c, menu).some(id => topics.has(id))).map(c => c.id),
           missingFromStudio: cards.filter(c => c.audioMaterial && (!LISTENING_SUBJECT_IDS.includes(subjectId) || !studio.has(c.id))).map(c => c.id),
           cards: cards.map(c => ({ id: c.id, conceptId: c.conceptId, subjectId: c.subjectId,

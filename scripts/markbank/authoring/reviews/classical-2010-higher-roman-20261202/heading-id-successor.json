@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T18:29:08.924649+00:00",
+  "frozenOriginal": "reader-a-new-heading-filings.json",
+  "originalSha256": "4b91dcce78dd66aabdcf3749bd7fff8fa2bc82e37542038d118c7d21b0181e64",
+  "successor": "reader-a-corrected-heading-filings.json",
+  "successorSha256": "4a7585fb525a7ac8b07cc5352ad897d2b70ad3d7ce8c43e7c059a3f09d50fb7e",
+  "changedIDs": [
+    {
+      "id": "clas-2010-hl-t10ic",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "from": "classical-studies-higher-temples-and-buildings",
+      "to": "classical-studies-higher-temples"
+    }
+  ],
+  "meaningUnchanged": true,
+  "allOtherFieldsExact": true,
+  "canonicalCommit": "8a659cbf5cfc77d963077300eeda8e5c0c0cb552",
+  "independentReceipt": "../../../serving-review/classical-2010-higher-roman-art-heading-blind-20261202.json",
+  "runtimeAuthored": false
+}

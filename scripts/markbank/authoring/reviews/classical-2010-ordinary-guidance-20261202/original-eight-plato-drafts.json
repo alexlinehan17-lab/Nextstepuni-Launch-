@@ -1,0 +1,780 @@
+[
+  {
+    "id": "clas-2010-ol-t9ia",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(i)(a)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9ia",
+    "questionRef": "2010 OL Topic 9(i)(a)",
+    "questionText": "Outline Socrates’ Magnificent Myth.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 25,
+    "coversAsks": 1,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "25 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Candidates must give a clear account with the essential features of the Myth. Socrates wants to have everyone accept that they were fashioned in the depths of the earth, that Earth is their common mother and that they are all brothers. When god made them, he put gold into the make-up of the Guardians, silver into that of the Auxiliaries and iron or bronze into the farmers/workers. Children will normally have the same composition as their parents but it is the Guardians’ chief function to make sure that there is movement between the classes. The state will be ruined when Guardians are made of silver or bronze.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.0969,
+            0.931,
+            0.1155
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.14,
+              0.3144,
+              0.9,
+              0.479
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9ib",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(i)(b)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9ib",
+    "questionRef": "2010 OL Topic 9(i)(b)",
+    "questionText": "In your opinion, what is the meaning of this myth?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "stem": "Socrates’ Magnificent Myth.",
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "point",
+        "verbatim": "One point is needed. The meaning is that we are all citizens of the one state and that each must do what he/she is fitted for if the state is to survive.",
+        "marks": 10,
+        "contextNote": "NB Answers may contain valid points other than those listed."
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.20434031495216817,
+            0.09804573309166698,
+            0.4193750365562889,
+            0.11448143552657827
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.1191,
+            0.931,
+            0.1376
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.14,
+              0.5054,
+              0.9,
+              0.5746
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; original One point is needed. earns the printed10marks. Valid alternative explanations remain accepted."
+  },
+  {
+    "id": "clas-2010-ol-t9ic",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(i)(c)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9ic",
+    "questionRef": "2010 OL Topic 9(i)(c)",
+    "questionText": "Why did Socrates want all three classes in his ideal state to believe this myth?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "stem": "Socrates’ Magnificent Myth.",
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "15 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Socrates wants all classes to believe because this would increase their loyalty to the state and to each other. The key to the security and prosperity of the state is that each should stick to what she/he has the talent and ability to do. As he says, the worst that could happen is that the Rulers (Guardians) might have the wrong qualities.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.20434031495216817,
+            0.09804573309166698,
+            0.4193750365562889,
+            0.11448143552657827
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.1412,
+            0.931,
+            0.1597
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          16,
+          3
+        ],
+        "regions": [
+          {
+            "p": 16,
+            "r": [
+              0.14,
+              0.5851,
+              0.9,
+              0.7021000000000001
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9iib",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(ii)(b)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9iib",
+    "questionRef": "2010 OL Topic 9(ii)(b)",
+    "questionText": "According to Cephalus, what difference does wealth make to old age?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "20 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "The second main point is the value of money as one nears the end of life. For Cephalus, it helps because it enables one to make up for faults and omissions by paying for sacrifices and other acts of piety.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.1931,
+            0.931,
+            0.2115
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.14,
+              0.12290000000000001,
+              0.9,
+              0.2081
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9iiia",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(iii)(a)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9iiia",
+    "questionRef": "2010 OL Topic 9(iii)(a)",
+    "questionText": "According to Socrates, why will his ideal state be able to fight a war against richer states?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 20,
+    "coversAsks": 1,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "20 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Socrates believes that because of their training and strict way of life, the soldiers of his ideal state will be more than a match for even two richer states. Richer states will be less capable because of the more luxurious softer life-style.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.223,
+            0.931,
+            0.2414
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.14,
+              0.2187,
+              0.9,
+              0.3037
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9iiib",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(iii)(b)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9iiib",
+    "questionRef": "2010 OL Topic 9(iii)(b)",
+    "questionText": "How does Socrates claim that workers may be ruined and corrupted by wealth and poverty?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 30,
+    "coversAsks": 1,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "30 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "There are two main factors here. The workers are the only group that are allowed to own property. However, Socrates insists that extremes of wealth and poverty must not be countenanced. He claims that workers who become rich will become idle and careless and worse at their trade. At the other extreme, the really poverty-stricken worker will be unable to provide himself with tools and other necessities of his trade. Thus, his work will deteriorate and he will not be able to pass on his skills to his son and pupils.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.24509999999999998,
+            0.931,
+            0.2635
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.14,
+              0.3142,
+              0.9,
+              0.479
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9iva",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(iv)(a)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9iva",
+    "questionRef": "2010 OL Topic 9(iv)(a)",
+    "questionText": "Outline the Simile of the Large and Powerful Animal.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 35,
+    "coversAsks": 1,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "35 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Examiners will look for a clear, comprehensive account of the simile. The man in the simile makes a study of the moods and wants of the animal so as to know when and how to approach it. He gets to know all about it. However, he would not know which of the animals’ moods were good and worthwhile and which were bad and dangerous. For him, whatever pleased the animal was good, whatever annoyed it was bad.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.2749,
+            0.931,
+            0.2933
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.14,
+              0.5056,
+              0.9,
+              0.6383
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  },
+  {
+    "id": "clas-2010-ol-t9ivb",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2010,
+    "section": "Topic 9(iv)(b)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "2010-ordinary-plato-t9ivb",
+    "questionRef": "2010 OL Topic 9(iv)(b)",
+    "questionText": "What does this simile tell us about Socrates’ views on democracy?",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 15,
+    "coversAsks": 1,
+    "stem": "Simile of the Large and Powerful Animal.",
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "allocation",
+        "kind": "point",
+        "verbatim": "15 marks.",
+        "marks": null
+      },
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "It represents a very clear condemnation of democracy. The large animal is the mass of the common people with their changing moods and wants. The man who panders to the animal is the politician who will do anything – right or wrong, good or bad – to please the people on whose votes he depends. He makes the public his master.",
+        "marks": null
+      },
+      {
+        "id": "other-valid-points",
+        "kind": "point",
+        "verbatim": "NB Answers may contain valid points other than those listed.",
+        "marks": null
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.23154034727346484,
+            0.2759087114130233,
+            0.5449619367511601,
+            0.29234439572585735
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.055,
+            0.297,
+            0.931,
+            0.3154
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "documentKind": "scheme",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          17,
+          3
+        ],
+        "regions": [
+          {
+            "p": 17,
+            "r": [
+              0.14,
+              0.6488,
+              0.9,
+              0.7658
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.143,
+              0.123,
+              0.84,
+              0.151
+            ]
+          }
+        ],
+        "sourceFileid": "LC008GLP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2010 Ordinary Level marking scheme — © State Examinations Commission.",
+        "presentationNote": "The original guidance and general instruction for this question."
+      }
+    ],
+    "notes": "Source-only draft; runtime/independent final-object/design acceptance pending. Printed whole-response total is exam context; no sentence prices invented."
+  }
+]

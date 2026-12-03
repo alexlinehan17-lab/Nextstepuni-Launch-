@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-02T17:39:58.072664+00:00",
+  "frozenBeforeIndependentReader": true,
+  "basis": "Original own questions and schemes, exact eight current canonical headings; no independent reader decision accessed. Null means existing heading gap, not exclusion or completion.",
+  "filings": [
+    {
+      "id": "clas-2010-hl-t10ia",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Required identifications span temple, civic forum, theatre, street and fort; no single existing current heading faithfully covers this one matching task."
+    },
+    {
+      "id": "clas-2010-hl-t10ib",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Urban architectural orientalising features, spanning streets, columns, porticoes and enclosure; general material-culture gap."
+    },
+    {
+      "id": "clas-2010-hl-t10ic",
+      "heading": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask describes the Temple of Bel and its enclosure."
+    },
+    {
+      "id": "clas-2010-hl-t10iia",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Own ask identifies the emperor responsible for the Pantheon."
+    },
+    {
+      "id": "clas-2010-hl-t10iib",
+      "heading": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask examines the exterior architecture of the Pantheon temple."
+    },
+    {
+      "id": "clas-2010-hl-t10iic",
+      "heading": "classical-studies-higher-temples",
+      "legacyTopic": "10",
+      "reason": "Own ask evaluates the Pantheon temple interior."
+    },
+    {
+      "id": "clas-2010-hl-t10iiia",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask only identifies the monument by its visual form; imperial name alone is not evidence that the question assesses power/identity. Independent filing review needed."
+    },
+    {
+      "id": "clas-2010-hl-t10iiib",
+      "heading": "classical-studies-higher-power-and-identity",
+      "legacyTopic": "10",
+      "reason": "Own ask tests the historical conquest commemorated by an imperial monument."
+    },
+    {
+      "id": "clas-2010-hl-t10iiic",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask analyses continuous sculptural narrative style; general formal-art heading gap."
+    },
+    {
+      "id": "clas-2010-hl-t10iiid",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask analyses sculptural perspective; general formal-art heading gap."
+    },
+    {
+      "id": "clas-2010-hl-t10iva",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask identifies a Pompeian painting style; general formal-art heading gap."
+    },
+    {
+      "id": "clas-2010-hl-t10ivb",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask analyses the painting style and its features; general formal-art heading gap."
+    },
+    {
+      "id": "clas-2010-hl-t10ivc",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Own ask considers domestic decorative purpose; no current domestic-life/material-culture heading. Do not infer theatre or myth from pictured motifs."
+    },
+    {
+      "id": "clas-2010-hl-t10ivd",
+      "heading": null,
+      "legacyTopic": "10",
+      "reason": "Open choice of a studied painting and reasons, not a specified mythological subject; general art heading gap."
+    }
+  ]
+}

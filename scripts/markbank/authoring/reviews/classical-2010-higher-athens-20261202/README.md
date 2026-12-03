@@ -1,0 +1,9 @@
+Six independently source-reviewed 2010 Higher Athens tasks retain their own question, required named context, complete original guidance and exact published allocations. Four whole responses remain unpriced references; the Alcibiades evaluation has two neutral supported-response slots, 8/7. The complete Alcibiades account preserves all five events and the combined/unequal qualification, with explicit user assessment on three neutral published allocations, 12/12/11. These controls do not assign prices to named events.
+
+Canonical output has 686 cards (309 Higher, 377 Ordinary). All 680 preceding full objects and their order, concept IDs, heading meanings and joins are unchanged. The six new asks file under Power and Identity, including the separately adjudicated historiography task. Both source reviews, two original PDF hashes and all 23 own reader bindings are retained.
+
+617 distinct checks across 15 suites pass, followed by configured application/test typechecking, scoped lint and final integrity. The 25-test affected rerun resolves a literal-text/reveal-animation assertion; the initial failures remain in the external evidence inventory. Actual normal and study submission checks distinguish unfinished 0/0 from completed zero 0/35, partial 21/35 and full 35/35. Embedded unfinished assessments remain untouched. Existing whole-reference study footers and unscored callbacks are preserved.
+
+The shared dependency is only 1d3c9d5c plus 8c86381c, replayed as 199e1a66f plus d6cd5b585. The one footer conflict preserves both existing reference guidance and the new incomplete-allocation notice. No intervening Politics work is included.
+
+Approved phone/laptop light/dark review, actual-current-main CI and live verification remain pending. No QA/design branch may be merged. This batch has been checked against CARD-STANDARD section 11 and all 25 audit categories; see AUDIT-CHECKS.md for the precise scope and remaining visual gates.

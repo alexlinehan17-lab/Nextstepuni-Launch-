@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-02T17:29:20.937053+00:00",
+  "status": "BLIND_FILINGS_FROZEN_BEFORE_READING_READER_A",
+  "sourceSheetsActuallyInspected": 8,
+  "generalInstructionActuallyInspected": true,
+  "filings": [
+    {
+      "cardId": "clas-2010-hl-t9ia",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Views on wealth and poverty in the ideal state"
+    },
+    {
+      "cardId": "clas-2010-hl-t9ib",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Philosophical reasons for rulers not owning property"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iia",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Account of the Simile of the Cave"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iib",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Meaning of the Cave simile"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iic",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Evaluation of the simile and a reason"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iiia",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Views on women in the ideal state"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iiib",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Justification of those views"
+    },
+    {
+      "cardId": "clas-2010-hl-t9iv",
+      "headingId": "classical-studies-higher-philosophy",
+      "heading": "Philosophy",
+      "legacyTopic": 9,
+      "reason": "Evaluation of life in the ideal society supported by the text"
+    }
+  ]
+}
