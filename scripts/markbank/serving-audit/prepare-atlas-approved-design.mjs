@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { applyOwnQuestionPractice } from './apply-own-question-practice.mjs';
+import { assertClassicalHeadingScope } from './approved-source-scope.mjs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -26,12 +28,35 @@ for (const subject of subjects) {
 const modelPath = 'components/PaperTrail/atlasModel.ts';
 assert.deepEqual(await readFile(resolve(source, modelPath)), await readFile(resolve(approved, modelPath)));
 
+// The pinned design predates the reviewed Classical additions. Transplant
+// exact generated outputs and their existing assets; never synthesize cards
+// or edit generated counts. Only the reviewed subjects are accepted below.
+const classicalFiles = git(source, 'ls-tree', '-r', '--name-only', 'HEAD', '--',
+  'components/MarkBank/cards/classical-studies', 'public/exam-figures/classical-studies').split('\n').filter(Boolean);
+const registryPath = 'data/examTopics/registry.ts';
+const headingsPath = 'data/atlasModel/headings.json';
+// The lazy model stores topic indices into the eager heading manifest. Both
+// that manifest and the Atlas registry must accompany the exact current data.
+assertClassicalHeadingScope(
+  await readFile(resolve(approved, registryPath), 'utf8'),
+  await readFile(resolve(source, registryPath), 'utf8'),
+  JSON.parse(await readFile(resolve(approved, headingsPath), 'utf8')),
+  JSON.parse(await readFile(resolve(source, headingsPath), 'utf8')),
+);
+const additionalData = [...classicalFiles, 'data/atlasModel/classical-studies.json',
+  'components/MarkBank/cards/sizes.json', registryPath, headingsPath];
+const trackedData = new Set(git(approved, 'ls-tree', '-r', '--name-only', 'HEAD', '--', ...additionalData).split('\n'));
+const expectedDataChanges = additionalData.filter(path => trackedData.has(path)
+  && git(approved, 'rev-parse', `HEAD:${path}`) !== git(source, 'rev-parse', `HEAD:${path}`));
 const copied = {};
 for (const path of [
+  ...additionalData,
   ...subjects.map(subject => `data/atlasModel/${subject}.json`),
   'test/fixtures/atlasCoveredParentRows.json',
   'test/fixtures/atlasCoveredParentNavigation.json',
   'scripts/markbank/serving-audit/verify-atlas-parents-browser.mjs',
+  'scripts/markbank/serving-audit/verify-own-question-practice-browser.mjs',
+  'test/fixtures/atlasOwnQuestionPractice.json',
 ]) {
   const target = resolve(approved, path);
   await mkdir(dirname(target), { recursive: true });
@@ -47,7 +72,7 @@ assert.equal(hash(beforeComponent), 'c6f0eefa402181b41adde88801ad9f52650cf1c2f24
 assert.equal(hash(beforeCss), 'c32ffd7174c070e989b40a33026aa84297faf1b4184fb18b660959618593d17e');
 const needle = '<span className="ta-parts-text">';
 assert.equal(beforeComponent.split(needle).length, 2);
-const component = beforeComponent.replace(needle, '<span data-testid="atlas-part-question" className="ta-parts-text">');
+const component = applyOwnQuestionPractice(beforeComponent.replace(needle, '<span data-testid="atlas-part-question" className="ta-parts-text">'), await readFile(resolve(source, componentPath), 'utf8'));
 const oldRow = '.ta-parts-row { display: flex; align-items: baseline; gap: var(--space-3); }';
 assert.equal(beforeCss.split(oldRow).length, 2);
 const css = beforeCss.replace(oldRow,
@@ -76,14 +101,14 @@ const focus = beforeFocus.replace(originalFocus, repairedFocus);
 await writeFile(resolve(approved, focusPath), focus);
 
 const changedTracked = git(approved, 'diff', '--name-only').split('\n').filter(Boolean).sort();
-const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), componentPath, cssPath, focusPath].sort();
-assert.deepEqual(changedTracked, expectedTracked, 'Only five exact models, the bounded row adaptation and the identical focus repair change tracked design files');
+const expectedTracked = [...subjects.map(subject => `data/atlasModel/${subject}.json`), ...expectedDataChanges, componentPath, cssPath, focusPath].sort();
+assert.deepEqual(changedTracked, expectedTracked, 'Only exact reviewed data, the bounded Practice/row adaptation and identical focus repair change tracked files');
 const report = {
   at: new Date().toISOString(), sourceHead: git(source, 'rev-parse', 'HEAD'), approvedDesign: designCommit,
-  cardTrees, copied, unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
+  cardTrees, copied, exactCurrentClassicalTree: git(source, 'rev-parse', 'HEAD:components/MarkBank/cards/classical-studies'), unchangedModelResolver: hash(await readFile(resolve(approved, modelPath))),
   changedTracked, componentBefore: hash(beforeComponent), componentAfter: hash(component),
   cssBefore: hash(beforeCss), cssAfter: hash(css), focusBefore: hash(beforeFocus), focusAfter: hash(focus),
-  adaptation: 'One test selector, equivalent responsive grid and identical idempotent topic filter setup; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',
+  adaptation: 'One test selector, equivalent responsive grid and identical idempotent topic filter setup and exact own-card Practice action; all design typography, colors, spacing tokens, in-place links, artwork, shell and Mark Bank frame retained.',
   neverMergeDesign: true, visualAccepted: false,
 };
 await mkdir(dirname(resolve(outputPath)), { recursive: true });

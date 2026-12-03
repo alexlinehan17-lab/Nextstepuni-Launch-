@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "releaseHead": "0c2d7671dc18933f4f9c2990220f15f15baed98f",
+  "scope": "Real SessionScreen and real repaired clas-2023-hl-q10b; PDF transport mocked only",
+  "files": {
+    "components/MarkBank/SessionScreen.tsx": {
+      "sha256": "a708db111387faca862826b13eac16a97c7e2d1659d2fec9dc75e365c861244a",
+      "exactReleaseHead": true
+    },
+    "components/MarkBank/cards/classical-studies/higher.ts": {
+      "sha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+      "exactReleaseHead": true
+    }
+  },
+  "tests": {
+    "total": 8,
+    "passed": 4,
+    "failed": 4
+  },
+  "observed": [
+    {
+      "case": "untouched",
+      "normal": {
+        "grade": "got",
+        "marksClaimed": 0,
+        "marksAvailable": 6
+      },
+      "study": {
+        "grade": "missed",
+        "marksClaimed": 0,
+        "marksAvailable": 6
+      },
+      "requiredMarks": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "only-first-component",
+      "normal": {
+        "grade": "got",
+        "marksClaimed": 1,
+        "marksAvailable": 6
+      },
+      "study": {
+        "grade": "shaky",
+        "marksClaimed": 1,
+        "marksAvailable": 6
+      },
+      "requiredMarks": [
+        0,
+        0
+      ]
+    }
+  ],
+  "controls": {
+    "bothDeliberateZero": "0/6 PASS in normal and Study",
+    "bothAssessedPartial": "3/6 PASS in normal and Study"
+  },
+  "status": "Release held for bounded shared-owner correction and rerun",
+  "applicationEdited": false
+}

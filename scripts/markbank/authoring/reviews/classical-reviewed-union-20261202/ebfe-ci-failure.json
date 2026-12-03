@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T23:47:56.645384+00:00",
+  "head": "ebfe70f5a2b6a886db01e6f35887672592fd48a5",
+  "run": 46993791275,
+  "failedStep": "Build Android client",
+  "failure": "Maven Central HTTP429 Too Many Requests while resolving unchanged Gradle dependencies",
+  "sourceFailureEvidence": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-authorized-repairs-20261202/verify-web-ebfe-failure.log",
+    "sha256": "148314bd92b51fd14c73ff8fac05a2d199f7301e401a745f577cbd5ea8ab003d"
+  },
+  "next": "No bypass or application change. Final integrated503 head must pass complete required CI."
+}

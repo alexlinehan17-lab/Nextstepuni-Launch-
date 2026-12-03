@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-03T00:35:09.088499+00:00",
+  "status": "PASS_LOCAL_SHARED_FIX",
+  "base": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
+  "scope": "Numeric point-card assessment completeness and component-route commitment; no subject data, published marks, styles or rubric behavior changed.",
+  "reproduction": {
+    "cardId": "clas-2023-hl-q10b",
+    "fixture": "Exact accepted Classical authored object, merged with current main question metadata; Classical must rerun its real final-deck probe after integration.",
+    "before": {
+      "tests": 8,
+      "failed": 4,
+      "controlsPassed": 4
+    },
+    "after": "All eight normal/Study cases pass; normal manual grade retained, incomplete Study grade shaky, incomplete marks0/0; explicit0+0 reports0/6 and complete1+2 reports3/6."
+  },
+  "checks": {
+    "distinctTests": 397,
+    "suites": 16,
+    "qualification": "Broad regression394PASS plus one obsolete Studio button-total expectation; corrected integration successor7PASS (two additional explicit numeric-award cases). Final focused callbacks29PASS and final fixture22PASS. Repeated cases counted once.",
+    "applicationTypes": "PASS with repository default8192MiB heap",
+    "testTypes": "PASS with repository default12288MiB heap and existing backend dependencies linked read-only",
+    "scopedLint": "PASS",
+    "diffCheck": "PASS"
+  },
+  "coverage": [
+    "normal manual got/shaky/missed",
+    "Study untouched/partial/zero/complete",
+    "embedded untouched/partial/zero/complete callbacks",
+    "real Music Studio untouched/zero/partial numeric response and unchanged checkbox save",
+    "sparse permitted awards and invalid saved awards",
+    "components, routes, deliberate zero and Select all",
+    "question bonus, disabled dependency, mixed points/choices and unpriced exclusion",
+    "required complete-card preservation, curriculum and deck suites",
+    "existing Politics, reference guidance, language allocations and Study/listening behavior"
+  ],
+  "files": {
+    "components/MarkBank/SessionScreen.tsx": "36ad739e0b47c19bddd96dc2155d05c4ca9e3b1164e4e0650b0805215ae5e2e3",
+    "test/numericAssessmentCompleteness.test.tsx": "587aa10783fe9fc6f82c34214697bf9f13119cc291f3a0219d2e2e44873940cf",
+    "test/listeningStudioMarkBank.test.tsx": "9fb88a966a7acb7501b61bdfc41176eba2ea77f6bd39b86ac1cf4495952774cd",
+    "test/fixtures/numericAssessmentClassical2023.json": "f3ddd4fff3ac65583725cde152616273b0246d80e3dc91524c5181fe2c1c5387"
+  },
+  "logs": [
+    {
+      "name": "before",
+      "sha256": "af9b9a5433a3239d1c52a4baac7fd9c5d953abcf9c8e60100cae5c26bfb904a4",
+      "path": "/tmp/markbank-numeric-assessment-before.log"
+    },
+    {
+      "name": "focused",
+      "sha256": "cfffab1c77b5307f4e31ad8ba2ab6b06da20dd6d55e38209cff9474455bd6b92",
+      "path": "/tmp/markbank-numeric-assessment-focused.log"
+    },
+    {
+      "name": "regression",
+      "sha256": "6784c402b7165846b47c8cb6a9bd8dafe20b35f3f9356868c35fba13249bc0c9",
+      "path": "/tmp/markbank-numeric-assessment-regression.log"
+    },
+    {
+      "name": "callbacks",
+      "sha256": "63b7fb674458eae9053437b8211cb0eaa19d206feed744803658794cb249978f",
+      "path": "/tmp/markbank-numeric-assessment-callbacks.log"
+    },
+    {
+      "name": "types-default-heap",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "/tmp/markbank-numeric-assessment-types-default-heap.log"
+    },
+    {
+      "name": "test-types-final",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "/tmp/markbank-numeric-assessment-test-types-final.log"
+    },
+    {
+      "name": "lint",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "/tmp/markbank-numeric-assessment-lint.log"
+    },
+    {
+      "name": "final-fixture",
+      "sha256": "50704115025efdf1a4357f12db8ad53d72f5ec83b9b5d623c2190aae1e0f132a",
+      "path": "/tmp/markbank-numeric-assessment-final-fixture.log"
+    }
+  ],
+  "releaseGates": [
+    "Integrate isolated commit into Classical504; rerun actual final-deck probe",
+    "Approved-design phone/laptop light/dark review of affected incomplete/complete states",
+    "Latest-head required CI and serialized main/live verification"
+  ],
+  "live": false,
+  "approvedVisualAcceptance": "PENDING integration review"
+}

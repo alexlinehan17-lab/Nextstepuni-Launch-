@@ -1,0 +1,322 @@
+{
+  "rawCaptures": 104,
+  "uniqueCaptures": 40,
+  "hashGroups": {
+    "279d364fb1cffcd603b11fb24a577d3aa77d4c4015fea65ba677ee7fe36cfd88": [
+      "clas-2023-hl-q10b-1280-light-normal-untouched-question.png"
+    ],
+    "e5bfd430b109e2706214b7f31cf59bd42e8868ad2087674c28b30241259b753a": [
+      "clas-2023-hl-q10b-1280-light-normal-untouched-control-1.png",
+      "clas-2023-hl-q10b-1280-light-normal-untouched-control-2.png",
+      "clas-2023-hl-q10b-1280-light-normal-untouched-guidance.png"
+    ],
+    "fd5ae0a197c624e4b98974d55ac3222784cbe4473c2c3bc0968114ef8829f3c9": [
+      "clas-2023-hl-q10b-1280-light-normal-partial-control-1.png",
+      "clas-2023-hl-q10b-1280-light-normal-partial-control-2.png",
+      "clas-2023-hl-q10b-1280-light-normal-partial-guidance.png"
+    ],
+    "e558f6b0b7632f7d32f6a7707fb144f6b085585f4856e4aa6fdbde047d4199db": [
+      "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-guidance.png"
+    ],
+    "5f10f66ad59be35009c02cdcdceb0c959b6f9625a59ee88286b21501b0c8a861": [
+      "clas-2023-hl-q10b-1280-light-normal-complete-control-1.png",
+      "clas-2023-hl-q10b-1280-light-normal-complete-control-2.png",
+      "clas-2023-hl-q10b-1280-light-normal-complete-guidance.png"
+    ],
+    "583391b7386cd385fe1e9703aa351968c657422810fbe3cd3cd0c2e21feebdc3": [
+      "clas-2023-hl-q10b-1280-light-study-untouched-question.png"
+    ],
+    "0da1e6c87bd8f9ce6a93ba77146aa7b15a1138b36f68faf2a20ec7e5f094ba29": [
+      "clas-2023-hl-q10b-1280-light-study-untouched-control-1.png",
+      "clas-2023-hl-q10b-1280-light-study-untouched-control-2.png",
+      "clas-2023-hl-q10b-1280-light-study-untouched-guidance.png"
+    ],
+    "848985bee60284646a8b449342741f987600c7e32aa2e6616137134757288701": [
+      "clas-2023-hl-q10b-1280-light-study-partial-control-1.png",
+      "clas-2023-hl-q10b-1280-light-study-partial-control-2.png",
+      "clas-2023-hl-q10b-1280-light-study-partial-guidance.png"
+    ],
+    "be77eae249c29adb54a1f4a3a0d73829e718a38811988ed2eba4ef08148c07a7": [
+      "clas-2023-hl-q10b-1280-light-study-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-1280-light-study-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-1280-light-study-deliberate-zero-guidance.png"
+    ],
+    "bef1835b127be4617d104e21e63adb0d375d1cbe175dee1e1d46351036971a98": [
+      "clas-2023-hl-q10b-1280-light-study-complete-control-1.png",
+      "clas-2023-hl-q10b-1280-light-study-complete-control-2.png",
+      "clas-2023-hl-q10b-1280-light-study-complete-guidance.png"
+    ],
+    "75be410f6d52abd52b0a4f56462d6309f329ca688afa7e7e844546b8be3d492a": [
+      "clas-2023-hl-q10b-1280-dark-normal-untouched-question.png"
+    ],
+    "6c72ec4c5d2deced4049c861f16ece7a7a1bf267a179b5d5007676f65de2137d": [
+      "clas-2023-hl-q10b-1280-dark-normal-untouched-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-normal-untouched-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-normal-untouched-guidance.png"
+    ],
+    "cb5ff58d1ce0cd80528c6dad25afd24df1b31f6b661018f10f43a4ad25fe8c5d": [
+      "clas-2023-hl-q10b-1280-dark-normal-partial-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-normal-partial-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-normal-partial-guidance.png"
+    ],
+    "a1062c8d5b88da1f2195c266f1d51959c7b30871461937969974b2f48e315d05": [
+      "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-guidance.png"
+    ],
+    "f6b8738720ccc46d68663712948b021b08c047a7de453870fda5b050f684f2f9": [
+      "clas-2023-hl-q10b-1280-dark-normal-complete-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-normal-complete-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-normal-complete-guidance.png"
+    ],
+    "98b8a235fb4e2fbbe41ce64dd01a07c32697bbf021fd780ce333539f26d15832": [
+      "clas-2023-hl-q10b-1280-dark-study-untouched-question.png"
+    ],
+    "d1d2ee753f0bdde1da8ab1690ca47b9a2de4fc34b3258711f39897fc28a3e898": [
+      "clas-2023-hl-q10b-1280-dark-study-untouched-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-study-untouched-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-study-untouched-guidance.png"
+    ],
+    "347539c1a7dd9a5c3f4b308e0720f99a355550b37b8595c7cae4e96c62562b9d": [
+      "clas-2023-hl-q10b-1280-dark-study-partial-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-study-partial-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-study-partial-guidance.png"
+    ],
+    "8be093e1a665883ab1c4f381e0bfd3ef7b4791af2197629184dceb6ecf2da2c5": [
+      "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-guidance.png"
+    ],
+    "b4c4dc8292eae4b89ef85613c7082a1ed999b131f269dc2ad06c3792dab21a33": [
+      "clas-2023-hl-q10b-1280-dark-study-complete-control-1.png",
+      "clas-2023-hl-q10b-1280-dark-study-complete-control-2.png",
+      "clas-2023-hl-q10b-1280-dark-study-complete-guidance.png"
+    ],
+    "12ba915dc6c84b84a6413fec56f1822e01cac8572fedff2308eabb848215ed1f": [
+      "clas-2023-hl-q10b-390-light-normal-untouched-question.png"
+    ],
+    "4994922bc0e611604f542492882807c56011e0e7bb145a713bc7ad16b8ed9b25": [
+      "clas-2023-hl-q10b-390-light-normal-untouched-control-1.png",
+      "clas-2023-hl-q10b-390-light-normal-untouched-control-2.png",
+      "clas-2023-hl-q10b-390-light-normal-untouched-guidance.png"
+    ],
+    "3cf3e83f9d26ebd7d03b213a3a7098640cdccbb18c730ed4ff8cbb1c6cfec0a7": [
+      "clas-2023-hl-q10b-390-light-normal-partial-control-1.png",
+      "clas-2023-hl-q10b-390-light-normal-partial-control-2.png",
+      "clas-2023-hl-q10b-390-light-normal-partial-guidance.png"
+    ],
+    "87b055af15aea5e8162e2326cb4dcad9821daf5c5fb259a4318907de2bdf2872": [
+      "clas-2023-hl-q10b-390-light-normal-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-390-light-normal-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-390-light-normal-deliberate-zero-guidance.png"
+    ],
+    "481cfcd93954219df6318adda600f5f6d014990ea86653612b8a28d3b2f21614": [
+      "clas-2023-hl-q10b-390-light-normal-complete-control-1.png",
+      "clas-2023-hl-q10b-390-light-normal-complete-control-2.png",
+      "clas-2023-hl-q10b-390-light-normal-complete-guidance.png"
+    ],
+    "c17c1fd0389e68e4a47e64addf774d99a2ed7ec6b0785b6a5f1667f815329e73": [
+      "clas-2023-hl-q10b-390-light-study-untouched-question.png"
+    ],
+    "56da7712d856f329057c9896c1b5b87f718cfe3819e2914ef3e85f3189ceac90": [
+      "clas-2023-hl-q10b-390-light-study-untouched-control-1.png",
+      "clas-2023-hl-q10b-390-light-study-untouched-control-2.png",
+      "clas-2023-hl-q10b-390-light-study-untouched-guidance.png"
+    ],
+    "d543d29d2e478a7be0006be6d7a008de37c53c907a943c069c8d1cbf6afeb560": [
+      "clas-2023-hl-q10b-390-light-study-partial-control-1.png",
+      "clas-2023-hl-q10b-390-light-study-partial-control-2.png",
+      "clas-2023-hl-q10b-390-light-study-partial-guidance.png"
+    ],
+    "7ab49164a676197835dd5e68ab35c4d1b2a4b81547514266cf7ab325b6c0e6ef": [
+      "clas-2023-hl-q10b-390-light-study-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-390-light-study-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-390-light-study-deliberate-zero-guidance.png"
+    ],
+    "f05aa8b86cf4f5aea1bc492f646402eb70e0d083c4ef1b606be69fe9765ac5e6": [
+      "clas-2023-hl-q10b-390-light-study-complete-control-1.png",
+      "clas-2023-hl-q10b-390-light-study-complete-control-2.png",
+      "clas-2023-hl-q10b-390-light-study-complete-guidance.png"
+    ],
+    "acbab40b2781a0a20d5543af81ba353adf99b4286d88071e4bed01dbdc7dc276": [
+      "clas-2023-hl-q10b-390-dark-normal-untouched-question.png"
+    ],
+    "27ec54fa5d42ff88d440426c6c254608a03e6e7ff7092fa97dabb06a9cb98832": [
+      "clas-2023-hl-q10b-390-dark-normal-untouched-control-1.png",
+      "clas-2023-hl-q10b-390-dark-normal-untouched-control-2.png",
+      "clas-2023-hl-q10b-390-dark-normal-untouched-guidance.png"
+    ],
+    "934f322ae2ea2c865f7185987d488510eb53f9f5bed961b217ac7fb0009a7a29": [
+      "clas-2023-hl-q10b-390-dark-normal-partial-control-1.png",
+      "clas-2023-hl-q10b-390-dark-normal-partial-control-2.png",
+      "clas-2023-hl-q10b-390-dark-normal-partial-guidance.png"
+    ],
+    "c3f7cb6aa9e83d01cfd16026a4b0e5b1a85225dfe3f72da053d4eb1cb402dfd3": [
+      "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-guidance.png"
+    ],
+    "b0f8242557c217db83deeb45f22538bbc82f2c63abac935e89145f47ee292cbd": [
+      "clas-2023-hl-q10b-390-dark-normal-complete-control-1.png",
+      "clas-2023-hl-q10b-390-dark-normal-complete-control-2.png",
+      "clas-2023-hl-q10b-390-dark-normal-complete-guidance.png"
+    ],
+    "8517164046b730808caa68cf1ccfd357eaeea839bcfb4e58187438ed31b346ac": [
+      "clas-2023-hl-q10b-390-dark-study-untouched-question.png"
+    ],
+    "4fc68f71f06dd2566636336b334fb54874717e54e3751d69a780ab360498d6a5": [
+      "clas-2023-hl-q10b-390-dark-study-untouched-control-1.png",
+      "clas-2023-hl-q10b-390-dark-study-untouched-control-2.png",
+      "clas-2023-hl-q10b-390-dark-study-untouched-guidance.png"
+    ],
+    "1b019b13416f4b6c6a810bd2985f67bf5e769516ec7a787a1d396eb255d3350a": [
+      "clas-2023-hl-q10b-390-dark-study-partial-control-1.png",
+      "clas-2023-hl-q10b-390-dark-study-partial-control-2.png",
+      "clas-2023-hl-q10b-390-dark-study-partial-guidance.png"
+    ],
+    "dedeaa8355c498dea7d9801f966c07c5d0d81215753c38019ad652b283072509": [
+      "clas-2023-hl-q10b-390-dark-study-deliberate-zero-control-1.png",
+      "clas-2023-hl-q10b-390-dark-study-deliberate-zero-control-2.png",
+      "clas-2023-hl-q10b-390-dark-study-deliberate-zero-guidance.png"
+    ],
+    "7831d6aa1e12fee36743c7871c754114ad7fc11de646b3d6270aa4edd8a47058": [
+      "clas-2023-hl-q10b-390-dark-study-complete-control-1.png",
+      "clas-2023-hl-q10b-390-dark-study-complete-control-2.png",
+      "clas-2023-hl-q10b-390-dark-study-complete-guidance.png"
+    ]
+  },
+  "sheets": [
+    {
+      "sheet": "1280-01.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-light-normal-untouched-question.png",
+        "clas-2023-hl-q10b-1280-light-normal-untouched-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-02.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-light-normal-partial-control-1.png",
+        "clas-2023-hl-q10b-1280-light-normal-deliberate-zero-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-03.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-light-normal-complete-control-1.png",
+        "clas-2023-hl-q10b-1280-light-study-untouched-question.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-04.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-light-study-untouched-control-1.png",
+        "clas-2023-hl-q10b-1280-light-study-partial-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-05.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-light-study-deliberate-zero-control-1.png",
+        "clas-2023-hl-q10b-1280-light-study-complete-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-06.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-dark-normal-untouched-question.png",
+        "clas-2023-hl-q10b-1280-dark-normal-untouched-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-07.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-dark-normal-partial-control-1.png",
+        "clas-2023-hl-q10b-1280-dark-normal-deliberate-zero-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-08.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-dark-normal-complete-control-1.png",
+        "clas-2023-hl-q10b-1280-dark-study-untouched-question.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-09.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-dark-study-untouched-control-1.png",
+        "clas-2023-hl-q10b-1280-dark-study-partial-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "1280-10.png",
+      "originals": [
+        "clas-2023-hl-q10b-1280-dark-study-deliberate-zero-control-1.png",
+        "clas-2023-hl-q10b-1280-dark-study-complete-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "390-01.png",
+      "originals": [
+        "clas-2023-hl-q10b-390-light-normal-untouched-question.png",
+        "clas-2023-hl-q10b-390-light-normal-untouched-control-1.png",
+        "clas-2023-hl-q10b-390-light-normal-partial-control-1.png",
+        "clas-2023-hl-q10b-390-light-normal-deliberate-zero-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "390-02.png",
+      "originals": [
+        "clas-2023-hl-q10b-390-light-normal-complete-control-1.png",
+        "clas-2023-hl-q10b-390-light-study-untouched-question.png",
+        "clas-2023-hl-q10b-390-light-study-untouched-control-1.png",
+        "clas-2023-hl-q10b-390-light-study-partial-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "390-03.png",
+      "originals": [
+        "clas-2023-hl-q10b-390-light-study-deliberate-zero-control-1.png",
+        "clas-2023-hl-q10b-390-light-study-complete-control-1.png",
+        "clas-2023-hl-q10b-390-dark-normal-untouched-question.png",
+        "clas-2023-hl-q10b-390-dark-normal-untouched-control-1.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "390-04.png",
+      "originals": [
+        "clas-2023-hl-q10b-390-dark-normal-partial-control-1.png",
+        "clas-2023-hl-q10b-390-dark-normal-deliberate-zero-control-1.png",
+        "clas-2023-hl-q10b-390-dark-normal-complete-control-1.png",
+        "clas-2023-hl-q10b-390-dark-study-untouched-question.png"
+      ],
+      "nativePixels": true
+    },
+    {
+      "sheet": "390-05.png",
+      "originals": [
+        "clas-2023-hl-q10b-390-dark-study-untouched-control-1.png",
+        "clas-2023-hl-q10b-390-dark-study-partial-control-1.png",
+        "clas-2023-hl-q10b-390-dark-study-deliberate-zero-control-1.png",
+        "clas-2023-hl-q10b-390-dark-study-complete-control-1.png"
+      ],
+      "nativePixels": true
+    }
+  ]
+}

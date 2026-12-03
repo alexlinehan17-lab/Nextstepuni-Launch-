@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-02T23:30:03.261934+00:00",
-  "currentMain": "ca06b9785bbb5205f5a170639886fb591e6d52e5",
+  "at": "2026-12-02T23:57:01.748002+00:00",
+  "currentMain": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
   "acceptedAdditionSource": "855d3a8258b6a7cc256ce6f5728394cc35415f3c",
   "acceptedRepairSource": "906ea667581b8d7b5072714dedde89b2d982e48a",
   "totalCards": 686,
@@ -14,63 +14,114 @@
   "generatedFiles": "Rebuilt with canonical deck/Atlas/showcase/coverage builders; generated conflicts never hand-merged.",
   "sharedConflictResolution": "Retains both accepted published-allocation and main Politics pending-assessment guards in callbacks, stored results, study review and pending grade UI. Twenty focused suites include both contracts.",
   "localValidation": {
-    "tests": 665,
-    "suites": 20,
+    "tests": 716,
+    "suites": 24,
     "applicationTypes": "PASS",
     "configuredTestTypes": "PASS",
     "scopedLint": "PASS",
     "exitLog": [
       {
-        "at": "2026-12-02T23:00:20.782326+00:00",
-        "step": "test-types",
-        "exitCode": 2
-      },
-      {
-        "at": "2026-12-02T23:06:44.818714+00:00",
+        "at": "2026-12-02T23:52:18.270637+00:00",
         "step": "deck",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:46.610376+00:00",
+        "at": "2026-12-02T23:52:20.085708+00:00",
         "step": "atlas",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:47.712988+00:00",
+        "at": "2026-12-02T23:52:21.140899+00:00",
         "step": "showcase",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:06:48.484461+00:00",
+        "at": "2026-12-02T23:52:21.915694+00:00",
         "step": "baseline",
         "exitCode": 120
       },
       {
-        "at": "2026-12-02T23:07:12.411382+00:00",
+        "at": "2026-12-02T23:52:46.468009+00:00",
         "step": "atlas-presence",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:08:32.956448+00:00",
+        "at": "2026-12-02T23:54:11.518122+00:00",
         "step": "tests",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:09:17.143430+00:00",
+        "at": "2026-12-02T23:54:59.461142+00:00",
         "step": "application-types",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:10:23.208506+00:00",
+        "at": "2026-12-02T23:56:20.645881+00:00",
         "step": "test-types",
         "exitCode": 0
       },
       {
-        "at": "2026-12-02T23:10:24.251820+00:00",
+        "at": "2026-12-02T23:56:21.802084+00:00",
         "step": "lint",
         "exitCode": 0
       }
-    ]
+    ],
+    "beforeNumericIntegration": {
+      "tests": 679,
+      "suites": 21,
+      "applicationTypes": "PASS",
+      "configuredTestTypes": "PASS",
+      "scopedLint": "PASS",
+      "exitLog": [
+        {
+          "at": "2026-12-02T23:52:18.270637+00:00",
+          "step": "deck",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:52:20.085708+00:00",
+          "step": "atlas",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:52:21.140899+00:00",
+          "step": "showcase",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:52:21.915694+00:00",
+          "step": "baseline",
+          "exitCode": 120
+        },
+        {
+          "at": "2026-12-02T23:52:46.468009+00:00",
+          "step": "atlas-presence",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:54:11.518122+00:00",
+          "step": "tests",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:54:59.461142+00:00",
+          "step": "application-types",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:56:20.645881+00:00",
+          "step": "test-types",
+          "exitCode": 0
+        },
+        {
+          "at": "2026-12-02T23:56:21.802084+00:00",
+          "step": "lint",
+          "exitCode": 0
+        }
+      ]
+    },
+    "qualification": "First run715PASS/1allocation-copy precedence failure; original test retained. Specific published-allocation wording now precedes generic numeric guidance; focused59PASS includes that exact assertion and all final-card/shared numeric/Studio callbacks. No repeated tests counted twice.",
+    "numericIntegrationReceipt": "numeric-completeness/integration.json"
   },
   "visualReceipts": [
     {
@@ -110,8 +161,7 @@
     }
   ],
   "remaining": [
-    "Shared same-heading Practice fix #503 accepted and in main",
-    "Latest-head required CI",
+    "Latest-head required CI including exact approved overlay parity",
     "Serialized merge/deploy/public verification"
   ],
   "releaseAccepted": false,
@@ -119,5 +169,55 @@
     "codex/classical-design-qa-20261201",
     "#432"
   ],
-  "all70ChangedCardsScopedVisualAccepted": true
+  "all70ChangedCardsScopedVisualAccepted": true,
+  "sharedPracticeFix": {
+    "pr": 503,
+    "main": "6be1fc048e820bd8aa684c579382a1b2b0e581c1",
+    "all8FilesExactMain": true,
+    "integrationReceipt": "503-integration.json"
+  },
+  "updatedAt": "2026-12-03T08:35:03.799389+00:00",
+  "numericCorrection": {
+    "ownerCommit": "3721e24dc4844ae59f4eb1e41e17f33787237206",
+    "integratedCommit": "c3c73a00a",
+    "resolution": "Combined owner numeric completeness and existing explicit published-allocation/Politics guards; all existing styles and deck objects preserved.",
+    "acceptance": "PASS scoped32case approvednumericreview",
+    "finalDeckCallbacks": "8 PASS",
+    "approvedVisualReceipt": "numeric-completeness/approved-visual-review.json"
+  },
+  "approvedOverlayCorrection": {
+    "at": "2026-12-03T08:17:09.919270+00:00",
+    "ownerCommit": "2889cd0e225902e58fdae0b25bec1585a715c1f9",
+    "integratedCommit": "6aef00b13",
+    "scope": "Exact Classical registry AND eager headings manifest accompany approved overlay. Fullobjects/order/menu/filings/Studio parity remains required for14decks; expected total derived from validated source.",
+    "all686CardsAndSourceAssetsUnchangedFrom": "0c2d7671dc18933f4f9c2990220f15f15baed98f",
+    "combinedCi": "PENDING",
+    "neverMergeQA": true,
+    "successorOwnerCommit": "29c2cd304afcea4cdc2f5332914a9478e6dda76d",
+    "successorIntegratedCommit": "c04991514",
+    "successorReason": "Approved Maths intentionally groups the same headings under Paper1/2. Compare full shared headings/Atlas records and Studio structures; additionally require each actual presentation topic to select its exact filed cards. Retain both presentation hashes and initial raw-menu mismatch.",
+    "priorOwnerFiles": {
+      ".github/workflows/markbank-serving.yml": "2cccd7463e4b1f7f0dffee9ef6b1258bb9d5a35d5fad386f6c9e440ad27d57e2",
+      "scripts/markbank/serving-audit/approved-provenance.test.mjs": "37f6f8897aece31239bc45033050a80e332291fb944801cdd9d4faa0e779edae",
+      "scripts/markbank/serving-audit/approved-source-scope.mjs": "65c205df370f929d900bb044539ab973316ab0d9c953ce973e9f61bab36b7369",
+      "scripts/markbank/serving-audit/capture-source.mjs": "0a18fa1641d4b988514a0b33156b65bfcbdba3c259f8fd5f3e1e658e7ce37738",
+      "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs": "89a572f545be2cb291811fbdf7e904e656e8b5f48df4c6cd97953774d6397885",
+      "scripts/markbank/serving-audit/verify-atlas-approved-provenance.mjs": "073ff392470ebf3ed5392defcebe394e3030369b1c050df5ae1c51faa6862b29"
+    },
+    "exactFinalOwnerFiles": {
+      ".github/workflows/markbank-serving.yml": "2cccd7463e4b1f7f0dffee9ef6b1258bb9d5a35d5fad386f6c9e440ad27d57e2",
+      "scripts/markbank/serving-audit/approved-provenance.test.mjs": "37f6f8897aece31239bc45033050a80e332291fb944801cdd9d4faa0e779edae",
+      "scripts/markbank/serving-audit/approved-source-scope.mjs": "65c205df370f929d900bb044539ab973316ab0d9c953ce973e9f61bab36b7369",
+      "scripts/markbank/serving-audit/capture-source.mjs": "0a18fa1641d4b988514a0b33156b65bfcbdba3c259f8fd5f3e1e658e7ce37738",
+      "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs": "89a572f545be2cb291811fbdf7e904e656e8b5f48df4c6cd97953774d6397885",
+      "scripts/markbank/serving-audit/verify-atlas-approved-provenance.mjs": "073ff392470ebf3ed5392defcebe394e3030369b1c050df5ae1c51faa6862b29"
+    },
+    "localRegressionChecks": {
+      "passed": 18,
+      "failed": 0,
+      "receipt": "approved-provenance-final-18.txt",
+      "sha256": "ef990c6a399b37a97e943fdda5a0dc4bb78be46da54f0ae7f6559243439965d9"
+    },
+    "updatedAt": "2026-12-03T08:35:03.799389+00:00"
+  }
 }

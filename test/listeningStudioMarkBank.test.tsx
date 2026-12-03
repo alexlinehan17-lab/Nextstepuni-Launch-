@@ -118,7 +118,7 @@ describe('Listening Studio', () => {
     expect(within(tabs).getByRole('button', { name: 'Music' })).toBeInTheDocument();
   });
 
-  it('saves a part through Mark Bank\'s own recorder, to the same deck and card', async () => {
+  it.each([undefined, 0, 2])('saves only assessed parts through Mark Bank with numeric award %s', async numericAward => {
     mount([{ subjectName: 'Music', level: 'higher' }]);
     await screen.findByRole('group', { name: 'Music Higher papers' });
     fireEvent.click(within(chosenPaper()).getByRole('button', { name: /^Question 5/ }));
@@ -128,10 +128,20 @@ describe('Listening Studio', () => {
     fireEvent.canPlay(document.querySelector('audio')!);
     fireEvent.click(within(sitting).getByRole('button', { name: 'Mark my answers' }));
     fireEvent.click(within(sitting).getByText('Sean-nós'));
-    fireEvent.click(await within(sitting).findByRole('button', { name: 'Save 1 of 15 to Mark Bank' }));
+    // The four-mark numeric fusion response has no award until it is assessed.
+    // A deliberate zero adds its denominator and records that card as missed.
+    if (numericAward !== undefined) fireEvent.click(within(sitting).getByRole('button', {
+      name: `Award ${numericAward} marks for The scheme prints no answer for this part.`,
+    }));
+    fireEvent.click(await within(sitting).findByRole('button', {
+      name: `Save ${1 + (numericAward ?? 0)} of ${numericAward === undefined ? 11 : 15} to Mark Bank`,
+    }));
 
-    expect(mocks.commitReview).toHaveBeenCalledTimes(1);
+    expect(mocks.commitReview).toHaveBeenCalledTimes(numericAward === undefined ? 1 : 2);
     expect(mocks.commitReview).toHaveBeenCalledWith('student-a', 'music-higher', 'mus-2025-hl-l-q5-a-a', expect.anything(), NOW);
+    if (numericAward !== undefined) expect(mocks.commitReview).toHaveBeenCalledWith(
+      'student-a', 'music-higher', 'mus-2025-hl-l-q5-a-f', expect.anything(), NOW,
+    );
     expect(mocks.track).toHaveBeenCalledWith('practice_attempt_completed', expect.objectContaining({
       source: 'practice', subjectId: 'music', accuracyBand: 'full',
     }));
