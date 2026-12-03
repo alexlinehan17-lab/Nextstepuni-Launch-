@@ -3458,5 +3458,550 @@
     "originalPath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP004EV.pdf",
     "file": "original-pdfs/paper-x-LC008ALP004EV.pdf",
     "sha256": "8edf3c5e755ed97875479c3fe3a2acb62ccbfffc99a83269360b84a469e1313e"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/assessment-contracts.json",
+    "file": "roman-art/assessment-contracts.json",
+    "sha256": "324c029ebc2343422ddb3de59c67a9abd51405d9130c73d29f9bbaf73e18a308"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/audit-25-source-checks.json",
+    "file": "roman-art/audit-25-source-checks.json",
+    "sha256": "8127e22aa87f88cdc3a593dbd5de4e76b2d77ea7bde2c94e9450be5e8612d9fa"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-boundaries-frozen.json",
+    "file": "roman-art/author-boundaries-frozen.json",
+    "sha256": "6bcf9de29267a5816bb623fe9aee2615b817f50304a0364f118c902b8ef0e569"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/author-filings-frozen.json",
+    "file": "roman-art/author-filings-frozen.json",
+    "sha256": "4e4c651acec3d4babb5ed70b6bb783f7492e3a4bfdf6735d7b1f3c6b9d4cd182"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/cards-source-proposal.json",
+    "file": "roman-art/cards-source-proposal.json",
+    "sha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/general-valid-points.png",
+    "file": "roman-art/general-valid-points.png",
+    "sha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/general-valid-points.txt",
+    "file": "roman-art/general-valid-points.txt",
+    "sha256": "32ba867e0feefddc48e36d27d3886333a0f9acaf663beec451a5a93a228b3a96"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-01.png",
+    "file": "roman-art/native-source-review-01.png",
+    "sha256": "3c048f68043f0dfa7dc0d5122e1b978ee17e8045c1640c9191fa3e030089d00b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-02.png",
+    "file": "roman-art/native-source-review-02.png",
+    "sha256": "974bfd6854d7ac34bc09b169b60e00466d45db0ae48e0cf455a0c69d55dfc8dc"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-03.png",
+    "file": "roman-art/native-source-review-03.png",
+    "sha256": "b4164446a5d4a7d5b9c41b23b945507d4f1c93d54026e6458e06cb513ec8b70b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-04.png",
+    "file": "roman-art/native-source-review-04.png",
+    "sha256": "accec7d15c932e63ff439fec1a0fa4668b8dfd0504801fa67da5886e0ff98ed0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-05.png",
+    "file": "roman-art/native-source-review-05.png",
+    "sha256": "4d70206471eb440e875c52c2e4e8d73c46ff2fc18a20514cc35bd3b25e09b691"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/native-source-review-manifest.json",
+    "file": "roman-art/native-source-review-manifest.json",
+    "sha256": "7234e69bbbf4d56de27105c2b02354e217092414f35703cdad8a746fd909fa68"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paper-06.png",
+    "file": "roman-art/paper-06.png",
+    "sha256": "361ef849eded59c4b32f65d85bedd442f48b01754cd88039b0266f8480302733"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paper-06.txt",
+    "file": "roman-art/paper-06.txt",
+    "sha256": "dc8dbd73638954c6e1d8589dcdf88f656c68780b481a7b5d5b7b26ce227f5087"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-04.png",
+    "file": "roman-art/paperx-04.png",
+    "sha256": "bebbd3902d1154d36d2aefbaccd0d320463328e04f26a9893d2de7715c955aa3"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-04.txt",
+    "file": "roman-art/paperx-04.txt",
+    "sha256": "8c24d28753277553aebdfc521500017f09a1e6a8c6c61e86ed8649bb5831a47e"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-05.png",
+    "file": "roman-art/paperx-05.png",
+    "sha256": "ce5bd0418f9bdd89940b0e23778b4fa7203ea6adbfd01da9b16bab97273a782f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/paperx-05.txt",
+    "file": "roman-art/paperx-05.txt",
+    "sha256": "408111e449512d21923193ff518790a41ea88da214883e47c607384a45ccb4b0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-E.png",
+    "file": "roman-art/photo-E.png",
+    "sha256": "0e8a267f13081959c56e09effbd45a3a022d4654c65afd59f0fbcca2ee64cfcd"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-E.txt",
+    "file": "roman-art/photo-E.txt",
+    "sha256": "fe687e9fd80b5eb973df3a8e7b2f6cf4f9e9eba115c46434cd7ccc38d488c30b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-F.png",
+    "file": "roman-art/photo-F.png",
+    "sha256": "4191d0e97d00811ddae659fd731e06b10bc91623242c9f70aba1f8b7c3ee1394"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-F.txt",
+    "file": "roman-art/photo-F.txt",
+    "sha256": "320e37fe3c849eff04a62dcd660b4376417878fffd96964e09143b64759bbba1"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-G.png",
+    "file": "roman-art/photo-G.png",
+    "sha256": "8a30db4db1f2043654beafc553aba5e4add08ade9d2914b2903e41d28caaf00c"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-G.txt",
+    "file": "roman-art/photo-G.txt",
+    "sha256": "448b8c57b1d70c87ff14b5daaf6411bcf94b834f8d5d0f54a10a15754110045a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-H.png",
+    "file": "roman-art/photo-H.png",
+    "sha256": "b6abfc138753bef3ed06705abb1fd109f2366c2970eaa3f1ca493e212f07fdd3"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-H.txt",
+    "file": "roman-art/photo-H.txt",
+    "sha256": "235578c3c88b8ea977f50ffa53315c5789f86a22044c9ddeac43252feac26ad7"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-attribution.png",
+    "file": "roman-art/photo-attribution.png",
+    "sha256": "c4e3bc62da2a4ea67b2ce7bd8a45d3dbb0112a8cc608cb57f2917351264a4bc2"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/photo-attribution.txt",
+    "file": "roman-art/photo-attribution.txt",
+    "sha256": "1f1de2d17fc46e125f50d0808a6534e6a58f9a672813f3bf7ab1905bd3b68d9f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/prepare-proposals.py",
+    "file": "roman-art/prepare-proposals.py",
+    "sha256": "66fd4936a1b7da1b00c96eabd3f29f1f7942b7d5d68c3f5d8276e78770fdbfaf"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/prepare-regions.py",
+    "file": "roman-art/prepare-regions.py",
+    "sha256": "9493d5e0a1a2fa19bd3710c089c9a2d6da5d3ec59b3796fdfeb05af4f3794cb6"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/regions.json",
+    "file": "roman-art/regions.json",
+    "sha256": "5f97de6be32bc67b45da960b7684d5b7c4943d81d55dd2dd2a5d74ec164c59b4"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/review-packet.json",
+    "file": "roman-art/review-packet.json",
+    "sha256": "9c2ee9fd9c086e849b5947fa42843eee577c17a93c2ad0937bc31de464cd93ec"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-03.png",
+    "file": "roman-art/scheme-03.png",
+    "sha256": "3e4f9da9356c1ddc810a3e39978b0b6bd01b1ac25760d512e1e015605b544cb5"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-03.txt",
+    "file": "roman-art/scheme-03.txt",
+    "sha256": "4fcdf5d837e0e5746f7f82ac9888ab9c8d708be9536e8eedcdbb27dcd0e66e14"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-17.png",
+    "file": "roman-art/scheme-17.png",
+    "sha256": "de64be45ac7b2a28c55fb22cbe59249a1278576f79aaa0f82737468805dcf9e2"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-17.txt",
+    "file": "roman-art/scheme-17.txt",
+    "sha256": "d96ff3a53d41b4d718d216dc77d96d9f2e93c5d1bfd02a3f21b9a45f03d28c57"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-18.png",
+    "file": "roman-art/scheme-18.png",
+    "sha256": "a6756496a87e6cd874be5234024a630d92ef1878fd4e5edd7945f6ff941937ae"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-18.txt",
+    "file": "roman-art/scheme-18.txt",
+    "sha256": "2c67628fe55bcec9b94e007651d570daf9a94bd0bc6d28616f88517073d120e8"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-19.png",
+    "file": "roman-art/scheme-19.png",
+    "sha256": "1bd6e2c8520efcde648c667a7a4b0fbf081471fbce453606a86cba753980ab42"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-19.txt",
+    "file": "roman-art/scheme-19.txt",
+    "sha256": "b04c441dfcb28418e01e4002179eac5ab54c7693b27f8bf5b3ca3e2722f3a83b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-20.png",
+    "file": "roman-art/scheme-20.png",
+    "sha256": "a553bdebaeee6d03ef8f96a97898c60702b6c470d50bb626559b95944fcdb30c"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/scheme-20.txt",
+    "file": "roman-art/scheme-20.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-findings.json",
+    "file": "roman-art/source-findings.json",
+    "sha256": "25b53dfb676270ea5200ff3396f52a6305006b2707fc697c84816f49c589c23b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/source-pages.json",
+    "file": "roman-art/source-pages.json",
+    "sha256": "59db949026fdb35a00c765a8a23a5d57127d6ac3c6dc0451c0db760189b09019"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10i-stem.png",
+    "file": "roman-art/t10i-stem.png",
+    "sha256": "952ef042a95c6604a7e4550d32299711c23b97e2cacf1e9b0d7e13673386af95"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10i-stem.txt",
+    "file": "roman-art/t10i-stem.txt",
+    "sha256": "f4264e3c439755c09fa41899995188dcc7e913068ca73301151c3f5bb2badea5"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ia-question.png",
+    "file": "roman-art/t10ia-question.png",
+    "sha256": "ef776f9fb298c2a477c571a15a41a347708ecbad068469845ab8d086e8589914"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ia-question.txt",
+    "file": "roman-art/t10ia-question.txt",
+    "sha256": "916b6826371627471d4f10b46255ecf0fe1cde7e28f7a5a60f1ae77e44bd813a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ia-scheme.png",
+    "file": "roman-art/t10ia-scheme.png",
+    "sha256": "c658ab38255bcde89701bb259b64ab010085062ee496b31b1b3449edfd09af84"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ia-scheme.txt",
+    "file": "roman-art/t10ia-scheme.txt",
+    "sha256": "a531e0a0e6a8fc212240d5da3afafbc566a155a9ccfff5562c4e7cd49690674d"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ib-question.png",
+    "file": "roman-art/t10ib-question.png",
+    "sha256": "70c024e46424b58726104a3ac0cbd9d3ae3a978d92fbc3699ec550fda3b80abc"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ib-question.txt",
+    "file": "roman-art/t10ib-question.txt",
+    "sha256": "cc02072494b16d82c3380362d392d6b0e278dbce618da05a70acb7ca25e3b629"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ib-scheme.png",
+    "file": "roman-art/t10ib-scheme.png",
+    "sha256": "993740e41ce435f8b2c97b19da8dd8e58731ff20f92da28ecdcd0e084160e841"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ib-scheme.txt",
+    "file": "roman-art/t10ib-scheme.txt",
+    "sha256": "74c531fe267e928614bd8bc91df267c0667636febb81ac9521f5e94682f7c655"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ic-question.png",
+    "file": "roman-art/t10ic-question.png",
+    "sha256": "acfbcb12023b475da8fd73571bdba743f4aa0328e337167d801eac4f314d04d5"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ic-question.txt",
+    "file": "roman-art/t10ic-question.txt",
+    "sha256": "802672fc24b54ba589f08a13657d5ad32b15c848b0a9b0aa844a6f4e52e18e8a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ic-scheme.png",
+    "file": "roman-art/t10ic-scheme.png",
+    "sha256": "8aa7246a90aeb6f5d4ef1bc58886ff3ad1c546615b9b96873a5befcf52e5d698"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ic-scheme.txt",
+    "file": "roman-art/t10ic-scheme.txt",
+    "sha256": "81b7c80b076e6beafd9e2cc24cda503ceb19ba8af3a0afbbc4a749ddb96c16ee"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ii-stem.png",
+    "file": "roman-art/t10ii-stem.png",
+    "sha256": "74ed19cbf08badb3733344300fcda50e7d5d8d91766e2641233da8ec99e9d691"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ii-stem.txt",
+    "file": "roman-art/t10ii-stem.txt",
+    "sha256": "718633a5d7b14a8259ec654e63d250e92c51d2634404e13fe6e38c159431a9c0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iia-question.png",
+    "file": "roman-art/t10iia-question.png",
+    "sha256": "f12596fa86de64bde88cbff14b795f48018af0919b13ba181d20d00c5cdae85f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iia-question.txt",
+    "file": "roman-art/t10iia-question.txt",
+    "sha256": "347466382d281024ac602637c091ca0fb53cefa8dae3132631c729b7eaf41cd0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iia-scheme.png",
+    "file": "roman-art/t10iia-scheme.png",
+    "sha256": "294fdaf035ae3c8995fbf627e646384aa47105a77e9240f13852191ef395bfac"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iia-scheme.txt",
+    "file": "roman-art/t10iia-scheme.txt",
+    "sha256": "9e43fe9afd32d32b58d5b810db7ae841f9354597cf82aee41f9287004b7563a1"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iib-question.png",
+    "file": "roman-art/t10iib-question.png",
+    "sha256": "e771d7ac050c772cc5dd7dca7debb8837841a2160d8f7ad9ba4f1cc33bce2f98"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iib-question.txt",
+    "file": "roman-art/t10iib-question.txt",
+    "sha256": "3b82c6d573820e5186b459c2ad99ec38643a18c2f80fcbe2d05420b5fa64797c"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iib-scheme.png",
+    "file": "roman-art/t10iib-scheme.png",
+    "sha256": "9ca2896259c163f43976681c3179e379f9e82bd01ef6a54321cb667c053beebb"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iib-scheme.txt",
+    "file": "roman-art/t10iib-scheme.txt",
+    "sha256": "8376a9d906b781ec99795a4681c1428049053980c3ec85a12113c6d52dbe9dbe"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iic-question.png",
+    "file": "roman-art/t10iic-question.png",
+    "sha256": "978a0f6b4d81594e07deb4e6ce138df088a89121748afbd6318785f1f58137b4"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iic-question.txt",
+    "file": "roman-art/t10iic-question.txt",
+    "sha256": "eb0440cc3e04a447aa8901b2a45febc8204c6357da91fc93b75d04e49ca5c0fa"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iic-scheme.png",
+    "file": "roman-art/t10iic-scheme.png",
+    "sha256": "fe665805a814e1776992a206114e93b9f929f3ab5883f5dda821f949150d1853"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iic-scheme.txt",
+    "file": "roman-art/t10iic-scheme.txt",
+    "sha256": "ce9f59acc1c0bf438f1a14eae6f3cd88933acad8184754a71532293850ccbbe4"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iid-question.png",
+    "file": "roman-art/t10iid-question.png",
+    "sha256": "faee5632b199fde32eef5800a9ce343268876d93ce996865fa81b0aa30320fea"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iid-question.txt",
+    "file": "roman-art/t10iid-question.txt",
+    "sha256": "7970a0c6976a4cab1dc481d7e54ad0aa03f6e4fedd1bde2ba4bd91d2d8ac0d11"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iid-scheme.png",
+    "file": "roman-art/t10iid-scheme.png",
+    "sha256": "c2db0f66081d502af498bdb808162b8e05265d86b4d1e223173ec8451397c037"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iid-scheme.txt",
+    "file": "roman-art/t10iid-scheme.txt",
+    "sha256": "fcffbdffa442848ac22e9f40e6677bdad6aee132cb7f053dd8f53a26a4d408c0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iii-stem.png",
+    "file": "roman-art/t10iii-stem.png",
+    "sha256": "88f71c7b557ce4147fa085e4bf6b8f640d493c91bb0988997eacc7d18a3c154c"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iii-stem.txt",
+    "file": "roman-art/t10iii-stem.txt",
+    "sha256": "5c2852ed48929d47c80ed2c61daf2d7b80bf56e3c35436186bab0d44bfc8f97a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiia-question.png",
+    "file": "roman-art/t10iiia-question.png",
+    "sha256": "4be3470ffea13ab8205b4ba6e49f8a58e4e290f2a7e700157d77971adbfa073f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiia-question.txt",
+    "file": "roman-art/t10iiia-question.txt",
+    "sha256": "4f97ea79cc385a6a1ef04c5f600aea05135f70f60d3cdfdfb7a12de8a4d165b6"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiia-scheme.png",
+    "file": "roman-art/t10iiia-scheme.png",
+    "sha256": "ac0d61f90f380c2668bb404cc6da6f4d1f96ea82e7bbf4c223f19f6a19861e9d"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiia-scheme.txt",
+    "file": "roman-art/t10iiia-scheme.txt",
+    "sha256": "3177b55676d3ed3ff86d4b35a2030e2cbae1dcdd6bc61340caeb6dfa97916063"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiib-question.png",
+    "file": "roman-art/t10iiib-question.png",
+    "sha256": "3ba8ad9ab06df137fbc8544f9ea7a78ce327766cbf5bb401382ccbf4ec63a5fd"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiib-question.txt",
+    "file": "roman-art/t10iiib-question.txt",
+    "sha256": "2f8357f0351936c36cb8e1cdaeb2572e0f3b876e4555b1aa3c8e6c7627bb29e0"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiib-scheme.png",
+    "file": "roman-art/t10iiib-scheme.png",
+    "sha256": "506d20ea9b53ab9adfc5024c0c9aac6191c3c91e9994fe487b5026934d9cc6b6"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiib-scheme.txt",
+    "file": "roman-art/t10iiib-scheme.txt",
+    "sha256": "0c7bd36bd787c7324c0d9a0108dee3c5ab1ec3cef3bad83f1d07772d0984544b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiic-question.png",
+    "file": "roman-art/t10iiic-question.png",
+    "sha256": "e98f1862ab0462ac632541db041f73b88e0e64129f3dc854f529f8f1ded755a4"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiic-question.txt",
+    "file": "roman-art/t10iiic-question.txt",
+    "sha256": "1e43bdd719b504ac3748f846856a1fd719338f11fb447f06b1b068f8120d815f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiic-scheme.png",
+    "file": "roman-art/t10iiic-scheme.png",
+    "sha256": "679a7c1015bf96bcd827375896ebf4d8a00cef4c57e088a17e10380e83e1ec4e"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiic-scheme.txt",
+    "file": "roman-art/t10iiic-scheme.txt",
+    "sha256": "e5f38f48deb3d69c019d06951a18d04a32d10df82eb917566ee46fe3c2ed05ef"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiid-question.png",
+    "file": "roman-art/t10iiid-question.png",
+    "sha256": "36ffa7633b70e4b6c8b6b1e965e3e58da4bee135356570e34a3fffc840ed5e2f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiid-question.txt",
+    "file": "roman-art/t10iiid-question.txt",
+    "sha256": "9a73352b93497b7b367fe8fc9b734b7e10c89a08c6d96791d70956b2ed548cf8"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiid-scheme.png",
+    "file": "roman-art/t10iiid-scheme.png",
+    "sha256": "2ed12b7b61fc945bd878330ee1d0e433d2389d118007c084b23be949ed23b6e4"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iiid-scheme.txt",
+    "file": "roman-art/t10iiid-scheme.txt",
+    "sha256": "a0691c53c937c0086684a81b30eb94ae5471c4a7822da1cccc2820351bcce266"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iv-stem.png",
+    "file": "roman-art/t10iv-stem.png",
+    "sha256": "b3953775694a5e5b787473bd0f30125685dd9cfdb207d0dfb9a9a30041798f35"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iv-stem.txt",
+    "file": "roman-art/t10iv-stem.txt",
+    "sha256": "39fa2d474779e4558149fd500af7d3b96d0698f9c0b64a9df504dc05c74f148b"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iva-question.png",
+    "file": "roman-art/t10iva-question.png",
+    "sha256": "7e9eba7f2294cb2287fa868eaafcee1188c61000e868fc0ccffdf23167a7eee2"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iva-question.txt",
+    "file": "roman-art/t10iva-question.txt",
+    "sha256": "6a09235a72f386bc68ff2f6eadce683159bcd47534cc78baca0ea85bc5ff8e2f"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iva-scheme.png",
+    "file": "roman-art/t10iva-scheme.png",
+    "sha256": "1ece9f5967424803c6a067d5605489a25717f277add28aef2b230d0ba94c11c5"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10iva-scheme.txt",
+    "file": "roman-art/t10iva-scheme.txt",
+    "sha256": "86d57f2ef6ce13cc72823417df5ef150df4a70b1e3aea55cb6f0a707a0220f31"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivb-question.png",
+    "file": "roman-art/t10ivb-question.png",
+    "sha256": "200715d2ecbf45a7110450f94fe1a676cb09a7432cbc16a9c0f3086e38a7ea69"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivb-question.txt",
+    "file": "roman-art/t10ivb-question.txt",
+    "sha256": "e2d59a5aef74d358047851d659299189a16aa0281c5cf8f205e0ca857a3e1c4a"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivb-scheme.png",
+    "file": "roman-art/t10ivb-scheme.png",
+    "sha256": "bb654a08c3e66d3b2b24cd42c4b0ee703dea2d2075c07455181900225d089570"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivb-scheme.txt",
+    "file": "roman-art/t10ivb-scheme.txt",
+    "sha256": "fd4e8cb34339cccab1091589eaf3258ef9500bb5f9ff145819939b425d91900d"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivc-question.png",
+    "file": "roman-art/t10ivc-question.png",
+    "sha256": "9ba291dea2416d62902209e552af173290df2d57a0647535a31a99e94e199fae"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivc-question.txt",
+    "file": "roman-art/t10ivc-question.txt",
+    "sha256": "54da7ed69be3fd2184bcc317fbe411bdabf6df05389b2a493358b1e27c551936"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivc-scheme.png",
+    "file": "roman-art/t10ivc-scheme.png",
+    "sha256": "ce90f8c956fd01b0eeca939d6871d4985c92994d79fbd21e466a25bf2b3ac43d"
+  },
+  {
+    "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-roman-art-next-20261203/t10ivc-scheme.txt",
+    "file": "roman-art/t10ivc-scheme.txt",
+    "sha256": "831bb5da943f485e3ca122e33772f887ac47e14afcc17de9836b2e3a4c0badad"
   }
 ]

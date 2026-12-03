@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T18:40:02.932786+00:00",
+  "at": "2026-12-03T19:21:34.225659+00:00",
   "status": "PORTABLE_SOURCE_CHECKPOINT_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
   "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
   "packets": [
@@ -66,11 +66,19 @@
       "sourceOnly": true,
       "independentSourceReview": "Pending concrete independent reconciliation",
       "runtimeImported": false
+    },
+    {
+      "topic": "roman-art",
+      "tasks": 14,
+      "sourceProposalSha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28",
+      "sourceOnly": true,
+      "independentSourceReview": "Pending concrete independent reconciliation",
+      "runtimeImported": false
     }
   ],
-  "proposedTasks": 64,
-  "sourceArtifacts": 692,
-  "sourceManifestSha256": "f8605fa184c6608a1dbb3556c63ada7c9c3d7a91c338db95e7f9f2ee6143ae12",
+  "proposedTasks": 78,
+  "sourceArtifacts": 801,
+  "sourceManifestSha256": "00e6e61573ee096c810b5fefb8d76d4cf7b50431e2571d9122f91ad9bcfb656c",
   "sourceOnly": true,
   "noSubjectCompletionClaim": true,
   "remaining": [
@@ -79,7 +87,13 @@
     "Epic voyages notation12,12,12,14(4+3/4+3) andminor-pointcredit assessment contract held.",
     "Greekart Charioteer0/2/3/5 remainsprovisional until independentsemanticreconciliation.",
     "Every imported task requires canonical/runtime/approved-design/latestmainCI andserializedowner+peerlive.",
-    "Topic10 original Romanart fullsource review notstarted; no2011papercompletionclaim."
+    "Roman Art fourteen source proposals, comparison discovery tags and five urban/art discovery gaps require independent source review. No2011paper/runtimecompletionclaim."
   ],
-  "portability": "All listed files byte-identical copied; manifest maps original absolute paths to portable paths. OriginalPDFs included once. Historical scripts retain original absolute paths as evidence; verification uses onlyrelative packaged paths."
+  "portability": "All listed files byte-identical copied; manifest maps original absolute paths to portable paths. OriginalPDFs included once. Historical scripts retain original absolute paths as evidence; verification uses onlyrelative packaged paths.",
+  "previousCheckpoint": {
+    "head": "0cc29135330b21fecdc5e15d139cdf19f722b401",
+    "checkpointSha256": "93a3eb69f385a8ac14f89c6186c58b63016c7f08a290baa6d8e13104fcbef330",
+    "sourceManifestSha256": "f8605fa184c6608a1dbb3556c63ada7c9c3d7a91c338db95e7f9f2ee6143ae12",
+    "all692PriorArtifactsPreservedByteExact": true
+  }
 }

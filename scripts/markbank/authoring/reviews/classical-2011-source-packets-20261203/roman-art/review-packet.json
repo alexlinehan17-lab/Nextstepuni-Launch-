@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-03T19:20:21.649312+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_INDEPENDENT_RECONCILIATION_REQUIRED",
+  "tasks": 14,
+  "optionalPracticeMarks": 200,
+  "originalWholePaperMarks": 300,
+  "proposalSha256": "f774839633a028b6458e493c565b45bb77e331fe57534e488ca87d8d7994ca28",
+  "sourceRegionsSha256": "5f97de6be32bc67b45da960b7684d5b7c4943d81d55dd2dd2a5d74ec164c59b4",
+  "authorBoundaryFreezeSha256": "6bcf9de29267a5816bb623fe9aee2615b817f50304a0364f118c902b8ef0e569",
+  "authorFilingFreezeSha256": "4e4c651acec3d4babb5ed70b6bb783f7492e3a4bfdf6735d7b1f3c6b9d4cd182",
+  "allocationContractsSha256": "324c029ebc2343422ddb3de59c67a9abd51405d9130c73d29f9bbaf73e18a308",
+  "all25SourceCategoriesReviewed": true,
+  "runtimeImported": false,
+  "controlGate": "Independent source, shared descriptor allocation/partial identity/whole criterion controls, discovery taxonomy gaps and own approved UI checks remain. No release or subject completion claim."
+}
