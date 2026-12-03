@@ -1,0 +1,9 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Nextstepuni-MarkBank-Audit-Fixes-20261130
+
+
+ Test Files  1 passed (1)
+      Tests  57 passed (57)
+   Start at  18:35:00
+   Duration  3.49s (transform 985ms, setup 58ms, import 2.15s, tests 769ms, environment 452ms)
+

@@ -1,0 +1,199 @@
+{
+  "at": "2026-12-03T17:48:17.880220+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2022-hl-deferred-q5(b)",
+  "finding": "Complete Ash Ltd accounts/comparisons/current share price plus exact given turnover clause and own (b) report/40 retained. Own guidance17 and18 ends after complete unpriced Investment Policy; exclude (c) limitations/10. Preserve all original guidance and the existing explicit correction for misplaced comparison years, debenture maturity and share-price date; no silent amendment to PDF.",
+  "crops": [
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "page": 10,
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "rect": [
+        52,
+        94,
+        574,
+        757
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.08736266,
+          0.11163895,
+          0.96434936,
+          0.89904988
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-paper-10-common-context.png",
+      "imageSha256": "05fc8128e7fc09480de098f45d8ee3306fd3f223b53696350909e3bc8629fbc1",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "kind": "given-stock-turnover",
+      "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "page": 11,
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "rect": [
+        241.89798889160156,
+        108,
+        510.4612121582031,
+        126
+      ],
+      "region": {
+        "p": 11,
+        "r": [
+          0.406401,
+          0.12826603,
+          0.85760095,
+          0.14964371
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-paper-11-given-stock-turnover.png",
+      "imageSha256": "c82284eeb0322324bd30e3f515e118f024db9f26f7e6d3ba304dae914d67cd1a",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "page": 11,
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "rect": [
+        80,
+        225,
+        547,
+        273
+      ],
+      "region": {
+        "p": 11,
+        "r": [
+          0.13440409,
+          0.2672209,
+          0.91898798,
+          0.32422803
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-paper-11-own-b.png",
+      "imageSha256": "8a56a86738cd9eebb652093b5236e152a8b7dbb65071b91d278608549d71f7f6",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "page": 17,
+      "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "rect": [
+        66,
+        42,
+        551,
+        761
+      ],
+      "region": {
+        "p": 17,
+        "r": [
+          0.11088338,
+          0.04988124,
+          0.92570819,
+          0.90380048
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-scheme-17-own-b-start.png",
+      "imageSha256": "4142435e2025041fb09c06afd70a96d00aecda241fd20f08db8f2f2d33a3b9c3",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "page": 18,
+      "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "rect": [
+        66,
+        55,
+        547,
+        342
+      ],
+      "region": {
+        "p": 18,
+        "r": [
+          0.11088338,
+          0.06532067,
+          0.91898798,
+          0.40617577
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-scheme-18-own-b-end.png",
+      "imageSha256": "a0fd79c85441f4a89c0cd3d664168314d638f7854295bd44254e22ffddd0fb46",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    2,
+    7,
+    7,
+    7,
+    7,
+    5,
+    5
+  ],
+  "markingGuidePagesRetained": [],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2022-hl-deferred-paper-10",
+      "source": {
+        "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+        "page": 10,
+        "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+        "cards": [
+          "acc-2022-hl-deferred-q5(b)"
+        ]
+      },
+      "imageSha256": "b3f4cd9fe65cf5c0a0c0fa223b0625bbf8fd78c0e881a66e8f3343d346b37dd7",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-paper-11",
+      "source": {
+        "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+        "page": 11,
+        "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+        "cards": [
+          "acc-2022-hl-deferred-q5(b)"
+        ]
+      },
+      "imageSha256": "69885c68ed81a68872105afca3f57538f2c82406b5f937235aa094e89f38aed2",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-scheme-17",
+      "source": {
+        "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+        "page": 17,
+        "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+        "cards": [
+          "acc-2022-hl-deferred-q5(b)"
+        ]
+      },
+      "imageSha256": "bafd9485533095640018c1ce48ed6800f39cffe343a038f96ce77101c7a3c57d",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-scheme-18",
+      "source": {
+        "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+        "page": 18,
+        "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+        "cards": [
+          "acc-2022-hl-deferred-q5(b)"
+        ]
+      },
+      "imageSha256": "63237a8b7c4e0c979173bd3e66d5cc5488c58a44260f695112f7cf4fd80b8d16",
+      "actuallyViewed": true
+    }
+  ]
+}

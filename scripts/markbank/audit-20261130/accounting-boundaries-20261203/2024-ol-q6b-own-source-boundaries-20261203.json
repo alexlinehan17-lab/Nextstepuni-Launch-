@@ -1,0 +1,158 @@
+{
+  "at": "2026-12-03T18:28:50.291836+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2024-ol-q6(b)",
+  "finding": "Complete Davy comparative balance sheets and profit/loss context, exact own instruction and all six required headings retained. Whole own65-mark cash-flow statement includes five priced headings, unpriced Financing heading and unpriced intermediate outflow, and the shared debenture/net-financing six-mark row. Separate(a)30 and(c)5 source allocations excluded. Existing Rush/Davy source-name note preserved.",
+  "crops": [
+    {
+      "id": "acc-2024-ol-q6(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2024/LC032GLP000EV.pdf",
+      "page": 12,
+      "pdfSha256": "b2b5dbd661709230c8f847543bc25320c08273d5a66ceeef4dd1da9d9b94159b",
+      "rect": [
+        52,
+        55,
+        543,
+        740
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.08736266,
+          0.06532067,
+          0.91226778,
+          0.87885986
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2024-ol-paper-12-common-context.png",
+      "imageSha256": "bc3d6d18286aabf5a786cbbd7caaec8644c6aaf6cbc12455ca7d0fe33308e32c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2024-ol-q6(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2024/LC032GLP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "b2b5dbd661709230c8f847543bc25320c08273d5a66ceeef4dd1da9d9b94159b",
+      "rect": [
+        61,
+        111,
+        543,
+        276
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.10248312,
+          0.13182898,
+          0.91226778,
+          0.32779097
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2024-ol-paper-13-own-b.png",
+      "imageSha256": "169c8b89adb5f5c438fd04be9ee1768f90b451c77b4601b4895e187d69dbc59f",
+      "actualView": true
+    },
+    {
+      "id": "acc-2024-ol-q6(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+      "rect": [
+        74,
+        237,
+        518,
+        604
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.12432379,
+          0.28147268,
+          0.8702665,
+          0.71733967
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2024-ol-scheme-14-own-b.png",
+      "imageSha256": "5059d96786d0e534d2abfd6e3fd44a24327ca275b6e68a557e552f45d1ad5e5b",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    2,
+    6,
+    2,
+    6,
+    2,
+    8,
+    2,
+    8,
+    2,
+    6,
+    6,
+    6,
+    6,
+    3
+  ],
+  "markingGuidePagesRetained": [
+    19
+  ],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2024-ol-paper-12",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2024/LC032GLP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "b2b5dbd661709230c8f847543bc25320c08273d5a66ceeef4dd1da9d9b94159b",
+        "cards": [
+          "acc-2024-ol-q6(b)"
+        ]
+      },
+      "imageSha256": "b1d97e2671a0f5b54c298addbb5104b79aca63fdcac52febd1e74b0e364eee18",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2024-ol-paper-13",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2024/LC032GLP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "b2b5dbd661709230c8f847543bc25320c08273d5a66ceeef4dd1da9d9b94159b",
+        "cards": [
+          "acc-2024-ol-q6(b)"
+        ]
+      },
+      "imageSha256": "591b4f442f4568747964dabac44f9e7a1f307d3867e8b65e9bbc369c23f91706",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2024-ol-scheme-14",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+        "cards": [
+          "acc-2024-ol-q6(b)"
+        ]
+      },
+      "imageSha256": "745dc8f92218f5223521782d1adca5743fc2300a0c4c976c4b4722466349d484",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2024-ol-scheme-19",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2024/LC032GLP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "ce810360d581e0f5f7c5a26cbebed775ab08883250a2c992ad4b301ddbf8c3cf",
+        "cards": [
+          "acc-2024-ol-q6(b)"
+        ]
+      },
+      "imageSha256": "ab05f93459370155f26986066673ca5cca7c757ee84afee031ac8e288462b9e3",
+      "actuallyViewed": true
+    }
+  ]
+}

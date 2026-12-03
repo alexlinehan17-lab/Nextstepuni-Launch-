@@ -1,0 +1,240 @@
+{
+  "at": "2026-12-03T18:28:50.295581+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2026-hl-q5(b)",
+  "finding": "Complete Power current/comparative financial data, share price and given two-month/30-percent credit terms retained; own debenture-holder assessment remains exact. Both complete own40-mark pages retained including alternative liquidity interpretations, all sector discussion and conclusion. Source text preserved without silent correction.",
+  "crops": [
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 12,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        43,
+        99,
+        548,
+        774
+      ],
+      "region": {
+        "p": 12,
+        "r": [
+          0.0722422,
+          0.1175772,
+          0.92066803,
+          0.9192399
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-12-common-context.png",
+      "imageSha256": "75f6be5506a0cd96fd4d049a74540beed92e9d1ce122073dbe43a4d7a7170913",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "additional-given-credit-terms-first-line",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        189.6,
+        86,
+        528,
+        101.5
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.3185377,
+          0.10213777,
+          0.88706701,
+          0.12054632
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-13-additional-given-credit-terms-first-line.png",
+      "imageSha256": "1c32e3b61ef9b674929fdedfeb2e0683e626c4f05163bfc0d19be6da34c79e03",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "additional-given-credit-terms-second-line",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        101,
+        101.6,
+        210,
+        117
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.16968517,
+          0.12066508,
+          0.35281074,
+          0.13895487
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-13-additional-given-credit-terms-second-line.png",
+      "imageSha256": "fef689ff614c57e5c9bb02b3f0b3dd62cca78682555607b0614a10c9b93765d5",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+      "rect": [
+        43,
+        217,
+        528,
+        262
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.0722422,
+          0.25771971,
+          0.88706701,
+          0.3111639
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-paper-13-own-b.png",
+      "imageSha256": "5817f37a81912f720729c3d92e1127e9d0691688ebbb59c0e89396319a5ce58c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "page": 18,
+      "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "rect": [
+        68,
+        48,
+        536,
+        757
+      ],
+      "region": {
+        "p": 18,
+        "r": [
+          0.11424348,
+          0.05700713,
+          0.90050742,
+          0.89904988
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-scheme-18-own-b.png",
+      "imageSha256": "1edf94ccb59076c89363b9dafc561e6a47320ec973f25a229d7470ae5aa8a527",
+      "actualView": true
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "kind": "own-b-continuation",
+      "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+      "rect": [
+        68,
+        48,
+        539,
+        549
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.11424348,
+          0.05700713,
+          0.90554757,
+          0.652019
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2026-hl-scheme-19-own-b-continuation.png",
+      "imageSha256": "c55624eed3e7f4a7ca43fc00ddedd15240374be52236af2ea873dacaeda3333d",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    7,
+    5,
+    6,
+    8,
+    6,
+    5,
+    3
+  ],
+  "markingGuidePagesRetained": [
+    35
+  ],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2026-hl-paper-12",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+        "cards": [
+          "acc-2026-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "26be39406d63aacf654aaa6eba1c73172c95607bbb89d98e353081e8265ff34b",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-paper-13",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2026/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "b5af4fb82c347e903fe90428fd808fcaa9548e7c0393fafdf08ad92ee1140f9f",
+        "cards": [
+          "acc-2026-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "d522dbf97d1c324fa9edab8cbf26206f52f6341a015a75421135b96f00a0e279",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-scheme-18",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+        "page": 18,
+        "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+        "cards": [
+          "acc-2026-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "e79eb0d7fde6698a7754545b2398c0550696a59d2e2a92f6b74f22612aa6a5f2",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-scheme-19",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+        "cards": [
+          "acc-2026-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "9acd4bf25b089589b92795632e18ac940a555fb7de96339f4f1890f3405354a7",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2026-hl-scheme-35",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2026/LC032ALP000EV.pdf",
+        "page": 35,
+        "pdfSha256": "4a31bff8ba9127b0051c41ee81165cad7b46634e739e9f0643082b08c1e7b59b",
+        "cards": [
+          "acc-2026-hl-q5(b)",
+          "acc-2026-hl-q8(d)"
+        ]
+      },
+      "imageSha256": "fcd007fdf08f206c4574a65ee249b02f91c3bc4e341b147ec9f9c8d48ec13fa3",
+      "actuallyViewed": true
+    }
+  ]
+}

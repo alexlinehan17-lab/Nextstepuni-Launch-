@@ -1,0 +1,339 @@
+{
+  "at": "2026-12-03T17:23:36.185374+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "crops": [
+    {
+      "id": "acc-2014-hl-q3(a)-notes",
+      "kind": "whole-context-and-parent-ask",
+      "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "page": 4,
+      "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "rect": [
+        48,
+        25,
+        548,
+        700
+      ],
+      "region": {
+        "p": 4,
+        "r": [
+          0.08064246,
+          0.02969121,
+          0.92066803,
+          0.83135392
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-paper-04-whole-context-and-parent-ask.png",
+      "imageSha256": "febac40fa63b97dd12d3b44da6b9976f42c4f0ed476300835f6cfb8804662b0d",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q3(a)-notes",
+      "kind": "own-four-notes",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "page": 10,
+      "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "rect": [
+        68,
+        24,
+        548,
+        706
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.11424348,
+          0.02850356,
+          0.92066803,
+          0.83847981
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-scheme-10-own-four-notes.png",
+      "imageSha256": "6c4980530a0a4a00887609352d5953cd674498a7fc61b5b30a4110d89492bf02",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q3(a)-notes",
+      "kind": "associated-unpriced-workings",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "rect": [
+        85,
+        349,
+        510,
+        495
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.14280435,
+          0.41448931,
+          0.85682609,
+          0.58788599
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-scheme-09-associated-unpriced-workings.png",
+      "imageSha256": "bc33b76173ac8f4ab04c67c1e30da52c02a84c68e4a7b03ea5534271ea917717",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "rect": [
+        48,
+        80,
+        552,
+        584
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.08064246,
+          0.09501188,
+          0.92738824,
+          0.6935867
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-paper-06-common-context.png",
+      "imageSha256": "5fef3154e3c8aa8cbbbe89899fe016309f54fa3f5e0016b9b656426ac15b4d48",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "rect": [
+        75,
+        695,
+        565,
+        739
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.12600384,
+          0.82541568,
+          0.9492289,
+          0.87767221
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-paper-06-own-b.png",
+      "imageSha256": "f318f3dedb23323745b973baecf0a4a570ffc7626bebbdb1d63a83f070916eab",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "rect": [
+        68,
+        20,
+        550,
+        654
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.11424348,
+          0.02375297,
+          0.92402814,
+          0.77672209
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-scheme-13-own-b.png",
+      "imageSha256": "74da3745f3eed0d235286f3e99fbccd267e54d9b16e80b4077ab1f86d3fa03e2",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q5(c)",
+      "kind": "own-c",
+      "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+      "rect": [
+        75,
+        746,
+        564,
+        774
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.12600384,
+          0.88598575,
+          0.94754885,
+          0.9192399
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-paper-06-own-c.png",
+      "imageSha256": "b65b8fb73bae46624a1409f7d83ac8c1e08be1fdf68eff07d1ffc3943af784e3",
+      "actualView": true
+    },
+    {
+      "id": "acc-2014-hl-q5(c)",
+      "kind": "own-c",
+      "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+      "rect": [
+        40,
+        668,
+        550,
+        789
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.06720205,
+          0.79334917,
+          0.92402814,
+          0.93705463
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2014-hl-scheme-13-own-c.png",
+      "imageSha256": "5c7c09c726e741cd4d8fef88fa4e929c1ca81169c08fd62acdecb9c1a743f4b3",
+      "actualView": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "acc-2014-hl-q3(a)-notes",
+      "publishedAllocation": [
+        4,
+        2,
+        2,
+        7
+      ],
+      "finding": "Retain all Danner figures/adjustments and exact parent (a) instruction, including its printed 51 marks. Existing task focus clearly scopes practice to all four notes at the separately published 15 marks. Own scheme is complete notes page 10 plus the unpriced Workings section of page 9; exclude the separate 36-mark P&L scoring and (b) 9-mark answers. Preserve the source financial-assets total 280,000 and existing explicit arithmetic correction to 320,000."
+    },
+    {
+      "id": "acc-2014-hl-q5(b)",
+      "publishedAllocation": [
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        2
+      ],
+      "finding": "Retain complete Shannon financial accounts/comparison ratios and exact 40-mark loan advice question. Own scheme page 13 ends through Conclusion [2], before (c). Remove the appended whole 50-mark (a) page 12; required values are included in complete (b) guidance."
+    },
+    {
+      "id": "acc-2014-hl-q5(c)",
+      "publishedAllocation": [
+        5,
+        5
+      ],
+      "finding": "Retain complete common Shannon context plus own liquidity/solvency question. Scheme page 13 only (c) title, 10-mark total, both definitions, ratio guidance and two [5] allocations."
+    }
+  ],
+  "generalGuidance": "Retain exact full PDF page 3 for all three tasks. Its final own-figure paragraph is itself unfinished in the original (ends in); PDF page 4 begins Question 1, so do not invent a completion or import another year.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2014-hl-paper-04",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+        "page": 4,
+        "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+        "cards": [
+          "acc-2014-hl-q3(a)-notes"
+        ]
+      },
+      "imageSha256": "6cb4e4d3081bfdf65c01973160dcb003d6af6b3df838238e6c90a2ba6f4d0196",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-scheme-10",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+        "page": 10,
+        "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+        "cards": [
+          "acc-2014-hl-q3(a)-notes"
+        ]
+      },
+      "imageSha256": "48398931203b9f728a7d62e92c11001922b988a0c1d3d003d83c670e22519de3",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-scheme-09",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+        "page": 9,
+        "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+        "cards": [
+          "acc-2014-hl-q3(a)-notes"
+        ]
+      },
+      "imageSha256": "48e1bf889f375d85779fe4b825cab47736644fe9f39978610144aa854579a721",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-scheme-03",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+        "page": 3,
+        "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+        "cards": [
+          "acc-2014-hl-q3(a)-notes",
+          "acc-2014-hl-q5(b)",
+          "acc-2014-hl-q5(c)"
+        ]
+      },
+      "imageSha256": "4d571f1c638592e84e8336aa823029060acc4d136660cf410113cc9e83704be5",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-paper-06",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2014/LC032ALP000EV.pdf",
+        "page": 6,
+        "pdfSha256": "d97085be7186b19cdd47f80fdc53b8b1f9cdee5560164f693dae47404b678b06",
+        "cards": [
+          "acc-2014-hl-q5(b)",
+          "acc-2014-hl-q5(c)"
+        ]
+      },
+      "imageSha256": "ceccb5d7b831b01d6146ecd88188f9d6aa2c6c2b4ecc2723c5d35e2e892e68fa",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+        "cards": [
+          "acc-2014-hl-q5(b)",
+          "acc-2014-hl-q5(c)"
+        ]
+      },
+      "imageSha256": "cffc29a488f621aa90889b7f29871636cde519f0490572fd8fd7ceb79ff95557",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2014-hl-scheme-12",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
+        "page": 12,
+        "pdfSha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
+        "cards": [
+          "acc-2014-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "69254e85efc35871ad90befd099da0aa9cf905d78f33f14e7529f0d946991e5d",
+      "actuallyViewed": true
+    }
+  ]
+}

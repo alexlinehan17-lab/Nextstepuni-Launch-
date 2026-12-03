@@ -1,0 +1,197 @@
+{
+  "at": "2026-12-03T17:15:42.739867+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2012-hl-q5(b)",
+  "finding": "Retain the complete Glas plc 2011 financial accounts, projected 2012 ratios, share-capital information, market price and exact 35-mark (b) question. Exclude the commands and answers for (a) and (c). Retain the separately supplied 2010 gross-profit percentage as factual context without the (c) command.",
+  "crops": [
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "rect": [
+        45,
+        80,
+        560,
+        586
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.0756023,
+          0.09501188,
+          0.94082865,
+          0.695962
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2012-hl-paper-06-common-context.png",
+      "imageSha256": "90866009571952524c373f81f2dab3f68a1dae9e6435f62acff67264f3dc18ed",
+      "actualView": true
+    },
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "kind": "additional-given-fact",
+      "source": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "rect": [
+        103,
+        722,
+        322,
+        739
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.17304527,
+          0.85748219,
+          0.54097647,
+          0.87767221
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2012-hl-paper-06-additional-given-fact.png",
+      "imageSha256": "28461661e8aa6656479cb719c755e2dbe707023a8547358931b6e29edc71d14c",
+      "actualView": true
+    },
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "kind": "own-b",
+      "source": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+      "page": 6,
+      "pdfSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+      "rect": [
+        67,
+        684,
+        561,
+        716
+      ],
+      "region": {
+        "p": 6,
+        "r": [
+          0.11256343,
+          0.81235154,
+          0.9425087,
+          0.85035629
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2012-hl-paper-06-own-b.png",
+      "imageSha256": "a0995c646a17797d0f595087278eb1a216fcd5467ae3a0c106a6833531fef583",
+      "actualView": true
+    },
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "kind": "own-b-start",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "rect": [
+        53,
+        430,
+        531,
+        733
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.08903433,
+          0.51075555,
+          0.89202319,
+          0.87066005
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2012-hl-scheme-13-own-b-start.png",
+      "imageSha256": "f3147e2eb8fd17bc37b09f19d0f307b6ab00bd19135b25f6aeac8ccbaa4dc924",
+      "actualView": true
+    },
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "kind": "own-b-end",
+      "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+      "rect": [
+        80,
+        53,
+        550,
+        416
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.13439144,
+          0.06295359,
+          0.92394116,
+          0.4941263
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2012-hl-scheme-14-own-b-end.png",
+      "imageSha256": "015b3443a27a5fd04a4ffaa223f87b4fc7e452ecb1a38d16633a562c107949fb",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5
+  ],
+  "generalGuidance": "Retain the complete original PDF page 3 partial-credit and valid-alternative instructions. Do not copy the different 2011 own-figure paragraph into 2012.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2012-hl-paper-06",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2012/LC032ALP000EV.pdf",
+        "page": 6,
+        "pdfSha256": "69d65d758ab90e9c691f3fcfce9047ed8d6700edc96ff024a88c3886a24eab00",
+        "cards": [
+          "acc-2012-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "1564e4207ae4d4b86800d90297d95a50a363fd2b6a8ee7d64a3b57c9b3d0e1c6",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2012-hl-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+        "cards": [
+          "acc-2012-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "c465e5fd1b7016759ff26c23bab95b9ec12cb69fde55a097f8794dd4b400e943",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2012-hl-scheme-14",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+        "cards": [
+          "acc-2012-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "e3f6984a1289e277360f26098986707c8c350cfa7e5d37f7cda393675a5b08c5",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2012-hl-scheme-03",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2012/LC032ALP000EV.pdf",
+        "page": 3,
+        "pdfSha256": "a7796475e0fcf3f5dde412581166cca04c31c629e947e3dc3436a34138af7863",
+        "cards": [
+          "acc-2012-hl-q5(b)"
+        ]
+      },
+      "imageSha256": "e14e1085bda3702613e067ee43f07a3d8ad3a14f770c2a506db43921adc2776e",
+      "actuallyViewed": true
+    }
+  ]
+}

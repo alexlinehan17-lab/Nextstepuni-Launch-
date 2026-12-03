@@ -1,0 +1,1573 @@
+{
+  "at": "2026-12-03T18:29:32.344401+00:00",
+  "status": "ISOLATED_CANONICAL_BUILD_PASS_NOT_RUNTIME_UI_ACCEPTANCE",
+  "sourceHead": "d26792a827b49c97720247cb4d324448f3387473",
+  "cardsBefore": 1442,
+  "cardsAfter": 1442,
+  "unchangedCards": 1418,
+  "baselineCardsExact": true,
+  "baselineEvidence": "seven-boundary-canonical-preservation.json",
+  "changes": [
+    {
+      "id": "acc-2011-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.0756023,
+            0.11401425,
+            0.92906829,
+            0.74346793
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.11088338,
+            0.85154394,
+            0.93074834,
+            0.90142518
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.12773109,
+            0.67933492,
+            0.91932773,
+            0.93824228
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.12773109,
+            0.06413302,
+            0.91596639,
+            0.6175772
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2012-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 35,
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.0756023,
+            0.09501188,
+            0.94082865,
+            0.695962
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.17304527,
+            0.85748219,
+            0.54097647,
+            0.87767221
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.11256343,
+            0.81235154,
+            0.9425087,
+            0.85035629
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 13,
+          "r": [
+            0.08903433,
+            0.51075555,
+            0.89202319,
+            0.87066005
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.13439144,
+            0.06295359,
+            0.92394116,
+            0.4941263
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2013-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08736266,
+            0.0736342,
+            0.92066803,
+            0.63895487
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.16464501,
+            0.8087886,
+            0.88706701,
+            0.90617577
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.11928363,
+            0.74940618,
+            0.92906829,
+            0.80997625
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.12431208,
+            0.10333891,
+            0.93066073,
+            0.7887016
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.1696692,
+            0.10333891,
+            0.91890148,
+            0.4929385
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2014-hl-q3(a)-notes",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 15,
+      "paperRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.08064246,
+            0.02969121,
+            0.92066803,
+            0.83135392
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424348,
+            0.02850356,
+            0.92066803,
+            0.83847981
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.14280435,
+            0.41448931,
+            0.85682609,
+            0.58788599
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2014-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064246,
+            0.09501188,
+            0.92738824,
+            0.6935867
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.12600384,
+            0.82541568,
+            0.9492289,
+            0.87767221
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 13,
+          "r": [
+            0.11424348,
+            0.02375297,
+            0.92402814,
+            0.77672209
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2014-hl-q5(c)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 10,
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064246,
+            0.09501188,
+            0.92738824,
+            0.6935867
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.12600384,
+            0.88598575,
+            0.94754885,
+            0.9192399
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 13,
+          "r": [
+            0.06720205,
+            0.79334917,
+            0.92402814,
+            0.93705463
+          ]
+        },
+        {
+          "p": 3,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2015-ol-q6(a)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 30,
+      "paperRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.05463183,
+            0.92066803,
+            0.76365796
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.11423273,
+            0.06176579,
+            0.88026394,
+            0.27794605
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2017-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064246,
+            0.11045131,
+            0.96938952,
+            0.84441805
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.08064246,
+            0.24228029,
+            0.92066803,
+            0.33254157
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.08400256,
+            0.72684086,
+            0.91562788,
+            0.92755344
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.13272404,
+            0.06532067,
+            0.92234808,
+            0.66152019
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2018-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08904271,
+            0.13420428,
+            0.94754885,
+            0.86104513
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.18480563,
+            0.34679335,
+            0.89714732,
+            0.49881235
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13608414,
+            0.25890736,
+            0.91898798,
+            0.33254157
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 15,
+          "r": [
+            0.08904271,
+            0.19952494,
+            0.91562788,
+            0.79809976
+          ]
+        },
+        {
+          "p": 16,
+          "r": [
+            0.08904271,
+            0.06532067,
+            0.92066803,
+            0.53384798
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2018-hl-q6(a)-notes",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 24,
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.91730793,
+            0.76128266
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.92066803,
+            0.6935867
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 19,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.91562788,
+            0.84679335
+          ]
+        },
+        {
+          "p": 20,
+          "r": [
+            0.08736266,
+            0.06175772,
+            0.91226778,
+            0.50593824
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2019-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.0756023,
+            0.12232779,
+            0.9425087,
+            0.90380048
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.18480563,
+            0.31353919,
+            0.8702665,
+            0.51425178
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13440409,
+            0.23634204,
+            0.92066803,
+            0.31235154
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.11424348,
+            0.0807601,
+            0.89546727,
+            0.72090261
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.11424348,
+            0.08194774,
+            0.89546727,
+            0.47624703
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2020-hl-q4(d)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 4,
+      "paperRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.92234808,
+            0.7280285
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.08736266,
+            0.83372922,
+            0.92066803,
+            0.85510689
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 13,
+          "r": [
+            0.11417825,
+            0.07838108,
+            0.88823964,
+            0.33988885
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.11417825,
+            0.09738255,
+            0.84290416,
+            0.82062612
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2020-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.12470309,
+            0.91562788,
+            0.89429929
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.35869092,
+            0.10807601,
+            0.81146471,
+            0.12945368
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.34861061,
+            0.18171021,
+            0.58633785,
+            0.20308789
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.08736266,
+            0.25415677,
+            0.92066803,
+            0.33135392
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 16,
+          "r": [
+            0.11417825,
+            0.06650516,
+            0.8966351,
+            0.76243411
+          ]
+        },
+        {
+          "p": 17,
+          "r": [
+            0.11417825,
+            0.07956867,
+            0.8966351,
+            0.83012686
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2022-hl-deferred-q4(a)-notes",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 16,
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.92402814,
+            0.70783848
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13440409,
+            0.06532067,
+            0.91898798,
+            0.62707838
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.08736266,
+            0.06413302,
+            0.91898798,
+            0.84085511
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.08736266,
+            0.73634204,
+            0.81818491,
+            0.84204276
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2022-hl-deferred-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.11163895,
+            0.96434936,
+            0.89904988
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.406401,
+            0.12826603,
+            0.85760095,
+            0.14964371
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.13440409,
+            0.2672209,
+            0.91898798,
+            0.32422803
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 17,
+          "r": [
+            0.11088338,
+            0.04988124,
+            0.92570819,
+            0.90380048
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.11088338,
+            0.06532067,
+            0.91898798,
+            0.40617577
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2022-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 10,
+          "r": [
+            0.08736266,
+            0.11638955,
+            0.95090895,
+            0.89429929
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.18480563,
+            0.40617577,
+            0.69890128,
+            0.42874109
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.13440409,
+            0.27909739,
+            0.92066803,
+            0.38123515
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 20,
+          "r": [
+            0.14616445,
+            0.26840855,
+            0.89714732,
+            0.89192399
+          ]
+        },
+        {
+          "p": 21,
+          "r": [
+            0.14616445,
+            0.14133017,
+            0.89714732,
+            0.8871734
+          ]
+        },
+        {
+          "p": 22,
+          "r": [
+            0.14616445,
+            0.14133017,
+            0.89714732,
+            0.25653207
+          ]
+        },
+        {
+          "p": 40,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2022-hl-q7(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 35,
+      "paperRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.08736266,
+            0.04869359,
+            0.91394783,
+            0.67814727
+          ]
+        },
+        {
+          "p": 15,
+          "r": [
+            0.08736266,
+            0.04869359,
+            0.91562788,
+            0.5368171
+          ]
+        },
+        {
+          "p": 15,
+          "r": [
+            0.09744297,
+            0.60095012,
+            0.90890768,
+            0.62351544
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 30,
+          "r": [
+            0.14616445,
+            0.10688836,
+            0.85514604,
+            0.65795724
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.14616445,
+            0.12351544,
+            0.84842583,
+            0.8087886
+          ]
+        },
+        {
+          "p": 40,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2022-ol-q7(c)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 34,
+      "paperRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.08736266,
+            0.06888361,
+            0.91562788,
+            0.17102138
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.11760358,
+            0.24109264,
+            0.90386752,
+            0.67695962
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.13440409,
+            0.74228029,
+            0.92066803,
+            0.78266033
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.14616445,
+            0.63539192,
+            0.80642455,
+            0.88123515
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2023-hl-deferred-q9(a)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 58,
+      "paperRegions": [
+        {
+          "p": 20,
+          "r": [
+            0.08904271,
+            0.06650831,
+            0.92402814,
+            0.75415677
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 19,
+          "r": [
+            0.08736266,
+            0.07957245,
+            0.90050742,
+            0.67220903
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2024-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.09240281,
+            0.1175772,
+            0.94082865,
+            0.93824228
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.33937033,
+            0.10688836,
+            0.78962404,
+            0.12589074
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.08064246,
+            0.24584323,
+            0.91730793,
+            0.32897862
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 19,
+          "r": [
+            0.11424348,
+            0.06175772,
+            0.89546727,
+            0.83847981
+          ]
+        },
+        {
+          "p": 20,
+          "r": [
+            0.11424348,
+            0.0736342,
+            0.89714732,
+            0.90023753
+          ]
+        },
+        {
+          "p": 34,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2024-hl-q8(b)(ii)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 13,
+      "paperRegions": [
+        {
+          "p": 18,
+          "r": [
+            0.11592353,
+            0.58432304,
+            0.91730793,
+            0.78503563
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.62497903,
+            0.80760095,
+            0.81314476,
+            0.82779097
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.16632506,
+            0.84204276,
+            0.70562149,
+            0.86223278
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 30,
+          "r": [
+            0.09240281,
+            0.53206651,
+            0.77282353,
+            0.67814727
+          ]
+        },
+        {
+          "p": 29,
+          "r": [
+            0.19656599,
+            0.65083135,
+            0.66698031,
+            0.82185273
+          ]
+        },
+        {
+          "p": 30,
+          "r": [
+            0.14616445,
+            0.0736342,
+            0.8669064,
+            0.27790974
+          ]
+        },
+        {
+          "p": 34,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2024-ol-q6(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 65,
+      "paperRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.08736266,
+            0.06532067,
+            0.91226778,
+            0.87885986
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.10248312,
+            0.13182898,
+            0.91226778,
+            0.32779097
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 14,
+          "r": [
+            0.12432379,
+            0.28147268,
+            0.8702665,
+            0.71733967
+          ]
+        },
+        {
+          "p": 19,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2026-hl-q5(b)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 40,
+      "paperRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.0722422,
+            0.1175772,
+            0.92066803,
+            0.9192399
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.3185377,
+            0.10213777,
+            0.88706701,
+            0.12054632
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.16968517,
+            0.12066508,
+            0.35281074,
+            0.13895487
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.0722422,
+            0.25771971,
+            0.88706701,
+            0.3111639
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 18,
+          "r": [
+            0.11424348,
+            0.05700713,
+            0.90050742,
+            0.89904988
+          ]
+        },
+        {
+          "p": 19,
+          "r": [
+            0.11424348,
+            0.05700713,
+            0.90554757,
+            0.652019
+          ]
+        },
+        {
+          "p": 35,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc-2026-hl-q8(d)",
+      "changedFields": [
+        "paperRegions",
+        "schemeRegions"
+      ],
+      "marks": 18,
+      "paperRegions": [
+        {
+          "p": 18,
+          "r": [
+            0.11592353,
+            0.11995249,
+            0.93578849,
+            0.71615202
+          ]
+        },
+        {
+          "p": 19,
+          "r": [
+            0.21840665,
+            0.16270784,
+            0.89714732,
+            0.18052257
+          ]
+        },
+        {
+          "p": 19,
+          "r": [
+            0.2167266,
+            0.18052257,
+            0.43513325,
+            0.19952494
+          ]
+        },
+        {
+          "p": 19,
+          "r": [
+            0.11592353,
+            0.28384798,
+            0.52081586,
+            0.30522565
+          ]
+        }
+      ],
+      "schemeRegions": [
+        {
+          "p": 30,
+          "r": [
+            0.08064246,
+            0.23159145,
+            0.8736266,
+            0.45130641
+          ]
+        },
+        {
+          "p": 35,
+          "r": [
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "modifiedReviewManifests": [
+    "2013-higher.json",
+    "2015-ordinary.json",
+    "2024-higher.json",
+    "2022-ordinary.json",
+    "2019-higher.json",
+    "2022-higher.json",
+    "2017-higher.json",
+    "2023-higher-deferred.json",
+    "2012-higher.json",
+    "2024-ordinary.json",
+    "2020-higher.json",
+    "2011-higher.json",
+    "2018-higher.json",
+    "2022-higher-deferred.json",
+    "2026-higher.json",
+    "2014-higher.json"
+  ],
+  "correspondenceMetadataOnly": [
+    {
+      "file": "2019-higher-irish.json",
+      "old": "ec0e04c423358474ea6877a26f075579b5a3996ec3fcf47aaafa38baa53c19d0",
+      "new": "60e2b166094e73798fc27cc9dd7b0185229720d68a6283110e6fca20a603e8f2",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2018-higher-irish.json",
+      "old": "2a128deab3725255b40b7a8b1aa9d15704e0de589ffecfee0c6cd524a274df22",
+      "new": "2a128deab3725255b40b7a8b1aa9d15704e0de589ffecfee0c6cd524a274df22",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2022-ordinary-irish.json",
+      "old": "8e0401f645cf62bdb5af9e741b8b618d3c4d694efad9a1543839f755a8370bba",
+      "new": "c7530401c49cb5ab74af9b498d43fe0c96e2b564e1b56e7415452be0be1792d0",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2024-ordinary-irish.json",
+      "old": "347a05fae9a270405d6211f8076852b311692ac9a728ae40a1209a15e2b94633",
+      "new": "24ccc704cd962f9427de86f2afb60b505caae1f16faa1b04feba3b544111059c",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2022-higher-irish.json",
+      "old": "fb90ce425583b7e0b8112e0787986bfdbc7f33b97f75daab08c3da379d151b64",
+      "new": "9a432301bc9f579284d9899e8cd0265404be826858e342834b6cb160332e8e64",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2015-ordinary-irish.json",
+      "old": "0c944a592a8ad2f4e0a7f98535d29f8382f909f750aca258bea8543d07563173",
+      "new": "0c944a592a8ad2f4e0a7f98535d29f8382f909f750aca258bea8543d07563173",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2013-higher-irish.json",
+      "old": "f1b88050cae950b2648977c586d6546d895b9cfd81a492e8e733f67a871fb633",
+      "new": "f1b88050cae950b2648977c586d6546d895b9cfd81a492e8e733f67a871fb633",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2017-higher-irish.json",
+      "old": "0132d9c985139f5ec6e2971c71cfd799774995f3c0df068c37a207f5df54e95f",
+      "new": "0132d9c985139f5ec6e2971c71cfd799774995f3c0df068c37a207f5df54e95f",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2012-higher-irish.json",
+      "old": "903139fe3213d704f9328af4d26247ae619184ee0bc6fcb33e7708b0cbda2860",
+      "new": "903139fe3213d704f9328af4d26247ae619184ee0bc6fcb33e7708b0cbda2860",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2026-higher-irish.json",
+      "old": "d339df9614388e7dc32630a500055f99429362e3ec493ac220b9b5b2ba80ebd3",
+      "new": "889bf0d1fdfa83c78ebc97a04610b3ac0fa390ad69424937f0cd750dd0bfc3f1",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2014-higher-irish.json",
+      "old": "db6248f155cbc470303be515751d014a5713ecb4a8b02b3b4fbf82e522bc2eb9",
+      "new": "db6248f155cbc470303be515751d014a5713ecb4a8b02b3b4fbf82e522bc2eb9",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2020-higher-irish.json",
+      "old": "44c6972704fce27c8cc6cce3e2c057555851d9cbbbb0edef87e2d3685f177c5d",
+      "new": "822d0ddfa1a9412c0843b77d37905d3d7d11080f4be96306888b7d4f09e62fd7",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2011-higher-irish.json",
+      "old": "93d7820b60137bb99a581517d21fd369cbeec5cbd51467dcb1f14097479cf4bd",
+      "new": "93d7820b60137bb99a581517d21fd369cbeec5cbd51467dcb1f14097479cf4bd",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    },
+    {
+      "file": "2024-higher-irish.json",
+      "old": "136969a832f188f166358476c5ed2e8d7a743ed8c46294166c4be8d8639b89cf",
+      "new": "3bbd4320941951b19ce310ea5eeea8fe6a566c8c5c42249a20101d93b607c95e",
+      "scope": "English own-region metadata only; all translated source, task correspondence and allocation fields preserved."
+    }
+  ],
+  "generatedSidecarsChanged": [
+    "public/paper-answers/2013/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2014/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2022/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2022/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2022/LC032ALP000EV-deferred.pdf.json",
+    "public/paper-answers/2024/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2024/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2023/LC032ALP000EV-deferred.pdf.json",
+    "public/paper-answers/2015/LC032GLP000EV.pdf.json",
+    "public/paper-answers/2012/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2017/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2026/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2019/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2020/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2018/LC032ALP000EV.pdf.json",
+    "public/paper-answers/2011/LC032ALP000EV.pdf.json"
+  ],
+  "allOtherGeneratedSourceFilesExact": true,
+  "markBankAtlasRegionsEqual": true,
+  "completeFlag": false,
+  "finalization": "Not requested; full runtime/source/design verification is still required.",
+  "inputs": [
+    {
+      "file": "2011-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "cdd5a8b1c9510ea64d39d941e322e2b2b8ef38f6a7b0256be3169d5254daf32b"
+    },
+    {
+      "file": "2012-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "2f805773749b8401f8beb7bfd41ef632a1a3d6f6035d655c6a6536fee6db0c48"
+    },
+    {
+      "file": "2013-hl-q5b-own-source-boundaries-context-successor-20261203.json",
+      "sha256": "354c74ff8c3ae1d663f864f9e8eacbd5fe5480110fae5e65da1b1e82945c5536"
+    },
+    {
+      "file": "2014-hl-own-source-boundaries-20261203.json",
+      "sha256": "9a355e9ea4f052cd7dea212dfb42b02d66b78962102d1bc82eec6f803ea38a25"
+    },
+    {
+      "file": "2015-ol-q6a-own-source-boundaries-20261203.json",
+      "sha256": "5c6b8e017b28b19e5241578c68952adda0ddcf2667529e3e91d024ddfd01a785"
+    },
+    {
+      "file": "2017-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "008cf1689607f84180a645e94237cf743b8ed2d1a782ab7f429f92be9092a409"
+    },
+    {
+      "file": "2018-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "746995da98012a11ef3bb79600e16a67c4f26c74df0bf7ea3678ce2c155dfe17"
+    },
+    {
+      "file": "2018-hl-q6a-notes-own-source-boundaries-20261203.json",
+      "sha256": "f22cba5fab9627003ef4b3b1cc7a41223894f710ec71da17dadcdcaea6ab1262"
+    },
+    {
+      "file": "2019-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "380e730f4fad3fa4f2f3d6f6262ffd4021a2c026b0ee18b253a1ca1d16b59a25"
+    },
+    {
+      "file": "2020-hl-q4d-own-source-boundaries-20261203.json",
+      "sha256": "33ffbb89207a8177a81d381c7b2c0f28bd07bb6e0449f84f3632696a6c902040"
+    },
+    {
+      "file": "2020-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "201889a5eb4069f22d4bcb3767ed514426f224d2d2ae66ec61cbdcd15025081f"
+    },
+    {
+      "file": "2022-hl-deferred-q4a-notes-own-source-boundaries-20261203.json",
+      "sha256": "7720efb550a7e18950069610f40538b4f1136f3ed3946fb6ac7a139e3d5f5827"
+    },
+    {
+      "file": "2022-hl-deferred-q5b-own-source-boundaries-20261203.json",
+      "sha256": "349bcbe5cbd48658761d766f28ca8bf732af19ee58951fc607bdee622e49489d"
+    },
+    {
+      "file": "2022-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "c6308798624deadd82852395d16a6c6ecc42df6a62cb6082a790eb262c7f1e81"
+    },
+    {
+      "file": "2022-hl-q7b-own-source-boundaries-20261203.json",
+      "sha256": "46ed5ffbfb96fac4d83bd3609b5209ca5111d18efa1d68875f8e41cdc2c174d3"
+    },
+    {
+      "file": "2022-ol-q7c-own-source-boundaries-20261203.json",
+      "sha256": "50717dbeaff0a5f15d03e2d105efc465ea7c2303da5283f509ec7b8164591463"
+    },
+    {
+      "file": "2023-hl-deferred-q9a-own-source-boundaries-20261203.json",
+      "sha256": "c7b3d9cd889e67b814e7951c64bbfbb791dc07d061303c2295bba8a6a0fb76bd"
+    },
+    {
+      "file": "2024-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "c1de2b3b95d24e315884d0e7df7f65f0c2ff74f9150ff743fed654785eb0c57c"
+    },
+    {
+      "file": "2024-hl-q8bii-own-source-boundaries-20261203.json",
+      "sha256": "1e512ebcbdcd7564844dd2d716be6066d018c7c031e6de392046ccf0c2d35fee"
+    },
+    {
+      "file": "2024-ol-q6b-own-source-boundaries-20261203.json",
+      "sha256": "79a1a193138f57023d2b2e687f9ef245315e2e6a584645f8746d7c842abaa4f7"
+    },
+    {
+      "file": "2026-hl-q5b-own-source-boundaries-20261203.json",
+      "sha256": "699a39b4fab341ccd3183bc2e0f7a4bfe03da61f80291b8911efbf12a0c9d3b3"
+    },
+    {
+      "file": "2026-hl-q8d-own-source-boundaries-20261203.json",
+      "sha256": "83349e017060211502416f54bea03be8357666ad2f0bdbad09e081aac7d1f85d"
+    }
+  ],
+  "rawLogs": {
+    "baseline-optional-adapter.log": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b",
+    "twentyfour-reviewed-boundaries.log": "8deed422435b59164cc3a07ee303faef070e22560dbd45b45b08b46ed274ea4b"
+  }
+}

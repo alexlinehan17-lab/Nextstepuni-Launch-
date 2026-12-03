@@ -1,0 +1,197 @@
+{
+  "at": "2026-12-03T17:38:42.589651+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2018-hl-q6(a)-notes",
+  "finding": "Retain the complete Capital plc trial balance, all eight additional adjustments and the exact parent (a) instruction/90 marks with all five required notes; the existing task focus identifies the notes-only 24-mark task. Scheme page 19 retains all eleven associated unpriced workings and the first three own notes, including the complete 24-mark box; page 20 retains capital commitments and the complete tangible-fixed-assets table. Separate P&L 40 and balance-sheet 26 marking pages 17/18, plus (b) auditor 10 on page 20, are excluded from this notes reader. Preserve the printed directors’ fees 22,000 and existing explicit source correction against paper/administration working 32,000; no silent amendment to the original.",
+  "crops": [
+    {
+      "id": "acc-2018-hl-q6(a)-notes",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "page": 10,
+      "pdfSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "rect": [
+        52,
+        54,
+        546,
+        641
+      ],
+      "region": {
+        "p": 10,
+        "r": [
+          0.08736266,
+          0.06413302,
+          0.91730793,
+          0.76128266
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2018-hl-paper-10-common-context.png",
+      "imageSha256": "59643778049989c139c23812f070aa780205f6094aaa1de650b488463a64caaa",
+      "actualView": true
+    },
+    {
+      "id": "acc-2018-hl-q6(a)-notes",
+      "kind": "adjustments-and-parent-a",
+      "source": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+      "page": 11,
+      "pdfSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+      "rect": [
+        52,
+        54,
+        548,
+        584
+      ],
+      "region": {
+        "p": 11,
+        "r": [
+          0.08736266,
+          0.06413302,
+          0.92066803,
+          0.6935867
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2018-hl-paper-11-adjustments-and-parent-a.png",
+      "imageSha256": "48075535135ff931118b68fe656c31ce085c2325b9622b6c2699c3b8cfb38717",
+      "actualView": true
+    },
+    {
+      "id": "acc-2018-hl-q6(a)-notes",
+      "kind": "workings-and-own-notes-start",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "page": 19,
+      "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "rect": [
+        52,
+        54,
+        545,
+        713
+      ],
+      "region": {
+        "p": 19,
+        "r": [
+          0.08736266,
+          0.06413302,
+          0.91562788,
+          0.84679335
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2018-hl-scheme-19-workings-and-own-notes-start.png",
+      "imageSha256": "310f4b3d121ab7b6bd6000864ca78dccfd90b17f9646c21a8e8de20b03f72d21",
+      "actualView": true
+    },
+    {
+      "id": "acc-2018-hl-q6(a)-notes",
+      "kind": "own-notes-end",
+      "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+      "page": 20,
+      "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+      "rect": [
+        52,
+        52,
+        543,
+        426
+      ],
+      "region": {
+        "p": 20,
+        "r": [
+          0.08736266,
+          0.06175772,
+          0.91226778,
+          0.50593824
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2018-hl-scheme-20-own-notes-end.png",
+      "imageSha256": "fffe4570492b5b8c74acfc991c08c6c24ba29bd316013bea62c9108b0b3188a6",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    6,
+    5,
+    4,
+    2,
+    7
+  ],
+  "generalGuidance": "No separate markingGuidePages in the reviewed manifest; no guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2018-hl-paper-10",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+        "page": 10,
+        "pdfSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "706670b60e2ceb275a269335d5cda22e6f38438d1771113d32ec108bf8e768a5",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2018-hl-paper-11",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2018/LC032ALP000EV.pdf",
+        "page": 11,
+        "pdfSha256": "311322e7ff537291b8f16572771dd98909ad55606d69599e24ac58c7aaef52f0",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "c867c5470db470e2f6ec08135bcba57121dee4dcc42fab87cf86010ece2446d4",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2018-hl-scheme-17",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+        "page": 17,
+        "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "259723b72a0e2d95da165daf34471b58dc2841b70a8bf51051b4be5602a4e777",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2018-hl-scheme-18",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+        "page": 18,
+        "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "d52e19a89010a8490dcabe9cf84ce28c721cfab467560c780105b665e0d1b06b",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2018-hl-scheme-19",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+        "page": 19,
+        "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "881ba59ec26a568278e827306441f7812526f8500934a025f919186177a7d5ee",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2018-hl-scheme-20",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2018/LC032ALP000EV.pdf",
+        "page": 20,
+        "pdfSha256": "5722db50dd1277f45a23191d454924b848d5715b4c0e1bd32668a430e4916de8",
+        "cards": [
+          "acc-2018-hl-q6(a)-notes"
+        ]
+      },
+      "imageSha256": "1c0c2ca0b79a5029202d6c91c1bf596d54cc9f847d58be4ec22c639ce81a2038",
+      "actuallyViewed": true
+    }
+  ]
+}

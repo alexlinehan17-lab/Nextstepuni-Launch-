@@ -837,28 +837,19 @@
         {
           "p": 12,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.0807601,
+            0.89546727,
+            0.72090261
           ]
         },
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 11,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.08194774,
+            0.89546727,
+            0.47624703
           ]
         }
       ],
@@ -868,7 +859,41 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated shareholder report; supporting headings are mandatory, not separate selectable routes.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. The source also gives this Investment Policy note without a separate printed allocation: Investments which cost €210,000 now have a market value of €250,000, which represents an increase of €40,000 (19%). This indicates efficient use of resources by management and would please shareholders."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. The source also gives this Investment Policy note without a separate printed allocation: Investments which cost €210,000 now have a market value of €250,000, which represents an increase of €40,000 (19%). This indicates efficient use of resources by management and would please shareholders.",
+      "paperRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.0756023,
+            0.12232779,
+            0.9425087,
+            0.90380048
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.18480563,
+            0.31353919,
+            0.8702665,
+            0.51425178
+          ]
+        },
+        {
+          "p": 9,
+          "r": [
+            0.13440409,
+            0.23634204,
+            0.92066803,
+            0.31235154
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2019-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "380e730f4fad3fa4f2f3d6f6262ffd4021a2c026b0ee18b253a1ca1d16b59a25",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

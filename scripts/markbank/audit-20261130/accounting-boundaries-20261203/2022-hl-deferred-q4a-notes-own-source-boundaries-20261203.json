@@ -1,0 +1,172 @@
+{
+  "at": "2026-12-03T17:48:17.878907+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2022-hl-deferred-q4(a)-notes",
+  "finding": "Complete Beech plc trial balance and six adjustments, exact parent (a) instruction/52 marks, and all five requested notes retained. Existing notes-only task focus scopes the 16 marks. Keep all five original notes on scheme14, including complete assets table and dividends; keep the three unpriced workings from scheme13, excluding separately priced P&L rows and parent52 box. Preserve the existing explicit warning about the source revaluation reference that the paper does not describe.",
+  "crops": [
+    {
+      "id": "acc-2022-hl-deferred-q4(a)-notes",
+      "kind": "common-context",
+      "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "page": 8,
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "rect": [
+        52,
+        55,
+        550,
+        596
+      ],
+      "region": {
+        "p": 8,
+        "r": [
+          0.08736266,
+          0.06532067,
+          0.92402814,
+          0.70783848
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-paper-08-common-context.png",
+      "imageSha256": "a1b1ab1f27ff79453e34280b2529afb2be9c88112aecb1f64fe383e88dcab103",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q4(a)-notes",
+      "kind": "adjustments-and-parent-a",
+      "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+      "page": 9,
+      "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+      "rect": [
+        80,
+        55,
+        547,
+        528
+      ],
+      "region": {
+        "p": 9,
+        "r": [
+          0.13440409,
+          0.06532067,
+          0.91898798,
+          0.62707838
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-paper-09-adjustments-and-parent-a.png",
+      "imageSha256": "4f1dc903c4599eca6c036362ed6e49171605789b0801137061ba69a1c4564ef1",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q4(a)-notes",
+      "kind": "own-notes",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "rect": [
+        52,
+        54,
+        547,
+        708
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.08736266,
+          0.06413302,
+          0.91898798,
+          0.84085511
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-scheme-14-own-notes.png",
+      "imageSha256": "e8a7ab96454f12eab625e5c774f2ce25957d8022ee2f172f7028ec7b160aa4ac",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-hl-deferred-q4(a)-notes",
+      "kind": "associated-unpriced-workings",
+      "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+      "page": 13,
+      "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+      "rect": [
+        52,
+        620,
+        487,
+        709
+      ],
+      "region": {
+        "p": 13,
+        "r": [
+          0.08736266,
+          0.73634204,
+          0.81818491,
+          0.84204276
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-hl-deferred-scheme-13-associated-unpriced-workings.png",
+      "imageSha256": "7cbe5850781649c84d7b0eafb13e054453adc5ee0f0bc87298c92feb4f4c3b53",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    4,
+    3,
+    2,
+    5,
+    2
+  ],
+  "markingGuidePagesRetained": [],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2022-hl-deferred-paper-08",
+      "source": {
+        "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+        "page": 8,
+        "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+        "cards": [
+          "acc-2022-hl-deferred-q4(a)-notes"
+        ]
+      },
+      "imageSha256": "949456474008e8fc6e8086d2385e4d6fb9bed4930ef3f8ded7144af9dc4f4f3e",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-paper-09",
+      "source": {
+        "source": "paper-trail-corpus/deferredexams/2022/LC032ALP000EV.pdf",
+        "page": 9,
+        "pdfSha256": "d821375c7e958973bc289760aaec13ee0c62e4c7215b2405ad62651dc40d38e1",
+        "cards": [
+          "acc-2022-hl-deferred-q4(a)-notes"
+        ]
+      },
+      "imageSha256": "1b1ba5a4ec73479e2e43c0bc14cb6589b901a014aea06da5b7fb3fa47a8c8e0b",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-scheme-14",
+      "source": {
+        "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+        "cards": [
+          "acc-2022-hl-deferred-q4(a)-notes"
+        ]
+      },
+      "imageSha256": "57e3e9c70bf384582065bb6c5876204be859d782ed04393a6c75a16e2834cd21",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-hl-deferred-scheme-13",
+      "source": {
+        "source": "paper-trail-corpus/deferredmarkingschemes/2022/LC032ALP000EV.pdf",
+        "page": 13,
+        "pdfSha256": "16f6d9952ff81824f30231da26cef915ca9b361521322190a74df22681602fe3",
+        "cards": [
+          "acc-2022-hl-deferred-q4(a)-notes"
+        ]
+      },
+      "imageSha256": "57fc8df965a352938416680a7e28ecc271f1e74a59c38a950b87ffbf4d445be8",
+      "actuallyViewed": true
+    }
+  ]
+}

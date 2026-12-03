@@ -1,0 +1,166 @@
+{
+  "at": "2026-12-03T17:48:17.883160+00:00",
+  "status": "OWN_ORIGINAL_BOUNDARIES_ACTUALLY_INSPECTED_NOT_RUNTIME_OR_VISUAL_ACCEPTANCE",
+  "id": "acc-2022-ol-q7(c)",
+  "finding": "Complete Sea View Boat Club opening balances plus receipts/payments and all six adjustments, then own(c) income/expenditure34 command retained. Own(c)34 table on scheme14 retained in full with ten published allocations; separately priced(a)20 and(b)8 tables excluded. The own(c) scheme already supplies its bar-profit figure. General source annotations remain included.",
+  "crops": [
+    {
+      "id": "acc-2022-ol-q7(c)",
+      "kind": "opening-context",
+      "source": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+      "rect": [
+        52,
+        58,
+        545,
+        144
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.08736266,
+          0.06888361,
+          0.91562788,
+          0.17102138
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-ol-paper-14-opening-context.png",
+      "imageSha256": "059b92787153caafff577338b0c7977f1c5a126b157d53924ddbf74beb93d1ee",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-ol-q7(c)",
+      "kind": "summary-and-adjustments",
+      "source": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+      "rect": [
+        70,
+        203,
+        538,
+        570
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.11760358,
+          0.24109264,
+          0.90386752,
+          0.67695962
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-ol-paper-14-summary-and-adjustments.png",
+      "imageSha256": "cc2b9ee1138201ecb1ef4fce9b9a7cbd04e17ce242284edea81ced89903abb35",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-ol-q7(c)",
+      "kind": "own-c",
+      "source": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+      "rect": [
+        80,
+        625,
+        548,
+        659
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.13440409,
+          0.74228029,
+          0.92066803,
+          0.78266033
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-ol-paper-14-own-c.png",
+      "imageSha256": "b04429c4dcad4a9502ade20a90d4927fe8ea618c4dbf76d963b3b8655c418acf",
+      "actualView": true
+    },
+    {
+      "id": "acc-2022-ol-q7(c)",
+      "kind": "own-c",
+      "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+      "page": 14,
+      "pdfSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+      "rect": [
+        87,
+        535,
+        480,
+        742
+      ],
+      "region": {
+        "p": 14,
+        "r": [
+          0.14616445,
+          0.63539192,
+          0.80642455,
+          0.88123515
+        ]
+      },
+      "crop": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/accounting-priced-20261203/candidate-crops/2022-ol-scheme-14-own-c.png",
+      "imageSha256": "ea07e07b8b788f918038536438464ba0ca60f4a99fc37ded999f2f2e0d495ab7",
+      "actualView": true
+    }
+  ],
+  "publishedAllocation": [
+    2,
+    7,
+    3,
+    3,
+    4,
+    2,
+    4,
+    4,
+    4,
+    1
+  ],
+  "markingGuidePagesRetained": [
+    18
+  ],
+  "generalGuidance": "Existing guide pages are appended canonically unchanged and have been actually inspected when present. No guidance from another year imported.",
+  "next": "Canonical boundary adapter and approved four-mode review remain required.",
+  "sourcePages": [
+    {
+      "key": "2022-ol-paper-14",
+      "source": {
+        "source": "paper-trail-corpus/exampapers/2022/LC032GLP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "23d8863fcc958ea2d7ad02ebbe47386c300e215d0687150e9b69bc7dc2b67aeb",
+        "cards": [
+          "acc-2022-ol-q7(c)"
+        ]
+      },
+      "imageSha256": "3304b6db62058db8c8071b3f408aa9cb13d16a917a83b84379698265c78fe254",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-ol-scheme-14",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+        "page": 14,
+        "pdfSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+        "cards": [
+          "acc-2022-ol-q7(c)"
+        ]
+      },
+      "imageSha256": "7200d737cb33f23e39961e8f1c2003278c3115dd18d035f47ce0714da28afdc7",
+      "actuallyViewed": true
+    },
+    {
+      "key": "2022-ol-scheme-18",
+      "source": {
+        "source": "paper-trail-corpus/markingschemes/2022/LC032GLP000EV.pdf",
+        "page": 18,
+        "pdfSha256": "f4c863c68cd49c798e4df73d0c0afd6c38c104784885657f37cf3a146bd822f6",
+        "cards": [
+          "acc-2022-ol-q7(c)"
+        ]
+      },
+      "imageSha256": "00933d468ffd66a5aeacf9e945e826eeb19b531188e3bfb48187a212e2b0d4cb",
+      "actuallyViewed": true
+    }
+  ]
+}

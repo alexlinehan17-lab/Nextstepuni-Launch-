@@ -716,28 +716,19 @@
         {
           "p": 12,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.12431208,
+            0.10333891,
+            0.93066073,
+            0.7887016
           ]
         },
         {
           "p": 13,
           "r": [
-            0,
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "p": 11,
-          "r": [
-            0,
-            0,
-            1,
-            1
+            0.1696692,
+            0.10333891,
+            0.91890148,
+            0.4929385
           ]
         }
       ],
@@ -747,7 +738,41 @@
       ],
       "focus": null,
       "boundaryReason": "One reasoned recommendation; the scheme’s sector/investment-policy alternatives illustrate acceptable report content, not candidate answer routes.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task.",
+      "paperRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.08736266,
+            0.0736342,
+            0.92066803,
+            0.63895487
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.16464501,
+            0.8087886,
+            0.88706701,
+            0.90617577
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.11928363,
+            0.74940618,
+            0.92906829,
+            0.80997625
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2013-hl-q5b-own-source-boundaries-context-successor-20261203.json",
+        "sha256": "354c74ff8c3ae1d663f864f9e8eacbd5fe5480110fae5e65da1b1e82945c5536",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",

@@ -1006,19 +1006,19 @@
         {
           "p": 19,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.06175772,
+            0.89546727,
+            0.83847981
           ]
         },
         {
           "p": 20,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.11424348,
+            0.0736342,
+            0.89714732,
+            0.90023753
           ]
         }
       ],
@@ -1028,7 +1028,41 @@
       ],
       "focus": null,
       "boundaryReason": "One integrated assessment. Scheme headings are required aspects of the argument, not independently selectable alternatives.",
-      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. The source gearing paragraph refers once to Goodwin plc; the question and the rest of the answer concern Kelly plc. The printed wording and all eight block prices are preserved."
+      "allocationEvidence": "The SEC scheme allocates 40 marks to this task. The source gearing paragraph refers once to Goodwin plc; the question and the rest of the answer concern Kelly plc. The printed wording and all eight block prices are preserved.",
+      "paperRegions": [
+        {
+          "p": 12,
+          "r": [
+            0.09240281,
+            0.1175772,
+            0.94082865,
+            0.93824228
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.33937033,
+            0.10688836,
+            0.78962404,
+            0.12589074
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.08064246,
+            0.24584323,
+            0.91730793,
+            0.32897862
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2024-hl-q5b-own-source-boundaries-20261203.json",
+        "sha256": "c1de2b3b95d24e315884d0e7df7f65f0c2ff74f9150ff743fed654785eb0c57c",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "5(c)",
@@ -1821,21 +1855,30 @@
       ],
       "schemeRegions": [
         {
+          "p": 30,
+          "r": [
+            0.09240281,
+            0.53206651,
+            0.77282353,
+            0.67814727
+          ]
+        },
+        {
           "p": 29,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.19656599,
+            0.65083135,
+            0.66698031,
+            0.82185273
           ]
         },
         {
           "p": 30,
           "r": [
-            0,
-            0,
-            1,
-            1
+            0.14616445,
+            0.0736342,
+            0.8669064,
+            0.27790974
           ]
         }
       ],
@@ -1845,7 +1888,41 @@
       ],
       "focus": null,
       "boundaryReason": "The three required parts have distinct scheme allocations. Naming another method is an open knowledge response with no printed option pool.",
-      "allocationEvidence": "Trading-account entries carry 3 + 2 + 3 + 2 + 3 = 13 marks."
+      "allocationEvidence": "Trading-account entries carry 3 + 2 + 3 + 2 + 3 = 13 marks.",
+      "paperRegions": [
+        {
+          "p": 18,
+          "r": [
+            0.11592353,
+            0.58432304,
+            0.91730793,
+            0.78503563
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.62497903,
+            0.80760095,
+            0.81314476,
+            0.82779097
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.16632506,
+            0.84204276,
+            0.70562149,
+            0.86223278
+          ]
+        }
+      ],
+      "sourceBoundaryReview": {
+        "receipt": "2024-hl-q8bii-own-source-boundaries-20261203.json",
+        "sha256": "1e512ebcbdcd7564844dd2d716be6066d018c7c031e6de392046ccf0c2d35fee",
+        "scope": "Own question, complete necessary context, own marking guidance and associated workings; published wording and allocations unchanged."
+      }
     },
     {
       "key": "8(b)(iii)",
