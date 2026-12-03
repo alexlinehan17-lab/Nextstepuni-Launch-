@@ -13,565 +13,19 @@
       "humanReviewedAt": "2026-07-31"
     },
     "kind": "question",
-    "year": 2023,
+    "year": 2024,
     "level": "higher",
     "paperFileid": "LC008ALP000EV",
-    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
-    "id": "clas-2023-hl-q12",
-    "topicId": "classical-studies-0-2",
-    "conceptId": "complete-extended-response-12",
-    "section": "B",
-    "questionRef": "2023 HL Q12",
-    "questionText": "Discuss how a father-son relationship contributes to the overall narrative of at least one text you studied. You may use material from any of the four Strands on your course.",
-    "tariffModel": {
-      "kind": "fixed"
-    },
-    "totalMarks": 80,
-    "rows": [
-      {
-        "id": "p1",
-        "kind": "criterion",
-        "verbatim": "P1",
-        "marks": 15,
-        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p2",
-        "kind": "criterion",
-        "verbatim": "P2",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p3",
-        "kind": "criterion",
-        "verbatim": "P3",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p4",
-        "kind": "criterion",
-        "verbatim": "P4",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "quality",
-        "kind": "criterion",
-        "verbatim": "Overall quality of the answer",
-        "marks": 20,
-        "contextNote": "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.",
-        "permittedMarks": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ]
-      }
-    ],
-    "sourceMaterial": {
-      "kind": "source-question",
-      "label": "PRINTED QUESTION",
-      "title": "The printed question and necessary context",
-      "pages": [
-        20
-      ],
-      "regions": [
-        {
-          "p": 20,
-          "r": [
-            0.09,
-            0.065,
-            0.92,
-            0.09
-          ]
-        },
-        {
-          "p": 20,
-          "r": [
-            0.09,
-            0.098,
-            0.92,
-            0.163
-          ]
-        }
-      ],
-      "sourceFileid": "LC008ALP000EV",
-      "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
-      "presentationNote": "The original printed material required for this question."
-    },
-    "additionalSourceMaterials": [
-      {
-        "kind": "source-question",
-        "label": "ORIGINAL MARKING GUIDANCE",
-        "title": "The original marking guidance for this question",
-        "pages": [
-          13,
-          14,
-          15,
-          3
-        ],
-        "regions": [
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.08,
-              0.9,
-              0.355
-            ]
-          },
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.357,
-              0.9,
-              0.64
-            ]
-          },
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.655,
-              0.9,
-              0.927
-            ]
-          },
-          {
-            "p": 14,
-            "r": [
-              0.075,
-              0.08,
-              0.94,
-              0.515
-            ]
-          },
-          {
-            "p": 15,
-            "r": [
-              0.035,
-              0.08,
-              0.94,
-              0.78
-            ]
-          },
-          {
-            "p": 3,
-            "r": [
-              0.25,
-              0.35,
-              0.89,
-              0.38
-            ]
-          }
-        ],
-        "sourceFileid": "LC008ALP000EV",
-        "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
-        "presentationNote": "The original printed material required for this question.",
-        "documentKind": "scheme"
-      }
-    ]
-  },
-  {
-    "source": "sec",
-    "subjectId": "classical-studies",
-    "specVersion": "lc-classical-studies-2020",
-    "qa": {
-      "gates": [
-        "verbatim",
-        "tariff",
-        "figure"
-      ],
-      "humanReviewedBy": "agent-verified",
-      "humanReviewedAt": "2026-07-31"
-    },
-    "kind": "question",
-    "year": 2023,
-    "level": "higher",
-    "paperFileid": "LC008ALP000EV",
-    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
-    "id": "clas-2023-hl-q13",
-    "topicId": "classical-studies-3-1",
-    "conceptId": "complete-extended-response-13",
-    "section": "B",
-    "questionRef": "2023 HL Q13",
-    "questionText": "Examine the roles that the Temple of Vesta and the Erechtheion played in their societies.\nIn your answer, discuss how the architectural features of each temple relate to its roles.",
-    "tariffModel": {
-      "kind": "fixed"
-    },
-    "totalMarks": 80,
-    "conditionalMarks": {
-      "requirements": [
-        {
-          "id": "roles",
-          "label": "My answer examines the roles that the Temple of Vesta and the Erechtheion played in their societies."
-        },
-        {
-          "id": "architecture",
-          "label": "My answer discusses how the architectural features of each temple relate to its roles."
-        }
-      ],
-      "sourceText": "NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
-      "rows": [
-        {
-          "rowId": "quality",
-          "maximumWithoutAll": 10,
-          "guidanceWithoutAll": "Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."
-        }
-      ],
-      "unitGroups": [
-        {
-          "rowIds": [
-            "p1",
-            "p2",
-            "p3",
-            "p4"
-          ],
-          "maximumPositiveWithoutAll": 3,
-          "guidanceWithoutAll": "Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."
-        }
-      ]
-    },
-    "rows": [
-      {
-        "id": "p1",
-        "kind": "criterion",
-        "verbatim": "P1",
-        "marks": 15,
-        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p2",
-        "kind": "criterion",
-        "verbatim": "P2",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p3",
-        "kind": "criterion",
-        "verbatim": "P3",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "p4",
-        "kind": "criterion",
-        "verbatim": "P4",
-        "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
-        "permittedMarks": [
-          0,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15
-        ]
-      },
-      {
-        "id": "quality",
-        "kind": "criterion",
-        "verbatim": "Overall quality of the answer",
-        "marks": 20,
-        "contextNote": "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n16-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n11-15: Good Quality\n\n• analysis focuses on the question; points are well-structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support of their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.",
-        "permittedMarks": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
-        ]
-      }
-    ],
-    "sourceMaterial": {
-      "kind": "source-question",
-      "label": "PRINTED QUESTION",
-      "title": "The printed question and necessary context",
-      "pages": [
-        20
-      ],
-      "regions": [
-        {
-          "p": 20,
-          "r": [
-            0.09,
-            0.065,
-            0.92,
-            0.09
-          ]
-        },
-        {
-          "p": 20,
-          "r": [
-            0.09,
-            0.194,
-            0.92,
-            0.259
-          ]
-        }
-      ],
-      "sourceFileid": "LC008ALP000EV",
-      "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
-      "presentationNote": "The original printed material required for this question."
-    },
-    "additionalSourceMaterials": [
-      {
-        "kind": "source-question",
-        "label": "ORIGINAL MARKING GUIDANCE",
-        "title": "The original marking guidance for this question",
-        "pages": [
-          13,
-          14,
-          15,
-          3
-        ],
-        "regions": [
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.08,
-              0.9,
-              0.355
-            ]
-          },
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.357,
-              0.9,
-              0.64
-            ]
-          },
-          {
-            "p": 13,
-            "r": [
-              0.075,
-              0.655,
-              0.9,
-              0.927
-            ]
-          },
-          {
-            "p": 14,
-            "r": [
-              0.075,
-              0.08,
-              0.94,
-              0.515
-            ]
-          },
-          {
-            "p": 15,
-            "r": [
-              0.035,
-              0.08,
-              0.94,
-              0.78
-            ]
-          },
-          {
-            "p": 3,
-            "r": [
-              0.25,
-              0.35,
-              0.89,
-              0.38
-            ]
-          }
-        ],
-        "sourceFileid": "LC008ALP000EV",
-        "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
-        "presentationNote": "The original printed material required for this question.",
-        "documentKind": "scheme"
-      }
-    ]
-  },
-  {
-    "source": "sec",
-    "subjectId": "classical-studies",
-    "specVersion": "lc-classical-studies-2020",
-    "qa": {
-      "gates": [
-        "verbatim",
-        "tariff",
-        "figure"
-      ],
-      "humanReviewedBy": "agent-verified",
-      "humanReviewedAt": "2026-07-31"
-    },
-    "kind": "question",
-    "year": 2023,
-    "level": "higher",
-    "paperFileid": "LC008ALP000EV",
-    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
-    "id": "clas-2023-hl-q14",
-    "topicId": "classical-studies-0-3",
+    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    "id": "clas-2024-hl-q14",
+    "topicId": "classical-studies-3-0",
     "additionalTopicIds": [
-      "classical-studies-0-4"
+      "classical-studies-3-3"
     ],
     "conceptId": "complete-extended-response-14",
     "section": "B",
-    "questionRef": "2023 HL Q14",
-    "questionText": "(a) Compare the experiences of Odysseus and Aeneas during their visits to the Underworld.\n\n(b) In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome.",
+    "questionRef": "2024 HL Q14",
+    "questionText": "(a) Discuss the significance of one god/ goddess in ancient Roman society. Support your answer with evidence from any Strand(s) on your course.\n\n(b) How does Horace’s poetry relate to the role of religion in ancient Rome? In your answer discuss how Horace’s Odes/ Epodes deal with human responsibility, divine will and/or fate.",
     "tariffModel": {
       "kind": "fixed"
     },
@@ -580,14 +34,14 @@
       "requirements": [
         {
           "id": "part-a",
-          "label": "My answer addresses part (a): Compare the experiences of Odysseus and Aeneas during their visits to the Underworld."
+          "label": "My answer addresses part (a): Discuss the significance of one god/ goddess in ancient Roman society. Support your answer with evidence from any Strand(s) on your course."
         },
         {
           "id": "part-b",
-          "label": "My answer addresses part (b): In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome."
+          "label": "My answer addresses part (b): How does Horace’s poetry relate to the role of religion in ancient Rome? In your answer discuss how Horace’s Odes/ Epodes deal with human responsibility, divine will and/or fate."
         }
       ],
-      "sourceText": "NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
+      "sourceText": "NB: Subdivided questions, such as Question 14 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
       "rows": [
         {
           "rowId": "quality",
@@ -614,7 +68,7 @@
         "kind": "criterion",
         "verbatim": "P1",
         "marks": 15,
-        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
+        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
         "permittedMarks": [
           0,
           3,
@@ -637,7 +91,7 @@
         "kind": "criterion",
         "verbatim": "P2",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -660,7 +114,7 @@
         "kind": "criterion",
         "verbatim": "P3",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -683,7 +137,7 @@
         "kind": "criterion",
         "verbatim": "P4",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -753,14 +207,14 @@
           "p": 20,
           "r": [
             0.09,
-            0.289,
+            0.259,
             0.92,
-            0.386
+            0.356
           ]
         }
       ],
       "sourceFileid": "LC008ALP000EV",
-      "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+      "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
       "presentationNote": "The original printed material required for this question."
     },
     "additionalSourceMaterials": [
@@ -780,8 +234,8 @@
             "r": [
               0.075,
               0.08,
-              0.9,
-              0.355
+              0.91,
+              0.347
             ]
           },
           {
@@ -789,8 +243,8 @@
             "r": [
               0.075,
               0.357,
-              0.9,
-              0.64
+              0.91,
+              0.636
             ]
           },
           {
@@ -798,26 +252,26 @@
             "r": [
               0.075,
               0.655,
-              0.9,
-              0.927
+              0.91,
+              0.925
             ]
           },
           {
             "p": 14,
             "r": [
-              0.075,
-              0.08,
-              0.94,
+              0.09,
+              0.095,
+              0.9,
               0.515
             ]
           },
           {
             "p": 15,
             "r": [
-              0.035,
+              0.06,
               0.08,
               0.94,
-              0.78
+              0.775
             ]
           },
           {
@@ -831,7 +285,7 @@
           }
         ],
         "sourceFileid": "LC008ALP000EV",
-        "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
         "presentationNote": "The original printed material required for this question.",
         "documentKind": "scheme"
       }
@@ -851,16 +305,16 @@
       "humanReviewedAt": "2026-07-31"
     },
     "kind": "question",
-    "year": 2023,
+    "year": 2024,
     "level": "higher",
     "paperFileid": "LC008ALP000EV",
-    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2023 Higher Level — © State Examinations Commission.",
-    "id": "clas-2023-hl-q16",
-    "topicId": "classical-studies-3-3",
+    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2024 Higher Level — © State Examinations Commission.",
+    "id": "clas-2024-hl-q16",
+    "topicId": "classical-studies-1-3",
     "conceptId": "complete-extended-response-16",
     "section": "B",
-    "questionRef": "2023 HL Q16",
-    "questionText": "(a) How does Plato’s Crito explore the themes of personal responsibility and justice?\nSupport your answer with reference to the text.\n\n(b) Do you agree with Socrates’ decision to accept his punishment?\nGive reasons for your answer.",
+    "questionRef": "2024 HL Q16",
+    "questionText": "“And indeed there are characteristic and specific vices in this city... the obsession with actors and the passion for gladiatorial shows and horse racing. How much room does a mind preoccupied with such things have for the noble arts?” - Tacitus, Annals of Imperial Rome\n\n(a) To what extent do you consider the above quote an accurate reflection of the role of spectacle in Roman society? Refer to this quote and other sources you have studied.\n\n(b) In your opinion, how does the significance of entertainment in modern Irish society compare with spectacle in ancient Rome?",
     "tariffModel": {
       "kind": "fixed"
     },
@@ -869,14 +323,14 @@
       "requirements": [
         {
           "id": "part-a",
-          "label": "My answer addresses part (a): How does Plato’s Crito explore the themes of personal responsibility and justice?\nSupport your answer with reference to the text."
+          "label": "My answer addresses part (a): To what extent do you consider the above quote an accurate reflection of the role of spectacle in Roman society? Refer to this quote and other sources you have studied."
         },
         {
           "id": "part-b",
-          "label": "My answer addresses part (b): Do you agree with Socrates’ decision to accept his punishment?\nGive reasons for your answer."
+          "label": "My answer addresses part (b): In your opinion, how does the significance of entertainment in modern Irish society compare with spectacle in ancient Rome?"
         }
       ],
-      "sourceText": "NB: Subdivided questions, such as Question 13 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
+      "sourceText": "NB: Subdivided questions, such as Question 14 and 16 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
       "rows": [
         {
           "rowId": "quality",
@@ -903,7 +357,7 @@
         "kind": "criterion",
         "verbatim": "P1",
         "marks": 15,
-        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed, which is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 13 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nSource numbering note: the scheme names Questions 13 and 16 as examples of subdivided questions. The printed paper gives Question 13 two requirements without (a)/(b) labels; Questions 14 and 16 have (a)/(b). The scheme’s full-question condition applies to these three tasks. Its original wording is retained above.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
+        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 14 and 16 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
         "permittedMarks": [
           0,
           3,
@@ -926,7 +380,7 @@
         "kind": "criterion",
         "verbatim": "P2",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -949,7 +403,7 @@
         "kind": "criterion",
         "verbatim": "P3",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -972,7 +426,7 @@
         "kind": "criterion",
         "verbatim": "P4",
         "marks": 15,
-        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n14-15 for a highly-developed point\n\n12-13 for a well-developed point\n\n10-11 marks for a developed point\n\n3-9 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
         "permittedMarks": [
           0,
           3,
@@ -1042,14 +496,14 @@
           "p": 20,
           "r": [
             0.09,
-            0.512,
+            0.467,
             0.92,
-            0.644
+            0.635
           ]
         }
       ],
       "sourceFileid": "LC008ALP000EV",
-      "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+      "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
       "presentationNote": "The original printed material required for this question."
     },
     "additionalSourceMaterials": [
@@ -1069,8 +523,8 @@
             "r": [
               0.075,
               0.08,
-              0.9,
-              0.355
+              0.91,
+              0.347
             ]
           },
           {
@@ -1078,8 +532,8 @@
             "r": [
               0.075,
               0.357,
-              0.9,
-              0.64
+              0.91,
+              0.636
             ]
           },
           {
@@ -1087,26 +541,26 @@
             "r": [
               0.075,
               0.655,
-              0.9,
-              0.927
+              0.91,
+              0.925
             ]
           },
           {
             "p": 14,
             "r": [
-              0.075,
-              0.08,
-              0.94,
+              0.09,
+              0.095,
+              0.9,
               0.515
             ]
           },
           {
             "p": 15,
             "r": [
-              0.035,
+              0.06,
               0.08,
               0.94,
-              0.78
+              0.775
             ]
           },
           {
@@ -1120,7 +574,584 @@
           }
         ],
         "sourceFileid": "LC008ALP000EV",
-        "attribution": "SEC Leaving Certificate Classical Studies 2023 Higher Level — © State Examinations Commission.",
+        "attribution": "SEC Leaving Certificate Classical Studies 2024 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "source": "sec",
+    "subjectId": "classical-studies",
+    "specVersion": "lc-classical-studies-2020",
+    "qa": {
+      "gates": [
+        "verbatim",
+        "tariff",
+        "figure"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-07-31"
+    },
+    "kind": "question",
+    "year": 2025,
+    "level": "higher",
+    "paperFileid": "LC008ALP000EV",
+    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2025 Higher Level — © State Examinations Commission.",
+    "id": "clas-2025-hl-q12",
+    "topicId": "classical-studies-2-3",
+    "conceptId": "complete-extended-response-12",
+    "section": "B",
+    "questionRef": "2025 HL Q12",
+    "questionText": "Answer (a) and (b).\n\n(a) Explain the concept of what it means to be ‘civilised’ and ‘barbarian’ in the Greco-Roman world.\n\n(b) Discuss this concept in regard to at least one text you have studied. You may use material from any of the four strands on your course.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 80,
+    "conditionalMarks": {
+      "requirements": [
+        {
+          "id": "part-a",
+          "label": "My answer addresses part (a): Explain the concept of what it means to be ‘civilised’ and ‘barbarian’ in the Greco-Roman world."
+        },
+        {
+          "id": "part-b",
+          "label": "My answer addresses part (b): Discuss this concept in regard to at least one text you have studied. You may use material from any of the four strands on your course."
+        }
+      ],
+      "sourceText": "NB: Subdivided questions, such as Question 12 in this examination paper:\n• Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered\nabove the Low Quality range\n• Material included in each part can be awarded to either part, where relevant, but in such a\nway so that it is not counted twice.",
+      "rows": [
+        {
+          "rowId": "quality",
+          "maximumWithoutAll": 12,
+          "guidanceWithoutAll": "Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 12."
+        }
+      ],
+      "unitGroups": [
+        {
+          "rowIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "maximumPositiveWithoutAll": 3,
+          "guidanceWithoutAll": "Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."
+        }
+      ]
+    },
+    "rows": [
+      {
+        "id": "p1",
+        "kind": "criterion",
+        "verbatim": "P1",
+        "marks": 15,
+        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions\n\nFor each of these essay style questions a common marking scheme is employed and it is divided into two components:\n\n• Development of material required to fully answer the question (60 marks)\n• Overall quality of the answer (20 marks)\n\nNB: Subdivided questions, such as Question 12 in this examination paper:\n\n• Answer must address the full question (parts a and b), for more than three units of development to be included in the marks for Development of Material\n\n• Answer must address the full question (parts a and b), for its Overall Quality to be considered above the Low Quality range\n\n• Material included in each part can be awarded to either part, where relevant, but in such a way so that it is not counted twice.\n\nDevelopment of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p2",
+        "kind": "criterion",
+        "verbatim": "P2",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p3",
+        "kind": "criterion",
+        "verbatim": "P3",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p4",
+        "kind": "criterion",
+        "verbatim": "P4",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks)\n\n• 15 marks per unit of development\n\n• Features of a unit of development:\n  ○ makes relevant point, includes relevant evidence to support the point (knowledge/understanding), and develops the point (analysis/elaboration/discussion).\n\n• Each unit of development is marked based on its level of development:\n\n• 15 for a highly-developed point\n• 13-14 for a well-developed point\n• 11-12 marks for a developed point\n• 3-10 marks for a basic point\n\n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "Overall quality of the answer",
+        "marks": 20,
+        "contextNote": "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n18-20: High Quality\n\n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate and varied points.\n\n13-17: Good Quality\n\n• analysis focuses on the question; points are well-structured, and supported by relevant and accurate evidence.\n\n1-12: Low Quality\n\n• limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16\n\n72-80 H1\nDemonstrates a thorough and detailed knowledge of the material.\nSelects excellent evidence to support their points and discussion.\nAddresses the question asked in a sustained and coherent manner.\nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ critical thinking.\n• At least two highly-developed points\n\n64-71 H2\nDemonstrates very good knowledge of the material.\nSelects very good evidence to support their points and discussion.\nAddresses the question, but not always in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical thinking.\n• Mostly well-developed points\n\n56-63 H3\nDemonstrates a good knowledge of the material, but some is not relevant.\nSelects good evidence, but not all is supportive of their points and discussion.\nSome aspects of the question are not addressed in a sustained and coherent manner.\nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical thinking.\n• Some well-developed points\n\n48-55 H4\nDemonstrates a good knowledge of the material.\nSelects evidence to support points, but discussion is limited.\nSome aspects of the question are not addressed in a coherent manner.\nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown.\n\n40-47 H5\nDemonstrates some knowledge of the material, but many are irrelevant details.\nSelects weak or irrelevant evidence that does not adequately support points and discussion.\nMany aspects of the question are not addressed in a coherent manner.\nFew ideas/ points are purposeful and relevant, and a basic level of creative/critical thinking is shown.\n\n1-39 H6-8\nDemonstrates limited knowledge or understanding of the material.\nSelects few/no evidence to support their points and discussion.\nMost or all aspects of the question are not addressed, and there is no coherent structure.\nMost or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.",
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        23
+      ],
+      "regions": [
+        {
+          "p": 23,
+          "r": [
+            0.09,
+            0.065,
+            0.92,
+            0.088
+          ]
+        },
+        {
+          "p": 23,
+          "r": [
+            0.09,
+            0.097,
+            0.92,
+            0.23
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          11,
+          12,
+          3
+        ],
+        "regions": [
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.132,
+              0.95,
+              0.387
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.392,
+              0.96,
+              0.658
+            ]
+          },
+          {
+            "p": 11,
+            "r": [
+              0.09,
+              0.683,
+              0.95,
+              0.929
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.06,
+              0.132,
+              0.95,
+              0.358
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.06,
+              0.367,
+              0.95,
+              0.868
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.25,
+              0.354,
+              0.91,
+              0.407
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2025 Higher Level — © State Examinations Commission.",
+        "presentationNote": "The original printed material required for this question.",
+        "documentKind": "scheme"
+      }
+    ]
+  },
+  {
+    "source": "sec",
+    "subjectId": "classical-studies",
+    "specVersion": "lc-classical-studies-2020",
+    "qa": {
+      "gates": [
+        "verbatim",
+        "tariff",
+        "figure"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-07-31"
+    },
+    "kind": "question",
+    "year": 2026,
+    "level": "higher",
+    "paperFileid": "LC008ALP000EV",
+    "schemeCitation": "Marking points quoted from the SEC marking scheme, Classical Studies 2026 Higher Level — © State Examinations Commission.",
+    "id": "clas-2026-hl-q15",
+    "topicId": "classical-studies-3-1",
+    "conceptId": "complete-extended-response-15",
+    "section": "B",
+    "questionRef": "2026 HL Q15",
+    "questionText": "Answer (a) and (b).\n\n(a) Describe the layout and design of the Parthenon or the Pantheon using architectural terms.\n\n(b) Explain the significance that the temple described in part (a) had for its society.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 80,
+    "conditionalMarks": {
+      "requirements": [
+        {
+          "id": "part-a",
+          "label": "My answer addresses part (a): Describe the layout and design of the Parthenon or the Pantheon using architectural terms."
+        },
+        {
+          "id": "part-b",
+          "label": "My answer addresses part (b): Explain the significance that the temple described in part (a) had for its society."
+        }
+      ],
+      "sourceText": "NB: Subdivided questions, such as Question 15 in this examination paper:\no Answer must address the full question (parts a and b), for more than three units of\ndevelopment to be included in the marks for Development of Material\no Answer must address the full question (parts a and b), for its Overall Quality to be\nconsidered above the Low Quality range\no Material included in each part can be awarded to either part, where relevant, but in such a\nway that it is not counted twice.",
+      "rows": [
+        {
+          "rowId": "quality",
+          "maximumWithoutAll": 10,
+          "guidanceWithoutAll": "Until the full question is addressed, assess overall quality within the Low Quality range, from 0 to 10."
+        }
+      ],
+      "unitGroups": [
+        {
+          "rowIds": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "maximumPositiveWithoutAll": 3,
+          "guidanceWithoutAll": "Until the full question is addressed, award marks to no more than three development units. Choose 0 for each uncredited unit. Four smaller awards are not allowed, even if they total 45 or less. To credit another unit, first set one already credited unit to 0."
+        }
+      ]
+    },
+    "rows": [
+      {
+        "id": "p1",
+        "kind": "criterion",
+        "verbatim": "P1",
+        "marks": 15,
+        "contextNote": "Question 11 (b) – Question 16: 80 mark essay style questions \nFor each of these essay style questions a common marking scheme is employed and it is divided \ninto two components: \n• Development of material required to fully answer the question (60 marks) \n• Overall quality of the answer (20 marks) \nNB: Subdivided questions, such as Question 15 in this examination paper: \n• Answer must address the full question (parts a and b), for more than three units of \ndevelopment to be included in the marks for Development of Material \n• Answer must address the full question (parts a and b), for its Overall Quality to be \nconsidered above the Low Quality range \n• Material included in each part can be awarded to either part, where relevant, but in such a \nway that it is not counted twice.\n\nDevelopment of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.\n\nExample of essay structure with four Units of Development\n\nPoint/ Paragraph 1: Makes point, includes evidence and makes development.\n\nPoint/ Paragraph 2: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 3: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.\n\nPoint/ Paragraph 4: Expands on previous point by including new evidence and new/ further development.\nOR\nMakes new point, includes evidence and makes development.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p2",
+        "kind": "criterion",
+        "verbatim": "P2",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p3",
+        "kind": "criterion",
+        "verbatim": "P3",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "p4",
+        "kind": "criterion",
+        "verbatim": "P4",
+        "marks": 15,
+        "contextNote": "Development of Material (60 marks) \n• 15 marks per unit of development \n• Features of a unit of development: candidate makes relevant point, includes relevant evidence \nto support the point (knowledge/understanding) and develops the point \n(analysis/elaboration/discussion). \n• Each unit of development is marked based on its level of development: \n• 14-15 for a highly-developed point \n• 12-13 for a well-developed point \n• 10-11 marks for a developed point \n• 3-9 marks for a basic point \n• Look for 4 units of development (P1, P2, P3, P4)\n\nZero — Zero marks awarded.",
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "quality",
+        "kind": "criterion",
+        "verbatim": "Overall quality of the answer",
+        "marks": 20,
+        "contextNote": "Overall Quality (20 marks) \n• Overall engagement with question and overall understanding of associated material \n16-20: High Quality \n• analysis / evaluation is coherent, well-structured, and supported by relevant, accurate \nand varied points. \n11-15: Good Quality  \n• analysis focuses on the question; points are structured and supported by relevant and \naccurate evidence. \n1-10: Low Quality \n• \nlimited engagement with the question; attempt to make points, but there is a lack of \nevidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 80 marks across development and quality.\n\nGrade descriptors for overall marks awarded to Questions 11b-16 \n72-80 \nH1 \nDemonstrates a thorough and detailed knowledge of the material. \nSelects excellent evidence to support their points and discussion. \nAddresses the question asked in a sustained and coherent manner. \nAll ideas/ points are purposeful and relevant, and all demonstrate highly creative/ \ncritical thinking. \n• At least two highly-developed points \n64-71 \nH2 \nDemonstrates very good knowledge of the material. \nSelects very good evidence to support their points and discussion. \nAddresses the question, but not always in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and most demonstrate creative/ critical \nthinking. \n• Mostly well-developed points \n \n56-63 \nH3 \nDemonstrates a good knowledge of the material, but some is not relevant. \nSelects good evidence, but not all is supportive of their points and discussion. \nSome aspects of the question are not addressed in a sustained and coherent manner. \nMost ideas/ points are purposeful and relevant, and many demonstrate creative/ critical \nthinking. \n• Some well-developed points \n \n48-55 \nH4 \nDemonstrates a good knowledge of the material. \nSelects evidence to support points, but discussion is limited. \nSome aspects of the question are not addressed in a coherent manner. \nSome ideas/ points are purposeful and relevant, and some creative/critical thinking is shown. \n40-47 \nH5 \nDemonstrates some knowledge of the material, but many details are irrelevant. \nSelects weak or irrelevant evidence that does not adequately support points and discussion. \nMany aspects of the question are not addressed in a coherent manner. \nFew ideas/ points are purposeful and relevant, and at most a basic level of creative/critical \nthinking is shown. \n1-39 \nH6-8 \nDemonstrates limited knowledge or understanding of the material. \nSelects few/no evidence to support of their points and discussion. \nMost or all aspects of the question are not addressed, and there is no coherent structure. \nMost or all ideas / points lack purpose and relevance, and at most a very basic level of \ncreative/critical thinking is shown.",
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    ],
+    "sourceMaterial": {
+      "kind": "source-question",
+      "label": "PRINTED QUESTION",
+      "title": "The printed question and necessary context",
+      "pages": [
+        24
+      ],
+      "regions": [
+        {
+          "p": 24,
+          "r": [
+            0.09,
+            0.065,
+            0.92,
+            0.09
+          ]
+        },
+        {
+          "p": 24,
+          "r": [
+            0.09,
+            0.398,
+            0.92,
+            0.474
+          ]
+        }
+      ],
+      "sourceFileid": "LC008ALP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question."
+    },
+    "additionalSourceMaterials": [
+      {
+        "kind": "source-question",
+        "label": "ORIGINAL MARKING GUIDANCE",
+        "title": "The original marking guidance for this question",
+        "pages": [
+          12,
+          13,
+          14,
+          3
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.08,
+              0.075,
+              0.92,
+              0.34
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.08,
+              0.343,
+              0.92,
+              0.63
+            ]
+          },
+          {
+            "p": 12,
+            "r": [
+              0.08,
+              0.63,
+              0.92,
+              0.91
+            ]
+          },
+          {
+            "p": 13,
+            "r": [
+              0.09,
+              0.095,
+              0.9,
+              0.52
+            ]
+          },
+          {
+            "p": 14,
+            "r": [
+              0.06,
+              0.116,
+              0.94,
+              0.825
+            ]
+          },
+          {
+            "p": 3,
+            "r": [
+              0.3,
+              0.356,
+              0.91,
+              0.382
+            ]
+          }
+        ],
+        "sourceFileid": "LC008ALP000EV",
+        "attribution": "SEC Leaving Certificate Classical Studies 2026 Higher Level — © State Examinations Commission.",
         "presentationNote": "The original printed material required for this question.",
         "documentKind": "scheme"
       }

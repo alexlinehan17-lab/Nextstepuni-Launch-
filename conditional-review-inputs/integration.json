@@ -1,6 +1,6 @@
 {
   "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
-  "sourceCommit": "eb129b95080390300754477809a622a440141735",
+  "sourceCommit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94",
   "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
   "frame": {
     "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
@@ -37,21 +37,23 @@
     "test/fixtures/classicalConditionalAssessment2024.json": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
     "test/conditionalAssessment2024.test.tsx": "e89234a14f00ebefcb4cbec270a132cd24848067dfe7d75a417cc35011e70c4e",
     "test/conditionalUnitCount.test.tsx": "b9c970c9bc4abbff50a62dc877a712397e478cfdb1caf71e9c3fd4508fd3f463",
-    "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518"
+    "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+    "test/conditionalUnitCountYears.test.tsx": "4c7f0de7f586ae7896b2236cb96890dda4ec975cee232a021c9363fb2e4d5ad0",
+    "test/fixtures/classicalConditionalHigher2024to2026.json": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7"
   },
   "application": {
     "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
     "types/markBank.ts": "9b42013fa16d15df08a1258b29ee620b411f39c1624e22a1c5be4c6e526557f3",
     "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
   },
-  "cardsSha256": "36bf6a5c3de45fa3e9caa8d01fba85c12da299fd6f9b93573c74608f3c356727",
-  "sourceFixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
-  "scope": "Four exact2023 Higher canonical fixtures: Q12 unchanged control; Q13/14/16 maximum THREE credited units and own quality10 while incomplete, fixed80. Normal/Study and phone/laptop/light/dark. Same23 approved frame files and complete settled readers. Never merge QA.",
+  "cardsSha256": "a25fd6ce3bf2296df37cd4e348252b76f9e58ec94546d5722e8c82f5c86bb020",
+  "sourceFixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+  "scope": "Four exact own-year Higher canonical fixtures: 2024 Q14/Q16 quality10, 2025 Q12 quality12, 2026 Q15 quality10. Maximum THREE credited units while incomplete, fixed80. Normal/Study and phone/laptop/light/dark. Application and23 approved frame files unchanged from accepted620; complete settled original readers. Never merge QA.",
   "retainedFailure": {
     "run": 47087854216,
     "scope": "56 tests passed, four stale numeric callback assertions failed before browser capture.",
     "correction": "Copy exact tested numeric callback expectations from source8301/Studio55cd: preserve assessmentPending and touched-on-interaction. No application or frame change."
   },
-  "previousAcceptedQa": "3f27e64c213d162775a9d74caeb6d501cc48f1f2",
+  "previousAcceptedQa": "62052001b7401cf4d070a16486c83e6b8cd97294",
   "implementationCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af"
 }
