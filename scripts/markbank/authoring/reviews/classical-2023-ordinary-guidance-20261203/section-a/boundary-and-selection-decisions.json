@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-02T23:55:01.915981+00:00",
+  "sourceOnly": true,
+  "decisions": {
+    "q1b": "One explanation of one chosen detail, priced as detail3 plus explanation2. Keep allA/B/C choices and neutral identification context; no added identification score or neighbouring grid.",
+    "q1d": "One opinion-and-explanation response, with independently recorded3+6 components. Both stances valid; no invented model stance or a single9mark tick.",
+    "q4b": "One open military-event name,4marks. No finite event list or invented example.",
+    "q4d": "One whole explanation with published bands and the exact at-least-two-reasons qualification for7\u20138. Neutral prior military-event context; no imported five-point listing task.",
+    "q5b": "One choose-one image description, H or I, same12mark guide and Funerary Practices heading. Both complete images retained. Part(a) vocabulary is optional under the scheme; its separate matching task is not required context.",
+    "q7c": "One coherent opinion with matching explanation;2+7 source components. Flexible Greece-or-Rome comparison is not a fixed combination pool; filing needs independent Greek Drama/Roman Spectacle review.",
+    "q8b": "One full12mark interpretation of Aeneas in complete ImageM; no neighbouring identification grid.",
+    "q8c": "One request for two candidate-selected moments,1\u20135 each. No fixed finite pool or invented model moments; two neutral response components.",
+    "q9b": "One choose-one account of TextA or TextB, same7mark guide and World of Heroes heading; both complete original passages remain.",
+    "q10b": "One opinion supported by poetry evidence,2+10; both provided poems retained as context while at-least-one-poem scope remains open. All three indicative guidance lines are reading, not extra priced ticks."
+  },
+  "historicalReadingQualification": "The frozen November30 reading recorded opinion and explanation as two asks for Q1(d),Q7(c),Q10(b). This proposal keeps each coherent dependent response as one card with separately priced components, following the accepted Q9(c) repaired-card shape. Independent review must explicitly assess this boundary decision; the original reading is never overwritten."
+}

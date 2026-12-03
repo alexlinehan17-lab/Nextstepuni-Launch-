@@ -1,0 +1,163 @@
+{
+  "id": "clas-2023-ol-q15",
+  "subjectId": "classical-studies",
+  "level": "ordinary",
+  "year": 2023,
+  "section": "B",
+  "topicId": "classical-studies-2-1",
+  "conceptId": "alexander-great-julius-caesar-attitude-towards",
+  "questionRef": "2023 OL Q15",
+  "questionText": "Discuss Alexander the Great’s and /or Julius Caesar’s attitude towards the conquered. Support your answer with examples of how the conquered were treated.",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 50,
+  "coversAsks": 1,
+  "rows": [
+    {
+      "id": "development",
+      "kind": "criterion",
+      "verbatim": "Development of material required to fully answer the question",
+      "marks": 30,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "contextNote": "Development of Material (30 marks)\n\n• Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes development of the point (analysis/elaboration/discussion).\n\n• Indicative structure of units: (15 + 15), (10+10+10), (8+8+7+7)\n\n• Each unit of development is marked based on the level of development:\n\n11-15 for a well-developed point\n\n8-10 for a developed point\n\n5-7 marks for a basic point\n\n1-4 marks for a very basic point\n\nZero — Zero marks awarded."
+    },
+    {
+      "id": "quality",
+      "kind": "criterion",
+      "verbatim": "Overall quality of the answer",
+      "marks": 20,
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "contextNote": "Overall Quality (20 marks)\n\n• Overall engagement with question and overall understanding of associated material\n\n11-20: Good Quality\n\n• Focuses on the question; points are structured and supported by relevant and accurate evidence.\n\n1-10: Low Quality\n\n• Limited engagement with the question; attempt to make points, but there is a lack of evidence/examples to support points made; relies mostly on narrative.\n\nZero — Zero marks awarded.\n\nGuidance for the combined total: 50 marks across development and quality.\n\nDescriptors for overall marks awarded to Questions 11b-16\n\n41-50 Very Good/ Full Demonstrates good knowledge of the material, but not all is relevant. Selects very good evidence to support their points. Addresses the question asked, but not always in a sustained and coherent manner. Most ideas and/or points are purposeful and relevant.\n\n31-40 Good/ Partial Demonstrates a good knowledge of the material, but some is not relevant. Selects good evidence, but not all is supportive of their points. Some aspects of the question are not addressed. Some ideas and/or points are purposeful and relevant.\n\n21-30 Basic Demonstrates some knowledge of the material, but many details are irrelevant. Selects evidence, though does not adequately support points or opinions. Many aspects of the question are not addressed. Few ideas and/or points are purposeful and relevant.\n\n1-20 Very Basic Demonstrates limited knowledge or understanding of the material. Selects few/no evidence to support points. Most or all aspects of the question are not addressed. Most or all ideas and/or points lack purpose and relevance."
+    }
+  ],
+  "sourceMaterial": {
+    "kind": "source-question",
+    "label": "PRINTED QUESTION",
+    "title": "The printed question",
+    "pages": [
+      21
+    ],
+    "regions": [
+      {
+        "p": 21,
+        "r": [
+          0.09,
+          0.641,
+          0.92,
+          0.706
+        ]
+      }
+    ],
+    "sourceFileid": "LC008GLP000EV",
+    "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+    "presentationNote": "The original printed material required for this question."
+  },
+  "additionalSourceMaterials": [
+    {
+      "kind": "source-question",
+      "label": "ORIGINAL MARKING GUIDANCE",
+      "title": "The original marking guidance for this question",
+      "pages": [
+        12,
+        13
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.208,
+            0.086,
+            0.88,
+            0.199
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.208,
+            0.4,
+            0.8,
+            0.672
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.208,
+            0.674,
+            0.8,
+            0.913
+          ]
+        },
+        {
+          "p": 13,
+          "r": [
+            0.071,
+            0.11,
+            0.934,
+            0.521
+          ]
+        }
+      ],
+      "sourceFileid": "LC008GLP000EV",
+      "attribution": "SEC Leaving Certificate Classical Studies 2023 Ordinary Level — © State Examinations Commission.",
+      "presentationNote": "The original printed material required for this question.",
+      "documentKind": "scheme"
+    }
+  ]
+}

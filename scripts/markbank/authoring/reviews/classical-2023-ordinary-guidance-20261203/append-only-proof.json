@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-03T00:27:40.574981+00:00",
+  "base": "39b6925cd",
+  "authoredBefore": 686,
+  "authoredAfter": 697,
+  "existingAuthoredFullObjectsExact": true,
+  "existingRuntimeBytesExact": [
+    {
+      "level": "higher",
+      "previousFullRuntimeBytesRetained": true,
+      "previousSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+      "currentSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34"
+    },
+    {
+      "level": "ordinary",
+      "previousFullRuntimeBytesRetained": true,
+      "previousSha256": "c7b725c438868ba371d985f3a30e97168196e4186d2658be15aedc4d86f8ea59",
+      "currentSha256": "7f729d292a5466126876af3543c7eec87f45d66087e604f93e4cd2df87d155b3"
+    }
+  ],
+  "existingFilingsExact": true,
+  "scope": "Lightweight exact-byte append-only check. Additional generated-object verification script remains a separate check; no new runtime/visual/live acceptance."
+}

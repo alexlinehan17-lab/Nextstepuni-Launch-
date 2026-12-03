@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T00:28:32.712577+00:00",
+  "status": "Draft697; independent source/filing and approved44-mode review pending",
+  "sourceCards": 11,
+  "oldCardsFullyPreserved": 686,
+  "sourceSourceChecks": "3 originalPDFs,23 fullpages,33 finalregions actually inspected; original packet hashes retained",
+  "localChecks": {
+    "canonicalBuild": "697cards/drop0",
+    "atlasAndShowcase": "PASS",
+    "coverage": {
+      "cards": 697,
+      "covered": 711,
+      "excluded": 54,
+      "open": 1834,
+      "orphans": 0,
+      "unparsed": 0
+    },
+    "tests": "455 across6suites PASS, combining original4passed and focused2passed; original failures retained",
+    "applicationTypes": "PASS",
+    "testTypes": "Pending rerun after question-kind narrowing and exact functions dependency link",
+    "lint": "PENDING",
+    "generatedObjectProof": "Pending off-Mac; old authored/runtime bytes and filings already pass exact append-only proof"
+  },
+  "remoteChecks": "PENDING",
+  "releaseAccepted": false,
+  "sharedNumericCorrection": "Audit-owned, pending integration",
+  "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass."
+}

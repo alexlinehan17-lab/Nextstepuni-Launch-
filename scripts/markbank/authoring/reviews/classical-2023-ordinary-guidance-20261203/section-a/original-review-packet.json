@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-03T00:01:35.226040+00:00",
+  "status": "Source-only ten concrete proposals; no authored/runtime changes; no approved-design or live acceptance",
+  "instructions": [
+    "First read source-records.json, the original source pages/regions and available-ordinary-headings.json. Freeze your independent per-ask headings before opening author-filings-frozen.json or concrete-source-drafts.json.",
+    "Then review the ten exact concrete source objects, own reader/figure boundaries and complete published scoring. Check all25auditcategories and section11.",
+    "Explicitly review the opinion/explanation card-unit decision documented in boundary-and-selection-decisions.json; the earlier reading was retained unchanged.",
+    "Generic criterion unassessed/partial callback concern is being probed separately and remains shared-owner scope; no acceptance shortcut or competing renderer."
+  ],
+  "cards": 10,
+  "marksAcrossTasks": 88,
+  "draftSha256": "817e53bedd146f5d76e65832acfb30e486124b70cc9a1fd1c2edd863bcd523c3",
+  "sourceQuoteAndRangeChecks": "PASS all10 exact source wording/guidance and all published component combinations",
+  "actualSourceReview": {
+    "originalPages": 16,
+    "finalRegions": 28,
+    "correctedCrop": "Complete ImageI side edges and H/I labels retained; clipped original kept under superseded-funeral-crop"
+  },
+  "files": {
+    "source-records.json": "d33e45f7ccf4b5d1c7a575368e92bf5064ae797c226f6634fa1ab00c08bbaa67",
+    "source-page-inspections.json": "db25781fce732fc42f74f3135d0aa23ee63295533006e1680739c1680911de63",
+    "regions.json": "45bd6d0f5891ef0e88b128ac59c618eb8762f90671bae7c53b495176c5a5c794",
+    "concrete-source-drafts.json": "817e53bedd146f5d76e65832acfb30e486124b70cc9a1fd1c2edd863bcd523c3",
+    "author-filings-frozen.json": "0c61e23bef347b4d8643c5ca92b5ce190ac8e3992272ac7857064131885d85f7",
+    "boundary-and-selection-decisions.json": "7f71158d43a16b41a412f68a2a56ae4ade5e7ff300b78fc2bd7ca2755b77febe",
+    "audit-25-source-checks.json": "7d17a20920cb671fbc16c89d426d332af6f8236ed94efa4572b7cc26808eb632",
+    "figure-manifest-proposal.json": "46a3bd02f64460cebbce3fd1b082ac94143de464d6dc64e51d5aa1b724c92658",
+    "available-ordinary-headings.json": "8326dfa8cf61b39546bf9ff14a31b3b087c2ce676fc8e77db4908ad83be10072"
+  }
+}
