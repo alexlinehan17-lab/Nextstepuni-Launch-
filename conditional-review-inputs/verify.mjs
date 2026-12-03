@@ -57,9 +57,28 @@ const readSource = async (frame, card, material, name) => {
       return track && Math.abs(track.scrollLeft - index * track.clientWidth) <= 1
         && active?.getAttribute('aria-label') === `Page ${index + 1} of ${count}`;
     }, { index: i, count: material.pages.length });
-    const inspectPage = async (zoomLabel) => {
+    const expectedCanvases = material.regions?.length && !Array.isArray(material.regions[0])
+      ? material.regions.filter(region => region.p === material.pages[i]).length : 1;
+    const waitForRenderedPage = async () => {
       await slide.locator('canvas').first().waitFor({ state: 'visible' });
-      await frame.waitForFunction(({ index }) => { const canvas = document.querySelectorAll('.mb-source-reader-slide')[index]?.querySelector('canvas'); if (!canvas || canvas.width < 2 || canvas.height < 2) return false; const ctx = canvas.getContext('2d'); const bytes = ctx.getImageData(0, 0, canvas.width, canvas.height).data; let ink = false, paper = false; for (let at = 0; at < bytes.length; at += 100) { if (bytes[at + 3] < 200) continue; if (bytes[at] < 180) ink = true; if (bytes[at] > 230) paper = true; if (ink && paper) return true; } return false; }, { index: i });
+      await frame.waitForFunction(({ index, count }) => {
+        const canvases = [...document.querySelectorAll('.mb-source-reader-slide')[index].querySelectorAll('canvas')];
+        return canvases.length === count && canvases.every(canvas => {
+          if (canvas.width < 2 || canvas.height < 2) return false;
+          const bytes = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+          let ink = false, paper = false;
+          for (let at = 0; at < bytes.length; at += 100) {
+            if (bytes[at + 3] < 200) continue;
+            if (bytes[at] < 180) ink = true;
+            if (bytes[at] > 230) paper = true;
+            if (ink && paper) return true;
+          }
+          return false;
+        });
+      }, { index: i, count: expectedCanvases });
+    };
+    const inspectPage = async (zoomLabel) => {
+      await waitForRenderedPage();
       const pan = slide.locator('.mb-source-reader-page-pan');
       const geometry = await pan.evaluate(el => ({ h: el.clientHeight, sh: el.scrollHeight, w: el.clientWidth, sw: el.scrollWidth }));
       assert.ok(geometry.h > 100 && geometry.w > 100);
@@ -76,21 +95,21 @@ const readSource = async (frame, card, material, name) => {
     };
     await inspectPage('fit');
     if (page.viewportSize().width === 390) {
-      // CropView retains the old canvas while the new zoom renders. The toolbar
-      // label and non-empty pixels alone do not prove the zoom is ready.
-      const fitCanvases = await slide.locator('canvas').evaluateAll(nodes => nodes.map(canvas => ({ width: canvas.width, height: canvas.height })));
-      const waitForZoomCanvas = async factor => frame.waitForFunction(({ index, fit, factor }) => {
-        const canvases = [...document.querySelectorAll('.mb-source-reader-slide')[index].querySelectorAll('canvas')];
-        return canvases.length === fit.length && canvases.every((canvas, at) =>
-          Math.abs(canvas.width - fit[at].width * factor) <= 2 && Math.abs(canvas.height - fit[at].height * factor) <= 2);
-      }, { index: i, fit: fitCanvases, factor });
-      for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom in', exact: true }).click();
+      // This reader keys CropView by zoom: each click replaces the crop nodes.
+      // Wait for that replacement and every own region to render before measuring.
+      // CSS borders and native-scale caps mean pixel dimensions need not double exactly.
+      const zoomStep = async direction => {
+        const previous = await slide.locator('canvas').first().elementHandle();
+        await dialog.getByRole('button', { name: `Zoom ${direction}`, exact: true }).click();
+        await frame.waitForFunction(canvas => !canvas.isConnected, previous);
+        await previous.dispose();
+        await waitForRenderedPage();
+      };
+      for (let click = 0; click < 4; click++) await zoomStep('in');
       assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '200%');
-      await waitForZoomCanvas(2);
       await inspectPage('200');
-      for (let click = 0; click < 4; click++) await dialog.getByRole('button', { name: 'Zoom out', exact: true }).click();
+      for (let click = 0; click < 4; click++) await zoomStep('out');
       assert.equal(await dialog.locator('.mb-source-reader-tools > span').innerText(), '100%');
-      await waitForZoomCanvas(1);
     }
   }
   assert.equal(await dialog.locator('.mb-source-reader-failed').count(), 0);
