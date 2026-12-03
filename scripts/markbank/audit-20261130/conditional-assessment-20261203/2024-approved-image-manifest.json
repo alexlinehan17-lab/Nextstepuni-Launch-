@@ -1,0 +1,1777 @@
+{
+  "workflow": 47100094615,
+  "qaHead": "3f27e64c213d162775a9d74caeb6d501cc48f1f2",
+  "sourceCommit": "e8f0ebc107b34f18f42c906ec5a900eeeafb8c18",
+  "artifactId": 15714238346,
+  "archiveSha256": "ab73aff994fb8cb443cedc485e6777ad626c3e18153ba5d41f479f1ddaff8c93",
+  "cases": 8,
+  "raw": 178,
+  "inheritedActuallyViewedCards": [],
+  "uniqueNew": [
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-both-full-50-control-0.png",
+      "sha256": "5770e75f5cbd99013c86c8421c821760712cd705c034030d7496997a2fc4122b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-both-full-50-control-1.png",
+      "sha256": "1fdc13031f4dff7f9d2239e26e126fe6745f3e5fecfb630a6c3a36044c50094a",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-changed-pending.png",
+      "sha256": "f11b20ad39c938931cf3299eabb9a493c25cd069a849fda7c0993d719a1487ca",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-explicit-zero-control-0.png",
+      "sha256": "c2edda9263414ad2ffe7586a3261a46ed5b7e2912c2ddba6163bad0d3006b2df",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-explicit-zero-control-1.png",
+      "sha256": "1034974584e464bc6bc4ceca4731004a35616d50b2e6ad82031ec251222f816d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-lower-29-control-0.png",
+      "sha256": "d7f938f21028a12975f36b35de91005c45f881dfc844ddd7253983ada538f523",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-lower-29-control-1.png",
+      "sha256": "7e91da608a8c40cde64e7c8cbbbf58e4ea626bc88a01d58d5b8182808aee9ac2",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-one-confirmation.png",
+      "sha256": "c80b9225fed8a96d624f1ac9bb9c4f9d077c7a9637cd4f28dea70c5b36247445",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "4671a810e410e7b21beeb5c85cf5744b9d3f63cf149c39d3bb09a4f76226fa32",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-question-0.png",
+      "sha256": "61ca9b20298f289d58687a6db9fba74722639255c9e9fca3e9307e2d011daa94",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "886a2371a28f1d8d6b100a13e7658519487f955b870d2c6652541c33230d1d7c",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "e76584bde682ca53e31a88bb828f1027a45ecbad1c5e41b4a153da4da4f70094",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "519d2f01c50dbff3f8942992d2c2a65cc94ee0e1d7d682baaa505c6f2910a946",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "f1d414cdea6716374d4515c084169f989d2f13ae555abdf0daeb7863e957bae1",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-2-fit-0-left.png",
+      "sha256": "a70ed323be9dbdc105f6f948880cfdabd1eaecb5b6c026f900a5eaf2084988dd",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-0.png",
+      "sha256": "c89deab2dbf29d5fdf6b4dddc0e2885403f547959582a0eda79afc94018115c6",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-1.png",
+      "sha256": "c3516e52856f087b538b31a0e714e8579796a23ceba6ba13ba30d14713d5fd00",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-2.png",
+      "sha256": "bc59454e74f5fa39d21209d75f6ec73e7f0dbe0057b7ff19da001793e4c646ee",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-3.png",
+      "sha256": "0a9f678f50cefebd89d8b96fcbd4575f182d7a8bcc24dd5c1a9c184bf68cb095",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-4.png",
+      "sha256": "c6e2a103ab7eb2d10402e7f1f739c4062a2313ff161420a1c80fc474b0d644a3",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-5.png",
+      "sha256": "d5077e0c7244a13e511054031936302280a60ebacce78664a43324772bb2db6d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-both-full-50-control-0.png",
+      "sha256": "fe9bd83b5817b6a1cb5b9d5901c1f8734d29312cbf978d86e4ea4373ab3d6a49",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-both-full-50-control-1.png",
+      "sha256": "245b8c4a4aad932bde8787cb2420280194415a8d74e5b9c91997792e438093ee",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-changed-pending.png",
+      "sha256": "792935601d883ae753588236bfc211a4438f7919d10f41a917da8e8d8da2a15c",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-explicit-zero-control-0.png",
+      "sha256": "e52f154f5c1dc585d2aab7ce7d2484f367c10a7d88010bdd89a7edb9de3b63a7",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-explicit-zero-control-1.png",
+      "sha256": "b3741492e15eab86eeeeb202e1e58c1f05494973a30413e523fcdeae61cd204e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-lower-29-control-0.png",
+      "sha256": "d1df11475015ffc83e547fd8b796b9165d26cf9b778d5605f1eac42b38b96fc4",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-lower-29-control-1.png",
+      "sha256": "11850bbc029e2f9fad459856fd6d1553adcc275ff8eedc59e035e509f6cd2db6",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-one-confirmation.png",
+      "sha256": "df3231b9815550e795aea6f4b9b23b334222552e1965c1500eac9fa78feed041",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-both-full-50-control-0.png",
+      "sha256": "44de87d732c0f2e437c4f2e8765b7bec90461883f6cbc422e4c64e840155b468",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-both-full-50-control-1.png",
+      "sha256": "423a9b0449cd7dfc09a221df5445d8f02304a2a81526dbcf1e215432a72c292b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-changed-pending.png",
+      "sha256": "8432a8fe986e2e5c1f91791966752c7bfbd5290586d2bc65d3bdd42251fc52f4",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-explicit-zero-control-0.png",
+      "sha256": "d05b11e1f95dde4237453828d59db0461463a0074a3fe31f1e20262e02d42833",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-explicit-zero-control-1.png",
+      "sha256": "72b1a301c6badec9ccc7e471d067f9ead4cdf9570f74823e079018be47d29cda",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-lower-29-control-0.png",
+      "sha256": "9e49375006ca41f2303671b470b10c6b015109c8d97a3b2dd6c7936d1b6b54d1",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-lower-29-control-1.png",
+      "sha256": "553629f39c31720271887b6063ce1051faf49122219095132c333164561714c8",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-one-confirmation.png",
+      "sha256": "d1d4be3b9eba76917c1fbb2c3d85c7e54bdf25743f60e01020fd42f72737ff3c",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "0460e887c869f12e7dd016b368d79671f6a0ae270549fb899e3966fa46eea4fa",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-question-0.png",
+      "sha256": "a8a2ad9ba665f7cc2eeaf6e3cf349c68bf73c859d62d7afef15e90666c05c926",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "d0210debb6842545c72edf72a30d9c182a338f652e1a13a03206d66ffbecc411",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "b81499bd54e71e99d00d510286cf933d1471ce10cc6a9adaf0126444e610b935",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "4de4310addf84d0dab7aca3ef4d16f16e987b6aa60bcd31843fff3b51803a113",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "7e9c1e6258eebdcd962ea5f06442275a2f42e8b3548cf012bc5e09fa5298543e",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-2-fit-0-left.png",
+      "sha256": "7284b0aebaa6fc9b06e517bdcbd7493ca01b4e4e3a6152b966157e70a2b3ece2",
+      "width": 1280,
+      "height": 900,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "4401681ae6448d023f73424988110704f226d2b6b8bd2446a33b100c99e59633",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "f9878e322137647cb12e7ce017d99193f85b8a2c265272a133522b61e3747515",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-2.png",
+      "sha256": "20ae29b9f4317be90af9f9841cd09f249aba408c74e32688816784da2526c3e5",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-3.png",
+      "sha256": "1a18a5ac27d6e17e37c8c4fa1ae6d4fc29648ade68f44a09f77510ad559a832e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-4.png",
+      "sha256": "c89020c215ef6e3c19b5bedd5e66de54cb2ba870ee4245ccd7b3e73f3062871d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-untouched-5.png",
+      "sha256": "2bd1ad4194aa04403c9c7d7b48afd56a89e3c3ef7e5ddf331d5e337de8f65d0b",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-both-full-50-control-0.png",
+      "sha256": "9f6f6bcae5472b243e216909f903c0ea09905a4aceaf4cda1d702e346aa6ef8a",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-both-full-50-control-1.png",
+      "sha256": "7b5db99b5a638039a51e3f6560536fb0e87763f6441b062d1c791cf92b7df4b8",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-changed-pending.png",
+      "sha256": "08977bb0b6db89c33fd7524c2833b94dd72a5a98c31001d2d3592ee9afd3965d",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-explicit-zero-control-0.png",
+      "sha256": "a1537f9617504a6bd3b6ab2c33a32251c3b05c17908855504675ba99da88862e",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-explicit-zero-control-1.png",
+      "sha256": "9cc0204e6b150fe886369f63dd75f9dd397f78d36f84eb11a16f1084c7e13f23",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-lower-29-control-0.png",
+      "sha256": "f669c78e482b4bd03c6108a8b1ca68d6008e301c67ac89dde55bd62e8520ac72",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-lower-29-control-1.png",
+      "sha256": "68d0619eba2efe82a00c0cc77e767163b35919ae365c6476e7237db2b1d0f881",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-one-confirmation.png",
+      "sha256": "237f883026d28707c0dc9f586eabf95d13fd468085dea9556a9f404eac3e81b5",
+      "width": 1280,
+      "height": 900,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-both-full-50-control-0.png",
+      "sha256": "d2fa56740fe93b8a0e185072e26a7be6f38325ec2265d349ccf98a517743db30",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-both-full-50-control-1.png",
+      "sha256": "d9143772a728334346d99a195646720540583813f0aa65e640f1c2effd836514",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-changed-pending.png",
+      "sha256": "0cea1df1dfefa7976331fae1d86326694c60280d1dd0af735da4b2bfe27e5962",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-explicit-zero-control-0.png",
+      "sha256": "09f3d73531ab1ab9666c4d8c8247bf9c9ac2d6e8cb673007eca7f52ac6a1b2bb",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-explicit-zero-control-1.png",
+      "sha256": "4346515219583c2a1e13479794fde6e19297648b1aac57ec9d073b7cf3b4b16a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-lower-29-control-0.png",
+      "sha256": "0622f2aa2126029ea50eeafb6f70cb1ea4e728173679035442b3c8411dd9e5a8",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-lower-29-control-1.png",
+      "sha256": "bc8de088b77e5f365d9fd22bec63a3e611238c00d08e9cdf666008d57dd00052",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-one-confirmation.png",
+      "sha256": "27c45a9930e20130eee8fe18d5ace0e97b349227da0e48f2d9885c037d5f7a8a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "4554815aac5695d1461c2c981fbad206580dd07ddd1b11627bfc009ff99a3bc4",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "74ddaee52f242454ce31bf9572b8548e38802f14e873c74a72a0373239b53020",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "4f38536ff8f1ba0cbd2a8592e5d760ea20be1b5781344805f662512a37aa5720",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-question-0.png",
+      "sha256": "cfe08d15131ebf9775cd51864db9856b32824eb084367688faa7266e8bb27b09",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-question-1.png",
+      "sha256": "9013d8367fb809d7f2e0c22ecd04ab3b720761f5ca7502d3572c561ce1b3ac5b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "5e6a4b590fc4e6e4640677b6040f1f023f8fa1075c0cf5dceb5b69aef686cca6",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "0005f912301a5d570081ceaa058104522dc3c8e7cb93669521b291f75abdc074",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "029d6c5bffaf035caefd4829a31a74b641d4463ff7b2508e8ce07bb7b83b7a0c",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "08a8dc0a37b6580153d01ba4198ca015f634ff6d343e677c7bf46efcbd4b6e76",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "e21814f8815da28dbd5c39d9dae0c4420b1665863732fb673a663c6a0ed555b0",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "ff7e976f0df0c172df17d3276aefe16e0d2765dd0859a20723929b845ba35be2",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "a72858f48f1ca6c03fa76ad12f93d079c44c6beefc02370033851393a51e3375",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "e036267c20a97948bcd7a0914aebbb83e05c2b0435eb40b8e46cdc8efc4a5712",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-left.png",
+      "sha256": "fbd18f66a86161bfb067928b8873babc434c4976893a40490a49c1b30893f06a",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-right.png",
+      "sha256": "7cc93ec0c091c4e86ba96eb1b30b92711710c18d656e66a7a10ed86f336e2241",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-fit-0-left.png",
+      "sha256": "095cce0f2639b20edaa227f28a664a02c6ee3be7554470074bb763151d615582",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-0.png",
+      "sha256": "c578c5bc5a840994f14c39caafd985784d4ca9d64b304078aad1ebeb01d54989",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-1.png",
+      "sha256": "cd5ddc1435dcdcf6855809e2a70461e11887e839b2462e8a0d1bc85020cae44d",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-2.png",
+      "sha256": "ff058a769ecd47043ceb7c5ea8d2a9d8ba76f2062fc0616ea5ce369df11f40d4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-3.png",
+      "sha256": "931860244984ec20c5c4c448677a6853d7d259b8d2d3833a7f4efc4629d6c20b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-4.png",
+      "sha256": "592c4933bef5429d43de2721259388c195ae0ab9fb87c94c5cd707c7e0780a87",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-5.png",
+      "sha256": "88230fce8158c19481620023bbff59861dff4bed8d4025f56558291abde06f63",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-6.png",
+      "sha256": "5fbc37cb46b6a461ff95030e283464a3f61ead4e371a6ef6e7b95b69b5585722",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-7.png",
+      "sha256": "a566437f28d88463a1aab30fe2a709dd3d9d6358133bccb744847e7534dba0a7",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-8.png",
+      "sha256": "b900d780349db5f97f712b397a1ae205727dc20446ef78bc0e9139b10abc83e9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-both-full-50-control-0.png",
+      "sha256": "e3cbd6d72b1826a5dfc126d98b5f60dfabfa3b704cf6c3aa81bc5d145a71afb2",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-both-full-50-control-1.png",
+      "sha256": "f89a026742c01e68efcf54bd6e25252a1ecc7336441b9549418f1f97a88232bb",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-changed-pending.png",
+      "sha256": "e631d5b5af6ca358efec294df2faf4663ebbf8272f6b684eb6aa2bb6e962a0c1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-explicit-zero-control-0.png",
+      "sha256": "60efba2f3ef183fab5b1af2364319ba0f80bc2808adbaa0ea95caacc719490a8",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-explicit-zero-control-1.png",
+      "sha256": "55d4b65e20b3c087b0b9802a66d75ea3471dd910829635d8fb4506b8b45ff58c",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-lower-29-control-0.png",
+      "sha256": "f9d22e460bfa645db368f09932e65ac3bc9f9d447a7f20e5a742731edc1454d5",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-lower-29-control-1.png",
+      "sha256": "ab671872200189bb17d023bfd0c2c86feead07fc75cb4614e48482dff49a11ae",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-one-confirmation.png",
+      "sha256": "01196007abc27f5cae215fafd17e1d9313a033f4952abba91766fe6af3a9f0a4",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-both-full-50-control-0.png",
+      "sha256": "ca21bf3b90561db669e033bb5f11e7da41639354be1f436833acfd321fabc7ff",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-both-full-50-control-1.png",
+      "sha256": "351c1486f30b77c36c481edfcfb804b863191f7c94a9173f6a1dff87da2910bf",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-changed-pending.png",
+      "sha256": "a888c2d546b7c039ceafab07ab44255957ebd7eed21f6fc66c6047f947ffa660",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-explicit-zero-control-0.png",
+      "sha256": "0c6af42f3d2ce2f25227c05e0dde2774ca86795617e6f6ea50d3750746edb8ef",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-explicit-zero-control-1.png",
+      "sha256": "279d0028ebcc48bc21892c732e6a05315ebdc8d60961227b388a852b0f0ebe06",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-lower-29-control-0.png",
+      "sha256": "9606a8819fa19fc256fc53e90e151533de9cf79c831e4e8826349a013605d878",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-lower-29-control-1.png",
+      "sha256": "67374491b626c910a19262d2ff9cb891648462b5917f94ae8864096e62a564f5",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-one-confirmation.png",
+      "sha256": "fcf049d18b567699a3220e64c30a40a27e19bd3975e91bfd2392b2fc39d38380",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-left.png",
+      "sha256": "c61b1b9a1666a95342b22c7c02b12351290a74b50cbda477e382d053a21bed61",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-right.png",
+      "sha256": "bb572b47c7de305600dab735ee29060f73ceff72bc3bc02e264d225b6fa8465a",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-fit-0-left.png",
+      "sha256": "a1a3b2c0f5e0eecf1db0651dc9420a10552ac06392444e8981f87130659d6c16",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-question-0.png",
+      "sha256": "e95754120965edd0dc051fa37627ebb7c2ab495bf7cd1097a62dc0ccd42e3e62",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-question-1.png",
+      "sha256": "14d1ca38fa22553d92480050ba3504d4819d7ceac9224426ce89ce7738da6e4d",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+      "sha256": "c97c0b413ff70a66a2be7f2825cd8d40dcd4be44f50d9928f7d2bab703add514",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+      "sha256": "092f6b9f27be2d096d9a8524e799fe4013a6ed5b304e4e13ee27742017c473cf",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-1-left.png",
+      "sha256": "433e1bcd6d19c0d6f54a14cdadfab37fc8f61399ea02066ee9c2312ce611bc4d",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+      "sha256": "e125c0963612be123ceaa983cca0108f2e2c66f0a8335ea6eebb22d1e45a38c3",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+      "sha256": "859c66dcd309b60b884abc9dd170b4a114f2b73051f4c6ab3648be6d9a0853ca",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+      "sha256": "7eceaaaeabc3ea06d7bd28ee6eacc3f9ff312f6502f01e374a7fa929cbf8cbe9",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-right.png",
+      "sha256": "2ea11a347286b8f1d401922b9b1ad59551104b66770c010e1062fce350a95757",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+      "sha256": "c2de1164b4b526aea7ac7b4a20bafecccf956a80d88ca9d0b68446fa197a02da",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-left.png",
+      "sha256": "cbce3723de2b62fce81fdd423205f18ae9d3842648bdb33359f83ee44733285c",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-right.png",
+      "sha256": "ea79c5b090f7878d85eb46e2546fef18bcfa168c0b9079ae97cbae96b1326ff7",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-fit-0-left.png",
+      "sha256": "4d02481019d8f79d1f6218e559099307e59d88531f88ac4f3c927905b207b354",
+      "width": 390,
+      "height": 844,
+      "kind": "reader"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-0.png",
+      "sha256": "5835e9b70c8c0d4845df87044ba7718ebf051a6b48bfa1f1381d63e6231a12f9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-1.png",
+      "sha256": "20bbae2742523092633aea04525d8a3d139056396c31106a9caf59f15802c63b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-2.png",
+      "sha256": "0e29f8c2dd6b55eecbec5178f01fdb4effa6393b05f1889365544580fa426d9d",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-3.png",
+      "sha256": "ebb5b1435ea8be7d82779deba1a237e878cc7fb6c214b0805b3ff4efe8438580",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-4.png",
+      "sha256": "f7ca25ab1fc37f2707fcc753fd9490c66231b216a12335552c31df67a4ee7bc5",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-5.png",
+      "sha256": "fc451eaab2d3b26809398de9338cd8577e07d59ace47f29b277f9103bd6f35ff",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-6.png",
+      "sha256": "69c023b390f1b0385ce4470dd17ec8dfd95c127e59ce76faafa80f42c6075c82",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-7.png",
+      "sha256": "68ff8322ed0dd61b1a25fdcd45061a84f30d94d5d141cf35001f559391f47ea5",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-8.png",
+      "sha256": "886e3c264141443e1971f0d40532233960b4bb8bad9de87930e520b48b45df8b",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-both-full-50-control-0.png",
+      "sha256": "ff996a972a2ec3f4f5fa48869bfdf98695e8f8b050097fddfb4379bd0abb03c7",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-both-full-50-control-1.png",
+      "sha256": "f2b3dfc026dd2943164467fdf5cb868021b6ffbc74788b7eeb926467f04affb9",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-changed-pending.png",
+      "sha256": "d75ef3cd2106a3c485f5b355fa733f7b1ad16c2959942a04cc35c6c629f41672",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-explicit-zero-control-0.png",
+      "sha256": "1a06184c73a83961d30165a55e56307b7fd53efa995c3806e260fc58893cdbb1",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-explicit-zero-control-1.png",
+      "sha256": "c6e4a2adde57973642ea74c3a839bb5db2eecbf59cb3e515cc750832a2a04cef",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-lower-29-control-0.png",
+      "sha256": "39d5f92a23352125407a13c152f3109bdbf4cc3b2caaedb9e770f0a0e93ae325",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-lower-29-control-1.png",
+      "sha256": "2bc3ee95e4bcab41217c55f1a8e9aeda4bb10572583e2b1d884f5950b46a916a",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-one-confirmation.png",
+      "sha256": "03f40898599c1e4a606664bc42ffb3ae31bae631a0c50b424eb283dfa0e3fd76",
+      "width": 390,
+      "height": 844,
+      "kind": "card"
+    }
+  ],
+  "exactDuplicates": [
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-final-guidance.png",
+      "sha256": "1034974584e464bc6bc4ceca4731004a35616d50b2e6ad82031ec251222f816d",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-normal-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "4671a810e410e7b21beeb5c85cf5744b9d3f63cf149c39d3bb09a4f76226fa32",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-question-1.png",
+      "sha256": "61ca9b20298f289d58687a6db9fba74722639255c9e9fca3e9307e2d011daa94",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-normal-question-0.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-2-left.png",
+      "sha256": "e76584bde682ca53e31a88bb828f1027a45ecbad1c5e41b4a153da4da4f70094",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-2-fit-1-left.png",
+      "sha256": "a70ed323be9dbdc105f6f948880cfdabd1eaecb5b6c026f900a5eaf2084988dd",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-2-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-dark-study-final-guidance.png",
+      "sha256": "b3741492e15eab86eeeeb202e1e58c1f05494973a30413e523fcdeae61cd204e",
+      "identicalTo": "clas-2024-ol-q13-1280-dark-study-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-final-guidance.png",
+      "sha256": "72b1a301c6badec9ccc7e471d067f9ead4cdf9570f74823e079018be47d29cda",
+      "identicalTo": "clas-2024-ol-q13-1280-light-normal-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "0460e887c869f12e7dd016b368d79671f6a0ae270549fb899e3966fa46eea4fa",
+      "identicalTo": "clas-2024-ol-q13-1280-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-question-1.png",
+      "sha256": "a8a2ad9ba665f7cc2eeaf6e3cf349c68bf73c859d62d7afef15e90666c05c926",
+      "identicalTo": "clas-2024-ol-q13-1280-light-normal-question-0.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-2-left.png",
+      "sha256": "b81499bd54e71e99d00d510286cf933d1471ce10cc6a9adaf0126444e610b935",
+      "identicalTo": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-2-fit-1-left.png",
+      "sha256": "7284b0aebaa6fc9b06e517bdcbd7493ca01b4e4e3a6152b966157e70a2b3ece2",
+      "identicalTo": "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-2-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-1280-light-study-final-guidance.png",
+      "sha256": "9cc0204e6b150fe886369f63dd75f9dd397f78d36f84eb11a16f1084c7e13f23",
+      "identicalTo": "clas-2024-ol-q13-1280-light-study-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-final-guidance.png",
+      "sha256": "4346515219583c2a1e13479794fde6e19297648b1aac57ec9d073b7cf3b4b16a",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "4554815aac5695d1461c2c981fbad206580dd07ddd1b11627bfc009ff99a3bc4",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "74ddaee52f242454ce31bf9572b8548e38802f14e873c74a72a0373239b53020",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "4f38536ff8f1ba0cbd2a8592e5d760ea20be1b5781344805f662512a37aa5720",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "e21814f8815da28dbd5c39d9dae0c4420b1665863732fb673a663c6a0ed555b0",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "ff7e976f0df0c172df17d3276aefe16e0d2765dd0859a20723929b845ba35be2",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "a72858f48f1ca6c03fa76ad12f93d079c44c6beefc02370033851393a51e3375",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "e036267c20a97948bcd7a0914aebbb83e05c2b0435eb40b8e46cdc8efc4a5712",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-1-left.png",
+      "sha256": "fbd18f66a86161bfb067928b8873babc434c4976893a40490a49c1b30893f06a",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-1-right.png",
+      "sha256": "7cc93ec0c091c4e86ba96eb1b30b92711710c18d656e66a7a10ed86f336e2241",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-fit-1-left.png",
+      "sha256": "095cce0f2639b20edaa227f28a664a02c6ee3be7554470074bb763151d615582",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-9.png",
+      "sha256": "b900d780349db5f97f712b397a1ae205727dc20446ef78bc0e9139b10abc83e9",
+      "identicalTo": "clas-2024-ol-q13-390-dark-normal-scheme-untouched-8.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-dark-study-final-guidance.png",
+      "sha256": "55d4b65e20b3c087b0b9802a66d75ea3471dd910829635d8fb4506b8b45ff58c",
+      "identicalTo": "clas-2024-ol-q13-390-dark-study-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-final-guidance.png",
+      "sha256": "279d0028ebcc48bc21892c732e6a05315ebdc8d60961227b388a852b0f0ebe06",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-explicit-zero-control-1.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-1-left.png",
+      "sha256": "c61b1b9a1666a95342b22c7c02b12351290a74b50cbda477e382d053a21bed61",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-1-right.png",
+      "sha256": "bb572b47c7de305600dab735ee29060f73ceff72bc3bc02e264d225b6fa8465a",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-fit-1-left.png",
+      "sha256": "a1a3b2c0f5e0eecf1db0651dc9420a10552ac06392444e8981f87130659d6c16",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+      "sha256": "859c66dcd309b60b884abc9dd170b4a114f2b73051f4c6ab3648be6d9a0853ca",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-1-left.png",
+      "sha256": "7eceaaaeabc3ea06d7bd28ee6eacc3f9ff312f6502f01e374a7fa929cbf8cbe9",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-1-right.png",
+      "sha256": "2ea11a347286b8f1d401922b9b1ad59551104b66770c010e1062fce350a95757",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+      "sha256": "c2de1164b4b526aea7ac7b4a20bafecccf956a80d88ca9d0b68446fa197a02da",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-1-left.png",
+      "sha256": "cbce3723de2b62fce81fdd423205f18ae9d3842648bdb33359f83ee44733285c",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-1-right.png",
+      "sha256": "ea79c5b090f7878d85eb46e2546fef18bcfa168c0b9079ae97cbae96b1326ff7",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-right.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-fit-1-left.png",
+      "sha256": "4d02481019d8f79d1f6218e559099307e59d88531f88ac4f3c927905b207b354",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-fit-0-left.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-normal-scheme-untouched-9.png",
+      "sha256": "886e3c264141443e1971f0d40532233960b4bb8bad9de87930e520b48b45df8b",
+      "identicalTo": "clas-2024-ol-q13-390-light-normal-scheme-untouched-8.png"
+    },
+    {
+      "file": "clas-2024-ol-q13-390-light-study-final-guidance.png",
+      "sha256": "c6e4a2adde57973642ea74c3a839bb5db2eecbf59cb3e515cc750832a2a04cef",
+      "identicalTo": "clas-2024-ol-q13-390-light-study-explicit-zero-control-1.png"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-01.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-both-full-50-control-0.png",
+        "clas-2024-ol-q13-390-dark-normal-both-full-50-control-1.png",
+        "clas-2024-ol-q13-390-dark-normal-changed-pending.png",
+        "clas-2024-ol-q13-390-dark-normal-explicit-zero-control-0.png"
+      ],
+      "sha256": "3810c1cfda9eab62bcff215afca61d79a9a9d8b5b771c30c3c64bc8ac59d7168",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T11:59:56.023119+00:00",
+      "finding": "Dark normal: full50, incomplete29, explicit0 and pending after either requirement changes; selected awards legible and footer unobscured."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-02.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-explicit-zero-control-1.png",
+        "clas-2024-ol-q13-390-dark-normal-lower-29-control-0.png",
+        "clas-2024-ol-q13-390-dark-normal-lower-29-control-1.png",
+        "clas-2024-ol-q13-390-dark-normal-one-confirmation.png"
+      ],
+      "sha256": "212593f2f1c5b64e9b3d732bf9af232b0895fdce7d4e7f603429938dc7644459",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T11:59:56.023341+00:00",
+      "finding": "Dark normal: full50, incomplete29, explicit0 and pending after either requirement changes; selected awards legible and footer unobscured."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-03.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-question-0.png",
+        "clas-2024-ol-q13-390-dark-normal-question-1.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-0.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-1.png"
+      ],
+      "sha256": "254faaffcffa2b9a0b878d33a9151dd2502fc34b090d092fc813a80986938530",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:08.165862+00:00",
+      "finding": "Dark normal full question, own conditional guidance, unset numeric controls and no-double-count text are legible through scroll positions."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-04.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-2.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-3.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-4.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-5.png"
+      ],
+      "sha256": "1abe9c13d6f38522c638eeb5f0ef35f0a8b7c58fec4eb9f08d3abcddea547869",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:08.166058+00:00",
+      "finding": "Dark normal full question, own conditional guidance, unset numeric controls and no-double-count text are legible through scroll positions."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-05.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-6.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-7.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-untouched-8.png",
+        "clas-2024-ol-q13-390-dark-study-both-full-50-control-0.png"
+      ],
+      "sha256": "21e63f9a3a1f61da6bb9711fca6fd6c0e9813be155ba98f8bbea205542fa3cf3",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:15.675221+00:00",
+      "finding": "Dark normal full Low14 and combined guidance readable; Study full50, changed pending and explicit0 show correct distinct states."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-06.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-study-both-full-50-control-1.png",
+        "clas-2024-ol-q13-390-dark-study-changed-pending.png",
+        "clas-2024-ol-q13-390-dark-study-explicit-zero-control-0.png",
+        "clas-2024-ol-q13-390-dark-study-explicit-zero-control-1.png"
+      ],
+      "sha256": "2b7c77320c51d6d8936642e85754641942778214641f64d436b3723da6b2364a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:15.675437+00:00",
+      "finding": "Dark normal full Low14 and combined guidance readable; Study full50, changed pending and explicit0 show correct distinct states."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-07.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-study-lower-29-control-0.png",
+        "clas-2024-ol-q13-390-dark-study-lower-29-control-1.png",
+        "clas-2024-ol-q13-390-dark-study-one-confirmation.png",
+        "clas-2024-ol-q13-390-light-normal-both-full-50-control-0.png"
+      ],
+      "sha256": "89c9a50014666387c3bf6788047c3f87c2c2de49c3f394b25fb078ac8bdd7993",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:23.547453+00:00",
+      "finding": "Dark Study29/pending and light normal50/zero/pending retain clear controls and fixed50 denominator."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-08.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-both-full-50-control-1.png",
+        "clas-2024-ol-q13-390-light-normal-changed-pending.png",
+        "clas-2024-ol-q13-390-light-normal-explicit-zero-control-0.png",
+        "clas-2024-ol-q13-390-light-normal-explicit-zero-control-1.png"
+      ],
+      "sha256": "0362862177178ed232b80a8facfcce1730144e571edc4e741eef7272fefa3cb5",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:23.547660+00:00",
+      "finding": "Dark Study29/pending and light normal50/zero/pending retain clear controls and fixed50 denominator."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-09.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-lower-29-control-0.png",
+        "clas-2024-ol-q13-390-light-normal-lower-29-control-1.png",
+        "clas-2024-ol-q13-390-light-normal-one-confirmation.png",
+        "clas-2024-ol-q13-390-light-normal-question-0.png"
+      ],
+      "sha256": "2d9f55bbe11ed89990603d2fb3cf9451b976ef0192ee72d653c80d8e8dc4702c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:31.228858+00:00",
+      "finding": "Light normal29 awards, pending requirements, own full question and initial scheme guidance legible; footer does not cover controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-10.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-question-1.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-0.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-1.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-2.png"
+      ],
+      "sha256": "0aa99828d7e30f2fd467505a5bf19569f80f76a1b5684cfc8f677f16ffdf53b8",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:31.229067+00:00",
+      "finding": "Light normal29 awards, pending requirements, own full question and initial scheme guidance legible; footer does not cover controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-11.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-3.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-4.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-5.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-6.png"
+      ],
+      "sha256": "ef98f60a414dc33220822c55219ad99d9e9e54e621501597bd4e7ff939987158",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:40.943291+00:00",
+      "finding": "Light full development and quality guidance, zero wording, combined descriptors and Study50 controls legible across full scroll."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-12.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-7.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-untouched-8.png",
+        "clas-2024-ol-q13-390-light-study-both-full-50-control-0.png",
+        "clas-2024-ol-q13-390-light-study-both-full-50-control-1.png"
+      ],
+      "sha256": "a76c19d199b37f40ece0cbbcea68fd062a266bd6c621c4bf53f0d31851819e42",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:40.943521+00:00",
+      "finding": "Light full development and quality guidance, zero wording, combined descriptors and Study50 controls legible across full scroll."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-13.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-study-changed-pending.png",
+        "clas-2024-ol-q13-390-light-study-explicit-zero-control-0.png",
+        "clas-2024-ol-q13-390-light-study-explicit-zero-control-1.png",
+        "clas-2024-ol-q13-390-light-study-lower-29-control-0.png"
+      ],
+      "sha256": "9f613d279497907a49d7436052439fbd7c2c3437dfba34e53d045540bc904e79",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:48.497722+00:00",
+      "finding": "Light Study pending, explicitzero and29 states correctly distinct; own two requirement labels and controls clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-card-14.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-study-lower-29-control-1.png",
+        "clas-2024-ol-q13-390-light-study-one-confirmation.png"
+      ],
+      "sha256": "18362bd066533fe32e55e80db98be4d966d75d95f5319ebb51733e0f3184edda",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:48.497886+00:00",
+      "finding": "Light Study pending, explicitzero and29 states correctly distinct; own two requirement labels and controls clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-01.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-left.png",
+        "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-200-0-right.png",
+        "clas-2024-ol-q13-390-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-0-left.png"
+      ],
+      "sha256": "9780653706cac6f2eeec94bbb17530c815b16c2aea2827c64240eece965a16ad",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:58.792003+00:00",
+      "finding": "Dark source paper21 complete fit/200 left-right; scheme11 all three regions complete through bottom Low14 paragraph at fit and enlarged pans."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-02.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-0-right.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-1-left.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-200-1-right.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "d87036805e10d2ee14b4bb95fb98db0c8b9d07f829b2c62e2e4920f7bbfcfc1d",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:00:58.792184+00:00",
+      "finding": "Dark source paper21 complete fit/200 left-right; scheme11 all three regions complete through bottom Low14 paragraph at fit and enlarged pans."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-03.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-left.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-200-0-right.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-left.png"
+      ],
+      "sha256": "3b51108689669fad3473ea79c1411562708c27e727236eb9f4ad3ff6bf42031a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:06.807852+00:00",
+      "finding": "Dark combined50 table includes final VeryBasic row; page3 zero explicit with settled3of3. Light question enlarged both edges complete."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-04.png",
+      "images": [
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-200-0-right.png",
+        "clas-2024-ol-q13-390-dark-normal-scheme-reader-settled-source-2-fit-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-200-0-right.png"
+      ],
+      "sha256": "a1c58e0ed9006a5a68f1c79b5da92028edd43753e627cfcfdefe858fde78d147",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:06.807998+00:00",
+      "finding": "Dark combined50 table includes final VeryBasic row; page3 zero explicit with settled3of3. Light question enlarged both edges complete."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-05.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-0-right.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-1-left.png"
+      ],
+      "sha256": "09c72d4c7ddc9de023d97e8f4026266928be2faa3698b3f2d8db766796525553",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:15.724572+00:00",
+      "finding": "Light question fit, scheme11 all conditional/unit/Low14 guidance including last narrative sentence, scheme12 complete table fit/enlarged pans inspected."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-06.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-200-1-right.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-0-fit-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-200-0-right.png"
+      ],
+      "sha256": "c28258a227dbbd9a2a55b6e5c2879e91d7f7eefe2337d97408edd80b3ca75bf6",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:15.724786+00:00",
+      "finding": "Light question fit, scheme11 all conditional/unit/Low14 guidance including last narrative sentence, scheme12 complete table fit/enlarged pans inspected."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/390-reader-07.png",
+      "images": [
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-1-fit-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-left.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-200-0-right.png",
+        "clas-2024-ol-q13-390-light-normal-scheme-reader-settled-source-2-fit-0-left.png"
+      ],
+      "sha256": "51826d5e09c8b224e698e45466dfee60c0fb52fe35b486b3faeaf7943c510bb6",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:25.886158+00:00",
+      "finding": "Light scheme12 fit and page3 zero fit/enlarged complete. Dark laptop full50 controls and complete question in two-column frame clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-01.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-both-full-50-control-0.png",
+        "clas-2024-ol-q13-1280-dark-normal-both-full-50-control-1.png"
+      ],
+      "sha256": "40a524cfdfa498d80e07e1d314a933f757687f6bbd04149610d9c2577dd4283c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:25.886384+00:00",
+      "finding": "Light scheme12 fit and page3 zero fit/enlarged complete. Dark laptop full50 controls and complete question in two-column frame clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-02.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-changed-pending.png",
+        "clas-2024-ol-q13-1280-dark-normal-explicit-zero-control-0.png"
+      ],
+      "sha256": "336a4138e12a3c5d8ddc87a19b6b7e7fb7cd42457329d6f5982d14d4ec5625a9",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:33.935503+00:00",
+      "finding": "Dark laptop pending and explicit0 distinct;15 development selection shows29 fixed50 total with full guidance."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-03.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-explicit-zero-control-1.png",
+        "clas-2024-ol-q13-1280-dark-normal-lower-29-control-0.png"
+      ],
+      "sha256": "6310ef0aa1c46a9501d7c0fe03058b0a2598194add59ee0f3d949366b91b9e59",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:33.935745+00:00",
+      "finding": "Dark laptop pending and explicit0 distinct;15 development selection shows29 fixed50 total with full guidance."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-04.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-lower-29-control-1.png",
+        "clas-2024-ol-q13-1280-dark-normal-one-confirmation.png"
+      ],
+      "sha256": "61a17270cdfc4a333a62b87e6135900906826dcccc4eea3f49dbee5b911ac174",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:44.179182+00:00",
+      "finding": "Dark laptop14 quality and one-requirement pending preserve fixed50; full question and initial response/reveal layout clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-05.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-question-0.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-0.png"
+      ],
+      "sha256": "fe96a130a0a31a81fa81223cd8132e8a15c7d55f32479b762a8af3e712cf0ce2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:44.179364+00:00",
+      "finding": "Dark laptop14 quality and one-requirement pending preserve fixed50; full question and initial response/reveal layout clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-06.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-1.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-2.png"
+      ],
+      "sha256": "ff9aeba4961816fde9d3eded7c21dc7662cd70864ca12a3232ab12ded5d89ad1",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:52.958384+00:00",
+      "finding": "Dark laptop untouched requirements, development, Low14 and combined50 guidance readable in right pane with own question retained."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-07.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-3.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-4.png"
+      ],
+      "sha256": "d6f87fc952a7ee84d20aa862425d28edfb1e74d52e00f0cbec90aedbfe030696",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:01:52.958598+00:00",
+      "finding": "Dark laptop untouched requirements, development, Low14 and combined50 guidance readable in right pane with own question retained."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-08.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-scheme-untouched-5.png",
+        "clas-2024-ol-q13-1280-dark-study-both-full-50-control-0.png"
+      ],
+      "sha256": "bd1b17c6c12b95926edfb3c7b5734159bbf7f05fae90d4a3c599d897ba858e5a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:01.277866+00:00",
+      "finding": "Dark laptop untouched end guidance and Study50/pending correct, full question remains visible, no clipped controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-09.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-study-both-full-50-control-1.png",
+        "clas-2024-ol-q13-1280-dark-study-changed-pending.png"
+      ],
+      "sha256": "e046565e02101d18fda00e143dcdb26f5cf5f1a0d447bae86470c73950c0524a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:01.278108+00:00",
+      "finding": "Dark laptop untouched end guidance and Study50/pending correct, full question remains visible, no clipped controls."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-10.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-study-explicit-zero-control-0.png",
+        "clas-2024-ol-q13-1280-dark-study-explicit-zero-control-1.png"
+      ],
+      "sha256": "72662132d6c8a62cf11142cb0c82dc41d2e0a1ef14cd2f9aee44280ce6816eeb",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:09.036728+00:00",
+      "finding": "Dark Study0 and29 selected awards and footer totals are clear; Low14 maximum and own guidance preserved."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-11.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-study-lower-29-control-0.png",
+        "clas-2024-ol-q13-1280-dark-study-lower-29-control-1.png"
+      ],
+      "sha256": "5f02dc028d1f2be08362f27c0d33069561d56281be9e233b571ff3ac0d9ce73a",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:09.036998+00:00",
+      "finding": "Dark Study0 and29 selected awards and footer totals are clear; Low14 maximum and own guidance preserved."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-12.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-study-one-confirmation.png",
+        "clas-2024-ol-q13-1280-light-normal-both-full-50-control-0.png"
+      ],
+      "sha256": "218d2ef6904adfc9c523969051cb3f865c24673b50c8ee616d919ee2e29c7d34",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:19.835933+00:00",
+      "finding": "Dark Study one confirmation pending; light normal50 and changed pending awards clear, own15/14 guidance visible."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-13.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-both-full-50-control-1.png",
+        "clas-2024-ol-q13-1280-light-normal-changed-pending.png"
+      ],
+      "sha256": "fa0122fdf84e1924b2ac59edf371bdaa00044a2a829453a641bb380a30a5a943",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:19.836181+00:00",
+      "finding": "Dark Study one confirmation pending; light normal50 and changed pending awards clear, own15/14 guidance visible."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-14.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-explicit-zero-control-0.png",
+        "clas-2024-ol-q13-1280-light-normal-explicit-zero-control-1.png"
+      ],
+      "sha256": "0e68e23fd36668916c6e87c347b34a7a10dbc73ee4f026bd521d4d73b137cec1",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:29.918097+00:00",
+      "finding": "Light normal zero and29 awards correctly selected, all available buttons visible with complete lower guidance and stable footer."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-15.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-lower-29-control-0.png",
+        "clas-2024-ol-q13-1280-light-normal-lower-29-control-1.png"
+      ],
+      "sha256": "b18b84015ddd96d5684415147a24047d55d5f8f85b2fe1bc73092a8233d97a85",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:29.918527+00:00",
+      "finding": "Light normal zero and29 awards correctly selected, all available buttons visible with complete lower guidance and stable footer."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-16.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-one-confirmation.png",
+        "clas-2024-ol-q13-1280-light-normal-question-0.png"
+      ],
+      "sha256": "f09df7494de4b3e5033a0d11737dc5a8c0e146c63834e94787db41d0dc4fbcff",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:39.687830+00:00",
+      "finding": "Light normal one-check pending, answering/reveal and scheme initial/conditional guidance readable, all controls clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-17.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-0.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-1.png"
+      ],
+      "sha256": "23593d54224e0ffbe33238f6c528bf09ec49c873ffb716340141f69a776ad936",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:39.688257+00:00",
+      "finding": "Light normal one-check pending, answering/reveal and scheme initial/conditional guidance readable, all controls clear."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-18.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-2.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-3.png"
+      ],
+      "sha256": "6334052161eaafcf2838ff19bd2b0a5f4e3eb9fbdb5c376628aee392f59e3c23",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:49.337100+00:00",
+      "finding": "Light normal full untouched guidance and all capped controls inspected, own numeric bands and complete VeryBasic ending legible."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-19.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-4.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-untouched-5.png"
+      ],
+      "sha256": "55f2e97a1415a420f36949effe175980a96e839ceaadfc84402d829b21d65271",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:49.337566+00:00",
+      "finding": "Light normal full untouched guidance and all capped controls inspected, own numeric bands and complete VeryBasic ending legible."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-20.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-study-both-full-50-control-0.png",
+        "clas-2024-ol-q13-1280-light-study-both-full-50-control-1.png"
+      ],
+      "sha256": "d7c36180746ead8375bcc4b8358841e530e0e0663fab9ab34a2d85d1c2848b3f",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:59.525251+00:00",
+      "finding": "Light Study full50, changed pending and explicit0 totals/controls clearly separated and consistent."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-21.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-study-changed-pending.png",
+        "clas-2024-ol-q13-1280-light-study-explicit-zero-control-0.png"
+      ],
+      "sha256": "599ff6340d3deff024a787735758bc058a67579bda77493e0017e9c7bc005367",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:02:59.525705+00:00",
+      "finding": "Light Study full50, changed pending and explicit0 totals/controls clearly separated and consistent."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-22.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-study-explicit-zero-control-1.png",
+        "clas-2024-ol-q13-1280-light-study-lower-29-control-0.png"
+      ],
+      "sha256": "c8b970d212119e5bb5cff76b7a3c58c32d1f646cbc0df50888ecc370e0fe9774",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:09.625954+00:00",
+      "finding": "Light Study0/29 and one-confirmation pending clear through last controls; no visual defect found in card flow."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-card-23.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-study-lower-29-control-1.png",
+        "clas-2024-ol-q13-1280-light-study-one-confirmation.png"
+      ],
+      "sha256": "f9dd99319cb7b8982299053a8459990ec107617f5992a3142036f21fe3092159",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:09.626209+00:00",
+      "finding": "Light Study0/29 and one-confirmation pending clear through last controls; no visual defect found in card flow."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-01.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "f31b44215f1b952af2a75764c8a568e522339bc4feca90d1744d563fa17161d2",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:20.533523+00:00",
+      "finding": "Dark laptop source question complete; scheme11 full vertical sweep reaches Low14 final line, scheme12 table complete with settled counters."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-02.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-0-fit-1-left.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-1-fit-0-left.png"
+      ],
+      "sha256": "3343daa917326f3a2c39601d093cd177c520663c3c6a301278aaa703195384f7",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:20.533750+00:00",
+      "finding": "Dark laptop source question complete; scheme11 full vertical sweep reaches Low14 final line, scheme12 table complete with settled counters."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-03.png",
+      "images": [
+        "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-1-fit-1-left.png",
+        "clas-2024-ol-q13-1280-dark-normal-scheme-reader-settled-source-2-fit-0-left.png"
+      ],
+      "sha256": "604b8f29918e907b84f5a3e824226f37d32e250a0715f05c8e045e8bb961c57c",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:33.422174+00:00",
+      "finding": "Dark final combined table and zero source complete; light question and scheme11 opening correct, settled page identifiers."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-04.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-paper-settled-source-0-fit-0-left.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-0-left.png"
+      ],
+      "sha256": "4991f5de2ccc4cb79e35ac68d3551873b79f94687e3ef19fc38b65a9ef83161f",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:33.422365+00:00",
+      "finding": "Dark final combined table and zero source complete; light question and scheme11 opening correct, settled page identifiers."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-05.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-0-fit-1-left.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-1-fit-0-left.png"
+      ],
+      "sha256": "8780f19f5ee495813f96728345ffa1fad3f09e803c4d743076873615cff1b687",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:52.723528+00:00",
+      "finding": "Light scheme11 bottom Low14 narrative complete; scheme12 full final row and source3 zero complete with settled counters. All50sheets inspected."
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-assessment-20261203/run-47100094615/sheets/1280-reader-06.png",
+      "images": [
+        "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-1-fit-1-left.png",
+        "clas-2024-ol-q13-1280-light-normal-scheme-reader-settled-source-2-fit-0-left.png"
+      ],
+      "sha256": "6ed2a65cdd8337ae20ac511b2179022c93597ecc7e047b60872dd568af27c5b6",
+      "actuallyViewed": true,
+      "viewedAt": "2026-12-03T12:03:52.723721+00:00",
+      "finding": "Light scheme11 bottom Low14 narrative complete; scheme12 full final row and source3 zero complete with settled counters. All50sheets inspected."
+    }
+  ],
+  "acceptance": "PASS: all50 native sheets actually viewed, all140 distinct captures and38 exact duplicates represented."
+}
