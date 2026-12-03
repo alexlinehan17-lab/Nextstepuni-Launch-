@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T08:17:09.919270+00:00",
+  "ownerCommit": "2889cd0e225902e58fdae0b25bec1585a715c1f9",
+  "integratedCommit": "6aef00b13",
+  "exactOwnerFiles": {
+    ".github/workflows/markbank-serving.yml": "2cccd7463e4b1f7f0dffee9ef6b1258bb9d5a35d5fad386f6c9e440ad27d57e2",
+    "scripts/markbank/serving-audit/approved-provenance.test.mjs": "5b1549202078c50385e8ef916ef36896384eb92f357e80ec4f3b693f6079af08",
+    "scripts/markbank/serving-audit/approved-source-scope.mjs": "65c205df370f929d900bb044539ab973316ab0d9c953ce973e9f61bab36b7369",
+    "scripts/markbank/serving-audit/capture-source.mjs": "7d7cf29401db6e88f06d7146bf009d1be0c5059129c4fc77b5d85aa5a775bb6a",
+    "scripts/markbank/serving-audit/prepare-atlas-approved-design.mjs": "89a572f545be2cb291811fbdf7e904e656e8b5f48df4c6cd97953774d6397885",
+    "scripts/markbank/serving-audit/verify-atlas-approved-provenance.mjs": "6b4eec85c20dbab14eb274c73207c529377bf1718ce39b66ac0ea64acd1cfd23"
+  },
+  "scope": "Exact Classical registry AND eager headings manifest accompany approved overlay. Fullobjects/order/menu/filings/Studio parity remains required for14decks; expected total derived from validated source.",
+  "all686CardsAndSourceAssetsUnchangedFrom": "0c2d7671dc18933f4f9c2990220f15f15baed98f",
+  "combinedCi": "PENDING",
+  "neverMergeQA": true
+}
