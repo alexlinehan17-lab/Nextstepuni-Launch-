@@ -6,7 +6,7 @@ on:
   push:
     branches: [codex/classical-design-qa-20261201]
 jobs:
-  reviewed-source-followup:
+  reviewed-source-sixteen:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
@@ -23,21 +23,21 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Verify own published numeric and conditional controls
-        run: npx --no-install vitest run test/classicalSourceApprovedFollowup.test.tsx test/conditionalUnitCount.test.tsx test/conditionalAssessment2024.test.tsx --maxWorkers=1
+        run: npx --no-install vitest run test/classicalSourceApprovedSixteen.test.tsx test/conditionalUnitCountYears.test.tsx test/classical2025OrdinaryTopicFiling.test.ts --maxWorkers=1
       - name: Install isolated browser tools
         run: |
           npm install --prefix "$RUNNER_TEMP/classical-browser" --no-package-lock --ignore-scripts playwright@1.63.0
           node "$RUNNER_TEMP/classical-browser/node_modules/playwright/cli.js" install --with-deps chromium
       - name: Review exact cards in the approved frame and complete settled source readers
-        run: node classical-followup-review-inputs/verify.mjs
+        run: node classical-sixteen-review-inputs/verify.mjs
         env:
           PLAYWRIGHT_MODULE_PATH: ${{ runner.temp }}/classical-browser/node_modules/playwright/index.mjs
-          CLASSICAL_FOLLOWUP_OUTPUT: ${{ runner.temp }}/classical-followup-${{ matrix.level }}
-          CLASSICAL_FOLLOWUP_LEVEL: ${{ matrix.level }}
+          CLASSICAL_SIXTEEN_OUTPUT: ${{ runner.temp }}/classical-sixteen-${{ matrix.level }}
+          CLASSICAL_SIXTEEN_LEVEL: ${{ matrix.level }}
       - name: Retain every actual viewport and assessment check
         if: always()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
-          name: classical-approved-followup-${{ matrix.level }}
-          path: ${{ runner.temp }}/classical-followup-${{ matrix.level }}
+          name: classical-approved-sixteen-${{ matrix.level }}
+          path: ${{ runner.temp }}/classical-sixteen-${{ matrix.level }}
           retention-days: 7
