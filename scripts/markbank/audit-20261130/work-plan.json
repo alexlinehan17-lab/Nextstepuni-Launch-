@@ -17,7 +17,7 @@
     {
       "id": "original-issues",
       "status": "active",
-      "next": "Four original Biology issues now have source/component dispositions; nine scoped repairs include all seven2020Q5 own-cell boundaries. Continue all147remaining original issues and wider category/section11 faults; Geography archive follow-up and2012Biology allocation limitation remain explicit."
+      "next": "Ledger currently records 10 source/design/live-verified issues,65 source/component,3 source/regression and125 review pending. Continue all original issues and wider category/section11 faults; source/component review is not live acceptance."
     },
     {
       "id": "source-dependencies",
@@ -60,7 +60,7 @@
         "T3",
         "T4"
       ],
-      "next": "All 612 T3 triggers now have evidence-backed dispositions; retain explicit user-approved exceptions and visible unresolved source limits. Continue the 25 other Business allocation shapes and wider T1/S11 scoring review."
+      "next": "All612 T3 triggers retain recorded dispositions. All25 remaining Business allocation candidates now have original-source dispositions after inspection of59 original pages; implement/replay source-faithful corrections, preserve valid alternatives and check all affected cards in the approved design. Generic numeric assessment completeness is being corrected for Classical504 with normal/Study/embedded regression coverage."
     },
     {
       "id": "shared-ui",
@@ -70,17 +70,17 @@
         "O3",
         "O4"
       ],
-      "next": "Media/assessment/open-answer approved-frame run46780007026 PASS36cases, fixture captures independently inspected. Arabic/French-grid untouched state pushedfdba8379 (23tests/types/lintPASS); actual Arabic card and nine Biology repairs are under four-mode review in46783259734."
+      "next": "Retain previously accepted shared/media and actual-card scoped evidence. Numeric criterion completion follow-up is implemented in an isolated main6be1 branch; final tests/types/lint, Classical integration and approved-design review pending. Never merge432 or a design-QA branch."
     },
     {
       "id": "final-verification",
       "status": "queued",
-      "next": "After #464 and #453/#466, take main in once, regenerate outputs, pass final-head required checks, finish approved-design acceptance, merge checked batches under the STATUS queue and confirm live."
+      "next": "499 is merged/live with exact delivered loader/Study consumer proof. Serialized queue:503 deployment proof held by Serving;504 Classical waits numeric completeness and approved-overlay corrections;505 Biology then506 Agricultural. Both audit batches have scoped approved visual/local acceptance; initial fullCI found stale test expectations now corrected locally. Integrate final main once, regenerate, pass latest-head required checks, merge and verify live."
     }
   ],
-  "visualBlocker": "Agricultural Science and synthetic shared-media/open-answer four-mode checks accepted within their recorded scope. Biology and actual Arabic grid review pending. No full audit/main/live acceptance.",
+  "visualBlocker": "Biology18 candidates:188 sheets/72cases accepted within scoped receipt. Agricultural8 candidates:146 sheets/40cases accepted within scoped receipt. Earlier29 reader boundaries and499DCG/LCVP/Politics accepted within their receipts. Native/authenticated inspection remains unavailable; no full audit/main/live acceptance.",
   "issueLedger": "issue-resolution-ledger.json",
-  "releaseAuthority": "Alex 1 Dec 21:32: publish each finished checked batch under R10 after #464 and Construction #453/#466 land. Before merging, post MERGING #n at the top of STATUS.md; wait if another merge is active, take main in and regenerate, pass latest-head required checks, merge and verify live, then post MERGED #n, main is <commit>. #432 still requires separate permission from Alex.",
+  "releaseAuthority": "Alex1Dec permits Codex own merges/live push. Follow plan checks and current STATUS queue: post MERGING, do not overlap an active deployment/live slot, take main in once, regenerate generated outputs, pass latest-head required checks, merge without bypass and verify actual live delivery.432 requires separate explicit permission.",
   "coordination": {
     "classicalStudies": "The Classical authoring terminal owns repairs to the four existing Classical audit examples. Record its evidence and outcomes here; do not duplicate edits."
   },
@@ -88,7 +88,7 @@
     "authority": "Alex 1 Dec 22:09 UTC, STATUS.md and CARD-STANDARD.md section 11",
     "appliesTo": "Every existing repair and every newly discovered fault across all subjects, beyond the 203 original examples.",
     "check": "Question text, printed crop, figure, marking rows and attached source reader contain only the filed question. Retain the shared stem/passage/table/diagram needed to answer it; exclude neighbouring questions and unrelated subparts.",
-    "currentBatch": "Nine Biology repairs: thirteen source panels inspected; each of seven2020cells retains word bank/example plus only its own ask. Broader previous repairs still subject to the standing check."
+    "currentBatch": "Biology18 and Agricultural8 own-question/answer/source repairs have scoped approved visual acceptance; final release/live proof pending. All25 Business source dispositions now checked against59 original pages; bounded crops and repaired runtime objects still to prepare and inspect. All earlier repairs remain subject to section11."
   },
   "releaseBoundaryHandoffs": {
     "agriculturalScience": "174ac409 pushed, portable Q1(a) dependency for#442;512checks/types/lint/source replay pass.",
@@ -100,5 +100,7 @@
     "agricultural-science-design-review.json",
     "shared-assessment-review.json"
   ],
-  "sharedAssessmentEvidence": "shared-assessment-review.json"
+  "sharedAssessmentEvidence": "shared-assessment-review.json",
+  "updatedAt": "2026-12-03T00:27:51.278705+00:00",
+  "businessSourceEvidence": "business-25-source-review-20261203.json"
 }
