@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-03T12:24:12.341507+00:00",
+  "reason": "Only failing test in21suite run referenced a sparse original PNG not materialized locally; production file already tracked unchanged.",
+  "path": "public/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-q1a-only-20261201.png",
+  "gitBlob": "a93035ec40f1fa8a5b30d18ed01d7469a28d0a31",
+  "sha256": "8536e8515e72f8b9d0f7c6cb29f44f6968c35639f75c765ffaa358b3a5f68cc1",
+  "bytes": 880276,
+  "sourceOrProductChange": false
+}

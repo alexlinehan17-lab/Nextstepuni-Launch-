@@ -1,0 +1,26 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Ordinary-20261202
+
+ ❯ test/agriculturalScienceBreedsBoundary.test.tsx (7 tests | 1 failed) 231ms
+     × uses the inspected original question once, inline and in its source reader 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/agriculturalScienceBreedsBoundary.test.tsx > Q1(a) release boundary and shared 5+1 tariff > uses the inspected original question once, inline and in its source reader
+Error: ENOENT: no such file or directory, open '/Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Ordinary-20261202/public/exam-figures/agricultural-science/markbank/agricultural-science-2025-HL-q1a-only-20261201.png'
+ ❯ test/agriculturalScienceBreedsBoundary.test.tsx:29:40
+     27|     // Keep the historical original-image identity check; the approved…
+     28|     // renders the original PDF crop directly rather than duplicating …
+     29|     expect(createHash('sha256').update(readFileSync(resolve('public', …
+       |                                        ^
+     30|     expect(c.sourceMaterial?.pages).toEqual([3]);
+     31|     expect(c.sourceMaterial?.regions).toEqual(approved.bindingAfter.re…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 20 passed (21)
+      Tests  1 failed | 701 passed | 1 skipped (703)
+   Start at  12:21:25
+   Duration  102.91s (transform 23.13s, setup 455ms, import 30.87s, tests 64.97s, environment 5.29s)
+

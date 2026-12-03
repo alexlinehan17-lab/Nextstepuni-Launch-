@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-03T00:01:22.018524+00:00",
+  "status": "PASS_SCOPED_APPROVED_DESIGN",
+  "qaHead": "8adfaf4020d7148b86319a68f8212a381fd92e45",
+  "applicationHead": "3d149a772cd4b4f3911394088e1ab9e7a25cf837",
+  "applicationHeadMeaning": "Approved shared frame; card/source candidate is qaHead.",
+  "run": 46997277106,
+  "runOverall": "success",
+  "artifact": 15666574576,
+  "artifactSha256": "52d9159f102202d3d132a49c42b785ef7898abca1d84cadd1f77716149a4a8b4",
+  "cases": 40,
+  "errors": [],
+  "writes": [],
+  "rawScreenshots": 1342,
+  "actuallyViewedNewSheets": 146,
+  "newDistinctPixels": 422,
+  "exactDuplicates": 886,
+  "identicalToActuallyViewedCaptures": 34,
+  "manifestSha256": "cc32b75500f37eaa7e985fb2aaf8f9babe2144da5eb232360a00736a167e6bac",
+  "scope": [
+    "agsci-2021-hl-q8b",
+    "agsci-2021-hl-q14ci",
+    "agsci-2021-hl-q14civ",
+    "agsci-2025-hl-q1a",
+    "agsci-2026-hl-q16av",
+    "agsci-2021-hl-q14cii",
+    "agsci-2021-hl-q14ciii",
+    "agsci-2020-hl-q5ai"
+  ],
+  "findings": [
+    "All 56 phone-card, 10 phone-reader, 78 laptop-card and 2 laptop-reader sheets actually inspected at native capture resolution. No new visual defect found. Every sheet and raw capture hash verified; reused captures exactly match previously inspected pixels.",
+    "2021 Q8(b) retains all four heifers, seven table columns, factory prices and its exact own ask. The source reader excludes adjacent questions. Working 2+2 and final-answer-only 4 are mutually exclusive published routes; partial 2 remains distinct.",
+    "2021 Q14(c)(i)/(ii) retain the full report and their own asks, with unpriced ordered rows and no invented individual marks. Q14(c)(iii) retains the single four-mark comment covering both organs. Q14(c)(iv) retains complete printed health guidance and three recommendations worth two marks each; untouched, zero, two, four and six remain distinct.",
+    "2020 Q5(a)(i) retains complete dry-period guidance and the published any-two award: one earns four, two earn eight, surplus choices disabled.",
+    "2025 Q1(a) retains the original labelled breed photographs and exact question. Either first correct breed earns five marks; the second adds one. Both light and dark laptop/phone states show the B-first five-mark then full-six result and original scheme reader.",
+    "2026 Q16(a)(v) retains exact original wording, both Yes and No positions and every matching reason. One reason earns three, position plus one matching reason earns six, and additional reasons cannot add marks. Choice of route precedes reveal.",
+    "Long question and marking guidance remain reachable through captured scroll tails; phone source readers were inspected at 200 percent with recorded left/right pans, laptop at fit. No missing text tails, clipped controls or horizontal page spill observed.",
+    "All forty browser modes completed without console/page errors or student-data writes. No source or visual evidence here is treated as production acceptance."
+  ],
+  "qualificationClosed": "Only these eight Agricultural Science card/source/assessment states in the approved design. This does not close the overall audit or establish native/authenticated/live acceptance.",
+  "live": false,
+  "reviewThreads": [
+    "01a238e9-5bfc-7c11-ab9c-02c3e12d5023"
+  ]
+}

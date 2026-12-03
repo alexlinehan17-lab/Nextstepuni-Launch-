@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-03T12:31:01.953073+00:00",
+  "status": "ARTIFACT_SOURCE_BINDING_PASS_NOT_VISUAL_ACCEPTANCE",
+  "head": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa",
+  "qa": "e2a70e8a2dfee4b9cdb81e427fe7c4edb54af7c8",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "81d271a54dcb2213a72b8da4522086fd8a84d608",
+  "packs": {
+    "ordinary": {
+      "archiveSha256": "c761a8c8be0081bbca1e8de44b9dd7925ada1fb131f742fd7ca3c47dfc5b83d7",
+      "resultsSha256": "fb21bf03860b421a897085b2f28166e7e505eeb55afe8d62465b42e621b3bff4",
+      "frameFiles": 26,
+      "sourceOverlays": 10,
+      "cases": 52,
+      "cards": [
+        "clas-2023-ol-q11b",
+        "clas-2023-ol-q12",
+        "clas-2023-ol-q13",
+        "clas-2023-ol-q14",
+        "clas-2023-ol-q16",
+        "clas-2024-ol-q10a",
+        "clas-2024-ol-q10b-alexander",
+        "clas-2024-ol-q10b-caesar"
+      ],
+      "imagesVerified": 1008,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 20,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    },
+    "higher": {
+      "archiveSha256": "1f7e52af32b66d0a406b6b3e05f8948720638e71c541ba5d806bc5f7c791507a",
+      "resultsSha256": "7340d129d4ea10adaafb1faccdfe99ef842eeda27f3c39ca46a8bc16ebae3fb1",
+      "frameFiles": 26,
+      "sourceOverlays": 10,
+      "cases": 52,
+      "cards": [
+        "clas-2023-hl-q11b",
+        "clas-2023-hl-q12",
+        "clas-2023-hl-q15",
+        "clas-2024-hl-q11b",
+        "clas-2024-hl-q12",
+        "clas-2024-hl-q13",
+        "clas-2024-hl-q15",
+        "clas-2025-hl-q11b",
+        "clas-2025-hl-q13",
+        "clas-2025-hl-q14",
+        "clas-2025-hl-q15",
+        "clas-2025-hl-q16"
+      ],
+      "imagesVerified": 1996,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 4,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    }
+  },
+  "scope": "All104case outputs,3004image hashes,26approvedframe files and exact release input overlays independently bound. Screens not accepted by hash inspection alone."
+}

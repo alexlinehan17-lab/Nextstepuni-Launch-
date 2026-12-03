@@ -1,0 +1,233 @@
+{
+  "referenceOnlyRuntimeChanges": 3,
+  "allOtherRuntimeRecordsVersusPredecessor": 81657,
+  "allRouteAndMenuMetadataVersusPredecessorExact": true,
+  "at": "2026-12-03T12:20:01.164Z",
+  "status": "PASS_WORKING_TREE_EXACT19_ADDITIONS_ONE_REPAIR_ALL_OTHER_RECORDS_UNCHANGED",
+  "headObserved": "4a13cf60d6da762fc8ae25caf826abfe8faf6efa",
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "inputFreezeSha256": "dead705f3a1c56275b27213248a1a2a39999563c9bd06edbfe44da79f05419d3",
+  "sourceSha256": "7546e33b78f8867eca4d2c706a08dea81104b36269ff522b771a2ae0660ccc27",
+  "baselineSha256": "d9924bddade9c7f89cbf5c120dc79011483f04ecab0a6b2319ddf5e019424188",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81660,
+  "classicalCards": 718,
+  "unchangedFullRecordsAndOrder": 81640,
+  "added": 19,
+  "additions": [
+    {
+      "id": "clas-2023-hl-q11b",
+      "conceptId": "complete-extended-response-11b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-1-2",
+      "audio": false,
+      "hash": "ba0dad73ff4b205a27ed0dc41d7701c5015308493451daa32d552eb30443c774"
+    },
+    {
+      "id": "clas-2023-hl-q12",
+      "conceptId": "complete-extended-response-12",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-0-2",
+      "audio": false,
+      "hash": "ea145f4151dcf7176e5af0b8741df695a6f7e6bdb0cd3dc0bc35ad2fa3d14150"
+    },
+    {
+      "id": "clas-2023-hl-q15",
+      "conceptId": "complete-extended-response-15",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2023,
+      "topicId": "classical-studies-2-1",
+      "audio": false,
+      "hash": "0bd3282dbc4575e8d188625966984db098ba378fe2df269db83408dce9739e59"
+    },
+    {
+      "id": "clas-2024-hl-q11b",
+      "conceptId": "complete-extended-response-11b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-2-2",
+      "audio": false,
+      "hash": "b93433da02729a8f26e82a94b1d3a4eccb43d0aa88bc9683748fdb343d7d1346"
+    },
+    {
+      "id": "clas-2024-hl-q12",
+      "conceptId": "complete-extended-response-12",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-0-2",
+      "audio": false,
+      "hash": "e3fb3dd91c8b2dbd71ed89da5806308894134607463a6489956496e9adbf17ec"
+    },
+    {
+      "id": "clas-2024-hl-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-0-3",
+      "audio": false,
+      "hash": "dd7d01c7dbb2d7b35b5e8186f18e386616259227b9f1f28a68df230881386564"
+    },
+    {
+      "id": "clas-2024-hl-q15",
+      "conceptId": "complete-extended-response-15",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2024,
+      "topicId": "classical-studies-0-4",
+      "audio": false,
+      "hash": "28972324435cf83bf47378d32c03d6f8a6b3e0529c4f7732f1a6d57285d9c823"
+    },
+    {
+      "id": "clas-2025-hl-q11b",
+      "conceptId": "complete-extended-response-11b",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-3-3",
+      "audio": false,
+      "hash": "0e14f3a35c9f3466cdfac9103892a2a7487890cf32e0bbb4a4866549977003cd"
+    },
+    {
+      "id": "clas-2025-hl-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-3-1",
+      "audio": false,
+      "hash": "36143f705ef47327b1bd20e9080ebdf9e5ff498c9572e6c222b76887efc0a801"
+    },
+    {
+      "id": "clas-2025-hl-q14",
+      "conceptId": "complete-extended-response-14",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-0-3",
+      "audio": false,
+      "hash": "7c9e7dc1535e791c70ad012b3d948642e9627236b075e2f4fe8e1d74a776e0fc"
+    },
+    {
+      "id": "clas-2025-hl-q15",
+      "conceptId": "complete-extended-response-15",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-2-1",
+      "audio": false,
+      "hash": "d08eaad3c2ac7b695ccb22352b8306161e5bd206484d94b6baf10a6603ff7472"
+    },
+    {
+      "id": "clas-2025-hl-q16",
+      "conceptId": "complete-extended-response-16",
+      "subjectId": "classical-studies",
+      "level": "higher",
+      "year": 2025,
+      "topicId": "classical-studies-1-0",
+      "audio": false,
+      "hash": "0fca3224ef715a11c70b0905aac3e2006bb0d455522b393ca1247b5fe2a69388"
+    },
+    {
+      "id": "clas-2023-ol-q11b",
+      "conceptId": "complete-extended-response-11b",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-1-1",
+      "audio": false,
+      "hash": "a3adb369b6a46431c6bdebb5cd03c1ea17b121c96b6b47a5c16187a7344b9320"
+    },
+    {
+      "id": "clas-2023-ol-q12",
+      "conceptId": "complete-extended-response-12",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-1-2",
+      "audio": false,
+      "hash": "ce26dee2e008d7ac76052283999c418c2a86275ea9b56a5c029eb98517c290d0"
+    },
+    {
+      "id": "clas-2023-ol-q13",
+      "conceptId": "complete-extended-response-13",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-3-0",
+      "audio": false,
+      "hash": "b42611593dcc28932d62f3df1bbc7cb4808ff297f2fd1189f17bc8de5575874b"
+    },
+    {
+      "id": "clas-2023-ol-q14",
+      "conceptId": "complete-extended-response-14",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-2-4",
+      "audio": false,
+      "hash": "624fb30d11c8d8f996905690ee8c777794d5a46a32e67f342c1b43dd79e4614f"
+    },
+    {
+      "id": "clas-2023-ol-q16",
+      "conceptId": "complete-extended-response-16",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2023,
+      "topicId": "classical-studies-3-1",
+      "audio": false,
+      "hash": "c363dc12b3d13a66ab4e7f4556947cc9307d454f8f5e62859d1d5eb75191e665"
+    },
+    {
+      "id": "clas-2024-ol-q10b-alexander",
+      "conceptId": "alexander-power-over-conquered-peoples-two-examples",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2024,
+      "topicId": "classical-studies-2-3",
+      "audio": false,
+      "hash": "632c5a69a93356985a054e154d852b3bd7d2a08fc57be75d6a4b07129cc5db2c"
+    },
+    {
+      "id": "clas-2024-ol-q10b-caesar",
+      "conceptId": "caesar-power-over-conquered-peoples-two-examples",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2024,
+      "topicId": "classical-studies-2-3",
+      "audio": false,
+      "hash": "1170b3e78f7999ef6f281779f1514b0b992ba3c183428df0f2ba4510ef611295"
+    }
+  ],
+  "repaired": 1,
+  "repairs": [
+    {
+      "id": "clas-2024-ol-q10a",
+      "conceptId": "statement-these-men-course-aeneas-odysseus",
+      "subjectId": "classical-studies",
+      "level": "ordinary",
+      "year": 2024,
+      "topicId": "classical-studies-0-0",
+      "audio": false,
+      "hash": "51615a867919e37dfcd9ea5a67af3b3c9323335d400755f14470e3e6aaa59f16"
+    }
+  ],
+  "all20AuthoredFieldsExact": true,
+  "onlyCompilerNormalization": "coversAsks=1 omission",
+  "allOtherDeckMetadataExact": true,
+  "existingClassicalFilingsExact": 698,
+  "allNewFilingsOwnReviewedIds": true,
+  "limitations": [
+    "Stable working-tree inputs captured and verified, not a commit or release acceptance.",
+    "This branch includes505/507/509 source; eventual506main union, current commit binding, owner required tests, approved whole visual review and live proof remain required.",
+    "No unsupported Higher conditional unit-count, 2025 aggregate/confusion or2024Low14 import is accepted by this20taskproof."
+  ]
+}

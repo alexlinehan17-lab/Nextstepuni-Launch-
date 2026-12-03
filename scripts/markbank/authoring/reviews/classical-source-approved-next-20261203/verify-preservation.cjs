@@ -4,7 +4,7 @@ const vm = require('node:vm');
 const crypto = require('node:crypto');
 const assert = require('node:assert/strict');
 const root = process.cwd(), ts = require(root + '/node_modules/typescript');
-const base = '9d6ca3e388e2891b746f3235080bbf6471f83f53';
+const base = process.argv[2] || '9d6ca3e388e2891b746f3235080bbf6471f83f53';
 const folder = 'scripts/markbank/authoring/reviews/classical-source-approved-next-20261203';
 const read = p => fs.readFileSync(root + '/' + p, 'utf8');
 const old = p => cp.execFileSync('git', ['show', `${base}:${p}`], {cwd: root, encoding: 'utf8', maxBuffer: 32*1024*1024});
