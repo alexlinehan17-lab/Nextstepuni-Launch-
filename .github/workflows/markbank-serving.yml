@@ -5,6 +5,14 @@ on:
   pull_request:
     paths:
       - 'scripts/markbank/serving-audit/**'
+      - 'components/MarkBank/cards/accounting/**'
+      - 'components/MarkBank/cards/agricultural-science/**'
+      - 'components/MarkBank/cards/classical-studies/**'
+      - 'components/MarkBank/cards/french/**'
+      - 'components/MarkBank/cards/irish/**'
+      - 'components/MarkBank/cards/maths/**'
+      - 'components/MarkBank/cards/sizes.json'
+      - 'data/atlasModel/**'
       - 'test/markBankServing.test.ts'
       - 'components/PaperTrail/VaultQuestionCard.tsx'
       - 'test/atlasQuestionAliases.test.tsx'
