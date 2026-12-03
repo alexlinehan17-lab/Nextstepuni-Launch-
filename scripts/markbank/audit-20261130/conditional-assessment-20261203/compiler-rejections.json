@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-03T10:24:43.004Z",
+  "scope": "Disposable compiler experiment, not production authoring",
+  "helperSha256": "8d237f4e8b58e0e7a4c50acf4eb66ec3bd0938c4d1bbe88bc8708641e977de32",
+  "builderSha256": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
+  "results": [
+    {
+      "label": "unpublished-source",
+      "rejectedCard": "clas-2023-ol-q12",
+      "built": 690,
+      "dropped": 1,
+      "log": "/tmp/markbank-conditional-compiler-unpublished-source-20261203.log"
+    },
+    {
+      "label": "invalid-cap",
+      "rejectedCard": "clas-2023-ol-q12",
+      "built": 690,
+      "dropped": 1,
+      "log": "/tmp/markbank-conditional-compiler-invalid-cap-20261203.log"
+    },
+    {
+      "label": "one-requirement",
+      "rejectedCard": "clas-2023-ol-q12",
+      "built": 690,
+      "dropped": 1,
+      "log": "/tmp/markbank-conditional-compiler-one-requirement-20261203.log"
+    },
+    {
+      "label": "restored-valid",
+      "built": 691,
+      "dropped": 0,
+      "log": "/tmp/markbank-conditional-compiler-restored-valid-20261203.log"
+    }
+  ]
+}
