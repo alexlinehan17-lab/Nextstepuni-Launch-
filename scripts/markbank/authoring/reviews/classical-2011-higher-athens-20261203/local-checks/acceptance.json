@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-03T16:56:23.809789+00:00",
+  "status": "LOCAL_SOURCE_RUNTIME_CHECKS_PASS_PENDING_INDEPENDENT_AND_VISUAL",
+  "base": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "canonicalCards": 733,
+  "higher": 335,
+  "ordinary": 398,
+  "sourceAdditions": 2,
+  "all731PreviousFullObjectsOrderAndFilingsExact": true,
+  "allOtherDecksUnchanged": true,
+  "sharedControlsAndFrameUnchanged": [
+    "components/MarkBank/SessionScreen.tsx",
+    "types/markBank.ts",
+    "utils/markBankPublishedAllocations.mjs",
+    "utils/markBankConditionalMarks.mjs",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "scripts/markbank/build-deck.mjs"
+  ],
+  "tests": {
+    "distinctPassed": 892,
+    "suites": 31,
+    "existingSkipped": 1,
+    "initialPassed": 889,
+    "initialFailed": 3,
+    "affectedSuccessorPassed": 138,
+    "atlasPresenceSeparatePassed": 1
+  },
+  "failureReconciliation": "Only three preservation expectations failed because the two reviewed new IDs had not been added to the existing explicit additions allowlist. Added precisely those two IDs and updated Higher count333 to335; all historical identity hashes and frozen counts remain exact. No product/source change. Initial raw failure retained; affected138 pass.",
+  "environmentCorrection": "Reused worktree lacked Functions node_modules. Thirteen TS2307 module errors retained; identical functions package/lock verified against original installed worktree, local dependency symlink restored. No source/dependency manifest change; onlytesttypes/lint rerun.",
+  "applicationTypes": "PASS8GiB",
+  "testTypes": "PASS12GiB",
+  "lint": "PASS",
+  "dropped": 0,
+  "orphans": 0,
+  "unparsed": 0,
+  "coverage": {
+    "covered": 767,
+    "excluded": 9,
+    "open": 1823
+  },
+  "sourceArtifactsRehashed": 64,
+  "sourceAcceptedSha256": "22da3637d9ef10160b398f1e639a6bd3c071c7a4b5f525a3fb1c5ea0440c192f",
+  "rawLogs": [
+    {
+      "file": "dependency-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "dependency-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "initial/union-atlas-presence.log",
+      "sha256": "340c6fe94b7c49dba2d5f8a3849529eb00bf14fd7d426f3f1f2bea1b9a5f6d60"
+    },
+    {
+      "file": "initial/union-atlas.log",
+      "sha256": "bcd74d5c3a0e545d3ee9f714f01048c4a9c8ec8ae26ce86e7ffd67bc857915cc"
+    },
+    {
+      "file": "initial/union-baseline.log",
+      "sha256": "b871f82ae675abe0bd91d5ae56b368c1c63b3635d8332ff8cb3af4b56c32a077"
+    },
+    {
+      "file": "initial/union-deck.log",
+      "sha256": "8632dfdac40efa38e039731e42da66f5d1d0d69e988c8fbfabe1c29034306b4b"
+    },
+    {
+      "file": "initial/union-full-object-proof.log",
+      "sha256": "15d1a13b7d6e119ffd525e68de6b114253021d08a0da3d0b0107b0011273f014"
+    },
+    {
+      "file": "initial/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "initial/union-tests.log",
+      "sha256": "12bea8e5395c60e8f222212caf06be7efa42d66b5c99f7f0b0c270c340ff7d49"
+    },
+    {
+      "file": "preservation-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "file": "preservation-successor/union-full-object-proof.log",
+      "sha256": "62f1eb15709cc506d4edaeef0a8203787bb93580c713868f574b9c068bf0dbbb"
+    },
+    {
+      "file": "preservation-successor/union-test-types.log",
+      "sha256": "9b335b9fa97cbfab6f7d0afd7e793645479639c5e66bf26c05b1011182d05259"
+    },
+    {
+      "file": "preservation-successor/union-tests.log",
+      "sha256": "0c45c84e09fa5e23548f7bc02609b37fdd82f208e5e9e748cd9db58e4a01d2ca"
+    }
+  ],
+  "remaining": "Independent runtime, approved full four-mode visual review, finalmain/latestCI and serialized live. Four other2011 allocations absent pending sharedcontrol extension."
+}

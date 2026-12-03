@@ -1,0 +1,10 @@
+{"at": "2026-12-03T15:22:23.946473+00:00", "step": "deck", "exitCode": 0}
+{"at": "2026-12-03T15:22:25.659453+00:00", "step": "atlas", "exitCode": 0}
+{"at": "2026-12-03T15:22:26.625669+00:00", "step": "showcase", "exitCode": 0}
+{"at": "2026-12-03T15:22:27.071560+00:00", "step": "full-object-proof", "exitCode": 0}
+{"at": "2026-12-03T15:22:27.785146+00:00", "step": "baseline", "exitCode": 120}
+{"at": "2026-12-03T15:22:49.698862+00:00", "step": "atlas-presence", "exitCode": 0}
+{"at": "2026-12-03T15:23:43.626955+00:00", "step": "tests", "exitCode": 0}
+{"at": "2026-12-03T15:24:24.828680+00:00", "step": "application-types", "exitCode": 0}
+{"at": "2026-12-03T15:25:29.407831+00:00", "step": "test-types", "exitCode": 0}
+{"at": "2026-12-03T15:28:04.464205+00:00", "step": "lint", "exitCode": 0, "scope": "Changed test only; previous broader scoped lint retained unchanged"}

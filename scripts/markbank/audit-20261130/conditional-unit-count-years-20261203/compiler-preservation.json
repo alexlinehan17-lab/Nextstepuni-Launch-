@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-03T13:26:02.819Z",
+  "status": "PASS",
+  "unchangedFullObjectsAndOrder": 696,
+  "addedFixtures": [
+    "clas-2024-hl-q14",
+    "clas-2024-hl-q16",
+    "clas-2025-hl-q12",
+    "clas-2026-hl-q15"
+  ],
+  "built": 700,
+  "dropped": 0,
+  "fixtureSha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+  "modules": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "beforeSha256": "20397cb7e6d71426fde76171af70b046e59053ee8cf79afdec17e15ef9641e16",
+      "afterSha256": "45ca036cf43f57cc960e2a37e337ed692f0e5e62e0fff3e26522fc47a93eef90"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "beforeSha256": "a8ec5854c1394b34b6ce83e77d1a2377130fca0927fd7bb78c012a7bb444e1d0",
+      "afterSha256": "a8ec5854c1394b34b6ce83e77d1a2377130fca0927fd7bb78c012a7bb444e1d0"
+    }
+  ],
+  "compilerNormalization": "Own authored coversAsks counts are 1,1,1,2. They remain unchanged in authored inputs; the existing builder omits this build-time count from every runtime SecCard. Every other authored field exactly preserved.",
+  "retainedVerifierCorrection": "Three failed verifier attempts assumed uniformly1, runtime emission of2, then uniformly2. Inspected all four authored counts and existing cl_all.py build-time-count handling. Final assertions pin each original count explicitly and require runtime omission. All failed logs retained; no fixture, generated record or builder changed.",
+  "scope": "Isolated compiler fixture only; no authored production import."
+}

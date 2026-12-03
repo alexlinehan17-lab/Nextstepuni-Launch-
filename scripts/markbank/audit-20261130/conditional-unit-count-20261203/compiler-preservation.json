@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-03T12:19:24.603Z",
+  "status": "PASS",
+  "unchangedFullObjectsAndOrder": 692,
+  "addedFixtures": [
+    "clas-2023-hl-q12",
+    "clas-2023-hl-q13",
+    "clas-2023-hl-q14",
+    "clas-2023-hl-q16"
+  ],
+  "built": 696,
+  "dropped": 0,
+  "fixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+  "modules": [
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "beforeSha256": "3fe5cc425e165e7a8fca98d8173fe51f83ac091366f85e7f8876ba1872a3ae34",
+      "afterSha256": "20397cb7e6d71426fde76171af70b046e59053ee8cf79afdec17e15ef9641e16"
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "beforeSha256": "a8ec5854c1394b34b6ce83e77d1a2377130fca0927fd7bb78c012a7bb444e1d0",
+      "afterSha256": "a8ec5854c1394b34b6ce83e77d1a2377130fca0927fd7bb78c012a7bb444e1d0"
+    }
+  ],
+  "compilerNormalization": "Only coversAsks=1 is omitted by the canonical builder; every other authored field exactly preserved.",
+  "scope": "Isolated compiler fixture only; no authored production import."
+}

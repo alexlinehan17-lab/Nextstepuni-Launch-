@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-03T14:56:45.965613+00:00",
+  "status": "SOURCE_ACCEPTED_WITH_EXISTING_CONCEPT_IDS_PRESERVED_NOT_RUNTIME_OR_RELEASE_ACCEPTANCE",
+  "rule": "PLAN-2026-11-18.md R12 and line288: no conceptId changes",
+  "priorAuthoredCommit": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "priorAuthoredSha256": "cb0a5692b537b6d1926d57b652888f3a2e511cb70569ae8ee82f3b5ee2e33def",
+  "originalAcceptedSourcePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-next16-independent-accepted-source-20261203.json",
+  "originalAcceptedSourceSha256": "ccbded50edc1ca6f511a11b03b7f69e6c9591b7184138ea1fe4294122ba4466d",
+  "identityPreservedSourcePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-next16-independent-identity-preserved-source-20261203.json",
+  "identityPreservedSourceSha256": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87",
+  "sourceContentChanges": 0,
+  "conceptIdRepairs": [
+    {
+      "id": "clas-2025-ol-q11b",
+      "rejectedProposedConceptId": "complete-extended-response-11b",
+      "preservedExistingConceptId": "these-questions-did-learn-importance-living",
+      "sourceObjectSha256": "21f8b55dddf6711c81de3c467803a2dd7324e143f2db148e1211f86f1b7bdd76",
+      "identityPreservedObjectSha256": "733743b44286134e9590b4240836fba11e11c93a985acc5c5718ba767b7a09bb",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2025-ol-q12",
+      "rejectedProposedConceptId": "complete-extended-response-12",
+      "preservedExistingConceptId": "based-study-drama-spectacle-form-entertainment",
+      "sourceObjectSha256": "61cdecc75d497d0f7d946ac71926241b603d344e1f74b281bdd0685f5a0bbfc1",
+      "identityPreservedObjectSha256": "f1d6aa291ae39c8e894d4a58686b9827b3e6202f2b36dc7f4a126d38d92052a6",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2025-ol-q13",
+      "rejectedProposedConceptId": "complete-extended-response-13",
+      "preservedExistingConceptId": "learned-classical-studies-religion-ancient-greece",
+      "sourceObjectSha256": "c3832cedb2fdd2f981da3407b135deb00d6b3f145247f915e7fe750b0c2db9e8",
+      "identityPreservedObjectSha256": "e8226bf9c9dcbd33fb0955ceda9014f82e554b169486181d856c5b46ad5dc668",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2025-ol-q14",
+      "rejectedProposedConceptId": "complete-extended-response-14",
+      "preservedExistingConceptId": "opinion-hero-aeneas-odysseus-makes-better",
+      "sourceObjectSha256": "e4fd752b15adc004febf4ee3917f2c7cbc40c94566b635b7d8aac5cdcd1f8401",
+      "identityPreservedObjectSha256": "82b8c3aa1cbe9e4ada8521d613cdecc53af297e54e9935807541192190a59bb8",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2025-ol-q15",
+      "rejectedProposedConceptId": "complete-extended-response-15",
+      "preservedExistingConceptId": "alexander-great-treats-persians-julius-caesar",
+      "sourceObjectSha256": "011cb12ddfbc9c97a6307f8708c6b1e5fe848e02c0018d29c9e96aa8efcadd62",
+      "identityPreservedObjectSha256": "8e1f8ea4f7491730333d2a4fa707e9fb90a2b99685b62a1d234efa7cc81816a9",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2025-ol-q16",
+      "rejectedProposedConceptId": "complete-extended-response-16",
+      "preservedExistingConceptId": "think-chorus-played-important-role-euripides",
+      "sourceObjectSha256": "51a9b5ecf4e2036e5026c8e4bb607ee9d18439da0575075d1cc94909d656a743",
+      "identityPreservedObjectSha256": "37f4fb8b588842615e91a7b20e57fee5f544a99be952cea74d91336e022774bf",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q11b",
+      "rejectedProposedConceptId": "complete-extended-response-11b",
+      "preservedExistingConceptId": "these-questions-write-female-characters-homer",
+      "sourceObjectSha256": "009c51816b4b0f1aa8bbcdc14a55b1f29fd0fdde68c35a2430ab584e5b22397e",
+      "identityPreservedObjectSha256": "160bad046d7733d52a5836187e8286c228043e206681ae9caf14e30d5e7f2eae",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q12",
+      "rejectedProposedConceptId": "complete-extended-response-12",
+      "preservedExistingConceptId": "account-major-military-event-campaigns-alexander",
+      "sourceObjectSha256": "7b478abfd3c93aec299481380eb05ef868e0b74e80338c7f9aa48da8d82acfb5",
+      "identityPreservedObjectSha256": "00509aedba1ce9fe63c2d34b796b5f1c3a07674a65fadb274595ea221b78dc8b",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q13",
+      "rejectedProposedConceptId": "complete-extended-response-13",
+      "preservedExistingConceptId": "importance-ancient-greek-temples-include-information",
+      "sourceObjectSha256": "a8c819ee921a7cf21eab5d5df0a1839ab54dbaaf216e59da804d6ef4d9124318",
+      "identityPreservedObjectSha256": "90be95098d3207eb10a96899d99a12364f742895ae029734f13731ded01771df",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q14",
+      "rejectedProposedConceptId": "complete-extended-response-14",
+      "preservedExistingConceptId": "comment-relationship-between-characters-euripides-medea",
+      "sourceObjectSha256": "5253933344543fab8f67f384604d029480fe8f98af4ed3ba603c43a255f35d13",
+      "identityPreservedObjectSha256": "2f2b310a7834887bb61e4a0173973f7fbd5eef166b43b127256e7ae6ddd5d82d",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q15",
+      "rejectedProposedConceptId": "complete-extended-response-15",
+      "preservedExistingConceptId": "based-study-horace-think-his-most",
+      "sourceObjectSha256": "00d6943c27f2560e318d36ad8c38256f2cde517e12f9a2e8e8a27905d1decea0",
+      "identityPreservedObjectSha256": "a83c0824cc12c2cb38ff851514857fc12000cb984bee9a3fd6a59a2d40626b07",
+      "onlyChangedField": "conceptId"
+    },
+    {
+      "id": "clas-2026-ol-q16",
+      "rejectedProposedConceptId": "complete-extended-response-16",
+      "preservedExistingConceptId": "ancient-greek-roman-beliefs-afterlife-support",
+      "sourceObjectSha256": "d21d7dde9638e175e81a558a4b5a9001aa6d7d8b5df7a780cd26cd732af3e61e",
+      "identityPreservedObjectSha256": "2b7c727429e10f1fc600acd6aae658bf8f96e79a490268981471a91f60f92063",
+      "onlyChangedField": "conceptId"
+    }
+  ],
+  "newCardsUnchanged": 4,
+  "requiredOwnerAction": "Carry these exact twelve existing conceptId values into the authoritative authored import, with a binding receipt; do not modify the historical source proposal packets. Every other proposed field must remain exactly source accepted. Independently validate final compiler output, Atlas filing, complete prior-card preservation, approved-design controls and live gates.",
+  "predictedTotal": 81673,
+  "predictedClassical": 731,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

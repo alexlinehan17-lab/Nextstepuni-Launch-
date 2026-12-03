@@ -1,0 +1,112 @@
+[
+  {
+    "key": "q11b-question",
+    "role": "paper",
+    "pdfPage": 18,
+    "region": [
+      0.09,
+      0.07,
+      0.92,
+      0.353
+    ]
+  },
+  {
+    "key": "q12-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.1,
+      0.92,
+      0.242
+    ]
+  },
+  {
+    "key": "q13-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.28,
+      0.92,
+      0.422
+    ]
+  },
+  {
+    "key": "q14-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.46,
+      0.92,
+      0.603
+    ]
+  },
+  {
+    "key": "q16-question",
+    "role": "paper",
+    "pdfPage": 21,
+    "region": [
+      0.09,
+      0.745,
+      0.92,
+      0.87
+    ]
+  },
+  {
+    "key": "q11b-guidance",
+    "role": "scheme",
+    "pdfPage": 11,
+    "region": [
+      0.17,
+      0.428,
+      0.84,
+      0.91
+    ]
+  },
+  {
+    "key": "extended-allocation-conditions",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.13,
+      0.085,
+      0.84,
+      0.37
+    ]
+  },
+  {
+    "key": "extended-development",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.21,
+      0.402,
+      0.79,
+      0.67
+    ]
+  },
+  {
+    "key": "extended-quality",
+    "role": "scheme",
+    "pdfPage": 12,
+    "region": [
+      0.21,
+      0.677,
+      0.79,
+      0.907
+    ]
+  },
+  {
+    "key": "overall-descriptors",
+    "role": "scheme",
+    "pdfPage": 13,
+    "region": [
+      0.075,
+      0.128,
+      0.92,
+      0.505
+    ]
+  }
+]

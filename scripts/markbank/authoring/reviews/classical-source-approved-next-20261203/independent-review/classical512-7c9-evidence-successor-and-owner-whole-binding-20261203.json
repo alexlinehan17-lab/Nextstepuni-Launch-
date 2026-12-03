@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-03T13:31:13.017622+00:00",
+  "status": "PASS_EVIDENCE_ONLY_SUCCESSOR_AND_OWNER_WHOLE_RECEIPT_BINDING",
+  "pr": 512,
+  "head": "7c9baef9b8ef18a6d3829979d134f1dc4b7b43bd",
+  "runtimeEquivalentTo": "c2d65505cf9bacef8f041a35fd35d14b66775bfd",
+  "changedFiles": [
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/approved-visual/approved-whole-visual-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/approved-visual/finalize-visual.py",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/approved-visual/higher-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/approved-visual/higher-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/approved-visual/ordinary-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/independent-review/classical512-c2d-independent-commit-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/independent-review/classical512-c2d-independent-runtime-delta-20261203.json"
+  ],
+  "ownerWholeReceipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-next-20261203/approved-whole-visual-review-20261203.json",
+  "ownerWholeReceiptSha256": "1c5c8bdffe6918f94b1fb8c45a11f78ee5660b4284ed42d01d6cfc6dbc723b68",
+  "verifiedDependencies": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-next-20261203/run-47103851408/ordinary-visual-manifest.json",
+      "sha256": "b62255f18c6e1cca9c85d53c2f4d0a463755ddb3b3e8d64fb568c56feb5d5883"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-next-20261203/run-47103851408/ordinary/results.json",
+      "sha256": "fb21bf03860b421a897085b2f28166e7e505eeb55afe8d62465b42e621b3bff4"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-next-20261203/run-47103851408/higher-visual-manifest.json",
+      "sha256": "d67c6399d1ba8d587e0b44ba026d6e3e71348a83409ae7c7ed2ebbc854ac6664"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-next-20261203/run-47103851408/higher/results.json",
+      "sha256": "7340d129d4ea10adaafb1faccdfe99ef842eeda27f3c39ca46a8bc16ebae3fb1"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical512-c2d-independent-runtime-delta-20261203.json",
+      "sha256": "e98a57690c52fd7f06ac5cfe38d38272a1aa10687b99f1cb5c234ccef02d0f8d"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical512-c2d-independent-commit-binding-20261203.json",
+      "sha256": "b2132154bc62cf1652c7fbe1cabab29412df19b3b26c01d6a2f1ac72e1c4a9fe"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical512-e2a7-independent-artifact-binding-20261203.json",
+      "sha256": "bfd878dec0b578d8b4af34b9816e4f1199831e9e1e8ed8d4199a37e7f8744845"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical512-e2a7-independent-approved-review-20261203.json",
+      "sha256": "c96ead6090c06fb2ba31ec387e41bb497e84a67e92ee91eba44d9eb324a04d5e"
+    }
+  ],
+  "sourceSha256": "34b9aaf29c379161d6ead850382f9b302ba43e34cd6eea5ebea1dab52f95c73a",
+  "ownerDeclaredReview": {
+    "raw": 3004,
+    "distinct": 1572,
+    "newActuallyViewed": 1162,
+    "inheritedExactPreviouslyActuallyViewed": 410,
+    "nativeSheetsActuallyViewed": 423,
+    "exactDuplicates": 1432
+  },
+  "independentVisualScope": "Earlier bounded39 original images actually viewed; all3004 hashes/artifact provenance independently bound. This receipt reads/binds owner whole423-sheet acceptance and does not claim independent whole review.",
+  "remaining": "Final parent/main integration, latest-head requiredCI, serialized release and live gates."
+}

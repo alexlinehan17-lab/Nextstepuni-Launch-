@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-03T11:43:49.668185+00:00",
+  "status": "SOURCE_PROPOSAL_ONLY_NOT_RUNTIME_READY",
+  "proposalSha256": "8441e851a0ced9f2b2b58cae33daab8a4fdff2d42229020062da3f015fe9cfde",
+  "conditionalIds": [
+    "clas-2026-hl-q15"
+  ],
+  "runtimeGate": "Shared owner must supply supported maximum THREE positive units and quality10 for incomplete Q15. Fixed80 denominator; invalidation/reassessment on own part-confirmation changes, no full-mark bypass. Do not copy2025 quality12.",
+  "boundaryGate": "Q11b full three-choice80 task is proposed, canonical0-3+0-4 under actual World of Heroes heading. Independent boundary reconciliation pending because optioniii is Aeneid-only whilei/ii permitand/or. No combination expansion.",
+  "sourceDifferences": "Own2026 guidance retains structured (not well-structured) Good Quality, many details are irrelevant and at most a basic level inH5, and actual support of typo inH6\u20138.",
+  "allCardsNeed": "Independent exact source/25category review, canonical preservation, approved four modes, latest-main CI and serialized production proof.",
+  "runtimeImported": false
+}

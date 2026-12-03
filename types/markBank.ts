@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
 export type TariffModel =
   | { kind: 'fixed' }
@@ -144,10 +145,10 @@ export interface MarkRow {
    * (cards/construction-studies: construction_rows.py).
    */
   parts?: MarkRowPart[];
-  /** Reviewed complete-account split, without a price for each event in its
-   * guidance. Parts quote the three printed maxima; their integer choices are
+  /** Reviewed complete-response split, without a price for each example in its
+   * guidance. Parts quote two to four printed maxima; their integer choices are
    * user self-assessments, not invented source-published bands. The complete
-   * guidance stays in verbatim, unpriced and above all three controls. */
+   * guidance stays in verbatim, unpriced and above all allocation controls. */
   publishedAllocations?: true;
   /** Alternatives the scheme prints explicitly. */
   accepts?: string[];
@@ -646,6 +647,17 @@ export interface MathematicsDeductionMethod {
 
 export interface SecPointCardBase extends SecCardBase {
   tariffModel: TariffModel;
+  /** Source-published limits that depend on addressing the whole question.
+   * Confirmations carry no marks. Changing one requires fresh placement of
+   * every affected row, never a silent clamp of the previous assessment. */
+  conditionalMarks?: {
+    requirements: Array<{ id: string; label: string }>;
+    sourceText: string;
+    rows: Array<{ rowId: string; maximumWithoutAll: number; guidanceWithoutAll: string }>;
+    /** A published limit on the number of credited units, not their summed marks.
+     * Units retain their own scalar award ranges; zero does not use a unit. */
+    unitGroups?: Array<{ rowIds: string[]; maximumPositiveWithoutAll: number; guidanceWithoutAll: string }>;
+  };
   /** Source-reviewed examples for a whole-response assessment. These rows are
    * reading material, not required parts or individually claimable answers. */
   answerPresentation?: 'reference';
@@ -2258,6 +2270,7 @@ export function rowPartsReconcile(row: MarkRow): boolean {
 }
 
 export function tariffReconciles(card: SecCard): boolean {
+  if (isPointCard(card) && conditionalMarksFault(card)) return false;
   if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5
     || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length
     || !card.extraneousMaterialRule.schemePages.every(page => Number.isInteger(page) && page > 0)

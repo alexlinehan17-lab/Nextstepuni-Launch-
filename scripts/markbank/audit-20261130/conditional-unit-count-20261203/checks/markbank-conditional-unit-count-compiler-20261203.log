@@ -1,0 +1,9 @@
+Classical Studies: built 693 cards, dropped 3
+LEDGER unavailable (python3 missing?) — run reconcile.py by hand
+  DROPPED clas-2023-hl-q13: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"
+  DROPPED clas-2023-hl-q14: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"
+  DROPPED clas-2023-hl-q16: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"
+  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt
+  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question
+  higher: 310 cards -> components/MarkBank/cards/classical-studies/higher.ts
+  ordinary: 383 cards -> components/MarkBank/cards/classical-studies/ordinary.ts

@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "paper",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "pages": [
+      16,
+      18,
+      23
+    ]
+  },
+  {
+    "kind": "scheme",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "pages": [
+      3,
+      11,
+      12
+    ]
+  }
+]

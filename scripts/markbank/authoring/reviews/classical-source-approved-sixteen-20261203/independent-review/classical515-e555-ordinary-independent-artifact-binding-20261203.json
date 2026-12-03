@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T15:45:51.271361+00:00",
+  "status": "ARTIFACT_SOURCE_BINDING_PASS_NOT_VISUAL_ACCEPTANCE",
+  "head": "097bba85fe5e6681edf80f77c230770d0c686029",
+  "qa": "e555aeb5a1ea11076a199ab4dac4d859fba91268",
+  "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+  "acceptedSession": "0906265a5b022a84b25fe75222824c2b20c6ff2d",
+  "packs": {
+    "ordinary": {
+      "archiveSha256": "0003a1edb178815dc7ffa3aaadb4a31cf34218ee6cc71aaf0063aae8e0f6b24f",
+      "resultsSha256": "d4f00db130827600adf7a8f7fec724c8728d407d1904a03b64e7b4cef8da20c2",
+      "frameFiles": 26,
+      "sourceOverlays": 11,
+      "cases": 48,
+      "cards": [
+        "clas-2025-ol-q11b",
+        "clas-2025-ol-q12",
+        "clas-2025-ol-q13",
+        "clas-2025-ol-q14",
+        "clas-2025-ol-q15",
+        "clas-2025-ol-q16",
+        "clas-2026-ol-q11b",
+        "clas-2026-ol-q12",
+        "clas-2026-ol-q13",
+        "clas-2026-ol-q14",
+        "clas-2026-ol-q15",
+        "clas-2026-ol-q16"
+      ],
+      "imagesVerified": 1164,
+      "normalModes": "390/1280 light/dark for every card",
+      "studyCases": 0,
+      "errors": 0,
+      "writes": 0,
+      "geometryAllPass": true
+    }
+  },
+  "allTwelveOrdinaryCanonicalQaObjectsMatchIndependentCorrectedSourceHashes": true,
+  "scope": "Corrected Ordinary only: all48case outputs and1164image hashes,26approved frame files,11exact source overlays and all12canonicalQAobjects independently bound to097b. Every Ordinary task normal in phone/laptop light/dark; no OrdinaryStudy claim. Owner whole and peer actualvisual remain separate. Higher32cases separately accepted11482/e44a."
+}

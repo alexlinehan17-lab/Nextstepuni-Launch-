@@ -1,0 +1,103 @@
+{
+  "at": "2026-12-03T16:10:22.758809+00:00",
+  "sourcePreservation": "exact718+9 and all718 prior filings verified",
+  "records": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "types/markBank.ts",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "test/markBankCardPreservation.test.ts",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "8de1bc5cb722b74e7b9e39dd963336e5cc8487b0f7f6911856b11ce7fc1b58ab",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/atlas-model/filings/classical-studies.json",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "e2651ba513bd33067ec6cd5f5e7fbb7a3ce87b9eae05dc70507ec9720d04fef2",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authored/classical-studies.json",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "cb0a5692b537b6d1926d57b652888f3a2e511cb70569ae8ee82f3b5ee2e33def",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/exclusions/classical-studies.json",
+      "source": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+      "sha256": "0b28f36d56173c856f476e8b64696f094d8747f5716cf4d20d1102915127f02d",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/higher.ts",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "0972de6438f207b4fb1c64aae2c86d7f1159ca1d47fade9e5592a22fee1b1739",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/MarkBank/cards/classical-studies/ordinary.ts",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "862a0a2ae729d4c404abb6e1b368cab678b81472d8bfa55e8a48293f4554a6aa",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/MarkBank/cards/sizes.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "0820968e69532e06226d3bee556c0469b81876f1aa99c846a21a9ab22349d29d",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "components/landing/subjectShowcase.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "1c74159d60701f30c0508cf7576cf72772b7852324ef95cdf1f298b21ec98a00",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "data/atlasModel/classical-studies.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "42e70817647a8e045fb6a4f678f7de2d0f344b978e1f0d3e343a51301086f725",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "scripts/markbank/coverage-baseline.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "1976622ff673fc47450f9a75b0dff10710a0563099bfb43f50760a4e4aa211f0",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "test/fixtures/atlasModelKnownMisses.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "df5b99ba1db04bac3796c3d619ef0e25a3a8e5f042644d6fff24a421686d5af0",
+      "generatedSeedOnly": true
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-2023-ordinary-labels-20261203/preservation-proof.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "6d1f4a45b0d9b156b5aa1a2047497a016ff6cfee7d659c40cb49fc7f5d9b7617",
+      "generatedSeedOnly": false
+    },
+    {
+      "path": "scripts/markbank/authoring/reviews/classical-source-approved-next-20261203/preservation-proof.json",
+      "source": "48c8807541fb08cb4c2bb79bf85227f2082681e9",
+      "sha256": "5433cc86bad6853d7512d2b42425c89e54fdbb64e665e9456f3d352526b514a9",
+      "generatedSeedOnly": false
+    }
+  ],
+  "note": "Shared controls exactly accepted ee390, whose entire main-relative functional diff was inspected; seven generated files seeded from incoming main only and require canonical rebuilding."
+}

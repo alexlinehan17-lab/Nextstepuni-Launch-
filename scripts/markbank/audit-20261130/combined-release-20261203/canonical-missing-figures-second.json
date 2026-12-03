@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T18:51:21.732515+00:00",
+  "results": [
+    {
+      "name": "classical-deck",
+      "command": [
+        "node",
+        "scripts/markbank/build-deck.mjs",
+        "scripts/markbank/authored/classical-studies.json"
+      ],
+      "exitCode": 0,
+      "seconds": 0.36,
+      "log": "scripts/markbank/audit-20261130/combined-release-20261203/canonical/classical-deck.log",
+      "sha256": "5ef982d9debecef3a7ed85f5eccfba1ae563243508a91326619380b4cb3443fb"
+    }
+  ]
+}

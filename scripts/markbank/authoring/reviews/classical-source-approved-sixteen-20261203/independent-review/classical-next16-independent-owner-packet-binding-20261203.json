@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-03T14:58:43.712731+00:00",
+  "status": "PASS_EXACT_SOURCE_PACKET_IDENTITY_REPAIRS_AND_ALL16_FILINGS_NOT_RUNTIME_ACCEPTANCE",
+  "files": [
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/cards.json",
+      "sha256": "41d30b1f1197984bd84518123958f60c02a0d9d8ddf1d9ecbb79e3c949273c87"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/filings.json",
+      "sha256": "04a8b36e4abfe4d3a163534ba6975a9bc4011d6bee807c36b03dbb4cd45f8250"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/selection.json",
+      "sha256": "16ac33c471e4610b73d62e1f8e20d45a7af74a3c816593ff6ebdfa16b455d88b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/stable-identity-repair-contract.json",
+      "sha256": "5de220fc0359a69eb76e9ae691a7bdb6938d48b9e352f233e6d63e23cb5136f5"
+    }
+  ],
+  "references": [
+    {
+      "path": "classical-2025-ordinary-independent-20261203/exact-source-proposal-review.json",
+      "sha256": "2ead9dc61f1d8d0eebab7c5b7b197c9d3b065830d3a67cd288999a1fbeaa19ac"
+    },
+    {
+      "path": "classical-2026-ordinary-extended-independent-20261203/exact-source-proposal-review.json",
+      "sha256": "7b57a9f49869b79b26eebca6a3e580d89e913c0ad59b4205a88713798cd918d2"
+    },
+    {
+      "path": "conditional-unit-count-own-years-07cc-independent-source-binding-20261203.json",
+      "sha256": "6296f9e4697939e88491acaa0c19c83750fa9a086f534fb66c6d5e4a7ce4e9b9"
+    },
+    {
+      "path": "conditional-unit-count090-independent-artifact-binding-20261203.json",
+      "sha256": "c2a98e4c0279b184f0138ca75517bb96e2b59d821fcb14889044e7faa6581194"
+    },
+    {
+      "path": "conditional-unit-count090-independent-approved-review-20261203.json",
+      "sha256": "5e7029a79a6878e21e3535738dd8a6c39116baf784c604e9bc2b51f6ec5cd7f4"
+    },
+    {
+      "path": "conditional-unit-count090-owner-whole-successor-binding-20261203.json",
+      "sha256": "d1fa4b0c9d1b5ff677d5c0aac84bfc2ee30da9092f2d5013efef3b2ef99112a4"
+    },
+    {
+      "path": "classical513-ee390-independent-owner-whole-successor-binding-20261203.json",
+      "sha256": "535a550d97bd405ac9ed9176bccc92d79e49d66bafe4ff5e614b0336606a502b"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-ordinary-independent-20261203/filing-boundary-reconciliation.json",
+      "sha256": "5df3ac1fcad1d42e8dff144fbb016397ca350d51d62ae0e810dcdaf6cdb14d88"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2026-ordinary-extended-independent-20261203/filing-boundary-reconciliation.json",
+      "sha256": "20d1d6a9e1acb553dee39543f1d41b9b94ff3d827dde5e4ac718a375d3385af4"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2024-higher-extended-independent-20261203/independent-boundaries-filings-frozen.json",
+      "sha256": "3e243b71e1c73aa5a89c10601892bb30a2cfa3b8629acf3d67d7437daf41dba0"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2025-higher-extended-independent-20261203/independent-boundaries-filings-frozen.json",
+      "sha256": "bc3f156654dfff2401d6b5ea23f083943048f02a0cc384fb64a1486d2064b738"
+    },
+    {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical-2026-higher-extended-independent-20261203/filing-boundary-reconciliation.json",
+      "sha256": "8930c98f6bf8a29823a71a7d4e140b5fed06f2cad9650ee575de64f755993f1f"
+    }
+  ],
+  "cards": 16,
+  "newCards": 4,
+  "existingRepairs": 12,
+  "existingConceptIdsPreserved": 12,
+  "acceptedSourceContentDifferences": 0,
+  "independentCanonicalAndDiscoveryFilingsExact": 16,
+  "expectedClassical": 731,
+  "expectedAllSubjects": 81673,
+  "priorOtherClassicalCompleteRecordsToPreserve": 715,
+  "priorOtherCompleteRecordsToPreserve": 81657,
+  "runtimeAccepted": false,
+  "visualAccepted": false,
+  "liveAccepted": false
+}

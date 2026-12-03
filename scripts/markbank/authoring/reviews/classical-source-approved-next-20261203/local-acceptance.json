@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-03T12:17:49.091555+00:00",
+  "status": "LOCAL_SOURCE_RUNTIME_CHECKS_PASS_VISUAL_AND_MAIN_RELEASE_PENDING",
+  "base": "9d6ca3e388e2891b746f3235080bbf6471f83f53",
+  "cards": 718,
+  "higher": 321,
+  "ordinary": 397,
+  "newCards": 19,
+  "authorizedRepairs": [
+    "clas-2024-ol-q10a"
+  ],
+  "allOtherClassicalCompleteRecordsAndOrderPreserved": 698,
+  "allOtherDecksUnchanged": true,
+  "compiledDropped": 0,
+  "atlasMissing": 0,
+  "sourceSelectionSha256": "7252232c89d416b55dcf0387ab6a2fcfc4cfaf51b3275abda687301f2801a1a4",
+  "sourceCardsSha256": "0030b39fc6e9dddac8e86545c0e60061e0fdc9209362f8c5c13ee4fbc14daa04",
+  "tests": {
+    "passed": 741,
+    "skippedExisting": 1,
+    "suites": 22,
+    "logSha256": "b283960a731dc9726a2780527d0ac40b4b2fd33869a92eaf56ad00e4f8c1ba45"
+  },
+  "typeAndLintChecks": "Application types8GiB, test types12GiB and scoped ESLint PASS. These preceded only three independently approved questionRef string changes; application/test code and JSON shape unchanged. All22 affected runtime suites rerun on successor.",
+  "coverage": {
+    "covered": 743,
+    "excluded": 22,
+    "open": 1834,
+    "orphans": 0,
+    "unparsed": 0,
+    "subjectComplete": false,
+    "preexistingCensusFlags": 1072,
+    "staleExclusions": [
+      {
+        "ref": "2025 HL Q2(c)",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "schemeEvidence": "Can choose any one device from part (a) or (b) and explain how it contributes to | Homer\u2019s/Virgil\u2019s storytelling. (14 marks) | 12-14 marks \u2013 full; well-developed with evidence. | 9-11 marks \u2013 partial; good development, some evidence | 6-8 marks \u2013 incomplete; some development or evidence, mostly generic points | 1-5 marks \u2013 basic; one valid point"
+      },
+      {
+        "ref": "2025 HL Q3(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "One well-developed point or two developed points for full marks. (6 marks) | 6 marks \u2013 full, very detailed answer. | 4 marks \u2013 partial, detailed answer. | 2 marks \u2013 basic, generic answer."
+      },
+      {
+        "ref": "2025 HL Q5(a)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "Two developed points or one well-developed point for full marks. (10 marks) | 8-10 marks \u2013 full, very good analysis, supported by evidence, detailed answer, | addresses both forms of entertainment. | 5-7 marks \u2013 partial, good analysis, some evidence, generic details | 1-4 marks \u2013 basic, at least one accurate point, attempt to express opinion."
+      },
+      {
+        "ref": "2025 HL Q5(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "Experience of audiences at both venues should be described for full marks. (10 marks) | 10 marks \u2013 full, very detailed description, reference to both (not nec. in equal amount). | 8 marks \u2013 partial, detailed description, reference to both (not nec. in equal amount). | 4 marks \u2013 basic answer, lacking detail/ specifics, reference to at least one | 5 | 2025 Leaving Certificate | Classical Studies - H"
+      },
+      {
+        "ref": "2025 HL Q8(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "Two well-developed points or one very well-developed point for full marks. For full marks, | should show an understanding of bias in the texts, reliability of ancient sources, etc., and | give detailed examples. (10 marks) | 10 marks \u2013 full, very good explanation, supported by specific evidence in extract | and another text (not necessarily equal weighting) | 8 marks \u2013 partial, good explanation, m"
+      },
+      {
+        "ref": "2025 HL Q9(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "Two well-developed points for full marks. Role of women can be implicit. (10 marks) | 10 marks \u2013 full, very good understanding of importance in context of ancient Greek | funerary practices, specific/ detailed evidence to support explanation | 8 marks \u2013 partial, good understanding of importance in context of ancient Greek funerary | practices, evidence more generic, attempt at development or sever"
+      },
+      {
+        "ref": "2025 OL Q1(b)",
+        "reason": "the scheme prices this ask with its mark allocation alone and states no answer content",
+        "schemeEvidence": "4 marks each, any valid facts about Zeus."
+      },
+      {
+        "ref": "2025 OL Q1(c)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "description, an account. | 12 marks: partial/full (based on level of detail) | 10 marks: basic/incomplete | 6 marks: very basic"
+      },
+      {
+        "ref": "2025 OL Q10(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "8 marks: partial/full (specific details) | 4 marks: very basic/ basic (general) | \u0000 | Each of these questions (11bi, 11bii, 11biii) has the same marking scheme, which is divided | between two components: | \u2022 Development of material required to fully answer the question (20 marks) | \u2022 Overall quality of the answer (10 marks) | Development of Material (20 marks) | \u2022 10 marks for each unit of develop"
+      },
+      {
+        "ref": "2025 OL Q11(a)",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q11(b)(i)",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q11(b)(ii)",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q11(b)(iii)",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q12",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q13",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q14",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q15",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q16",
+        "reason": "the scheme prices this ask with the common extended-answer grid and states no answer content for it",
+        "schemeEvidence": "Questions 12 \u2013 16: 50 marks Each of these questions has the same marking scheme, which is divided between two components: \u2022 Development of material required to fully answer the question (30 marks) \u2022 Overall quality of the answer (20 marks) Development of Material (30 marks) \u2022 Features of a unit of development: candidate makes relevant point, includes relevant evidence to support the point (knowledge/understanding) and makes some development of the point (analysis/elaboration/discussion). \u2022 Indicative structur"
+      },
+      {
+        "ref": "2025 OL Q2(b)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "\u2022 based on level of understanding/ engagement shown in comment, supported | by details | 12 marks: partial/full | 10 marks: basic/incomplete | 6 marks: very basic"
+      },
+      {
+        "ref": "2025 OL Q2(c)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "10 marks: partial/full (specific) | 5 marks: very basic/basic (general) | 4"
+      },
+      {
+        "ref": "2025 OL Q7(c)",
+        "reason": "the scheme prices this ask with a band ladder and states no answer content",
+        "schemeEvidence": "\u2022 based on development of opinion or amount of knowledge, clear reasons must be | included for top marks | 10 marks: partial/full: specific points | 6 marks: very basic: general points | 7"
+      }
+    ]
+  },
+  "approvedVisual": {
+    "qaHead": "e2a70e8a2dfee4b9cdb81e427fe7c4edb54af7c8",
+    "run": 47103851408,
+    "state": "IN_PROGRESS_NOT_ACCEPTED"
+  },
+  "main": {
+    "integrated": "8abe1ac997bdaefd2a63bf41ce695cbd5fbe6630",
+    "pending": "506 latest main, parent507/509 release, own latest CI and serialized live proof"
+  },
+  "logs": [
+    {
+      "path": "checks/current/atlas.log",
+      "sha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "path": "checks/current/deck.log",
+      "sha256": "3ba6f769a500594dc7ea7c99f2e6586c79900cd95f374bb4c63e7f5ae90feb9c"
+    },
+    {
+      "path": "checks/current/showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "checks/current/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "checks/current/union-atlas-presence.log",
+      "sha256": "d79a43b2d01ea4f8b3f2ecdb4844fb9f4a6a786c535e937bf6d9bbe3e42e3da2"
+    },
+    {
+      "path": "checks/current/union-atlas.log",
+      "sha256": "368fc36e1ac18d8ce5f48a0d5a81fe6cc6b00292dca966e10cb2745b9441d108"
+    },
+    {
+      "path": "checks/current/union-baseline.log",
+      "sha256": "c763648a7daf3bf6131997961f7b5d72bf749653300932e20509d02a8493d419"
+    },
+    {
+      "path": "checks/current/union-deck.log",
+      "sha256": "3ba6f769a500594dc7ea7c99f2e6586c79900cd95f374bb4c63e7f5ae90feb9c"
+    },
+    {
+      "path": "checks/current/union-full-object-proof.log",
+      "sha256": "7c666018803e7a68e691c4e7cf5f0bd5cb0e2781cdcfd4a9a911c8f424d406e8"
+    },
+    {
+      "path": "checks/current/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "checks/current/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "path": "checks/current/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "checks/current/union-tests.log",
+      "sha256": "b283960a731dc9726a2780527d0ac40b4b2fd33869a92eaf56ad00e4f8c1ba45"
+    }
+  ]
+}

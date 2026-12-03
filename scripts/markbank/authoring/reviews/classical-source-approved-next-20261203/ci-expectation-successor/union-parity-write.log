@@ -1,0 +1,41 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-Release-20261202
+
+ ❯ test/studyclixQuestionParity.test.ts (3 tests | 1 failed) 659ms
+     × resolves every matched StudyClix heading to its official NextStepUni paper card and live-course topic 484ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/studyclixQuestionParity.test.ts > StudyClix official-question parity > resolves every matched StudyClix heading to its official NextStepUni paper card and live-course topic
+AssertionError: 7 StudyClix headings newly filed elsewhere in a model subject: expected [ …(7) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "classical-studies|classical-studies-higher-greek-drama|2023 - Paper - Section B - Question 12|LC008ALP000EV.pdf|Q12",
++   "classical-studies|classical-studies-higher-greek-drama|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
++   "classical-studies|classical-studies-higher-mythology|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
++   "classical-studies|classical-studies-higher-philosophy|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
++   "classical-studies|classical-studies-higher-power-and-identity|2024 - Section B - Question 12|LC008ALP000EV.pdf|Q12",
++   "classical-studies|classical-studies-ordinary-greek-drama|2023 - Paper - Section B - Question 13|LC008GLP000EV.pdf|Q13",
++   "classical-studies|classical-studies-ordinary-world-of-heroes|2023 - Paper - Section B - Question 13|LC008GLP000EV.pdf|Q13",
++ ]
+
+ ❯ test/studyclixQuestionParity.test.ts:237:129
+    235|     const newlyDiffering = Object.entries(differing).flatMap(([s, keys…
+    236|     const resolved = Object.entries(modelPinned).flatMap(([s, keys]) =…
+    237|     expect(newlyDiffering.slice(0, 50), `${newlyDiffering.length} Stud…
+       |                                                                                                                                 ^
+    238|     expect(resolved.slice(0, 50), 'resolved: rewrite test/fixtures/stu…
+    239|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Start at  15:31:46
+   Duration  1.92s (transform 3.41s, setup 50ms, import 822ms, tests 659ms, environment 335ms)
+

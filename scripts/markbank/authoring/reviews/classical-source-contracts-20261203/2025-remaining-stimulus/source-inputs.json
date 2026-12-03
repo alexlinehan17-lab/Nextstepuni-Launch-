@@ -1,0 +1,47 @@
+[
+  {
+    "kind": "higher-paper",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP000EV.pdf",
+    "sha256": "4563ea6cb39dfdcae0ef18ca29ca4441ae790ceec65e347f31266eb322dff74a",
+    "pages": [
+      9,
+      12
+    ]
+  },
+  {
+    "kind": "higher-scheme",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008ALP000EV.pdf",
+    "sha256": "2338e1ec70bdaf769914c5566d7a46ff95cf81693bbf15cc3f2893ca35fb9e47",
+    "pages": [
+      3,
+      8,
+      9
+    ]
+  },
+  {
+    "kind": "higher-images",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008ALP004BV.pdf",
+    "sha256": "aa65cbcd4f3d8d47b59c44e429012aa54921cdce3eea4dafa68ba41179ef3bfa",
+    "pages": [
+      4,
+      5
+    ]
+  },
+  {
+    "kind": "ordinary-paper",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2025/LC008GLP000EV.pdf",
+    "sha256": "efd7d7615deffddb6995e1d9faaa093ebfde10691bd97ef58d07b458b9b4615b",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "kind": "ordinary-scheme",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2025/LC008GLP000EV.pdf",
+    "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+    "pages": [
+      6,
+      7
+    ]
+  }
+]

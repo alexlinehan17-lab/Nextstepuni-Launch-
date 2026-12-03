@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-03T15:06:51.734139+00:00",
+  "status": "PASS_EXACT515_LOCAL_EVIDENCE_AND_UNCHANGED_APPLICATION_CONTROLS",
+  "head": "a56134908076cb4b48c6871d87e925cc4859c90f",
+  "base": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "ownerLocalReceiptSha256": "8f3c0f2d3871eba765ddb7a65455165a288a123628603cca5da4cb2465c63ea9",
+  "verifiedRawLogs": [
+    {
+      "file": "checks/initial/union-atlas-presence.log",
+      "sha256": "a11d0d2c797927872bdd83ea434c8fabcc12fbb1a751b7b62de616ff0be8c6bf"
+    },
+    {
+      "file": "checks/initial/union-deck.log",
+      "sha256": "6d0157904f89316e626af76a38c5005c15ca74e6d81ba3b9e720463f5cbb293a"
+    },
+    {
+      "file": "checks/initial/union-atlas.log",
+      "sha256": "e533c1adf886b2e8d98149377a74ec0474a2c2822eae6cbe5c90aada0234a840"
+    },
+    {
+      "file": "checks/initial/union-full-object-proof.log",
+      "sha256": "2e65b29d2b439216288e374c533e96442f8f6627426a324bd6098edcf90d40d8"
+    },
+    {
+      "file": "checks/initial/union-tests.log",
+      "sha256": "f5dd48b440be6714ad7fba249a831fae8b7867654cc05edd34b2fd9fc34a2a16"
+    },
+    {
+      "file": "checks/initial/union-showcase.log",
+      "sha256": "1cf8089dcb4521f80daafcf97f8bad2811ac7bca8b04a685e1087a4bc5f65d4b"
+    },
+    {
+      "file": "checks/initial/union-baseline.log",
+      "sha256": "e46a3a791d4390a85b04c8a88c54d2dc0dc94d9e00b9576e3233d540ba85aabc"
+    },
+    {
+      "file": "checks/count-successor/union-lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "checks/count-successor/union-test-types.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "file": "checks/count-successor/union-affected-tests.log",
+      "sha256": "59baaf82ab9165e08d29cba578805cc8a88cb309541a42a90f634e69cf3f2186"
+    },
+    {
+      "file": "checks/count-successor/union-application-types.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    }
+  ],
+  "verifiedControlInputs": [
+    {
+      "path": "components/MarkBank/SessionScreen.tsx",
+      "sha256": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "exactPrecedingAcceptedSource": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "types/markBank.ts",
+      "sha256": "aae3908692b96ccebfffed71d557d3188c9ccd46586d398b3fb25cf591500f38",
+      "exactPrecedingAcceptedSource": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "utils/markBankConditionalMarks.mjs",
+      "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "exactPrecedingAcceptedSource": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a"
+    },
+    {
+      "path": "test/fixtures/classicalConditionalHigher2024to2026.json",
+      "sha256": "4d31670ae20695523124e1dcd0f12b074a0850c3f9b63396495fb862a61e63a7",
+      "exactAcceptedFixtureCommit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94"
+    },
+    {
+      "path": "test/conditionalUnitCountYears.test.tsx",
+      "sha256": "4c7f0de7f586ae7896b2236cb96890dda4ec975cee232a021c9363fb2e4d5ad0",
+      "exactAcceptedFixtureCommit": "07cc25fe5e03e042eb6e55ba656f96e9fcf12f94"
+    }
+  ],
+  "applicationChangedPaths": [
+    "components/MarkBank/cards/classical-studies/higher.ts",
+    "components/MarkBank/cards/classical-studies/ordinary.ts",
+    "components/MarkBank/cards/sizes.json",
+    "components/landing/subjectShowcase.json",
+    "data/atlasModel/classical-studies.json"
+  ],
+  "changedPaths": 181,
+  "testsReported": {
+    "distinctPassed": 871,
+    "suites": 30,
+    "skipped": 0,
+    "initialFullPassed": 870,
+    "initialFullFailed": 1,
+    "affectedSuccessorPassed": 138,
+    "reasonForTargetedRerun": "Only explicit final Higher count assertion updated329to333 after independent complete-record and original686-ID preservation passed. All138 affected tests rerun; other29passing suites unchanged."
+  },
+  "source": "classical-next16-a561-20261203-source.json",
+  "sourceSha256": "70841e5f16c083cbf832c83bfff9e86083661de1c8867871ff7194d9a6f25b28",
+  "independentRuntimeReceiptSha256": "90bcbf06895623892d8b665f6b3245e78f94e469d9aab7ffac9c154dd2bc0957",
+  "independentCommitReceiptSha256": "384da125c1b2f83445a0430ade04b17bb605f6bdc0a00dc5d014d7eb2a90c3fd",
+  "scope": "Owner test reports and exact raw logs bound; independent all95-deck runtime proof executed separately. No fresh owner test rerun or visual/CI/live claim."
+}

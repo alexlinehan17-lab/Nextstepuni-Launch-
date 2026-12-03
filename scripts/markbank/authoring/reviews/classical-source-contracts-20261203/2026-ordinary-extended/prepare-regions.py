@@ -1,0 +1,13 @@
+from pathlib import Path
+import fitz,json,hashlib,datetime
+r=Path(__file__).parent;b=Path('/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus');sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+regions=[('q11b-question','paper',16,(52,54,544,314)),('q12-question','paper',19,(52,85,544,214)),('q13-question','paper',19,(52,270,544,323)),('q14-question','paper',19,(52,377,547,432)),('q15-question','paper',19,(52,484,544,539)),('q16-question','paper',19,(52,590,544,659)),('q11b-allocation','scheme',11,(52,284,545,392)),('q11b-development','scheme',11,(52,413,545,604)),('q11b-quality','scheme',11,(52,604,545,773)),('optional-allocation','scheme',12,(52,51,545,159)),('development','scheme',12,(52,181,545,373)),('quality','scheme',12,(52,394,545,565)),('zero-annotation','scheme',3,(54,289,539,343))]
+rows=[]
+for key,kind,n,xy in regions:
+ p=b/('exampapers' if kind=='paper' else 'markingschemes')/'2026/LC008GLP000EV.pdf';d=fitz.open(p);page=d[n-1];rect=fitz.Rect(*xy);out=r/(key+'.png');page.get_pixmap(matrix=fitz.Matrix(2.2,2.2),clip=rect,alpha=False).save(out)
+ rows.append({'key':key,'kind':kind,'pdfPage':n,'region':[round(rect.x0/page.rect.width,6),round(rect.y0/page.rect.height,6),round(rect.width/page.rect.width,6),round(rect.height/page.rect.height,6)],'pdfRect':list(rect),'sourcePath':str(p),'sourceSha256':sha(p),'imagePath':str(out),'imageSha256':sha(out),'text':page.get_text(clip=rect),'actuallyInspected':False})
+(r/'regions.json').write_text(json.dumps(rows,indent=2,ensure_ascii=False)+'\n')
+p=r/'source-pages.json';pages=json.loads(p.read_text())
+findings={'paper16':'All three complete choices and example lists inspected, literal ORs, any two female characters and specific Telemachus choice, all punctuation including final comparison etc.','paper19':'All five whole50 tasks complete, all optional bullets and support requirements; no required named character/poem combinations to expand.','scheme3':'Zero marks awarded and P/Q annotations inspected.','scheme11':'Q11b30 is two development units10 each, permissible4/7/10, quality1–10 with Good8–10/Low1–7; original duplicated11bii typo retained. No missing-parts cap printed.','scheme12':'Optional50 development30 with indicative15+15/10+10+10/8+8+7+7, unit bands11–15/8–10/1–7; quality20 Good15–20/Low1–14. No missing-parts condition or combined descriptor table on complete final scheme page.'}
+for x in pages:x.update(actuallyInspected=True,viewedAt=datetime.datetime.now(datetime.timezone.utc).isoformat(),finding=findings[x['kind']+str(x['pdfPage'])])
+p.write_text(json.dumps(pages,indent=2)+'\n');print('Created13 exact regions; five original pages inspected.')

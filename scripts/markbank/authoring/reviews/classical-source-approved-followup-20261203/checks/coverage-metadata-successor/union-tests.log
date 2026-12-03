@@ -1,0 +1,64 @@
+
+ RUN  v4.1.11 /Users/alexlinehan/Documents/Nextstepuni-Classical-2023-Ordinary-20261202
+
+ ❯ test/classicalSourceApprovedFollowup.test.tsx (18 tests | 3 failed) 409ms
+     × 'clas-2026-hl-q11b' compiles complete source wording and reveals every own marking paragraph 11ms
+     × 'clas-2023-hl-q14' compiles complete source wording and reveals every own marking paragraph 6ms
+     × 'clas-2023-hl-q16' compiles complete source wording and reveals every own marking paragraph 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/classicalSourceApprovedFollowup.test.tsx > Classical follow-up original tasks and published condition boundaries > 'clas-2026-hl-q11b' compiles complete source wording and reveals every own marking paragraph
+AssertionError: expected 'Leave reviewClassical Studies · HL1 o…' to contain '(b) Answer one of the following quest…'
+
+Expected: "(b) Answer one of the following questions. (i) Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid. OR (ii) Evaluate the role of divine intervention in the Odyssey and/or the Aeneid. OR (iii) Evaluate the role of suffering in Virgil’s Aeneid."
+Received: "Leave reviewClassical Studies · HL1 of 1 this review1 of 1Classical Studies · HIGHER LEVEL · 2026 · Q11(b)80mAnswer the questions which follow. ‘How surprising that men blame the gods, and say their troubles come from us, though they, through their own recklessness, find suffering beyond what is fated.’ - Zeus, the Odyssey(b)Answer one of the following questions.(i)Evaluate the role of Athena in the Odyssey and/or Juno in the Aeneid. OR(ii)Evaluate the role of divine intervention in the Odyssey and/or the Aeneid. OR(iii)Evaluate the role of suffering in Virgil’s Aeneid.Read PRINTED QUESTIONThe printed question and necessary context2 printed pages · exact examination textBefore the schemeNeed a way into the question?Focus one line at a time, map the instruction and hold your plan beside the exact SEC wording.Open Ways InUses the printed question only. No marking point is opened or inferred.Reveal the marking scheme"
+
+ ❯ test/classicalSourceApprovedFollowup.test.tsx:28:51
+     26|     }
+     27|     render(<SessionScreen cards={[card]} subjectLabel="Classical Studi…
+     28|     expect(norm(document.body.textContent ?? '')).toContain(norm(sourc…
+       |                                                   ^
+     29|     fireEvent.click(screen.getByRole('button', { name: 'Reveal the mar…
+     30|     for (const row of card.rows) for (const text of [row.verbatim, row…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  test/classicalSourceApprovedFollowup.test.tsx > Classical follow-up original tasks and published condition boundaries > 'clas-2023-hl-q14' compiles complete source wording and reveals every own marking paragraph
+AssertionError: expected 'Leave reviewClassical Studies · HL1 o…' to contain '(a) Compare the experiences of Odysse…'
+
+Expected: "(a) Compare the experiences of Odysseus and Aeneas during their visits to the Underworld. (b) In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome."
+Received: "Leave reviewClassical Studies · HL1 of 1 this review1 of 1Classical Studies · HIGHER LEVEL · 2023 · Q1480m(a)Compare the experiences of Odysseus and Aeneas during their visits to the Underworld.(b)In your opinion, which visit to the Underworld would have been considered more heroic by its ancient audience? In your answer, discuss the heroic values in ancient Greece and Rome.Read PRINTED QUESTIONThe printed question and necessary context1 printed page · exact examination textBefore the schemeNeed a way into the question?Focus one line at a time, map the instruction and hold your plan beside the exact SEC wording.Open Ways InUses the printed question only. No marking point is opened or inferred.Reveal the marking scheme"
+
+ ❯ test/classicalSourceApprovedFollowup.test.tsx:28:51
+     26|     }
+     27|     render(<SessionScreen cards={[card]} subjectLabel="Classical Studi…
+     28|     expect(norm(document.body.textContent ?? '')).toContain(norm(sourc…
+       |                                                   ^
+     29|     fireEvent.click(screen.getByRole('button', { name: 'Reveal the mar…
+     30|     for (const row of card.rows) for (const text of [row.verbatim, row…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  test/classicalSourceApprovedFollowup.test.tsx > Classical follow-up original tasks and published condition boundaries > 'clas-2023-hl-q16' compiles complete source wording and reveals every own marking paragraph
+AssertionError: expected 'Leave reviewClassical Studies · HL1 o…' to contain '(a) How does Plato’s Crito explore th…'
+
+Expected: "(a) How does Plato’s Crito explore the themes of personal responsibility and justice? Support your answer with reference to the text. (b) Do you agree with Socrates’ decision to accept his punishment? Give reasons for your answer."
+Received: "Leave reviewClassical Studies · HL1 of 1 this review1 of 1Classical Studies · HIGHER LEVEL · 2023 · Q1680m(a)How does Plato’s Crito explore the themes of personal responsibility and justice? Support your answer with reference to the text.(b)Do you agree with Socrates’ decision to accept his punishment? Give reasons for your answer.Read PRINTED QUESTIONThe printed question and necessary context1 printed page · exact examination textBefore the schemeNeed a way into the question?Focus one line at a time, map the instruction and hold your plan beside the exact SEC wording.Open Ways InUses the printed question only. No marking point is opened or inferred.Reveal the marking scheme"
+
+ ❯ test/classicalSourceApprovedFollowup.test.tsx:28:51
+     26|     }
+     27|     render(<SessionScreen cards={[card]} subjectLabel="Classical Studi…
+     28|     expect(norm(document.body.textContent ?? '')).toContain(norm(sourc…
+       |                                                   ^
+     29|     fireEvent.click(screen.getByRole('button', { name: 'Reveal the mar…
+     30|     for (const row of card.rows) for (const text of [row.verbatim, row…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed | 26 passed (27)
+      Tests  3 failed | 816 passed | 1 skipped (820)
+   Start at  13:41:19
+   Duration  99.05s (transform 21.18s, setup 501ms, import 30.22s, tests 60.47s, environment 5.88s)
+

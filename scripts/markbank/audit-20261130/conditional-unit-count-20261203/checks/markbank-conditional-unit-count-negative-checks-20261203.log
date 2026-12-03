@@ -1,0 +1,37 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /built 696 cards, dropped 0/. Input:
+
+'Classical Studies: built 693 cards, dropped 3\n' +
+  'LEDGER unavailable (python3 missing?) — run reconcile.py by hand\n' +
+  '  DROPPED clas-2023-hl-q13: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+  '  DROPPED clas-2023-hl-q14: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+  '  DROPPED clas-2023-hl-q16: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+  '  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt\n' +
+  '  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question\n' +
+  '  higher: 310 cards -> components/MarkBank/cards/classical-studies/higher.ts\n' +
+  '  ordinary: 383 cards -> components/MarkBank/cards/classical-studies/ordinary.ts\n'
+
+    at file:///Users/alexlinehan/Nextstepuni-MarkBank-Numeric-Assessment-20261203/scripts/markbank/audit-20261130/conditional-unit-count-20261203/verify-negative-compiler.mjs:49:10
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Classical Studies: built 693 cards, dropped 3\n' +
+    'LEDGER unavailable (python3 missing?) — run reconcile.py by hand\n' +
+    '  DROPPED clas-2023-hl-q13: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+    '  DROPPED clas-2023-hl-q14: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+    '  DROPPED clas-2023-hl-q16: 1 marking point(s) not found in the 2023 higher scheme, e.g. "conditional marks: published condition is not found in the s"\n' +
+    '  REPAIRED clas-2026-ol-q4b: removed duplicated answer-line/page furniture from its question-crop prompt\n' +
+    '  OVER CAP clas-2010-ol-t8ic: row "features" shows 10 options in section Topic 8(i), over the 8 agreed for a short question\n' +
+    '  higher: 310 cards -> components/MarkBank/cards/classical-studies/higher.ts\n' +
+    '  ordinary: 383 cards -> components/MarkBank/cards/classical-studies/ordinary.ts\n',
+  expected: /built 696 cards, dropped 0/,
+  operator: 'match',
+  diff: 'simple'
+}
+
+Node.js v24.19.0

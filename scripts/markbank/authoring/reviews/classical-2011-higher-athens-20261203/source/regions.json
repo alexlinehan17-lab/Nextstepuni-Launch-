@@ -1,0 +1,407 @@
+[
+  {
+    "key": "plague-quotation",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      35.0,
+      97.0,
+      595.219970703125,
+      128.0
+    ],
+    "region": [
+      0.05880179,
+      0.1152019,
+      1.0,
+      0.152019
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/plague-quotation.png",
+    "imageSha256": "440ed9c4a132afda58c39305f744f449500a0e436c4d8eca5024eef0bc6f8923",
+    "text": "       \n \n(i)     “...and as for the sufferings of individuals, they seemed almost beyond the capacity of human nature to endure.”               \n(Thucydides, History of the Peloponnesian War)  \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1ia-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      35.0,
+      134.0,
+      565.0,
+      154.0
+    ],
+    "region": [
+      0.05880179,
+      0.15914489,
+      0.9492289,
+      0.18289786
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ia-question.png",
+    "imageSha256": "372e89ada2ac7f4f70b823087795b7c394d19c40d7e1f1d2d35c46372033b392",
+    "text": " \n           (a) Describe how the Great Plague of 430 BC affected the people of Athens. \n     (35) \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1ib-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      61.0,
+      159.0,
+      565.0,
+      179.0
+    ],
+    "region": [
+      0.10248312,
+      0.1888361,
+      0.9492289,
+      0.21258907
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ib-question.png",
+    "imageSha256": "15cc393956524051df74019ba2cc8ae55743bff36bb772d3f9f3bae2a7728a56",
+    "text": "(b) How does Thucydides’ account of the Plague show his qualities as an historian? \n     (15) \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iia-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      35.0,
+      199.0,
+      565.0,
+      220.0
+    ],
+    "region": [
+      0.05880179,
+      0.23634204,
+      0.9492289,
+      0.26128266
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-question.png",
+    "imageSha256": "d9f683ab94297e54f93c09c1cd45e92dc2a19dc8a9dbc735cc3476663e2118cb",
+    "text": " \n(ii) \n(a) Give an account of the Spartan victory at the Battle of Mantinea. \n     (40) \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iib-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      61.0,
+      225.0,
+      565.0,
+      245.0
+    ],
+    "region": [
+      0.10248312,
+      0.2672209,
+      0.9492289,
+      0.29097387
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iib-question.png",
+    "imageSha256": "ba4cdf93b8b11c1214ca734b87e09e641619f6e3df7c942d421d8979e6a915cb",
+    "text": "(b) Why was the Spartan victory at Mantinea particularly important for King Agis? \n     (10) \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iii-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      35.0,
+      260.0,
+      565.0,
+      330.0
+    ],
+    "region": [
+      0.05880179,
+      0.3087886,
+      0.9492289,
+      0.39192399
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iii-question.png",
+    "imageSha256": "84fabf58e8275d08b8abc1bd6651dd7c292eca573b9bfb8271ab388bb39c067a",
+    "text": " \n \n(iii) \n“The failure was due to nothing in the enterprise itself, but entirely in the initial mistake in the appointment of \nNicias.” (Bury and Meiggs) \n \n           Discuss this view that the disastrous outcome of the Sicilian Expedition was due to Nicias’ failures  \n           as its leader.                                                                                                                                                        (50) \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iv-question",
+    "kind": "paper",
+    "pdfPage": 2,
+    "pdfRect": [
+      35.0,
+      354.0,
+      565.0,
+      374.0
+    ],
+    "region": [
+      0.05880179,
+      0.42042755,
+      0.9492289,
+      0.44418052
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "2ed0126ddb41e3b6c7c2268dbea6fbe49b8f6cf5c4ff21fd58967b35cc8d6bb4",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iv-question.png",
+    "imageSha256": "814a1a5b9009d916a29af665500385252d0267f3aefc4fa59c92d04c689c7169",
+    "text": " \n(iv) \nDiscuss the significance of the role of the Persians in the final phases of the Peloponnesian War.                   (50)\n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "general-valid-points",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      108.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.13636364
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/general-valid-points.png",
+    "imageSha256": "a4fc8a45b83d02422e16e322bf4f3815e0c4d8fdc527325aab6b677f13ce552e",
+    "text": "N.B Candidates may make valid points other than those listed in these \nnotes \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1ia-scheme",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pdfRect": [
+      102.0,
+      157.0,
+      514.0,
+      512.0
+    ],
+    "region": [
+      0.16666667,
+      0.19823232,
+      0.83986928,
+      0.64646465
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ia-scheme.png",
+    "imageSha256": "6f2a8371fa8544fc33b6897795571e8f30feaf6b66f20239c2aba53b637bb53e",
+    "text": " \n(i) \n(a)  \n35 marks \n12, 12, 11. \n \nThucydides’ description of the Plague is in Book 2 (pp.151-156). He says that the Plague \nwas more virulent in Athens than anywhere else; that the doctors could not cope with the \nnumbers of sick and they had the highest mortality rates of all; there was complete \nignorance of how to treat the illness. Initially the people tried sacrifices, oracles etc but \ngave up, overcome by suffering, when they did no good.  At first they thought the \nSpartans had poisoned their reservoirs. People in perfect health suddenly had burning \nfeelings in their heads, eyes went red, bleeding from the throat and tongue, bad breath, \nhoarseness and sneezing, chest pain and vomiting, pain and spasms, red skin with ulcers, \nfeeling of burning so people wanted to plunge into cold water, thirst, insomnia and \nrestlessness. Death usually on 7th or 8th day, but if not, violent diarrhoea, sometimes \nblindness, loss of limbs, loss of memory occurred. Dead lay unburied (untouched by \nbirds who disappeared). Other illnesses disappeared. Strong and weak wee equally hit. \nThe worst aspect was the hopelessness and despair of sufferers “dying like sheep”. Often \npeople died untended. Those who tried to do the right thing lost their own lives. Even \nlamentations for the dead were abandoned. Survivors didn’t catch the disease again or if \nthey did, it wasn’t fatal. They felt immortal. Worst affected were those who had fled \nfrom the country into the city. They “died like flies”. Bodies piled up, half dead people \nstaggered about. “Men became indifferent to every rule of religion or law”. Some people \nthrew bodies onto the pyres of others’. “Unprecedented lawlessness”. Some people \nbegan to spend all their money on pleasure as if there was no tomorrow. Honour \nabandoned, only honour was “the pleasure of the moment”. No fear of the gods at all as \ngood and evil died indiscriminately. Justice system collapsed (everyone had a death \nsentence hanging over them). Many recalled an old oracle which said there would be \nwar with the Dorians “and death at the same time”.  The Athenians became demoralised \nand put pressure on Pericles, blaming him for all their misfortunes.         \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1ib-scheme",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pdfRect": [
+      102.0,
+      544.0,
+      514.0,
+      667.0
+    ],
+    "region": [
+      0.16666667,
+      0.68686869,
+      0.83986928,
+      0.84217172
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1ib-scheme.png",
+    "imageSha256": "f866783e202640ece7153ba9199bf0171fbc57001df2a7d42904ef387b8229d3",
+    "text": " \n(b) \n15 marks \n8,7. \n \n \nThucydides shows a facility for vivid description. He says he suffered from the illness \nhimself and his shock at the events is obvious. He sums up the sights and above all the \nmood of a city in despair with his shocking descriptions. His detailed account of the \nsymptoms is still very graphic and horrible. His account of the moral and spiritual \ncollapse of the people is very realistic. He shows his historian’s eye for truth in his \naccount of people’s interpretation of the oracle to suit the events that happened. Specific \nreferences to him as a historian is required by the question.       \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iia-scheme-1",
+    "kind": "scheme",
+    "pdfPage": 3,
+    "pdfRect": [
+      102.0,
+      686.0,
+      514.0,
+      742.0
+    ],
+    "region": [
+      0.16666667,
+      0.86616162,
+      0.83986928,
+      0.93686869
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-scheme-1.png",
+    "imageSha256": "9c2e5f6ab49d276e30c5a011dfd0918d6acf6680081df34c105ff44865d9870c",
+    "text": " \n (ii)        (a)  \n40 marks  \nLine-up 10, Progress 20, Conclusion 10. \n \nSee Thucydides pp. 390-395. A clear account of the line-up on both sides and the \nprogress of the battle from beginning to end is required. It is essential to emphasise the \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iia-scheme-2",
+    "kind": "scheme",
+    "pdfPage": 4,
+    "pdfRect": [
+      102.0,
+      71.0,
+      514.0,
+      130.0
+    ],
+    "region": [
+      0.16666667,
+      0.08964646,
+      0.83986928,
+      0.16414141
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iia-scheme-2.png",
+    "imageSha256": "603930170cc836c98b1861a9d4631e411207af791cb0d794406f5562e66393f1",
+    "text": "“right wing...unduly extended and each side overlaps the enemy’s left with its own \nright”. The refusal of Aristocles and Hipponoidas to follow Agis’ orders caused a \ndifficulty for the Spartans. The tactics of the Spartans and their courage are more \nimportant here. \n \n \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iib-scheme",
+    "kind": "scheme",
+    "pdfPage": 4,
+    "pdfRect": [
+      102.0,
+      148.0,
+      514.0,
+      220.0
+    ],
+    "region": [
+      0.16666667,
+      0.18686869,
+      0.83986928,
+      0.27777778
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iib-scheme.png",
+    "imageSha256": "912197d51d1d144d2c8bc12f05be7a7960eebe179a2ed2ac7b524237cb69ba40",
+    "text": " \n             (b)    10 marks.    \n \nKing Agis redeemed his reputation at Mantinea.  The Spartans had been furious with \nhim for the capture of Orchomenus and wanted to pull down his house and fine him \n10,000 drachmae.       \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iii-scheme",
+    "kind": "scheme",
+    "pdfPage": 4,
+    "pdfRect": [
+      102.0,
+      238.0,
+      514.0,
+      479.0
+    ],
+    "region": [
+      0.16666667,
+      0.30050505,
+      0.83986928,
+      0.60479798
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iii-scheme.png",
+    "imageSha256": "dc8e5493840ca9f3ce0ba567a43fc3beef2b83817ea692661a6e2b0d9343f098",
+    "text": " \n(iii) \n50 marks \n13,13,12,12. \n \nExaminers will expect a discussion of this view and not just a presentation of facts for \nhigh marks. \n \nIt is hard to disagree with this assessment of the Sicilian Expedition, but it is possible; \ncandidates would need to refer to “nothing in the enterprise itself” and to say whether \nthey agree that everything was Nicias’ fault for full marks. Nicias was against the \nexpedition anyway. His main characteristic was caution which was not what was needed \nin this case. From his arrival, he sailed about but tried not to take any risks. He fortified \na position on Syracusan territory and then abandoned it; he made a disastrous mistake of \nnot completing the northern side of the wall above Epyolae, allowing Gylippus to enter. \nWhen the only hope was escape by sea, Nicias did not move for fear of his reputation in \nAthens and then when escape by land was possible he allowed a lunar eclipse to delay \ndeparture.  Circumstances did not help – he was made sole commander after the removal \nof Alcibiades and the death of Lamachus. He fell ill and asked to be recalled. He was \ntimid, hated making decisions and was too easily influenced by omens. He signally \nfailed to boost his men’s confidence and they became demoralised.   \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  },
+  {
+    "key": "t1iv-scheme",
+    "kind": "scheme",
+    "pdfPage": 4,
+    "pdfRect": [
+      102.0,
+      497.0,
+      514.0,
+      659.0
+    ],
+    "region": [
+      0.16666667,
+      0.62752525,
+      0.83986928,
+      0.83207071
+    ],
+    "coordinateContract": "Normalized x0,y0,x1,y1",
+    "sourcePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/markingschemes/2011/LC008ALP000EV.pdf",
+    "sourceSha256": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "imagePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2011-higher-athens-next-20261203/t1iv-scheme.png",
+    "imageSha256": "c7147de0b43a67ee8f131b585de07c0c0e33d9284bd95139b9018cb5aa463f5b",
+    "text": " \n \n(iv)  \n50 marks \n17, 17, 16. \n \nExaminers will expect a discussion of the significance of the role and not just a \npresentation of facts for high marks. \n \n(Refer to Thucydides, Book Eight, Beginning of the Persian Intervention.) The main \nfactor here is the Persian navy. Without it, the Spartans could not defeat the Athenians at \nsea. Persia wanted to regain the Greek cities on the coast of Asia Minor. They signed a \ntreaty with Sparta to this effect. Alcibiades tried to get the Persians to go over to the \nAthenian side, but to no effect. The Persians provided the money to equip Lysander’s \nnaval force leading to the Spartan victory at Aegospotami 405 BC which destroyed the \nPersian fleet.   \n",
+    "normalizedReconstructionTextExact": true,
+    "actuallyInspected": true,
+    "viewedAt": "2026-12-03T15:37:41.490109+00:00",
+    "finding": "Actual complete native crop inspected: source label/quotation/paragraph ending and published allocation retained; no neighboring task included. Endpoint coordinates reconstruct the exact original text."
+  }
+]

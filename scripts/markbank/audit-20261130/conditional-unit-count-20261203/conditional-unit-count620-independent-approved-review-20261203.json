@@ -1,0 +1,94 @@
+{
+  "at": "2026-12-03T12:38:44.819538+00:00",
+  "status": "BOUNDED_INDEPENDENT_2023_HIGHER_UNIT_COUNT_VISUAL_PASS",
+  "qaHead": "62052001b7401cf4d070a16486c83e6b8cd97294",
+  "sourceHead": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "bindingReceiptSha256": "2547a57b1c71a8aa2e2b6525eba07bef71930e0997ad19e18bbdbcc5ca337aea",
+  "actuallyViewed": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-normal-three-low-units-block-fourth.png",
+      "sha256": "cd4ba891b4df02331b11de1259284dec956a60f123c386b174daec072ac24c65"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-study-reassigned-three-units-55-control-1.png",
+      "sha256": "043ee84e3843ddb116999b77ac47759584cd69ede83d8ecdf0af3119d4ea9ca3"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q14-1280-dark-study-both-full-80-control-4.png",
+      "sha256": "a959a1114935edc3540687132e603d8ebe1813c12bb7270f50814968c46f9571"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q16-390-dark-normal-one-confirmation.png",
+      "sha256": "41811932de8e5652bbe8c1ac3801a3d5da5c3ee3af89bb7b7fc95011dc50c33b"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q14-1280-light-normal-three-low-units-block-fourth.png",
+      "sha256": "02b650a833fa55a37e76eac94c4334fd3f7c54638da0c6246bf13c3c286ae405"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-study-reassigned-three-units-55-control-0.png",
+      "sha256": "afafa677ac7b82bc5db2319099162917f552967f5d145ebf9f59312291ab6d66"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-study-reassigned-three-units-55-control-4.png",
+      "sha256": "585a22733a7e0c2ae177551b410c91f46dc8b8fb13c1edca7b8fead31e7be913"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q16-390-dark-study-changed-pending.png",
+      "sha256": "1e4c53e519de2f00946186ad131882d30698fbcf6c053866ccedc466fa0f47d3"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-1280-light-normal-scheme-untouched-0.png",
+      "sha256": "506e47dda0c86dd081c8bcc75497e0ec5ec21c0fbe486469c4e37de3a4366da7"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q16-390-dark-study-explicit-zero-control-4.png",
+      "sha256": "afe6bc7ab5a0f96f2f8068da891f09051ca1dd6a54f4ad9db292157be174bec7"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q12-1280-dark-normal-unconditional-full-80-control-4.png",
+      "sha256": "a01dca1592361747a0abc7326567ea79a2807e279fab76e137482d2b5bb91f89"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q14-390-dark-study-reassigned-three-units-55-control-3.png",
+      "sha256": "176b155ce7dbce6977846fb3e7a63c664aa6ceebfc22be429aee61cda05348f4"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-1280-light-normal-scheme-untouched-1.png",
+      "sha256": "c79e93f184ef7554a6ce46963d929236dd6fc90ff1b13c06be6802d068d00e00"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-1280-dark-normal-changed-pending.png",
+      "sha256": "e41130e72d326c353b93be61debfb476c5e211c410a42a91238f83e5f2593522"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-normal-scheme-reader-settled-source-0-200-2-left.png",
+      "sha256": "d6009a30dda156f10d31e02cf8f1b34bd9751b6855c1716c016360ee99391a53"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q13-390-light-normal-scheme-reader-settled-source-0-200-2-right.png",
+      "sha256": "7372a9d1d3550d80ae7339283c515dfd8e802a720cda7dd7edb428280539109c"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q16-390-dark-normal-scheme-reader-settled-source-2-200-1-left.png",
+      "sha256": "9675867664e41afbcae6a36f45a180344e4b84b943543c472892efed48e3ba2f"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/conditional-unit-count-20261203/run-47104928677/captures/clas-2023-hl-q16-390-dark-normal-scheme-reader-settled-source-2-200-1-right.png",
+      "sha256": "af2cda176e8a33fbd2785b6e818dc6fbb6c80d47911385ffa057071b7b3eab2a"
+    }
+  ],
+  "observations": [
+    "18originalcaptures actually viewed, fourcards and phone/laptop/light/dark normal/Study represented.",
+    "Three3mark units produce clear fourth-unit blocking guidance; remaining assessment pending, fixed80 denominator. Explicitzero frees aunit and onlyzero remains on the nowuncredited row after reassignment.",
+    "Reassigned three15units plus quality10 visibly55/80; bothrequirements checked allows80/80. UnconditionalQ12 control remains80/80 without addedrequirements.",
+    "Q13requirements use the actualtemple roles and architecture wording, not invented(a)/(b) question labels. Originalsourcecondition retained separately.",
+    "Oneconfirmation stillpending; changingrequirements clears existingmarks and restorespending in normal/Study. Explicit0/80 is visibly distinct from pending.",
+    "Selected200percentphonepans preserve completeLowQuality finalsentence and VeryBasic/H6-8 lastrow; controlsfooter/readerdots remain usable."
+  ],
+  "limits": [
+    "Boundedpeerreview only, not whole1094image visual acceptance. Audit owns fullreview.",
+    "Sourceconditions2023only;2024/25/26 fixtures and quality bands require their own exactbindings before import.",
+    "No authenticated/native-device test, answer persistence, or production display acceptance."
+  ]
+}

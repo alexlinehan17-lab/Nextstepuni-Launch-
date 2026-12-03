@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-03T14:33:08.934415+00:00",
+  "status": "PASS_EXACT_CI_PROVENANCE_PARITY_AND_BOUNDED_VISUAL",
+  "head": "07da2672e07dfffc98aaa58bed8f5ef6cd2f444a",
+  "ciMerge": "d89447f8442633106c45fbe6b94940deb4e60b93",
+  "identicalTree": "7cb83b92db005bb730ea2a475ff65605344b91e6",
+  "run": 47123124292,
+  "copiedFilesIndependentlyBound": 181,
+  "sourceMatchesPreviouslyAccepted507All81639": true,
+  "subjects": 6,
+  "decks": 14,
+  "fullRecords": 16399,
+  "wholeObjectsOrderAndRoutesExact": true,
+  "browserReports": [
+    {
+      "file": "approved/atlas-parent-browser.json",
+      "sha256": "0818e81f4246aeb67a46a3abba6af48c3bc11cf2c21d402ad44f5a700b3d8d9b",
+      "cases": 24,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "approved/own-question-browser.json",
+      "sha256": "711f19ecb308cda4fbc9ad40a61bf84d918627c2201b2d4dbfac3a04c082ec81",
+      "cases": 8,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "serving/browser.json",
+      "sha256": "3acaf1609a6cd1bcb170da462efab239feb0c1f2257b5431d16b181b0f672bd8",
+      "cases": 103,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "serving/atlas-parent-browser.json",
+      "sha256": "233c0b43334aa358ebdfe1868fbc6d1fc7ca4233f579bb60f456e3caaf431415",
+      "cases": 24,
+      "errors": 0,
+      "writes": 0
+    },
+    {
+      "file": "serving/own-question-browser.json",
+      "sha256": "81a265891d0c5e7e5e0ed32d975d782a93b7e3d34fadbdcb66adf3d802d5b2dd",
+      "cases": 8,
+      "errors": 0,
+      "writes": 0
+    }
+  ],
+  "actuallyViewed": [
+    {
+      "file": "agricultural-science-2024-higher-10-390-light-parts.png",
+      "sha256": "aec0450c812b335f6f4584ee068159909ee622597fe23282a3ebb86f0ae1906d"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-dark-practice.png",
+      "sha256": "7097bde4f386faceff2a1818561685fd59ed1b3e13d6cb72f59b4d09f9965f0b"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-1440-light-parts.png",
+      "sha256": "b61a5cd610511cd09d965f10cb1b7fa2daf1c3aa0dbef0f5b9504c51de4231eb"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-1440-dark-practice.png",
+      "sha256": "d1eec9d844ccbddc52f3e06c108314b9602825fca4eb78caee973c5a76164f02"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-light-part-1.png",
+      "sha256": "a619cdeaae916fc622f93ba4cab185e9df51057a7810832793974664b24e4b15"
+    },
+    {
+      "file": "agricultural-science-2024-higher-10-390-dark-practice-link.png",
+      "sha256": "47e4ac7a1bb19fbc04341483d4e0a6981c0c92ba0f02a8be41bee7f50abe6840"
+    },
+    {
+      "file": "own-classical-studies-2026-390-dark-atlas.png",
+      "sha256": "c83bd0eec3fcc0b8bf9e8624891a04c84157801f2e671b4fbdd6afc385598b59"
+    },
+    {
+      "file": "own-classical-studies-2026-1440-light-practice.png",
+      "sha256": "20b62d56337b24e2f2fedafed67c5c5600c2c9e7085030180fee6e61eaf221dd"
+    }
+  ],
+  "observations": [
+    "Initial independent verifier incorrectly required approved-design in-place flag on legacy serving-route reports. Corrected after reading verifier source: only SERVING_APPROVED_DESIGN=true uses in-place clicks. All32approved cases require true; all32legacy reports require false and are used for route checks only, not design acceptance.",
+    "Repaired Agricultural tree645e differs from frozen-design d75f as expected; all current runtime bytes copied exactly with their models.",
+    "Approved parent and own-question Practice actions still open exact cards; full question context and images remain in both phone/laptop/light/dark samples.",
+    "Eight original captures actually inspected; no confirmed new visual defect. Part element captures use4m label, full-page Practice-link capture confirms no offscreen mark label. No product style changes in this PR."
+  ],
+  "provenanceSha256": "d5b5988b300916627203cb5392facebe50a84f23bebf70272673203da9f95ada",
+  "runtimeParitySha256": "edfaf563734dca136ff2478a84a89e54158b76324309a3ab28457259b2836ab4",
+  "artifacts": [
+    {
+      "id": 15729459560,
+      "name": "approved",
+      "sha256": "a72a1c5bfc33b32a4105831f5c58748a21d269e2689b9710a4691e1c90798c50",
+      "bytes": 18251720
+    },
+    {
+      "id": 15730244356,
+      "name": "serving",
+      "sha256": "a125346d3b4212a91960fa6a29d466948a3ccaefd018870af87173415fe73ec2",
+      "bytes": 22510142
+    }
+  ],
+  "remaining": "Full required application CI, final-main integration and serialized release. This CI-only change does not authorize design432 merge."
+}

@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T16:41:57.179611+00:00",
+  "worktree": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Source-Contracts-20261203",
+  "preservedBranch": "codex/classical-source-contracts-20261203",
+  "preservedHead": "2750a3565e1df42999036ce89ad8b85defdd6aa8",
+  "preservedRemoteExact": true,
+  "newBranch": "codex/classical-2011-higher-athens-20261203",
+  "base": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "sparsePatternSha256": "9e168a6b747876d2af26369d69bf67b18c1f17348523ce4e6a3871f6f3a2fa2c",
+  "reason": "Reuse clean source-only worktree; preserve source510 branch and all published PDF paths in other worktrees."
+}

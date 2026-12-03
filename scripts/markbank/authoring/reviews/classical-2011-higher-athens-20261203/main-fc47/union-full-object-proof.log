@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T18:06:12.311Z",
+  "base": "fc47f4713c5728a380a7872a43e59a0f5a048636",
+  "authoredBefore": 731,
+  "authoredAfter": 733,
+  "allPreviousCompleteObjectsAndOrderExact": true,
+  "previousFilingsPreserved": 731,
+  "exactSourceAdditions": 2,
+  "allOtherDecksUnchanged": true,
+  "counts": {
+    "higher": 335,
+    "ordinary": 398
+  },
+  "independentReview": "PENDING",
+  "visualReview": "PENDING",
+  "liveAccepted": false
+}

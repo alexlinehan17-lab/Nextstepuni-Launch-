@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-03T12:08:44.926105+00:00",
+  "sourceProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/cards-before-reference-format-successor.json",
+  "sourceProposalSha256": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+  "fixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+  "onlyAddedField": "conditionalMarks on Q13/14/16; Q12 unchanged control",
+  "auditActuallyViewedOriginalPages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-14.png",
+      "sha256": "f7caf85f44340e7180a135774ee42b36852781261d95d113c9c0acb834410fe0"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-15.png",
+      "sha256": "1cec4d553255ce8ddc6d056f3b357819db3997c0c3dc524b7bdf7b155d783aaa"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-20.png",
+      "sha256": "e9de3704e45b116163b9db56b3366e0e7da0df7259e73b0308b5c158a625c20e"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-13.png",
+      "sha256": "2c48258cd73686d6304ab1b83156fad7d8db620f424f8a72fc2c203091aba110"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-14.png",
+      "sha256": "e2a753bb4dbdad99043fe0219962fde3544de4082dc3296a63cf1f01c13c727b"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-15.png",
+      "sha256": "f7a293c5c8fbeca8c6ef26f35a0eebd94b96f81bd3ea2bbdac091d773bdde87c"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/scheme-03.png",
+      "sha256": "2523069dc6e5bc8b02108428bc26ac01c3ed9843a28993fc2c21dbcfbcf66385"
+    }
+  ],
+  "rule": "Maximum THREE positively credited scalar rows among P1-P4 while incomplete, each retains own0,3-15 range; quality0-10; fixed80. Four low awards cannot substitute. Requirements changing either direction clears all five affected awards, no silent clamp.",
+  "numberingDiscrepancy": "Own scheme names13/16; printed13 has two sentences while14/16 label(a)/(b). Reviewed original note retained, Q13 confirmations use its own requirements with no invented(a)/(b).",
+  "sourceOnly": true,
+  "concurrentSuccessor": "Current af65 changes Q11b reference only; all four selected source objects verified exactly unchanged. Pinned5de predecessor used.",
+  "sourceTextBindingCorrection": {
+    "at": "2026-12-03T12:18:26.210417+00:00",
+    "reason": "Original PDF circle bullets were transcribed as \u2022, while canonical source extraction retains o. Bind complete condition to exact extracted block including o bullets and original line wrapping; no source words, published scoring or comparator changed.",
+    "failedCompilerLog": "/tmp/markbank-conditional-unit-count-compiler-20261203.log",
+    "initialFixture": "scripts/markbank/audit-20261130/conditional-unit-count-20261203/fixture-before-source-bullet-binding.json",
+    "schemeSha256": "ae958fb99ad07e663468beeaa9cb5d64ca8ec1b34f1f528dd0efecad1303316f"
+  }
+}

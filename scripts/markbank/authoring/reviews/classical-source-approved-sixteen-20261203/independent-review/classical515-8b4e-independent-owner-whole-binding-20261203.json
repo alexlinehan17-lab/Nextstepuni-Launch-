@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-03T16:33:14.264152+00:00",
+  "status": "PASS_EVIDENCE_SUCCESSOR_AND_COMPLETE_OWNER_WHOLE_BINDING",
+  "head": "8b4e075be6359d1dea6a24157b0956c31d063fc6",
+  "exactRuntimeSourcePredecessor": "097bba85fe5e6681edf80f77c230770d0c686029",
+  "changedEvidencePaths": [
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/approved-whole-visual-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/finalize-whole.py",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/higher-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/higher-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/ordinary-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/ordinary-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/approved-visual/record-sheets.py",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical-next16-097b-20261203-independent-commit-binding.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical-next16-097b-20261203-independent-runtime-delta.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical515-097b-independent-local-and-higher-whole-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical515-e555-ordinary-independent-approved-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical515-e555-ordinary-independent-artifact-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-sixteen-20261203/independent-review/classical515-independent-owner-crop-successor-binding-20261203.json"
+  ],
+  "allNonEvidenceFilesExactlyUnchanged": true,
+  "ownerReceiptSha256": "be8cd24a4e1d19fea938e835adefdb60f278fe954aee7defd7cec960b486e415",
+  "ownerTotals": {
+    "cases": 80,
+    "raw": 2346,
+    "distinct": 1474,
+    "newActuallyViewed": 520,
+    "inheritedExactPreviouslyActuallyViewed": 954,
+    "nativeSheetsActuallyViewed": 186,
+    "exactDuplicates": 872
+  },
+  "packs": {
+    "ordinary": {
+      "cases": 48,
+      "rawImagesRehashed": 1164,
+      "distinct": 518,
+      "newOwnerActualNativeSheetsRehashed": 185,
+      "newOwnerActualDistinct": 518,
+      "priorOwnerActualDistinct": 0,
+      "priorNativeSheetsRehashed": 0,
+      "allImageRecordsAccounted": true,
+      "manifestSha256": "731ea6689eec298aacea3f22b38f5518d97ccd052b9982ce4530400fd5751923",
+      "resultsSha256": "d4f00db130827600adf7a8f7fec724c8728d407d1904a03b64e7b4cef8da20c2",
+      "archiveSha256": "0003a1edb178815dc7ffa3aaadb4a31cf34218ee6cc71aaf0063aae8e0f6b24f",
+      "archivePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-sixteen-20261203/run-47139236973/ordinary.zip"
+    },
+    "higher": {
+      "cases": 32,
+      "rawImagesRehashed": 1182,
+      "distinct": 956,
+      "newOwnerActualNativeSheetsRehashed": 1,
+      "newOwnerActualDistinct": 2,
+      "priorOwnerActualDistinct": 954,
+      "priorNativeSheetsRehashed": 347,
+      "allImageRecordsAccounted": true,
+      "manifestSha256": "6c23b86d0eef12c4f290404ac882d3e99f410b0df23828008e5ab8c58596882f",
+      "resultsSha256": "bc312c2501526eea86c986946539e46093c147f02d30c1a8e1aa3b2656865aaf",
+      "archiveSha256": "c2791cc246e90341cf9b2e4eff567a96a226ac67c33cc278344058814f8d9ff4",
+      "archivePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical515-11482-approved/higher.zip"
+    }
+  },
+  "sourceSha256": "32cb6501857477416e21e0beaa911772d0a6c360f786aef8a167dee9a613ed40",
+  "peerReceiptsRehashed": {
+    "classical515-e555-ordinary-independent-artifact-binding-20261203.json": "fcf7919b23a9a2787791e73176055224b473a98d62d55df9bb62bf045f517e99",
+    "classical515-e555-ordinary-independent-approved-review-20261203.json": "a7faac879915830a179254c933e1e8cb8dcb5444c4040b1a17a7fea4ed1aadd3",
+    "classical-next16-097b-20261203-independent-runtime-delta.json": "5d2b8486b8fcd73c86b229fc2ef0896c1fe482734a33aabdf29e5e1141d8fb6c",
+    "classical-next16-097b-20261203-independent-commit-binding.json": "406a8f97ded0d043a6f10a5404d4fa726809b840dfdf3b59c94ec687c0274482",
+    "classical515-097b-independent-local-and-higher-whole-binding-20261203.json": "7a41059824098cce132a97cac56397f80ca1b1fb93177b6dfa8a13cc163b39f0",
+    "classical515-independent-owner-crop-successor-binding-20261203.json": "80d0b038fb6e6a68990337a5d1cf9a408012f87a807e20ddb82fb1ad710f01d1",
+    "classical515-11482-higher-independent-artifact-binding-20261203.json": "00559666b0b4106ce7c4fa54cbc87f05b6a17d51a3f7b108a3bfd1974faf1c07",
+    "classical515-11482-higher-independent-approved-review-20261203.json": "0c40a9c75d5b7bdb7e2bc15e119716bca4a1439235c457a8482b463722f85ae3"
+  },
+  "ownerFindingsPresentForEveryActualSheet": 186,
+  "ownVisualScope": "Earlier bounded25 actual Ordinary and22 actual Higher screenshots remain separate. This verifies owner whole review and image/sheet bytes, not a second independent whole visual inspection.",
+  "limits": [
+    "This accepts approved-frame overlay browser review: Higher normal/Study and Ordinary normal across phone/laptop light/dark. No native/account/persistence or production UI claim.",
+    "Final-main integration, required latest-head CI and serialized owner/independent live proof remain separate. No QA/design branch merge."
+  ],
+  "remaining": "Final current-main integration with canonical regeneration, exact-head required CI, serialized merge and owner/independent live proof. No design/QA branch merge."
+}

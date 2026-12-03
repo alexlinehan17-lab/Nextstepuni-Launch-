@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-03T14:44:34.140347+00:00",
+  "status": "PASS_EVIDENCE_ONLY_SUCCESSOR_AND_OWNER_WHOLE_BINDING",
+  "pr": 513,
+  "head": "ee39064c3d1cc1e2bc0841f72b9af92cb242f92a",
+  "runtimeEquivalentTo": "815b8d71bc0eab013194af9a273b6a3b8d2db814",
+  "changedEvidenceFiles": [
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/approved-whole-visual-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/finalize-visual.py",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/higher-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/higher-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/ordinary-results.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/approved-visual/ordinary-visual-manifest.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/independent-review/classical513-815b-independent-commit-binding-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/independent-review/classical513-815b-independent-runtime-delta-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/independent-review/classical513-f003-independent-approved-review-20261203.json",
+    "scripts/markbank/authoring/reviews/classical-source-approved-followup-20261203/independent-review/classical513-f003-independent-artifact-binding-20261203.json"
+  ],
+  "allNonEvidenceFilesExactlyUnchanged": true,
+  "ownerWholeReceipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/approved-whole-visual-review-20261203.json",
+  "ownerWholeSha256": "dcf6dc74dd860b4c5cce4783943f0b706bc226aeee436eecd0ca8f5dc50c79ae",
+  "dependencies": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/run-47120755565/ordinary-visual-manifest.json",
+      "sha256": "43936264fe49b4558a8c96fb407e26e71448132e6c4b36866c8bb41d149ab9f4"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/run-47120755565/ordinary/results.json",
+      "sha256": "6eeb643a44b9ec31a3f07331567c5dd10975daa8c94b7bc9644079967a19f5a0"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/run-47120755565/higher-visual-manifest.json",
+      "sha256": "be39e99baada78d96e3ca5fed307476c57601623aceff65ccc216a94cfd7e2a2"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-source-approved-followup-20261203/run-47120755565/higher/results.json",
+      "sha256": "dcca9406990bcd783ed94c8573fd00213f9f9a8e1041325a192be0df8d0ec6a6"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical513-815b-independent-runtime-delta-20261203.json",
+      "sha256": "b6106ccc8f2e81f81b3b8922ca4357d5356ea74da08b722bd21fdbaa799c01e5"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical513-815b-independent-commit-binding-20261203.json",
+      "sha256": "1e63cdedd1afdb3f8c8049ae7a172ff057e0ceceea275c81717f48672f1cbb20"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical513-f003-independent-artifact-binding-20261203.json",
+      "sha256": "50c04339ee69235c5603e229636c4ed613ee81b558e57372ccd23021523c1a04"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/serving-review/classical513-f003-independent-approved-review-20261203.json",
+      "sha256": "56cbbe7ebca1caf9c0115c4c16dba7bd20f63b562b88dee5e7dc5e12edb53bb9"
+    }
+  ],
+  "sourceSha256": "3be449602c581da343d2545aab62e7c0afb8ef3fd7476b5549b9e2d0b6c3127e",
+  "subjects": 55,
+  "decks": 95,
+  "cards": 81669,
+  "classicalCards": 727,
+  "ownerDeclaredReview": {
+    "raw": 1912,
+    "distinct": 1172,
+    "newActuallyViewed": 406,
+    "inheritedExactPreviouslyActuallyViewed": 766,
+    "nativeSheetsActuallyViewed": 149,
+    "exactDuplicates": 740
+  },
+  "ownIndependentScope": "Earlier23 actual original screenshots bounded review; all1912 hashes and52cases independently bound. This reads and binds owner149sheet whole review, not a second independent whole review.",
+  "remaining": "Final-main integration, required exact-head CI, serialized merge and live proof. No other four own-year fixtures included."
+}

@@ -33,11 +33,12 @@
  */
 
 import { archiveSubjectId, atlasLinkForCard } from '../PaperTrail/atlasModel';
-import { isPublishedAllocationRow, publishedAllocationLabel } from '../../utils/markBankPublishedAllocations.mjs';
+import { isPublishedAllocationRow, publishedAllocationLabel, publishedAllocationInstruction } from '../../utils/markBankPublishedAllocations.mjs';
+import { changeConditionalRequirement, conditionalPermittedMarks, conditionalRequirementId, conditionalRequirementsMet, conditionalUnitLimit } from '../../utils/markBankConditionalMarks.mjs';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import ActionButton from '../ui/ActionButton';
 import { LogOut, Maximize2, Minimize2, X } from 'lucide-react';
-import KobraScope, { Button, Dialog, DialogContent, DialogTitle, DialogDescription } from '../approved-ui-runtime';
+import KobraScope, { Button, Checkbox, Dialog, DialogContent, DialogTitle, DialogDescription } from '../approved-ui-runtime';
 import './mark-bank-session-paper.css';
 import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
 import { emphasisSegments } from './questionEmphasis';
@@ -486,7 +487,9 @@ export function numericPlacementComplete(
     // A published dependency can make this control unavailable and worth zero.
     if (row.dependsOn && (claims[row.dependsOn] ?? 'no') === 'no') return true;
     if (row.parts?.length) return row.parts.every(part => awarded(partClaimId(id, part.id), part.permittedMarks));
-    return !row.permittedMarks || awarded(id, row.permittedMarks);
+    const permitted = conditionalPermittedMarks(card, row, claims);
+    if (claims[id] === 'yes' && permitted && !permitted.includes(row.marks ?? 0)) return false;
+    return !permitted || awarded(id, permitted);
   };
   const rows = card.rows.map((row, i) => ({ row, id: rowId(row, i) }))
     .filter(({ row }) => !isNoticeRow(row, card.rows) && numeric(row));
@@ -553,7 +556,11 @@ export function marksClaimed(
       }, 0));
     }
     const multiplier = answerCreditMultiplier(card, claims, id);
-    if (r.permittedMarks) return n + criterionMarksClaimed(r, claims[id] ?? 'no') * multiplier;
+    if (r.permittedMarks) {
+      const permitted = conditionalPermittedMarks(card, r, claims)!;
+      const raw = claims[id] === 'yes' ? r.marks ?? 0 : claims[id];
+      return n + (typeof raw === 'number' && permitted.includes(raw) ? raw : 0) * multiplier;
+    }
     return isClaimed(claims, id) ? n + rowMarks(r) * multiplier : n;
   }, 0) + (bonus ? criterionMarksClaimed(bonus, claims[bonus.id] ?? 'no') * answerCreditMultiplier(card, claims, bonus.id) : 0);
 }
@@ -937,7 +944,7 @@ const MarkRowView: React.FC<{
         </div>
         {row.contextNote ? <p style={{ color: MUTED, font: `400 12px/1.5 ${SANS}`, whiteSpace: printedLines(row.contextNote) }}>{row.contextNote}</p> : null}
         {allocations ? <p style={{ color: INK_2, font: `400 13px/1.5 ${SANS}` }}>
-          Assess the complete account against the guidance above. The scheme prints {row.parts.map(part => part.marks).join(' + ')}; it does not assign those marks to individual events. Cover all required events and follow the guidance on combined treatment.
+          {publishedAllocationInstruction(row)}
         </p> : null}
         <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
           {row.parts.map((part, partIndex) => {
@@ -2852,6 +2859,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
       if (assessmentCard.answerLanguageRule) out[key] = claimOf(key);
     }
     if (assessmentCard.extraneousMaterialRule) out[extraneousMaterialClaimId] = claimOf(extraneousMaterialClaimId);
+    for (const requirement of assessmentCard.conditionalMarks?.requirements ?? []) {
+      const key = conditionalRequirementId(requirement.id);
+      out[key] = claimOf(key);
+    }
     return out;
   }, [assessmentCard, claimOf]);
 
@@ -3008,12 +3019,13 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
 
   const claimAll = useCallback(() => {
     if (!assessmentCard || !isPointCard(assessmentCard)) return;
+    if (!conditionalRequirementsMet(assessmentCard, claims)) return;
     studyReview?.onCue('tap');
     setSchemeInteracted(true);
     const chosen = selectAllClaims(assessmentCard);
     setClaims(prev => ({ ...prev, ...chosen.claims }));
     setPicks(prev => ({ ...prev, ...chosen.picks }));
-  }, [assessmentCard, studyReview]);
+  }, [assessmentCard, studyReview, claims]);
 
   /** "Select all" on one answer route: only one route scores (routes.ts). */
   const claimRoute = useCallback((route: string) => {
@@ -3661,7 +3673,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                     </span>}
                     {isPointCard(assessmentCard) && !wholeResponseAssessment && !mathematicsCard && cardRoutes(assessmentCard.rows).length < 2 && (
                       <button
-                        type="button" onClick={claimAll}
+                        type="button" onClick={claimAll} disabled={!conditionalRequirementsMet(assessmentCard, claims)}
                         style={{
                           background: 'none', border: 'none', padding: 0, cursor: 'pointer',
                           font: `600 11.5px/1.5 ${SANS}`, color: INK_2,
@@ -3721,6 +3733,28 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                       onComponentSelect={(id, marks) => setRubricScore(`mathematics:${id}`, marks)} />
                   ) : isPointCard(assessmentCard) ? (
                     <>
+                      {assessmentCard.conditionalMarks && (
+                        <KobraScope><section aria-label="Conditions for the published marks" style={{ padding: 'var(--space-3, 12px) 0', borderBottom: `1px solid ${HAIRLINE_2}` }}>
+                          <p style={{ margin: '0 0 12px', whiteSpace: 'pre-line', color: INK_2 }}>{assessmentCard.conditionalMarks.sourceText}</p>
+                          {assessmentCard.conditionalMarks.requirements.map(requirement => (
+                            <label key={requirement.id} style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '8px 0', minHeight: 44, boxSizing: 'border-box', color: INK, cursor: 'pointer' }}>
+                              <Checkbox aria-label={requirement.label} style={{ flex: '0 0 auto' }} checked={claims[conditionalRequirementId(requirement.id)] === 'yes'}
+                                onCheckedChange={checked => {
+                                  studyReview?.onCue('tap'); setSchemeInteracted(true);
+                                  setClaims(previous => changeConditionalRequirement(assessmentCard, previous, requirement.id, checked));
+                                }} />
+                              <span>{requirement.label}</span>
+                            </label>
+                          ))}
+                          <p style={{ margin: '10px 0 0', color: MUTED }}>These checks carry no marks. Changing a check clears the affected awards so you can assess them again.</p>
+                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.unitGroups?.map(group => (
+                            <p key={group.rowIds.join(':')} style={{ margin: '8px 0 0', color: INK_2 }}>{group.guidanceWithoutAll}</p>
+                          ))}
+                          {!conditionalRequirementsMet(assessmentCard, claims) && assessmentCard.conditionalMarks.rows.map(limit => (
+                            <p key={limit.rowId} style={{ margin: '8px 0 0', color: INK_2 }}>{limit.guidanceWithoutAll}</p>
+                          ))}
+                        </section></KobraScope>
+                      )}
                       <div hidden={Boolean(embedded) && !wholeResponseAssessment} style={{ margin: '0 0 14px', padding: '0 0 13px', borderBottom: `1px solid ${HAIRLINE_2}` }}>
                         <p style={{ margin: 0, font: `600 18px/1.3 ${SERIF}`, color: INK }}>
                           {wholeResponseAssessment
@@ -3758,6 +3792,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         const id = rowId(row, i);
                         const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);
                         const routeHead = routeHeadAt(assessmentCard.rows, i);
+                        const unitLimit = conditionalUnitLimit(assessmentCard, row, rowClaims);
                         return (
                           <React.Fragment key={id}>
                           {taskGroup && (
@@ -3766,8 +3801,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
+                          {unitLimit && <p style={{ margin: '12px 0 0', color: INK_2 }}>
+                            Only {unitLimit.maximumPositiveWithoutAll} units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.
+                          </p>}
                           {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView
-                            row={row} id={id} index={i}
+                            row={assessmentCard.conditionalMarks ? { ...row, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : row} id={id} index={i}
                             wholeResponse={wholeResponseAssessment}
                             keepLines={assessmentCard.subjectId === 'history'}
                             claim={claimOf(id)}
@@ -4076,7 +4114,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             : <>Your {rubricLabel} placement is not finished. Place the whole answer on an OE band for a mark-based suggestion, or choose your own grade now.</>
                           : <>Your {rubricLabel} placement is {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : allocationPlacementPending
-                          ? <>Your complete-account assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
+                          ? <>Your assessment is not finished. Assess each published allocation against the full guidance for a mark-based suggestion, or choose your own grade now.</>
                         : showsRowMarks(assessmentCard)
                         ? <>You claimed {got} of {total} marks — that looks like {GRADE_COPY[suggested]}.</>
                         : <>That looks like {GRADE_COPY[suggested]}.</>}

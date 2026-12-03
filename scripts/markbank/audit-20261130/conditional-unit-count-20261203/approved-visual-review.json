@@ -1,0 +1,113 @@
+{
+  "reviewedAt": "2026-12-03T13:13:45.732621+00:00",
+  "status": "PASS",
+  "cardIds": [
+    "clas-2023-hl-q12",
+    "clas-2023-hl-q13",
+    "clas-2023-hl-q14",
+    "clas-2023-hl-q16"
+  ],
+  "sourceCommit": "eb129b95080390300754477809a622a440141735",
+  "implementationCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af",
+  "qaHead": "62052001b7401cf4d070a16486c83e6b8cd97294",
+  "workflow": 47104928677,
+  "artifactId": 15718706885,
+  "archiveSha256": "25802961d5bd9fe18d341a4396b02b087f1c57f17dcd7cc7adf78f67cf18026c",
+  "imageManifest": "REVIEW/conditional-unit-count-20261203/run-47104928677/image-manifest.json",
+  "imageManifestSha256": "1b21b9fe120954c66f303d7021233344d4a818e5505f80894e4d7630bbf60750",
+  "resultsSha256": "2f30d11e17500fc6beeeff9532d8b273f82008f1ab30aa7d4c32517f6d1a1fd1",
+  "cases": 32,
+  "componentTests": 91,
+  "suites": 5,
+  "rawImages": 1094,
+  "distinctActuallyViewed": 722,
+  "exactDuplicates": 372,
+  "sheetsActuallyViewed": 269,
+  "nativeSheets": {
+    "390-card": 78,
+    "390-reader": 14,
+    "1280-card": 165,
+    "1280-reader": 12
+  },
+  "integration": {
+    "qaBaseline": "61112f0197da9e75e0c52bb97b62501f8e733b96",
+    "sourceCommit": "eb129b95080390300754477809a622a440141735",
+    "approvedFrame": "55f6b224fa56dab23e262a9f09f2f6df939b15aa",
+    "frame": {
+      "components/MarkBank/MarkBankLibrary.tsx": "b8c498b87e39217f63b7b09ce03f1db893cd4a521bf75833ace233c14b427392",
+      "components/MarkBank/PdfRuler.tsx": "b7c65d5ed1e3a15883bab3f20a2f06c3b011ad18e4e1e443d0fe4ad67c488efe",
+      "components/MarkBank/FigureZoom.tsx": "1e17ae4c8e3b5f309ef23f673889a53b4af3eef346c8a71b85dd6689bca2f0c1",
+      "components/MarkBank/RouteHeading.tsx": "b794afc0efa4f583b09815c2f83642e8d7a95b6ec86262145c9e659e30e45855",
+      "components/MarkBank/WaysInPanel.tsx": "2013921737b0bf61b7370619e310643a276b23e899227f63ace1301d31c3998c",
+      "components/MarkBank/questionEmphasis.ts": "1add44f1daadedc6b86ce31fd933079a5b2fd80ebb8baa7307f990f544165fe4",
+      "components/MarkBank/questionParts.ts": "d757d6e838a73893903842b177266246bbf6a21b4dac5e50e8378055e0eb7f63",
+      "components/MarkBank/mark-bank-library.css": "f6fa788200d61d194ca363d7e10324e993c4b53fc77cd5495c20d854e17baac4",
+      "components/MarkBank/mark-bank-session-paper.css": "f921bc41e135bbb4109d5559780f25b3289ac564615c0cad35e6e3bcf5f1cef6",
+      "components/MarkBank/source-reader-7.css": "b8763491920d6073135471c8965ad67b1fdc1d18bb1d5f0f0da7e97aa284c144",
+      "components/MarkBank/claim-rows.css": "8bad3d429527d7c12638bd2322bdd20e2e23d3b3b89cf43d5547a7baffa87743",
+      "components/MarkBank/figure-zoom.css": "a47e8be88d94a7d0830ea28180703f27cd2a171bfef089e493d17ea6f28f5af2",
+      "components/MarkBank/route-heading.css": "6046fa97dcc83ba18a0cdfb4f6089180c7c56d7d192df82514cba2dd6625f71f",
+      "components/MarkBank/waysInPanel.css": "8c24af85031b6efdc3baf20d83a718eddbd90e7c0c0a8ad523a648547af4498f",
+      "components/PaperTrail/CropView.tsx": "a67d8d5314c56118181c68761b13f5879d81bd1d24f922886f32e180f341a416",
+      "components/PaperTrail/storage.ts": "71672b1dad4a812aeb5f098bad731d784b297ddfb1d6e7c9712b2b22f2c95d3f",
+      "components/PaperTrail/vaultDocs.ts": "e6e65907f3a5333dff13a80518dda721a9297a8be899b4481de8a7dd830aa7b8",
+      "utils/bodyScrollLock.ts": "e26e4163086b1d1ce907d748fb0765c8fe7fb00d2033c63e46ae0aabd8cf5597",
+      "components/ui/Button.tsx": "8ed77a0aa68117161c471089ebe8feb334dbc49fbafc57d34a1ad71802aef1c6",
+      "components/ui/Frame.tsx": "a311a5097e5bf8faa41e1825780ae5689e63699986d8a48ac24edb319c225779",
+      "design/postcss-hover-only.js": "1afc8f13e8f50624f54256f38f96d3849559c06dfdbca733cefbe25c74588665",
+      "design/quiet-focus.css": "5fb2173edb695ed127f2b73700632ef833f31a5bff8eda80e7aae9396a9cadfc",
+      "design/tokens.ts": "b1f53df5798b2a7e29491361811170ed18918e7ba231e5c68b8b86b5ec586986"
+    },
+    "source": {
+      "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+      "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba",
+      "scripts/markbank/build-deck.mjs": "87ce2d209806767c293b622b88437077203ae9ed6c9158b7588051895d50c6ce",
+      "test/fixtures/classicalConditionalAssessment2023.json": "45acc165d191fc23de39a4957e4fa2cf1d590c19fb8fb36ee3217afec8f3966f",
+      "test/numericAssessmentCompleteness.test.tsx": "d0f4676b14d747c61bb08e5627d25abf241bf08497e4b75da4dcb0bffbe3f916",
+      "test/fixtures/classicalConditionalAssessment2024.json": "d5c9e81fe0779ede722d2ed078363003fcbbc0b2e8cacd910c0cf53972ebf9a7",
+      "test/conditionalAssessment2024.test.tsx": "e89234a14f00ebefcb4cbec270a132cd24848067dfe7d75a417cc35011e70c4e",
+      "test/conditionalUnitCount.test.tsx": "b9c970c9bc4abbff50a62dc877a712397e478cfdb1caf71e9c3fd4508fd3f463",
+      "test/fixtures/classicalConditionalHigher2023.json": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518"
+    },
+    "application": {
+      "components/MarkBank/SessionScreen.tsx": "944be33e9ef6d8f9e0202a0aead80c05f92f466cd63b548c5ddae5384b27d867",
+      "types/markBank.ts": "9b42013fa16d15df08a1258b29ee620b411f39c1624e22a1c5be4c6e526557f3",
+      "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+    },
+    "cardsSha256": "36bf6a5c3de45fa3e9caa8d01fba85c12da299fd6f9b93573c74608f3c356727",
+    "sourceFixtureSha256": "2851aecab49f0bb1ebcaf7d62e8087980fff0f2893c4c4a9ad7e16ba11b29518",
+    "scope": "Four exact2023 Higher canonical fixtures: Q12 unchanged control; Q13/14/16 maximum THREE credited units and own quality10 while incomplete, fixed80. Normal/Study and phone/laptop/light/dark. Same23 approved frame files and complete settled readers. Never merge QA.",
+    "retainedFailure": {
+      "run": 47087854216,
+      "scope": "56 tests passed, four stale numeric callback assertions failed before browser capture.",
+      "correction": "Copy exact tested numeric callback expectations from source8301/Studio55cd: preserve assessmentPending and touched-on-interaction. No application or frame change."
+    },
+    "previousAcceptedQa": "3f27e64c213d162775a9d74caeb6d501cc48f1f2",
+    "implementationCommit": "120698f0b48d584d7bd98103f6dd83d06f9655af"
+  },
+  "findings": [
+    "Q13/14/16 allow no more than three positive development units while any question requirement remains unconfirmed. Three 3-mark awards block a fourth award despite their total being below 45; adjacent guidance explains setting another credited unit to zero.",
+    "Explicit zero frees a unit for reassignment. Three units at 15 plus quality 10 show 55/80; both requirements enable four units plus quality 20 for 80/80. Denominator remains 80.",
+    "Changing either requirement clears all five affected awards; one confirmation is insufficient. Deliberate 0/80 and unfinished assessment remain distinct in both normal and Study flows.",
+    "Q12 remains an unconditional 80-mark control. Its any-four-strands wording is preserved. Q13 uses its actual roles and architecture requirements without invented part labels. Q14 and Q16 retain both complete parts and instructions.",
+    "Complete unit, quality, essay-structure OR alternatives, source NB and original numbering explanation, grade H1 through H6–8, and explicit zero guidance inspected. Phone reader fit/200-percent left-right/full-height and laptop full vertical sweeps reach the final Low Quality sentence and full last grade row.",
+    "All four cards in normal/Study, phone/laptop and light/dark retain the approved Diatype frame, neutral borders, ink selections, visible controls and footers. No confirmed visual defect."
+  ],
+  "sourceContractSha256": "42c787df6c91e57d3de6a6b657e53d1d79cf125b31adcfe533d261eaa74bc17c",
+  "compilerPreservationSha256": "e77f896a9021a0519d9fba32af60ee2526359709f460f24c2a833967f75b0458",
+  "compilerRejectionsSha256": "1b0eb95a25ff6b6b573b0416c9a767175d7ccbd764d1057e820863fd8c994ec1",
+  "localChecksSha256": "d1a8cafea59f828b8467ad11b26e250c697f1c2c6921817e03c9d50b5054021d",
+  "independentPeerReceipts": {
+    "conditional-unit-count-120698-independent-commit-review-20261203.json": "3cc5b6613443d2ce222158bd5d8b29a7aa88cff49c33eb7ba9e0ca8ec5d4c875",
+    "conditional-unit-count620-independent-artifact-binding-20261203.json": "2547a57b1c71a8aa2e2b6525eba07bef71930e0997ad19e18bbdbcc5ca337aea",
+    "conditional-unit-count620-independent-approved-review-20261203.json": "3fd24e6fa816c82e04b73cc37a3b9711df96d57f7e7aee30c7eb7ba1a21348b6"
+  },
+  "errors": [],
+  "writes": [],
+  "limits": [
+    "Accepted fixtures and source conditions are 2023 only. Other years require their own question, source, permitted-band and quality-limit bindings before import.",
+    "No authenticated account write, persistence or native-device acceptance. Authoritative content import, latest-main CI and live proof remain separate.",
+    "QA branch is evidence only and must never merge; design-system PR432 remains subject to Alex approval. Aggregate 14 and Greek/Roman confusion 3 contracts remain separate outstanding work."
+  ]
+}
