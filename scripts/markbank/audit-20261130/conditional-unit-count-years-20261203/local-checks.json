@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T13:32:00.572924+00:00",
+  "status": "PASS",
+  "applicationTypes": "Not repeated: application byte-exact to accepted120698; its8GiB PASS retained.",
+  "testTypes": "12GiB PASS using tsconfig.test.json",
+  "eslint": "Own test PASS",
+  "tests": {
+    "passed": 79,
+    "suites": 4,
+    "ownYearTests": 18
+  },
+  "compiler": {
+    "built": 700,
+    "dropped": 0,
+    "priorFullObjectsAndOrderExact": 696,
+    "newFixtures": 4
+  },
+  "retainedFailures": [
+    "Three verifier assumptions about authoring-only coversAsks failed; final verifier pins original1,1,1,2 counts and existing runtime omission. No source, generated card or builder change.",
+    "Runner initially named nonexistent tsconfig.tests.json; retained TS5058. Corrected to repository tsconfig.test.json and passed."
+  ],
+  "scope": "Own-year source fixtures and tests only; production authored/generated decks unchanged. Approved-design own-card browser and complete visual review pending.",
+  "logs": [
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-config-20261203.log",
+      "sha256": "c70c2d4931d9b4b095a56dd1286cf0c331b2352ca08c98fb7a239af7fb48bd12"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-final-pinned-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-checks-settled-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-compiler-20261203.log",
+      "sha256": "89d8f7e7f08e91808803b08ccfe87787924de4ab636e92b3a7b53a12bbce1222"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-20261203.log",
+      "sha256": "97c0d3dda93eae3c39f865f3e07aaaa8f19c0440d2e35d352c71e938af44c71c"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-coversasks-20261203.log",
+      "sha256": "604d54e1c5476ff901208029b064b85ab3b01fe1ee1f1a16f6254baec13bfad1"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-ledger-field-20261203.log",
+      "sha256": "404de9f2cf82f08580bb28e950dc01bcf9b538bab59ec5f57f8b68899269a3e7"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-preservation-before-own-author-counts-20261203.log",
+      "sha256": "b67797053985f24be898bd0d94bd454f5bd6af69e83accae8539e5774aa7fa6b"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-test-types-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-test-types-before-config-path-20261203.log",
+      "sha256": "635f5d3959f3ae77dca2d38aa124b3aafaf1f0a0bc3a4736f3b3d1edb0c7511d"
+    },
+    {
+      "file": "scripts/markbank/audit-20261130/conditional-unit-count-years-20261203/checks/markbank-unit-count-years-tests-20261203.log",
+      "sha256": "c2b5bfb90996b91ee7a502613501fda1097f5075446e12b5173bf634a2d86090"
+    }
+  ],
+  "productHashes": {
+    "components/MarkBank/SessionScreen.tsx": "d129949623e3ddb096ab27aef41050cefb3cd43b05a8fb393d30e08ae1c2ef3c",
+    "types/markBank.ts": "0021c466ccab93b4c1feeeb207cabc23d6bebc6c03a2cc85500274dd29122ec7",
+    "utils/markBankConditionalMarks.mjs": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+  }
+}
