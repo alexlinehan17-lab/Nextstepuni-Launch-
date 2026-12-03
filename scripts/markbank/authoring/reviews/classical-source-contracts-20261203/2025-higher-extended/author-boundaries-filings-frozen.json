@@ -1,0 +1,77 @@
+{
+  "frozenAt": "2026-12-03T11:02:48.404918+00:00",
+  "basis": "Own reading of six original full pages before independent reader decisions. Canonical labels inspected from curriculum.ts3570\u20133677. A broad local-crosswalk read accidentally exposed legacy question-heading associations (including11biii/GreekDrama); this author is NOT blind to legacy labels. Decisions below follow the actual complete question; independent reviewer must freeze before reading this file or legacy labels.",
+  "tasks": [
+    {
+      "id": "clas-2025-hl-q11b",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-3-3",
+      "headings": [
+        "classical-studies-higher-philosophy"
+      ],
+      "reason": "All three Crito alternatives share one80-mark grid and Philosophy heading. Retain the full printed Q11 Horace introduction and poem as source context; do not make that context a further required answer. Alternative(iii) permits any other course text, so no extra named genre filing or combination expansion.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-2-3",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Whole dependent response: (a)civilised/barbarian concept and(b)at least one text, any of four Strands. One80-mark response; no invented subpart prices.",
+      "conditional": true
+    },
+    {
+      "id": "clas-2025-hl-q13",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-higher-temples"
+      ],
+      "reason": "Civic, political, social and religious importance of at least one temple: one open response, no separately priced temple/attribute combinations.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2025-hl-q14",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-0-3",
+      "headings": [
+        "classical-studies-higher-world-of-heroes"
+      ],
+      "reason": "Odysseus own-versus-men interests judgement, justified with Odyssey evidence; one80-mark response.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2025-hl-q15",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-2-1",
+      "headings": [
+        "classical-studies-higher-power-and-identity"
+      ],
+      "reason": "Strategy, tactics and outcome of at least one engagement by either Alexander or Caesar. Military-exploits node; open event/leader choice, no fan-out.",
+      "conditional": false
+    },
+    {
+      "id": "clas-2025-hl-q16",
+      "marks": 80,
+      "boundary": "One complete80-mark extended response",
+      "topicId": "classical-studies-1-0",
+      "headings": [
+        "classical-studies-higher-greek-drama"
+      ],
+      "reason": "Full Aristotle quotation, Greek Tragedy discussion and analysis of text and/or performance of either prescribed tragedy. PrimaryGreekTragedy plus prescribed-text node, one heading and one80 response.",
+      "conditional": false,
+      "additionalTopicIds": [
+        "classical-studies-1-2"
+      ]
+    }
+  ],
+  "scoring": "Every task80 = four15-mark units plus20quality. Units0 or3\u201315. 2025 bands specifically15/13\u201314/11\u201312/3\u201310, quality18\u201320/13\u201317/1\u201312. WholeQ12 incomplete permits maximumTHREEunits plusquality12, fixed80; no four smallerunits under45. Keep full continuation example and all combined80descriptors. No automatic credit, no double count, unpriced ownpart confirmations and changed checks invalidate/reassess affected awards.",
+  "runtimeImported": false
+}

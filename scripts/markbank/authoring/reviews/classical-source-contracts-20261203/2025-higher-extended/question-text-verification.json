@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-03T11:04:47.585521+00:00",
+  "status": "PASS",
+  "method": "Exact region word/punctuation comparison ignoring only whitespace and printed headings/separate allocation. Q11 visual reading order puts introduction before poem, unlike PDF extraction order. No word/punctuation normalization.",
+  "checks": [
+    {
+      "id": "clas-2025-hl-q11b",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "b9291f7a2ecb0dd61c0a0438be59bce8c771c04667d82d251aa37d361cd1d852",
+      "originalRegionKeys": [
+        "q11b-quotation",
+        "q11b-question"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q12",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "8fabf15fe70f7b21218a68ddefdcbf250400016bdf1cf0fac5c1066ce8daa50a",
+      "originalRegionKeys": [
+        "q12-question"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q13",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "b8ca5e767b5cf0cc351d7b450bf6c810f6a35259c8a98a4ea2e70fa3b8590455",
+      "originalRegionKeys": [
+        "q13-question"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q14",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "0f2167a9f6eab0fa106c3f5d37cb79560a12fe7624dc30e543496f3df86e406c",
+      "originalRegionKeys": [
+        "q14-question"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q15",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "4aa089d1d9208bff4fa7bb6740333e623593cb8cabf95e0769e4f40b8d445f8b",
+      "originalRegionKeys": [
+        "q15-question"
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q16",
+      "questionMatchesOriginalRegionsIgnoringWhitespace": true,
+      "questionSha256": "30e71c0b9e92143bdf0045c16a0241d5d1b093ad399e81f2961a7f6eefeb0bc3",
+      "originalRegionKeys": [
+        "q16-question"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "role": "paper",
+    "pdfPage": 18,
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-18.png",
+    "imageSha256": "3ada7534789e90e63db355b9c4f6cd9216f70126cf171aae5cb85a32251839ae",
+    "actuallyInspected": true
+  },
+  {
+    "role": "paper",
+    "pdfPage": 21,
+    "sourceSha256": "8633e466f593ab86be1475caa1084f4da04a8c906ef21fa21df70902d050da8c",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/paper-21.png",
+    "imageSha256": "da97b413d75129ac4310ec3a12d9e3768bab4b4294ea8346459c27b286ea18e9",
+    "actuallyInspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 11,
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-11.png",
+    "imageSha256": "ee5e87fe271c918a37749be9311ca65820d13037505eccbe0008f522b75409bd",
+    "actuallyInspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 12,
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-12.png",
+    "imageSha256": "363e92988e0d8b0a1644a21acd9fa2176e5c41c8302c021f4aae484828ce721c",
+    "actuallyInspected": true
+  },
+  {
+    "role": "scheme",
+    "pdfPage": 13,
+    "sourceSha256": "8f5152a37b895fe27dc70d9ad209cad18622e31e9ebc3a6e79c2a84cf9c6d948",
+    "imagePath": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/scripts/markbank/authoring/reviews/classical-studies-20261130/2023-ol/boundary-pages/scheme-13.png",
+    "imageSha256": "953850ec8629b78f05926cc43cc7aea41237dd1df774d40bd91d6ccafb0f9a99",
+    "actuallyInspected": true
+  }
+]

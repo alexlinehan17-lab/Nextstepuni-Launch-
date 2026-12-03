@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-03T10:26:04.186200+00:00",
+  "status": "PASS_EXACT_Q12_FILING_SUCCESSOR",
+  "before": "43b1e7d6eb87cefa815edd7706a05f6ed4431cecde0487c10598331a7e236ede",
+  "after": "5debe8f58e7f4f08874577d7445662bbadab6bcacd6152e340a2849a3f098f1e",
+  "onlyChange": "Remove provisional additionalTopicIds classical-studies-1-2 from Q12 per third reader. All six question/marks/rows/source fields and order otherwise exact.",
+  "runtimeImported": false
+}

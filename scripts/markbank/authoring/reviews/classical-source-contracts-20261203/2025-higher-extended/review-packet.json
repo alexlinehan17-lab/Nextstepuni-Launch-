@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T11:02:48.404918+00:00",
+  "scope": "Six remaining2025Higher extended tasks11b and12\u201316; no runtime changes",
+  "originalPages": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/source-pages.json",
+  "sourceInputs": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/source-inputs.json",
+  "authorFreeze": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/author-boundaries-filings-frozen.json",
+  "instructions": "Freeze independent original-source boundaries/filings before author/legacy associations. Then compare six exact proposals with all14 regions, own2025 bands/continuation example/combined descriptors and25-category matrix. RuntimeQ12 needs separately supported maximumTHREE-unit/Low12 controls; no import.",
+  "runtimeImported": false,
+  "exactProposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/cards-source-proposal.json",
+  "exactProposalSha256": "fba0e5b910de4b8a1feacdb314bf4e8a6eb3af00d01e639a92602bbfdeb87762",
+  "sourceRegions": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/regions.json",
+  "questionVerification": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/question-text-verification.json",
+  "all25Categories": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-higher-extended-next-20261203/audit-25-source-checks.json"
+}

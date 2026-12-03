@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-03T08:53:09.063592+00:00",
+  "status": "Author own source/boundary reading frozen before peer answers",
+  "tasks": [
+    {
+      "proposedId": "clas-2023-ol-q11b",
+      "topicId": "classical-studies-1-1",
+      "additionalTopicIds": [
+        "classical-studies-3-1"
+      ],
+      "headings": [
+        "classical-studies-ordinary-greek-drama",
+        "classical-studies-ordinary-temples"
+      ],
+      "marks": 30,
+      "boundary": "One choose-one task preserves all three printed alternatives. All options have same10+20grid and same theatre/temple topic choice; no3cardduplication. Nested TheatreorParthenon choices share thetaskgrid; cross-listwholechoice."
+    },
+    {
+      "proposedId": "clas-2023-ol-q12",
+      "topicId": "classical-studies-1-2",
+      "headings": [
+        "classical-studies-ordinary-greek-drama"
+      ],
+      "marks": 50,
+      "boundary": "Whole(a)+(b)response; required keydecision and defendedopinion, same30+20allocation. MedeaorPhiloctetes staysonechoice."
+    },
+    {
+      "proposedId": "clas-2023-ol-q13",
+      "topicId": "classical-studies-3-0",
+      "headings": [
+        "classical-studies-ordinary-mythology"
+      ],
+      "marks": 50,
+      "boundary": "Whole(a)+(b)response; mistreatmentbyfate/gods and opinionaboutgods. AnyStrandexamples donotmakealternativecards."
+    },
+    {
+      "proposedId": "clas-2023-ol-q14",
+      "topicId": "classical-studies-2-4",
+      "additionalTopicIds": [
+        "classical-studies-2-2"
+      ],
+      "headings": [
+        "classical-studies-ordinary-power-and-identity"
+      ],
+      "marks": 50,
+      "boundary": "Whole(a)+(b)response: biasinprescribedauthor portrayal plusowncharacteropinion; bothcanonicalnodes oneheading. AlexanderorCaesar remainsonechoice."
+    },
+    {
+      "proposedId": "clas-2023-ol-q16",
+      "topicId": "classical-studies-3-1",
+      "headings": [
+        "classical-studies-ordinary-temples"
+      ],
+      "marks": 50,
+      "boundary": "Whole(a)+(b)response: chooseonebuildingfor(a), referbothin(b), retainexactscope; same30+20allocation, nosplit25+25."
+    }
+  ],
+  "conditionalScoringProposal": {
+    "questions": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "evidence": "SchemePDF12 states bothparts required for morethanoneunit and qualityaboveLow10. Unitsindicative15+15/10+10+10/8+8+7+7; singleunitmax15.",
+    "ownerReviewRequired": true,
+    "proposal": "Two unpriced explicit confirmations for addressing ownparts(a)and(b). If either is unconfirmed, development award capped15and quality10; bothconfirmed unlock published30and20. Completeoriginalbothparts/no-double-count guidance alwaysvisible. Numericawards must beexplicitinclzero; partialassessmentunscored. Confirm whether15max is sufficient faithful rendering of singledevelopmentunit versusseparateunitcontrols; noimplementationyet."
+  },
+  "q11bSourceConflict": {
+    "ownScheme": "PDF11 explicitly10development+20quality=30, oneunit; bands8\u201310/5\u20137/1\u20134, quality11\u201320/1\u201310",
+    "sharedOverall": "PDF13 headingincludes11b but prints50pointbands; preserveasoriginalreference, neverrescale/substitute orallow31\u201350award. Ownerdispositionrequired."
+  }
+}

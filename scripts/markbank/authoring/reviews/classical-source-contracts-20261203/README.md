@@ -1,0 +1,7 @@
+These are source review packets for 27 proposed Classical Studies cards: five 2023 Ordinary extended tasks, six 2023 Higher extended tasks, four 2024 Ordinary tasks (including the stable Q10a repair), six 2024 Higher extended tasks and six 2025 Higher extended tasks.
+
+This draft contains evidence only. None of these proposals has been imported into the production authored manifest or generated decks. Complete original questions, marking bands, source images, source hashes, boundary decisions, independent reviews and the 25-category checks are retained. The first four packets have independent exact-source acceptance; the 2025 Higher packet is awaiting independent reconciliation. Historical predecessor and gate records remain unchanged.
+
+Ordinary conditional scoring requires the shared owner's accepted implementation and completed approved-design review. Higher scoring needs a separate maximum-three-units contract. Sitting-specific limits differ: 2023 Ordinary quality10, 2024 Ordinary quality14, 2023/24 Higher quality10 and 2025 Higher quality12. Canonical preservation, current approved phone/laptop light/dark review, latest-main CI and serialized live verification remain required before release.
+
+Use manifest.json to resolve the frozen local paths to files in this repository. Every copied file remains byte-identical to its original review artifact. Original PDF files are included under sources; no external retrieval is needed. A source receipt never implies runtime, visual or live acceptance.

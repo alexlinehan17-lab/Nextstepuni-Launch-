@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-03T10:23:04.841223+00:00",
+  "status": "PASS_Q12_THIRD_READER_FILING_ONLY",
+  "cardId": "clas-2023-hl-q12",
+  "role": "Audit third reader, explicitly aware of both differing decisions",
+  "originalPaper": {
+    "kind": "paper",
+    "path": "/Users/alexlinehan/Documents/Nextstepuni-Classical-Studies-20261130/paper-trail-corpus/exampapers/2023/LC008ALP000EV.pdf",
+    "sha256": "36d2812bc3fa71a24beda55a30dfa526be147dd189eb086fdac6b4b3998c4410",
+    "pages": [
+      14,
+      15,
+      20
+    ]
+  },
+  "pageActuallyViewed": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2023-higher-extended-next-20261203/paper-20.png",
+    "sha256": "e9de3704e45b116163b9db56b3366e0e7da0df7259e73b0308b5c158a625c20e",
+    "pdfPage": 20
+  },
+  "catalogueCommit": "690cdfe94d91dafb96d81c2a2f42e956bb060b13",
+  "catalogueFiles": {
+    "curriculum.ts": "7f0fce9008b10f8c394c63db6a8395658c3162f1246dfec5b6a3e2e0341ce53e",
+    "data/examTopics/classical-studies.json": "104f0a8291a82c99e967dab010b23969191f90ffa5a8f21394f2f2dc8ed66f76",
+    "data/examTopics/registry.ts": "cdeb9e281648fec7a0a3c2cc79e4ac7260a2bbbe51cf84af9d94fbee72073ffb"
+  },
+  "topicId": "classical-studies-0-2",
+  "additionalTopicIds": [],
+  "examTopicIds": [
+    "classical-studies-higher-world-of-heroes"
+  ],
+  "reason": "Narrative relationship; no second text genre is required by this ask.",
+  "rationale": [
+    "One complete 80-mark task; at least one text suffices. The exact prompt expressly allows material from any of four Strands.",
+    "Heroic Narratives is the available general narrative discovery node. No named text or required tragedy makes a second Greek Drama node necessary. A possible valid answer is not a required second topic under CARD-STANDARD section 9.",
+    "The old whole-question external catalogue lists Greek Drama. Its association is evidence, not a binding part-level filing; the printed own ask takes precedence.",
+    "This is a constrained discovery filing, not a claim that the source restricts answers to heroes. Preserve the complete unrestricted question and explicit course-wide scope; do not generate per-text cards or silently change the heading taxonomy.",
+    "No authored or generated cards changed by this adjudication. This receipt does not accept the other five proposals, their scoring implementation, or live/visual behaviour."
+  ]
+}
