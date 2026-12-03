@@ -67,6 +67,14 @@
       "files": 34,
       "runtimeImported": false,
       "independentSourceReview": "PENDING_ORIGINAL_FIRST_REVIEW"
+    },
+    {
+      "packet": "2025-ordinary-extended",
+      "proposalSha256": "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+      "cards": 6,
+      "files": 35,
+      "runtimeImported": false,
+      "independentSourceReview": "PENDING_BLIND_ORIGINAL_FIRST_REVIEW"
     }
   ],
   "rootMappings": [
@@ -109,6 +117,10 @@
     {
       "originalRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2026-ordinary-extended-next-20261203",
       "storedRoot": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2026-ordinary-extended"
+    },
+    {
+      "originalRoot": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203",
+      "storedRoot": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended"
     }
   ],
   "files": [
@@ -1271,6 +1283,216 @@
       "bytes": 4691
     },
     {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/audit-25-source-checks.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/audit-25-source-checks.json",
+      "sha256": "e7acc99a5f0e3e7bc1d6d83e1ae1d51182e4efbb99881c4f3eeafe75cce8ae71",
+      "bytes": 25026
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/author-boundaries-filings-frozen.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/author-boundaries-filings-frozen.json",
+      "sha256": "b31ff0e21343da928329aacab471fb95ccf07d63a29b30c0f868b8a9a03feccf",
+      "bytes": 6406
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/author-filings.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/author-filings.json",
+      "sha256": "9a7341ed541162eb76bdf761bf6e9702801e7ed148d926e130d0a4efea9a49f0",
+      "bytes": 1249
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/authoritative-heading-inventory.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/authoritative-heading-inventory.json",
+      "sha256": "82b79aa07fc216fe759caae037a4154d6c066fbc91679f77fc970a2918ce220b",
+      "bytes": 1220
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/cards-source-proposal.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/cards-source-proposal.json",
+      "sha256": "a9bfb460ec11f62e7b0eafa055fd5d2ea4185b9fe55c6162fee5d146f2ba9897",
+      "bytes": 37008
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/combined-descriptors.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/combined-descriptors.png",
+      "sha256": "3b451d9b161e7e1c515a5681c3956940f44156603e166249de17b075ecb3bbbf",
+      "bytes": 115271
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/development.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/development.png",
+      "sha256": "fedd979c5f4607e3e30479b7b9dd5ef9a887f6a5a26855aba9824e00e8ddcdb4",
+      "bytes": 54580
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/exact-question-checks.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/exact-question-checks.json",
+      "sha256": "406d049c2812df6f34d1064758556a967fe0807da40c85c4ae1f6a09288c8430",
+      "bytes": 923
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/legacy-exposure-before-primary-review.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/legacy-exposure-before-primary-review.json",
+      "sha256": "65cb30bc6bd44c0e473c33a7430367c15acce095c6d533d881050018d045d2c6",
+      "bytes": 703
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/optional-allocation.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/optional-allocation.png",
+      "sha256": "eccb053487bd784bc048c645b00c7817073549af2294c34e409c23b06d8fe8d0",
+      "bytes": 29069
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/paper-15.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/paper-15.png",
+      "sha256": "7f2c3c8a8ba2477a58bdad12fd16b3b3ab6edd9368b95d944d8bc909ef4a94ed",
+      "bytes": 66245
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/paper-17.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/paper-17.png",
+      "sha256": "a59b038af126339b5c53df27d77e38450483e1966f3434922ac4b94dd96f502d",
+      "bytes": 111303
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/preparation-path-correction.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/preparation-path-correction.json",
+      "sha256": "ce2d5ff188d1acb2c0d735ec85f47e89861ca72efd92f834750aa7f279acac65",
+      "bytes": 383
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/prepare-regions.py",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/prepare-regions.py",
+      "sha256": "ab1aabba3dd423ffff35faedc4ffe13411f7d182f66bd1fe5896e7db9519ba92",
+      "bytes": 2889
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/prepare-source-proposals.py",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/prepare-source-proposals.py",
+      "sha256": "b90570155c3e86ecb5b4b0bbc8b9ff837d43255090ef32c2cebdfc09a623df91",
+      "bytes": 8018
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q11b-allocation.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q11b-allocation.png",
+      "sha256": "f706e52a024f9d5f4674e41dd45e9da44fe1818915a218b92c9695de38890686",
+      "bytes": 30355
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q11b-development.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q11b-development.png",
+      "sha256": "cf58f20a04be8fc1cc6c6f9232ddecc949a4094f0636e32cf9a8c69536fd7609",
+      "bytes": 54453
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q11b-quality.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q11b-quality.png",
+      "sha256": "d321881114217a1635db810928045a101a40d97aa99b347a765fbefde0b76ca3",
+      "bytes": 45599
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q11b-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q11b-question.png",
+      "sha256": "6cad3aee0e3e87758b306ed09bcfc66909acddc877944cd4d7e007a7978c318e",
+      "bytes": 54039
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q12-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q12-question.png",
+      "sha256": "e9e723be772c4e7de1ed8f1780155cd91404f48393e3482b8cbb344a58931ec4",
+      "bytes": 21297
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q13-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q13-question.png",
+      "sha256": "a95ee430c5336b78058bacf3c4d18b2d4bbc083b5eba2e11426b0c54fc2b0b3a",
+      "bytes": 20557
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q14-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q14-question.png",
+      "sha256": "4d5084b2fde062b858259f6df503e531f121919882956062b8a47409382cb58e",
+      "bytes": 20311
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q15-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q15-question.png",
+      "sha256": "e8723ddda15b4c0ffe87991dfbe6bff998fc036775c9400b07ddc8a1b78b6ecb",
+      "bytes": 20157
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/q16-question.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/q16-question.png",
+      "sha256": "68e4b4ea94cb84e295e77002a9481c2780c1ad9be3e79f130bcc6485c2b397a0",
+      "bytes": 22551
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/quality.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/quality.png",
+      "sha256": "8c9898edc93918c5b765a1698f5e52677ebc9f852f07d1413affd70b3ae8b254",
+      "bytes": 46017
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/regions.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/regions.json",
+      "sha256": "360412d35837795cc5204cc55a61721e2ba06638ee905e147535fe891a61d57c",
+      "bytes": 19725
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/review-packet.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/review-packet.json",
+      "sha256": "7d0f05b579d8dd3b0c29150a5a5a9e50cc187299379315dd62c22478fabf910c",
+      "bytes": 1675
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/runtime-gates.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/runtime-gates.json",
+      "sha256": "f428179a51baf7c0b426ce61ff499ee5cc8942bd8a1b978f238639832ece6298",
+      "bytes": 967
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/scheme-03.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/scheme-03.png",
+      "sha256": "854ce216e2a79fe15c03ffd2cc024f415cf55be3e2af251e5cd652a45f2d9f54",
+      "bytes": 171860
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/scheme-12.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/scheme-12.png",
+      "sha256": "9a134a535ac120fb26e1f6ebb0fb622f9b6e1c14bf34812114bfeb23c4971751",
+      "bytes": 139547
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/scheme-13.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/scheme-13.png",
+      "sha256": "1b3e624e40e1489d3fb901afed29bcb2c529aed6806d579e1cb6825b97452cb3",
+      "bytes": 115585
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/scheme-14.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/scheme-14.png",
+      "sha256": "9fb7fdb4a196434a06c0f6b9c14048af694205dc42c36dbed1347de45aeace76",
+      "bytes": 108571
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/source-inputs.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/source-inputs.json",
+      "sha256": "eb11a84756f9b978de38bcb10738b619f90bb52eab5d31662edb931781b61345",
+      "bytes": 603
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/source-pages.json",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/source-pages.json",
+      "sha256": "90d7b5bd5d7cefabaa3037ecb889ac78cd2c940448fc4401f45315b3f06bf920",
+      "bytes": 13182
+    },
+    {
+      "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-ordinary-next-20261203/zero-annotation.png",
+      "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-ordinary-extended/zero-annotation.png",
+      "sha256": "2ddba2077abe4b25f191cfcdfc812eddbc53dd3edac6a37b08c52a59a499fcfb",
+      "bytes": 11439
+    },
+    {
       "originalPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/REVIEW/classical-2025-remaining-stimulus-20261203/additional-repair-boundaries-filings-frozen.json",
       "storedPath": "scripts/markbank/authoring/reviews/classical-source-contracts-20261203/2025-remaining-stimulus/additional-repair-boundaries-filings-frozen.json",
       "sha256": "d6fd4c197316df7e3e5f27018e9ff33e6ec0349b14ea82c6e69bfa3e32a8669d",
@@ -2220,5 +2442,5 @@
     }
   ],
   "originalPdfCount": 18,
-  "updatedAt": "2026-12-03T14:05:15.927843+00:00"
+  "updatedAt": "2026-12-03T14:11:50.219680+00:00"
 }
