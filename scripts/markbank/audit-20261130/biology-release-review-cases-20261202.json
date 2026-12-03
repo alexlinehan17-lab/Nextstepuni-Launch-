@@ -1,0 +1,1376 @@
+{
+  "qaSourceHead": "3d149a77",
+  "scope": "All 18 Biology cards differing from production main ca06b978, including all 16 pooled-allocation siblings. Screenshot capture is not visual acceptance.",
+  "sources": {
+    "components/MarkBank/cards/biology/higher.ts": "c5c2d74b67ae1984a2fa2a0cd6f071408aafe9930e19de055b9f83254165f2c7",
+    "components/MarkBank/cards/biology/ordinary.ts": "14c72a7bde079e9971dce1631db66a2b1521a2bb817ee59e773a32d8ee521b90"
+  },
+  "cards": [
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2025,
+      "level": "higher",
+      "paperFileid": "LC025ALP040EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2025 Higher Level — © State Examinations Commission.",
+      "id": "bio-2025-hl-q13-c-iii",
+      "topicId": "bio-2-1",
+      "conceptId": "enzyme-denaturation",
+      "section": "C",
+      "questionRef": "2025 HL Q13(c)(iii)",
+      "stem": "Enzymes control metabolic reactions, such as respiration and photosynthesis.",
+      "questionText": "Enzymes can be denatured. Explain the underlined term and state one way in which an enzyme can be denatured.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 6,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "alt",
+          "verbatim": "(An enzyme) that has lost its shape or is no longer functional",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "alt",
+          "verbatim": "By pH changes or extreme heat or by agitation……….",
+          "marks": 3
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "displayInline": true,
+        "label": "2025 HL Q13(c)(iii)",
+        "title": "Question and required context",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.1344040924996134,
+              0.4513064133016627,
+              0.9156278801536164,
+              0.47007125890736345
+            ]
+          },
+          {
+            "p": 4,
+            "r": [
+              0.1814455248744781,
+              0.5546318289786223,
+              0.7593831226228158,
+              0.6104513064133017
+            ]
+          }
+        ],
+        "sourceFileid": "LC025ALP040EV.pdf",
+        "attribution": "© State Examinations Commission",
+        "presentationNote": "Original examination wording and required context. Enlarge to inspect the print."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-d",
+      "topicId": "bio-2-3",
+      "conceptId": "diploid-definition",
+      "section": "A",
+      "questionRef": "2021 HL Q3(d)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "Explain the term diploid.",
+      "practiceFocus": "Q3(d) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Two copies of each chromosome (in the nucleus) or chromosomes in pairs or two sets of chromosomes",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-f",
+      "topicId": "bio-2-3",
+      "conceptId": "function-of-mitosis-in-humans",
+      "section": "A",
+      "questionRef": "2021 HL Q3(f)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "Outline one function of mitosis in humans.",
+      "practiceFocus": "Q3(f) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Growth or repair tissue or replace tissue (cells)",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-g",
+      "topicId": "bio-2-3",
+      "conceptId": "human-cells-not-produced-by-mitosis",
+      "section": "A",
+      "questionRef": "2021 HL Q3(g)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "Give one example of a human cell not produced by mitosis.",
+      "practiceFocus": "Q3(g) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Sperm or egg or gamete or sex cell",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-a-fig",
+      "topicId": "bio-2-3",
+      "conceptId": "mitosis-stage-identification",
+      "section": "A",
+      "questionRef": "2021 HL Q3(a)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "Name the stage of mitosis shown in the diagram.",
+      "practiceFocus": "Q3(a) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Anaphase",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-b-fig",
+      "topicId": "bio-2-3",
+      "conceptId": "mitosis-stage-justification",
+      "section": "A",
+      "questionRef": "2021 HL Q3(b)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis. (a) Name the stage of mitosis shown in the diagram.",
+      "questionText": "Justify your answer at part (a) above.",
+      "practiceFocus": "Q3(b) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Spindle (or X) shortening or spindle contracting or chromosomes pulled apart or chromosomes moving to the poles",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "diagram",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-c-fig",
+      "topicId": "bio-2-3",
+      "conceptId": "spindle-identification",
+      "section": "A",
+      "questionRef": "2021 HL Q3(c)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "Identify the part labelled X in the diagram.",
+      "practiceFocus": "Q3(c) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Spindle",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": [
+          "X"
+        ]
+      },
+      "labelKey": [
+        {
+          "letter": "X",
+          "meaning": "Spindle",
+          "askedInThisQuestion": true
+        }
+      ]
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2021,
+      "level": "higher",
+      "paperFileid": "LC025ALP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2021 Higher Level — © State Examinations Commission.",
+      "id": "bio-2021-hl-q3-e-fig",
+      "topicId": "bio-2-3",
+      "conceptId": "diploid-number-from-diagram",
+      "section": "A",
+      "questionRef": "2021 HL Q3(e)",
+      "stem": "The diagram shows a nucleus of a diploid cell undergoing one stage of mitosis. Answer the following in relation to mitosis.",
+      "questionText": "What is the diploid number of this cell?",
+      "practiceFocus": "Q3(e) only. The published allocation is shared across Q3.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q3",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Four",
+          "marks": null,
+          "contextNote": "Published allocation for Q3: 6(3) + 2."
+        }
+      ],
+      "figure": {
+        "candId": "biology-2021-hl-q3-mitosis",
+        "src": "/exam-figures/biology/markbank/biology-2021-hl-q3-mitosis.png",
+        "srcHash": "4b8e8aab2c4187571cad9954d886dbd1",
+        "alt": "Drawing of a nucleus during mitosis: fibres run from each pole to the chromosomes, which are being drawn apart towards the two poles; arrow X points to the fibres at the top pole, and a label Chromosome (sister chromatid) points to one chromosome.",
+        "attribution": "SEC Leaving Certificate Biology 2021 Higher Level examination paper — © State Examinations Commission",
+        "lettersVisible": []
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2017,
+      "level": "higher",
+      "paperFileid": "LC025ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2017 Higher Level — © State Examinations Commission.",
+      "id": "bio-2017-hl-q12-b-i",
+      "topicId": "bio-1-5",
+      "conceptId": "natural-selection",
+      "section": "C",
+      "questionRef": "2017 HL Q12(b)(i)",
+      "questionText": "In the context of natural selection, explain how numbers in a population remain relatively constant despite the production of many offspring.",
+      "practiceFocus": "Q12(b)(i) only. The published allocation is shared across Q12(b)(i) and (ii).",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q12(b)(i) and (ii)",
+        "totalMarks": 27,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Competition or struggle for scarce resources",
+          "marks": null,
+          "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "Best adapted (best suited) survive or non-suited don’t survive",
+          "marks": null
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "Death rate equals reproduction rate (or described)",
+          "marks": null
+        }
+      ]
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2017,
+      "level": "higher",
+      "paperFileid": "LC025ALP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2017 Higher Level — © State Examinations Commission.",
+      "id": "bio-2017-hl-q12-b-ii",
+      "topicId": "bio-1-4",
+      "conceptId": "sex-linkage",
+      "section": "C",
+      "questionRef": "2017 HL Q12(b)(ii)",
+      "questionText": "The son of a haemophiliac father was not haemophiliac. Explain in detail how this situation might have arisen.",
+      "practiceFocus": "Q12(b)(ii) only. The published allocation is shared across Q12(b)(i) and (ii).",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q12(b)(i) and (ii)",
+        "totalMarks": 27,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Haemophilia gene recessive and sex-linked",
+          "marks": null,
+          "contextNote": "Published allocation for Q12(b)(i) and (ii): 3(4) + 3(3) + 3(2)."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "Son — XNY-",
+          "marks": null
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "Mother — XNXN or XNXn",
+          "marks": null
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "Father — XnY-",
+          "marks": null
+        },
+        {
+          "id": "r5",
+          "kind": "point",
+          "verbatim": "Son gets XN from egg (or from mother)",
+          "marks": null
+        },
+        {
+          "id": "r6",
+          "kind": "point",
+          "verbatim": "Son gets Y- from sperm (or from father)",
+          "marks": null,
+          "contextNote": "Award a maximum of two unit marks for an otherwise correct cross that has no indication of gender"
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          12
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.17136522,
+              0.1567696,
+              0.92402814,
+              0.1935867
+            ]
+          }
+        ],
+        "attribution": "SEC Biology 2017 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": true,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q12(b)(ii) — genotypes and explanation",
+          "pages": [
+            14
+          ],
+          "regions": [
+            {
+              "p": 14,
+              "r": [
+                0.17973527,
+                0.30644242,
+                0.85668211,
+                0.50479857
+              ]
+            }
+          ],
+          "sourceFileid": "LC025ALP000EV",
+          "attribution": "SEC Biology 2017 marking scheme — © State Examinations Commission.",
+          "presentationNote": "Original guidance for this question."
+        }
+      ]
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-a",
+      "topicId": "bio-1-3",
+      "conceptId": "cheek-cell",
+      "section": "A",
+      "questionRef": "2020 OL Q5(a)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(a) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Cheek cell",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.5736342,
+              0.48721484,
+              0.72565321
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(a)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-b",
+      "topicId": "bio-1-1",
+      "conceptId": "amoeba",
+      "section": "A",
+      "questionRef": "2020 OL Q5(b)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(b) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Amoeba",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.5736342,
+              0.69890128,
+              0.72565321
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(b)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-c",
+      "topicId": "bio-2-6",
+      "conceptId": "root-hair",
+      "section": "A",
+      "questionRef": "2020 OL Q5(c)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(c) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Root hair",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.5736342,
+              0.90722762,
+              0.72565321
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(c)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-d",
+      "topicId": "bio-2-6",
+      "conceptId": "red-blood-cell",
+      "section": "A",
+      "questionRef": "2020 OL Q5(d)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(d) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Red blood cell",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.72565321,
+              0.30912941,
+              0.87292162
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(d)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-e",
+      "topicId": "bio-2-6",
+      "conceptId": "xylem-vessel",
+      "section": "A",
+      "questionRef": "2020 OL Q5(e)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(e) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Xylem",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.30912941,
+              0.72565321,
+              0.48721484,
+              0.87292162
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(e)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-f",
+      "topicId": "bio-2-5",
+      "conceptId": "sperm-cell",
+      "section": "A",
+      "questionRef": "2020 OL Q5(f)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(f) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Sperm",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.48721484,
+              0.72565321,
+              0.69890128,
+              0.87292162
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(f)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2020,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP038EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2020 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2020-ol-q5-g",
+      "topicId": "bio-2-4",
+      "conceptId": "neuron",
+      "section": "A",
+      "questionRef": "2020 OL Q5(g)",
+      "questionText": "Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.",
+      "practiceFocus": "Q5(g) only. The published allocation is shared across Q5.",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 0,
+      "unpricedSection": {
+        "label": "Q5",
+        "totalMarks": 20,
+        "allocationSource": "scheme"
+      },
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Neuron",
+          "marks": null,
+          "contextNote": "Published allocation for Q5: 7+7+2+4(1)."
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          5
+        ],
+        "regions": [
+          {
+            "p": 5,
+            "r": [
+              0.09240281,
+              0.42280285,
+              0.90722762,
+              0.55819477
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.1411243,
+              0.5736342,
+              0.30912941,
+              0.72565321
+            ]
+          },
+          {
+            "p": 5,
+            "r": [
+              0.69890128,
+              0.72565321,
+              0.90722762,
+              0.87292162
+            ]
+          }
+        ],
+        "transcripts": {
+          "5": "5. A selection of different cells is shown below. Select the cell name from the following list and insert it into the appropriate box underneath each image. The first one has been completed as an example.\n\nBacteria cell\nRoot hair\nAmoeba\nCheek cell\nXylem vessel\nSperm cell\nRed blood cell\nNeuron\n\nBacteria cell\n\n(g)"
+        },
+        "displayInline": true,
+        "attribution": "SEC Biology 2020 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    {
+      "source": "sec",
+      "subjectId": "biology",
+      "specVersion": "lc-biology-2002",
+      "qa": {
+        "gates": [
+          "verbatim",
+          "tariff",
+          "figure"
+        ],
+        "humanReviewedBy": "agent-verified",
+        "humanReviewedAt": "2026-07-31"
+      },
+      "kind": "question",
+      "year": 2012,
+      "level": "ordinary",
+      "paperFileid": "LC025GLP000EV",
+      "schemeCitation": "Marking points quoted from the SEC marking scheme, Biology 2012 Ordinary Level — © State Examinations Commission.",
+      "id": "bio-2012-ol-q1",
+      "topicId": "bio-1-2",
+      "conceptId": "food-and-nutrients",
+      "section": "A",
+      "questionRef": "2012 OL Q1",
+      "questionText": "(a) What food in the student’s lunch is:\n(i) a good source of protein?\n(ii) a good source of fat?\n(b) Vitamins form part of a healthy diet and prevent many disorders.\n(i) Name one water-soluble vitamin.\n(ii) Suggest one food in the lunch that contains the water-soluble vitamin you have named.\n(c) Name one structural protein in humans.\n(d) Give one function of fat in the human body.\n(e) What term is used to describe all the chemical reactions in the human body?",
+      "answerPresentation": "reference",
+      "tariffModel": {
+        "kind": "questionTotal"
+      },
+      "totalMarks": 20,
+      "rows": [
+        {
+          "id": "q1-guidance-1",
+          "kind": "point",
+          "verbatim": "(a)(i) — Tuna",
+          "marks": null,
+          "contextNote": "Published allocation for the whole question: 2(1) + 3(2) + 2(6). In Section A a surplus wrong answer cancels the marks awarded for a correct answer."
+        },
+        {
+          "id": "q1-guidance-2",
+          "kind": "point",
+          "verbatim": "(a)(ii) — Crisps / “Butter” (on bread) [not ‘spread’]",
+          "marks": null
+        },
+        {
+          "id": "q1-guidance-3",
+          "kind": "point",
+          "verbatim": "(b)(i) — B or C",
+          "marks": null
+        },
+        {
+          "id": "q1-guidance-4",
+          "kind": "point",
+          "verbatim": "(b)(ii) — Bread or Sweetcorn / Apple",
+          "marks": null
+        },
+        {
+          "id": "q1-guidance-5",
+          "kind": "point",
+          "verbatim": "(c) — Keratin / Myosin / Collagen",
+          "marks": null
+        },
+        {
+          "id": "q1-guidance-6",
+          "kind": "point",
+          "verbatim": "(d) — Energy (storage) / Insulation / Cell Membranes / (Storage of fat soluble) vitamins / Protection",
+          "marks": null
+        },
+        {
+          "id": "q1-guidance-7",
+          "kind": "point",
+          "verbatim": "(e) — Metabolism",
+          "marks": null
+        }
+      ],
+      "sourceMaterial": {
+        "kind": "source-question",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          2
+        ],
+        "regions": [
+          {
+            "p": 2,
+            "r": [
+              0.09240281,
+              0.11876485,
+              0.93242839,
+              0.43942993
+            ]
+          }
+        ],
+        "displayInline": true,
+        "attribution": "SEC Biology 2012 Ordinary Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      },
+      "additionalSourceMaterials": [
+        {
+          "kind": "marking-scheme",
+          "documentKind": "scheme",
+          "displayInline": true,
+          "label": "ORIGINAL MARKING GUIDANCE",
+          "title": "Q1 — complete published answers and allocation",
+          "pages": [
+            5
+          ],
+          "regions": [
+            {
+              "p": 5,
+              "r": [
+                0.10919305,
+                0.11996816,
+                0.8903433,
+                0.28626067
+              ]
+            }
+          ],
+          "sourceFileid": "LC025GLP000EV",
+          "attribution": "SEC Biology 2012 marking scheme — © State Examinations Commission.",
+          "presentationNote": "Original guidance for this question."
+        }
+      ]
+    }
+  ]
+}
