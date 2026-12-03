@@ -1,0 +1,69 @@
+{
+  "at": "2026-12-03T10:49:13.418662+00:00",
+  "status": "PASS_LOCAL_RENDERER_ONLY",
+  "base": "e8bec619229ae85121bc136552902974a3d04d4c",
+  "files": {
+    "components/MarkBank/SessionScreen.tsx": "7e8ca3f142bebb9b0cf4e0ac752bffbb1a3202b368f71778c179d651259114b8",
+    "test/listeningStudioSolutionFigures.test.tsx": "8f1859e5929fc5e104df570e788f3d8c3a3edba65c47f447bde4349445718a59"
+  },
+  "reproducedBeforeRepair": {
+    "test": "Studio time-signature notation after reveal",
+    "failed": 1,
+    "skipped": 133
+  },
+  "tests": {
+    "totalAcrossSevenSuites": 427,
+    "firstSuccessor": {
+      "passed": 422,
+      "failed": 5,
+      "cause": "Missing corpus and figure directories in new sparse checkout; all six other suites passed, including134newcases."
+    },
+    "corpusSuccessor": {
+      "passed": 107,
+      "failed": 0
+    }
+  },
+  "applicationTypes": "PASS (8 GiB)",
+  "testTypes": "PASS (12 GiB after exact missing fixtures restored and matching functions dependencies linked)",
+  "lint": "PASS",
+  "unchangedImpact": {
+    "cards": 132,
+    "all132FigureHashes": "verified",
+    "authoredGeneratedAndRegistryDiff": "empty"
+  },
+  "logs": [
+    {
+      "path": "/tmp/markbank-embedded-solution-predecessor-20261203.log",
+      "sha256": "e5ce26785737f79239713fe647521c16688c14d8c9385173d3bf947c2d4bebb1"
+    },
+    {
+      "path": "/tmp/markbank-embedded-solution-successor-20261203.log",
+      "sha256": "abfe3bb5d12ccd38c12a24994aa9448c1bac5f3f4d7fccdc5cf02887b7943bf8"
+    },
+    {
+      "path": "/tmp/markbank-embedded-solution-corpus-successor-20261203.log",
+      "sha256": "174135a0c5693960e26fc434e1fd55d26072b12f16e0b84c81ba435c1847dc03"
+    },
+    {
+      "path": "/tmp/markbank-embedded-solution-app-types-20261203.log",
+      "sha256": "59925f4b026bd55ff54374e4d96c1d662f0018373be22840bf14358894b759f6"
+    },
+    {
+      "path": "/tmp/markbank-embedded-solution-test-types-final-20261203.log",
+      "sha256": "b49d59b972b11cc7833e72bcc31512d134cb3dbd9b8594bcb4aa852475282d28"
+    },
+    {
+      "path": "/tmp/markbank-embedded-solution-lint-20261203.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "retainedTypeFailures": [
+    "/tmp/markbank-embedded-solution-test-types-20261203.log",
+    "/tmp/markbank-embedded-solution-test-types-successor-20261203.log"
+  ],
+  "typeCorrections": "Removed two unsupported Testing Library exact flags (string names already match exactly); restored14unchanged sparse JSON fixtures and linked matching functions/node_modules. No app typing workaround.",
+  "remaining": [
+    "Approved frame phone/laptop light/dark real image and enlarged/panned review",
+    "Required latest-head CI and serialized deployment/live verification"
+  ]
+}
