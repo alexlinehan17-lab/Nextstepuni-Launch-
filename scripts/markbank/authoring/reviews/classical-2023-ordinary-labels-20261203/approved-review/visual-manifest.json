@@ -67,7 +67,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-390-light-labels-20-of-20.png"
       ],
       "sha256": "9fd74f601dfdb0d10b6341fc8a97252324162eeb2044ac26b456b33544b0e972",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-06.png",
@@ -78,7 +80,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-390-light-reader-page-1-region-3.png"
       ],
       "sha256": "75660e3a01c332f9cc3a16ce4e2e7609b25f7592f848ef5d03dcb64bfaad84fd",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-07.png",
@@ -89,7 +93,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-atlas-returned-practice.png"
       ],
       "sha256": "ec8a0c90f099279fe5e0f18a9151735f8bbd4816a2e2934abf4629715d8c1211",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-08.png",
@@ -100,7 +106,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-labels-10-of-20.png"
       ],
       "sha256": "4646271334645071717d13377030148ca274696773349d54e6ffd9d287624880",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-09.png",
@@ -111,7 +119,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-question-ask-visible.png"
       ],
       "sha256": "e89ed920cc8823f19e5216d40ed5e36a868cea833ab4339448e972a1e39da5bb",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-10.png",
@@ -122,7 +132,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-dark-selected-answer-viewport.png"
       ],
       "sha256": "ee431c7c8211e0cad5627b3c1f0269afc4b298743c67c7a2f024150b40fc041e",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:10:55.652305+00:00",
+      "finding": "Mark Bank diagram, scoring and original readers readable; phone Atlas long-reference defect keeps overall acceptance on hold."
     },
     {
       "path": "inspection/390-11.png",
@@ -133,7 +145,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-light-figure-1-zoomed-left.png"
       ],
       "sha256": "38ba53c312cd610cdd2bf3c2227e9943973f63fc69d4594c4dbb63a1775ef7af",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/390-12.png",
@@ -144,7 +158,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-light-labels-zero.png"
       ],
       "sha256": "f699b27459a37ac5725f05295a0434e6bda949d437ee9c9316a9c599120ad0a4",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/390-13.png",
@@ -155,7 +171,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-light-reader.png"
       ],
       "sha256": "ab9e878e8f09bfde0f5f5dd5b9e1ff91885e6c2e899fc96f52e284475011d07e",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/390-14.png",
@@ -164,7 +182,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-390-light-selected-answer-viewport.png"
       ],
       "sha256": "5b4e024743de9bcf8fb50f7152a4ed476bd5c68f146621cd1586a352c9312ddb",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-01.png",
@@ -173,7 +193,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-atlas-returned-practice.png"
       ],
       "sha256": "9f519b252f04bd9af5d05c008b126d7a1c759ca61a673aa0f46dec50bca9e2bb",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-02.png",
@@ -182,7 +204,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-10-of-20.png"
       ],
       "sha256": "48eea1d678f40e830c6063308243e68ed7db1ed6987e9ed5317956d28e9682d7",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-03.png",
@@ -191,7 +215,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-labels-zero.png"
       ],
       "sha256": "2afdf0fe8a7eda7d8bf5d8aca44ddfb0a1436b7121a5c2b39182e70dab9ede1f",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-04.png",
@@ -200,7 +226,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-question-ask-visible.png"
       ],
       "sha256": "3e4abf1a1519b2d0e5b73700381af5c5f462bfe69dbd54d016f281d4137c5eb1",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-05.png",
@@ -209,7 +237,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-reader.png"
       ],
       "sha256": "cc42b59550d6658ccc547b21f67da9fd247140f6556aa63264778dcab7d41017",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-06.png",
@@ -218,7 +248,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-dark-selected-answer-viewport.png"
       ],
       "sha256": "13de87764405193483f8c9c92d2b466d504da7765eaa52f24fd040e62c097ed9",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-07.png",
@@ -227,7 +259,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-atlas-returned-practice.png"
       ],
       "sha256": "ec8d307f5bcf53b793e95af86321df553b4da310bf0d11416f2b033bbf7327f1",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-08.png",
@@ -236,7 +270,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-10-of-20.png"
       ],
       "sha256": "6767dffea1b2d9e591c913548e5d79ba036fc1b94b323a27e6efada2b95cd980",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-09.png",
@@ -245,7 +281,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-labels-zero.png"
       ],
       "sha256": "76dd8c51783bff9fb557dd702211d9503bdaa42acefb30520d03b01d5451396c",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-10.png",
@@ -254,7 +292,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-question-ask-visible.png"
       ],
       "sha256": "3b5c077299bfdda5aaf202360ffa06c8f4429727e607e7e67bd25e1fcf9904df",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-11.png",
@@ -263,7 +303,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-reader.png"
       ],
       "sha256": "478fb2933f528a328bbbc93773090a039e52aa4482457c7f27c24aa5abda6925",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-12.png",
@@ -272,7 +314,9 @@
         "ordinary2023Labels/clas-2023-ol-q11ai-1280-light-selected-answer-viewport.png"
       ],
       "sha256": "5cfc803a3b0fc79e358d73fa3c43f6a912abb38f336e1de5a8850390fe92d936",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-13.png",
@@ -281,7 +325,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-atlas-returned-practice.png"
       ],
       "sha256": "c475aa935f0c54beba698570ed629b35fe07b8017006f7227ee54e2cf2fce549",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-14.png",
@@ -290,7 +336,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-10-of-20.png"
       ],
       "sha256": "2ac3d0ec289e2794a4d2398ba38ad007536c5df330fd37690951b0966af5637b",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-15.png",
@@ -299,7 +347,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-labels-zero.png"
       ],
       "sha256": "4691548a271841bd159396696677779b1391782cf84a7e0e0ec8155aa3b9b417",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:12:00.866142+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-16.png",
@@ -308,7 +358,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-question-ask-visible.png"
       ],
       "sha256": "85e34e86aff92f74af704b779804fe8d6b360191e5d4fb2b7ebf0af3da24a660",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-17.png",
@@ -317,7 +369,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-reader-page-2-region-2.png"
       ],
       "sha256": "ac1a5bd19b8667d80034b199a6ab1181d4fbd4ba43ada0742d49975505228ff5",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-18.png",
@@ -326,7 +380,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-dark-scheme-reader-1-page-1-region-2.png"
       ],
       "sha256": "4a47e96888ddbbdbde4ccb78026007ea39f3d0fdcd3fb4e9a794e8d8e4e317bc",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-19.png",
@@ -335,7 +391,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-atlas-parts-practice.png"
       ],
       "sha256": "0e8efc21012e2ca80b5f659fd492bc828133ebe0c3310de3196bc3b0ec2d6eff",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-20.png",
@@ -344,7 +402,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-figure-1-enlarged.png"
       ],
       "sha256": "ddebd179f4ef9bfcb7b0df9981438f27b999af5de0ade8f70e7294d198bbfc70",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-21.png",
@@ -353,7 +413,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-labels-20-of-20.png"
       ],
       "sha256": "3590b9f9700a0047d2304a3dd6c5c851c228d9becdb428a2f943616977f92ffe",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-22.png",
@@ -362,7 +424,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-last-figure-visible.png"
       ],
       "sha256": "159db2f2d1545f508e5af98ca1c3db62f1e13112b738ffc74e3339990c83ab9e",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-23.png",
@@ -371,7 +435,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader-page-2-region-1.png"
       ],
       "sha256": "20142c9b21b8a08874cbf797ac2619c1088f6630a1e0fc15ff41295901078a16",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-24.png",
@@ -380,7 +446,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-reader.png"
       ],
       "sha256": "894d035709bfa02bc233c7a58a6fa5349fc60204300738b1ec0242db6e427a65",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     },
     {
       "path": "inspection/1280-25.png",
@@ -389,7 +457,9 @@
         "ordinary2023Labels/clas-2023-ol-q11aii-1280-light-selected-answer-viewport.png"
       ],
       "sha256": "f90fe67eea1c203cd472c04bdd0040488fb3c116d22cc767994f7aa1d676ee02",
-      "actuallyInspected": false
+      "actuallyInspected": true,
+      "inspectionCompletedAt": "2026-12-03T10:13:16.751204+00:00",
+      "finding": "Diagram/source readers and 0/10/20 controls readable. Laptop Atlas readable; phone Atlas long-reference defect remains a release hold."
     }
   ],
   "groups": [

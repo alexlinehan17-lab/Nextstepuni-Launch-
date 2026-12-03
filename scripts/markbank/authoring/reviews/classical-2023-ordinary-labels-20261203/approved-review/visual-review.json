@@ -1,0 +1,30 @@
+{
+  "status": "PARTIAL_VISUAL_PASS_ATLAS_PHONE_HOLD",
+  "at": "2026-12-03T10:13:16.751204+00:00",
+  "qaHead": "c51e5c9481cc51717b999c2827f13dc3bba761cf",
+  "run": 47080134970,
+  "browserCases": 8,
+  "componentTests": 4,
+  "rawCaptures": 300,
+  "distinctCaptures": 210,
+  "selectedCaptures": 116,
+  "actuallyInspectedDistinctCaptures": 104,
+  "rawCapturesRepresentedByInspectedHashes": 187,
+  "nativeSheetsActuallyViewed": 39,
+  "scope": "Representative native-pixel viewport review for both diagram routes in all four modes. Every automated label award and source boundary is checked; other distinct raw views are not claimed manually viewed.",
+  "acceptedScope": [
+    "Both Mark Bank question/diagram/source-reader/zoom paths at 1280 and 390 in light and dark",
+    "Exact four fixed five-mark controls, clear all and zero/10/20 states",
+    "Own-heading practice and return targets; laptop Atlas text readable"
+  ],
+  "openFindings": [
+    "Phone Atlas long question reference squeezes the actual question outside the row or into a narrow vertical column. Full acceptance withheld."
+  ],
+  "sourceImageNote": "Purple horizontal band in Image Z is present in the original published PDF and was independently checked with two rendering engines; retained unchanged.",
+  "notClaimed": [
+    "Remaining 106 distinct raw views manually inspected",
+    "Overall visual acceptance",
+    "Live/native acceptance"
+  ],
+  "visualManifestSha256": "e0d0acfaa959499b09b6b366b11327057789a0a22628c14897960fae4acfe9f4"
+}
