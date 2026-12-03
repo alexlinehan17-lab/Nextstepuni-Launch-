@@ -182,7 +182,7 @@ Few ideas/ points are purposeful and relevant, and a basic level of creative/cri
 
 1-39 H6-8
 Demonstrates limited knowledge or understanding of the material.
-Selects few/no evidence to support of their points and discussion.
+Selects few/no evidence to support their points and discussion.
 Most or all aspects of the question are not addressed, and there is no coherent structure.
 Most or all ideas / points lack purpose and relevance, and at most a very basic level of creative/critical thinking is shown.'''
 

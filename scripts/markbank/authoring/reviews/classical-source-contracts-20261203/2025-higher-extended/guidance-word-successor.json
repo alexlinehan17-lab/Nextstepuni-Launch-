@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-03T11:23:03.274400+00:00",
+  "predecessorSha256": "fba0e5b910de4b8a1feacdb314bf4e8a6eb3af00d01e639a92602bbfdeb87762",
+  "successorSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
+  "requestSha256": "603806856ec2aa657a6ba25e2fb71f4fdebc0e6af1433f87f34a9693af35578f",
+  "onlyChanges": "Remove the extra word of from the H6\u20138 combined80 descriptor in each of six quality.contextNote fields. All other fields and card order exact.",
+  "changedFields": 6,
+  "runtimeImported": false
+}

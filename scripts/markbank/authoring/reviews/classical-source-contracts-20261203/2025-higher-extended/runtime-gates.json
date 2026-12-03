@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-03T11:04:47.564945+00:00",
+  "at": "2026-12-03T11:23:03.272075+00:00",
   "status": "SOURCE_PROPOSAL_ONLY_NOT_RUNTIME_READY",
-  "sourceProposalSha256": "fba0e5b910de4b8a1feacdb314bf4e8a6eb3af00d01e639a92602bbfdeb87762",
+  "sourceProposalSha256": "d407a6db36d0b734f17b8ccb17ad12af42fc7b701d962c5295d9b449f88bab49",
   "conditionalIds": [
     "clas-2025-hl-q12"
   ],
