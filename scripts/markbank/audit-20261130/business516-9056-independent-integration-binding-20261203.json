@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-03T16:15:06.678065+00:00",
+  "status": "PASS_BOUNDED_516_INDEPENDENT_INTEGRATION_NOT_FINAL_MAIN_OR_LIVE",
+  "head": "9056fd6612b82689a29d0ed19ec1d7c4d30f71a3",
+  "baseline": "45a02ac0b7a8582c634f29b77caca1f41e4da86e",
+  "localChecksSha256": "88c68293cc14b7a5e67d080055b11f61e6755cfdd7665600be359e10a9cab0a3",
+  "ownerApprovedBindingSha256": "bbe26d6eba0d786dcbb699110ecbe736221c90f1c30723effbf92c899e3efdcb",
+  "independentRuntimeControlsSha256": "662e5191bf25f4e105dc3bcc31849a77a0adcad4c02c09105055f00aec208726",
+  "productPaths": [
+    "components/MarkBank/BusinessRubricPanel.tsx",
+    "components/MarkBank/businessRubric.ts",
+    "components/MarkBank/cards/business/deferred-authored.json",
+    "components/MarkBank/cards/business/rubric-authored.json",
+    "components/MarkBank/cards/business/rubric.ts",
+    "types/markBank.ts"
+  ],
+  "referenceMarkupExactApprovedQa": true,
+  "helperExactApprovedQaExceptRemovedUnreviewedHeuristic": true,
+  "allOtherProductFrameDeckRouteFilesUnchanged": true,
+  "allSixPeerReceiptsCopiedExact": true,
+  "rawLocalLogsRehashed": 11,
+  "testsBound": {
+    "distinctPassed": 785,
+    "suites": 10,
+    "initialPassed": 781,
+    "initialFailed": 4,
+    "successorPassed": 539,
+    "successorSuites": 3,
+    "explanation": "The seven unaffected suites retained their passing results; the three affected suites passed after restoring exact main Classical assets and updating only the two source-specific expectations to the accepted card evidence. No claim of one clean combined run."
+  },
+  "qualification": [
+    "Wrong tsconfig.app.json name retained in failed log; configured tsconfig.json application check passed.",
+    "Sixteen tracked HEAD JSON fixtures omitted by sparse checkout restored exactly; configured test type check passed.",
+    "The audit verifier is excluded by repository ESLint configuration. Nine configured TS/TSX files pass ESLint with zero warnings; verifier syntax and actual runtime execution pass separately. Initial ignored-file warning retained."
+  ],
+  "limits": [
+    "Required latest-head CI and final-main union/regeneration still necessary. Baseline45a precedes latest48c and must be integrated under release protocol.",
+    "Approved whole25+six evidence retained, exact31 objects/layouts bound; no new whole UI or native-device review claimed.",
+    "209-card heuristic expressly excluded; Irish inventory and shared crop validation separate. No432/QA merge."
+  ]
+}
