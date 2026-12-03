@@ -15,13 +15,13 @@
       "orphans": 0,
       "unparsed": 0
     },
-    "tests": "455 across6suites PASS after exact Q9 paired-text metadata successor",
-    "applicationTypes": "PASS at a192bb5cd; Q9 successor changes metadata only",
-    "testTypes": "PASS at a192bb5cd; final integrated CI remains required",
+    "tests": "528 across11suites PASS after final504 parent integration",
+    "applicationTypes": "PASS",
+    "testTypes": "PASS",
     "lint": "PASS",
     "generatedObjectProof": "PASS: every prior686 complete authored/runtime object and order unchanged; every new source field/figure exact; no other decks changed",
     "correctedQ15CanonicalNode": "classical-studies-2-3, Attitudes Towards Foreign Peoples",
-    "logs": "logs/q9-canonical-final",
+    "logs": "logs/integrated-final",
     "correctedQ9CanonicalNodes": [
       "classical-studies-0-3",
       "classical-studies-0-4"
@@ -29,10 +29,10 @@
   },
   "remoteChecks": "Remote setup failed first on missing pinnedPyMuPDF, then on local-only paper-extract fixtures. No remote generated files imported. Mac AC power restored; exact verified local fixtures and canonical builders completed successfully.",
   "releaseAccepted": false,
-  "sharedNumericCorrection": "Audit-owned, pending integration",
+  "sharedNumericCorrection": "Integrated exact reviewed504 parent04900d658 (owner3721e24d, combined published-allocation/Politics/numeric guard)",
   "supersededSourceLayout": "Three complete guidance rows split at first sentence; all words/order preserved, no provenance bypass.",
   "latestSuccessor": "q9-filing-successor.json",
-  "updatedAt": "2026-12-03T08:36:01.762513+00:00",
+  "updatedAt": "2026-12-03T08:46:13.194981+00:00",
   "independentSourceReview": {
     "status": "SOURCE_CONTRACT_AND_FILINGS_PASS",
     "tasks": 11,
@@ -41,5 +41,17 @@
     "fullPagesActuallyViewed": 19,
     "finalRegionsActuallyViewed": 33,
     "categories": 25
+  },
+  "parentIntegration": {
+    "parent": "04900d6584441b4ba8a02b1bb7e7ce1e7e4673ff",
+    "merge": "5379b6b43fb996867980ddf0e54af437bb98ea69",
+    "canonicalRebuild": "PASS; generated outputs unchanged from Q9 source successor",
+    "fullObjectProof": "All686 priorcomplete objects/order preserved;11newexactsourcecards;allotherdecksunchanged"
+  },
+  "approvedReview": {
+    "qaHead": "0c5ed3045df40e2349a0607c05d2989f3692f125",
+    "run": 47068830794,
+    "status": "IN_PROGRESS; guidance job failed, inspect retained original capture before successor",
+    "scope": "11cards \u00d7 phone/laptop \u00d7 light/dark, exact source readers, guidance and numeric states"
   }
 }
