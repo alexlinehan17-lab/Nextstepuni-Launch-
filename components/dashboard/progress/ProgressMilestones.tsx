@@ -14,6 +14,7 @@ import AchievementGallery, { AchievementBadge } from '../../AchievementGallery';
 import TermReviewCard from '../TermReviewCard';
 import { Artwork } from './shared';
 import { Bar, Duration, Figures, Section } from './ProgressParts';
+import PointsHistory from '../../journey/PointsHistory';
 
 const tiers: Record<MasteryTier, { label: string; level: number }> = {
   none: { label: 'Not started', level: 0 }, learned: { label: 'Read', level: 1 },
@@ -109,6 +110,7 @@ export function ProgressMilestones({ state, streak, sessions, strategyMastery, w
         <Figures className="mp-figs--two" items={group.records.map(record => ({ name: record.label, value: state.personalBests[record.key] > 0 ? state.personalBests[record.key].toLocaleString() : '–', description: state.personalBests[record.key] > 0 ? undefined : 'Yet to record' }))} />
       </section>)}</div>
     </Section>
+    <PointsHistory />
     <TermReviewCard sessions={sessions} streak={streak} />
     <Sheet open={Boolean(badge)} onClose={() => setBadgeId(null)} title="Achievement earned" titleSize="small" closeLabel="Close achievement">
       {badge && <div className="mp-badge-sheet"><AchievementBadge achievementId={badge.id} size={110} /><h2 id="pm-badge-title" className="t-title">{badge.title}</h2><p className="t-sub">{badge.description}</p><p className="t-meta">{dateLabel(badge.id)}</p></div>}

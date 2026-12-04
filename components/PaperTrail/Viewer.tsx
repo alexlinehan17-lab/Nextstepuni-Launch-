@@ -57,6 +57,7 @@ import { composeReceipt, downloadReceipt, type LoopReceiptStats } from './receip
 import { scanDocument, type CommandToken, type DocTokens, type MarkToken } from './textOverlay';
 import { frequencyFor, questionLabel, siblingsFor, topicLabel, type TopicSibling } from './topics';
 import { loadAttempt, setMark, setTriage, type GapKind, type SelfMark, type TriageRating } from './attemptStore';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import { markerLicence, type MarkerLicence } from './trust';
 import { loadCalibration, paceScale } from './wpmStore';
 import WpmCalibrator from './WpmCalibrator';
@@ -771,8 +772,22 @@ const Viewer: React.FC<ViewerProps> = ({
     return () => clearInterval(id);
   }, [loop]);
 
+  // Journey Points (4 Dec 2026): a full paper sat against the clock, every question
+  // marked, pays once (half again after 30 days). The paper, not the student, names it.
+  const sendJourneyEvent = useOptionalProgress()?.sendJourneyEvent;
+  const journeyPaperKey = storageNs ? storageNs.split('|').slice(1).join('|') : '';
   const loopNext = useCallback(() => {
     setReveal(null);
+    if (loop && answerMap && loop.idx + 1 >= loopQuestions.length && sendJourneyEvent && journeyPaperKey) {
+      const marked = loopQuestions.filter(q => attempt.marks?.[q.n]).length;
+      sendJourneyEvent('paper', journeyPaperKey, {
+        startedAt: loopStartedAtRef.current,
+        endedAt: Date.now(),
+        allowMin: timing?.totalMinutes ?? 0,
+        marked,
+        total: loopQuestions.length,
+      });
+    }
     setLoop(l => {
       if (!l || !answerMap) return l;
       if (l.idx + 1 >= loopQuestions.length) {
@@ -788,7 +803,7 @@ const Viewer: React.FC<ViewerProps> = ({
       }
       return { idx: l.idx + 1, qStartTs: Date.now() };
     });
-  }, [answerMap, loopQuestions, storageNs]);
+  }, [answerMap, loopQuestions, storageNs, loop, attempt, sendJourneyEvent, journeyPaperKey, timing]);
 
   const recordMark = useCallback(
     (n: string, mark: SelfMark | null) => {
@@ -1787,7 +1802,11 @@ const Viewer: React.FC<ViewerProps> = ({
                 <UiButton size="lg" onClick={() => { void downloadReceipt(receiptStats).then(saved => { if (saved) setReceiptSaved(true); }); }}>
                   {receiptSaved ? 'Saved' : 'Save image'}
                 </UiButton>
-                <UiButton kind="main" size="lg" onClick={() => setLoopDone(false)}>
+                <UiButton kind="main" size="lg" onClick={() => {
+                  // Where the marks went, read: the paper's debrief (pays once, after a paper that paid).
+                  if (sendJourneyEvent && journeyPaperKey && marks.length === qs.length) sendJourneyEvent('paper-debrief', journeyPaperKey);
+                  setLoopDone(false);
+                }}>
                   Done
                 </UiButton>
               </div>

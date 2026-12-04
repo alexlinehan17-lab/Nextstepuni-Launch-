@@ -46,6 +46,9 @@ export interface StudioSittingProps {
   /** Mark Bank's own recorder: one call per card, exactly as a review makes. */
   onGrade: (result: SessionCardResult) => string | void;
   onClose: () => void;
+  /** Journey Points (4 Dec 2026): the sitting's key and its number of sections. A section
+   *  played through and checked pays; every section of a sitting in one day pays more. */
+  journey?: { sittingKey: string; sections: number; send: (kind: 'listening-section', ref: string, data: Record<string, number>) => unknown };
 }
 
 const RING = 2 * Math.PI * 76;
@@ -132,7 +135,7 @@ const extractSources = (cards: SecCard[]) => {
 };
 
 const StudioSitting: React.FC<StudioSittingProps> = ({
-  subjectLabel, sittingLabel, section, nextSectionTitle, onNextSection, onGrade, onClose,
+  subjectLabel, sittingLabel, section, nextSectionTitle, onNextSection, onGrade, onClose, journey,
 }) => {
   useNativeStatusBarAppearance('dark');
   const sheetRef = useRef<HTMLElement | null>(null);
@@ -148,6 +151,12 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
   const cards = section.cards;
   const audio = useStudioAudio(extract.audio);
   const currentAudioUrl = audioPlaybackUrl(extract.audio);
+  // When the section opened, and each recording's length: the server checks it played through.
+  const [openedAt] = useState(() => Date.now());
+  const durations = useRef(new Map<string, number>());
+  useEffect(() => {
+    if (audio.duration > 0) durations.current.set(currentAudioUrl, audio.duration);
+  }, [currentAudioUrl, audio.duration]);
   const [availability, setAvailability] = useState<Record<string, MediaAvailability>>({});
   useEffect(() => {
     setAvailability(previous => previous[currentAudioUrl] === audio.availability ? previous
@@ -203,6 +212,11 @@ const StudioSitting: React.FC<StudioSittingProps> = ({
     }
     setSavedCount(recordable.length);
     setMode('saved');
+    if (journey) {
+      const audioSec = [...durations.current.values()].reduce((sum, seconds) => sum + seconds, 0);
+      // The section that completes the sitting today also pays the whole listening (on the server).
+      journey.send('listening-section', `${journey.sittingKey}#${section.key}`, { startedAt: openedAt, endedAt: Date.now(), audioSec: Math.round(audioSec), sections: journey.sections });
+    }
   };
 
   const claimed = readyCards.reduce((sum, card) => sum + (assessments[card.id]?.marksClaimed ?? 0), 0);

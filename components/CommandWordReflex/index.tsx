@@ -17,6 +17,7 @@
 import SubjectPicker from '../launchpad/SubjectPicker';
 import LockedButton from '../ui/LockedButton';
 import React, { useMemo, useState } from 'react';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import { AnimatePresence } from 'framer-motion';
 import { MotionDiv } from '../Motion';
 import { Check, LockKeyhole } from 'lucide-react';
@@ -115,9 +116,14 @@ const CommandWordReflex: React.FC<{ uid?: string; studentSubjects?: string[]; st
   };
 
   const reveal = () => { setUsedReveal(true); solve(false); };
+  // Journey Points (4 Dec 2026): a round finished pays a little, three rounds a day.
+  const sendJourneyEvent = useOptionalProgress()?.sendJourneyEvent;
   const next = () => {
     if (qIndex + 1 < queue.length) { setQIndex(qIndex + 1); resetQuestion(); }
-    else setView('home');
+    else {
+      sendJourneyEvent?.('reflex', subjectId ?? 'round', { questions: queue.length });
+      setView('home');
+    }
   };
 
   if (!isLoaded) {

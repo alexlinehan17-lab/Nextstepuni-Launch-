@@ -29,7 +29,10 @@ import {
   addDays,
   applyJourneyEvent,
   irishDay,
+  normaliseJourneyEvent,
+  paidBucketFor,
   streakView,
+  type PaidEntry,
   type JourneyOutcome,
   type JourneyState,
   type StreakView,
@@ -201,6 +204,19 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       console.warn('[journey] streak state could not be read', error);
     });
   }, [earnsJourneyPoints, user?.uid]);
+  // What has paid once (past questions, papers, listenings): read so the screen's prediction matches the server's.
+  const journeyPaidRef = useRef<{ uid: string; buckets: Record<string, Record<string, PaidEntry>> } | null>(null);
+  useEffect(() => {
+    journeyPaidRef.current = null;
+    if (!earnsJourneyPoints || !user?.uid) return;
+    const uid = user.uid;
+    journeyPaidRef.current = { uid, buckets: {} };
+    const stops = ['atlas', 'papers', 'listening'].map(bucket => onSnapshot(doc(db, 'progress', uid, 'journeyPaid', bucket), snapshot => {
+      if (journeyPaidRef.current?.uid !== uid) return;
+      journeyPaidRef.current.buckets[bucket] = (snapshot.data()?.entries as Record<string, PaidEntry> | undefined) ?? {};
+    }, () => { /* predictions fall back to "not paid yet"; the server still decides */ }));
+    return () => stops.forEach(stop => stop());
+  }, [earnsJourneyPoints, user?.uid]);
   const journeyState = journey && journey.uid === user?.uid ? journey.state : null;
   const journeyView = useMemo(
     () => (journeyState ? streakView(journeyState, irishDay(Date.now())) : null),
@@ -230,19 +246,22 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     if (!uid || !earnsJourneyPoints) return null;
     const raw = rawProgressDocRef.current;
     const current = journeyRef.current?.uid === uid ? journeyRef.current.state : null;
+    const event = normaliseJourneyEvent({ kind, ref, data });
+    const bucket = paidBucketFor(kind);
+    const paidBuckets = journeyPaidRef.current?.uid === uid ? journeyPaidRef.current.buckets : null;
     let outcome: JourneyOutcome | null = null;
     try {
       outcome = applyJourneyEvent({
         nowMs: Date.now(),
         state: current,
-        paid: {},
+        paid: (bucket && paidBuckets?.[bucket]) || {},
         progress: {
           restDays: raw.subjectProfile?.restDays,
           timetableStreak: raw.timetableStreak,
           earned: pointsDataRef.current.totalEarned,
           spent: pointsDataRef.current.totalSpent,
         },
-        event: { kind, ref, data },
+        event,
       });
     } catch (error) {
       logError('journey.predict', error);
@@ -251,6 +270,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       if (outcome) {
         journeyRef.current = { uid, state: outcome.state };
         setJourney(journeyRef.current);
+        if (bucket && outcome.paid && paidBuckets) paidBuckets[bucket] = { ...(paidBuckets[bucket] ?? {}), ...outcome.paid };
       }
       void writeJourneyEvent(uid, kind, ref, data);
     }
