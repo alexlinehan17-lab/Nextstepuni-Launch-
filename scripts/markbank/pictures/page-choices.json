@@ -1544,5 +1544,290 @@
       ]
     ],
     "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "bio-2022-hl-q8-b-iv": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.3055,
+        0.9174,
+        0.3464
+      ],
+      [
+        10,
+        0.6941,
+        0.3456,
+        0.9038,
+        0.6255
+      ],
+      [
+        10,
+        0.0835,
+        0.538,
+        0.6908,
+        0.5758
+      ]
+    ],
+    "why": "Part (b)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (b)'s opening lines, images A and B, part (iv)'s opening line and this card's own item."
+  },
+  "bio-2022-hl-q8-b-iv-2": {
+    "regions": [
+      [
+        10,
+        0.0835,
+        0.3055,
+        0.9174,
+        0.3464
+      ],
+      [
+        10,
+        0.6941,
+        0.3456,
+        0.9038,
+        0.6255
+      ],
+      [
+        10,
+        0.0835,
+        0.538,
+        0.6908,
+        0.5585
+      ],
+      [
+        10,
+        0.0835,
+        0.6067,
+        0.6908,
+        0.6312
+      ]
+    ],
+    "why": "Part (b)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (b)'s opening lines, images A and B, part (iv)'s opening line and this card's own item."
+  },
+  "bio-2022-hl-q17-d-iv-1": {
+    "regions": [
+      [
+        10,
+        0.1311,
+        0.3806,
+        0.9051,
+        0.6014
+      ],
+      [
+        10,
+        0.1311,
+        0.7115,
+        0.9051,
+        0.7645
+      ]
+    ],
+    "why": "Part (d)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (d)'s opening lines and diagrams X, Y and Z, part (iv)'s opening lines and this card's own item."
+  },
+  "bio-2022-hl-q17-d-iv-2": {
+    "regions": [
+      [
+        10,
+        0.1311,
+        0.3806,
+        0.9051,
+        0.6014
+      ],
+      [
+        10,
+        0.1311,
+        0.7115,
+        0.9051,
+        0.747
+      ],
+      [
+        10,
+        0.1311,
+        0.765,
+        0.9051,
+        0.7841
+      ]
+    ],
+    "why": "Part (d)(iv) asks two numbered things, 1. and 2., printed one line apart, and each is its own card. The cut is part (d)'s opening lines and diagrams X, Y and Z, part (iv)'s opening lines and this card's own item."
+  },
+  "geography-2010-ol-p1-q2-ii": {
+    "regions": [
+      [
+        3,
+        0.0336,
+        0.0639,
+        0.585,
+        0.146
+      ],
+      [
+        3,
+        0.585,
+        0.058,
+        0.9492,
+        0.412
+      ],
+      [
+        3,
+        0.0336,
+        0.4216,
+        0.9492,
+        0.5669
+      ]
+    ],
+    "why": "The rainfall map is printed beside the question's opening lines and parts (i) and (ii). A full-width cut of the opening lines sliced it. The cut is the opening lines, the map whole, then this card's part."
+  },
+  "pe-2020-hl-q5b": {
+    "regions": [
+      [
+        6,
+        0.0835,
+        0.0666,
+        0.9183,
+        0.4112
+      ],
+      [
+        6,
+        0.0835,
+        0.5105,
+        0.9183,
+        0.5522
+      ]
+    ],
+    "why": "Question 5's heading and Figure 3, then this card's part. The rules added Figure 3 a second time with part (a)'s question under it; the card's own words already give part (a)'s question."
+  },
+  "eng-2025-ol-q7-a-i": {
+    "regions": [
+      [
+        8,
+        0.596,
+        0.075,
+        0.94,
+        0.252
+      ]
+    ],
+    "why": "The Model Off-Road Sand Car, printed beside parts (a)(i) and (a)(ii). The card's own words are part (a)(i)'s, so the cut is the picture alone; it starts just right of those words, so its label reads \"bracket\" with its arrow. The rules took the whole page, which holds all of question 7."
+  },
+  "maths-2016-fl-p1-q4-b-ii-iii-iv": {
+    "regions": [
+      [
+        9,
+        0.0835,
+        0.0642,
+        0.9167,
+        0.3588
+      ],
+      [
+        9,
+        0.0835,
+        0.4826,
+        0.9167,
+        0.5083
+      ],
+      [
+        9,
+        0.0835,
+        0.6094,
+        0.9167,
+        0.6508
+      ],
+      [
+        9,
+        0.0835,
+        0.7518,
+        0.9167,
+        0.7932
+      ]
+    ],
+    "why": "Part (b)'s opening lines and the histogram as one piece, then this card's three parts. The rules cut the histogram's axis twice and left the last word of the opening lines on its own."
+  },
+  "maths-2017-fl-p1-q10-c": {
+    "regions": [
+      [
+        17,
+        0.0835,
+        0.0666,
+        0.9143,
+        0.6757
+      ]
+    ],
+    "why": "Part (c) and its graph paper as one piece. The rules cut the graph's lower axis twice."
+  },
+  "lcvp-2014-cl-b1": {
+    "regions": [
+      [
+        9,
+        0.074,
+        0.1411,
+        0.9737,
+        0.167
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b2i": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.1035,
+        0.9737,
+        0.1557
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b2ii": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.1035,
+        0.9737,
+        0.123
+      ],
+      [
+        10,
+        0.074,
+        0.1557,
+        0.9737,
+        0.1784
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b3i": {
+    "regions": [
+      [
+        11,
+        0.074,
+        0.4736,
+        0.9737,
+        0.5096
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
+  },
+  "lcvp-2014-cl-b3ii": {
+    "regions": [
+      [
+        11,
+        0.074,
+        0.4736,
+        0.9737,
+        0.4932
+      ],
+      [
+        11,
+        0.074,
+        0.5096,
+        0.9737,
+        0.5445
+      ]
+    ],
+    "why": "The pie chart is on the case study sheet and is already on the card from it. From the answer book page the cut is this card's own question, without the chart printed again, the answer lines or the other part.",
+    "source": 1
   }
 }

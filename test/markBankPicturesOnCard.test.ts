@@ -145,6 +145,18 @@ describe('Mark Bank: the picture cut files', () => {
       for (const [, cutIndexes, light] of entries) {
         for (const index of cutIndexes) expect(file.cuts[index], id).toBeDefined();
         for (const index of Object.values(light ?? {})) expect(file.previews?.[index], id).toBeDefined();
+        const pieces = cutIndexes.map(index => file.cuts[index]);
+        // Every page a cut stands on is drawn from its light picture, so the card never waits for the whole paper
+        // (Alex, 4 December 2026: "All pages").
+        for (const [page] of pieces) expect(light?.[String(page)], `${id}: page ${page} has no light picture`).toBeDefined();
+        // No piece is drawn twice: none lies (four fifths or more) inside another piece of the same cut.
+        const area = ([, x0, y0, x1, y1]: number[]) => Math.max(0, x1 - x0) * Math.max(0, y1 - y0);
+        pieces.forEach((piece, i) => {
+          const repeated = pieces.some((other, j) => j !== i && other[0] === piece[0] && area(other) >= area(piece)
+            && Math.max(0, Math.min(piece[3], other[3]) - Math.max(piece[1], other[1]))
+              * Math.max(0, Math.min(piece[4], other[4]) - Math.max(piece[2], other[2])) >= 0.8 * area(piece));
+          expect(repeated, `${id}: piece ${i + 1} is drawn twice`).toBe(false);
+        });
       }
     }
     for (const [path, width, height] of file.previews ?? []) {

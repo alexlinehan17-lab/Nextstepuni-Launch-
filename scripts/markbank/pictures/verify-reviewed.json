@@ -1,14 +1,15 @@
 {
-  "what": "Cuts that verify.py flags as holding a line that opens another question or part, looked at on the printed page and right as they are, each with why. test/markBankPicturesOnCard.test.ts fails when a flagged cut is not here, and when a cut here is no longer flagged. Read off the papers by hand on 4 December 2026.",
-  "cards": {
-    "agsci-2023-hl-deferred-q16bii": "Part (ii) needs the table of results and the soil triangle. Part (i) and its two answer lines are printed between them, beside the table, and the triangle's top is level with the table's last row: no cut that leaves part (i) out keeps both whole.",
-    "it-2024-ol-b3-1": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
-    "it-2024-ol-b3-2-a": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
-    "it-2024-ol-b3-4-a": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
-    "pl-2026-hl-lc-1-a": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
-    "pl-2026-hl-lc-1-b": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
-    "pl-2026-hl-lc-1-c": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
-    "ru-2024-hl-sd": "The numbered list the check reads is the list of newspaper sections the question asks the student to match the news items to. It is part of this question. Read off the paper by hand.",
-    "ru-2025-hl-sd": "The numbered list the check reads is the list of newspaper sections the question asks the student to match the news items to. It is part of this question. Read off the paper by hand."
-  }
+ "what": "Cuts that verify.py flags as holding a line that opens another question or part, looked at on the printed page and right as they are, each with why. test/markBankPicturesOnCard.test.ts fails when a flagged cut is not here, and when a cut here is no longer flagged. Read off the papers by hand on 4 December 2026.",
+ "cards": {
+  "agsci-2023-hl-deferred-q16bii": "Part (ii) needs the table of results and the soil triangle. Part (i) and its two answer lines are printed between them, beside the table, and the triangle's top is level with the table's last row: no cut that leaves part (i) out keeps both whole.",
+  "it-2024-ol-b3-1": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
+  "it-2024-ol-b3-2-a": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
+  "it-2024-ol-b3-4-a": "The line the check reads is the 3. printed over the four advertisements: the number of Section B's third exercise, which is this card's own (its reference writes it B3). Read off the paper by hand.",
+  "pl-2026-hl-lc-1-a": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
+  "pl-2026-hl-lc-1-b": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
+  "pl-2026-hl-lc-1-c": "The question is one printed table to fill in, a row for each part. The table is shown whole so that each row keeps its place; the other rows are the same question's other parts.",
+  "ru-2024-hl-sd": "The numbered list the check reads is the list of newspaper sections the question asks the student to match the news items to. It is part of this question. Read off the paper by hand.",
+  "ru-2025-hl-sd": "The numbered list the check reads is the list of newspaper sections the question asks the student to match the news items to. It is part of this question. Read off the paper by hand.",
+  "ru-2022-hl-sd": "The numbered list the check reads is the list of newspaper sections the question asks the student to match the news items to. It is part of this question. Read off the paper by hand."
+ }
 }

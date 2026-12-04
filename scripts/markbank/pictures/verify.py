@@ -108,7 +108,8 @@ def neighbours_in(card, path, cuts):
     for page in sorted({c[0] for c in cuts}):
         L = page_layout(path, page)
         w, h = L['w'], L['h']
-        boxes = [(c[1] * w, c[2] * h, c[3] * w, c[4] * h) for c in cuts if c[0] == page and not (c[4] - c[2] >= 0.85 and c[3] - c[1] >= 0.85)]
+        # A page-sized cut is read too: on a question page it shows every question printed there.
+        boxes = [(c[1] * w, c[2] * h, c[3] * w, c[4] * h) for c in cuts if c[0] == page]
         if not boxes:
             continue
         if own_section:

@@ -184,8 +184,19 @@ def find_printed_question(card, fault):
     return None, reason
 
 
+def area(r):
+    return max(0, r[2] - r[0]) * max(0, r[3] - r[1])
+
+
+def inside(r, s):
+    """Most of piece r (four fifths) lies within piece s."""
+    ix = max(0, min(r[2], s[2]) - max(r[0], s[0]))
+    iy = max(0, min(r[3], s[3]) - max(r[1], s[1]))
+    return area(r) > 0 and ix * iy >= 0.8 * area(r)
+
+
 def build_subject(job):
-    import verify
+    import sheets, verify
     from choices import PAGE_CHOICES
     subject, cards, faults, shown, dry = job
     cuts, index, out, modes, detail = [], {}, {}, collections.Counter(), {}
@@ -217,8 +228,11 @@ def build_subject(job):
             light = {}
             source = sources_of(c)[source_index] if source_index >= 0 else {}
             sheet_file = info.get('path') or info.get('file_path')
-            if flagged and info.get('mode') in SHEET_MODES and sheet_file and (
-                    not sheet_file.lower().endswith('.pdf') or os.path.getsize(sheet_file) > PREVIEW_OVER):
+            if regions == [] and not sheet_file and source:
+                sheet_file = sheets.source_file(c, source)        # as it stands: the author's own regions on the attached pages
+            pdf = bool(sheet_file) and sheet_file.lower().endswith('.pdf') and os.path.exists(sheet_file)
+
+            def make_light():
                 for page in (sorted({p for p, _ in regions}) if regions else (source.get('pages') or [1])):
                     key = (sheet_file, page)
                     if key not in preview_index:
@@ -226,9 +240,13 @@ def build_subject(job):
                         previews.append(preview(subject, c, source, sheet_file, page, dry))
                     light[str(page)] = preview_index[key]
                 row['preview'] = True
+            if flagged and info.get('mode') in SHEET_MODES and sheet_file and (not pdf or os.path.getsize(sheet_file) > PREVIEW_OVER):
+                make_light()
             if regions == []:
                 if not flagged:
                     continue
+                if pdf and not light:
+                    make_light()
                 entry.append([source_index, []] + ([light] if light else []))
                 modes[info['mode']] += 1
                 rows.append(row)
@@ -243,6 +261,15 @@ def build_subject(job):
                 # inside the frame of the picture above it) is left out, and the card stays as it was.
                 modes['net left out: holds a neighbouring part'] += 1
                 continue
+            # A piece that lies inside another piece of the same cut would be drawn twice: it is left out.
+            regions = [(p, r) for i, (p, r) in enumerate(regions) if not any(
+                j != i and q == p and inside(r, s) and (area(s) > area(r) or (area(s) == area(r) and j < i)) for j, (q, s) in enumerate(regions))]
+            if pdf and not light:
+                # Every printed page drawn on a card is drawn from a light picture of that page, so a card never waits
+                # for the whole paper (median 2 MB, up to 15 MB): on a slow connection the starting card's picture took
+                # 18 s from the paper and well under a second from its light picture. The paper itself still opens
+                # from Enlarge printed pages (Alex, 4 December 2026: "All pages").
+                make_light()
             ids = []
             for page, r in regions:
                 key = (page, source_key(c, source_index) if source_index >= 0 else (c['year'], c.get('paperFileid'), 'Deferred' in c.get('questionRef', ''))) + tuple(round(v, 4) for v in r)
