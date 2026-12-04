@@ -15,7 +15,7 @@ import { List, Row } from '../ui/List';
 import { useOptionalProgress } from '../../contexts/ProgressContext';
 import { JOURNEY_RATES, addDays, irishDay, type LedgerLine } from '../../functions/src/journeyRules';
 
-interface LedgerEntry { id: string; day: string; at: number; lines: LedgerLine[] }
+export interface LedgerEntry { id: string; day: string; at: number; lines: LedgerLine[] }
 
 const timeOf = (ms: number) => new Date(ms).toLocaleTimeString('en-IE', { hour: '2-digit', minute: '2-digit' });
 
@@ -49,8 +49,7 @@ export default function PointsHistory() {
 
   if (!send || !uid) return null;
   const today = irishDay(Date.now());
-  const days = [...new Set((entries ?? []).map(entry => entry.day))];
-  const { shieldPrice, shieldMax } = JOURNEY_RATES.streak;
+  const { shieldPrice } = JOURNEY_RATES.streak;
   const shields = view?.shields ?? 0;
   const buyShield = () => {
     const outcome = send('shield-buy', 'shield');
@@ -59,6 +58,18 @@ export default function PointsHistory() {
     window.setTimeout(load, 4000);
   };
 
+  return <PointsHistoryView entries={entries} failed={failed} today={today} shields={shields} balance={balance}
+    note={shieldNote} onRetry={load}
+    onBuy={() => { if (balance >= shieldPrice) buyShield(); else setShieldNote(`You need ${shieldPrice} JP; you have ${balance}.`); }} />;
+}
+
+/** The history itself, from ledger entries: by day, each line with its figure at the right. */
+export function PointsHistoryView({ entries, failed, today, shields, balance, note, onBuy, onRetry }: {
+  entries: LedgerEntry[] | null; failed: boolean; today: string; shields: number; balance: number;
+  note: string; onBuy: () => void; onRetry: () => void;
+}) {
+  const days = [...new Set((entries ?? []).map(entry => entry.day))];
+  const { shieldPrice, shieldMax } = JOURNEY_RATES.streak;
   return <section className="mp-sec mp-sec--ruled pm-points-history" aria-labelledby="pm-points-history-title">
     <div className="mp-sec-head">
       <p className="t-label mp-label">Journey Points</p>
@@ -69,10 +80,10 @@ export default function PointsHistory() {
       <Row title={shields === 1 ? '1 streak shield' : `${shields} streak shields`}
         meta={shields >= shieldMax ? 'Two held, the most you can hold.' : `A shield covers a day you miss. Earn one every 7 days kept, or buy one for ${shieldPrice} JP.`}
         trailing={shields < shieldMax ? <Button size="sm" aria-disabled={balance < shieldPrice || undefined}
-          onClick={() => { if (balance >= shieldPrice) buyShield(); else setShieldNote(`You need ${shieldPrice} JP; you have ${balance}.`); }}>{`Buy · ${shieldPrice} JP`}</Button> : undefined} />
+          onClick={onBuy}>{`Buy · ${shieldPrice} JP`}</Button> : undefined} />
     </List>
-    {shieldNote && <p className="t-meta" role="status">{shieldNote}</p>}
-    {failed ? <p className="t-meta">Your points history couldn’t load. <Button size="sm" onClick={load}>Try again</Button></p>
+    {note && <p className="t-meta" role="status">{note}</p>}
+    {failed ? <p className="t-meta">Your points history couldn’t load. <Button size="sm" onClick={onRetry}>Try again</Button></p>
       : !entries ? <p className="t-meta" role="status">Loading your points…</p>
       : !entries.length ? <p className="t-meta">Nothing yet. Your next study session, card or paper starts the list.</p>
       : days.map(day => <div key={day} className="pm-points-day">
