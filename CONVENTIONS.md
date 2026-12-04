@@ -413,6 +413,35 @@ rows); a banded whole-answer tariff ("Fully correct 6 / Almost correct 4") is `q
 `marks: null` rows; `orderedSplit`/`questionTotal` rows are menu-class (the scheme's printed candidates,
 capped at `MAX_LONG_OPTION_ROWS`), while the five-row cap is for required-recall `fixed` cards only.
 
+## 10b. Mark Bank pictures — what a question points at is on the card
+
+Alex, 4 December 2026: "what a question needs in order to be answered is visible on the card, with the question,
+before the student answers." A card whose words send the student to a printed picture, map, graph, diagram or table
+("the photographs above", "Examine the table", "Figure 3") shows that part of the SEC paper under its own words. It
+is never behind a button, never redrawn or retyped, and never includes a neighbouring question.
+
+- **How it gets there.** Authored cards are not edited. `scripts/markbank/pictures/build.py` reads each card's
+  attached printed page, measures the card's own question on it and writes one generated file per subject,
+  `components/MarkBank/cards/pictures/<subject>.json` (registered in `cards/pictures/index.ts`). `loadCards`
+  (`deck.ts`) lays the cuts over the authored cards with `withPictureCuts` (`pictureCuts.ts`); a cut source carries
+  `displayInline` and `onCardCut` and the session screen draws it under the question's words. Never edit a cut file by
+  hand; a marking-scheme source is never cut.
+- **After authoring or changing a card that points at something printed** (or changing a card's `questionRef`, paper
+  or attached pages), run, where the paper corpus is:
+  `python3 scripts/markbank/pictures/build.py --subject <subject>` then `python3 scripts/markbank/pictures/verify.py`,
+  and commit what they write. `test/markBankPicturesOnCard.test.ts` fails until you do: it names the card, or says
+  the subject's cuts were measured from cards that have since changed.
+- **The two checks.** The test reads the decks the app loads (`pointsAt.mjs` is the wording check). `verify.py` reads
+  the printed pages: every attached page is in the paper store, every cut is on a page that exists, and no cut holds
+  the opening line of a question or part that is not the card's own. Its result is pinned by a receipt
+  (`verify-receipt.json`) that names the cut files it read.
+- **When the rules cannot reach a card's picture**, read it off the paper and say so in
+  `scripts/markbank/pictures/page-choices.json` (page, regions, why). A card that reads as pointing at a picture but
+  is owed none goes in `residue.json` with its reason; a cut the paper check flags that is right as it is goes in
+  `verify-reviewed.json` with its reason. Both lists fail the test when an entry goes stale.
+- **A heavy picture sheet** (an OS map, a scanned photograph page) is drawn from a light picture under
+  `public/exam-figures/markbank-sheets/`, written by the same build.
+
 ## 10a. Listening Studio — where every card with a recording is sat
 
 Listening Studio (`components/ListeningStudio/`, tool id `listening-studio`) is Mark Bank on its listening front page:
