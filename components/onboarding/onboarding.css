@@ -68,6 +68,9 @@
 .setup-field>span{font:400 11px/14px var(--font-ui);letter-spacing:.1em;text-transform:uppercase}
 .setup-field input,.setup-field select{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:0 14px;border:1px solid var(--outline-soft);border-radius:var(--r-sm);font:400 16px/1.4 var(--font-ui);background:var(--surface-paper);color:var(--ink-primary)}
 .setup-field select{padding-right:28px;text-overflow:ellipsis;font-weight:700}
+/* The exam date: Safari, and the iPhone and iPad app, centre a date in its box only while the box is a flex box, so
+   `display:block` above put it at the top (Alex, 4 Dec 2026, Safari). A column keeps Chrome's calendar mark at the far end. */
+.setup-field input:is([type=date],[type=time],[type=month],[type=datetime-local]){display:flex;flex-direction:column;justify-content:center;align-items:stretch}
 /* iOS date inputs have an intrinsic native width. Keep both the control and
    its internal value inside the same gutters as the rest of the setup form. */
 .setup-date-field{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:100%}

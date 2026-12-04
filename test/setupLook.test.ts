@@ -74,3 +74,16 @@ describe('set-up\'s first page on a laptop: MAKE / YOUR / MARK. stacked at every
     expect(flow).toMatch(/welcome: "Make your mark\.",/);
   });
 });
+
+describe('a date box keeps its date in the middle of the box in Safari (Alex, 4 Dec 2026)', () => {
+  // Safari (and the iPhone and iPad app) centre a date in its box only while the box is a flex box. Both field
+  // styles make their input a block, which left the date at the top of the box on the set-up's exam date.
+  test('the shared field and the set-up field draw a date box as a column centred top to bottom', () => {
+    expect(read('components/ui/parts.css')).toMatch(
+      /\.ui-field-input:is\(\[type="date"\][^{]*\)\s*\{\s*display:\s*flex;\s*flex-direction:\s*column;\s*justify-content:\s*center;\s*align-items:\s*stretch;/,
+    );
+    expect(read('components/onboarding/onboarding.css')).toMatch(
+      /\.setup-field input:is\(\[type=date\][^{]*\)\{display:flex;flex-direction:column;justify-content:center;align-items:stretch\}/,
+    );
+  });
+});
