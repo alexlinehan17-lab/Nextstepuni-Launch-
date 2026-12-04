@@ -1,7 +1,7 @@
 // The bank-wide count: cards whose words point at a printed picture or table the student cannot see on the card.
 //   node scripts/markbank/pictures/measure.mjs <runtime.json> [--samples N] [--subject id] [--out file.json]
 import { readFileSync, writeFileSync } from 'node:fs';
-import { pictureFault, readingBehindButton, readWords } from './pointsAt.mjs';
+import { pictureFault, readingBehindButton, readWords, showsBeforeAnswer } from './pointsAt.mjs';
 
 const args = process.argv.slice(2);
 const opt = name => { const i = args.indexOf(name); return i < 0 ? null : args[i + 1]; };
@@ -9,6 +9,7 @@ const decks = JSON.parse(readFileSync(args[0], 'utf8'));
 const only = opt('--subject');
 const samples = Number(opt('--samples') ?? 0);
 const rows = [];
+const shown = [];          // cards that already put a picture or their printed question in front of the student
 const bySubject = {};
 let total = 0;
 for (const deck of decks) {
@@ -17,6 +18,8 @@ for (const deck of decks) {
   for (const card of deck.cards) {
     total += 1; tally.cards += 1;
     const f = pictureFault(card);
+    const shows = showsBeforeAnswer(card);
+    if (shows.printedQuestion || shows.picture || shows.onCard.length) shown.push(card.id);
     if (f) {
       tally[f.fault] += 1;
       if (f.fault === 'button') tally[f.kind === 'table' ? 'buttonTable' : 'buttonPicture'] += 1;
@@ -41,4 +44,4 @@ if (samples) {
     console.log(`\n[${row.subject} ${row.fault} ${row.kind}: ${row.why}] ${row.id}\n   «${row.match}»  ${row.text}`);
   }
 }
-if (opt('--out')) writeFileSync(opt('--out'), JSON.stringify({ total, bySubject, rows }));
+if (opt('--out')) writeFileSync(opt('--out'), JSON.stringify({ total, bySubject, rows, shown }));

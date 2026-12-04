@@ -341,6 +341,12 @@ export interface LinkedReading {
 export interface CardSourceMaterial {
   /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
   displayInline?: boolean;
+  /**
+   * PDF page -> a light picture of that whole page, for a picture sheet whose file is too heavy to fetch just to
+   * draw it on a card (an Art illustration sheet is 9 to 15 MB). The card draws the picture (cut to `regions` when
+   * there are any); Enlarge still opens the file itself. Set by pictureCuts.ts from cards/pictures/<subject>.json.
+   */
+  previewImages?: Record<number, { src: string; w: number; h: number }>;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;

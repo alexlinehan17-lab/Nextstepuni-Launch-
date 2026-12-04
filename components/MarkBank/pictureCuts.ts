@@ -30,32 +30,33 @@ export type PictureCut = [number, number, number, number, number];
 export interface PictureCuts {
   /** Every distinct cut in the subject; cards point into this list. */
   cuts: PictureCut[];
+  /** Light pictures of heavy picture-sheet pages: [path, width, height]. */
+  previews?: Array<[string, number, number]>;
   /**
-   * card id -> [source index, cut indexes][]; source 0 is `sourceMaterial`, 1.. are `additionalSourceMaterials`.
-   * An empty cut list means: draw this source on the card as it stands.
+   * card id -> [source index, cut indexes, { PDF page: preview index }?][]; source 0 is `sourceMaterial`, 1.. are
+   * `additionalSourceMaterials`. An empty cut list means: draw this source on the card as it stands.
    */
-  cards: Record<string, Array<[number, number[]]>>;
+  cards: Record<string, Array<[number, number[]] | [number, number[], Record<string, number>]>>;
 }
 
-type Loader = () => Promise<{ default: unknown }>;
-
-/** One line per subject that has measured cuts. test/markBankPicturesOnCard.test.ts fails if a file is missing here. */
-export const PICTURE_CUT_FILES: Record<string, Loader> = {
-  geography: () => import('./cards/pictures/geography.json'),
-};
+// One loader per subject that has measured cuts; the list is written by the build with the files themselves.
+export { PICTURE_CUT_FILES } from './cards/pictures';
+import { PICTURE_CUT_FILES } from './cards/pictures';
 
 export async function loadPictureCuts(subjectId: string): Promise<PictureCuts | null> {
   const load = PICTURE_CUT_FILES[subjectId];
   return load ? (await load()).default as PictureCuts : null;
 }
 
-function cutSource(source: CardSourceMaterial, cuts: PictureCut[]): CardSourceMaterial {
+function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages?: CardSourceMaterial['previewImages']): CardSourceMaterial {
+  const light = previewImages ? { previewImages } : {};
   // No cut listed: the source is already exactly the card's own material (its author gave it its own
   // regions, or it is one whole picture sheet). It only moves from behind the button onto the card.
-  if (!cuts.length) return { ...source, displayInline: true };
+  if (!cuts.length) return { ...source, ...light, displayInline: true };
   const pages = [...new Set(cuts.map(cut => cut[0]))];
   return {
     ...source,
+    ...light,
     pages,
     regions: cuts.map(([p, x0, y0, x1, y1]) => ({ p, r: [x0, y0, x1, y1] })),
     displayInline: true,
@@ -69,14 +70,19 @@ export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts
     const entry = data.cards[card.id];
     if (!entry) return card;
     const next = { ...card };
-    for (const [index, cutIndexes] of entry) {
+    for (const [index, cutIndexes, lightPages] of entry) {
       const cuts = cutIndexes.map(i => data.cuts[i]).filter(Boolean);
       if (cuts.length !== cutIndexes.length) continue;
+      let previewImages: CardSourceMaterial['previewImages'];
+      for (const [page, previewIndex] of Object.entries(lightPages ?? {})) {
+        const preview = data.previews?.[previewIndex];
+        if (preview) (previewImages ??= {})[Number(page)] = { src: preview[0], w: preview[1], h: preview[2] };
+      }
       if (index === 0) {
-        if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts);
+        if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts, previewImages);
       } else if (next.additionalSourceMaterials?.[index - 1]) {
         const list = [...next.additionalSourceMaterials];
-        list[index - 1] = cutSource(list[index - 1], cuts);
+        list[index - 1] = cutSource(list[index - 1], cuts, previewImages);
         next.additionalSourceMaterials = list;
       }
     }

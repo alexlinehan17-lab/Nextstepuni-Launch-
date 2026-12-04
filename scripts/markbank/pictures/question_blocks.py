@@ -13,13 +13,16 @@ draw. When a marker is missing or the cut does not hold the card's own words, it
 import functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page_layout, corpus_path, page_count, IMAGE
-from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures
+from choices import PAGE_CHOICES
+from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures, figure_facts
 
 ROMANS = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii']
-NUMBER = [re.compile(r'^(\d{1,2})\.(?=\s|$|\()'), re.compile(r'^Question\s+(\d{1,2})\b\.?', re.I), re.compile(r'^Q\.?\s?(\d{1,2})\b[.:]?')]
+NUMBER = [re.compile(r'^(\d{1,2})\.(?=\s|$|\()'), re.compile(r'^Question\s+(\d{1,2})\b\.?', re.I), re.compile(r'^Q\.?\s?(\d{1,2})\b[.:]?'),
+          re.compile(r'^\((\d{1,2})\)')]         # "(1)": listening papers
 PAREN = re.compile(r'^\(([a-z]{1,4}|[A-H])\)')
 REF = re.compile(r'\bQ\.?\s?(\d{1,2})((?:\s?\((?:[a-z]{1,4}|[A-H])\))*)(.*)$')
 MORE = re.compile(r'^\s*(?:,|&|and|to|–|-|—)\s*((?:\((?:[a-z]{1,4}|[A-H])\))+)')
+SECTION_HEAD = re.compile(r'^(?:[A-E]\s*\(\d+\s*marks?\)|SECTION\s+[A-Z0-9]+\b|Section\s+[A-Z0-9]+\b(?!\s+of)|PART\s+(?:[A-Z]|ONE|TWO|THREE|\d)\b)')
 RULE_ONLY = re.compile(r'^[_.…\s]+$')
 
 
@@ -101,6 +104,8 @@ def events(path, pages, number_x=None):
     styles = set(columns) or None
     for order, p in enumerate(pages):
         L = page_layout(path, p)
+        tables = [f for f, fact in zip(figures(L), figure_facts(L)) if fact['boxy'] and not fact['image'] and not fact['prose']
+                  and fact['pieces'] >= 6 and (f[2] - f[0]) * (f[3] - f[1]) < 0.45 * L['w'] * L['h']]
         for l in sorted(content_lines(L), key=lambda l: (l['y0'], l['x0'])):
             text = l['text']
             if ANSWER_LINE.match(text) and ('__' in text or '..' in text or '…' in text):
@@ -108,6 +113,8 @@ def events(path, pages, number_x=None):
             marks, rest = leading_markers(text, styles)
             if not marks:
                 continue
+            if re.match(r'^Q\.?\s?\d', text.strip()) and any(t[0] <= (l['x0'] + l['x1']) / 2 <= t[2] and t[1] <= (l['y0'] + l['y1']) / 2 <= t[3] for t in tables):
+                continue                                   # "Q.5(i)" heading a table's column is not a new part
             if RULE_ONLY.match(rest) and rest.strip():
                 continue                                   # "(i) ______": a slot to write in, not a part
             parens = [m[1] for m in marks if m[0] == 'paren']
@@ -150,7 +157,7 @@ def number_column(path):
     A paper that heads its questions "Question 4" is read by that heading alone, so a numbered list inside a
     question ("1. Wheat  2. Barley") is never taken for a new question.
     """
-    xs = {0: [], 1: [], 2: []}
+    xs = {0: [], 1: [], 2: [], 3: []}
     for p in range(1, page_count(path) + 1):
         L = page_layout(path, p)
         for l in content_lines(L):
@@ -179,7 +186,8 @@ def path_matches(stack, want):
     have = labels(stack)
     if have == want:
         return True
-    return bool(stack) and stack[0][0] != 'number' and have == want[1:]
+    # "(iii) … (iv) …" at the top of a page whose "13." and "(d)" were printed on the page before.
+    return bool(stack) and stack[0][0] != 'number' and len(have) < len(want) and have == want[-len(have):]
 
 
 def trim_answer_space(L, y0, y1):
@@ -244,7 +252,7 @@ def source_path(card, source):
     return corpus_path(source.get('sourceYear') or card['year'], fileid, deferred=deferred)
 
 
-def cut_for(card, source, want=None, last=None, wants_picture=False):
+def cut_for(card, source, want=None, last=None, wants_picture=False, look_back=True):
     """Returns (regions, info) or (None, reason). regions: [(page, [x0, y0, x1, y1])]."""
     path = source_path(card, source)
     if not path or not os.path.exists(path):
@@ -273,6 +281,18 @@ def cut_for(card, source, want=None, last=None, wants_picture=False):
     L_last = page_layout(path, pages[-1])
     own_span = (ev[own]['order'], ev[own]['y0'], ev[stop]['order'] if stop is not None else len(pages) - 1,
                 (ev[stop]['y0'] - 1) if stop is not None else L_last['h'])
+    # "B (30 marks)", "SECTION 3": a heading the numbering does not show ends the part as well.
+    for order in range(own_span[0], own_span[2] + 1):
+        Lp = page_layout(path, pages[order])
+        for l in content_lines(Lp):
+            if not (l['bold'] and len(l['text']) <= 70 and SECTION_HEAD.match(l['text'].strip())):
+                continue
+            if (order, l['y0']) > (ev[final]['order'], ev[final]['y0'] + 6) and (order, l['y0']) < (own_span[2], own_span[3]):
+                own_span = (own_span[0], own_span[1], order, l['y0'] - 1)
+                break
+        else:
+            continue
+        break
     # Heads: for each level above, from that level's marker to its first deeper marker.
     spans = []
     for d in range(1, depth):
@@ -316,14 +336,44 @@ def cut_for(card, source, want=None, last=None, wants_picture=False):
         # The picture a card points at is sometimes printed after the last part ("Study the chart below" … (i) (ii)
         # (iii) … chart). It is the question's, so every part's card needs it: take the nearest figure inside the
         # same numbered question, never one from another question.
-        top = next((i for i in range(own, -1, -1) if 1 in ev[i]['opened']), None)
-        nxt = next((i for i in range(own + 1, len(ev)) if 1 in ev[i]['opened']), None)
-        block = ((ev[top]['order'], ev[top]['y0']) if top is not None else (0, 0),
-                 (ev[nxt]['order'], ev[nxt]['y0'] - 1) if nxt is not None else (len(pages) - 1, L_last['h']))
-        found = nearest_figure(path, pages, block, regions, (ev[own]['order'], ev[own]['y0']))
+        if ev[own]['stack'][0][0] == 'number':
+            top = next((i for i in range(own, -1, -1) if 1 in ev[i]['opened']), None)
+            number = ev[own]['stack'][0][1]
+            # the next question's number is a higher one: "1." under a photograph after question 5 is a caption
+            nxt = next((i for i in range(own + 1, len(ev)) if 1 in ev[i]['opened']
+                        and not (number.isdigit() and ev[i]['stack'][0][1].isdigit() and int(ev[i]['stack'][0][1]) <= int(number))), None)
+            block = ((ev[top]['order'], ev[top]['y0']) if top is not None else (0, 0),
+                     (ev[nxt]['order'], ev[nxt]['y0'] - 1) if nxt is not None else (len(pages) - 1, L_last['h']))
+        else:
+            # No question number on the attached pages: they were attached for this one question, all of them.
+            block = ((0, 0), (len(pages) - 1, L_last['h']))
+        found = nearest_figure(path, pages, block, regions, (ev[own]['order'], ev[own]['y0']), wants_picture)
         if found:
             regions = sorted(regions + [found], key=lambda pr: (pages.index(pr[0]), pr[1][1], pr[1][0]))
             info['mode'] += '+picture'
+        else:
+            # "The picture marked Y on page 15": an attached page with no question on it, only pictures.
+            import sheets
+            marked = {e['order'] for e in ev}
+            extra = []
+            for order, p in enumerate(pages):
+                Lp = page_layout(path, p)
+                if order not in marked and sheets.picture_page(Lp):
+                    extra += [(p, r) for r in sheets.picture_bands(Lp, sheets.pictures(Lp))]
+            if extra:
+                regions = sorted(regions + extra, key=lambda pr: (pages.index(pr[0]), pr[1][1], pr[1][0]))
+                info['mode'] += '+picture page'
+    info['numbered'] = ev[own]['stack'][0][0] == 'number'
+    if wants_picture and look_back and not holds_picture(path, regions):
+        # The attached page holds the card's part, but the picture it points at is printed with the question's
+        # opening on an earlier page that was not attached. Read back, at most three pages, to the question's number.
+        for back in (1, 2, 3):
+            if pages[0] - back < 1:
+                break
+            earlier = cut_for(card, dict(source, pages=list(range(pages[0] - back, pages[0])) + pages), wants_picture=wants_picture, look_back=False)
+            if earlier[0] and earlier[1].get('numbered') and holds_picture(path, earlier[0]):
+                earlier[1]['mode'] += ' (from %d page%s before)' % (back, '' if back == 1 else 's')
+                return earlier
     return regions, info
 
 
@@ -336,13 +386,44 @@ def share_inside(fig, L, r):
     return w * h / area
 
 
-def holds_picture(path, regions):
-    """A figure (photograph, chart, diagram, printed table) sits, nearly whole, inside the cut."""
+def holds_picture(path, regions, prose=True):
+    """A figure (photograph, chart, diagram, printed table) sits, nearly whole, inside the cut.
+
+    prose=False leaves out a framed paragraph: reading, not something to look at.
+    """
     for p, r in regions:
         L = page_layout(path, p)
-        if any(share_inside(f, L, r) >= 0.7 for f in figures(L)):
+        if any(share_inside(f, L, r) >= 0.7 and (prose or not fact['prose']) for f, fact in zip(figures(L), figure_facts(L))):
             return True
     return False
+
+
+NAMES_A_PICTURE = re.compile(r'\b(?:photographs?|photos?|pictures?|images?|maps?|graphs?|charts?|diagrams?|illustrations?|cartoons?|drawings?|'
+                             r'infographics?|posters?|fig(?:ure|\.)\s*\d+|table (?:below|above|shows?|gives?|contains?)|(?:following|this) table)\b', re.I)
+
+
+def new_to_the_card(card, path, regions):
+    """How many words and numbers inside the cut's figures the card's own words do not carry.
+
+    A table the card already retells, or a framed paragraph it quotes in full, adds nothing on the card; a chart's
+    labels and a table's figures that the card never mentions are what the student cannot see without it.
+    """
+    mine = ' '.join([str(card.get(k) or '') for k in ('stem', 'questionText')] + [str(x) for x in (card.get('questionChoices') or [])])
+    have = set(re.findall(r'[0-9A-Za-zÀ-ÿ]+', mine.lower()))
+    exact = set(re.findall(r'[0-9A-Za-zÀ-ÿ]+', mine))
+    novel = total = 0
+    for p, r in regions:
+        L = page_layout(path, p)
+        for f, fact in zip(figures(L), figure_facts(L)):
+            if fact['prose'] or share_inside(f, L, r) < 0.7:
+                continue
+            if fact['image'] and len(re.findall(r'[0-9A-Za-zÀ-ÿ]+', fact['words'])) < 2:
+                continue                                   # a photograph with no labels of its own
+            for token in re.findall(r'[0-9A-Za-zÀ-ÿ]+', fact['words']):
+                total += 1
+                if (token not in exact) if len(token) == 1 else (token.lower() not in have):
+                    novel += 1
+    return novel, total
 
 
 def figure_region(L, f, pad=3):
@@ -367,9 +448,22 @@ def side_figures(path, regions):
                 continue                                   # not in this band, or whole inside it
             beside = [l for l in content_lines(L) if l['y1'] > max(f[1], y0) and l['y0'] < min(f[3], y1)
                       and not (f[0] - 2 <= (l['x0'] + l['x1']) / 2 <= f[2] + 2 and f[1] - 2 <= (l['y0'] + l['y1']) / 2 <= f[3] + 2)]
-            if not beside:
-                continue
             piece = pieces[-1]
+            if not beside:
+                # The band's edge only nicks the figure (the rim of the next part's frame, the foot of the picture
+                # above): move the edge off it. A ruled table that starts in the band and runs past its foot is the
+                # question's own, cut short by a row that reads like a marker: take it to its end.
+                over = min(f[3], piece[3]) - max(f[1], piece[1])
+                if over <= 0:
+                    continue
+                if over < 0.3 * (f[3] - f[1]):
+                    if f[1] > piece[1] + 6 and f[3] > piece[3]:
+                        piece[3] = f[1] - 2
+                    elif f[3] < piece[3] - 6 and f[1] < piece[1]:
+                        piece[1] = f[3] + 2
+                elif f[1] >= piece[1] - 2 and f[3] > piece[3] and f[3] - piece[3] < 0.25 * h:
+                    piece[3] = min(f[3] + 3, page_floor(L) - 1)
+                continue
             if f[0] >= max(l['x1'] for l in beside) - 4:
                 cut = ('right', f[0] - 5)
             elif f[2] <= min(l['x0'] for l in beside) + 4:
@@ -378,12 +472,14 @@ def side_figures(path, regions):
                 continue                                   # the text runs across the figure's columns: leave the band be
             top = max(min(f[1] - 2, min(l['y0'] for l in beside) - 1.5), piece[1])
             upper = [piece[0], piece[1], piece[2], top] if top - piece[1] > 6 else None
-            lower = [piece[0], top, piece[2], piece[3]]
+            foot = min(piece[3], f[3] + 2)
+            lower = [piece[0], top, piece[2], foot]
             if cut[0] == 'right':
                 lower[2] = min(lower[2], cut[1])
             else:
                 lower[0] = max(lower[0], cut[1])
-            pieces = pieces[:-1] + ([upper] if upper else []) + [lower]
+            rest = [piece[0], foot, piece[2], piece[3]] if piece[3] - foot > 6 else None    # full width again under the figure
+            pieces = pieces[:-1] + ([upper] if upper else []) + [lower] + ([rest] if rest else [])
             extra.append(figure_region(L, f))
             any_beside = True
         for q in pieces:
@@ -394,22 +490,84 @@ def side_figures(path, regions):
     return out, any_beside
 
 
-def nearest_figure(path, pages, block, regions, own_at):
-    """The figure inside the question's block, not yet in the cut, nearest the card's own part: (page, region)."""
+def nearest_figure(path, pages, block, regions, own_at, kind='picture'):
+    """The figure inside the question's block, not yet in the cut, nearest the card's own part: (page, region).
+
+    Figures that sit side by side are one (two rectangles of a scale drawing, a graph and its key). A card whose
+    words name a table is given a ruled table before a drawing, and the other way round.
+    """
     best = None
     for order in range(block[0][0], block[1][0] + 1):
         L = page_layout(path, pages[order])
         lo = block[0][1] if order == block[0][0] else 0
         hi = block[1][1] if order == block[1][0] else L['h']
-        for f in figures(L):
-            if f[1] < lo - 2 or f[3] > hi + 2:
-                continue
+        bands = []
+        for f, fact in sorted(zip(figures(L), figure_facts(L)), key=lambda ff: ff[0][1]):
+            if not (lo <= (f[1] + f[3]) / 2 <= hi) or fact['prose']:
+                continue                                   # a figure belongs to the block its middle is in
             if any(p == pages[order] and share_inside(f, L, r) >= 0.7 for p, r in regions):
                 continue
-            distance = abs(order - own_at[0]) * 2000 + abs(f[1] - own_at[1])
-            if best is None or distance < best[0]:
-                best = (distance, (pages[order], figure_region(L, f)))
+            table = fact['boxy'] and not fact['image']
+            if bands and f[1] <= bands[-1][0][3] - 4 and bands[-1][1] == table:
+                q = bands[-1][0]
+                bands[-1][0] = [min(q[0], f[0]), q[1], max(q[2], f[2]), max(q[3], f[3])]
+            else:
+                bands.append([list(f), table])
+        for f, table in bands:
+            if (f[2] - f[0]) * (f[3] - f[1]) < 2500:
+                continue
+            # distance in reading order, with a page turn counted as a page
+            distance = abs((order - own_at[0]) * L['h'] + (f[1] - own_at[1]))
+            wrong_kind = 1 if (kind == 'table') != table else 0
+            if best is None or (wrong_kind, distance) < best[0]:
+                best = ((wrong_kind, distance), (pages[order], figure_region(L, f)))
     return best[1] if best else None
+
+
+NAMED_FIGURE = re.compile(r'\b(Figure|Fig\.|Photograph|Photo|Image|Picture|Diagram|Table|Map|Graph|Chart|Illustration)s?\s+([A-Z]|\d{1,2})\b')
+
+
+def figure_name(kind, label):
+    kind = kind.lower().rstrip('.')
+    return ('figure' if kind == 'fig' else 'photograph' if kind == 'photo' else kind, label)
+
+
+def named_figures(card, path, pages, regions, reach=10):
+    """Figures the card names ("Figure 5", "Table 2") that the cut does not hold, found by their printed caption
+    elsewhere in the same paper: a case study's figures are printed pages before the questions on them.
+    [(page, region)], the figure with its caption."""
+    words = ' '.join(str(card.get(k) or '') for k in ('stem', 'questionText'))
+    names = {figure_name(m.group(1), m.group(2)) for m in NAMED_FIGURE.finditer(words) if m.group(0)[0].isupper()}
+    if not names:
+        return []
+    found = {}
+    total = page_count(path)
+    for p in range(max(1, min(pages) - reach), min(total, max(pages) + 2) + 1):
+        L = page_layout(path, p)
+        figs = [f for f, fact in zip(figures(L), figure_facts(L)) if not fact['prose'] and (f[2] - f[0]) * (f[3] - f[1]) >= 5000]
+        for l in content_lines(L):
+            m = NAMED_FIGURE.match(l['text'].strip())
+            if not m:
+                continue
+            name = figure_name(m.group(1), m.group(2))
+            if name not in names:
+                continue
+            cx = (l['x0'] + l['x1']) / 2
+            near = None
+            for f in figs:
+                dy = max(f[1] - l['y1'], l['y0'] - f[3], 0)
+                dx = max(f[0] - cx, cx - f[2], 0)
+                if dy <= 40 and dx <= 30 and (near is None or dy + dx < near[0]):
+                    near = (dy + dx, f)
+            if not near:
+                continue
+            f = near[1]
+            box = [min(f[0], l['x0']), min(f[1], l['y0']), max(f[2], l['x1']), max(f[3], l['y1'])]
+            inside = any(q == p and r[1] * L['h'] <= (l['y0'] + l['y1']) / 2 <= r[3] * L['h'] for q, r in regions)
+            gap = abs(p - min(pages))
+            if name not in found or (inside, gap) < found[name][0]:
+                found[name] = ((inside, gap), None if inside else (p, figure_region(L, box, pad=4)))
+    return [hit for _, hit in found.values() if hit]
 
 
 def precision(card, body):
@@ -429,6 +587,9 @@ def measure(card, regions, info):
     info.update(ask=round(recall(card['questionText'], body), 2), stem=round(recall(card.get('stem') or '', body), 2),
                 images=imgs, drawn_area=round(area), height=round(sum(r[3] - r[1] for _, r in regions), 3),
                 mine=round(precision(card, body), 2), picture=holds_picture(info['path'], regions))
+    info['novel'], info['figure_words'] = new_to_the_card(card, info['path'], regions)
+    # The printed question's own words name a picture and the cut holds one: the second way a card is found.
+    info['names_picture'] = bool(NAMES_A_PICTURE.search(body)) and holds_picture(info['path'], regions, prose=False)
     return info
 
 
@@ -436,13 +597,38 @@ def cuts_for_card(card, fault=None, min_ask=0.6):
     """For build.py: [(source index, [(page, r)], info)] for each attached PDF page-set of this card with no cut yet."""
     out = []
     sources = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
+    choice = PAGE_CHOICES.get(card['id'])
     for index, source in enumerate(sources):
         if not source or source.get('displayInline') or source.get('regions') or not source.get('pages'):
             continue
-        regions, info = cut_for(card, source, wants_picture=bool(fault and fault.get('kind') in ('picture', 'table')))
+        if choice and choice.get('source', 0) == index:
+            path = source_path(card, source)
+            if choice.get('regions') or choice.get('whole'):
+                if choice.get('regions'):
+                    regions = [(r[0], list(r[1:])) for r in choice['regions']]
+                else:
+                    pages = choice['pages']
+                    regions = spans_to_regions(path, pages, [(0, 0, len(pages) - 1, page_layout(path, pages[-1])['h'])])
+                out.append((index, regions, measure(card, regions, dict(path=path, mode='read off the paper', own=choice['why'][:60]))))
+                continue
+            source = dict(source, pages=choice['pages'])
+        kind = (fault or {}).get('kind') if (fault or {}).get('kind') in ('picture', 'table') else False
+        # A card that names its figure ("Figure 5") is given that figure, found by its caption, before any nearby one.
+        names = bool(fault) and any(m.group(0)[0].isupper() for m in NAMED_FIGURE.finditer(' '.join(str(card.get(k) or '') for k in ('stem', 'questionText'))))
+        regions, info = cut_for(card, source, wants_picture=False if names else kind)
         if not regions:
             out.append((index, None, dict(fail=info)))
             continue
+        if names:
+            named = named_figures(card, info['path'], sorted({p for p, _ in regions}), regions)
+            if named:
+                regions = sorted(named, key=lambda pr: (pr[0], pr[1][1])) + regions
+                info['mode'] += '+named figure'
+            elif kind and not holds_picture(info['path'], regions):
+                regions, info = cut_for(card, source, wants_picture=kind)
+        if choice and choice.get('source', 0) == index and choice.get('add'):
+            regions = sorted([(r[0], list(r[1:])) for r in choice['add']] + regions, key=lambda pr: (pr[0], pr[1][1]))
+            info['mode'] += '+read off the paper'
         info = measure(card, regions, info)
         if info['ask'] < min_ask:
             out.append((index, None, dict(fail='own words not in the cut (%.2f)' % info['ask'], own=info['own'])))

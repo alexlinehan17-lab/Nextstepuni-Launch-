@@ -1,0 +1,150 @@
+{
+  "_what": "The few cards whose own picture the rules cannot reach, each read off the paper. See choices.py for the three forms.",
+  "de-2012-ol-at-b": {
+    "pages": [
+      11
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2013-ol-at-b": {
+    "pages": [
+      11
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2023-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2024-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2025-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "de-2026-ol-at-b": {
+    "pages": [
+      15
+    ],
+    "whole": true,
+    "why": "Part (b) and its advertisement fill this page; the page before is part (a) with its own pictures."
+  },
+  "ru-2026-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2025-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2024-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2022-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2018-hl-sd": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "Question 3 (the news items and their table) fills this page; it is printed in two columns, Irish and English, which the part reader cannot follow."
+  },
+  "ru-2022-hl-la1-ii": {
+    "pages": [
+      5
+    ],
+    "why": "The table of words to match is on this page; the pages before hold the text and the answer boxes of other parts."
+  },
+  "it-2024-ol-b3-1": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-2-a": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-3": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "it-2024-ol-b3-4-a": {
+    "pages": [
+      10
+    ],
+    "whole": true,
+    "why": "The four advertisements A to D of question 3 fill this page; the questions on them are printed on the next page."
+  },
+  "english-2012-ol-p1-t3-a-i": {
+    "regions": [
+      [
+        6,
+        0.53,
+        0.497,
+        0.935,
+        0.939
+      ]
+    ],
+    "why": "IMAGE 1 is the framed panel of words in the text's right-hand column; measured from the panel's own frame."
+  },
+  "english-2012-ol-p1-t3-a-iii-a": {
+    "regions": [
+      [
+        6,
+        0.53,
+        0.497,
+        0.935,
+        0.939
+      ]
+    ],
+    "why": "IMAGE 1 is the framed panel of words in the text's right-hand column; measured from the panel's own frame."
+  },
+  "english-2012-ol-p1-t3-a-iii-b": {
+    "regions": [
+      [
+        6,
+        0.165,
+        0.062,
+        0.81,
+        0.124
+      ]
+    ],
+    "why": "The Google logo stands in the text's heading; measured from the logo and the heading line beside it."
+  }
+}

@@ -12,7 +12,8 @@ const READING = String.raw`(?:passages?|extracts?|texts?|articles?|documents?|so
 const WHERE = String.raw`(?:above|below|opposite|overleaf|alongside|on (?:the )?(?:next|previous|opposite|following|facing|right|left) (?:page|side)|on the (?:right|left)|on page \d+|on pages? \d+)`;
 const PLACE = String.raw`(?:${WHERE}|shown|provided|supplied|attached|accompanying|printed)`;
 const DET = String.raw`(?:the|this|these|each|both|following|accompanying|same|that|those)`;
-const UPTO3 = String.raw`(?:[\w’'/:,.-]+\s+){0,4}?`;
+// Up to four words between, never across the end of a sentence ("based on the audio. Name four images").
+const UPTO3 = String.raw`(?:[\w’'/:,-]+(?:\.[\w’'/:,-]+)*\s+){0,4}?`;
 
 // The student makes it: "Draw a labelled diagram", "with the aid of a sketch", "on your graph". Not a pointer.
 const MAKES = new RegExp(String.raw`\b(?:draw(?:ing|n)?|sketch(?:ing)?|construct(?:ing)?|make|create|design|plot|produce|prepare|provide|include|add|using|use|uses?d?|with(?: the (?:aid|help|use) of)?|by means of|in the form of|aid of|help of|means of|illustrate(?:d)? (?:your answer )?(?:with|by|using)|supported? by|accompanied by|refer(?:ring)? to|reference to|such as|e\.g\.|and|or|label(?:led)?)\s+(?:(?:a|an|your|your own|suitable|appropriate|relevant|one|two|three|any|neat|simple|clear|labelled|labeled|annotated|well[- ]labelled|fully[- ]labelled|rough|freehand|large|or|and)\s+){1,5}(?:[\w-]+\s+){0,2}?(${PICTURE_BY_PLACE}|${TABLE})`, 'gi');
@@ -87,7 +88,11 @@ const stemOf = noun => noun.toLowerCase().replace(/(?:es|s)$/, '');
  * question page under the same kind ("Official question page"); that is a page of the paper, not a picture document.
  */
 export const isPictureDocument = source => source.kind === 'source-illustration'
-  && !/question page|\b(?:english|irish) question\b|original question/i.test(`${source.label} ${source.title}`);
+  && !/question page|\b(?:english|irish) question\b|original question/i.test(`${source.label} ${source.title}`)
+  && !isLegend(source);
+
+/** A map's key is looked up, not looked at: it keeps its button beside the map on the card (Alex's options page, 4 Dec 2026). */
+export const isLegend = source => /\blegend\b|\bkey to symbols\b/i.test(`${source.label} ${source.title}`);
 
 const isScheme = source => source.documentKind === 'scheme' || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
 

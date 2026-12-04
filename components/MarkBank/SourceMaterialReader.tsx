@@ -24,6 +24,7 @@ import { createPortal } from 'react-dom';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import type { CardSourceMaterial } from '../../types/markBank';
 import CropView from '../PaperTrail/CropView';
+import { figureUrl } from '../../utils/figureUrl';
 import { extractQuestionText } from '../PaperTrail/questionText';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
@@ -123,6 +124,31 @@ function reviewedTranscript(text: string, phrases: string[] = []): React.ReactNo
   return parts;
 }
 
+/**
+ * A page of a picture sheet drawn from its light picture: whole, or cut to the card's own regions. The box takes
+ * its shape from the picture's known size, so the card does not jump when the picture arrives.
+ */
+const PreviewCuts: React.FC<{
+  preview: { src: string; w: number; h: number };
+  regions: Array<{ p: number; r?: [number, number, number, number] }>;
+  alt: string;
+}> = ({ preview, regions, alt }) => (
+  <>
+    {regions.map((region, index) => {
+      const [x0, y0, x1, y1] = region.r ?? [0, 0, 1, 1];
+      const width = Math.max(x1 - x0, 0.01);
+      const height = Math.max(y1 - y0, 0.01);
+      return (
+        <div key={index} className="mb-printed-source-preview"
+          style={{ position: 'relative', overflow: 'hidden', width: '100%', aspectRatio: `${preview.w * width} / ${preview.h * height}` }}>
+          <img src={figureUrl(preview.src)} alt={index === 0 ? alt : ''} loading="lazy" decoding="async" draggable={false}
+            style={{ position: 'absolute', maxWidth: 'none', width: `${100 / width}%`, height: 'auto', left: `${(-x0 / width) * 100}%`, top: `${(-y0 / height) * 100}%` }} />
+        </div>
+      );
+    })}
+  </>
+);
+
 const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
@@ -202,7 +228,10 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     setOpen(true);
   }, [failed]);
 
-  const needsPdf = open || embedded;
+  // A heavy picture sheet is drawn on the card from its light picture; the file itself is fetched on Enlarge.
+  const previews = embedded ? source.previewImages : undefined;
+  const allPreviewed = Boolean(previews) && source.pages.every(page => previews?.[page]);
+  const needsPdf = open || (embedded && !allPreviewed);
   useEffect(() => {
     if (!needsPdf || isImage || isSupplementary || isLinked) return;
     let cancelled = false;
@@ -576,7 +605,8 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
           {source.pages.map((page, index) => (
             <div key={page} className="mb-printed-source-page">
               {source.pages.length > 1 && <p>PDF page {page} · {index + 1} of {source.pages.length}</p>}
-              {failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
+              {previews?.[page] ? <PreviewCuts preview={previews[page]} regions={regions[index]} alt={pageAriaLabel(page)} />
+                : failed ? <p role="status">The printed page could not load. Use Enlarge printed pages to retry.</p>
                 : isImage ? <img key={loadAttempt} src={url} alt={pageAriaLabel(page)} style={{ width: '100%', height: 'auto' }} onError={() => setFailed(true)} />
                 : pdf ? <CropView pdf={pdf} region={regions[index]} rotation={source.pageRotations?.[page] ?? 0}
                     ariaLabel={pageAriaLabel} responsive maxWidth={1200}
