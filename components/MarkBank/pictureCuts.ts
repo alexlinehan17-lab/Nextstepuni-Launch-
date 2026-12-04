@@ -30,7 +30,10 @@ export type PictureCut = [number, number, number, number, number];
 export interface PictureCuts {
   /** Every distinct cut in the subject; cards point into this list. */
   cuts: PictureCut[];
-  /** card id -> [source index, cut indexes][]; source 0 is `sourceMaterial`, 1.. are `additionalSourceMaterials`. */
+  /**
+   * card id -> [source index, cut indexes][]; source 0 is `sourceMaterial`, 1.. are `additionalSourceMaterials`.
+   * An empty cut list means: draw this source on the card as it stands.
+   */
   cards: Record<string, Array<[number, number[]]>>;
 }
 
@@ -47,6 +50,9 @@ export async function loadPictureCuts(subjectId: string): Promise<PictureCuts | 
 }
 
 function cutSource(source: CardSourceMaterial, cuts: PictureCut[]): CardSourceMaterial {
+  // No cut listed: the source is already exactly the card's own material (its author gave it its own
+  // regions, or it is one whole picture sheet). It only moves from behind the button onto the card.
+  if (!cuts.length) return { ...source, displayInline: true };
   const pages = [...new Set(cuts.map(cut => cut[0]))];
   return {
     ...source,
@@ -65,7 +71,7 @@ export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts
     const next = { ...card };
     for (const [index, cutIndexes] of entry) {
       const cuts = cutIndexes.map(i => data.cuts[i]).filter(Boolean);
-      if (!cuts.length) continue;
+      if (cuts.length !== cutIndexes.length) continue;
       if (index === 0) {
         if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts);
       } else if (next.additionalSourceMaterials?.[index - 1]) {

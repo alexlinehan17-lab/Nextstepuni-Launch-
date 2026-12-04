@@ -60,8 +60,24 @@ def markers(layout, patterns, column=None, tolerance=9, between=None, bold=False
     return out
 
 
+def page_floor(layout):
+    """Where the page's foot begins: the top of its running footer (words, page number, barcode), else the page end."""
+    if 'floor' in layout:
+        return layout['floor']
+    h = layout['h']
+    tops = [l['y0'] for l in layout['lines'] if l['y0'] > h * 0.88 and is_footer(l, layout)]
+    floor = min(tops) if tops else h
+    # a barcode or a rule set beside the footer belongs to it
+    for b in layout['images']:
+        if b[1] > h * 0.88 and (b[3] - b[1]) < 40 and tops:
+            floor = min(floor, b[1])
+    layout['floor'] = floor
+    return floor
+
+
 def ink_in_band(layout, y0, y1, min_drawing=6):
     """Bounding box of everything printed inside the band (text, pictures, drawn graphics), or None."""
+    y1 = min(y1, page_floor(layout) - 1)
     boxes = []
     for l in content_lines(layout):
         if l['y1'] > y0 + 1 and l['y0'] < y1 - 1 and l['y0'] >= y0 - 2:
@@ -78,6 +94,68 @@ def ink_in_band(layout, y0, y1, min_drawing=6):
     if not boxes:
         return None
     return (min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes))
+
+
+def blank_grids(layout):
+    """Boxes of light-grey ruling with nothing printed in them: the space a candidate writes in.
+
+    Maths booklets print one under every part, often taller than the question. A grid that carries a diagram, axis
+    numbers or any words is the figure itself and is never returned.
+    """
+    if 'blank_grids' in layout:
+        return layout['blank_grids']
+    grey = [b for b in layout['drawings'] if len(b) > 4 and b[4]]
+    groups = []
+    for b in sorted(grey, key=lambda b: (b[1], b[0])):
+        for g in groups:
+            if b[0] <= g[2] + 3 and b[2] >= g[0] - 3 and b[1] <= g[3] + 3 and b[3] >= g[1] - 3:
+                g[0], g[1], g[2], g[3], g[4] = min(g[0], b[0]), min(g[1], b[1]), max(g[2], b[2]), max(g[3], b[3]), g[4] + 1
+                break
+        else:
+            groups.append([b[0], b[1], b[2], b[3], 1])
+    # groups that touch after growing
+    merged = True
+    while merged:
+        merged = False
+        for i in range(len(groups)):
+            for j in range(i + 1, len(groups)):
+                a, b = groups[i], groups[j]
+                if b[0] <= a[2] + 3 and b[2] >= a[0] - 3 and b[1] <= a[3] + 3 and b[3] >= a[1] - 3:
+                    groups[i] = [min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]), a[4] + b[4]]
+                    del groups[j]
+                    merged = True
+                    break
+            if merged:
+                break
+    out = []
+    for x0, y0, x1, y1, n in groups:
+        if x1 - x0 < 150 or y1 - y0 < 36 or n < 4:
+            continue
+        inside = lambda bx0, by0, bx1, by1: bx0 > x0 + 2 and bx1 < x1 - 2 and by0 > y0 + 2 and by1 < y1 - 2
+        if any(len(l['text'].strip()) > 1 and x0 - 2 < (l['x0'] + l['x1']) / 2 < x1 + 2 and y0 - 2 < (l['y0'] + l['y1']) / 2 < y1 + 2 for l in layout['lines']):
+            continue
+        if any(b[2] > x0 and b[0] < x1 and b[3] > y0 and b[1] < y1 for b in layout['images']):
+            continue
+        if any(not (len(b) > 4 and b[4]) and inside(b[0], b[1], b[2], b[3]) and (b[2] - b[0] > 6 or b[3] - b[1] > 6) for b in layout['drawings']):
+            continue
+        out.append((x0, y0, x1, y1))
+    layout['blank_grids'] = out
+    return out
+
+
+def without_blank_grids(layout, y0, y1):
+    """The band [y0, y1] as the sub-bands left once the wide blank grids inside it are taken out."""
+    ink = ink_in_band(layout, 0, layout['h'])
+    width = (ink[2] - ink[0]) if ink else layout['w']
+    cuts = sorted((g[1], g[3]) for g in blank_grids(layout) if g[1] >= y0 - 2 and g[3] <= y1 + 2 and (g[2] - g[0]) >= width * 0.7)
+    bands, at = [], y0
+    for a, b in cuts:
+        if a - 2 > at + 3:
+            bands.append((at, a - 2))
+        at = max(at, b + 2)
+    if y1 > at + 3:
+        bands.append((at, y1))
+    return bands
 
 
 def band_region(layout, y0, y1, pad=7, full_width=True):

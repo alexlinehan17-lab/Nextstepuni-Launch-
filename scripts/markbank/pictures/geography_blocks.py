@@ -7,7 +7,7 @@ and its own sub-part, not the sibling sub-parts, which are other cards (CARD-STA
 """
 import json, os, re, sys, collections, functools
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from layout import page_layout, corpus_path, open_doc
+from layout import page_layout, corpus_path, page_count
 from blocks import markers, matches, dominant_column, band_region, pictures_in, text_in, recall, content_lines
 
 P1 = [('q', re.compile(r'^(\d{1,2})\.(?:\s|$)'))]
@@ -20,7 +20,7 @@ REF = re.compile(r'Q(\d+)([A-D])?((?:\([ivx]+\))?)((?:\([a-h]\))?)')
 def columns(path):
     """Where this paper hangs its question numbers: one column per kind of marker, read from every page."""
     xs = collections.defaultdict(list)
-    for p in range(1, len(open_doc(path)) + 1):
+    for p in range(1, page_count(path) + 1):
         L = page_layout(path, p)
         for k in matches(L, P1 + P2, bold=True):
             xs[k['kind']].append(k['x0'])
@@ -93,7 +93,7 @@ def cut_for(card, source):
     subs = subparts(L, y0, y1, me['x0'])
     # Does the block run on to the next page? Only when no level-one marker closes it on this page.
     cont = None
-    if nxt is None and page < len(open_doc(path)):
+    if nxt is None and page < page_count(path):
         L2 = page_layout(path, page + 1)
         ms2 = level_one(L2, part, path)
         top = min((l['y0'] for l in content_lines(L2)), default=None)
@@ -149,7 +149,7 @@ def cut_for(card, source):
     return regions, info
 
 
-def cuts_for_card(card):
+def cuts_for_card(card, fault=None):
     """For build.py: [(source index, [(page, r)], info)] for this card's attached question page."""
     sm = card.get('sourceMaterial')
     if not sm or not sm['label'].startswith('PART') or len(sm['pages']) != 1 or sm.get('regions'):

@@ -3,7 +3,7 @@
 Used by the card-picture tools (scripts/markbank/pictures/) to find a question's own block on a printed page.
 Nothing here types or redraws exam content: it only measures where the paper's own print sits.
 """
-import os, re, functools
+import functools, gzip, hashlib, json, os, re, subprocess, sys, tempfile
 import fitz
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -17,45 +17,93 @@ def corpus_path(year, fileid, deferred=False, scheme=False):
     deferred = deferred or name.replace('.pdf', '').endswith('-deferred')
     name = name.replace('-deferred', '')
     folder = ('deferredmarkingschemes' if scheme else 'deferredexams') if deferred else ('markingschemes' if scheme else 'exampapers')
-    return os.path.join(CORPUS, folder, str(year), name)
+    path = os.path.join(CORPUS, folder, str(year), name)
+    # A few sheets the app serves are not in the harvested corpus (Art 2015-2017 illustration sheets, the 2024 and
+    # 2025 Geography map PDFs): MARKBANK_PICTURES_EXTRA names a second folder, laid out the same way, to look in.
+    extra = os.environ.get('MARKBANK_PICTURES_EXTRA')
+    if extra and not os.path.exists(path) and os.path.exists(os.path.join(extra, folder, str(year), name)):
+        return os.path.join(extra, folder, str(year), name)
+    return path
 
 
-@functools.lru_cache(maxsize=24)
 def open_doc(path):
+    """The PDF itself, for drawing a cut (render.py). Measuring goes through page_layout, which never opens it here."""
     return fitz.open(path)
 
 
+CACHE = os.environ.get('MARKBANK_PICTURES_CACHE') or os.path.join(tempfile.gettempdir(), 'markbank-pictures-layout')
+
+
+def _cache_file(path):
+    st = os.stat(path)
+    key = hashlib.sha1(('%s|%d|%d|v4' % (os.path.realpath(path), st.st_size, int(st.st_mtime))).encode()).hexdigest()
+    return os.path.join(CACHE, key + '.json.gz')
+
+
+@functools.lru_cache(maxsize=160)
+def _doc_layouts(path):
+    """Every page of one document, read once in a process of its own and kept on disk.
+
+    MuPDF 1.26 now and then corrupts its heap while reading text from these papers and takes the whole process down
+    (a trap inside fz_show_glyph_aux, seen 4 December 2026). Reading one document per short-lived process and
+    trying again when it dies keeps one bad read from killing a run over thousands of cards.
+    """
+    out = _cache_file(path)
+    if not os.path.exists(out):
+        os.makedirs(CACHE, exist_ok=True)
+        for attempt in range(6):
+            done = subprocess.run([sys.executable, os.path.abspath(__file__), '--extract', path, out + '.part'], capture_output=True)
+            if done.returncode == 0 and os.path.exists(out + '.part'):
+                os.replace(out + '.part', out)
+                break
+        else:
+            raise RuntimeError('could not read %s after 6 tries: %s' % (path, done.stderr.decode()[-300:]))
+    with gzip.open(out, 'rt') as f:
+        return json.load(f)
+
+
+def page_count(path):
+    return len(_doc_layouts(path))
+
+
 def _key(line, h):
-    return (re.sub(r'\d+', '#', line['text'].strip().lower()), round(line['y0'] / h, 2))
+    return (re.sub(r'\s+', ' ', re.sub(r'\d+', '#', line['text'].strip().lower())), round(line['y0'] / h, 2))
 
 
-@functools.lru_cache(maxsize=64)
+@functools.lru_cache(maxsize=160)
 def furniture(path):
     """Running headers and footers: the same words (numbers aside) at the same height on many pages."""
-    doc = open_doc(path)
-    n = len(doc)
+    pages = _doc_layouts(path)
+    n = len(pages)
     seen = {}
-    for i in range(n):
-        L = _page_layout(path, i + 1)
+    for i, L in enumerate(pages):
         for l in L['lines']:
             if l['y0'] > L['h'] * 0.9 or l['y1'] < L['h'] * 0.085:
                 seen.setdefault(_key(l, L['h']), set()).add(i)
     need = max(3, int(n * 0.4))
-    return frozenset(k for k, pages in seen.items() if len(pages) >= need)
+    return frozenset(k for k, where in seen.items() if len(where) >= need)
 
 
 def page_layout(path, pageno):
     """One-based page. dict(w, h, lines, images, drawings) in PDF points; each line says if it is a running header or footer."""
-    L = _page_layout(path, pageno)
-    f = furniture(path)
-    for l in L['lines']:
-        l['furniture'] = _key(l, L['h']) in f
+    L = _doc_layouts(path)[pageno - 1]
+    if 'marked' not in L:
+        f = furniture(path)
+        for l in L['lines']:
+            l['furniture'] = _key(l, L['h']) in f
+        L['marked'] = True
     return L
 
 
-@functools.lru_cache(maxsize=4096)
-def _page_layout(path, pageno):
-    doc = open_doc(path)
+def _light_grey(drawing):
+    for key in ('fill', 'color'):
+        c = drawing.get(key)
+        if c and len(c) == 3 and min(c) >= 0.55 and max(c) - min(c) < 0.05 and min(c) < 0.999:
+            return True
+    return False
+
+
+def _read_page(doc, pageno):
     page = doc[pageno - 1]
     rect = page.rect
     lines = []
@@ -91,12 +139,24 @@ def _page_layout(path, pageno):
         r = d.get('rect')
         if r is None:
             continue
-        drawings.append((r.x0, r.y0, r.x1, r.y1))
+        # The fifth value says the stroke is light grey: the ruling of a box to write in (blocks.blank_grids).
+        drawings.append((r.x0, r.y0, r.x1, r.y1, 1 if _light_grey(d) else 0))
     return dict(w=rect.width, h=rect.height, lines=merged, images=images, drawings=drawings, rotation=page.rotation)
 
 
+
+
+def _extract(path, out):
+    doc = fitz.open(path)
+    pages = [_read_page(doc, i + 1) for i in range(len(doc))]
+    with gzip.open(out, 'wt') as f:
+        json.dump(pages, f, separators=(',', ':'))
+
+
 if __name__ == '__main__':
-    import sys
+    if sys.argv[1] == '--extract':
+        _extract(sys.argv[2], sys.argv[3])
+        sys.exit(0)
     path, pages = sys.argv[1], [int(p) for p in sys.argv[2:]]
     for p in pages:
         L = page_layout(path, p)
