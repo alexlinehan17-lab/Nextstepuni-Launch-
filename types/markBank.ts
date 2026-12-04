@@ -341,6 +341,24 @@ export interface LinkedReading {
 export interface CardSourceMaterial {
   /** Source-reviewed content displayed on the card; scheme content waits for reveal. */
   displayInline?: boolean;
+  /**
+   * PDF page -> a light picture of that whole page, for a picture sheet whose file is too heavy to fetch just to
+   * draw it on a card (an Art illustration sheet is 9 to 15 MB). The card draws the picture (cut to `regions` when
+   * there are any); Enlarge still opens the file itself. Set by pictureCuts.ts from cards/pictures/<subject>.json.
+   */
+  previewImages?: Record<number, { src: string; w: number; h: number }>;
+  /**
+   * Set by pictureCuts.ts on a source it moved onto the card: a measured cut of the printed page. It sits under the
+   * card's own words (Alex, 4 December 2026: the picture under the question's words), unless it is `printedWords`.
+   */
+  onCardCut?: boolean;
+  /**
+   * Set by pictureCuts.ts on an on-card cut that prints every word the card types (the build checks it word by word):
+   * the printed extract stands in place of the typed words, as a Mathematics printed question does (Alex, 4 December
+   * 2026: "There is no need to show the text AND the Pic - just the pic is perfect. That actually goes for all of
+   * them"). The typed words stay for screen readers.
+   */
+  printedWords?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;

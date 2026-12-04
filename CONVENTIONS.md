@@ -465,6 +465,55 @@ move.
 
 ---
 
+## 10c. Mark Bank pictures — what a question points at is on the card
+
+Alex, 4 December 2026: "what a question needs in order to be answered is visible on the card, with the question,
+before the student answers." A card whose words send the student to a printed picture, map, graph, diagram or table
+("the photographs above", "Examine the table", "Figure 3") shows that part of the SEC paper under its own words. It
+is never behind a button, never redrawn or retyped, and never includes a neighbouring question.
+
+- **How it gets there.** Authored cards are not edited. `scripts/markbank/pictures/build.py` reads each card's
+  attached printed page, measures the card's own question on it and writes one generated file per subject,
+  `components/MarkBank/cards/pictures/<subject>.json` (registered in `cards/pictures/index.ts`). `loadCards`
+  (`deck.ts`) lays the cuts over the authored cards with `withPictureCuts` (`pictureCuts.ts`); a cut source carries
+  `displayInline` and `onCardCut` and the session screen draws it under the question's words. Never edit a cut file by
+  hand; a marking-scheme source is never cut.
+- **After authoring or changing a card that points at something printed** (or changing a card's `questionRef`, paper
+  or attached pages), run, where the paper corpus is:
+  `python3 scripts/markbank/pictures/build.py --subject <subject>` then `python3 scripts/markbank/pictures/verify.py`,
+  and commit what they write. `test/markBankPicturesOnCard.test.ts` fails until you do: it names the card, or says
+  the subject's cuts were measured from cards that have since changed.
+- **The two checks.** The test reads the decks the app loads (`pointsAt.mjs` is the wording check). `verify.py` reads
+  the printed pages: every attached page is in the paper store, every cut is on a page that exists, and no cut holds
+  the opening line of a question or part that is not the card's own. Its result is pinned by a receipt
+  (`verify-receipt.json`) that names the cut files it read.
+- **When the rules cannot reach a card's picture**, read it off the paper and say so in
+  `scripts/markbank/pictures/page-choices.json` (page, regions, why). A card that reads as pointing at a picture but
+  is owed none goes in `residue.json` with its reason; a cut the paper check flags that is right as it is goes in
+  `verify-reviewed.json` with its reason. Both lists fail the test when an entry goes stale.
+- **Every printed page on a card is drawn from a light picture of that page** (WebP, 1300 px wide, about 60 KB)
+  under `public/exam-figures/markbank-sheets/`, written by the same build. A card never downloads the whole paper
+  (median 2 MB, up to 15 MB) to show its picture: on a slow connection that took 18 s for the starting Geography card
+  and 50 s for a 10 MB paper. The paper itself opens only from Enlarge printed pages (Alex, 4 December 2026, "All
+  pages"). Like the rest of `exam-figures` these are served from hosting, pruned from the native apps
+  (`scripts/prune-native-assets.mjs`) and not precached. In a sparse worktree that leaves `public/exam-figures` out,
+  write the existing light pictures back first (`git show HEAD:<path> > <path>`) so the build reuses them, and stage
+  new ones with `git add --sparse`.
+- **Look at the cuts; the checks are not enough.** On 4 December 2026, 55 cuts that passed both checks were wrong: a
+  neighbour's heading or first line printed straight under a figure, the next section's heading ("B (30 marks)"), an
+  unnumbered lead-in at the top of a page that belongs to the parts after it, a figure printed beside the opening
+  lines and sliced by a full-width cut. After a rebuild, draw a sample with `scripts/markbank/pictures/render.py` and
+  look at it.
+- **Where the printed extract holds the card's words, it stands in place of them** (Alex, 4 December 2026, evening:
+  "There is no need to show the text AND the Pic - just the pic is perfect"). The build checks word by word
+  (`build.py` `printed_words`: every word of four letters or more in the lead-in and question printed inside the cut,
+  bar retelling words) and lists those cards in the file's `printedWords`; the loader marks their cut sources
+  `printedWords`; the session screen leaves the typed words out (they stay for a screen reader). A card whose words
+  carry more than the cut prints, a listening card and a multiple-choice card keep their words. The receipt holds
+  these cards' words, so editing them fails the test until the subject is rebuilt.
+- **A test that compares a deck's cards with its authored list** loads them with `loadAuthoredCards`; `loadCards` is
+  what the student sees, pictures included.
+
 ## 11. Device alerts — notifications and the iOS Live Activity
 
 - **Local plugins must be registered by hand.** Capacitor 8 only auto-registers the plugins `cap sync` lists from

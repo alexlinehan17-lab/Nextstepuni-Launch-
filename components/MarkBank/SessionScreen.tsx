@@ -3059,8 +3059,14 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
   const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false)
     && sourceMaterial?.kind === 'source-question' && !isSchemeSource(sourceMaterial) && sourceMaterial.displayInline
+    // A measured cut moved onto the card sits under the card's own words; it does not replace them.
+    && !sourceMaterial.onCardCut
     ? sourceMaterial : undefined;
-  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
+  // A cut that prints every word the card types stands in place of those words (Alex, 4 December 2026: "just the
+  // pic is perfect"); the build checked it word by word, and a card whose words carry more keeps them.
+  const printedWordsOnCut = !questionFigure && !assessmentCard.audioMaterial && !assessmentCard.questionChoices
+    && sourceMaterials.some(source => source.onCardCut && source.printedWords && source.displayInline && !isSchemeSource(source));
+  const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource || printedWordsOnCut);
   const questionSources = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source));
   const renderSourceReader = (source: CardSourceMaterial, index: number) => {
     const sourceFileid = source.sourceFileid ?? assessmentCard.paperFileid;
@@ -3077,11 +3083,18 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
     ) : null;
   };
   const sourceReaders = questionSources.map(renderSourceReader);
+  // What a question needs in order to be answered is on the card, with the
+  // question (Alex, 4 December 2026): a source drawn on the card sits straight
+  // under the question's words. A source that opens in the reader keeps its
+  // button below the links.
+  const onCardSourceReaders = sourceReaders.filter((_, index) => questionSources[index].displayInline);
+  const buttonSourceReaders = sourceReaders.filter((_, index) => !questionSources[index].displayInline);
   const answerSourceReaders = sourceMaterials.filter(isSchemeSource).map(renderSourceReader);
   // The printed listening task is safe to open before answering. A language
   // transcript is a different source kind and must not be exposed here.
   const listeningQuestionReaders = sourceReaders.filter((_, index) => questionSources[index].kind === 'source-question');
   const audioMaterial = assessmentCard.audioMaterial;
+  const readersSitWithRecording = Boolean(audioMaterial && !printedQuestionReplacesText && assessmentCard.subjectId !== 'french');
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
   const banked = results.reduce((n, r) => n + r.marksClaimed, 0);
@@ -3396,6 +3409,12 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               paperFileid={printedPaperFileid} embedded
             />}
 
+            {/* The printed extract in place of the typed words; the words stay for a screen reader. */}
+            {printedWordsOnCut && <>
+              <p className="sr-only">{[assessmentCard.stem, assessmentCard.questionText].filter(Boolean).join(' ')}</p>
+              {onCardSourceReaders}
+            </>}
+
             {questionFigure && (
               /* The SEC's own print of the question — setup, notation and
                  diagram exactly as the paper sets them. It replaces the text
@@ -3444,6 +3463,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               Practise: {assessmentCard.practiceFocus}
             </p>}
 
+            {/* Listening cards place their readers beside the recording, above. */}
+            {!readersSitWithRecording && !printedWordsOnCut && onCardSourceReaders}
+
             {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
               /* The crop sits directly on the sheet — no third box competing
                  with the card's own border. A full-bleed hairline rule marks
@@ -3472,7 +3494,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             {/* The single model (atlasModel.ts): the card knows its Topic Atlas question and heading. */}
             {paperLayout && atlasLink && <a className="mb-original-paper" data-testid="mb-atlas-link" style={{ display: 'flex', marginTop: 10 }} {...inPlaceLinkProps(atlasLink.href, openInPlace)}>In the Topic Atlas: {atlasLink.heading.label} · {atlasLink.question}<Arrow meaning="forward" /></a>}
             {/* Irish listening cards show their readers beside the recording, above. */}
-            {!(audioMaterial && !printedQuestionReplacesText && assessmentCard.subjectId !== 'french') && sourceReaders}
+            {!readersSitWithRecording && buttonSourceReaders}
 
             {answerVariants.length > 0 && (
               <fieldset className="mb-route-chooser">

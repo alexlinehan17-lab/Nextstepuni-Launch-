@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { builtDecks, deckSize, HAND_BUILT, loadCards } from '../components/MarkBank/deck';
+import { builtDecks, deckSize, HAND_BUILT, loadAuthoredCards, loadCards } from '../components/MarkBank/deck';
 import { CARDS as biologyHigher } from '../components/MarkBank/cards/biology/higher';
 
 describe('Mark Bank advertised card totals', () => {
@@ -19,7 +19,8 @@ describe('Mark Bank advertised card totals', () => {
     const refs = new Set(biologyHigher.map(card => card.questionRef));
     const retained = HAND_BUILT.filter(card => card.level === 'higher' && !refs.has(card.questionRef));
     expect(retained.map(card => card.id)).toEqual(['bio-2025-hl-q6-bc', 'bio-2025-hl-q16a-i', 'bio-2025-hl-q16a-iv', 'bio-2025-hl-q7-abc']);
-    expect(await loadCards('biology', 'higher')).toEqual([...biologyHigher, ...retained]);
+    // The deck as authored; the printed pictures drawn on its cards are checked in markBankPicturesOnCard.test.ts.
+    expect(await loadAuthoredCards('biology', 'higher')).toEqual([...biologyHigher, ...retained]);
     expect(deckSize('biology', 'higher')).toBe(3396);
   });
 });

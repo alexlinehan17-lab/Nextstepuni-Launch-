@@ -21,6 +21,7 @@
  */
 
 import { MARK_BANK_LEVEL_LABELS, type MarkBankLevel, type SecCard, type SecDiagramCard } from '../../types/markBank';
+import { loadPictureCuts, withPictureCuts } from './pictureCuts';
 import { CURRICULUM } from '../../curriculum';
 import DECK_SIZES from './cards/sizes.json';
 
@@ -2247,7 +2248,14 @@ export const builtDecks = (): { subjectId: string; level: Level; label: string }
     .filter(l => deckSize(s.id, l) > 0)
     .map(l => ({ subjectId: s.id, level: l, label: `${s.title} ${LEVEL_LABEL[l]}` })));
 
+/** The deck with each card's measured picture cut applied (pictureCuts.ts): what the app shows. */
 export async function loadCards(subjectId: string, level: Level): Promise<SecCard[]> {
+  const [cards, cuts] = await Promise.all([loadAuthoredCards(subjectId, level), loadPictureCuts(subjectId)]);
+  return withPictureCuts(cards, cuts);
+}
+
+/** The deck as its subject authored it, before picture cuts. The picture tools measure from this. */
+export async function loadAuthoredCards(subjectId: string, level: Level): Promise<SecCard[]> {
   const load = DECKS[subjectId]?.[level];
   if (!load) return [];
   const mod = await load();
