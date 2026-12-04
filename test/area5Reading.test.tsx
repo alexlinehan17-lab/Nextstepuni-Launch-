@@ -80,17 +80,16 @@ describe('reading a module on a phone', () => {
     expect(screen.getByText('Your last page. Yours to revisit.')).toBeInTheDocument();
   });
 
-  test('finishing a step says so in the app\'s one message: a charcoal line with no orange mark (Alex, 4 Dec 2026)', async () => {
+  test('finishing a step puts up no message: the next step opening is the sign (Alex, 4 Dec 2026: "this button is redundant")', async () => {
     requestModuleResume('agency-architecture-protocol');
-    const { container } = render(<><Reader start={partway} /><MessageHost /></>);
+    const changed = vi.fn();
+    const { container } = render(<><Reader start={partway} changed={changed} /><MessageHost /></>);
     fireEvent.click(screen.getByRole('button', { name: 'Continue to the next section' }));
-    const message = await waitFor(() => {
-      const shown = document.querySelector('.ui-toast');
-      expect(shown).toHaveTextContent('Reading checkpoint saved.');
-      return shown!;
-    });
-    // The shared message: words only. The old runtime toast drew a tick in an orange circle.
-    expect(message.querySelector('svg')).toBeNull();
+    expect(await screen.findByRole('heading', { name: 'Reading part 5' })).toBeInTheDocument();
+    // Reading is still recorded; only the message has gone.
+    expect(changed).toHaveBeenLastCalledWith(expect.objectContaining({ reading: expect.objectContaining({ lastSectionId: 'part-4' }) }));
+    expect(document.querySelector('.ui-toast')).toBeNull();
+    expect(screen.queryByText('Reading checkpoint saved.')).not.toBeInTheDocument();
     expect(container.querySelector('[data-sonner-toaster], [data-sonner-toast]')).toBeNull();
   });
 

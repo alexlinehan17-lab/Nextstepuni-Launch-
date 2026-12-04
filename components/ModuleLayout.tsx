@@ -19,7 +19,6 @@ import { readSectionIds,readingCheckpoint,resumeSection } from '../utils/moduleR
 import ModuleCompleteScreen from './ModuleCompleteScreen';
 import { ModuleReferencesProvider,ReferencesModal } from './ModuleReferences';
 import KobraScope,{ CommandMenu,openCommandMenu } from './approved-ui-runtime';
-import { showMessage } from './ui/Message';
 import { BrandBook } from './learning/BrandBook';
 import { CompletionMark } from './learning/CompletionMark';
 import { ReaderNotes } from './learning/ReaderNotes';
@@ -160,10 +159,8 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
       : activeSection + 1;
     if (nextIndex >= 0 && !allRead) checkpoint = readingCheckpoint(checkpoint, sections, readingMode, nextIndex, false, fullSectionsCount);
     onProgressUpdate(checkpoint);
-    if (isNewCompletion) {
-      // The one message system (components/ui/Message.tsx): one charcoal line, no mark (Alex, 4 Dec 2026).
-      if (!allRead) showMessage('Reading checkpoint saved.');
-    }
+    // No "Reading checkpoint saved." message: the next step opening already says so (Alex, 4 Dec 2026:
+    // "I actually think this button is redundant").
     if (allRead && isNewCompletion) {
       setShowCelebration(true);
     } else if (nextIndex >= 0) {
