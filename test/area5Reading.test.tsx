@@ -21,6 +21,7 @@ vi.mock('@/firebase', () => ({ db: {}, auth: { currentUser: { uid: 'reader-a' } 
 vi.mock('firebase/firestore', () => ({ doc: (...parts: unknown[]) => parts, getDoc: vi.fn().mockResolvedValue({ exists: () => false }), setDoc: vi.fn().mockResolvedValue(undefined), FieldPath: class { constructor(public parts: unknown) {} } }));
 
 import { ModuleLayout } from '@/components/ModuleLayout';
+import { MessageHost, dismissMessage } from '@/components/ui/Message';
 import { ReadingSection } from '@/components/ModuleShared';
 import { requestModuleResume } from '@/components/learning/intents';
 import { BIMODAL_BRAIN_REFERENCE_LIST } from '@/data/references/bimodalBrain';
@@ -28,7 +29,7 @@ import { forgetModuleResponseMemory } from '@/services/moduleResponseStore';
 import type { ModuleProgress, ModuleTheme } from '@/types';
 
 beforeEach(() => { window.scrollTo = vi.fn(); forgetModuleResponseMemory(); localStorage.clear(); nav.navigateToStudySession.mockReset(); device.phone = true; });
-afterEach(cleanup);
+afterEach(() => { cleanup(); act(() => dismissMessage()); });
 
 const icon = () => <svg />;
 const sections = [0, 1, 2, 3, 4].map(index => ({ id: `part-${index}`, title: `Part ${index + 1}`, eyebrow: `0${index + 1} // Name ${index + 1}`, icon }));
@@ -77,6 +78,20 @@ describe('reading a module on a phone', () => {
     expect(changed).toHaveBeenLastCalledWith(expect.objectContaining({ unlockedSection: 4, reading: expect.objectContaining({ lastSectionId: 'part-4', lastSectionIndex: 4, sectionsByMode: { full: ['part-0', 'part-1', 'part-2', 'part-3'] } }) }));
     expect(await screen.findByRole('heading', { name: 'Reading part 5' })).toBeInTheDocument();
     expect(screen.getByText('Your last page. Yours to revisit.')).toBeInTheDocument();
+  });
+
+  test('finishing a step says so in the app\'s one message: a charcoal line with no orange mark (Alex, 4 Dec 2026)', async () => {
+    requestModuleResume('agency-architecture-protocol');
+    const { container } = render(<><Reader start={partway} /><MessageHost /></>);
+    fireEvent.click(screen.getByRole('button', { name: 'Continue to the next section' }));
+    const message = await waitFor(() => {
+      const shown = document.querySelector('.ui-toast');
+      expect(shown).toHaveTextContent('Reading checkpoint saved.');
+      return shown!;
+    });
+    // The shared message: words only. The old runtime toast drew a tick in an orange circle.
+    expect(message.querySelector('svg')).toBeNull();
+    expect(container.querySelector('[data-sonner-toaster], [data-sonner-toast]')).toBeNull();
   });
 
   test('Contents is a sheet listing every step; it jumps to a step as today and records only where you are', async () => {
