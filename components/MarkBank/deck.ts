@@ -36,6 +36,9 @@ export interface StrandRef {
   label: string;
   title: string;
   topics: TopicRef[];
+  /** Mathematics at Higher and Ordinary: the paper this row gathers ("Paper 1"), its topics holding only the
+   *  questions that paper printed (curriculumMenu.ts). A topic inside it is labelled by the paper. */
+  paper?: 1 | 2;
 }
 
 /**

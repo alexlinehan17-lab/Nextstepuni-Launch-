@@ -53,8 +53,8 @@ test('the approved subject and method controls start a real session with the sel
     'true',
   );
   await user.click(screen.getByRole('radio', { name: 'Revision Recall what you know' }));
-  await user.click(screen.getByRole('button', { name: '45 min' }));
-  await user.click(screen.getByRole('button', { name: 'Start Session' }));
+  await user.click(screen.getByRole('radio', { name: '45 min' }));
+  await user.click(screen.getByRole('button', { name: 'Start session' }));
   expect(start).toHaveBeenCalledWith('Irish', 'revision', 45);
 });
 
@@ -82,22 +82,17 @@ test('to-dos can be changed, removed and added; cancel discards drafts and editi
   );
   await user.click(within(dialog).getByRole('button', { name: 'Save to-dos' }));
   expect(await screen.findByText('Practise river processes')).toBeInTheDocument();
-  await user.click(screen.getByRole('button', { name: 'Start Session' }));
+  await user.click(screen.getByRole('button', { name: 'Start session' }));
   expect(start).toHaveBeenCalledWith('Geography', 'practice', 25);
 });
 
-test('the timer colour control changes both ways and can be operated from its label', async () => {
+test('the timer colour control left the set-up with everything else below the box (Alex, 24 Nov 2026)', () => {
+  // "everything below the your session box can go. We need to keep the quiz button." A student's saved choice stays.
   function TimerChoice() {
     const [colour, setColour] = useState(false);
     return <StudySessionSetup subjects={[]} selectedSubject="" selectedType="practice" selectedMinutes={25} onSubject={vi.fn()} onType={vi.fn()} onMinutes={vi.fn()} todayBlocks={[]} onBlock={vi.fn()} sessionCount={0} todayMinutes={0} reflectionCount={0} onReflections={vi.fn()} onBack={vi.fn()} onStart={vi.fn()} canStart={false} startHint={null} colourfulTimer={colour} onColourfulTimerChange={setColour} />;
   }
   render(<TimerChoice />);
-  const user = userEvent.setup();
-  const toggle = screen.getByRole('switch', { name:'I want my timer to have more colour!' });
-  await user.click(screen.getByText('I want my timer to have more colour!'));
-  expect(toggle).toHaveAttribute('aria-checked','true');
-  expect(screen.getByText(/Paper horizon/)).toBeInTheDocument();
-  toggle.focus(); await user.keyboard(' ');
-  expect(toggle).toHaveAttribute('aria-checked','false');
-  expect(screen.getByText(/After hours/)).toBeInTheDocument();
+  expect(screen.queryByRole('switch', { name:'I want my timer to have more colour!' })).toBeNull();
+  expect(screen.queryByText('I want my timer to have more colour!')).toBeNull();
 });

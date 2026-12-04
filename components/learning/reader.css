@@ -20,7 +20,6 @@
 .mr-reference-list li > svg { flex-shrink:0; }
 .mr-reference-list p { margin:0 0 7px; color:var(--muted-foreground); }
 .mr-reference-list a { color:var(--foreground); text-decoration:underline; text-decoration-color:var(--rs-orange); text-underline-offset:4px; }
-.nsu-kobra .mr-citation { font-family:'DM Sans',sans-serif; vertical-align:baseline; max-width:150px; text-decoration:none; }
 .mr-progress-list button:disabled { opacity:.5; cursor:not-allowed; }
 .nsu-kobra .mr-contents-dialog { padding:22px; }
 .mr-contents-dialog .mr-contents-inner { box-shadow:none; }
@@ -69,14 +68,5 @@
   outline-offset:3px;
 }
 .nsu-module-reader .mr-prose > :is(p,ul,ol) { max-width:72ch; }
-.nsu-module-reader .mr-citation,.nsu-module-reader .mr-page-footer small { color:var(--ink-muted); }
+.nsu-module-reader .mr-page-footer small { color:var(--ink-muted); }
 
-/* The notebook is portalled outside the reader; identify it by its editor. */
-.dark .signature-card:has(.sc-notes-editor) {
-  --sc-paper:var(--surface-paper);
-  --sc-ink:var(--ink-primary);
-  --sc-muted:var(--ink-muted);
-  --sc-line:var(--outline-soft);
-  --sc-outline:var(--outline-soft);
-  box-shadow:0 8px 32px #00000070;
-}

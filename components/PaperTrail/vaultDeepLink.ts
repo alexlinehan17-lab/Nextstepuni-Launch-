@@ -6,14 +6,14 @@
  * shared URL, and build such a URL to share.
  *
  * SAFE BY CONSTRUCTION: this only reads the boot-time URL snapshot
- * (utils/bootParams, captured before NavigationContext rewrites the URL) and
- * builds strings. It never touches window.history / popstate, so the worst case
+ * (utils/bootParams, captured before NavigationContext rewrites the URL), or a
+ * link opened in place (utils/inPlaceLink, read the same way), and builds strings. It never touches window.history / popstate, so the worst case
  * is a link that simply doesn't restore (a missing feature) — never broken app
  * navigation. The subject-only case is left to Paper Trail's existing paper-list
  * deep link; this adds the `topic` dimension.
  */
 
-import { getBootParam } from '../../utils/bootParams';
+import { getLinkParam, linkGeneration } from '../../utils/inPlaceLink';
 import { topicsForSubject } from './topics';
 
 export interface VaultLocation {
@@ -32,23 +32,24 @@ function validLocation(subjectId: string | null, topic: string | null): VaultLoc
 /** Is there a valid topic deep link to open the vault at? Non-consuming, so the
  *  host view can decide to mount the vault before the feed consumes the target. */
 export function hasInitialVaultTopic(): boolean {
-  return validLocation(getBootParam('subject'), getBootParam('topic')) !== null;
+  return validLocation(getLinkParam('subject'), getLinkParam('topic')) !== null;
 }
 
-let consumed = false;
+/** The link generation already read (utils/inPlaceLink): each link is read once. */
+let consumedGeneration = -1;
 
-/** The subject + topic to open from a shared link — ONCE per page load. Returns
+/** The subject + topic to open from a shared link — ONCE per link. Returns
  *  null after the first read so normal in-app navigation to the vault isn't
  *  hijacked back to the deep-linked topic. */
 export function consumeInitialVaultLocation(): VaultLocation | null {
-  if (consumed) return null;
-  consumed = true;
-  return validLocation(getBootParam('subject'), getBootParam('topic'));
+  if (consumedGeneration === linkGeneration()) return null;
+  consumedGeneration = linkGeneration();
+  return validLocation(getLinkParam('subject'), getLinkParam('topic'));
 }
 
 /** Reset the once-guard — test-only. */
 export function __resetVaultDeepLinkForTest(): void {
-  consumed = false;
+  consumedGeneration = -1;
 }
 
 /** A shareable absolute URL that reopens the vault at this topic. Mirrors the
@@ -69,10 +70,10 @@ export function buildVaultLink(subjectId: string, subtopicId: string, origin?: s
 export interface VaultFocus { year?: number; level?: string; n?: string; fileid?: string }
 
 export function initialVaultFocus(): VaultFocus | null {
-  const year = Number(getBootParam('year'));
-  const level = getBootParam('level');
-  const n = getBootParam('q');
-  const fileid = getBootParam('fileid');
+  const year = Number(getLinkParam('year'));
+  const level = getLinkParam('level');
+  const n = getLinkParam('q');
+  const fileid = getLinkParam('fileid');
   if (!year && !level) return null;
   return {
     ...(Number.isInteger(year) && year >= 1990 && year <= 2100 ? { year } : {}),

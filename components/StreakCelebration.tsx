@@ -1,12 +1,20 @@
-import React from 'react';
-import { ArrowRight, Flame } from 'lucide-react';
-import { CelebrationFrame, MilestoneBadge } from './ui/Celebration';
+import React, { useState } from 'react';
+import { Sheet } from './ui/Sheet';
+import { Button } from './ui/Button';
+import StarCrewArtwork from './StarCrewArtwork';
+import { useLoadingCrew } from '../contexts/LoadingCrewContext';
+import { resolveLoadingCrew } from '../utils/loadingCrew';
+import { getPersonalStarCrew } from '../data/personalStarCrew';
+import './streak-celebration.css';
 
 interface StreakCelebrationProps {
   streakCount: number;
   isOpen: boolean;
   onDismiss: () => void;
   weekDays: boolean[];
+  /** The student's chosen avatar, for their own Star Crew character (as the loading screen chooses it).
+   *  Optional: without it the loading screen's choice from LoadingCrewContext, or one member of the crew. */
+  avatar?: string;
 }
 
 const MILESTONE_MESSAGES: Record<number, string> = {
@@ -21,32 +29,39 @@ const MILESTONE_MESSAGES: Record<number, string> = {
 
 const DAY_LABELS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
-const StreakCelebration: React.FC<StreakCelebrationProps> = ({ streakCount, isOpen, onDismiss, weekDays }) => (
-  <CelebrationFrame isOpen={isOpen} ariaLabel={`${streakCount}-day streak`} onDismiss={onDismiss} scale="medium">
-    <div className="text-center">
-      <MilestoneBadge><Flame size={12} /> Streak milestone</MilestoneBadge>
-      <div className="mx-auto mt-7 flex h-28 w-28 items-center justify-center rounded-full border-2 border-[#383838] bg-[#FFF0E7] shadow-[5px_5px_0_0_#383838]">
-        <span className="font-serif text-6xl font-semibold tracking-[-0.05em] text-accent">{streakCount}</span>
-      </div>
-      <h1 className="mt-6 font-serif text-3xl font-semibold text-[#1A1A1A]">days, one line of effort.</h1>
-      <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-[#78716C]">{MILESTONE_MESSAGES[streakCount] ?? `${streakCount} days. Keep the momentum going.`}</p>
+/** The streak celebration on the shared Sheet, built as the milestone celebration Alex approved on 29 Nov 2026
+ *  (PaperTrail/MilestoneCelebration): from the bottom on a phone with its handle, a centred dialog on a laptop; the
+ *  student's own Star Crew character bare; a small capitals label; the number large in the one typeface with its
+ *  words; the line; this week's days, a kept day marked done as the system marks done (a green disc with a white
+ *  tick), the others a hairline ring; "Keep going" the one charcoal main button. Keep going, Escape, the dimmed page
+ *  and a swipe down all dismiss it. */
+const StreakCelebration: React.FC<StreakCelebrationProps> = ({ streakCount, isOpen, onDismiss, weekDays, avatar }) => {
+  const crewContext = useLoadingCrew();
+  const [localDraw] = useState(Math.random);
+  const crew = resolveLoadingCrew('personal', avatar || crewContext?.avatar, crewContext?.draw ?? localDraw);
+  // If its drawing cannot load, another member of the crew, as on the loading screen.
+  const spare = getPersonalStarCrew(crew.id === 'star-crew:skater' ? 'star-crew:maker' : 'star-crew:skater')!;
 
-      <div className="mt-7 grid grid-cols-7 gap-1.5 rounded-2xl border border-[#D8D3CD] bg-white p-3 sm:gap-2">
+  return (
+    <Sheet open={isOpen} bare grab title={`${streakCount}-day streak`} onClose={onDismiss} className="streak-cele"
+      footer={<Button kind="main" size="lg" block arrow="forward" onClick={onDismiss}>Keep going</Button>}>
+      <StarCrewArtwork artwork={crew} className="streak-cele-crew" loading="eager" transparentBackground
+        fallback={<StarCrewArtwork artwork={spare} className="streak-cele-crew" loading="eager" transparentBackground fallback={null} />} />
+      <p className="t-label streak-cele-label">Streak milestone</p>
+      <h2 className="t-title streak-cele-title"><span className="t-number-xl streak-cele-count">{streakCount}</span> days, one line of effort.</h2>
+      <p className="t-sub">{MILESTONE_MESSAGES[streakCount] ?? `${streakCount} days. Keep the momentum going.`}</p>
+      <ol className="streak-cele-week">
         {DAY_LABELS.map((day, index) => (
-          <div key={`${day}-${index}`} className="flex min-w-0 flex-col items-center gap-1.5">
-            <span className={`flex aspect-square w-full max-w-9 items-center justify-center rounded-lg border ${weekDays[index] ? 'border-[#383838] bg-accent text-white' : 'border-zinc-200 bg-zinc-100 text-[#AAA29A]'}`}>
-              {weekDays[index] ? <Flame size={14} /> : null}
+          <li key={`${day}-${index}`} className="streak-cele-day" data-kept={weekDays[index] ? 'true' : undefined}>
+            <span className="streak-cele-mark" aria-hidden="true">
+              {weekDays[index] ? <svg viewBox="0 0 12 12" focusable="false"><path d="M2.5 6.2l2.4 2.4 4.6-5" /></svg> : null}
             </span>
-            <span className={`text-[9px] font-bold ${weekDays[index] ? 'text-[#A53E0C]' : 'text-[#AAA29A]'}`}>{day}</span>
-          </div>
+            <span className="streak-cele-letter">{day}</span>
+          </li>
         ))}
-      </div>
-
-      <button onClick={onDismiss} className="mt-7 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border-2 border-[#1A1A1A] bg-accent px-6 font-bold text-white shadow-[4px_4px_0_0_#1A1A1A] transition-transform hover:-translate-y-0.5 active:translate-x-1 active:translate-y-1 active:shadow-none">
-        Keep going <ArrowRight size={18} />
-      </button>
-    </div>
-  </CelebrationFrame>
-);
+      </ol>
+    </Sheet>
+  );
+};
 
 export default StreakCelebration;
