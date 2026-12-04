@@ -166,7 +166,8 @@
 
 /* Leave practice? The one centred confirm on a phone. */
 .mb-practice .mb-exit > div { border: 1px solid var(--outline-soft) !important; border-radius: var(--r-card) !important; background: var(--surface-raised) !important; box-shadow: var(--float) !important; }
-.mb-practice .mb-exit span { color: var(--ink-muted) !important; font: 400 11px/14px var(--font-ui) !important; letter-spacing: 0.1em !important; }
+/* The small label only: the shared buttons below put their words in a span too, and must keep their own faces. */
+.mb-practice .mb-exit .mb-scheme-label { color: var(--ink-muted) !important; font: 400 11px/14px var(--font-ui) !important; letter-spacing: 0.1em !important; }
 .mb-practice .mb-exit h2 { color: var(--ink-primary) !important; font: 400 21px/26px var(--font-ui) !important; letter-spacing: -0.03em; }
 .mb-practice .mb-exit p { color: var(--ink-secondary) !important; font: 400 15px/21px var(--font-ui) !important; }
 
