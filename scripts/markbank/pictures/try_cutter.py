@@ -45,8 +45,8 @@ def main():
                     e['file'] = os.path.relpath(info['path'], ROOT) if info.get('path') else None
                     e['regions'] = [[p] + list(r) for p, r in regions]
                     stats['cut'] += 1; stats['mode: ' + str(info.get('mode'))] += 1
-                    if (fault or {}).get('kind') == 'picture' and not info.get('images') and info.get('drawn_area', 0) < 3000:
-                        stats['CHECK: points at a picture, none in the cut'] += 1; e['check'] = 'no picture in the cut'
+                    if (fault or {}).get('kind') in ('picture', 'table') and not info.get('picture'):
+                        stats['CHECK: points at a picture or table, none in the cut'] += 1; e['check'] = 'no picture in the cut'
                     if info.get('mine', 1) < 0.5:
                         stats['CHECK: under half the cut is the card\'s own words'] += 1; e['check'] = (e.get('check', '') + ' mostly not its own words').strip()
                     if info.get('height', 0) > 0.85:

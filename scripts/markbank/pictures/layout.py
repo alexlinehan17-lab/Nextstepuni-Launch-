@@ -36,7 +36,7 @@ CACHE = os.environ.get('MARKBANK_PICTURES_CACHE') or os.path.join(tempfile.gette
 
 def _cache_file(path):
     st = os.stat(path)
-    key = hashlib.sha1(('%s|%d|%d|v4' % (os.path.realpath(path), st.st_size, int(st.st_mtime))).encode()).hexdigest()
+    key = hashlib.sha1(('%s|%d|%d|v5' % (os.path.realpath(path), st.st_size, int(st.st_mtime))).encode()).hexdigest()
     return os.path.join(CACHE, key + '.json.gz')
 
 
@@ -103,6 +103,16 @@ def _light_grey(drawing):
     return False
 
 
+def _boxy(drawing):
+    for item in drawing.get('items', []):
+        if item[0] == 're':
+            continue
+        if item[0] == 'l' and (abs(item[1].x - item[2].x) < 0.6 or abs(item[1].y - item[2].y) < 0.6):
+            continue
+        return False
+    return True
+
+
 def _read_page(doc, pageno):
     page = doc[pageno - 1]
     rect = page.rect
@@ -140,7 +150,9 @@ def _read_page(doc, pageno):
         if r is None:
             continue
         # The fifth value says the stroke is light grey: the ruling of a box to write in (blocks.blank_grids).
-        drawings.append((r.x0, r.y0, r.x1, r.y1, 1 if _light_grey(d) else 0))
+        # The sixth says the path is only straight lines along the page's axes (a rule, a box, a table's grid):
+        # with nothing printed inside, such a box is space to write in, not a figure (blocks.figures).
+        drawings.append((r.x0, r.y0, r.x1, r.y1, 1 if _light_grey(d) else 0, 1 if _boxy(d) else 0))
     return dict(w=rect.width, h=rect.height, lines=merged, images=images, drawings=drawings, rotation=page.rotation)
 
 

@@ -158,6 +158,81 @@ def without_blank_grids(layout, y0, y1):
     return bands
 
 
+def figures(layout):
+    """Every figure on the page as a box [x0, y0, x1, y1]: a photograph, a chart, a diagram, a printed table.
+
+    Drawn strokes that touch are one figure, together with the short labels set on or beside them. A box of straight
+    lines with nothing printed inside it is space to write in and is not a figure; nor is the ruling of a blank grid
+    or anything in the page's foot.
+    """
+    if 'figures' in layout:
+        return layout['figures']
+    w, h = layout['w'], layout['h']
+    floor = page_floor(layout)
+    blanks = blank_grids(layout)
+    items = []                                             # [x0, y0, x1, y1, is image, is boxy]
+    for b in layout['images']:
+        if (b[2] - b[0]) * (b[3] - b[1]) > 1500 and b[1] < floor:
+            items.append([b[0], b[1], b[2], b[3], 1, 0])
+    for b in layout['drawings']:
+        bw, bh = b[2] - b[0], b[3] - b[1]
+        if (bw >= w * 0.97 and bh >= h * 0.97) or b[1] >= floor or (bw < 1 and bh < 1):
+            continue
+        if len(b) > 4 and b[4]:
+            continue                                       # light-grey ruling: graph paper under a figure, or a blank grid
+        if any(g[0] - 3 <= b[0] and b[2] <= g[2] + 3 and g[1] - 3 <= b[1] and b[3] <= g[3] + 3 for g in blanks):
+            continue
+        items.append([b[0], b[1], b[2], b[3], 0, 1 if (len(b) > 5 and b[5]) else 0])
+    # single-linkage clustering on boxes that touch (within 6 points); merge until stable
+    groups = [dict(box=i[:4], image=i[4], boxy=i[5], n=1) for i in items]
+    if len(groups) > 2500:
+        groups = groups[:2500]
+    changed = True
+    while changed:
+        changed = False
+        groups.sort(key=lambda g: g['box'][1])
+        out = []
+        for g in groups:
+            hit = None
+            for o in reversed(out):
+                if o['box'][3] + 6 < g['box'][1] and len(out) > 60 and o is not out[-1] and o['box'][3] + 400 < g['box'][1]:
+                    break
+                a, b = o['box'], g['box']
+                if b[0] <= a[2] + 6 and b[2] >= a[0] - 6 and b[1] <= a[3] + 6 and b[3] >= a[1] - 6:
+                    hit = o
+                    break
+            if hit:
+                a, b = hit['box'], g['box']
+                hit['box'] = [min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3])]
+                hit['image'] = hit['image'] or g['image']
+                hit['boxy'] = hit['boxy'] and g['boxy']
+                hit['n'] += g['n']
+                changed = True
+            else:
+                out.append(g)
+        groups = out
+    lines = [l for l in content_lines(layout) if not re.match(r'^[_.…\s]+$', l['text'])]
+    result = []
+    for g in groups:
+        x0, y0, x1, y1 = g['box']
+        if not g['image'] and (x1 - x0 < 24 or y1 - y0 < 24):
+            continue
+        inside = [l for l in lines if x0 - 2 <= (l['x0'] + l['x1']) / 2 <= x1 + 2 and y0 - 2 <= (l['y0'] + l['y1']) / 2 <= y1 + 2]
+        if not g['image'] and g['boxy'] and not inside:
+            continue                                       # an empty box or a run of ruled lines: space to write in
+        if not g['image'] and g['boxy'] and len(inside) < 2 and (x1 - x0 < 60 or y1 - y0 < 40):
+            continue                                       # "r = [    ]": a slot
+        # short labels on or beside the figure belong to it
+        for _ in range(2):
+            for l in lines:
+                if len(l['text']) <= 28 and l['x1'] >= x0 - 10 and l['x0'] <= x1 + 10 and l['y1'] >= y0 - 10 and l['y0'] <= y1 + 10:
+                    x0, y0, x1, y1 = min(x0, l['x0']), min(y0, l['y0']), max(x1, l['x1']), max(y1, l['y1'])
+        result.append([x0, y0, x1, y1])
+    result.sort(key=lambda b: (b[1], b[0]))
+    layout['figures'] = result
+    return result
+
+
 def band_region(layout, y0, y1, pad=7, full_width=True):
     """The band cut to its ink, as page fractions [x0, y0, x1, y1] (top-left origin), or None if empty."""
     ink = ink_in_band(layout, y0, y1)

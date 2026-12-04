@@ -13,7 +13,7 @@ draw. When a marker is missing or the cut does not hold the card's own words, it
 import functools, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from layout import page_layout, corpus_path, page_count, IMAGE
-from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor
+from blocks import content_lines, ANSWER_LINE, band_region, pictures_in, text_in, recall, without_blank_grids, page_floor, figures
 
 ROMANS = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii']
 NUMBER = [re.compile(r'^(\d{1,2})\.(?=\s|$|\()'), re.compile(r'^Question\s+(\d{1,2})\b\.?', re.I), re.compile(r'^Q\.?\s?(\d{1,2})\b[.:]?')]
@@ -69,13 +69,15 @@ def ref_path(question_ref):
     return paths[0], (paths[-1][-1] if len(paths) > 1 and len(paths[-1]) == len(paths[0]) else None)
 
 
-def leading_markers(text):
+def leading_markers(text, styles=None):
     """The markers a line opens with: '3.  (a)  (i) State…' -> [('number','3'), ('paren','a'), ('paren','i')]."""
     out, rest = [], text.lstrip()
-    for rx in NUMBER:
+    for i, rx in enumerate(NUMBER):
+        if styles is not None and i not in styles:
+            continue
         m = rx.match(rest)
         if m:
-            out.append(('number', m.group(1)))
+            out.append(('number', m.group(1), i))
             rest = rest[m.end():].lstrip()
             break
     while True:
@@ -95,25 +97,33 @@ def events(path, pages, number_x=None):
     list inside a question ("1. Wheat  2. Barley") from reading as a new question.
     """
     out, stack, last_alpha = [], [], None
+    columns = dict(number_x) if number_x else {}
+    styles = set(columns) or None
     for order, p in enumerate(pages):
         L = page_layout(path, p)
         for l in sorted(content_lines(L), key=lambda l: (l['y0'], l['x0'])):
             text = l['text']
             if ANSWER_LINE.match(text) and ('__' in text or '..' in text or '…' in text):
                 continue
-            marks, rest = leading_markers(text)
+            marks, rest = leading_markers(text, styles)
             if not marks:
                 continue
             if RULE_ONLY.match(rest) and rest.strip():
                 continue                                   # "(i) ______": a slot to write in, not a part
-            if marks[-1][0] == 'paren' and not re.search(r'[A-Za-zÀ-ÿ]{2}', rest) and not l['bold']:
+            parens = [m[1] for m in marks if m[0] == 'paren']
+            if len(parens) > 1 and len(set(parens)) == 1:
                 continue                                   # "(m)  (m)": a table's units, not a part
-            if any(k == 'paren' and len(label) == 1 and label.lower() > 'j' and label not in ('v', 'x') for k, label in marks):
-                continue
+            if not re.search(r'[A-Za-zÀ-ÿ]{2}', rest):
+                # A label standing alone on its line is a part only where it could be the next one: "(m)" under a
+                # table's heading is a unit, "(c)" after "(b)" is a part whose words start on the next line.
+                lone = [m[1] for m in marks if m[0] == 'paren' and len(m[1]) == 1 and m[1].islower() and m[1] not in ROMANS]
+                if any(not (label <= 'e' or (last_alpha and 0 < ord(label) - ord(last_alpha) <= 3)) for label in lone):
+                    continue
             opened = []
-            for kind, label in marks:
+            for mark in marks:
+                kind, label = mark[0], mark[1]
                 if kind == 'number':
-                    if number_x is not None and abs(l['x0'] - number_x) > 24:
+                    if columns and abs(l['x0'] - columns[mark[2]]) > 24:
                         break
                     stack, last_alpha = [('number', label)], None
                     opened.append(len(stack))
@@ -135,18 +145,29 @@ def events(path, pages, number_x=None):
 
 @functools.lru_cache(maxsize=512)
 def number_column(path):
-    """Where this paper hangs its question numbers (the commonest x of a bold line that opens with one)."""
-    xs = []
+    """How this paper numbers its questions and where: (pattern index or None, the column the numbers hang in).
+
+    A paper that heads its questions "Question 4" is read by that heading alone, so a numbered list inside a
+    question ("1. Wheat  2. Barley") is never taken for a new question.
+    """
+    xs = {0: [], 1: [], 2: []}
     for p in range(1, page_count(path) + 1):
         L = page_layout(path, p)
         for l in content_lines(L):
-            marks, _ = leading_markers(l['text'])
-            if marks and marks[0][0] == 'number' and l['bold']:
-                xs.append(round(l['x0']))
-    if len(xs) < 3:
-        return None
-    best = max(set(xs), key=lambda x: sum(1 for v in xs if abs(v - x) <= 7))
-    return best
+            if not l['bold']:
+                continue
+            for i, rx in enumerate(NUMBER):
+                if rx.match(l['text'].lstrip()):
+                    xs[i].append(round(l['x0']))
+                    break
+    columns = {}
+    for style, values in xs.items():
+        if len(values) >= 3:
+            columns[style] = max(set(values), key=lambda x: sum(1 for v in values if abs(v - x) <= 7))
+    # "Question 4" headings with "1." "2." set further in: those are lists inside a question, not questions.
+    if 1 in columns and 0 in columns and columns[0] > columns[1] + 10:
+        del columns[0]
+    return tuple(sorted(columns.items()))
 
 
 def labels(stack):
@@ -288,70 +309,106 @@ def cut_for(card, source, want=None, last=None, wants_picture=False):
     regions = spans_to_regions(path, pages, joined)
     if not regions:
         return None, 'empty band'
+    regions, beside = side_figures(path, regions)
+    if beside:
+        info['mode'] += '+beside'
     if wants_picture and not holds_picture(path, regions):
         # The picture a card points at is sometimes printed after the last part ("Study the chart below" … (i) (ii)
-        # (iii) … chart). It is the question's, so every part's card needs it: take the nearest picture inside the
+        # (iii) … chart). It is the question's, so every part's card needs it: take the nearest figure inside the
         # same numbered question, never one from another question.
         top = next((i for i in range(own, -1, -1) if 1 in ev[i]['opened']), None)
         nxt = next((i for i in range(own + 1, len(ev)) if 1 in ev[i]['opened']), None)
         block = ((ev[top]['order'], ev[top]['y0']) if top is not None else (0, 0),
                  (ev[nxt]['order'], ev[nxt]['y0'] - 1) if nxt is not None else (len(pages) - 1, L_last['h']))
-        band = nearest_picture_band(path, pages, block, joined, (ev[own]['order'], ev[own]['y0']))
-        if band:
-            joined = sorted(joined + [band])
-            merged = []
-            for sp in joined:
-                if merged and (sp[0], sp[1]) <= (merged[-1][2], merged[-1][3] + 2):
-                    if (sp[2], sp[3]) > (merged[-1][2], merged[-1][3]):
-                        merged[-1] = (merged[-1][0], merged[-1][1], sp[2], sp[3])
-                else:
-                    merged.append(sp)
-            regions = spans_to_regions(path, pages, merged)
+        found = nearest_figure(path, pages, block, regions, (ev[own]['order'], ev[own]['y0']))
+        if found:
+            regions = sorted(regions + [found], key=lambda pr: (pages.index(pr[0]), pr[1][1], pr[1][0]))
             info['mode'] += '+picture'
     return regions, info
 
 
+def share_inside(fig, L, r):
+    """How much of a figure's box lies inside a region (0 to 1)."""
+    x0, y0, x1, y1 = r[0] * L['w'], r[1] * L['h'], r[2] * L['w'], r[3] * L['h']
+    w = max(0, min(fig[2], x1) - max(fig[0], x0))
+    h = max(0, min(fig[3], y1) - max(fig[1], y0))
+    area = max(1, (fig[2] - fig[0]) * (fig[3] - fig[1]))
+    return w * h / area
+
+
 def holds_picture(path, regions):
+    """A figure (photograph, chart, diagram, printed table) sits, nearly whole, inside the cut."""
     for p, r in regions:
-        n, _, area = pictures_in(page_layout(path, p), r)
-        if n or area >= 3000:
+        L = page_layout(path, p)
+        if any(share_inside(f, L, r) >= 0.7 for f in figures(L)):
             return True
     return False
 
 
-def picture_bands(L):
-    """Vertical extents of the pictures and drawn graphics on a page (a chart, a table, a photograph), top to bottom."""
-    boxes = [b for b in L['images'] if (b[2] - b[0]) * (b[3] - b[1]) > 1500]
-    for b in L['drawings']:
-        w, h = b[2] - b[0], b[3] - b[1]
-        if w >= L['w'] * 0.97 and h >= L['h'] * 0.97:
-            continue
-        if w > 20 and h > 20:
-            boxes.append(b)
-    bands = []
-    for b in sorted(boxes, key=lambda b: b[1]):
-        if bands and b[1] <= bands[-1][1] + 14:
-            bands[-1][1] = max(bands[-1][1], b[3])
-        else:
-            bands.append([b[1], b[3]])
-    return bands
+def figure_region(L, f, pad=3):
+    return [round(max(0, f[0] - pad) / L['w'], 4), round(max(0, f[1] - pad) / L['h'], 4),
+            round(min(L['w'], f[2] + pad) / L['w'], 4), round(min(L['h'], f[3] + pad) / L['h'], 4)]
 
 
-def nearest_picture_band(path, pages, block, spans, own_at):
-    """The picture band inside the question's block, outside the cut so far, nearest the card's own part."""
+def side_figures(path, regions):
+    """Figures set BESIDE the text that run on past the cut: the text keeps its own column, the figure follows whole.
+
+    A paper often sets a diagram to the right of parts (i), (ii) and (iii). A band cut at part (i)'s end would slice
+    the diagram, and a band stretched to the diagram's foot would bring parts (ii) and (iii) with it.
+    """
+    out, any_beside = [], False
+    for p, r in regions:
+        L = page_layout(path, p)
+        w, h = L['w'], L['h']
+        x0, y0, x1, y1 = r[0] * w, r[1] * h, r[2] * w, r[3] * h
+        pieces, extra = [[x0, y0, x1, y1]], []
+        for f in figures(L):
+            if min(f[3], y1) - max(f[1], y0) < 6 or (f[1] >= y0 - 4 and f[3] <= y1 + 4):
+                continue                                   # not in this band, or whole inside it
+            beside = [l for l in content_lines(L) if l['y1'] > max(f[1], y0) and l['y0'] < min(f[3], y1)
+                      and not (f[0] - 2 <= (l['x0'] + l['x1']) / 2 <= f[2] + 2 and f[1] - 2 <= (l['y0'] + l['y1']) / 2 <= f[3] + 2)]
+            if not beside:
+                continue
+            piece = pieces[-1]
+            if f[0] >= max(l['x1'] for l in beside) - 4:
+                cut = ('right', f[0] - 5)
+            elif f[2] <= min(l['x0'] for l in beside) + 4:
+                cut = ('left', f[2] + 5)
+            else:
+                continue                                   # the text runs across the figure's columns: leave the band be
+            top = max(min(f[1] - 2, min(l['y0'] for l in beside) - 1.5), piece[1])
+            upper = [piece[0], piece[1], piece[2], top] if top - piece[1] > 6 else None
+            lower = [piece[0], top, piece[2], piece[3]]
+            if cut[0] == 'right':
+                lower[2] = min(lower[2], cut[1])
+            else:
+                lower[0] = max(lower[0], cut[1])
+            pieces = pieces[:-1] + ([upper] if upper else []) + [lower]
+            extra.append(figure_region(L, f))
+            any_beside = True
+        for q in pieces:
+            out.append((p, [round(q[0] / w, 4), round(q[1] / h, 4), round(q[2] / w, 4), round(q[3] / h, 4)]))
+        for e in extra:
+            if not any(pp == p and abs(e[1] - rr[1]) < 0.002 and abs(e[0] - rr[0]) < 0.002 for pp, rr in out):
+                out.append((p, e))
+    return out, any_beside
+
+
+def nearest_figure(path, pages, block, regions, own_at):
+    """The figure inside the question's block, not yet in the cut, nearest the card's own part: (page, region)."""
     best = None
     for order in range(block[0][0], block[1][0] + 1):
         L = page_layout(path, pages[order])
         lo = block[0][1] if order == block[0][0] else 0
         hi = block[1][1] if order == block[1][0] else L['h']
-        for y0, y1 in picture_bands(L):
-            if y0 < lo - 2 or y1 > hi + 2:
+        for f in figures(L):
+            if f[1] < lo - 2 or f[3] > hi + 2:
                 continue
-            if any((s[0], s[1]) <= (order, y0 + 2) and (order, y1 - 2) <= (s[2], s[3]) for s in spans):
+            if any(p == pages[order] and share_inside(f, L, r) >= 0.7 for p, r in regions):
                 continue
-            distance = abs(order - own_at[0]) * 2000 + abs(y0 - own_at[1])
+            distance = abs(order - own_at[0]) * 2000 + abs(f[1] - own_at[1])
             if best is None or distance < best[0]:
-                best = (distance, (order, y0 - 3, order, y1 + 3))
+                best = (distance, (pages[order], figure_region(L, f)))
     return best[1] if best else None
 
 
@@ -371,7 +428,7 @@ def measure(card, regions, info):
         area += a
     info.update(ask=round(recall(card['questionText'], body), 2), stem=round(recall(card.get('stem') or '', body), 2),
                 images=imgs, drawn_area=round(area), height=round(sum(r[3] - r[1] for _, r in regions), 3),
-                mine=round(precision(card, body), 2))
+                mine=round(precision(card, body), 2), picture=holds_picture(info['path'], regions))
     return info
 
 
