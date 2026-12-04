@@ -11,7 +11,7 @@
  * real starter island, then passed through the server's own publicTiles(), so
  * what the harness draws is exactly what a projection would carry.
  */
-import { canBuildPaper, createPaperIsland, NEIGHBOURS, PAPER_EDGES, type PaperIsland, type PaperTile } from '../functions/src/paperIslandModel';
+import { canBuildPaper, createPaperIsland, NEIGHBOURS, PAPER_EDGES, paperSavedKind, type PaperIsland, type PaperTile } from '../functions/src/paperIslandModel';
 import { publicTiles } from '../functions/src/islandProjection';
 import type { TileKind } from '../functions/src/paperCatalogue';
 import type { PaperVisitorId } from '../functions/src/paperVisitors';
@@ -47,8 +47,7 @@ function grow(seed: number, kinds: (TileKind | { wonder: PaperVisitorId })[]): P
       id: `sample-${seed}-${index}`,
       q: spot.q,
       r: spot.r,
-      kind: kind === 'capybara' ? 'water' : kind,
-      ...(kind === 'capybara' ? { appearance: 'capybara' as const } : {}),
+      ...paperSavedKind(kind),
       ...(wonder ? { wonderId: wonder } : {}),
       cost: 0,
       edge: { variant: PAPER_EDGES[Math.min(3, Math.floor(random() * 4))], seed: Math.floor(random() * 0x100000000) >>> 0 },
