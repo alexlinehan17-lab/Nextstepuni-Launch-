@@ -16,7 +16,7 @@
  * (services/awardLoggedSession.ts), so Undo never has to take points back.
  * The rules, and the sentence each one says, are in utils/loggedSession.ts.
  */
-import React, { useEffect, useId, useRef, useState } from 'react';
+import React, { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { Sheet } from '../ui/Sheet';
 import { Button, TextButton, type MissingStep } from '../ui/Button';
 import { ChoiceTile, useRovingRadios } from '../ui/Choice';
@@ -95,8 +95,9 @@ export default function LogSessionSheet({ open, onClose, subjects, from, prefill
   const [saved, setSaved] = useState<LoggedSessionAward | null>(null);
   const written = useRef(false);
 
-  // Each opening starts afresh, from the Planner block when there is one.
-  useEffect(() => {
+  // Each opening starts afresh, from the Planner block when there is one (before it is drawn, so the
+  // last log never shows for a frame).
+  useLayoutEffect(() => {
     if (!open) return;
     const at = new Date();
     const fresh = logDays(at);
