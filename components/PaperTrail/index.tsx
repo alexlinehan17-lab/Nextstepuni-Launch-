@@ -44,6 +44,8 @@ import WeaknessMap from './WeaknessMap';
 import ReviseByTopic from './ReviseByTopic';
 import ReviewSession from './ReviewSession';
 import StreakStrip from './StreakStrip';
+import StreakRow from '../journey/StreakRow';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import CountdownCard from './CountdownCard';
 import ProgressDashboard from './ProgressDashboard';
 import MockExamBuilder from './MockExamBuilder';
@@ -257,6 +259,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   initialView,
 }) => {
   const { state, isLoaded, recordRecent, updatePage, setFilters, finishReading } = usePaperFinder(uid);
+  const journeyView = useOptionalProgress()?.journeyView ?? null;
   const profileExamYear = examinationYearFromDate(onboardingExamDate);
   const junior = studentCycle === 'junior-cycle';
 
@@ -914,7 +917,8 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
       {/* Practice streak + daily goal (B3) — hidden until first practice; opens
           the progress dashboard when tapped. */}
-      <StreakStrip uid={uid} now={Date.now()} onOpen={() => setView({ v: 'progress' })} />
+      {/* The one streak (Journey Points, 4 Dec 2026) replaces Paper Trail's own once the server has it. */}
+      {journeyView ? <StreakRow view={journeyView} /> : <StreakStrip uid={uid} now={Date.now()} onOpen={() => setView({ v: 'progress' })} />}
 
       {/* First-run coach — a live checklist of the loop; retires once it's running. */}
       <FirstRunCoach uid={uid} steps={coachSteps} />

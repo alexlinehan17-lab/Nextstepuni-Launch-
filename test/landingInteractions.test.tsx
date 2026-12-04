@@ -11,7 +11,7 @@ import LockedButton from '../components/ui/LockedButton';
 import CAOPointsSimulator from '../components/CAOPointsSimulator';
 
 const state = vi.hoisted(() => ({ rawProgressDoc: {}, mocks: [], futureFinderPicks: [] }));
-vi.mock('../contexts/ProgressContext', () => ({
+vi.mock('../contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   ProgressProvider: ({children}: React.PropsWithChildren) => children,
   useProgress: () => ({rawProgressDoc: state.rawProgressDoc, updateDemoProgress: vi.fn()}),
 }));

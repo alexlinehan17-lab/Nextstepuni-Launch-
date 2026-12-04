@@ -75,7 +75,7 @@ vi.mock('@/contexts/NavigationContext', () => ({
   useOptionalNavigation: () => null,
   useBackStep: () => {},
 }));
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({ updateDemoProgress: vi.fn(), setTimetableCompletions: vi.fn(), progressLoaded: true, progressDataUid: authState.user?.uid ?? null }),
 }));
 vi.mock('@/utils/registrationProvisioning', () => ({

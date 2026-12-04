@@ -19,7 +19,7 @@ vi.mock('@/components/Toast', () => ({
   useToast: () => ({ showToast: mocks.showToast }),
 }));
 
-vi.mock('@/contexts/ProgressContext', () => ({
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null,
   useProgress: () => ({ rawProgressDoc: {} }),
 }));
 
