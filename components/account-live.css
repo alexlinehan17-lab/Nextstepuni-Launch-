@@ -490,9 +490,17 @@
   width: 100%;
   margin-top: 12px;
 }
+/* Apple's own button: its black one on a light sheet and its white one on a dark sheet, as Apple's guidance
+   asks (Alex, 3 Dec 2026). The same two values, swapped; the logo takes the words' colour. */
 .auth-live-provider.auth-live-apple {
-  background: #000;
-  color: #fff;
+  --apple-button: #000;
+  --apple-mark: #fff;
+  background: var(--apple-button);
+  color: var(--apple-mark);
+}
+.dark .auth-live .auth-live-provider.auth-live-apple {
+  background: var(--apple-mark);
+  color: var(--apple-button);
 }
 .auth-live-divider {
   display: flex;
