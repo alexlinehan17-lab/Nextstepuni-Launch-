@@ -13,8 +13,9 @@
   color: var(--ink-primary);
   font: 400 16px/1.5 var(--font-ui);
 }
+/* Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. Without the scope an iPad lost the page margin (3 Dec 2026). */
 @media (min-width: 768px) {
-  .nsu-settings { max-width: 640px; margin: 0 auto; padding: 0 0 80px; }
+  :where(:root:not(.app-phone-design)) .nsu-settings { max-width: 640px; margin: 0 auto; padding: 0 0 80px; }
 }
 
 /* The bar: the shared top bar (PageHeader), sticky over the page. */
@@ -34,7 +35,7 @@
   border-top: 1px solid var(--hairline);
 }
 .nsu-settings .st-group:first-child { border-top: 0; padding-top: var(--space-3); }
-@media (min-width: 768px) { .nsu-settings .st-group { margin-inline: 0; } }
+@media (min-width: 768px) { :where(:root:not(.app-phone-design)) .nsu-settings .st-group { margin-inline: 0; } }
 .nsu-settings .st-eyebrow {
   margin: 0;
   font: 400 11px/14px var(--font-ui); letter-spacing: .1em; text-transform: uppercase;
@@ -192,7 +193,7 @@
    the page has room for two columns (880px and up); a narrower laptop window keeps the 640px column, and
    phones and iPads (no --desk class) never change. ── */
 @media (min-width: 768px) {
-  .nsu-settings-page--desk { container: st-room / inline-size; }
+  :where(:root:not(.app-phone-design)) .nsu-settings-page--desk { container: st-room / inline-size; }
 }
 @container st-room (min-width: 976px) {
   .nsu-settings { max-width: var(--page-w); }

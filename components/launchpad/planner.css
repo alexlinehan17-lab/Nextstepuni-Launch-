@@ -125,23 +125,24 @@
 .pl7-step-sheet .ui-sheet-title { color: var(--ink-muted); font-size: 11px; line-height: 14px; letter-spacing: 0.1em; text-transform: uppercase; }
 
 /* ── From 768px: the week beside its next small step (board r5-planner) ── */
+/* Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. */
 @media (min-width: 768px) {
-  .pl7-main { padding: var(--space-2) 0 var(--space-8); }
-  .pl7-step-inner { gap: var(--space-3); }
-  .pl7-cols { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; gap: 48px; }
-  .pl7-week-col { gap: 20px; }
-  .pl7-intro { gap: 6px; margin-bottom: 0; }
-  .pl7-intro .t-title { font-size: 40px; line-height: 44px; letter-spacing: -0.045em; }
-  .pl7-intro .t-sub { font-size: 18px; line-height: 27px; }
-  .pl7-weeknav { flex: none; width: 330px; }
-  .pl7-jump { display: inline-flex; min-height: 44px; align-items: center; }
-  .pl7-agenda { margin-top: 0; }
-  .pl7-step-head .ks-subject-art { width: 112px; height: 112px; }
-  .pl7-state .pl7-ready { flex-basis: 100%; min-height: 28px; }
-  .pl7-state .ui-btn { flex: 1; }
+  :where(:root:not(.app-phone-design)) .pl7-main { padding: var(--space-2) 0 var(--space-8); }
+  :where(:root:not(.app-phone-design)) .pl7-step-inner { gap: var(--space-3); }
+  :where(:root:not(.app-phone-design)) .pl7-cols { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; gap: 48px; }
+  :where(:root:not(.app-phone-design)) .pl7-week-col { gap: 20px; }
+  :where(:root:not(.app-phone-design)) .pl7-intro { gap: 6px; margin-bottom: 0; }
+  :where(:root:not(.app-phone-design)) .pl7-intro .t-title { font-size: 40px; line-height: 44px; letter-spacing: -0.045em; }
+  :where(:root:not(.app-phone-design)) .pl7-intro .t-sub { font-size: 18px; line-height: 27px; }
+  :where(:root:not(.app-phone-design)) .pl7-weeknav { flex: none; width: 330px; }
+  :where(:root:not(.app-phone-design)) .pl7-jump { display: inline-flex; min-height: 44px; align-items: center; }
+  :where(:root:not(.app-phone-design)) .pl7-agenda { margin-top: 0; }
+  :where(:root:not(.app-phone-design)) .pl7-step-head .ks-subject-art { width: 112px; height: 112px; }
+  :where(:root:not(.app-phone-design)) .pl7-state .pl7-ready { flex-basis: 100%; min-height: 28px; }
+  :where(:root:not(.app-phone-design)) .pl7-state .ui-btn { flex: 1; }
 }
 @media (min-width: 1024px) {
-  .pl7-days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); }
+  :where(:root:not(.app-phone-design)) .pl7-days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-4); }
 }
 /* On the laptop page (the survey's sections 9 and 10): the six days sit three to a row once the week's column has
    the room for it, so the whole week is in view at once beside the next small step; on a narrower page (1280,
@@ -183,7 +184,7 @@
 .pl7-explain-sheet .lp-plan-mobile-picker label { font-weight: 400; }
 .pl7-explain-sheet .lp-plan-mobile-picker select { border: 1px solid var(--outline-soft); border-radius: var(--r-sm); background: var(--surface-paper); color: var(--ink-primary); }
 @media (min-width: 768px) {
-  .pl7-explain-sheet.ui-sheet { width: min(100%, 960px); }
+  :where(:root:not(.app-phone-design)) .pl7-explain-sheet.ui-sheet { width: min(100%, 960px); }
 }
 /* The balance of your week: each subject's name on one line ("Politics & Society", "Applied Maths" at
    390 wide); the rows share one grid so the name column is as wide as the longest name and every bar

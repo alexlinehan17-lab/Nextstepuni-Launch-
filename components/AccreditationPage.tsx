@@ -280,8 +280,9 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
 
   return (
     <div className="product-shell theme-compat min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)] transition-colors duration-300">
+      {/* ref-bar: this page still lays out by width, so its bar keeps the laptop row on an iPad (components/ui/parts.css). */}
       <div
-        className="sticky inset-x-0 top-0 z-40 bg-[var(--surface-canvas)] md:px-10"
+        className="ref-bar sticky inset-x-0 top-0 z-40 bg-[var(--surface-canvas)] md:px-10"
       >
         <div className="mx-auto max-w-7xl">
           <PageHeader onBack={handlePageBack} eyebrow="Evidence library" title="References" backLabel={mobileDetail && window.innerWidth < 768 ? 'Back to references' : 'Back'} compact />

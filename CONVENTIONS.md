@@ -70,6 +70,10 @@ items; a new destination gets an item there). The **mobile app design** (`useMob
 device, not width) mounts no sidebar at any width: account, settings and secondary destinations live in
 `MobileProfileSheet` (`UserProfileMenu.tsx`), opened from Home's avatar. That sheet must work at tablet widths too — iPads
 have no other way in — so a new destination gets a row there as well as a sidebar item.
+Because an iPad is 768 wide or more, a stylesheet's laptop layout in `@media (min-width: 768px)` (or wider) must
+also require "not the mobile app design": `index.tsx` marks `<html>` with `app-phone-design` at boot from the same rule,
+and each selector in such a block starts with `:where(:root:not(.app-phone-design))` (zero specificity). Guard:
+`test/phoneDesignScope.guard.test.ts` (3 Dec 2026; the iPad simulator showed eight screens squeezed without it).
 
 ---
 

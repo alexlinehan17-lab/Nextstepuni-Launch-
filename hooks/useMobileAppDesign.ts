@@ -19,6 +19,20 @@ export function isMobileAppDesign(): boolean {
   return /Mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1;
 }
 
+/** The mark on <html> while the rule above says "phone design" (index.tsx sets it once at boot). The side menu
+ *  and a stylesheet's `@media (min-width: 768px)` go by window width, so on an iPad held upright (the phone
+ *  design in the 556pt column beside the side menu) a laptop layout switched on by width alone squeezed itself
+ *  into that column (3 Dec 2026). Every style rule in a block from 768px up therefore also requires this mark
+ *  to be absent, with a zero-specificity scope so the cascade does not change:
+ *    @media (min-width: 768px) { :where(:root:not(.app-phone-design)) .x { ... } }
+ *  test/phoneDesignScope.guard.test.ts holds the rule. Components ask useMobileAppDesign(), not the class. */
+export const APP_PHONE_DESIGN_CLASS = 'app-phone-design';
+
+/** At boot, before the first render: mark <html> from the device rule (see APP_PHONE_DESIGN_CLASS). */
+export function markAppPhoneDesign(root: HTMLElement = document.documentElement): void {
+  root.classList.toggle(APP_PHONE_DESIGN_CLASS, isMobileAppDesign());
+}
+
 const subscribe = (update: () => void) => {
   window.addEventListener('resize', update);
   return () => window.removeEventListener('resize', update);

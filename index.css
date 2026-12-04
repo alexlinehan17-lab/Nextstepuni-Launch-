@@ -233,7 +233,9 @@
 /* The named type styles (tokens.md, "Type"): one typeface, sentence case.
    Headlines are regular weight, never bold; readouts keep the mono. */
 .t-display { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 35px; line-height: 39px; letter-spacing: -0.045em; text-wrap: balance; }
-@media (min-width: 1024px) { .t-display { font-size: 60px; line-height: 62px; } }
+/* The laptop's display size; an iPad on its side (a phone-design device, hooks/useMobileAppDesign.ts) keeps the
+   phone's, as its design is the phone's. */
+@media (min-width: 1024px) { :where(:root:not(.app-phone-design)) .t-display { font-size: 60px; line-height: 62px; } }
 .t-title { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 29px; line-height: 33px; letter-spacing: -0.04em; text-wrap: balance; }
 .t-name { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 28px; line-height: 32px; letter-spacing: -0.04em; }
 .t-name-sm { font-family: "ABC Diatype", "DM Sans", system-ui, sans-serif; font-weight: 400; font-size: 20px; line-height: 24px; letter-spacing: -0.04em; }

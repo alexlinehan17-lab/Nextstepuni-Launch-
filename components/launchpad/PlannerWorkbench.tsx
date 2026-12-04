@@ -7,6 +7,7 @@ import { StudySubjectArtwork } from '../study/StudySubjectPicker';
 import { DAYS_OF_WEEK as days, getBlockId, toDateKey, type StudyBlock, type WeeklyTimetable } from '../subjectData';
 import type { SchoolEvent } from '../gc/GCKeyEvents';
 import type { PlanCue, PlanCues } from '../../hooks/usePlanCues';
+import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
 import { PLAN_TRIGGERS, PLAN_WHY, defaultThen } from '../../planIntentionData';
 import { readPlannerTodos, savePlannerTodos } from './plannerTodos';
 import { Button, Glyph, IconButton, TextButton } from '../ui/Button';
@@ -40,8 +41,11 @@ const defaultSteps = (block: StudyBlock): PlanStep[] => block.sessionType === 'p
 const VISIBLE_STEPS = 3;
 
 /** The week beside its next small step from 768px (boards r5-planner, c-tools2-planner). Without
- *  matchMedia (a test, an old browser) the page is the wide one, as a laptop browser would be. */
+ *  matchMedia (a test, an old browser) the page is the wide one, as a laptop browser would be. Never on a
+ *  phone-design device (an iPad, hooks/useMobileAppDesign.ts): it draws the phone's week, the step in its sheet,
+ *  as the planner's stylesheet does there (the side-by-side week was crushed into an iPad's column, 3 Dec 2026). */
 function useBeside() {
+  const phoneDesign = useMobileAppDesign();
   const query = '(min-width: 768px)';
   const [beside, setBeside] = useState(() => typeof window === 'undefined' || typeof window.matchMedia !== 'function' || window.matchMedia(query).matches);
   useEffect(() => {
@@ -51,7 +55,7 @@ function useBeside() {
     media.addEventListener?.('change', update);
     return () => media.removeEventListener?.('change', update);
   }, []);
-  return beside;
+  return beside && !phoneDesign;
 }
 
 function BlockCue({ subject, saved, onSave }: { subject: string; saved?: PlanCue; onSave: (cue: PlanCue) => void }) {

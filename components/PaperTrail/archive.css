@@ -115,13 +115,14 @@
 .pt-page-intro { color: var(--ink-secondary); margin-block: 12px 24px; }
 .pt-section-heading { font-family: 'Source Serif 4', serif; font-size: 22px; font-weight: 600; line-height: 28px; }
 .pt-saved .pt-section-heading { margin-top: 32px; }
+/* On a laptop, under its 72px bar. Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. */
 @media (min-width: 768px) {
-  .paper-trail-host { --pt-shell-top: 73px; --pt-shell-bottom: 24px; }
-  .pt-home { max-height: none; }
-  .pt-subject-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(168px, 1fr); }
-  .pt-hero { min-height: 132px; }
-  .pt-hero .pt-title { font-size: 38px; line-height: 40px; }
-  .pt-home-links { gap: 32px; }
+  :where(:root:not(.app-phone-design)) .paper-trail-host { --pt-shell-top: 73px; --pt-shell-bottom: 24px; }
+  :where(:root:not(.app-phone-design)) .pt-home { max-height: none; }
+  :where(:root:not(.app-phone-design)) .pt-subject-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(168px, 1fr); }
+  :where(:root:not(.app-phone-design)) .pt-hero { min-height: 132px; }
+  :where(:root:not(.app-phone-design)) .pt-hero .pt-title { font-size: 38px; line-height: 40px; }
+  :where(:root:not(.app-phone-design)) .pt-home-links { gap: 32px; }
 }
 @media (max-width: 359px) {
   .pt-archive { padding-inline: 16px; }

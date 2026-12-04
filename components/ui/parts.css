@@ -707,16 +707,27 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
 /* On a laptop (from 768px) the bar sits at the top of the page's column: a
    72px row; a tool's name at the left beside its Back, with no drawing in the
    bar (Alex, 26 Nov 2026: "not sure do we really need the icon up the top
-   right"); a page's name centred. The place's label keeps its slot. */
+   right"); a page's name centred. The place's label keeps its slot.
+   Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts). There the
+   screen under the bar is the phone design, which gives the bar no column to sit
+   in, so the bar keeps the phone's own row: with the laptop row an iPad cut the
+   place's label off under the side menu ("HE STUDY ROOM", 3 Dec 2026). The
+   exception is a screen whose own layout from 768px still goes by window width on
+   every device and sets its bar in a column with its own margin (the study room
+   and what follows it, the session review, Mark Bank's starting point and its
+   practice card, the Workshop page; Your setup, My Direction, Year Plans and
+   Learning Paths, Insights and References on an iPad): it keeps the laptop row
+   it was drawn with. Its root or its bar's wrapper is listed in the :where()
+   (add yours there). */
 @media (min-width: 768px) {
-  .ui-bar-row { height: 72px; padding: 0; }
-  .ui-bar--tool .ui-bar-row { height: 72px; justify-content: flex-start; gap: var(--space-2); }
-  .ui-bar-row > .ui-bar-slot:first-child { margin-left: -10px; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-row { height: 72px; padding: 0; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-row { height: 72px; justify-content: flex-start; gap: var(--space-2); }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-row > .ui-bar-slot:first-child { margin-left: -10px; }
   /* A place's bar on a laptop (the Launchpad): no leave control, so its name starts at the column's edge. */
-  .ui-bar--tool .ui-bar-row > .ui-bar-slot:first-child:empty { display: none; }
-  .ui-bar--tool .ui-bar-mid { position: static; flex: 1; align-items: flex-start; text-align: left; }
-  .ui-bar-art { display: none; }
-  .ui-bar-label { padding: 0; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-row > .ui-bar-slot:first-child:empty { display: none; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-mid { position: static; flex: 1; align-items: flex-start; text-align: left; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-art { display: none; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-label { padding: 0; }
 }
 
 /* The tab bar: five places, outline icons over a 10.5px label; the current one

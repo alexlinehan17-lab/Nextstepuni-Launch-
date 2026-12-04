@@ -113,25 +113,26 @@
 .cc7-sheet .ui-sheet-body > p { margin: 0; }
 .cc7-colleges { display: flex; flex-direction: column; gap: var(--space-2); }
 
+/* On a laptop. Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. */
 @media (min-width: 768px) {
-  .cc7 { gap: var(--space-6); padding: var(--space-2) 0 var(--space-12); }
-  .cc7-runway { margin: 0; }
-  .cc7-headgrid { flex-direction: row-reverse; align-items: flex-end; justify-content: space-between; }
-  .cc7-headgrid .cc7-top { gap: var(--space-5); }
-  .cc7-runhead { flex-direction: column; align-items: flex-start; gap: 2px; }
-  .cc7-runway::before { top: 33px; }
-  .cc7-stop { gap: 8px; }
-  .cc7-sdate { font-size: 13px; line-height: 16px; }
-  .cc7-sdot { width: 18px; height: 18px; }
-  .cc7-sname { font-size: 14px; line-height: 18px; }
-  .cc7-stage .ui-paper-face { padding: 24px 28px 10px; }
-  .cc7-stage-top { flex-direction: row; align-items: flex-start; justify-content: space-between; gap: var(--space-6); }
-  .cc7-stage .cc7-title { font-size: 34px; line-height: 38px; }
-  .cc7-status { padding-top: 2px; white-space: nowrap; }
-  .cc7-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
-  .cc7-meter { top: 73px; margin: var(--space-3) 0 0; padding: var(--space-3) 0 14px; }
-  .cc7-hear { max-width: 720px; }
-  .cc7-sheet.ui-sheet { width: min(100%, 640px); }
+  :where(:root:not(.app-phone-design)) .cc7 { gap: var(--space-6); padding: var(--space-2) 0 var(--space-12); }
+  :where(:root:not(.app-phone-design)) .cc7-runway { margin: 0; }
+  :where(:root:not(.app-phone-design)) .cc7-headgrid { flex-direction: row-reverse; align-items: flex-end; justify-content: space-between; }
+  :where(:root:not(.app-phone-design)) .cc7-headgrid .cc7-top { gap: var(--space-5); }
+  :where(:root:not(.app-phone-design)) .cc7-runhead { flex-direction: column; align-items: flex-start; gap: 2px; }
+  :where(:root:not(.app-phone-design)) .cc7-runway::before { top: 33px; }
+  :where(:root:not(.app-phone-design)) .cc7-stop { gap: 8px; }
+  :where(:root:not(.app-phone-design)) .cc7-sdate { font-size: 13px; line-height: 16px; }
+  :where(:root:not(.app-phone-design)) .cc7-sdot { width: 18px; height: 18px; }
+  :where(:root:not(.app-phone-design)) .cc7-sname { font-size: 14px; line-height: 18px; }
+  :where(:root:not(.app-phone-design)) .cc7-stage .ui-paper-face { padding: 24px 28px 10px; }
+  :where(:root:not(.app-phone-design)) .cc7-stage-top { flex-direction: row; align-items: flex-start; justify-content: space-between; gap: var(--space-6); }
+  :where(:root:not(.app-phone-design)) .cc7-stage .cc7-title { font-size: 34px; line-height: 38px; }
+  :where(:root:not(.app-phone-design)) .cc7-status { padding-top: 2px; white-space: nowrap; }
+  :where(:root:not(.app-phone-design)) .cc7-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+  :where(:root:not(.app-phone-design)) .cc7-meter { top: 73px; margin: var(--space-3) 0 0; padding: var(--space-3) 0 14px; }
+  :where(:root:not(.app-phone-design)) .cc7-hear { max-width: 720px; }
+  :where(:root:not(.app-phone-design)) .cc7-sheet.ui-sheet { width: min(100%, 640px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .cc7-stop[aria-selected='true'] .cc7-sdot::after { animation: none; }

@@ -1018,7 +1018,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
 
   return (
     <div
-      className={`${mobileAppDesign ? 'mobile-editorial ' : ''}${!activeTool || LP7_COLUMN_TOOLS.has(activeTool) ? 'lp7-host ' : ''}${activeTool === 'paper-trail' ? 'paper-trail-host ' : ''}${activeTool === 'mark-bank' ? 'mark-bank-host ' : ''}${activeTool === 'listening-studio' ? 'ls7-host ' : ''}product-shell launchpad-shell min-h-screen bg-[var(--surface-canvas)] transition-colors duration-500 ${activeTool && LP7_COLUMN_TOOLS.has(activeTool) ? 'overflow-x-clip' : 'overflow-x-hidden'} relative flex flex-col items-center pb-36 md:pb-24 pt-[calc(53px+var(--safe-top))] md:pt-[73px]`}
+      className={`${mobileAppDesign ? 'mobile-editorial ' : ''}${!activeTool || LP7_COLUMN_TOOLS.has(activeTool) ? 'lp7-host ' : ''}${activeTool === 'paper-trail' ? 'paper-trail-host ' : ''}${activeTool === 'mark-bank' ? 'mark-bank-host ' : ''}${activeTool === 'listening-studio' ? 'ls7-host ' : ''}product-shell launchpad-shell min-h-screen bg-[var(--surface-canvas)] transition-colors duration-500 ${activeTool && LP7_COLUMN_TOOLS.has(activeTool) ? 'overflow-x-clip' : 'overflow-x-hidden'} relative flex flex-col items-center pb-36 md:pb-24 pt-[calc(53px+var(--safe-top))] ${mobileAppDesign ? '' : 'md:pt-[73px]'}`}
       // Fixed header at top is ~80px tall (back button + eyebrow + title) + safe-area-inset-top.
       // The journey/war-room tools historically had a smaller header offset (pt-14)
       // which left content peeking out behind the bar. Use the same generous offset
@@ -1029,11 +1029,14 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
           one Back is top left and returns to where you came from; the
           Launchpad is a place and has none. The family over the name, centred
           on a phone with the tool's drawing at the right; at the left beside
-          Back on a laptop, with no drawing (Alex, 26 Nov 2026). */}
+          Back on a laptop, with no drawing (Alex, 26 Nov 2026). An iPad has the
+          phone's bar (the device decides the design, hooks/useMobileAppDesign.ts),
+          so its column and the page's top follow the phone's too, status bar
+          included: a laptop's 73px left a line under the bar on an iPad. */}
       <div data-student-page-header
         className="lp-navigation-header frame-top z-[60] bg-[var(--surface-canvas)] pl-[var(--safe-left)] pr-[var(--safe-right)]"
       >
-        <div className={`lp-navigation-column mx-auto w-full ${laptopPage ? '' : 'md:px-6'} ${toolColumn}`}>
+        <div className={`lp-navigation-column mx-auto w-full ${laptopPage || mobileAppDesign ? '' : 'md:px-6'} ${toolColumn}`}>
           <TopBar tool ruled leave={toolLeave} over={toolBar?.over ?? toolEyebrow} title={toolBar?.title ?? toolTitle}
             art={toolBar ? undefined : activeTool && WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) ? undefined : activeTool ? <ToolArtwork tool={toolArtwork} /> : LAUNCHPAD_ART} action={toolBarAction} />
         </div>

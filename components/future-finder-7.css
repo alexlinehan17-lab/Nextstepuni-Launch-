@@ -154,42 +154,49 @@
 }
 
 /* ── On a laptop: today's two columns, on white (board future-finder-laptop) ── */
+/* Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. */
 @media (min-width: 768px) {
-  .ff7-main { padding: var(--space-6) 0 var(--space-12); }
-  .ff7-intro { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; align-items: start; }
-  .ff7 .ff7-headline { font-size: 60px; line-height: 62px; letter-spacing: -0.045em; }
-  .ff7-lead { max-width: 40ch; font-size: 18px; line-height: 27px; }
-  .ff7-steps { display: flex; flex-direction: column; margin: var(--space-8) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--hairline); }
-  .ff7-steps li { display: flex; align-items: center; gap: var(--space-6); min-height: 56px; border-bottom: 1px solid var(--hairline); font-size: 17px; line-height: 22px; }
-  .ff7-steps li .t-readout { width: 20px; color: var(--ink-muted); font-family: var(--font-ui); font-size: 13px; letter-spacing: 0; }
-  .ff7-steps li:first-child .t-readout { color: var(--accent-text); }
-  .ff7-route.ui-choice { padding: 16px 18px 16px 20px; }
-  .ff7-go { flex-direction: row; align-items: center; justify-content: space-between; }
-  .ff7-go .ui-btn { width: 240px; }
-  .ff7-discovery { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 56px; align-items: start; }
-  .ff7-journey { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-2); }
-  .ff7-journey > p { margin: 0; }
-  .ff7-journey > .t-label { color: var(--ink-muted); }
-  .ff7-journey ol { display: flex; flex-direction: column; margin: var(--space-3) 0; padding: 0; list-style: none; }
-  .ff7-journey li { display: flex; gap: var(--space-4); padding: var(--space-4) 0; border-top: 1px solid var(--hairline); color: var(--ink-muted); }
-  .ff7-journey li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
-  .ff7-journey li strong { font-size: 15px; font-weight: 400; }
-  .ff7-journey li small { font-size: 13px; }
-  .ff7-journey li[data-active] { color: var(--ink-primary); }
-  .ff7-journey li[data-active] .t-readout { color: var(--accent-text); }
-  .ff7-card .ui-paper-face { padding: 32px 36px 28px; }
-  .ff7 .ff7-q { font-size: 32px; line-height: 36px; margin: var(--space-3) 0 var(--space-6); }
-  .ff7-keys { display: block; }
-  .ff7-pause { align-self: flex-start; }
+  :where(:root:not(.app-phone-design)) .ff7-main { padding: var(--space-6) 0 var(--space-12); }
+  :where(:root:not(.app-phone-design)) .ff7-intro { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; align-items: start; }
+  :where(:root:not(.app-phone-design)) .ff7 .ff7-headline { font-size: 60px; line-height: 62px; letter-spacing: -0.045em; }
+  :where(:root:not(.app-phone-design)) .ff7-lead { max-width: 40ch; font-size: 18px; line-height: 27px; }
+  :where(:root:not(.app-phone-design)) .ff7-steps { display: flex; flex-direction: column; margin: var(--space-8) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--hairline); }
+  :where(:root:not(.app-phone-design)) .ff7-steps li { display: flex; align-items: center; gap: var(--space-6); min-height: 56px; border-bottom: 1px solid var(--hairline); font-size: 17px; line-height: 22px; }
+  :where(:root:not(.app-phone-design)) .ff7-steps li .t-readout { width: 20px; color: var(--ink-muted); font-family: var(--font-ui); font-size: 13px; letter-spacing: 0; }
+  :where(:root:not(.app-phone-design)) .ff7-steps li:first-child .t-readout { color: var(--accent-text); }
+  :where(:root:not(.app-phone-design)) .ff7-route.ui-choice { padding: 16px 18px 16px 20px; }
+  :where(:root:not(.app-phone-design)) .ff7-go { flex-direction: row; align-items: center; justify-content: space-between; }
+  :where(:root:not(.app-phone-design)) .ff7-go .ui-btn { width: 240px; }
+  :where(:root:not(.app-phone-design)) .ff7-discovery { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 56px; align-items: start; }
+  :where(:root:not(.app-phone-design)) .ff7-journey { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-2); }
+  :where(:root:not(.app-phone-design)) .ff7-journey > p { margin: 0; }
+  :where(:root:not(.app-phone-design)) .ff7-journey > .t-label { color: var(--ink-muted); }
+  :where(:root:not(.app-phone-design)) .ff7-journey ol { display: flex; flex-direction: column; margin: var(--space-3) 0; padding: 0; list-style: none; }
+  :where(:root:not(.app-phone-design)) .ff7-journey li { display: flex; gap: var(--space-4); padding: var(--space-4) 0; border-top: 1px solid var(--hairline); color: var(--ink-muted); }
+  :where(:root:not(.app-phone-design)) .ff7-journey li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+  :where(:root:not(.app-phone-design)) .ff7-journey li strong { font-size: 15px; font-weight: 400; }
+  :where(:root:not(.app-phone-design)) .ff7-journey li small { font-size: 13px; }
+  :where(:root:not(.app-phone-design)) .ff7-journey li[data-active] { color: var(--ink-primary); }
+  :where(:root:not(.app-phone-design)) .ff7-journey li[data-active] .t-readout { color: var(--accent-text); }
+  :where(:root:not(.app-phone-design)) .ff7-card .ui-paper-face { padding: 32px 36px 28px; }
+  :where(:root:not(.app-phone-design)) .ff7 .ff7-q { font-size: 32px; line-height: 36px; margin: var(--space-3) 0 var(--space-6); }
+  :where(:root:not(.app-phone-design)) .ff7-keys { display: block; }
+  :where(:root:not(.app-phone-design)) .ff7-pause { align-self: flex-start; }
+  :where(:root:not(.app-phone-design)) .ff7-results-head { max-width: 640px; }
+  :where(:root:not(.app-phone-design)) .ff7-results-tools { display: flex; }
+  :where(:root:not(.app-phone-design)) .ff7-results { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 56px; align-items: start; }
+  :where(:root:not(.app-phone-design)) .ff7-sheet.ui-sheet { width: min(100%, 720px); }
+  :where(:root:not(.app-phone-design)) .ff7-compare.ui-sheet { width: min(100%, 960px); }
+}
+/* Beside the side menu, on any device: Continue and the compare bar are layers fixed to the screen's foot on a
+   phone, and from 768px the side menu takes the left of the screen, which goes by width, not by the device's
+   design. So from there they sit in the page, under the question or the results, on a laptop and an iPad alike
+   (as Command-Word Reflex's and the Comeback Engine's do). */
+@media (min-width: 768px) {
   .ff7-foot-wrap.frame-float { position: static; }
   .ff7 .ff7-foot-bar.ui-foot { margin: 0; padding: 0; border: 0; background: none; }
-  .ff7-results-head { max-width: 640px; }
-  .ff7-results-tools { display: flex; }
-  .ff7-results { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 56px; align-items: start; }
   .ff7-compare-bar { position: static; flex-wrap: nowrap; }
   .ff7-question-area { padding-bottom: 0; }
-  .ff7-sheet.ui-sheet { width: min(100%, 720px); }
-  .ff7-compare.ui-sheet { width: min(100%, 960px); }
 }
 /* On the laptop page (the survey's sections 15 and 16): two halves centred on each other. The opening words and
    the choice of route; a question's list of the three parts and its card. The choices and the question's card

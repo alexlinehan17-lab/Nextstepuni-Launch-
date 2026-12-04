@@ -62,7 +62,9 @@
   .lp7-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 56px; }
   .lp7-intro-copy { gap: var(--space-4); }
   .lp7-lead { font-size: 18px; line-height: 27px; }
-  .lp7-dealer { display: block; width: 124px; height: 124px; margin: -6px 8px -6px 0; object-fit: contain; }
+  /* Not on a phone-design device (an iPad): its bar is the phone's, which already carries the dealer at its right
+     end, and a tool's drawing appears once on a screen (components.md, "Characters and drawings"). */
+  :where(:root:not(.app-phone-design)) .lp7-dealer { display: block; width: 124px; height: 124px; margin: -6px 8px -6px 0; object-fit: contain; }
   .lp7-find { flex-wrap: nowrap; justify-content: flex-start; }
   .lp7-find > .ui-field--search { flex: 1 1 auto; }
   .lp7-find .ui-menu-btn.lp7-cat { width: 180px; flex: none; }

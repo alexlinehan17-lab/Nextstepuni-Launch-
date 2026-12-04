@@ -90,16 +90,17 @@
 .pp7-move { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; border-bottom: 1px solid var(--hairline); }
 .pp7-move > div { display: flex; flex: 1; min-width: 0; flex-direction: column; }
 
+/* On a laptop. Not on a phone-design device (an iPad: hooks/useMobileAppDesign.ts), which draws the phone design in the column beside the side menu. */
 @media (min-width: 768px) {
-  .pp7 { padding: var(--space-2) 0 var(--space-8); }
-  .pp7-hero .ui-paper-face { display: grid; grid-template-columns: minmax(0, 1fr) 400px; align-items: center; gap: 48px; padding: 28px 32px; }
-  .pp7-hero .pp7-total { font-size: 76px; line-height: 76px; }
-  .pp7-hero-side .pp7-target { margin-top: 0; }
-  .pp7-parts.ui-menu-btn { width: 300px; }
-  .pp7-split { display: grid; grid-template-columns: minmax(0, 1fr) 270px; align-items: start; gap: 56px; }
-  .pp7-try .pp7-try-title { font-size: 34px; line-height: 38px; }
-  .pp7-wi { top: 73px; margin: 0; padding: var(--space-3) 0; }
-  .pp7-slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
+  :where(:root:not(.app-phone-design)) .pp7 { padding: var(--space-2) 0 var(--space-8); }
+  :where(:root:not(.app-phone-design)) .pp7-hero .ui-paper-face { display: grid; grid-template-columns: minmax(0, 1fr) 400px; align-items: center; gap: 48px; padding: 28px 32px; }
+  :where(:root:not(.app-phone-design)) .pp7-hero .pp7-total { font-size: 76px; line-height: 76px; }
+  :where(:root:not(.app-phone-design)) .pp7-hero-side .pp7-target { margin-top: 0; }
+  :where(:root:not(.app-phone-design)) .pp7-parts.ui-menu-btn { width: 300px; }
+  :where(:root:not(.app-phone-design)) .pp7-split { display: grid; grid-template-columns: minmax(0, 1fr) 270px; align-items: start; gap: 56px; }
+  :where(:root:not(.app-phone-design)) .pp7-try .pp7-try-title { font-size: 34px; line-height: 38px; }
+  :where(:root:not(.app-phone-design)) .pp7-wi { top: 73px; margin: 0; padding: var(--space-3) 0; }
+  :where(:root:not(.app-phone-design)) .pp7-slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
 }
 /* On the laptop page (the survey's sections 13 and 14): the points card and the table of subjects use the column;
    the note at the right ("What would one grade change?") gets more width, and the points card's bar to your
