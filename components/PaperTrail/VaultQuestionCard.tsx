@@ -39,6 +39,8 @@ import AudioSourcePlayer from '../MarkBank/AudioSourcePlayer';
 import { asksForQuestion, isModelSubject, isQuestionAlias, markBankLinkForCards } from './atlasModel';
 import { inPlaceLinkProps, useOpenInPlace } from '../launchpad/openInPlace';
 import { isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
+import AtlasDone from '../journey/AtlasDone';
+import { attemptNs } from './attemptStore';
 
 const LVL: Record<string, string> = { higher: 'Higher', ordinary: 'Ordinary', foundation: 'Foundation', common: 'Common' };
 // A few verified booklet formats deliberately allocate more than three pages
@@ -134,6 +136,10 @@ interface Props {
   showLevel?: boolean;
   /** Only the printed question, as the topic page shows it (Topic Atlas's laptop panel): no line, no buttons. */
   pictureOnly?: boolean;
+  /** The student, for "I've done this one" (Journey Points): their self-marks are kept per account. */
+  uid?: string;
+  /** How many questions this topic holds (every one done pays once more). */
+  topicCount?: number;
 }
 
 /** Printed order of a part from its reference: "Q14(c)(iv)2" reads (c), (iv), 2. Letters, roman numerals and
@@ -236,7 +242,29 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
   );
 };
 
-const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleReview, onOpenInPaper, topicId, onOpenTopic, onKind, showLevel = true, pictureOnly = false }) => {
+/** Marks for a question on one topic: its Mark Bank parts' marks, or the Marking Lens total. 0 when unknown. */
+function useQuestionMarks(subjectId: string, level: string, cardIds: string[], lensTotal: number | undefined, active: boolean): number | null {
+  const [marks, setMarks] = useState<number | null>(null);
+  const idsKey = cardIds.join(',');
+  useEffect(() => {
+    if (!active) return;
+    if (!cardIds.length) { setMarks(lensTotal ?? 0); return; }
+    let cancelled = false;
+    const ids = new Set(cardIds);
+    import('../MarkBank/deck').then(({ loadCards }) => loadCards(subjectId as never, level as never))
+      .then(all => {
+        if (cancelled) return;
+        const total = all.filter(card => ids.has(card.id) && !isUnpricedSectionCard(card)).reduce((n, card) => n + (card.totalMarks ?? 0), 0);
+        setMarks(total || lensTotal || 0);
+      })
+      .catch(() => { if (!cancelled) setMarks(lensTotal ?? 0); });
+    return () => { cancelled = true; };
+    // idsKey stands for cardIds: a new array with the same ids must not reload the deck.
+  }, [subjectId, level, idsKey, lensTotal, active]);
+  return marks;
+}
+
+const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleReview, onOpenInPaper, topicId, onOpenTopic, onKind, showLevel = true, pictureOnly = false, uid, topicCount = 0 }) => {
   // The single model: when this question's parts sit under several headings, the card leads with the parts filed
   // under this one and keeps the whole printed question one tap away. So does an older row that lists a question
   // again (a question alias): its cards are filed on the question it stands for.
@@ -264,6 +292,15 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
   // Marking Lens — the scheme-grounded marks breakdown, where one is authored.
   // Independent of the crop state: it teaches even when no crop can render.
   const lens = useMemo(() => lensFor(sibling), [sibling]);
+  // "I've done this one" (Journey Points): its think time runs from when the question came into view.
+  const [shownAt, setShownAt] = useState(0);
+  useEffect(() => { if (visible && !shownAt) setShownAt(Date.now()); }, [visible, shownAt]);
+  const questionMarks = useQuestionMarks(sibling.subjectId, sibling.level, practice.cardIds, lens?.totalMarks, Boolean(topicId) && visible && !pictureOnly);
+  const doneBlock = topicId && shownAt && questionMarks ? (
+    <AtlasDone questionKey={`${sibling.subjectId}-${sibling.year}-${sibling.level}-${sibling.fileid}-q${sibling.n}-${topicId}`}
+      topicId={topicId} topicCount={topicCount} marks={questionMarks} shownAt={shownAt}
+      attemptNs={attemptNs(uid, sibling.subjectId, sibling.year, sibling.level, sibling.lang, sibling.fileid)} n={String(sibling.n)} />
+  ) : null;
 
   // Render lazily — a topic feed can span dozens of multi-MB papers.
   useEffect(() => {
@@ -401,6 +438,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
           {reviewButton}
         </div>
         {parts}
+        {doneBlock}
         {lensBlock}
       </div>
     );
@@ -485,6 +523,7 @@ const LegacyVaultQuestionCard: React.FC<Props> = ({ sibling, saved, onToggleRevi
           )}
         </div>
       )}
+      {doneBlock}
       {lensBlock}
     </div>
   );

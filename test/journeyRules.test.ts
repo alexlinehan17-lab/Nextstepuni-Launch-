@@ -347,3 +347,43 @@ describe('Topic Atlas and past papers', () => {
     expect(sit(noon('2027-01-07'), 100).lines[0].jp).toBe(40);
   });
 });
+
+describe('Listening Studio, the Daily 10 and Command-Word Reflex', () => {
+  it('pays a section played through, and the whole listening with its last section', () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    const section = (key: string, at: number, played = 300) =>
+      s.send(at, 'listening-section', `fr-2025-hl#${key}`, { startedAt: at - played * 1000, endedAt: at, audioSec: 300, sections: 2 });
+    expect(section('a', t, 60).lines[0].reason).toBe('The recording has to play through.');
+    expect(section('a', t + 10 * MIN).earned).toBe(8);
+    const last = section('b', t + 20 * MIN);
+    expect(last.lines.map(l => [l.label, l.jp])).toEqual([
+      ['Listening section', 8],
+      ['A whole listening sat and checked', 30],
+    ]);
+  });
+
+  it('pays the Daily 10 once a day', () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    expect(s.send(t, 'daily10', 'daily10', { cards: 10 }).earned).toBe(20);
+    expect(s.send(t + HOUR, 'daily10', 'daily10', { cards: 10 }).earned).toBe(0);
+  });
+
+  it('pays three Command-Word Reflex rounds a day', () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    const paid = [0, 1, 2, 3].map(i => s.send(t + i * 10 * MIN, 'reflex', 'business', { questions: 12 }).earned);
+    expect(paid).toEqual([5, 5, 5, 0]);
+  });
+
+  it('pays Mix it up for three kinds of study in a week', () => {
+    const s = new Student();
+    const t = noon('2026-12-07');
+    s.session(t, 30);
+    s.card(t + 2 * HOUR, 'mix-card');
+    const third = s.send(t + 3 * HOUR, 'daily10', 'daily10', { cards: 10 });
+    expect(third.lines.some(l => l.label.startsWith('Mix it up') && l.jp === 30)).toBe(true);
+  });
+});
+

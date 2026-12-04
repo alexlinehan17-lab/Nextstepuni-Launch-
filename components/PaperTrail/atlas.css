@@ -124,6 +124,15 @@
 .ta-lens-task { font-size: 15px; line-height: 21px; }
 .ta-lens-marks { flex: none; font-size: 21px; line-height: 26px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .ta-lens-pitfall { display: flex; flex-direction: column; gap: var(--space-1); padding-top: var(--space-3); border-top: 1px solid var(--hairline); }
+/* "I've done this one" (Journey Points, 4 Dec 2026): a plain button under the question; its sheet asks for the marks. */
+.ta-done { align-self: flex-start; }
+.ta-done-line { margin: 0; color: var(--ink-secondary); }
+.ta-done-stepper { display: flex; align-items: center; justify-content: center; gap: var(--space-4); padding-block: var(--space-3); }
+.ta-done-stepper .ui-icon-btn { border: 1px solid var(--outline-soft); border-radius: var(--r-ctl); }
+.ta-done-stepper .ui-icon-btn[aria-disabled='true'] { color: var(--ink-muted); }
+.ta-done-figure { min-width: 5ch; text-align: center; font-size: 28px; line-height: 34px; color: var(--ink-primary); }
+.ta-done-gaps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+@media (min-width: 768px) { .ta-done-gaps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1024px) {
   .ta-card-head { order: 0; }
   .ta-card > .ta-acts { order: 1; display: flex; }
@@ -131,6 +140,7 @@
   .ta-card > .ta-crop, .ta-card > .ta-skeleton { order: 2; }
   .ta-card > .ta-scheme { order: 3; }
   .ta-card > .ta-lens { order: 4; }
+  .ta-card > .ta-done, .ta-card > .ta-done-line { order: 3; }
 }
 /* The parts of a printed question filed under this topic (area 6c): on the page, the system's type;
    citations and marks in the mono; other topics as links; Practise as a box you press. */

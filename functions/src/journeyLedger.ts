@@ -21,7 +21,7 @@ import { getFirestore, FieldValue, Timestamp } from "firebase-admin/firestore";
 import {
   JOURNEY_EVENT_KINDS,
   applyJourneyEvent,
-  journeyKey,
+  normaliseJourneyEvent,
   paidBucketFor,
   type JourneyState,
   type PaidEntry,
@@ -41,10 +41,12 @@ export const onJourneyEvent = onDocumentCreated(
       return;
     }
     const nowMs = snapshot.createTime?.toMillis() ?? Date.now();
-    const ref = journeyKey(raw.ref);
-    const data = raw.data && typeof raw.data === "object" ? { ...(raw.data as Record<string, unknown>) } : {};
-    // A topic is compared with a sanitised topic key (atlas-topic), so sanitise it the same way.
-    if (typeof data.topic === "string") data.topic = journeyKey(data.topic);
+    // Refs and topics become map-safe keys, exactly as the app predicts them.
+    const { ref, data } = normaliseJourneyEvent({
+      kind,
+      ref: String(raw.ref ?? ""),
+      data: raw.data && typeof raw.data === "object" ? (raw.data as Record<string, unknown>) : {},
+    });
     const progressRef = db.doc(`progress/${uid}`);
     const stateRef = db.doc(`progress/${uid}/journey/state`);
     const ledgerRef = db.doc(`progress/${uid}/journeyLedger/${eventId}`);

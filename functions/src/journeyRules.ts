@@ -66,6 +66,13 @@ export function journeyKey(value: unknown): string {
   return String(value ?? '').slice(0, 200).replace(/[^A-Za-z0-9_\-:#|]/g, '_');
 }
 
+/** The event exactly as the server applies it: refs and topics as map-safe keys. */
+export function normaliseJourneyEvent(event: JourneyEventInput): JourneyEventInput {
+  const data = { ...(event.data ?? {}) };
+  if (typeof data.topic === 'string') data.topic = journeyKey(data.topic);
+  return { kind: event.kind, ref: journeyKey(event.ref), data };
+}
+
 export function isDayKey(value: unknown): value is string {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
 }
@@ -1071,6 +1078,21 @@ export function applyJourneyEvent(input: {
         paidUpdates[ref] = { n: (before?.n ?? 0) + 1, last: today };
         lines.push({ label, jp });
         addKind(state, 'listening', lines);
+      }
+      // The section that completes a sitting today pays the whole listening, in the same
+      // transaction (a separate event could be applied before its last section).
+      const sitting = ref.split('#')[0];
+      const sections = Math.floor(num(data.sections));
+      const sittingDone = new Set((log.lks ?? []).filter((key) => key.startsWith(`${sitting}#`))).size;
+      if (sitting && sections >= 2 && sittingDone >= sections) {
+        const whole = paid[sitting];
+        if (whole && daysBetween(whole.last, today) < R.listening.againAfterDays) {
+          // Already paid within 30 days: the section line says enough.
+        } else if (num(log.lw) < R.listening.wholePerDay) {
+          log.lw = num(log.lw) + 1;
+          paidUpdates[sitting] = { n: (whole?.n ?? 0) + 1, last: today };
+          lines.push({ label: 'A whole listening sat and checked', jp: whole ? R.listening.whole / 2 : R.listening.whole });
+        }
       }
       streakBonuses(state, today, today, lines);
       break;

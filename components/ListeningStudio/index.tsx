@@ -32,6 +32,7 @@ import {
   hostedRecordingCount, listeningSittings, type StudioSection, type StudioSitting as Sitting,
 } from './model';
 import StudioSitting from './StudioSitting';
+import { useOptionalProgress } from '../../contexts/ProgressContext';
 import './listening-studio.css';
 
 export interface ListeningStudioProps {
@@ -113,6 +114,7 @@ const ListeningStudio: React.FC<ListeningStudioProps> = ({
   useNativeStatusBarAppearance('dark');
   const beside = useBeside();
   const nav = useOptionalNavigation();
+  const sendJourneyEvent = useOptionalProgress()?.sendJourneyEvent;
   const returnTo = useRef<HTMLElement | null>(null);
   const paperRef = useRef<HTMLElement | null>(null);
   const sittings = useMemo(() => listeningSittings(cards), [cards]);
@@ -360,6 +362,7 @@ const ListeningStudio: React.FC<ListeningStudioProps> = ({
           onNextSection={nextSection ? () => sit(openSitting, nextSection) : undefined}
           onGrade={onGrade}
           onClose={close}
+          journey={sendJourneyEvent ? { sittingKey: openSitting.key, sections: openSitting.sections.length, send: sendJourneyEvent } : undefined}
         />
       )}
     </section>

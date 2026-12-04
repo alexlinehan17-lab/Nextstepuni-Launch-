@@ -423,6 +423,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                         topicId={subtopicId}
                         onOpenTopic={id => setSubtopicId(id)}
                         showLevel={levels.length > 1}
+                        uid={uid}
+                        topicCount={questions.length}
                         onKind={kind => setKinds(current => (current[key] === kind ? current : { ...current, [key]: kind }))}
                       />
                     );

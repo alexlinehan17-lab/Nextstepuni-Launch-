@@ -299,3 +299,9 @@ h2.pr-goal-gap { margin: 0; font-size: 21px; line-height: 26px; letter-spacing: 
 .mp-rhythm-key .t-meta { margin: 0; }
 .mp-rhythm-scale { display: inline-flex; align-items: center; gap: 6px; }
 .mp-rhythm-scale > .mp-rhythm-cell { width: 14px; height: 14px; }
+
+/* "Where your points came from" (Journey Points, 4 Dec 2026): days of ruled rows, the figure at the right. */
+.pm-points-history { display: flex; flex-direction: column; gap: var(--space-3); }
+.pm-points-history > p { margin: 0; }
+.pm-points-day { display: flex; flex-direction: column; gap: var(--space-1); }
+.pm-points-day > h3 { margin: var(--space-2) 0 0; }
