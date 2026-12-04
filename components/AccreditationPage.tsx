@@ -176,9 +176,20 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
   const [mobileDetail, setMobileDetail] = useState(false);
   const detailRef = useRef<HTMLDivElement>(null);
   const activeItemRef = useRef<HTMLButtonElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
 
+  // Keep the chosen module in view inside the list's own scroller, and move nothing else. scrollIntoView moves
+  // every scroller above the row too: on a phone the page itself opened part of the way down, its headline off
+  // the top of the screen (seen in the iPhone app, 4 Dec 2026; the same on the live site). While the list is
+  // hidden (a module open on a phone) both boxes are empty and nothing moves.
   useEffect(() => {
-    activeItemRef.current?.scrollIntoView?.({ block: 'nearest' });
+    const list = listRef.current;
+    const row = activeItemRef.current;
+    if (!list || !row) return;
+    const listBox = list.getBoundingClientRect();
+    const rowBox = row.getBoundingClientRect();
+    if (rowBox.top < listBox.top) list.scrollTop -= listBox.top - rowBox.top;
+    else if (rowBox.bottom > listBox.bottom) list.scrollTop += rowBox.bottom - listBox.bottom;
   }, [selectedId]);
 
   const selected = entryById.get(selectedId);
@@ -390,7 +401,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   </label>
                 </div>
 
-                <div className={`max-h-[62vh] overflow-y-auto px-3 py-3 ${phoneDesign ? '' : 'md:max-h-[calc(100vh-245px)]'}`}>
+                <div ref={listRef} className={`max-h-[62vh] overflow-y-auto px-3 py-3 ${phoneDesign ? '' : 'md:max-h-[calc(100vh-245px)]'}`}>
                   {visibleGroups.length === 0 && (
                     <div className="px-3 py-10 text-center">
                       <p className="text-xl font-normal">No modules found</p>

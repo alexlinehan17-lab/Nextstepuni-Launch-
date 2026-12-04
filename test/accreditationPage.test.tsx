@@ -145,4 +145,30 @@ describe('References page', () => {
       Object.defineProperty(window, 'innerWidth', { configurable: true, value: originalWidth });
     }
   });
+
+  // The chosen module is kept in view inside the list's own scroller. scrollIntoView would move the page too:
+  // in the iPhone app the page opened part of the way down, its headline off the top (4 Dec 2026).
+  test('choosing a module moves the list only, never the page', () => {
+    const scrollIntoView = vi.fn();
+    const had = Object.getOwnPropertyDescriptor(Element.prototype, 'scrollIntoView');
+    Object.defineProperty(Element.prototype, 'scrollIntoView', { configurable: true, writable: true, value: scrollIntoView });
+    const box = (top: number, bottom: number) => ({ top, bottom, left: 0, right: 0, width: 0, height: bottom - top, x: 0, y: top, toJSON: () => ({}) });
+    const rects = vi.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(function (this: Element) {
+      // The list shows 0 to 300; the chosen row sits below its fold, at 420 to 480.
+      return this instanceof HTMLButtonElement && this.getAttribute('aria-current') === 'true' ? box(420, 480) : box(0, 300);
+    });
+
+    try {
+      render(<AccreditationPage onBack={vi.fn()} />);
+      const chosen = document.querySelector('button[aria-current="true"]');
+      expect(chosen).not.toBeNull();
+      const list = chosen!.closest('.overflow-y-auto') as HTMLElement;
+      expect(scrollIntoView).not.toHaveBeenCalled();
+      expect(list.scrollTop).toBe(180);
+    } finally {
+      rects.mockRestore();
+      if (had) Object.defineProperty(Element.prototype, 'scrollIntoView', had);
+      else delete (Element.prototype as { scrollIntoView?: unknown }).scrollIntoView;
+    }
+  });
 });
