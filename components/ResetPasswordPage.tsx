@@ -33,6 +33,8 @@ import {
   SPRING_GENTLE,
   btnHover,
   btnTap,
+  bodyStyle,
+  headingStyle,
   primaryBtn,
   primaryBtnStyle,
 } from './AuthActionCard';
@@ -72,14 +74,14 @@ const ResendResetLink: React.FC = () => {
   };
   if (state === 'sent') {
     return (
-      <p role="status" className="text-sm mb-6 font-medium" style={{ color: '#1a1a1a' }}>
+      <p role="status" className="text-sm mb-6 font-medium" style={{ color: 'var(--ink-primary)' }}>
         Sent. Open the newest email from NextStepUni. It can take a few minutes to arrive, so check junk too.
       </p>
     );
   }
   return (
     <form onSubmit={e => { e.preventDefault(); void send(); }} className="mb-4 space-y-3" noValidate>
-      <label htmlFor="resend-reset-email" className="text-xs font-bold uppercase tracking-wider block" style={{ color: '#9e9186' }}>Send a new link</label>
+      <label htmlFor="resend-reset-email" className="text-xs font-bold uppercase tracking-wider block" style={{ color: 'var(--ink-muted)' }}>Send a new link</label>
       <input
         id="resend-reset-email"
         type="email"
@@ -100,7 +102,7 @@ const ResendResetLink: React.FC = () => {
       <button
         type="submit"
         disabled={state === 'sending' || !email.trim()}
-        className="w-full py-3 rounded-xl text-sm font-semibold border-2 border-[#1A1A1A] bg-white text-[#1A1A1A] disabled:opacity-40"
+        className="w-full py-3 rounded-xl text-sm border border-[var(--outline-soft)] bg-[var(--surface-paper)] text-[var(--ink-primary)] disabled:opacity-40"
       >
         {state === 'sending' ? 'Sending…' : 'Send me a new link'}
       </button>
@@ -224,11 +226,11 @@ const ResetPasswordPage: React.FC = () => {
 
       {(stage === 'ready' || stage === 'submitting') && (
         <MotionDiv initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={SPRING_GENTLE}>
-          <h2 className="text-2xl font-semibold tracking-tight mb-1" style={{ fontFamily: "'Source Serif 4', serif", color: '#1a1a1a' }}>Set a new password</h2>
-          <p className="text-sm mb-8" style={{ color: '#7a7068' }}>For <span className="font-medium" style={{ color: '#1a1a1a' }}>{email}</span></p>
+          <h2 className="text-2xl font-semibold tracking-tight mb-1" style={headingStyle}>Set a new password</h2>
+          <p className="text-sm mb-8" style={bodyStyle}>For <span className="font-medium" style={{ color: 'var(--ink-primary)' }}>{email}</span></p>
           <form onSubmit={e => { e.preventDefault(); handleSubmit(); }} className="space-y-4">
             <div>
-              <label className="text-xs font-bold uppercase tracking-wider mb-1.5 block" style={{ color: '#9e9186' }}>New password</label>
+              <label className="text-xs font-bold uppercase tracking-wider mb-1.5 block" style={{ color: 'var(--ink-muted)' }}>New password</label>
               <div className="relative">
                 <input
                   type={showPassword ? 'text' : 'password'}
@@ -240,12 +242,12 @@ const ResetPasswordPage: React.FC = () => {
                   className={inputClass}
                   autoFocus
                 />
-                <button type="button" onClick={() => setShowPassword(!showPassword)} aria-label={showPassword ? 'Hide password' : 'Show password'} aria-pressed={showPassword} className="absolute right-3 top-1/2 -translate-y-1/2 transition-colors" style={{ color: '#9e9186' }}>
+                <button type="button" onClick={() => setShowPassword(!showPassword)} aria-label={showPassword ? 'Hide password' : 'Show password'} aria-pressed={showPassword} className="absolute right-3 top-1/2 -translate-y-1/2 transition-colors" style={{ color: 'var(--ink-muted)' }}>
                   {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
                 </button>
               </div>
               {newPassword.length > 0 && newPassword.length < MIN_PASSWORD_LENGTH && (
-                <p className="text-xs mt-1.5" style={{ color: '#9e9186' }}>{MIN_PASSWORD_LENGTH - newPassword.length} more character{MIN_PASSWORD_LENGTH - newPassword.length !== 1 ? 's' : ''} needed</p>
+                <p className="text-xs mt-1.5" style={{ color: 'var(--ink-muted)' }}>{MIN_PASSWORD_LENGTH - newPassword.length} more character{MIN_PASSWORD_LENGTH - newPassword.length !== 1 ? 's' : ''} needed</p>
               )}
               {newPassword.length >= MIN_PASSWORD_LENGTH && newPassword.length <= MAX_PASSWORD_LENGTH && (
                 <p className="text-xs mt-1.5 flex items-center gap-1" style={{ color: COLORS.success }}><Check size={12} /> Looks good</p>

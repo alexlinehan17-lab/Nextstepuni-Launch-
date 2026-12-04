@@ -1,4 +1,6 @@
 import React, { useEffect } from 'react';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import StudySessionRoom from '../components/study/StudySessionRoom';
@@ -16,7 +18,9 @@ vi.mock('../components/Motion', async original => ({ ...await original<typeof Mo
 vi.mock('../contexts/ProgressContext', () => ({ useProgress: () => ({ studySessions: preferences.studySessions, progressLoaded: true, updateDemoProgress: preferences.updateDemoProgress }) }));
 
 const audible: string[] = [];
-const effects: { animation: Animation; frames: Keyframe[]; options: KeyframeAnimationOptions }[] = [];
+const effects: { animation: Animation; frames: Keyframe[]; options: KeyframeAnimationOptions; target: Element }[] = [];
+/** For each cancelled animation: whether the element it ran on was still on the page at that moment. */
+const cancels: { animation: Animation; connected: boolean }[] = [];
 let play: ReturnType<typeof vi.spyOn>;
 function Harness() {
   const session = useStudySession(DEMO_STUDENT_UID, {}, []);
@@ -40,12 +44,13 @@ beforeEach(() => {
   play = vi.spyOn(HTMLMediaElement.prototype, 'play').mockImplementation(function (this: HTMLAudioElement) { if (this.volume > 0) audible.push(this.src.split('/').pop()!); return Promise.resolve(); });
   vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {});
   vi.stubGlobal('Animation', class {});
-  Object.defineProperty(Element.prototype, 'animate', { configurable: true, value: function (frames: Keyframe[], options: KeyframeAnimationOptions) {
+  cancels.length = 0;
+  Object.defineProperty(Element.prototype, 'animate', { configurable: true, value: function (this: Element, frames: Keyframe[], options: KeyframeAnimationOptions) {
     let finish: () => void;
     const finished = new Promise<void>(resolve => { finish = resolve; });
     const timer = options.iterations === Infinity ? undefined : window.setTimeout(() => finish(), Number(options.duration) + Number(options.delay ?? 0));
-    const animation = { finished, cancel: vi.fn(() => { clearTimeout(timer); }), pause: vi.fn(), play: vi.fn() } as unknown as Animation;
-    effects.push({ animation, frames, options });
+    const animation = { finished, cancel: vi.fn(() => { clearTimeout(timer); cancels.push({ animation, connected: this.isConnected }); }), pause: vi.fn(), play: vi.fn() } as unknown as Animation;
+    effects.push({ animation, frames, options, target: this });
     return animation;
   } });
 });
@@ -215,6 +220,63 @@ describe('the study room bloom and breathing guide', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Back to your break' }));
     await advance(150);
     expect(screen.getByTestId('clock')).toHaveTextContent('paused:0');
+  });
+
+  it('never shows the breathing guide again once the break is back', async () => {
+    // The flash (owner, 28 Nov): the guide faded out, then its fade was cancelled before React removed
+    // it, so it was painted at full strength for a frame over the break.
+    render(<Harness />);
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    await advance(1300);
+    fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
+    await advance(1300);
+    const guide = screen.getByRole('dialog', { name: 'Take a moment.' });
+    fireEvent.click(screen.getByRole('button', { name: 'Back to your break' }));
+    const fadeOut = effects.find(effect => effect.target === guide && effect.frames[0].opacity === 1 && effect.frames.at(-1)?.opacity === 0);
+    expect(fadeOut).toBeDefined();
+    await advance(1300);
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    const fadeCancels = cancels.filter(entry => entry.animation === fadeOut?.animation);
+    expect(fadeCancels.length).toBeGreaterThan(0);
+    expect(fadeCancels.every(entry => !entry.connected)).toBe(true);
+  });
+
+  it('grows the new page from the pressed button on Pause and on Back to study, its pieces rising in', async () => {
+    // The owner, 29 Nov: "I miss the animation and woosh sound effect from before". The circle, the dimming
+    // of the old page and the staggered pieces are main's; 775f082b had cut them to a 240 ms fade.
+    const view = render(<Harness />);
+    const timerPage = view.container.querySelector<HTMLElement>('.study-room-page:not(.study-room-break-page)')!;
+    const breakPage = view.container.querySelector<HTMLElement>('.study-room-break-page')!;
+    const grew = (page: HTMLElement) => effects.find(effect => effect.target === page && String(effect.frames[0].clipPath).startsWith('circle(0px'));
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    expect(grew(breakPage)?.options.duration).toBe(850);
+    expect(effects.find(effect => effect.target === timerPage)?.frames.at(-1)?.opacity).toBe(0.65);
+    const rising = effects.filter(effect => breakPage.contains(effect.target) && effect.frames[0].transform === 'translateY(12px)');
+    expect(rising.length).toBeGreaterThanOrEqual(7);
+    expect(rising.map(effect => effect.options.delay)).toEqual(rising.map((_, index) => 265 + index * 35));
+    expect(audible).toEqual(['study-bloom-pause.wav']);
+    await advance(1300);
+    effects.length = 0;
+    fireEvent.click(screen.getByRole('button', { name: 'Back to study' }));
+    expect(grew(timerPage)?.options.duration).toBe(850);
+    expect(effects.some(effect => timerPage.contains(effect.target) && effect.frames[0].transform === 'translateY(12px)')).toBe(true);
+    expect(audible).toEqual(['study-bloom-pause.wav', 'study-bloom-return.wav']);
+  });
+
+  it('starts the breath from the pose the guide draws the Snoozer in, so it lands without a jump', async () => {
+    // "jaggedly pops down ... goes from large to small" (owner, 29 Nov): the copy travelled to the Snoozer drawn
+    // at full size, then the first breath began at scale(.94), 5px lower.
+    const css = readFileSync(resolve(__dirname, '../components/study/study-room.css'), 'utf8');
+    const rest = (selector: string) => css.match(new RegExp(`${selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\{[^}]*transform: ([^;]+);`))?.[1];
+    render(<Harness />);
+    fireEvent.click(screen.getByRole('button', { name: 'Pause study session' }));
+    await advance(1300);
+    fireEvent.click(screen.getByRole('button', { name: 'Take a few slow breaths' }));
+    await advance(1300);
+    const cycles = effects.filter(effect => effect.options.iterations === Infinity);
+    const start = (name: string) => cycles.find(effect => (effect.target as HTMLElement).classList.contains(name))?.frames[0].transform;
+    expect(start('study-breathe-core')).toBe(rest('.study-breathe-guide .study-breathe-core'));
+    expect(start('study-breathe-character')).toBe(rest('.study-breathe-guide .study-breathe-character'));
   });
 
   it('cancels motion and clock callbacks when the session unmounts', async () => {

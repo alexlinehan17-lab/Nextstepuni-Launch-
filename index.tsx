@@ -17,6 +17,11 @@ import { ToastProvider } from './components/Toast';
 import { AuthProvider } from './contexts/AuthContext';
 import { NavigationProvider } from './contexts/NavigationContext';
 import { ProgressProvider } from './contexts/ProgressContext';
+import { markAppPhoneDesign } from './hooks/useMobileAppDesign';
+
+// Which design a screen draws is the device's (hooks/useMobileAppDesign.ts): mark <html> with it, so a
+// stylesheet's laptop layout switched on by width stands aside on an iPad (test/phoneDesignScope.guard.test.ts).
+markAppPhoneDesign();
 
 // Keep native chrome in step with the web theme. Settings updates the `dark`
 // class directly on <html>, so observing that class also covers theme changes

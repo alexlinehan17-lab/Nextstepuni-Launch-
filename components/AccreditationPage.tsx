@@ -9,7 +9,7 @@
  * references preserve the same order as each module's inline citations.
  */
 
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   ArrowLeft,
@@ -26,6 +26,7 @@ import { type Reference } from '../data/references/types';
 import { ALL_COURSES, categoryTitles } from '../courseData';
 import { type CategoryType } from './KnowledgeTree';
 import PageHeader from './ui/PageHeader';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 
 interface AccreditationPageProps {
   onBack: () => void;
@@ -57,13 +58,13 @@ const MicroLabel: React.FC<{
   className?: string;
 }> = ({ children, tone = 'default', className = '' }) => {
   const toneClass = tone === 'accent'
-    ? 'text-[var(--accent-text)]'
+    ? 'text-[var(--ink-primary)]'
     : tone === 'success'
-      ? 'text-[var(--success-tint-ink)]'
+      ? 'text-[var(--ink-secondary)]'
       : 'text-[var(--ink-muted)]';
 
   return (
-    <p className={`text-[10px] font-bold uppercase tracking-[0.18em] ${toneClass} ${className}`}>
+    <p className={`t-label ${toneClass} ${className}`}>
       {children}
     </p>
   );
@@ -74,10 +75,10 @@ const StatCell: React.FC<{
   value: string;
   meta: string;
   accent?: boolean;
-}> = ({ eyebrow, value, meta, accent = false }) => (
+}> = ({ eyebrow, value, meta, accent: _accent = false }) => (
   <div className="min-w-0">
     <MicroLabel>{eyebrow}</MicroLabel>
-    <p className={`mt-2 font-serif text-[30px] font-semibold leading-none tracking-[-0.025em] ${accent ? 'text-[var(--accent-text)]' : 'text-[var(--ink-primary)]'}`}>
+    <p className="mt-2 text-[30px] font-normal leading-none tracking-[-0.025em] text-[var(--ink-primary)] tabular-nums">
       {value}
     </p>
     <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">{meta}</p>
@@ -99,7 +100,7 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
           {reference.authors} ({reference.year}). {reference.title}. <span className="italic">{reference.source}</span>.
         </p>
         <div className="mt-2 flex flex-wrap items-center gap-2.5">
-          <span className="inline-flex items-center gap-1 rounded-full bg-[var(--success-tint)] px-2.5 py-1 text-[9px] font-bold uppercase tracking-[0.1em] text-[var(--success-tint-ink)]">
+          <span className="inline-flex items-center gap-1 t-label text-[var(--ink-secondary)]">
             <Check size={10} strokeWidth={3} aria-hidden="true" />
             {official ? 'Official source' : 'Peer-reviewed'}
           </span>
@@ -109,7 +110,7 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Open ${official ? 'official source' : 'DOI record'} for ${reference.title}`}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-text)] underline decoration-dotted underline-offset-4 transition-colors hover:text-[var(--ink-primary)]"
+              className="inline-flex items-center gap-1 text-xs text-[var(--ink-primary)] underline decoration-dotted underline-offset-4 transition-colors hover:text-[var(--ink-primary)]"
             >
               {official ? 'Source record' : 'DOI record'} <ArrowUpRight size={12} aria-hidden="true" />
             </a>
@@ -121,6 +122,12 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
 };
 
 const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenModule }) => {
+  // Which layout: a phone-design device (an iPhone, an iPad: hooks/useMobileAppDesign.ts) always draws the
+  // phone's, the list and then one module's detail with "Back to references". On an iPad (768 wide or more
+  // beside the side menu) the laptop's list-beside-detail, switched on by width, was squeezed into the column
+  // ("The D…", area 16, 4 Dec 2026). A laptop window still chooses by its width: the md: and lg: classes below
+  // (each a full literal, so Tailwind finds it) and 768 for the one-at-a-time Back.
+  const phoneDesign = useMobileAppDesign();
   const entryById = useMemo(() => {
     const entries = new Map<string, AccreditedModuleEntry>();
     ACCREDITED_MODULES.forEach(entry => entries.set(entry.id, entry));
@@ -169,16 +176,46 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
   const [mobileDetail, setMobileDetail] = useState(false);
   const detailRef = useRef<HTMLDivElement>(null);
   const activeItemRef = useRef<HTMLButtonElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
 
+  // Keep the chosen module in view inside the list's own scroller, and move nothing else. scrollIntoView moves
+  // every scroller above the row too: on a phone the page itself opened part of the way down, its headline off
+  // the top of the screen (seen in the iPhone app, 4 Dec 2026; the same on the live site). While the list is
+  // hidden (a module open on a phone) both boxes are empty and nothing moves.
   useEffect(() => {
-    activeItemRef.current?.scrollIntoView?.({ block: 'nearest' });
+    const list = listRef.current;
+    const row = activeItemRef.current;
+    if (!list || !row) return;
+    const listBox = list.getBoundingClientRect();
+    const rowBox = row.getBoundingClientRect();
+    if (rowBox.top < listBox.top) list.scrollTop -= listBox.top - rowBox.top;
+    else if (rowBox.bottom > listBox.bottom) list.scrollTop += rowBox.bottom - listBox.bottom;
   }, [selectedId]);
 
   const selected = entryById.get(selectedId);
   const selectedCourse = useMemo(() => ALL_COURSES.find(course => course.id === selectedId), [selectedId]);
   const navIndex = navOrder.indexOf(selectedId);
 
+  // The list and a module's detail one at a time: always on a phone-design device, under 768 in a laptop window.
+  const oneAtATime = phoneDesign || window.innerWidth < 768;
+
+  // One at a time, the list and a module are two steps of one page, so the page's own scroll follows the step:
+  // a module opens at its top, and "Back to references" returns to the place in the list the student left (the
+  // same remember-and-restore as Mark Bank's library). Without it a module opened wherever the list had been
+  // scrolled to, part of the way down (seen in the iPhone app, 4 Dec 2026; the same on the live site).
+  const listY = useRef(0);
+  const restoreY = useRef<number | null>(null);
+  useLayoutEffect(() => {
+    if (restoreY.current === null) return;
+    const y = restoreY.current; restoreY.current = null;
+    if (typeof window.scrollTo === 'function') try { window.scrollTo(0, y); } catch { /* jsdom */ }
+  }, [mobileDetail, selectedId]);
+
   const goTo = (id: string) => {
+    if (oneAtATime) {
+      if (!mobileDetail) listY.current = window.scrollY;
+      restoreY.current = 0;
+    }
     setSelectedId(id);
     setMobileDetail(true);
     detailRef.current?.scrollTo?.({ top: 0 });
@@ -271,7 +308,8 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
   };
 
   const handlePageBack = () => {
-    if (mobileDetail && window.innerWidth < 768) {
+    if (mobileDetail && oneAtATime) {
+      restoreY.current = listY.current;
       setMobileDetail(false);
       return;
     }
@@ -281,29 +319,29 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
   return (
     <div className="product-shell theme-compat min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)] transition-colors duration-300">
       <div
-        className="sticky inset-x-0 top-0 z-40 border-b border-[var(--outline-soft)] bg-[color:var(--surface-canvas)]/95 px-4 pb-4 backdrop-blur-xl md:px-10"
-        style={{ paddingTop: 'calc(16px + var(--sat, 0px))' }}
+        className={`sticky inset-x-0 top-0 z-40 bg-[var(--surface-canvas)] ${phoneDesign ? '' : 'md:px-10'}`}
       >
         <div className="mx-auto max-w-7xl">
-          <PageHeader onBack={handlePageBack} eyebrow="Evidence library" title="References" backLabel={mobileDetail && window.innerWidth < 768 ? 'Back to references' : 'Back to home'} compact />
+          <PageHeader onBack={handlePageBack} eyebrow="Evidence library" title="References" backLabel={mobileDetail && oneAtATime ? 'Back to references' : 'Back'} compact />
         </div>
       </div>
 
-      <main className="mx-auto max-w-7xl px-4 pb-[calc(120px+var(--sab,0px))] pt-7 sm:px-6 md:px-10 md:pt-10">
+      <main className={`mx-auto max-w-7xl px-4 pb-[calc(120px+var(--sab,0px))] pt-7 sm:px-6 ${phoneDesign ? '' : 'md:px-10 md:pt-10'}`}>
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
         >
-          <div className={`${mobileDetail ? 'hidden md:block' : 'block'}`}>
-            <div className="flex flex-col gap-8 border-b border-[var(--outline-strong)] pb-7 lg:flex-row lg:items-end lg:justify-between">
+          <div className={`${mobileDetail ? (phoneDesign ? 'hidden' : 'hidden md:block') : 'block'}`}>
+            <div className={`flex flex-col gap-8 border-b border-[var(--outline-strong)] pb-7 ${phoneDesign ? '' : 'lg:flex-row lg:items-end lg:justify-between'}`}>
               <div className="max-w-3xl">
                 <div className="flex items-center gap-3">
                   <MicroLabel tone="accent">Verified foundations</MicroLabel>
                   <span className="h-px w-8 bg-[var(--outline-soft)]" aria-hidden="true" />
                   <p className="text-xs text-[var(--ink-muted)]">Research and official guidance</p>
                 </div>
-                <h1 className="mt-4 max-w-3xl font-serif text-[clamp(38px,6vw,68px)] font-semibold leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)]">
+                {/* A phone-design device keeps the phone's size: the window-sized one counted the side menu's width. */}
+                <h1 className={`mt-4 max-w-3xl font-normal leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)] ${phoneDesign ? 'text-[38px]' : 'text-[clamp(38px,6vw,68px)]'}`}>
                   The evidence behind{' '}<br />every research-led module.
                 </h1>
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--ink-secondary)] sm:text-[15px]">
@@ -311,7 +349,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                 </p>
               </div>
 
-              <div className="max-w-sm border-t border-[var(--outline-strong)] pt-4 lg:mb-1 lg:w-80">
+              <div className={`max-w-sm border-t border-[var(--outline-strong)] pt-4 ${phoneDesign ? '' : 'lg:mb-1 lg:w-80'}`}>
                 <div className="flex items-center gap-2">
                   <ShieldCheck size={16} className="text-[var(--success-tint-ink)]" aria-hidden="true" />
                   <MicroLabel tone="success">Evidence standard</MicroLabel>
@@ -345,7 +383,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                     className={`relative pb-3 text-xs font-semibold transition-colors ${activeCategory === tab.id ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-muted)] hover:text-[var(--ink-secondary)]'}`}
                   >
                     {tab.label}
-                    {activeCategory === tab.id && <span className="absolute inset-x-0 -bottom-px h-0.5 bg-[var(--accent-hex)]" />}
+                    {activeCategory === tab.id && <span className="absolute inset-x-0 -bottom-px h-0.5 bg-[var(--ink-primary)]" />}
                   </button>
                 ))}
               </div>
@@ -356,14 +394,14 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
             id="evidence-browser-panel"
             role="tabpanel"
             aria-labelledby={`evidence-tab-${activeCategory}`}
-            className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-12 md:items-start"
+            className={`mt-5 grid grid-cols-1 gap-4 ${phoneDesign ? '' : 'md:grid-cols-12 md:items-start'}`}
           >
-            <aside className={`${mobileDetail ? 'hidden' : 'block'} md:sticky md:top-[94px] md:col-span-4 md:block`}>
+            <aside className={`${mobileDetail ? 'hidden' : 'block'} ${phoneDesign ? '' : 'md:sticky md:top-[94px] md:col-span-4 md:block'}`}>
               <section className="overflow-hidden rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)]">
                 <div className="border-b border-[var(--outline-soft)] px-5 py-5 sm:px-6">
                   <MicroLabel>Module index</MicroLabel>
                   <div className="mt-1 flex items-end justify-between gap-4">
-                    <h2 className="font-serif text-2xl font-semibold tracking-[-0.02em]">Find a module</h2>
+                    <h2 className="text-2xl font-normal tracking-[-0.02em]">Find a module</h2>
                     <p className="shrink-0 text-xs font-semibold tabular-nums text-[var(--ink-muted)]">
                       {visibleModuleCount} shown
                     </p>
@@ -380,15 +418,15 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   </label>
                 </div>
 
-                <div className="max-h-[62vh] overflow-y-auto px-3 py-3 md:max-h-[calc(100vh-245px)]">
+                <div ref={listRef} className={`max-h-[62vh] overflow-y-auto px-3 py-3 ${phoneDesign ? '' : 'md:max-h-[calc(100vh-245px)]'}`}>
                   {visibleGroups.length === 0 && (
                     <div className="px-3 py-10 text-center">
-                      <p className="font-serif text-xl font-semibold">No modules found</p>
+                      <p className="text-xl font-normal">No modules found</p>
                       <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">Try a different title or evidence collection.</p>
                       <button
                         type="button"
                         onClick={() => setQuery('')}
-                        className="mt-4 text-xs font-bold text-[var(--accent-text)] underline underline-offset-4"
+                        className="mt-4 text-xs text-[var(--ink-primary)] underline underline-offset-4"
                       >
                         Clear search
                       </button>
@@ -413,14 +451,14 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                             >
                               <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${active ? 'bg-[var(--accent-hex)]' : 'bg-[var(--outline-soft)]'}`} aria-hidden="true" />
                               <span className="min-w-0 flex-1">
-                                <span className={`block truncate font-serif text-[15px] font-semibold leading-snug ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-secondary)]'}`}>
+                                <span className={`block truncate text-[15px] font-normal leading-snug ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-secondary)]'}`}>
                                   {course.title}
                                 </span>
                                 <span className="mt-0.5 block text-[11px] text-[var(--ink-muted)]">
                                   {entryById.get(course.id)?.references.length} verified sources
                                 </span>
                               </span>
-                              <ChevronRight size={15} className={`shrink-0 ${active ? 'text-[var(--accent-text)]' : 'text-[var(--ink-muted)] group-hover:text-[var(--ink-primary)]'}`} aria-hidden="true" />
+                              <ChevronRight size={15} className={`shrink-0 ${active ? 'text-[var(--ink-primary)]' : 'text-[var(--ink-muted)] group-hover:text-[var(--ink-primary)]'}`} aria-hidden="true" />
                             </button>
                           );
                         })}
@@ -429,7 +467,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                           <div key={course.id} className="flex items-center gap-3 px-3 py-3">
                             <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--outline-soft)]" aria-hidden="true" />
                             <span className="min-w-0 flex-1">
-                              <span className="block truncate font-serif text-[15px] leading-snug text-[var(--ink-muted)]">{course.title}</span>
+                              <span className="block truncate text-[15px] leading-snug text-[var(--ink-muted)]">{course.title}</span>
                               <span className="mt-0.5 block text-[11px] text-[var(--ink-muted)]">Evidence review underway</span>
                             </span>
                           </div>
@@ -441,7 +479,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
               </section>
             </aside>
 
-            <section ref={detailRef} aria-label="Module evidence" className={`${mobileDetail ? 'block' : 'hidden'} md:col-span-8 md:block`}>
+            <section ref={detailRef} aria-label="Module evidence" className={`${mobileDetail ? 'block' : 'hidden'} ${phoneDesign ? '' : 'md:col-span-8 md:block'}`}>
               {selected && selectedCourse && hasVisibleSelectedEvidence && (
                 <motion.div
                   key={selected.id}
@@ -450,10 +488,10 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   transition={{ duration: 0.22, ease: 'easeOut' }}
                 >
                   <article className="overflow-hidden rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)]">
-                    <div className="flex flex-col gap-5 border-b border-[var(--outline-soft)] px-5 py-6 sm:px-7 sm:py-7 lg:flex-row lg:items-start lg:justify-between">
+                    <div className={`flex flex-col gap-5 border-b border-[var(--outline-soft)] px-5 py-6 sm:px-7 sm:py-7 ${phoneDesign ? '' : 'lg:flex-row lg:items-start lg:justify-between'}`}>
                       <div className="min-w-0 max-w-2xl">
                         <MicroLabel tone="accent">{categoryTitles[selectedCourse.category as CategoryType]}</MicroLabel>
-                        <h2 className="mt-2 font-serif text-[clamp(30px,4vw,44px)] font-semibold leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)]">
+                        <h2 className={`mt-2 font-normal leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)] ${phoneDesign ? 'text-[30px]' : 'text-[clamp(30px,4vw,44px)]'}`}>
                           {selectedCourse.title}
                         </h2>
                         <p className="mt-2 text-sm text-[var(--ink-muted)]">{selectedCourse.subtitle}</p>
@@ -487,14 +525,14 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                       <div className="min-w-0">
                         <MicroLabel>Source record</MicroLabel>
                         <div className="mt-1 flex items-center gap-2.5">
-                          <BookOpen size={17} className="text-[var(--accent-text)]" aria-hidden="true" />
-                          <h2 className="font-serif text-2xl font-semibold tracking-[-0.02em]">References</h2>
+                          <BookOpen size={17} className="text-[var(--ink-primary)]" aria-hidden="true" />
+                          <h2 className="text-2xl font-normal tracking-[-0.02em]">References</h2>
                         </div>
                         <p className="mt-1 text-xs leading-relaxed text-[var(--ink-muted)]">
                           Numbered exactly as the citations inside this module.
                         </p>
                       </div>
-                      <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-[var(--success-tint)] px-3 text-[10px] font-bold uppercase tracking-[0.1em] text-[var(--success-tint-ink)]">
+                      <span className="inline-flex min-h-8 items-center gap-1.5 t-label text-[var(--ink-secondary)]">
                         <Check size={11} strokeWidth={3} aria-hidden="true" /> {selected.references.length} verified
                       </span>
                     </div>
@@ -526,7 +564,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                             {direction === -1 && <ArrowLeft size={15} className="shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />}
                             <span className="min-w-0">
                               <MicroLabel>{direction === -1 ? 'Previous' : 'Next'}</MicroLabel>
-                              <span className="mt-1 block truncate font-serif text-sm font-semibold text-[var(--ink-primary)]">
+                              <span className="mt-1 block truncate text-sm font-normal text-[var(--ink-primary)]">
                                 {course?.title ?? '—'}
                               </span>
                             </span>
@@ -541,7 +579,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
               {!hasVisibleSelectedEvidence && (
                 <div className="rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)] px-6 py-12 text-center sm:px-10">
                   <MicroLabel>Evidence status</MicroLabel>
-                  <h2 className="mt-3 font-serif text-3xl font-semibold tracking-[-0.025em] text-[var(--ink-primary)]">
+                  <h2 className="mt-3 text-3xl font-normal tracking-[-0.025em] text-[var(--ink-primary)]">
                     {visibleModuleCount > 0 ? 'Review underway' : 'No evidence record found'}
                   </h2>
                   <p className="mx-auto mt-3 max-w-md text-sm leading-7 text-[var(--ink-muted)]">

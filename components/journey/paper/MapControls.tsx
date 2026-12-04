@@ -1,9 +1,11 @@
-import KobraScope, { Button, Input } from "../../approved-ui-runtime";
+import KobraScope from "../../approved-ui-runtime";
+import { Button, IconButton } from "../../ui/Button";
+import { SearchField } from "../../ui/Field";
+import { SelectionMark } from "../../ui/Choice";
+import { PressBox } from "../../ui/List";
 import React, { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import {
-  ArrowUpRight,
-  Check,
-  Home,
+  LocateFixed,
   Minus,
   Move,
   Plus,
@@ -26,7 +28,7 @@ import { centre, points } from "./geometry";
 import { piece } from "./studioModel";
 import { PAPER_LANDMARKS } from "../../../functions/src/paperIslandModel";
 import { OpenCorners } from "./OpenCorners";
-import { legendById, stickerSrc, type LegendId } from "./collection";
+import { coastalMap, legendById, stickerSrc, type LegendId } from "./collection";
 import { StickerRaster } from "./StickerArt";
 import { crewArt, crewById, type CrewId } from "../visitors/catalogue";
 import { WonderRaster, WonderTileArt } from "../visitors/VisitorArt";
@@ -407,7 +409,7 @@ export function IslandMap({
             aria-label="Centre island"
             onClick={() => setCamera(defaultCamera)}
           >
-            <Home size={17} />
+            <LocateFixed size={18} />
           </button>
         </div>
       </div>
@@ -415,6 +417,25 @@ export function IslandMap({
   );
 }
 
+/** A tile's picture: the tile standing in a band of the island's own sea, the way a found sticker stands on its
+ *  piece of map. Used by the tile card and by Build's bar. The sea stays its light paper drawing in dark (a
+ *  picture in a dark frame, 29 Nov 2026). Hidden from a screen reader: the name beside it says what it is. */
+export function TileCardPicture({ children, className = "", ref }: {
+  children?: React.ReactNode;
+  className?: string;
+  ref?: React.Ref<HTMLSpanElement>;
+}) {
+  return (
+    <span ref={ref} className={`tile-card-picture ${className}`.trim()} aria-hidden="true"
+      style={{ "--island-sea": `url(${coastalMap})` } as React.CSSProperties}>
+      {children}
+    </span>
+  );
+}
+
+/** The tile's drawing is made only once its card comes near the screen: 55 cards of drawn tiles in one grid would
+ *  otherwise bring back the island lag students reported on school iPads (12 Oct 2026). The first rows draw at
+ *  once, the rest as they scroll in; the sea behind each is one shared picture. */
 function ShelfPortrait({ kind }: { kind: TileKind }) {
   const ref = useRef<HTMLSpanElement>(null),
     [visible, setVisible] = useState(false);
@@ -434,34 +455,80 @@ function ShelfPortrait({ kind }: { kind: TileKind }) {
     return () => observer.disconnect();
   }, []);
   return (
-    <span ref={ref} className="shelf-portrait">
+    <TileCardPicture ref={ref}>
       {visible ? <TilePortrait kind={kind} /> : null}
-    </span>
+    </TileCardPicture>
   );
 }
 
+export interface TileCardProps {
+  /** The tile's picture, a TileCardPicture (or the lazy ShelfPortrait). */
+  picture: React.ReactNode;
+  name: string;
+  /** "120 JP", "12 earned tiles", "Earned · yours to place". */
+  price: string;
+  /** A price in Journey Points is counted: the readout type. Words are not. */
+  counted?: boolean;
+  /** What the tile means for this student, in words, so nothing rests on colour: "Save 35 more JP" (ink),
+   *  "On your island" (quiet). */
+  status?: string;
+  statusQuiet?: boolean;
+  chosen: boolean;
+  onChoose: () => void;
+}
+
+/** The tile card, made once (Alex, 3 Dec 2026, Build "Shop, then island"): a box you press. The tile stands in its
+ *  piece of the island's sea, its name in full (never cut), its price in the readout type and one line of what it
+ *  means for you. Chosen is the ink outline with the tick that draws. */
+export function TileCard({ picture, name, price, counted = false, status, statusQuiet = false, chosen, onChoose }: TileCardProps) {
+  const wordsId = useId();
+  return (
+    <PressBox className="tile-card" label={`Choose ${name}`} pressed={chosen} describedBy={wordsId} onPress={onChoose}>
+      <SelectionMark on={chosen} />
+      {picture}
+      <strong className="tile-card-name t-row">{name}</strong>
+      <span className="tile-card-words" id={wordsId}>
+        <span className={`tile-card-price${counted ? " ui-readout" : ""}`}>{price}</span>
+        {/* The line is kept when it is empty, so every card in the grid is one height. */}
+        {status ? " " : null}<span className={`tile-card-status${statusQuiet ? " is-quiet" : ""}`}>{status}</span>
+      </span>
+    </PressBox>
+  );
+}
+
+/** Build, step one: every tile on a page of its own under the island's bar (as the Fieldbook and Your year open).
+ *  The headline and the island welcome's own line, the search, the kinds with how many of each (the counts on a
+ *  laptop), and a grid of tile cards. Choosing a tile takes the student to the island to place it. */
 export function TileShelf({
+  title,
+  line,
   chosen,
   chosenWonder,
   wonders=[],
+  placedWonders=[],
+  owned,
   onChooseWonder,
   onChoose,
   balance,
   credits = 0,
   group,
   setGroup,
-  orientation,
 }: {
+  title: React.ReactNode;
+  line: React.ReactNode;
   chosen: TileKind;
   chosenWonder?: CrewId | null;
   wonders?: CrewId[];
+  /** The visitors' gifts already standing on the island. */
+  placedWonders?: CrewId[];
+  /** The kinds of tile already on the island: "On your island". */
+  owned?: ReadonlySet<string>;
   onChooseWonder?: (id:CrewId)=>void;
   onChoose: (kind: TileKind) => void;
   balance: number;
   credits?: number;
   group: ShelfGroup;
   setGroup: (group: ShelfGroup) => void;
-  orientation: "row" | "column";
 }) {
   const [query, setQuery] = useState("");
   const scroller = useRef<HTMLDivElement>(null);
@@ -473,86 +540,77 @@ export function TileShelf({
   const visibleWonders = wonders.filter(id => crewById[id].wonder.toLowerCase().includes(search));
   const groups = wonders.length ? [...shelfGroups, "Wonder tiles" as const] : shelfGroups;
   const tileCount = group === "Wonder tiles" ? visibleWonders.length : items.length;
+  const kindCount = (name: ShelfGroup) =>
+    name === "Wonder tiles" ? wonders.length : name === "All tiles" ? buildable.length : buildable.filter(tile => groupFor(tile.id) === name).length;
+  // A new kind or search starts the grid at its top. Change tile returns to the page as it was left: it stays
+  // drawn while the student is on the island, so the kind, the search and the scroll place are all kept.
   useEffect(() => {
     scroller.current?.scrollTo({ left: 0, top: 0, behavior: "instant" });
   }, [group, query]);
-  useEffect(() => {
-    const track = scroller.current;
-    if (!track) return;
-    const wheel = (event: WheelEvent) => {
-      if (
-        !event.ctrlKey &&
-        Math.abs(event.deltaY) > Math.abs(event.deltaX) &&
-        track.scrollWidth > track.clientWidth
-      ) {
-        event.preventDefault();
-        track.scrollLeft +=
-          event.deltaY *
-          (event.deltaMode === 1
-            ? 16
-            : event.deltaMode === 2
-              ? track.clientWidth
-              : 1);
-      }
-    };
-    track.addEventListener("wheel", wheel, { passive: false });
-    return () => track.removeEventListener("wheel", wheel);
-  }, []);
   return (
-    <section
-      className={`tile-shelf ${orientation}`}
-      aria-label="Tile collection"
-    >
-      <div className="tile-library-heading">
-        <span className="eyebrow">THE TILE COLLECTION</span>
-        <Input type="search" aria-label="Search tiles" placeholder="Find a tile…"
+    <div className="tile-shop">
+      <div className="tile-shop-head">
+        <h2 className="t-title">{title}</h2>
+        <p className="t-sub">{line}</p>
+      </div>
+      <div className="tile-shop-find">
+        <SearchField label="Search tiles" placeholder="Find a tile…"
           value={query} onChange={event => setQuery(event.target.value)} />
+        <span className="tile-shop-count t-meta">{tileCount} {tileCount === 1 ? "tile" : "tiles"}</span>
       </div>
-      <div className="category-heading">
-        <nav className="tile-categories" aria-label="Tile categories">
-          {groups.map((name) => (
-            <button
-              key={name}
-              aria-pressed={group === name}
-              onClick={() => setGroup(name)}
-            >
-              {name}
-            </button>
-          ))}
-        </nav>
-        <span>{tileCount} {tileCount === 1 ? "tile" : "tiles"}</span>
-      </div>
-      <div className="student-tile-grid" ref={scroller}>
+      <nav className="tile-shop-kinds" aria-label="Tile categories">
+        {groups.map((name) => (
+          <button
+            key={name}
+            type="button"
+            aria-pressed={group === name}
+            onClick={() => setGroup(name)}
+          >
+            {name}{" "}
+            <span className="tile-shop-kind-count ui-readout">{kindCount(name)}</span>
+          </button>
+        ))}
+      </nav>
+      <div className="tile-shop-grid" ref={scroller}>
         {items.map((item) => {
-          const t = {
-            ...item,
-            price: item.id === "meadow" && credits > 0 ? 0 : item.price,
-          };
+          const earned = item.id === "meadow" && credits > 0;
+          const price = earned ? 0 : item.price;
+          const short = price > balance ? price - balance : 0;
           return (
-            <button
-              className="shelf-tile"
-              key={t.id}
-              aria-label={`Choose ${t.name}`}
-              aria-pressed={!chosenWonder&&chosen === t.id}
-              onClick={() => onChoose(t.id)}
-            >
-              <ShelfPortrait kind={t.id} />
-              <strong>{t.name}</strong>
-              <span className={t.price > balance ? "over-budget" : ""}>
-                {t.id === "meadow" && credits > 0
-                  ? `${credits} earned tiles`
-                  : `${t.price} JP`}
-              </span>
-            </button>
+            <TileCard
+              key={item.id}
+              picture={<ShelfPortrait kind={item.id} />}
+              name={item.name}
+              price={earned ? `${credits} earned tiles` : `${price} JP`}
+              counted={!earned}
+              status={short ? `Save ${short} more JP` : owned?.has(item.id) ? "On your island" : undefined}
+              statusQuiet={!short}
+              chosen={!chosenWonder && chosen === item.id}
+              onChoose={() => onChoose(item.id)}
+            />
           );
         })}
-        {group==="Wonder tiles"&&visibleWonders.map(id=><button className="shelf-tile" key={id} aria-label={`Choose ${crewById[id].wonder}`} aria-pressed={chosenWonder===id} onClick={()=>onChooseWonder?.(id)}><span className="shelf-portrait"><WonderTileArt id={id} className="tile-portrait"/></span><strong>{crewById[id].wonder}</strong><span>Earned · yours to place</span></button>)}
-        {tileCount === 0 && <p className="tile-search-empty">No tiles match. Try another name or category.</p>}
+        {group === "Wonder tiles" && visibleWonders.map(id => (
+          <TileCard
+            key={id}
+            picture={<TileCardPicture><WonderTileArt id={id} className="tile-portrait" /></TileCardPicture>}
+            name={crewById[id].wonder}
+            price="Earned · yours to place"
+            status={placedWonders.includes(id) ? "On your island" : undefined}
+            statusQuiet
+            chosen={chosenWonder === id}
+            onChoose={() => onChooseWonder?.(id)}
+          />
+        ))}
+        {tileCount === 0 && <p className="tile-shop-empty">No tiles match. Try another name or category.</p>}
       </div>
-    </section>
+    </div>
   );
 }
 
+/** Build, step two: the whole island with one slim bar at its foot. What the student is holding (its picture, its
+ *  name in full, its price), what it means for them in words, Change tile (back to the tiles, as they were left),
+ *  Undo and Place. On a laptop one row; on a phone a short sheet resting above the tab bar. */
 export function Placement({
   world,
   chosen,
@@ -560,8 +618,10 @@ export function Placement({
   candidate,
   onPlace,
   onUndo,
+  onChangeTile,
   busy = false,
-  full = false,
+  phone = false,
+  nameRef,
 }: {
   world: IslandState;
   chosen: TileKind;
@@ -569,8 +629,11 @@ export function Placement({
   candidate: string | null;
   onPlace: () => void;
   onUndo: () => void;
+  onChangeTile: () => void;
   busy?: boolean;
-  full?: boolean;
+  phone?: boolean;
+  /** The tile's name: where focus lands when the student comes from the tiles. */
+  nameRef?: React.Ref<HTMLHeadingElement>;
 }) {
   const item = chosenWonder?{...tileById.meadow,name:crewById[chosenWonder].wonder,description:crewById[chosenWonder].wonderStory,price:0}:tileById[chosen],
     t = {
@@ -578,59 +641,50 @@ export function Placement({
       price: chosenWonder||chosen === "meadow" && world.credits > 0 ? 0 : item.price,
     },
     canPay = world.balance >= t.price;
+  const placeLabel = chosenWonder ? (world.placed.some(tile => tile.wonderId === chosenWonder) ? "Move this Wonder" : "Place this Wonder") : "Place this tile";
   return (
-    <aside
-      className={`placement-inspector ${full ? "full" : ""}`}
-      aria-label="Your selected tile"
-    >
-      <span className="eyebrow placement-step">{candidate ? "02 / READY TO PLACE" : "01 / CHOOSE A CORNER"}</span>
-      {full && (chosenWonder?<WonderTileArt id={chosenWonder}/>:<TilePortrait kind={chosen} />)}
-      <div className="placement-title">
-        <h3>{t.name}</h3>
-        <span>{chosenWonder?"A visitor’s gift":`${t.price} JP`}</span>
-      </div>
-      <p className="placement-description">{t.description}</p>
-      <Button
-        className="primary-action place-action"
-        disabled={busy || !candidate || !canPay}
-        onClick={onPlace}
-      >
-        {busy
-          ? "Saving…"
-          : !canPay
-            ? `Save ${t.price - world.balance} more JP`
-            : candidate
-              ? chosenWonder?(world.placed.some(tile=>tile.wonderId===chosenWonder)?"Move this Wonder":"Place this Wonder"):"Place this tile"
-              : "Select a spot on your island"}
-        <span>
-          {candidate && canPay ? (
-            <Check size={17} />
-          ) : (
-            <ArrowUpRight size={19} />
-          )}
-        </span>
+    <aside className="build-bar" aria-label="Your selected tile">
+      <span className="sr-only">{candidate ? "Ready to place" : "Choose a corner"}</span>
+      <TileCardPicture className="build-bar-picture">
+        {chosenWonder ? <WonderTileArt id={chosenWonder} className="tile-portrait" /> : <TilePortrait kind={chosen} />}
+      </TileCardPicture>
+      <h3 className="build-bar-name" ref={nameRef} tabIndex={-1}>{t.name}</h3>
+      <span className={`build-bar-price${chosenWonder ? "" : " ui-readout"}`}>{chosenWonder?"A visitor’s gift":`${t.price} JP`}</span>
+      <Button size={phone ? "sm" : "md"} className="build-bar-change" onClick={onChangeTile}>Change tile</Button>
+      <Button size={phone ? "lg" : "md"} className="build-bar-undo" aria-label="Undo last change"
+        aria-disabled={busy || !world.history.length || undefined}
+        onClick={() => { if (!busy && world.history.length) onUndo(); }}>
+        <Undo2 size={16} strokeWidth={2} aria-hidden="true" /> Undo
       </Button>
-      <div className="placement-foot">
-        <span>
-          {candidate && canPay
-            ? chosenWonder?"Your gift · no Journey Points needed":`${world.balance - t.price} JP left after placing`
-            : "Tap a tile on your island to swap or remove it"}
-        </span>
-        <button
-          aria-label="Undo last change"
-          disabled={busy || !world.history.length}
-          onClick={onUndo}
-        >
-          <Undo2 size={14} /> Undo
-        </button>
-      </div>
+      <Button
+        kind="main"
+        size={phone ? "lg" : "md"}
+        block
+        arrow="forward"
+        className="build-bar-place"
+        aria-busy={busy || undefined}
+        unavailable={!canPay ? `Save ${t.price - world.balance} more JP to place it.` : undefined}
+        missing={canPay && !candidate ? { sentence: "Select a spot on your island", goTo: () => {} } : undefined}
+        onClick={() => { if (!busy) onPlace(); }}
+      >
+        {busy ? "Saving…" : placeLabel}
+      </Button>
+      <p className="build-bar-foot">
+        {candidate && canPay
+          ? chosenWonder?"Your gift · no Journey Points needed":`${world.balance - t.price} JP left after placing`
+          : "Tap a tile on your island to swap or remove it"}
+      </p>
     </aside>
   );
 }
 
-/** Build mode, a placed tile selected: swap it for the shelf tile, or take it off. */
+/** Build, a placed tile selected: the same bar, holding that tile. Swap it for the tile in hand, or take it off;
+ *  Change tile chooses which tile to swap in. On a phone the bar takes more rows: the note, Swap, then Undo and
+ *  Remove. */
 export function TileEditor({
   name,
+  kind,
+  wonderId,
   replaceName,
   replaceNote,
   replaceBlock,
@@ -643,8 +697,14 @@ export function TileEditor({
   canUndo,
   onRemove,
   onClose,
+  onChangeTile,
+  phone = false,
+  nameRef,
 }: {
   name: string;
+  /** The placed tile's own kind, for its picture (a visitor's gift: `wonderId`). */
+  kind: TileKind;
+  wonderId?: CrewId;
   replaceName: string;
   replaceNote: string;
   replaceBlock: string | null;
@@ -658,38 +718,53 @@ export function TileEditor({
   canUndo: boolean;
   onRemove: () => void;
   onClose: () => void;
+  onChangeTile: () => void;
+  phone?: boolean;
+  nameRef?: React.Ref<HTMLHeadingElement>;
 }) {
   return (
-    <aside className="placement-inspector tile-editor" aria-label={`Change ${name}`}>
-      <span className="eyebrow placement-step">EDIT SELECTED TILE</span>
-      <div className="placement-title">
-        <h3>{name}</h3>
-        <button className="tile-editor-close" aria-label="Stop changing this tile" onClick={onClose}>
-          <X size={16} />
-        </button>
+    <aside className="build-bar build-bar--edit" aria-label={`Change ${name}`}>
+      <span className="sr-only">Edit selected tile</span>
+      <TileCardPicture className="build-bar-picture">
+        {wonderId ? <WonderTileArt id={wonderId} className="tile-portrait" /> : <TilePortrait kind={kind} />}
+      </TileCardPicture>
+      <div className="build-bar-held">
+        <div className="build-bar-title">
+          <h3 className="build-bar-name" ref={nameRef} tabIndex={-1}>{name}</h3>
+          <IconButton className="build-bar-close" label="Stop changing this tile" onClick={onClose}
+            icon={<X className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" />} />
+        </div>
+        <p className="build-bar-note" role={note ? "status" : undefined}>
+          {note || "Choose a shelf tile to swap in, or tap an open corner to build."}
+        </p>
       </div>
-      <div className="tile-editor-actions">
-        <button
-          className="primary-action place-action"
-          disabled={busy || !!replaceBlock}
-          onClick={onReplace}
+      <div className="build-bar-actions">
+        <Button size={phone ? "sm" : "md"} className="build-bar-change" onClick={onChangeTile}>Change tile</Button>
+        <Button size={phone ? "lg" : "md"} className="build-bar-undo" aria-label="Undo last change"
+          aria-disabled={busy || !canUndo || undefined}
+          onClick={() => { if (!busy && canUndo) onUndo(); }}>
+          <Undo2 size={16} strokeWidth={2} aria-hidden="true" /> Undo
+        </Button>
+        <Button
+          size={phone ? "lg" : "md"}
+          className="build-bar-remove"
+          aria-disabled={busy || !!removeBlock || undefined}
+          onClick={() => { if (!busy && !removeBlock) onRemove(); }}
         >
-          <span>{busy ? "Saving…" : `Swap for ${replaceName}`}</span>
-          <small>{replaceNote}</small>
-        </button>
-        <button
-          className="quiet-action place-action tile-remove-action"
-          disabled={busy || !!removeBlock}
-          onClick={onRemove}
+          Remove tile<small> · {removeNote}</small>
+        </Button>
+        <Button
+          kind="main"
+          size={phone ? "lg" : "md"}
+          block={phone}
+          className="build-bar-swap"
+          aria-busy={busy || undefined}
+          aria-disabled={busy || !!replaceBlock || undefined}
+          onClick={() => { if (!busy && !replaceBlock) onReplace(); }}
         >
-          <span>Remove tile</span>
-          <small>{removeNote}</small>
-        </button>
+          {busy ? "Saving…" : `Swap for ${replaceName}`}{replaceNote ? <small> · {replaceNote}</small> : null}
+        </Button>
       </div>
-      <button className="tile-editor-undo" disabled={busy || !canUndo} onClick={onUndo} aria-label="Undo last change"><Undo2 size={14} /> Undo last change</button>
-      <p className="tile-editor-note" role={note ? "status" : undefined}>
-        {note || "Choose a shelf tile to swap in, or tap an open corner to build."}
-      </p>
     </aside>
   );
 }
