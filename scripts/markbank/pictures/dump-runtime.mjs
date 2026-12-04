@@ -17,7 +17,7 @@ if (!out || !['authored', 'shown'].includes(which)) {
 }
 const CARD_FIELDS = ['id', 'subjectId', 'kind', 'year', 'level', 'section', 'questionRef', 'questionText', 'stem', 'paperFileid',
   'totalMarks', 'figure', 'questionFigure', 'questionChoices', 'practiceFocus', 'audioMaterial', 'videoMaterial'];
-const SOURCE_FIELDS = ['kind', 'label', 'title', 'pages', 'regions', 'displayInline', 'sourceFileid', 'sourceYear', 'documentKind', 'attribution'];
+const SOURCE_FIELDS = ['kind', 'label', 'title', 'pages', 'regions', 'displayInline', 'onCardCut', 'sourceFileid', 'sourceYear', 'documentKind', 'attribution'];
 const pick = (object, fields) => Object.fromEntries(fields.filter(f => object[f] !== undefined).map(f => [f, object[f]]));
 const leanSource = source => source && pick(source, SOURCE_FIELDS);
 function lean(card) {

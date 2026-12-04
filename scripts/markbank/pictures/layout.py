@@ -26,6 +26,11 @@ def corpus_path(year, fileid, deferred=False, scheme=False):
     return path
 
 
+def is_scheme(source):
+    """A source that comes from the marking scheme. It is the answer: no cut of it is ever made for the card's face."""
+    return bool(source) and (source.get('documentKind') == 'scheme' or source.get('kind') in ('marking-scheme', 'source-scheme'))
+
+
 def open_doc(path):
     """The PDF itself, for drawing a cut (render.py). Measuring goes through page_layout, which never opens it here."""
     return fitz.open(path)
@@ -36,7 +41,7 @@ CACHE = os.environ.get('MARKBANK_PICTURES_CACHE') or os.path.join(tempfile.gette
 
 def _cache_file(path):
     st = os.stat(path)
-    key = hashlib.sha1(('%s|%d|%d|v5' % (os.path.realpath(path), st.st_size, int(st.st_mtime))).encode()).hexdigest()
+    key = hashlib.sha1(('%s|%d|%d|v6' % (os.path.realpath(path), st.st_size, int(st.st_mtime))).encode()).hexdigest()
     return os.path.join(CACHE, key + '.json.gz')
 
 
@@ -84,6 +89,11 @@ def furniture(path):
     return frozenset(k for k, where in seen.items() if len(where) >= need)
 
 
+# Some papers' fonts hand back one odd letter for a joined pair: "QuesƟon 6(a)" hid a question's heading from the
+# reader, so the cut for Question 5 ran on into Question 6.
+LIGATURES = {'Ɵ': 'ti', 'Ʃ': 'tt', 'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl'}
+
+
 def page_layout(path, pageno):
     """One-based page. dict(w, h, lines, images, drawings) in PDF points; each line says if it is a running header or footer."""
     L = _doc_layouts(path)[pageno - 1]
@@ -91,6 +101,8 @@ def page_layout(path, pageno):
         f = furniture(path)
         for l in L['lines']:
             l['furniture'] = _key(l, L['h']) in f
+            if any(ch in l['text'] for ch in LIGATURES):
+                l['text'] = ''.join(LIGATURES.get(ch, ch) for ch in l['text'])
         L['marked'] = True
     return L
 
@@ -101,6 +113,23 @@ def _light_grey(drawing):
         if c and len(c) == 3 and min(c) >= 0.55 and max(c) - min(c) < 0.05 and min(c) < 0.999:
             return True
     return False
+
+
+def _white(colour):
+    return colour is not None and len(colour) > 0 and min(colour) >= 0.995
+
+
+def _invisible(drawing):
+    """Nothing of it prints: a white fill with no stroke (the background of a table's row), or no paint at all.
+
+    Papers made in a word processor lay such rectangles under every row of a two-column list. Counted as drawings
+    they turned a column of plain words into a "figure", which then carried the next question's first line.
+    """
+    kind = drawing.get('type') or ''
+    fill, stroke = drawing.get('fill'), drawing.get('color')
+    fills = 'f' in kind and fill is not None and (drawing.get('fill_opacity') is None or drawing['fill_opacity'] > 0.02)
+    strokes = 's' in kind and stroke is not None and (drawing.get('stroke_opacity') is None or drawing['stroke_opacity'] > 0.02)
+    return not ((fills and not _white(fill)) or (strokes and not _white(stroke)))
 
 
 def _boxy(drawing):
@@ -147,7 +176,7 @@ def _read_page(doc, pageno):
     drawings = []
     for d in page.get_drawings():
         r = d.get('rect')
-        if r is None:
+        if r is None or _invisible(d):
             continue
         # The fifth value says the stroke is light grey: the ruling of a box to write in (blocks.blank_grids).
         # The sixth says the path is only straight lines along the page's axes (a rule, a box, a table's grid):

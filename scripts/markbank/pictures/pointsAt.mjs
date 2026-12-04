@@ -19,28 +19,40 @@ const UPTO3 = String.raw`(?:[\w’'/:,-]+(?:\.[\w’'/:,-]+)*\s+){0,4}?`;
 const MAKES = new RegExp(String.raw`\b(?:draw(?:ing|n)?|sketch(?:ing)?|construct(?:ing)?|make|create|design|plot|produce|prepare|provide|include|add|using|use|uses?d?|with(?: the (?:aid|help|use) of)?|by means of|in the form of|aid of|help of|means of|illustrate(?:d)? (?:your answer )?(?:with|by|using)|supported? by|accompanied by|refer(?:ring)? to|reference to|such as|e\.g\.|and|or|label(?:led)?)\s+(?:(?:a|an|your|your own|suitable|appropriate|relevant|one|two|three|any|neat|simple|clear|labelled|labeled|annotated|well[- ]labelled|fully[- ]labelled|rough|freehand|large|or|and)\s+){1,5}(?:[\w-]+\s+){0,2}?(${PICTURE_BY_PLACE}|${TABLE})`, 'gi');
 const YOURS = new RegExp(String.raw`\b(?:your|my|own)\s+(?:[\w-]+\s+){0,2}?(?:${PICTURE_BY_PLACE}|${TABLE})|\b(?:${PICTURE})\s+(?:is|are|may be|will be|should be|must be)\s+(?:not\s+)?(?:required|needed|necessary|expected|acceptable|essential)`, 'gi');
 // Printed elsewhere than the paper, or not a printed thing at all.
-const NOT_THE_PAPER = /\b(?:periodic table|formulae and tables(?: booklet)?|(?:log|mathematical|mathematics) tables|table of contents|water table|league tables?|times tables?|round table|mental (?:image|picture)s?|body image|self[- ]image|public image|brand image|mirror image|big picture|food pyramid|mind map|concept map|star charts?|imagery)\b/gi;
+const NOT_THE_PAPER = /\b(?:(?:electrical )?circuit symbols on pages? \d+(?: to \d+)? of the (?:booklet of )?formulae and tables(?: booklet)?|periodic table|formulae and tables(?: booklet)?|(?:log|mathematical|mathematics) tables|table of contents|water table|league tables?|times tables?|round table|mental (?:image|picture)s?|body image|self[- ]image|public image|brand image|mirror image|big picture|food pyramid|mind map|concept map|star charts?|imagery|national grid|graph paper|images? of god|picture of dorian gray|spreadsheet (?:software|packages?|programs?|applications?))\b/gi;
+// "Suggest an image to put on the poster": the student's own idea, not a printed picture.
+const SUGGESTS = /\bsuggest\s+(?:an?|one|two|three)\s+(?:[\w-]+\s+){0,2}?(?:image|picture|photograph|illustration|design|logo)s?\b[^.?!\n]*/gi;
 
 const rule = (name, kind, source, check) => ({ name, kind, re: new RegExp(source, 'i'), check });
 // Case matters for a label: "the feature marked A" points at a picture, "label a diagram" does not.
 const upperLabel = m => /(?:^|[\s(])(?:[A-Z]|\d)(?:[\s,.;:?)]|$)/.test(m[0].replace(/^[A-Za-z]/, c => c.toLowerCase()));
+const after = m => m.input.slice(m.index + m[0].length);
+// "the structures named at part (i) above", "the two images described in part (b)": another part's answer, not a
+// figure. "the structures in society listed below": a list, which the words go on to give.
+const notAnotherPart = m => !/\b(?:named|mentioned|identified|chosen|selected|described|stated|given|outlined)\b[^.]*\bparts?\b/i.test(m[0]) && !/\blisted\b/i.test(m[0]);
+// "In the space provided, sketch ...": the last word is what the student is told to do. "made a table": not "the table".
+const notAVerb = m => !/,\s*(?:sketch|draw|label|plot|map|chart|graph|figure|picture|image)\w*$/i.test(m[0]) && !/\b(?:a|an)\s+[\w-]+$/i.test(m[0]);
+// "Regions\nA region is ...": the letter is the word "A".
+// "usually shown on a design drawing": any drawing, not one printed here.
+const notAnyOne = m => !/\b(?:a|an)\s+(?:[\w-]+\s+){0,2}[\w-]+$/i.test(m[0]);
+const notTheWordA = m => !(/\bA$/.test(m[0]) && /^\s+[a-z]/.test(after(m)));
 const RULES = [
   // "the photographs above", "the diagram shown below", "the circuit shown", "this graph ... on page 4"
-  rule('thing by place', 'picture', String.raw`\b${DET}\s+${UPTO3}${PICTURE_BY_PLACE}\b[^.?!\n]{0,40}?\b${PLACE}\b`),
+  rule('thing by place', 'picture', String.raw`\b${DET}\s+${UPTO3}${PICTURE_BY_PLACE}\b[^.?!\n]{0,40}?\b${PLACE}\b`, notAnotherPart),
   // "shown in the diagram", "labelled on the map", "marked on the photograph"
-  rule('shown in thing', 'picture', String.raw`\b(?:shown|illustrated|pictured|printed|labelled|labeled|marked|indicated|represented|depicted|displayed|seen|visible|located|highlighted|shaded|numbered|lettered)\s+(?:in|on|by|at|from)\s+(?:${DET}\s+)?${UPTO3}${PICTURE}\b`),
+  rule('shown in thing', 'picture', String.raw`\b(?:shown|illustrated|pictured|printed|labelled|labeled|marked|indicated|represented|depicted|displayed|seen|visible|located|highlighted|shaded|numbered|lettered)\s+(?:in|on|by|at|from)\s+(?:${DET}\s+)?${UPTO3}${PICTURE}\b`, notAnyOne),
   // "Examine the photograph", "Study the map", "From the graph", "In the diagram", "Using the Ordnance Survey map"
-  rule('examine the thing', 'picture', String.raw`\b(?:examine|study|look(?:ing)? at|refer(?:ring)? to|consult|observe|using|use|from|in|on|according to|based on|with reference to|interpret|read)\s+(?:${DET}|each of the|both of the|one of the|any of the|either of the)\s+${UPTO3}${PICTURE}\b`),
+  rule('examine the thing', 'picture', String.raw`\b(?:examine|study|look(?:ing)? at|refer(?:ring)? to|consult|observe|using|use|from|in|on|according to|based on|with reference to|interpret|read)\s+(?:${DET}|each of the|both of the|one of the|any of the|either of the)\s+${UPTO3}${PICTURE}\b`, notAVerb),
   // "Figure 1", "Diagram A", "Photograph B", "Map 2", "IMAGE 3"
   rule('named thing', 'picture', String.raw`\b(?:photograph|photo|picture|image|map|graph|chart|diagram|figure|fig\.|illustration|cartoon|drawing|sketch|poster|advertisement|circuit|specimen)s?\s+(?:[A-Z]|\d{1,2})\b(?!\s*(?:marks?|%|[a-z]))`, upperLabel),
   // "the feature marked A", "the part labelled X"
   rule('labelled letter', 'picture', String.raw`\b(?:labelled|labeled|marked|lettered)\s+(?:as\s+|with\s+(?:the\s+letters?\s+)?)?(?:[A-Z]|\d)\b(?![a-z'’])`, upperLabel),
-  rule('thing at a letter', 'picture', String.raw`\b(?:features?|structures?|landforms?|organs?|bones?|arrows?|regions?|layers?|vessels?|chambers?|glands?|zones?)\s+(?:at\s+|labelled\s+|marked\s+)?[A-Z](?:\s*(?:,|and|or|to|&|-|–)\s*[A-Z])*\b(?![a-z'’])`, upperLabel),
+  rule('thing at a letter', 'picture', String.raw`\b(?:features?|structures?|landforms?|organs?|bones?|arrows?|regions?|layers?|vessels?|chambers?|glands?|zones?)\s+(?:at\s+|labelled\s+|marked\s+)?[A-Z](?:\s*(?:,|and|or|to|&|-|–)\s*[A-Z])*\b(?![a-z'’])`, m => upperLabel(m) && notTheWordA(m)),
   rule('shown above or below', 'picture', String.raw`\b(?:shown|illustrated|pictured|drawn|depicted|displayed|reproduced)\s+${WHERE}\b|\b(?:shown|pictured|illustrated)\s+here\b`),
   rule('accompanying thing', 'picture', String.raw`\b(?:accompanying|attached|enclosed|supplied)\s+${UPTO3}${PICTURE}\b|\bfollowing\s+(?:[\w-]+\s+)?${PICTURE}\b`),
   // Tables printed on the paper
   rule('table by place', 'table', String.raw`\b${DET}\s+${UPTO3}${TABLE}\b[^.?!\n]{0,40}?\b${PLACE}\b`),
-  rule('examine the table', 'table', String.raw`\b(?:examine|study|look(?:ing)? at|refer(?:ring)? to|consult|using|use|from|in|according to|based on|with reference to|complete|copy)\s+(?:${DET})\s+${UPTO3}${TABLE}\b`),
+  rule('examine the table', 'table', String.raw`\b(?:examine|study|look(?:ing)? at|refer(?:ring)? to|consult|using|use|from|in|according to|based on|with reference to|complete|copy)\s+(?:${DET})\s+${UPTO3}${TABLE}\b`, notAVerb),
   rule('named table', 'table', String.raw`\bTable\s+(?:[A-Z]|\d{1,2})\b(?![a-z])`, upperLabel),
   rule('shown in table', 'table', String.raw`\b(?:shown|given|listed|presented|set out|outlined|contained|provided)\s+(?:in|on)\s+(?:${DET}\s+)?${UPTO3}${TABLE}\b`),
   // Printed words or numbers the question points at by place
@@ -55,7 +67,7 @@ export function readWords(card) {
 
 /** What the wording points at: [{ kind: 'picture' | 'table' | 'reading', rule, match }], strongest kind first. */
 export function pointsAt(card) {
-  let text = readWords(card).replace(NOT_THE_PAPER, ' … ');
+  let text = readWords(card).replace(NOT_THE_PAPER, ' … ').replace(SUGGESTS, ' … ');
   // What the student is told to make ("Draw a labelled diagram of ...") is theirs for the rest of the question:
   // "Put X on the diagram where meiosis occurs" then points at their own drawing, not at the paper.
   const made = new Set();
@@ -100,7 +112,7 @@ const isScheme = source => source.documentKind === 'scheme' || source.kind === '
 export function showsBeforeAnswer(card) {
   const sources = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].filter(Boolean).filter(s => !isScheme(s));
   const printedQuestion = Boolean(card.questionFigure && card.questionFigure.includesPrompt !== false)
-    || Boolean(card.sourceMaterial && card.sourceMaterial.kind === 'source-question' && card.sourceMaterial.displayInline && !isScheme(card.sourceMaterial)
+    || Boolean(card.sourceMaterial && card.sourceMaterial.kind === 'source-question' && card.sourceMaterial.displayInline && !card.sourceMaterial.onCardCut && !isScheme(card.sourceMaterial)
       && (!card.questionFigure || card.questionFigure.includesPrompt === false));
   return {
     printedQuestion,

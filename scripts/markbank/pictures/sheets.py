@@ -130,6 +130,13 @@ def named_pictures(layout, names):
     return out
 
 
+def is_picture_document(source):
+    """Filed by its author as something to look at (an OS map, an aerial photograph, an illustration sheet)."""
+    words = '%s %s' % (source.get('label') or '', source.get('title') or '')
+    return source.get('kind') == 'source-illustration' and bool(source.get('sourceFileid')) \
+        and not QUESTION_PAGE.search(words) and not LEGEND.search(words)
+
+
 def sheet_for(card, source):
     """(regions, info) for a picture sheet: [] draws the source as it stands. None when it is not a sheet."""
     pages = source.get('pages') or []

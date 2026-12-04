@@ -146,5 +146,190 @@
       ]
     ],
     "why": "The Google logo stands in the text's heading; measured from the logo and the heading line beside it."
+  },
+  "bus-2023-hl-s3-q7biii": {
+    "regions": [
+      [
+        9,
+        0.078,
+        0.286,
+        0.92,
+        0.68
+      ]
+    ],
+    "why": "Part (B)'s own material is its paragraph about Tommy and the tax table under it; the photograph and part (A) above them belong to part (A)."
+  },
+  "bus-2023-hl-s3-q7biv": {
+    "regions": [
+      [
+        9,
+        0.078,
+        0.286,
+        0.92,
+        0.68
+      ]
+    ],
+    "why": "Part (B)'s own material is its paragraph about Tommy and the tax table under it; the photograph and part (A) above them belong to part (A)."
+  },
+  "politics-2023-ol-q1-h-i": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.066,
+        0.9175,
+        0.0875
+      ],
+      [
+        5,
+        0.173,
+        0.1058,
+        0.8267,
+        0.4094
+      ],
+      [
+        5,
+        0.0835,
+        0.4378,
+        0.9175,
+        0.4795
+      ]
+    ],
+    "why": "Part (i) of part (h): read by rule, (i) is taken for the letter after (h) and parts (ii) and (iii) come with it. The cut is the (h) line, the infographic and part (i)."
+  },
+  "maths-2014-fl-p1-project-q9-a-ii": {
+    "regions": [
+      [
+        12,
+        0.07,
+        0.4225,
+        0.56,
+        0.6425
+      ]
+    ],
+    "why": "Part (ii) is the table to complete; the axes beside its foot and the line under it are part (iii)."
+  },
+  "econ-2022-hl-sa-q6-a-c": {
+    "regions": [
+      [
+        8,
+        0.0827,
+        0.0666,
+        0.9164,
+        0.4939
+      ],
+      [
+        9,
+        0.0827,
+        0.0619,
+        0.9164,
+        0.0905
+      ],
+      [
+        9,
+        0.0827,
+        0.3576,
+        0.9164,
+        0.4215
+      ]
+    ],
+    "why": "The card is parts (a) and (c). The paper prints part (b), the alternative to (c), between them; the cut keeps the line that says to answer either and leaves part (b) out."
+  },
+  "bus-2019-hl-s1-q7i": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.583,
+        0.2585,
+        0.925,
+        0.2945
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "bus-2019-hl-s1-q7iii": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.085,
+        0.553,
+        0.93,
+        0.574
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "bus-2019-hl-s1-q7iv": {
+    "regions": [
+      [
+        4,
+        0.085,
+        0.228,
+        0.93,
+        0.2495
+      ],
+      [
+        4,
+        0.1,
+        0.2625,
+        0.577,
+        0.5365
+      ],
+      [
+        4,
+        0.085,
+        0.611,
+        0.93,
+        0.632
+      ]
+    ],
+    "why": "The infographic is printed with parts (i) and (ii) set in a column beside it. The cut is the question's opening line, the infographic on its own, and this card's part."
+  },
+  "agsci-2025-ol-q14ciii": {
+    "regions": [
+      [
+        23,
+        0.0835,
+        0.2704,
+        0.615,
+        0.3305
+      ],
+      [
+        23,
+        0.0835,
+        0.5591,
+        0.9589,
+        0.8112
+      ]
+    ],
+    "why": "Part (iii) and its three photographs, under part (c)'s own lines. Part (i) and its table of germination rates are printed beside those lines and are left out."
   }
 }

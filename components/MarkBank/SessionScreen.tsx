@@ -3059,6 +3059,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const printedPaperFileid = sourceMaterial?.sourceFileid ?? assessmentCard.paperFileid;
   const printedSource = printedPaperFileid && (!questionFigure || questionFigure.includesPrompt === false)
     && sourceMaterial?.kind === 'source-question' && !isSchemeSource(sourceMaterial) && sourceMaterial.displayInline
+    // A measured cut moved onto the card sits under the card's own words; it does not replace them.
+    && !sourceMaterial.onCardCut
     ? sourceMaterial : undefined;
   const printedQuestionReplacesText = Boolean((questionFigure && questionFigure.includesPrompt !== false) || printedSource);
   const questionSources = sourceMaterials.filter(source => source !== printedSource && !isSchemeSource(source));

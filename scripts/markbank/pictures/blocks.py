@@ -159,7 +159,21 @@ def without_blank_grids(layout, y0, y1):
     return bands
 
 
-RETURN_NOTE = re.compile(r'\bremember to return\b|\breturn this (?:question|examination|exam) paper\b', re.I)
+RETURN_NOTE = re.compile(r'\bremember to return\b|\breturn this (?:question|examination|exam) paper\b|^\s*blank page\b|\bleathanach b[áa]n\b', re.I)
+
+
+# "1.  What event is depicted?", "Question 9  (45 marks)": a line that opens a question, or opens a part and goes on to
+# say something, is print. It is never a figure's label, however short it is and however close it stands: taken as
+# one, the figure's box grew over it and every card that shows the figure showed that part with it.
+OPENS_QUESTION = re.compile(r'^\s*Q(?:uestion)?\.?\s*\d{1,2}\b', re.I)
+OPENS_PART = re.compile(r'^\s*(?:\((?:[a-z]|[ivx]{1,5}|\d{1,2})\)|\d{1,2}\.)\s+(.*)$', re.I)
+
+
+def opens_a_part(text):
+    if OPENS_QUESTION.match(text):
+        return True
+    m = OPENS_PART.match(text)
+    return bool(m) and len(re.findall(r'[^\W\d_]{2,}', m.group(1))) >= 3
 
 
 def figures(layout):
@@ -240,7 +254,7 @@ def figures(layout):
         # short labels on or beside the figure belong to it
         for _ in range(2):
             for l in lines:
-                if len(l['text']) <= 28 and l['x1'] >= x0 - 10 and l['x0'] <= x1 + 10 and l['y1'] >= y0 - 10 and l['y0'] <= y1 + 10:
+                if len(l['text']) <= 28 and l['x1'] >= x0 - 10 and l['x0'] <= x1 + 10 and l['y1'] >= y0 - 10 and l['y0'] <= y1 + 10 and not opens_a_part(l['text']):
                     x0, y0, x1, y1 = min(x0, l['x0']), min(y0, l['y0']), max(x1, l['x1']), max(y1, l['y1'])
         words = [l['text'] for l in lines if x0 - 2 <= (l['x0'] + l['x1']) / 2 <= x1 + 2 and y0 - 2 <= (l['y0'] + l['y1']) / 2 <= y1 + 2]
         chars = sum(len(t) for t in words)
@@ -279,6 +293,11 @@ def band_region(layout, y0, y1, pad=7, full_width=True):
     # limits win over the padding.
     top = max(0, ink[1] - pad, y0 - 3)
     bottom = min(h, ink[3] + pad, y1 + 1.5)
+    # Lines set with no space between them: three points of air over the band would show the feet of the letters in
+    # the line above (the tail of the "p" in part 1 over part 2). The band then starts where that line ends.
+    above = [l['y1'] for l in content_lines(layout) if (l['y0'] + l['y1']) / 2 < y0 and l['y1'] > top and l['text'].strip()]
+    if above:
+        top = min(max(top, max(above) - 0.5), max(top, y0))
     r = [max(0, x0) / w, top / h, min(w, x1) / w, bottom / h]
     return [round(v, 4) for v in r]
 

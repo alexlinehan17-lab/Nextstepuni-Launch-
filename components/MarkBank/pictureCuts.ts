@@ -34,7 +34,8 @@ export interface PictureCuts {
   previews?: Array<[string, number, number]>;
   /**
    * card id -> [source index, cut indexes, { PDF page: preview index }?][]; source 0 is `sourceMaterial`, 1.. are
-   * `additionalSourceMaterials`. An empty cut list means: draw this source on the card as it stands.
+   * `additionalSourceMaterials`, -1 adds the printed question to a card that attached nothing. An empty cut list
+   * means: draw this source on the card as it stands.
    */
   cards: Record<string, Array<[number, number[]] | [number, number[], Record<string, number>]>>;
 }
@@ -52,7 +53,7 @@ function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages
   const light = previewImages ? { previewImages } : {};
   // No cut listed: the source is already exactly the card's own material (its author gave it its own
   // regions, or it is one whole picture sheet). It only moves from behind the button onto the card.
-  if (!cuts.length) return { ...source, ...light, displayInline: true };
+  if (!cuts.length) return { ...source, ...light, displayInline: true, onCardCut: true };
   const pages = [...new Set(cuts.map(cut => cut[0]))];
   return {
     ...source,
@@ -60,10 +61,32 @@ function cutSource(source: CardSourceMaterial, cuts: PictureCut[], previewImages
     pages,
     regions: cuts.map(([p, x0, y0, x1, y1]) => ({ p, r: [x0, y0, x1, y1] })),
     displayInline: true,
+    onCardCut: true,
+  };
+}
+
+/** The source index that adds the printed question to a card that attached nothing. */
+export const ADDED_SOURCE = -1;
+
+/**
+ * A card whose words point at a picture and which attached nothing: its question as printed, found in its own
+ * paper by the build. The cut that follows gives it its pages and regions.
+ */
+function printedQuestion(card: SecCard): CardSourceMaterial {
+  return {
+    kind: 'source-question',
+    label: 'PRINTED QUESTION',
+    title: 'The question as printed',
+    pages: [],
+    attribution: `State Examinations Commission question paper ${card.year} — © State Examinations Commission.`,
+    presentationNote: 'The question as it is printed on the examination paper, with the picture it points at.',
   };
 }
 
 /** The same cards, each with its measured cut drawn on the card. Cards without a cut are returned untouched. */
+const isSchemeSource = (source: CardSourceMaterial) => source.documentKind === 'scheme'
+  || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
+
 export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts | null): T[] {
   if (!data) return cards;
   return cards.map(card => {
@@ -78,7 +101,15 @@ export function withPictureCuts<T extends SecCard>(cards: T[], data: PictureCuts
         const preview = data.previews?.[previewIndex];
         if (preview) (previewImages ??= {})[Number(page)] = { src: preview[0], w: preview[1], h: preview[2] };
       }
-      if (index === 0) {
+      // The marking scheme is the answer: no cut ever moves a scheme source onto the card's face.
+      const target = index === ADDED_SOURCE ? undefined : index === 0 ? next.sourceMaterial : next.additionalSourceMaterials?.[index - 1];
+      if (target && isSchemeSource(target)) continue;
+      if (index === ADDED_SOURCE) {
+        if (!cuts.length || !card.paperFileid) continue;
+        const added = cutSource(printedQuestion(card), cuts, previewImages);
+        if (next.sourceMaterial) next.additionalSourceMaterials = [...(next.additionalSourceMaterials ?? []), added];
+        else next.sourceMaterial = added;
+      } else if (index === 0) {
         if (next.sourceMaterial) next.sourceMaterial = cutSource(next.sourceMaterial, cuts, previewImages);
       } else if (next.additionalSourceMaterials?.[index - 1]) {
         const list = [...next.additionalSourceMaterials];

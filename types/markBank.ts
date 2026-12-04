@@ -347,6 +347,11 @@ export interface CardSourceMaterial {
    * there are any); Enlarge still opens the file itself. Set by pictureCuts.ts from cards/pictures/<subject>.json.
    */
   previewImages?: Record<number, { src: string; w: number; h: number }>;
+  /**
+   * Set by pictureCuts.ts on a source it moved onto the card: a measured cut of the printed page. It sits under the
+   * card's own words and never replaces them (Alex, 4 December 2026: the picture under the question's words).
+   */
+  onCardCut?: boolean;
   /** The SEC never published the recording this listening paper was set to (Irish 2010 Foundation aural, whose
    * ledger records the audio as 'unavailable'): the reader says so, in one plain line, above its trigger. */
   recordingUnpublished?: boolean;

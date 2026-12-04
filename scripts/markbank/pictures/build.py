@@ -22,7 +22,7 @@ report under "left", with its reason; test/markBankPicturesOnCard.test.ts pins t
 Needs the paper corpus (paper-trail-corpus/) and PyMuPDF. MARKBANK_PICTURES_EXTRA names a second corpus folder for
 papers the local corpus lacks; MARKBANK_PICTURES_CACHE keeps the page readings between runs.
 """
-import argparse, collections, json, multiprocessing, os, subprocess, sys, tempfile
+import argparse, collections, json, multiprocessing, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -34,6 +34,9 @@ PREVIEW_OVER = 1_500_000   # a picture sheet in a file larger than this is drawn
 PREVIEW_WIDTH = 1300
 PREVIEWS = os.path.join(ROOT, 'public', 'exam-figures', 'markbank-sheets')
 NET_NOVEL = 4              # rule 2 needs this many words or numbers in the figure that the card's own words lack
+
+
+STATEMENT = re.compile(r'\((?:i{1,3}|iv|v|vi{1,3}|ix|x)\)\([a-h]\)')
 
 
 def node(script, *args):
@@ -52,16 +55,24 @@ def source_key(card, source_index):
 
 
 def cut_card(card, fault):
-    """[(source index, regions | [] | None, info)]: a cut, 'as it stands', or None with info['fail']."""
+    """[(source index, regions | [] | None, info)]: a cut, 'as it stands', or None with info['fail'].
+
+    Never for a source that comes from the marking scheme: nothing of the scheme is drawn before the reveal.
+    """
     import geography_blocks, question_blocks, sheets
+    from layout import is_scheme
     made, done = [], set()
     if card['subjectId'] == 'geography':
         for index, regions, info in geography_blocks.cuts_for_card(card, fault):
-            regions, beside = question_blocks.side_figures(info['path'], regions)      # a photograph set beside the parts follows whole
+            regions, beside = question_blocks.side_figures(info['path'], regions, several=question_blocks.names_several(card))      # a photograph set beside the parts follows whole
             info = question_blocks.measure(card, regions, info)
-            if fault and not info['picture']:
+            # One printed part that holds several one-line statements, each its own card ("Q4(i)(c)"): the Geography
+            # reader stops at the part, so the card would show its neighbours' statements; the general cutter reaches
+            # the statement.
+            statement = STATEMENT.search(card.get('questionRef') or '')
+            if (fault and not info['picture']) or statement:
                 # The picture is printed after the last part, or the table two parts share: the general cutter's pull.
-                other, other_info = question_blocks.cut_for(card, sources_of(card)[index], wants_picture=fault.get('kind') or 'picture')
+                other, other_info = question_blocks.cut_for(card, sources_of(card)[index], wants_picture=(fault or {}).get('kind') or 'picture')
                 if other:
                     other_info = question_blocks.measure(card, other, other_info)
                     if other_info['picture'] and other_info['ask'] >= 0.6:
@@ -71,22 +82,28 @@ def cut_card(card, fault):
     for index, regions, info in question_blocks.cuts_for_card(card, fault):
         if index in done:
             continue
-        if regions is None and fault and (index == 0 or not any(i.get('picture') for _, r, i in made if r)):
-            # No question printed on it that could be found: a page of pictures, or a page whose few pictures are the card's.
-            sheet = sheets.sheet_for(card, sources_of(card)[index]) or sheets.pictures_of_pages(card, sources_of(card)[index])
+        if regions is None and fault:
+            source, sheet = sources_of(card)[index], None
+            if sheets.is_picture_document(source):
+                # A map or an aerial photograph beside a question page that has a picture of its own is still
+                # something the question sends the student to: it goes on the card too.
+                sheet = sheets.sheet_for(card, source)
+            elif index == 0 or not any(i.get('picture') for _, r, i in made if r):
+                # No question printed on it that could be found: a page of pictures, or a page whose few pictures are the card's.
+                sheet = sheets.sheet_for(card, source) or sheets.pictures_of_pages(card, source)
             if sheet:
                 regions, info = sheet
         made.append((index, regions, info))
         done.add(index)
     if fault:
         for index, source in enumerate(sources_of(card)):               # an image file has no pages for the cutter to read
-            if source and index not in done and not source.get('displayInline') and not source.get('regions') and not source.get('pages'):
+            if source and index not in done and not is_scheme(source) and not source.get('displayInline') and not source.get('regions') and not source.get('pages'):
                 sheet = sheets.sheet_for(card, source)
                 if sheet:
                     made.append((index, sheet[0], sheet[1]))
                     done.add(index)
     for index, source in enumerate(sources_of(card)):
-        if source and index not in done and source.get('regions') and not source.get('displayInline') and source.get('kind') != 'marking-scheme':
+        if source and index not in done and source.get('regions') and not source.get('displayInline') and not is_scheme(source):
             made.append((index, [], dict(mode='as it stands')))
     return sorted(made, key=lambda m: m[0])
 
@@ -120,17 +137,64 @@ def preview(subject, card, source, path, page, dry):
     return ['/exam-figures/markbank-sheets/' + rel, im.width, im.height]
 
 
+def find_printed_question(card, fault):
+    """For a card that attached nothing: its question in its own paper. (regions, info) or (None, reason).
+
+    The page is found by the card's own words, the part by its reference, and the cut is kept only when it holds
+    the figure the words point at: a card that says "sketch a diagram" has none to show.
+    """
+    import question_blocks
+    from layout import corpus_path, page_count, page_layout
+    from blocks import content_lines, recall
+    if not card.get('paperFileid'):
+        return None, 'the card names no paper'
+    path = corpus_path(card['year'], card['paperFileid'], 'Deferred' in (card.get('questionRef') or ''), False)
+    if not path or not os.path.exists(path) or not path.lower().endswith('.pdf'):
+        return None, 'the paper is not in the corpus'
+    scored = []
+    for p in range(1, page_count(path) + 1):
+        text = ' '.join(l['text'] for l in content_lines(page_layout(path, p)))
+        score = recall(card.get('questionText') or '', text) + 0.5 * recall((card.get('stem') or '')[:400], text)
+        scored.append((score, p))
+    reason = 'its question was not found in the paper'
+    for score, p in sorted(scored, reverse=True)[:3]:
+        if score < 0.75:
+            break
+        regions, info = question_blocks.cut_for(card, dict(pages=[p]), wants_picture=fault.get('kind') or 'picture')
+        if not regions:
+            reason = 'its part was not found on the page that holds its words (%s)' % info
+            continue
+        info = question_blocks.measure(card, regions, info)
+        if info['ask'] < 0.6:
+            reason = 'its part was not found on the page that holds its words'
+            continue
+        if not info['picture']:
+            reason = 'the printed question holds no picture or table'
+            continue
+        info['mode'] = 'printed question added: ' + info['mode']
+        return regions, info
+    return None, reason
+
+
 def build_subject(job):
+    import verify
+    from choices import PAGE_CHOICES
     subject, cards, faults, shown, dry = job
     cuts, index, out, modes, detail = [], {}, {}, collections.Counter(), {}
     previews, preview_index = [], {}
-    left, unknown, doubt = {}, 0, {}
+    left, unknown, doubt, nothing_left = {}, 0, {}, {}
     for c in cards:
         c['subjectId'] = subject
         fault = faults.get(c['id'])
         flagged = bool(fault and fault['fault'] == 'button')
+        nothing = bool(fault and fault['fault'] == 'nothing')
         try:
-            made = cut_card(c, fault if flagged else None)
+            if nothing:
+                regions, info = find_printed_question(c, fault)
+                made = [(-1, regions, info if regions else dict(fail=info))]
+                flagged = True
+            else:
+                made = cut_card(c, fault if flagged else None)
         except Exception as e:                              # one unreadable paper must not lose the subject
             made = [(0, None, dict(fail='cutter error: %s' % (str(e)[:80] or type(e).__name__)))]
         entry, reasons, rows = [], [], []
@@ -143,7 +207,7 @@ def build_subject(job):
                 rows.append(row)
                 continue
             light = {}
-            source = sources_of(c)[source_index]
+            source = sources_of(c)[source_index] if source_index >= 0 else {}
             sheet_file = info.get('path') or info.get('file_path')
             if flagged and info.get('mode') in SHEET_MODES and sheet_file and (
                     not sheet_file.lower().endswith('.pdf') or os.path.getsize(sheet_file) > PREVIEW_OVER):
@@ -164,9 +228,15 @@ def build_subject(job):
             if not flagged and not (c['id'] not in shown and info.get('height', 0) <= NET_HEIGHT and (
                     info.get('names_picture') or (info.get('novel', 0) >= NET_NOVEL and info['novel'] >= 0.4 * info.get('figure_words', 0)))):
                 continue
+            if not flagged and info.get('path') and c['id'] not in PAGE_CHOICES and verify.neighbours_in(c, info['path'], [[p] + list(r) for p, r in regions]):
+                # The card's words do not point at a picture, so this cut is an extra. It is made only when it is
+                # clean: one that would show a neighbouring part (a row of a table of statements, a part printed
+                # inside the frame of the picture above it) is left out, and the card stays as it was.
+                modes['net left out: holds a neighbouring part'] += 1
+                continue
             ids = []
             for page, r in regions:
-                key = (page, source_key(c, source_index)) + tuple(round(v, 4) for v in r)
+                key = (page, source_key(c, source_index) if source_index >= 0 else (c['year'], c.get('paperFileid'), 'Deferred' in c.get('questionRef', ''))) + tuple(round(v, 4) for v in r)
                 if key not in index:
                     index[key] = len(cuts)
                     cuts.append([page] + [round(v, 4) for v in r])
@@ -181,6 +251,8 @@ def build_subject(job):
             if flagged and fault.get('kind') in ('picture', 'table') and not any(
                     r.get('picture') or r.get('mode') in SHEET_MODES or r.get('mode') in ('as it stands', 'read off the paper') for r in rows if 'fail' not in r):
                 doubt[c['id']] = fault.get('match') or ''
+        elif nothing:
+            nothing_left[c['id']] = '; '.join(sorted(set(reasons)))
         elif flagged:
             left[c['id']] = '; '.join(sorted(set(reasons))) or 'no printed page is attached that could be cut'
         elif reasons:
@@ -193,7 +265,7 @@ def build_subject(job):
             'what': 'Picture cuts: the part of each card\'s attached printed page that is drawn on the card. Generated; do not edit.',
             'generatedBy': 'scripts/markbank/pictures/build.py',
             'cuts': 'each is [PDF page, x0, y0, x1, y1] as fractions of the page from its top-left corner',
-            'cards': 'card id -> [[source index (0 = sourceMaterial, 1.. = additionalSourceMaterials), [cut indexes], {PDF page: preview index}?]]; an empty list of cut indexes draws that source on the card as it stands',
+            'cards': 'card id -> [[source index (0 = sourceMaterial, 1.. = additionalSourceMaterials, -1 = the printed question added to a card that attached nothing), [cut indexes], {PDF page: preview index}?]]; an empty list of cut indexes draws that source on the card as it stands',
             'previews': 'each is [path, width, height]: a light picture of one page of a heavy picture sheet, drawn on the card in place of the file itself',
             'cardCount': len(out), 'cutCount': len(cuts), 'previewCount': len(previews),
         },
@@ -216,7 +288,7 @@ def build_subject(job):
         elif os.path.exists(path):
             os.remove(path)
     flagged_total = sum(1 for c in cards if (faults.get(c['id']) or {}).get('fault') == 'button')
-    return subject, dict(cards=len(out), cuts=len(cuts), previews=[p[0] for p in previews], flagged=flagged_total, left=left, doubt=doubt, net_unknown=unknown,
+    return subject, dict(cards=len(out), cuts=len(cuts), previews=[p[0] for p in previews], flagged=flagged_total, left=left, doubt=doubt, nothing_left=nothing_left, net_unknown=unknown,
                          modes=dict(modes), detail=detail)
 
 
@@ -261,6 +333,8 @@ def main():
                       % (subject, r['cards'], r['flagged'], len(r['left']), r['net_unknown'], r['modes']), flush=True)
     if not a.dry:
         write_registry()
+        # The receipt: what each file's cuts were measured from (receipt.mjs; the automatic check reads it).
+        node('receipt.mjs', '--stamp', runtime, *sorted(report))
     print('TOTAL on the card %d | flagged %d | left %d' % (sum(r['cards'] for r in report.values()),
           sum(r['flagged'] for r in report.values()), sum(len(r['left']) for r in report.values())))
     if a.report:
