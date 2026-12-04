@@ -9,7 +9,7 @@
  * references preserve the same order as each module's inline citations.
  */
 
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   ArrowLeft,
@@ -196,7 +196,26 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
   const selectedCourse = useMemo(() => ALL_COURSES.find(course => course.id === selectedId), [selectedId]);
   const navIndex = navOrder.indexOf(selectedId);
 
+  // The list and a module's detail one at a time: always on a phone-design device, under 768 in a laptop window.
+  const oneAtATime = phoneDesign || window.innerWidth < 768;
+
+  // One at a time, the list and a module are two steps of one page, so the page's own scroll follows the step:
+  // a module opens at its top, and "Back to references" returns to the place in the list the student left (the
+  // same remember-and-restore as Mark Bank's library). Without it a module opened wherever the list had been
+  // scrolled to, part of the way down (seen in the iPhone app, 4 Dec 2026; the same on the live site).
+  const listY = useRef(0);
+  const restoreY = useRef<number | null>(null);
+  useLayoutEffect(() => {
+    if (restoreY.current === null) return;
+    const y = restoreY.current; restoreY.current = null;
+    if (typeof window.scrollTo === 'function') try { window.scrollTo(0, y); } catch { /* jsdom */ }
+  }, [mobileDetail, selectedId]);
+
   const goTo = (id: string) => {
+    if (oneAtATime) {
+      if (!mobileDetail) listY.current = window.scrollY;
+      restoreY.current = 0;
+    }
     setSelectedId(id);
     setMobileDetail(true);
     detailRef.current?.scrollTo?.({ top: 0 });
@@ -288,11 +307,9 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
     document.getElementById(`evidence-tab-${nextCategory}`)?.focus();
   };
 
-  // The list and a module's detail one at a time: always on a phone-design device, under 768 in a laptop window.
-  const oneAtATime = phoneDesign || window.innerWidth < 768;
-
   const handlePageBack = () => {
     if (mobileDetail && oneAtATime) {
+      restoreY.current = listY.current;
       setMobileDetail(false);
       return;
     }

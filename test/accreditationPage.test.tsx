@@ -102,6 +102,50 @@ describe('References page', () => {
     }
   });
 
+  // One at a time, the page's scroll follows the step. A module opened wherever the list had been scrolled to,
+  // part of the way down, and Back lost the place in the list (seen in the iPhone app, 4 Dec 2026).
+  test('on a small screen a module opens at its top, and Back to references returns to the place in the list', () => {
+    const originalWidth = window.innerWidth;
+    const hadScrollY = Object.getOwnPropertyDescriptor(window, 'scrollY');
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    Object.defineProperty(window, 'innerWidth', { configurable: true, value: 390 });
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: 1240 });
+
+    try {
+      render(<AccreditationPage onBack={vi.fn()} />);
+      expect(scrollTo).not.toHaveBeenCalled();
+
+      fireEvent.click(screen.getByRole('button', { name: 'The Science of Hope, 5 verified sources' }));
+      expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+
+      // Reading down the module, then on to the next one with the module's own Next: it opens at its top too.
+      Object.defineProperty(window, 'scrollY', { configurable: true, value: 2000 });
+      const steps = screen.getByRole('region', { name: 'Module evidence' }).querySelectorAll('nav button');
+      fireEvent.click(steps[steps.length - 1]);
+      expect(scrollTo).toHaveBeenCalledTimes(2);
+      expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+
+      fireEvent.click(screen.getByRole('button', { name: 'Back to references' }));
+      expect(scrollTo).toHaveBeenLastCalledWith(0, 1240);
+    } finally {
+      scrollTo.mockRestore();
+      Object.defineProperty(window, 'innerWidth', { configurable: true, value: originalWidth });
+      if (hadScrollY) Object.defineProperty(window, 'scrollY', hadScrollY);
+      else delete (window as { scrollY?: number }).scrollY;
+    }
+  });
+
+  test('a laptop keeps the list beside the module and never moves the page when a module is chosen', () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    try {
+      render(<AccreditationPage onBack={vi.fn()} />);
+      fireEvent.click(screen.getByRole('button', { name: 'The Science of Hope, 5 verified sources' }));
+      expect(scrollTo).not.toHaveBeenCalled();
+    } finally {
+      scrollTo.mockRestore();
+    }
+  });
+
   // An iPad (a phone-design device, hooks/useMobileAppDesign.ts) is 768 wide or more beside the side menu, yet
   // draws the phone's version: the list, then a module's detail with "Back to references". Its laptop layout,
   // chosen by window width, was squeezed into the iPad's column ("The D…", area 16, 4 Dec 2026).
