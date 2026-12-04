@@ -716,18 +716,19 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
    every device and sets its bar in a column with its own margin (the study room
    and what follows it, the session review, Mark Bank's starting point and its
    practice card, the Workshop page; Your setup, My Direction, Year Plans and
-   Learning Paths, Insights and References on an iPad): it keeps the laptop row
-   it was drawn with. Its root or its bar's wrapper is listed in the :where()
-   (add yours there). */
+   Learning Paths, and Insights on an iPad): it keeps the laptop row it was
+   drawn with. Its root or its bar's wrapper is listed in the :where() (add
+   yours there; take it out when the screen chooses its layout by device, as
+   References did in area 16, 4 Dec 2026). */
 @media (min-width: 768px) {
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-row { height: 72px; padding: 0; }
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-row { height: 72px; justify-content: flex-start; gap: var(--space-2); }
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-row > .ui-bar-slot:first-child { margin-left: -10px; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar-row { height: 72px; padding: 0; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar--tool .ui-bar-row { height: 72px; justify-content: flex-start; gap: var(--space-2); }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar-row > .ui-bar-slot:first-child { margin-left: -10px; }
   /* A place's bar on a laptop (the Launchpad): no leave control, so its name starts at the column's edge. */
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-row > .ui-bar-slot:first-child:empty { display: none; }
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar--tool .ui-bar-mid { position: static; flex: 1; align-items: flex-start; text-align: left; }
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-art { display: none; }
-  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar, .ref-bar) .ui-bar-label { padding: 0; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar--tool .ui-bar-row > .ui-bar-slot:first-child:empty { display: none; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar--tool .ui-bar-mid { position: static; flex: 1; align-items: flex-start; text-align: left; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar-art { display: none; }
+  :where(:root:not(.app-phone-design), .study-room-stage, .sps-flow, .sq-review, .mb-starting-point, .ws7-page-bar, .mb-practice, .ys-topbar, .md-bar, .pp-bar, .ins-bar) .ui-bar-label { padding: 0; }
 }
 
 /* The tab bar: five places, outline icons over a 10.5px label; the current one

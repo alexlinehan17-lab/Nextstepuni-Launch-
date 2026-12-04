@@ -170,13 +170,21 @@
 .mb-practice .mb-exit h2 { color: var(--ink-primary) !important; font: 400 21px/26px var(--font-ui) !important; letter-spacing: -0.03em; }
 .mb-practice .mb-exit p { color: var(--ink-secondary) !important; font: 400 15px/21px var(--font-ui) !important; }
 
+/* The bar in the card's own column, its hairline the column's width, from 768px: where the shared bar takes
+   its laptop row (components/ui/parts.css; the card is in that rule's list, so an iPad gets it too), which has
+   no side margin of its own. The column is the work's under it: 24px in at each side until 1024px (--mb-col is
+   not set there), then the 904px column below. Until area 16 (4 Dec 2026) this began at 1024px, so between
+   768 and 1023 (an iPad upright, a narrow laptop window) Close sat 6pt from the side menu's line. */
+@media (min-width: 768px) {
+  .mb-practice .mb-practice-bar.ui-bar { border-bottom: 0; }
+  .mb-practice .mb-practice-bar .ui-bar-row { width: min(var(--mb-col, 100%), 100% - 2 * var(--space-6)); margin: 0 auto; border-bottom: 1px solid var(--hairline); }
+}
+
 /* A laptop: one 904px column beside sidebar B; the question at the left stays in view while
    your answer and the scheme scroll at the right. Expanded, 1088px over the whole window. */
 @media (min-width: 1024px) {
   .mb-practice { --mb-col: 904px; }
   .mb-practice[data-expanded="true"] { --mb-col: 1088px; }
-  .mb-practice .mb-practice-bar.ui-bar { border-bottom: 0; }
-  .mb-practice .mb-practice-bar .ui-bar-row { width: min(var(--mb-col), 100% - 2 * var(--space-6)); margin: 0 auto; border-bottom: 1px solid var(--hairline); }
   .mb-practice .mb-paper-session .mb-session-workspace {
     display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-content: start; align-items: start;
     column-gap: 56px !important; padding: 0 max(var(--space-6), calc((100% - var(--mb-col)) / 2)) var(--space-8) !important;

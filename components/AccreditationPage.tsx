@@ -26,6 +26,7 @@ import { type Reference } from '../data/references/types';
 import { ALL_COURSES, categoryTitles } from '../courseData';
 import { type CategoryType } from './KnowledgeTree';
 import PageHeader from './ui/PageHeader';
+import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 
 interface AccreditationPageProps {
   onBack: () => void;
@@ -121,6 +122,12 @@ const RefRow: React.FC<{ reference: Reference; number: number }> = ({ reference,
 };
 
 const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenModule }) => {
+  // Which layout: a phone-design device (an iPhone, an iPad: hooks/useMobileAppDesign.ts) always draws the
+  // phone's, the list and then one module's detail with "Back to references". On an iPad (768 wide or more
+  // beside the side menu) the laptop's list-beside-detail, switched on by width, was squeezed into the column
+  // ("The D…", area 16, 4 Dec 2026). A laptop window still chooses by its width: the md: and lg: classes below
+  // (each a full literal, so Tailwind finds it) and 768 for the one-at-a-time Back.
+  const phoneDesign = useMobileAppDesign();
   const entryById = useMemo(() => {
     const entries = new Map<string, AccreditedModuleEntry>();
     ACCREDITED_MODULES.forEach(entry => entries.set(entry.id, entry));
@@ -270,8 +277,11 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
     document.getElementById(`evidence-tab-${nextCategory}`)?.focus();
   };
 
+  // The list and a module's detail one at a time: always on a phone-design device, under 768 in a laptop window.
+  const oneAtATime = phoneDesign || window.innerWidth < 768;
+
   const handlePageBack = () => {
-    if (mobileDetail && window.innerWidth < 768) {
+    if (mobileDetail && oneAtATime) {
       setMobileDetail(false);
       return;
     }
@@ -280,30 +290,30 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
 
   return (
     <div className="product-shell theme-compat min-h-screen bg-[var(--surface-canvas)] text-[var(--ink-primary)] transition-colors duration-300">
-      {/* ref-bar: this page still lays out by width, so its bar keeps the laptop row on an iPad (components/ui/parts.css). */}
       <div
-        className="ref-bar sticky inset-x-0 top-0 z-40 bg-[var(--surface-canvas)] md:px-10"
+        className={`sticky inset-x-0 top-0 z-40 bg-[var(--surface-canvas)] ${phoneDesign ? '' : 'md:px-10'}`}
       >
         <div className="mx-auto max-w-7xl">
-          <PageHeader onBack={handlePageBack} eyebrow="Evidence library" title="References" backLabel={mobileDetail && window.innerWidth < 768 ? 'Back to references' : 'Back'} compact />
+          <PageHeader onBack={handlePageBack} eyebrow="Evidence library" title="References" backLabel={mobileDetail && oneAtATime ? 'Back to references' : 'Back'} compact />
         </div>
       </div>
 
-      <main className="mx-auto max-w-7xl px-4 pb-[calc(120px+var(--sab,0px))] pt-7 sm:px-6 md:px-10 md:pt-10">
+      <main className={`mx-auto max-w-7xl px-4 pb-[calc(120px+var(--sab,0px))] pt-7 sm:px-6 ${phoneDesign ? '' : 'md:px-10 md:pt-10'}`}>
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
         >
-          <div className={`${mobileDetail ? 'hidden md:block' : 'block'}`}>
-            <div className="flex flex-col gap-8 border-b border-[var(--outline-strong)] pb-7 lg:flex-row lg:items-end lg:justify-between">
+          <div className={`${mobileDetail ? (phoneDesign ? 'hidden' : 'hidden md:block') : 'block'}`}>
+            <div className={`flex flex-col gap-8 border-b border-[var(--outline-strong)] pb-7 ${phoneDesign ? '' : 'lg:flex-row lg:items-end lg:justify-between'}`}>
               <div className="max-w-3xl">
                 <div className="flex items-center gap-3">
                   <MicroLabel tone="accent">Verified foundations</MicroLabel>
                   <span className="h-px w-8 bg-[var(--outline-soft)]" aria-hidden="true" />
                   <p className="text-xs text-[var(--ink-muted)]">Research and official guidance</p>
                 </div>
-                <h1 className="mt-4 max-w-3xl text-[clamp(38px,6vw,68px)] font-normal leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)]">
+                {/* A phone-design device keeps the phone's size: the window-sized one counted the side menu's width. */}
+                <h1 className={`mt-4 max-w-3xl font-normal leading-[0.96] tracking-[-0.045em] text-[var(--ink-primary)] ${phoneDesign ? 'text-[38px]' : 'text-[clamp(38px,6vw,68px)]'}`}>
                   The evidence behind{' '}<br />every research-led module.
                 </h1>
                 <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--ink-secondary)] sm:text-[15px]">
@@ -311,7 +321,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                 </p>
               </div>
 
-              <div className="max-w-sm border-t border-[var(--outline-strong)] pt-4 lg:mb-1 lg:w-80">
+              <div className={`max-w-sm border-t border-[var(--outline-strong)] pt-4 ${phoneDesign ? '' : 'lg:mb-1 lg:w-80'}`}>
                 <div className="flex items-center gap-2">
                   <ShieldCheck size={16} className="text-[var(--success-tint-ink)]" aria-hidden="true" />
                   <MicroLabel tone="success">Evidence standard</MicroLabel>
@@ -356,9 +366,9 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
             id="evidence-browser-panel"
             role="tabpanel"
             aria-labelledby={`evidence-tab-${activeCategory}`}
-            className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-12 md:items-start"
+            className={`mt-5 grid grid-cols-1 gap-4 ${phoneDesign ? '' : 'md:grid-cols-12 md:items-start'}`}
           >
-            <aside className={`${mobileDetail ? 'hidden' : 'block'} md:sticky md:top-[94px] md:col-span-4 md:block`}>
+            <aside className={`${mobileDetail ? 'hidden' : 'block'} ${phoneDesign ? '' : 'md:sticky md:top-[94px] md:col-span-4 md:block'}`}>
               <section className="overflow-hidden rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)]">
                 <div className="border-b border-[var(--outline-soft)] px-5 py-5 sm:px-6">
                   <MicroLabel>Module index</MicroLabel>
@@ -380,7 +390,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   </label>
                 </div>
 
-                <div className="max-h-[62vh] overflow-y-auto px-3 py-3 md:max-h-[calc(100vh-245px)]">
+                <div className={`max-h-[62vh] overflow-y-auto px-3 py-3 ${phoneDesign ? '' : 'md:max-h-[calc(100vh-245px)]'}`}>
                   {visibleGroups.length === 0 && (
                     <div className="px-3 py-10 text-center">
                       <p className="text-xl font-normal">No modules found</p>
@@ -441,7 +451,7 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
               </section>
             </aside>
 
-            <section ref={detailRef} aria-label="Module evidence" className={`${mobileDetail ? 'block' : 'hidden'} md:col-span-8 md:block`}>
+            <section ref={detailRef} aria-label="Module evidence" className={`${mobileDetail ? 'block' : 'hidden'} ${phoneDesign ? '' : 'md:col-span-8 md:block'}`}>
               {selected && selectedCourse && hasVisibleSelectedEvidence && (
                 <motion.div
                   key={selected.id}
@@ -450,10 +460,10 @@ const AccreditationPage: React.FC<AccreditationPageProps> = ({ onBack, onOpenMod
                   transition={{ duration: 0.22, ease: 'easeOut' }}
                 >
                   <article className="overflow-hidden rounded-[18px] border border-[var(--outline-soft)] bg-[var(--surface-paper)]">
-                    <div className="flex flex-col gap-5 border-b border-[var(--outline-soft)] px-5 py-6 sm:px-7 sm:py-7 lg:flex-row lg:items-start lg:justify-between">
+                    <div className={`flex flex-col gap-5 border-b border-[var(--outline-soft)] px-5 py-6 sm:px-7 sm:py-7 ${phoneDesign ? '' : 'lg:flex-row lg:items-start lg:justify-between'}`}>
                       <div className="min-w-0 max-w-2xl">
                         <MicroLabel tone="accent">{categoryTitles[selectedCourse.category as CategoryType]}</MicroLabel>
-                        <h2 className="mt-2 text-[clamp(30px,4vw,44px)] font-normal leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)]">
+                        <h2 className={`mt-2 font-normal leading-[1.02] tracking-[-0.035em] text-[var(--ink-primary)] ${phoneDesign ? 'text-[30px]' : 'text-[clamp(30px,4vw,44px)]'}`}>
                           {selectedCourse.title}
                         </h2>
                         <p className="mt-2 text-sm text-[var(--ink-muted)]">{selectedCourse.subtitle}</p>

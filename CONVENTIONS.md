@@ -66,10 +66,12 @@ trailing parenthetical (`baseName()` → `"Science"` matches `"Science (Junior C
 **Mobile nav** = `MobileBottomNav`, defined inline in `App.tsx:50-102`, 6 tabs, `createPortal`'d to `document.body`
 (so a transformed ancestor can't re-anchor it), `md:hidden`, active when `tab.id===viewState`, hidden on
 onboarding/module/admin/gc. Desktop nav is the Kobra sidebar, `components/navigation/NextStepUniSidebar.tsx` (grouped
-items; a new destination gets an item there). The **mobile app design** (`useMobileAppDesign`: phones AND iPads, chosen by
-device, not width) mounts no sidebar at any width: account, settings and secondary destinations live in
-`MobileProfileSheet` (`UserProfileMenu.tsx`), opened from Home's avatar. That sheet must work at tablet widths too — iPads
-have no other way in — so a new destination gets a row there as well as a sidebar item.
+items; a new destination gets an item there). The sidebar goes by WINDOW WIDTH on every device: `App.tsx` mounts it and
+it hides only under `useIsMobile` (a width check), so it shows from 768 wide on an iPad too, which draws the **mobile app
+design** (`useMobileAppDesign`: phones AND iPads, chosen by device, not width) in the column beside it (556pt upright,
+916pt on its side). Under 768 (a phone, an iPad mini upright, an iPad in a narrow split window) there is no sidebar:
+account, settings and secondary destinations live in `MobileProfileSheet` (`UserProfileMenu.tsx`), opened from Home's
+avatar, so a new destination gets a row there as well as a sidebar item.
 Because an iPad is 768 wide or more, a stylesheet's laptop layout in `@media (min-width: 768px)` (or wider) must
 also require "not the mobile app design": `index.tsx` marks `<html>` with `app-phone-design` at boot from the same rule,
 and each selector in such a block starts with `:where(:root:not(.app-phone-design))` (zero specificity). Guard:

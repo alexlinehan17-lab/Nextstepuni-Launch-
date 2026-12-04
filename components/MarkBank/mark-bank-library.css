@@ -88,10 +88,16 @@
 .mb-subject-menu .ui-menu-label { padding: 8px 10px 6px; }
 
 @media (min-width: 1024px) {
-  /* An iPad: one 904px column, the bar the same width. A laptop takes the frame's laptop page (below). */
+  /* An iPad: one 904px column, the bar the same width, and the page keeps its 24px margin inside it. Beside the
+     side menu an iPad on its side has less than 904px and two margins (a 916pt column at 1180 wide): a 904px
+     library with no margin started 6pt from the menu's line while its bar started at 24 (area 16, 4 Dec 2026).
+     A wider iPad (1366, a 1102pt column) still has the 904px column, centred. */
   .mark-bank-host.mobile-editorial .lp-navigation-column { max-width: calc(904px + 2 * var(--space-6)); }
-  .mb-library { max-width: 904px; margin: 0 auto; padding-bottom: var(--space-12); }
-  .mb-page { padding: 28px 0 0; }
+  .mark-bank-host.mobile-editorial .mb-library { max-width: calc(904px + 2 * var(--space-6)); margin: 0 auto; }
+  .mark-bank-host.mobile-editorial .mb-page { padding-top: 28px; }
+  /* A laptop takes the frame's laptop page (below); these two are as they were. */
+  :where(:root:not(.app-phone-design)) .mb-library { max-width: 904px; margin: 0 auto; padding-bottom: var(--space-12); }
+  :where(:root:not(.app-phone-design)) .mb-page { padding: 28px 0 0; }
   .mb-page.mb-cols { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
   .mb-col { display: flex; min-width: 0; flex-direction: column; }
   .mb-col > .mb-sec.mb-now { margin-top: var(--space-8); gap: 10px; }

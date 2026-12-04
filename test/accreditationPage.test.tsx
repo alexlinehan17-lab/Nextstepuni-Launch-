@@ -101,4 +101,48 @@ describe('References page', () => {
       Object.defineProperty(window, 'innerWidth', { configurable: true, value: originalWidth });
     }
   });
+
+  // An iPad (a phone-design device, hooks/useMobileAppDesign.ts) is 768 wide or more beside the side menu, yet
+  // draws the phone's version: the list, then a module's detail with "Back to references". Its laptop layout,
+  // chosen by window width, was squeezed into the iPad's column ("The D…", area 16, 4 Dec 2026).
+  test('an iPad 820 wide draws the phone version: the list, then the module with Back to references', () => {
+    const originalWidth = window.innerWidth;
+    const onBack = vi.fn();
+    Object.defineProperty(window, 'innerWidth', { configurable: true, value: 820 });
+    const userAgent = vi.spyOn(navigator, 'userAgent', 'get').mockReturnValue('Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X)');
+
+    try {
+      const { container } = render(<AccreditationPage onBack={onBack} />);
+      // No laptop class (md:, lg:) is left to switch on by width.
+      expect(container.innerHTML).not.toMatch(/\b(md|lg):/);
+      expect(screen.getByRole('region', { name: 'Module evidence' })).toHaveClass('hidden');
+
+      fireEvent.click(screen.getByRole('button', { name: 'The Science of Hope, 5 verified sources' }));
+      expect(screen.getByRole('region', { name: 'Module evidence' })).not.toHaveClass('hidden');
+      expect(screen.getByRole('heading', { name: 'The Science of Hope', level: 2 })).toBeInTheDocument();
+
+      fireEvent.click(screen.getByRole('button', { name: 'Back to references' }));
+      expect(onBack).not.toHaveBeenCalled();
+      expect(screen.getByRole('region', { name: 'Module evidence' })).toHaveClass('hidden');
+    } finally {
+      userAgent.mockRestore();
+      Object.defineProperty(window, 'innerWidth', { configurable: true, value: originalWidth });
+    }
+  });
+
+  test('a laptop window 820 wide keeps the list beside the module, and its one Back leaves', () => {
+    const originalWidth = window.innerWidth;
+    const onBack = vi.fn();
+    Object.defineProperty(window, 'innerWidth', { configurable: true, value: 820 });
+
+    try {
+      const { container } = render(<AccreditationPage onBack={onBack} />);
+      expect(container.innerHTML).toMatch(/md:grid-cols-12/);
+      fireEvent.click(screen.getByRole('button', { name: 'The Science of Hope, 5 verified sources' }));
+      fireEvent.click(screen.getByRole('button', { name: 'Back' }));
+      expect(onBack).toHaveBeenCalledTimes(1);
+    } finally {
+      Object.defineProperty(window, 'innerWidth', { configurable: true, value: originalWidth });
+    }
+  });
 });
