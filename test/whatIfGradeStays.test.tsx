@@ -17,7 +17,7 @@ import { DEMO_STUDENT_UID } from '@/data/devStudent';
 
 const updateDemoProgress = vi.fn();
 vi.mock('@/components/Toast', () => ({ useToast: () => ({ showToast: vi.fn() }) }));
-vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => ({ rawProgressDoc: {}, updateDemoProgress }) }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ rawProgressDoc: {}, updateDemoProgress }) }));
 vi.mock('@/contexts/InnovationDataContext', () => ({
   useInnovationData: () => ({
     mockResults: { isLoaded: true, mocks: [], addMockResult: vi.fn(), removeMockResult: vi.fn() },

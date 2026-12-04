@@ -65,7 +65,7 @@ const progress = vi.hoisted(() => ({
   studySessions: [], progressLoaded: true, updateDemoProgress: () => undefined,
   addStudySession: () => undefined, reloadProgress: () => undefined, rawProgressDoc: {},
 }));
-vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => progress }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => progress }));
 vi.mock('@/components/NotificationBell', () => ({ default: () => null }));
 
 const UID = 'student-1';

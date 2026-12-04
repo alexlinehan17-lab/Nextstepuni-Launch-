@@ -4,7 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { StudySessionRecord } from '@/studySessionData';
 import type { StreakData } from '@/hooks/useStreak';
 const state = vi.hoisted(() => ({ sessions: [] as StudySessionRecord[] }));
-vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => ({ studySessions: state.sessions, studyDebriefs: [], progressLoaded: true }) }));
+vi.mock('@/contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ studySessions: state.sessions, studyDebriefs: [], progressLoaded: true }) }));
 import { useInsights } from '@/hooks/useInsights';
 import InsightsView from '@/components/InsightsView';
 const streak = { currentStreak: 2 } as StreakData;

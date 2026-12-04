@@ -15,7 +15,7 @@ import type * as MotionModule from '../components/Motion';
 
 const preferences = vi.hoisted(() => ({ reduced: false, studySessions: [], updateDemoProgress: vi.fn() }));
 vi.mock('../components/Motion', async original => ({ ...await original<typeof MotionModule>(), useReducedMotion: () => preferences.reduced }));
-vi.mock('../contexts/ProgressContext', () => ({ useProgress: () => ({ studySessions: preferences.studySessions, progressLoaded: true, updateDemoProgress: preferences.updateDemoProgress }) }));
+vi.mock('../contexts/ProgressContext', () => ({ useOptionalProgress: () => null, useProgress: () => ({ studySessions: preferences.studySessions, progressLoaded: true, updateDemoProgress: preferences.updateDemoProgress }) }));
 
 const audible: string[] = [];
 const effects: { animation: Animation; frames: Keyframe[]; options: KeyframeAnimationOptions; target: Element }[] = [];
