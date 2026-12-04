@@ -18,7 +18,8 @@ import { type ModuleProgress,type ModuleTheme,type SectionDefinition } from '../
 import { readSectionIds,readingCheckpoint,resumeSection } from '../utils/moduleReadingProgress';
 import ModuleCompleteScreen from './ModuleCompleteScreen';
 import { ModuleReferencesProvider,ReferencesModal } from './ModuleReferences';
-import KobraScope,{ CommandMenu,Toasts,openCommandMenu,toast } from './approved-ui-runtime';
+import KobraScope,{ CommandMenu,openCommandMenu } from './approved-ui-runtime';
+import { showMessage } from './ui/Message';
 import { BrandBook } from './learning/BrandBook';
 import { CompletionMark } from './learning/CompletionMark';
 import { ReaderNotes } from './learning/ReaderNotes';
@@ -160,7 +161,8 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
     if (nextIndex >= 0 && !allRead) checkpoint = readingCheckpoint(checkpoint, sections, readingMode, nextIndex, false, fullSectionsCount);
     onProgressUpdate(checkpoint);
     if (isNewCompletion) {
-      if (!allRead) toast({ message: 'Reading checkpoint saved.', state: 'success' });
+      // The one message system (components/ui/Message.tsx): one charcoal line, no mark (Alex, 4 Dec 2026).
+      if (!allRead) showMessage('Reading checkpoint saved.');
     }
     if (allRead && isNewCompletion) {
       setShowCelebration(true);
@@ -404,7 +406,6 @@ function ReaderView(props: ReaderViewProps) {
         {moreRows(() => setContentsOpen(false))}
       </Sheet>
       {comfort ? <Sheet open={comfortOpen} onClose={() => setComfortOpen(false)} title="Text size and spacing" titleSize="small" titleAlign="start" className="rd-sheet">{comfort}</Sheet> : null}
-      <Toasts position="bottom-center" />
       {notesOpen && <ReaderNotes moduleId={moduleId} title={moduleTitle} sectionTitle={sections[activeSection]?.title ?? moduleTitle} sectionIndex={activeSection} open={notesOpen} onClose={() => setNotesOpen(false)} />}
       {commandMenu}
       {!!references?.length && <ReferencesModal open={referencesOpen} onClose={() => setReferencesOpen(false)} references={references} />}
