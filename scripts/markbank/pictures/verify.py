@@ -34,6 +34,12 @@ def bare_label(said):
     return not A_WORD.search(MARKER_TOKEN.sub(' ', said))
 
 
+# "B (30 marks)" printed on a line of its own opens another section of the paper. A card whose reference names its
+# section ("Topic 3 A Q5") must not hold the heading of a different one.
+SECTION_HEADING = re.compile(r'^\s*(?:(?:Section|Part)\s+)?([A-E])\s*\(\s*\d+\s*marks\s*\)\s*$', re.I)
+OWN_SECTION = re.compile(r'\b([A-E])\s+Q\d')
+
+
 def ranged(ref):
     """'(i)–(iii)' and '(a)-(c)' written out as every label between, so each part of a card that covers several is its own."""
     def spell(m):
@@ -93,10 +99,11 @@ def neighbours_in(card, path, cuts):
     """The first line inside the cut that opens a question or part which is not the card's own, or None."""
     import question_blocks as qb
     from layout import page_layout
-    from blocks import figures, figure_facts
+    from blocks import figures, figure_facts, content_lines
     paths = want_paths(card.get('questionRef') or '')
     if not paths:
         return 'unread'
+    own_section = OWN_SECTION.search(card.get('questionRef') or '')
     dotted = bool(re.search(r'\bQ\.?\s?\d{1,2}[A-E]\b(?!\))', card.get('questionRef') or ''))
     for page in sorted({c[0] for c in cuts}):
         L = page_layout(path, page)
@@ -104,6 +111,12 @@ def neighbours_in(card, path, cuts):
         boxes = [(c[1] * w, c[2] * h, c[3] * w, c[4] * h) for c in cuts if c[0] == page and not (c[4] - c[2] >= 0.85 and c[3] - c[1] >= 0.85)]
         if not boxes:
             continue
+        if own_section:
+            for line in content_lines(L):
+                heading = SECTION_HEADING.match(line['text'].replace('\xa0', ' '))
+                x, y = (line['x0'] + line['x1']) / 2, (line['y0'] + line['y1']) / 2
+                if heading and heading.group(1).upper() != own_section.group(1) and any(b[0] <= x <= b[2] and b[1] <= y <= b[3] for b in boxes):
+                    return 'page %d holds the heading "%s"' % (page, line['text'].replace('\xa0', ' ').strip()[:40])
         drawn = [f for f, fact in zip(figures(L), figure_facts(L)) if not fact['prose']]
         for ev in qb.events(path, [page], qb.number_column(path), dotted_letters=dotted):
             x, y = ev['x0'] + 2, (ev['y0'] + ev['y1']) / 2

@@ -1328,5 +1328,221 @@
       ]
     ],
     "why": "Patterns 1 to 3 with their labels, then this card's part. Pattern 3 reaches lower than the others, beside the first line of part (b), so it is cut as its own piece, the same width as the first so both are drawn at one size; one cut across all three sliced that line."
+  },
+  "hist-2010-ol-lm-s2t6a-q5": {
+    "regions": [
+      [
+        8,
+        0.1392,
+        0.026,
+        0.935,
+        0.4617
+      ],
+      [
+        8,
+        0.1392,
+        0.543,
+        0.935,
+        0.5894
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2010-ol-lm-s3t1a-q5": {
+    "regions": [
+      [
+        9,
+        0.1392,
+        0.0261,
+        0.9121,
+        0.4808
+      ],
+      [
+        9,
+        0.1392,
+        0.5621,
+        0.9121,
+        0.6085
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2010-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        11,
+        0.1392,
+        0.0587,
+        0.9008,
+        0.4476
+      ],
+      [
+        11,
+        0.1392,
+        0.5211,
+        0.9008,
+        0.5675
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2011-ol-lm-s2t4a-q5": {
+    "regions": [
+      [
+        7,
+        0.074,
+        0.0294,
+        0.9313,
+        0.4047
+      ],
+      [
+        7,
+        0.074,
+        0.4754,
+        0.9313,
+        0.5217
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2011-ol-lm-s3t4a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.931,
+        0.4747
+      ],
+      [
+        12,
+        0.074,
+        0.5573,
+        0.931,
+        0.6037
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2012-ol-lm-s2t3a-q5": {
+    "regions": [
+      [
+        6,
+        0.074,
+        0.0294,
+        0.9087,
+        0.4515
+      ],
+      [
+        6,
+        0.074,
+        0.5272,
+        0.9087,
+        0.59
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2012-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.9092,
+        0.4597
+      ],
+      [
+        12,
+        0.074,
+        0.5245,
+        0.9092,
+        0.5709
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2014-ol-em-s3t1a-q5": {
+    "regions": [
+      [
+        9,
+        0.0644,
+        0.0295,
+        0.9458,
+        0.4497
+      ],
+      [
+        9,
+        0.0644,
+        0.5245,
+        0.9458,
+        0.5709
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2014-ol-lm-s3t2a-q5": {
+    "regions": [
+      [
+        10,
+        0.074,
+        0.0294,
+        0.9297,
+        0.1711
+      ],
+      [
+        10,
+        0.074,
+        0.2623,
+        0.9297,
+        0.3251
+      ],
+      [
+        15,
+        0.2238,
+        0.0705,
+        0.6193,
+        0.4883
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2015-ol-lm-s3t4a-q5": {
+    "regions": [
+      [
+        12,
+        0.074,
+        0.0294,
+        0.9229,
+        0.4347
+      ],
+      [
+        12,
+        0.074,
+        0.5081,
+        0.9229,
+        0.5873
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
+  },
+  "hist-2019-ol-lm-s3t3a-q5": {
+    "regions": [
+      [
+        11,
+        0.0835,
+        0.0653,
+        0.8862,
+        0.4655
+      ],
+      [
+        11,
+        0.0835,
+        0.5326,
+        0.8862,
+        0.5767
+      ]
+    ],
+    "why": "Question 5 is the last question of section A. The cut ran on into the heading of section B (\"B (30 marks)\") and the two lines under it; it stops above that heading."
   }
 }
