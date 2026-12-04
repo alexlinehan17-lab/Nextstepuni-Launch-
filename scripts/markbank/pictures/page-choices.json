@@ -1236,5 +1236,97 @@
       ]
     ],
     "why": "The paper prints a new lead-in, without a number, at the top of page 20 for the parts that follow it. The cut is the question's opening lines, that lead-in, and this card's part."
+  },
+  "econ-2016-hl-sa-q1-b-ii": {
+    "regions": [
+      [
+        2,
+        0.055,
+        0.1196,
+        0.9733,
+        0.1415
+      ],
+      [
+        2,
+        0.535,
+        0.1415,
+        0.9733,
+        0.351
+      ],
+      [
+        2,
+        0.055,
+        0.3793,
+        0.9733,
+        0.4545
+      ]
+    ],
+    "why": "The diagram is printed to the right of part (a). The cut is the question's opening line, the diagram whole with its Price and Quantity labels, and this card's part. The cut made by the rules clipped the Price label and sliced the line of part (b)(i) under the diagram. The last two characters of part (a)'s line (\"3?\") are printed under the Price label and cannot be left out without clipping it."
+  },
+  "maths-2019-fl-q3-c": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.0625,
+        0.9167,
+        0.1163
+      ],
+      [
+        5,
+        0.0835,
+        0.16,
+        0.345,
+        0.2895
+      ],
+      [
+        5,
+        0.358,
+        0.16,
+        0.6195,
+        0.2975
+      ],
+      [
+        5,
+        0.0835,
+        0.5509,
+        0.9167,
+        0.5808
+      ]
+    ],
+    "why": "Patterns 1 to 3 with their labels, then this card's part. Pattern 3 reaches lower than the others, beside the first line of part (b), so it is cut as its own piece, the same width as the first so both are drawn at one size; one cut across all three sliced that line."
+  },
+  "maths-2019-fl-q3-d": {
+    "regions": [
+      [
+        5,
+        0.0835,
+        0.0625,
+        0.9167,
+        0.1163
+      ],
+      [
+        5,
+        0.0835,
+        0.16,
+        0.345,
+        0.2895
+      ],
+      [
+        5,
+        0.358,
+        0.16,
+        0.6195,
+        0.2975
+      ],
+      [
+        5,
+        0.0835,
+        0.6954,
+        0.9167,
+        0.7253
+      ]
+    ],
+    "why": "Patterns 1 to 3 with their labels, then this card's part. Pattern 3 reaches lower than the others, beside the first line of part (b), so it is cut as its own piece, the same width as the first so both are drawn at one size; one cut across all three sliced that line."
   }
 }
