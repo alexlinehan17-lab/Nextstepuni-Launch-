@@ -89,8 +89,10 @@ def band_region(layout, y0, y1, pad=7, full_width=True):
     all_ink = ink_in_band(layout, 0, h) or ink
     x0 = (all_ink[0] if full_width else ink[0]) - pad
     x1 = (all_ink[2] if full_width else ink[2]) + pad
-    top = max(0, min(ink[1], y0 + 400) - pad)
-    bottom = min(h, ink[3] + pad)
+    # The breathing space round the ink never reaches into the neighbour: where lines are set tight, the band's own
+    # limits win over the padding.
+    top = max(0, ink[1] - pad, y0 - 3)
+    bottom = min(h, ink[3] + pad, y1 + 1.5)
     r = [max(0, x0) / w, top / h, min(w, x1) / w, bottom / h]
     return [round(v, 4) for v in r]
 
